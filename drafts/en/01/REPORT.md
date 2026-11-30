@@ -1,8 +1,8 @@
 # گزارش پیشرفت محتوای Selena Gomez — en/01
 
-**وضعیت: ناتمام؛ این گزارش، گزارشِ پایان کل تسک نیست.** از ۳۳ فایل منبع، ۱۲ آهنگ خروجی کاملِ اعتبارسنجی‌شده دارند، ۱۷ آهنگ طبق فیلتر محتوایی کنار گذاشته شده‌اند و **۴ آهنگِ باقی‌مانده هنوز تولید نشده‌اند**. برای آن ۴ آهنگ نه خروجی ناقص ساخته شده و نه دلیل حذف ساختگی ثبت شده است. الزامِ «تکمیل همهٔ آهنگ‌ها در همین تسک» هنوز محقق نشده است.
+**وضعیت فعلی: تولید محتوای تمام آهنگ‌های مجازِ این مجموعه کامل شد.** از ۳۳ فایل منبع، **۱۶ آهنگ JSON و داستانِ کاملِ اعتبارسنجی‌شده** دارند، **۱۷ آهنگ** طبق فیلتر محتواییِ مستند کنار گذاشته شده‌اند و **۰ آهنگ در انتظار تولید** است. چهار ردیفِ معوقِ مرحلهٔ قبلی در این نوبت تولید شدند. این پایانِ تولیدِ متن است، نه تأیید حقوق انتشار یا ساخت بستهٔ نهایی.
 
-**به‌روزرسانی این نوبت:** هر ۱۲ JSON موجود درجا مهاجرت کرده‌اند؛ ۵۸۴ مدخل مترادف/متضاد و ۲۴ سؤال افزوده شده‌اند. هیچ متنِ سطر یا شناسه‌ای عوض نشده است. جزئیات و آخرین خروجیِ `--strict --baseline` در بخش «Migration — 2026-11-27» در انتهای همین گزارش است. جدول کلی آمار فعلی را دارد؛ شرحِ تولید و لاگ‌های قدیمی برای سابقه حفظ شده‌اند.
+**به‌روزرسانی این نوبت:** چهار JSON تازه و چهار داستانِ TXT ساخته شد؛ هر ۱۶ فایل با Studio 1.0.13 و `--strict` پاس شدند. دوازده خروجیِ مهاجرت‌داده‌شدهٔ قبلی در این نوبت تغییر نکرده‌اند. جدول کلی آمار فعلی را دارد؛ شرح تولید و لاگ‌های قبلی شواهدِ تاریخی‌اند. جزئیاتِ این نوبت در بخش «تکمیل چهار آهنگِ معوق» در پایان گزارش است.
 
 ## متغیرهای استفاده‌شده
 
@@ -28,7 +28,7 @@
 
 ## جدول همهٔ آهنگ‌ها
 
-سطرها در این جدول، سطرهای خروجیِ بدون برچسب بخش‌اند. «—» یعنی خروجی موجود نیست و هیچ آماری برای آن ساخته نشده است. پوشش لغات ستون آخرِ مربوط به پوشش، مطابق مخرج اعتبارسنج Studio است؛ آواهای Mm/Mmm، Oh/Ooh/Woah، Dum/Da، Na، Ha-ah و Ah/Ah-ha نیز در مخرج آن شمرده می‌شوند. سطرهای اردو در Come & Get It با language=ur از آموزش و پوششِ انگلیسی کنار گذاشته شده‌اند؛ جز اردو، همهٔ توکن‌های بدون پیوند فقط آواهای بی‌معنا هستند.
+سطرها در این جدول، سطرهای خروجیِ بدون برچسب بخش‌اند. «—» یعنی خروجی موجود نیست و هیچ آماری برای آن ساخته نشده است. پوشش لغات ستون آخرِ مربوط به پوشش، مطابق مخرج اعتبارسنج Studio است؛ آواهای Mm/Mmm، Oh/Ooh/Woah، Dum/Da، Na، Ha-ah و Ah/Ah-ha نیز در مخرج آن شمرده می‌شوند. سطرهای اردو در Come & Get It با language=ur از آموزش و پوششِ انگلیسی کنار گذاشته شده‌اند؛ Selfish Love نیز ۱۴ سطر اسپانیایی دارد. در خروجی‌های تازه، اسم‌های خاص (Bowery، Libertines، Sharpie، DJ Snake و علامت X) و آواها نیز به‌درستی بدون پیوند مانده‌اند؛ جزئیات پایین آمده است.
 
 | نام آهنگ | وضعیت | songId | سطح آهنگ | سطح داستان | سطرها | سطرهای زبان دیگر | لغات | جدول‌های دسته‌ای | گرامر | اصطلاحات | جمله‌ها | سؤال‌ها | سطرهای داستان | پوشش lexemeId | relatedWords | نتیجهٔ اعتبارسنج |
 | --- | --- | --- | --- | --- | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | --- |
@@ -40,9 +40,9 @@
 | good for you | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
 | How Does It Feel To Be Forgotten | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
 | Ice Cream | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| It Ain't Me (with Selena Gomez) | **در انتظار تولید** | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| It Ain't Me (with Selena Gomez) | ساخته شد | `selena-gomez-it-ain-t-me-with-selena-gomez` | B2 | B1 | 58 | ۰؛ ندارد | 71 | 13 | 19 | 9 | 3 | 22 | 41 | 95% | 29 | ✓ strict؛ بدون warning/QUALITY |
 | Kill Em With Kindness | ساخته شد | `selena-gomez-kill-em-with-kindness` | B2 | A2 | 44 | ۰؛ ندارد | 60 | 8 | 22 | 12 | 4 | 26 | 40 | 100% | 39 | ✓ strict؛ بدون warning/QUALITY |
-| Let Me Get Me | **در انتظار تولید** | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Let Me Get Me | ساخته شد | `selena-gomez-let-me-get-me` | B2 | B1 | 39 | ۰؛ ندارد | 78 | 15 | 19 | 8 | 3 | 18 | 45 | 95% | 36 | ✓ strict؛ بدون warning/QUALITY |
 | Look At Her Now | ساخته شد | `selena-gomez-look-at-her-now` | B2 | A2 | 63 | ۰؛ ندارد | 90 | 5 | 30 | 16 | 3 | 26 | 48 | 92% | 58 | ✓ strict؛ بدون warning/QUALITY |
 | Lose You To Love Me | ساخته شد | `selena-gomez-lose-you-to-love-me` | B2 | A2 | 63 | ۰؛ ندارد | 79 | 5 | 26 | 16 | 3 | 26 | 48 | 100% | 61 | ✓ strict؛ بدون warning/QUALITY |
 | Love On | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
@@ -57,14 +57,14 @@
 | Round & Round | ساخته شد | `selena-gomez-round-round` | B2 | A2 | 63 | ۰؛ ندارد | 87 | 5 | 27 | 16 | 3 | 30 | 48 | 98% | 54 | ✓ strict؛ بدون warning/QUALITY |
 | Same Old Love | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
 | Scared Of Loving You | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Selfish Love (with Selena Gomez) | **در انتظار تولید** | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Selfish Love (with Selena Gomez) | ساخته شد | `selena-gomez-selfish-love-with-selena-gomez` | B2 | B1 | 38 | ۱۴؛ `es` (شناسه‌ها در بخش تکمیل) | 35 | 5 | 14 | 6 | 3 | 18 | 40 | 89% | 17 | ✓ strict؛ بدون warning/QUALITY |
 | Single Soon | ساخته شد | `selena-gomez-single-soon` | B1 | A2 | 62 | ۰؛ ندارد | 79 | 5 | 25 | 14 | 3 | 26 | 48 | 99% | 38 | ✓ strict؛ بدون warning/QUALITY |
 | Sunset Blvd | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
 | Talk | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
 | The Heart Wants What It Wants | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
 | Who Says | ساخته شد | `selena-gomez-who-says` | B2 | A2 | 58 | ۰؛ ندارد | 88 | 5 | 23 | 15 | 3 | 27 | 48 | 94% | 52 | ✓ strict؛ بدون warning/QUALITY |
 | Wolves | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Younger And Hotter Than Me | **در انتظار تولید** | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Younger And Hotter Than Me | ساخته شد | `selena-gomez-younger-and-hotter-than-me` | B2 | B1 | 31 | ۰؛ ندارد | 74 | 11 | 19 | 6 | 3 | 18 | 41 | 99% | 27 | ✓ strict؛ بدون warning/QUALITY |
 
 ## آهنگ‌های کنارگذاشته‌شده
 
@@ -239,11 +239,11 @@
 - بدون حذفِ هیچ واژه، هر جدولِ بزرگ به بخش‌های متوازنِ حداکثر ۲۰ ردیفی تقسیم شد. واژه‌های خودِ آهنگ همچنان ابتدا با ✓ هستند و هر بخش دست‌کم ۱۰ واژهٔ خارج از آهنگ دارد. واژه‌های گسترشیِ مشترک در بخش‌های یک دسته برای مرور تکرار می‌شوند و واژهٔ تازهٔ یکتای اضافی شمرده نشده‌اند؛ توضیح در intro هر بخش هم هست.
 - تعداد جدول‌ها اکنون: A Year Without Rain برابر ۱۱، Come & Get It برابر ۶، Kill Em With Kindness و Naturally هرکدام ۸ و People You Know برابر ۷ است. جدولِ آماری بالا با فایل‌های فعلی همگام است؛ سایر کارت‌ها، شناسه‌ها، لیریک، داستان و تمرین‌های این پنج آهنگ تغییر نکرده‌اند.
 
-### محدودیت مشترک
+### محدودیت مشترکِ تولید اولیه (تاریخی؛ تکمیلِ چهار آهنگ پایین آمده است)
 
 - صوت انتخاب یا شنیده نشده است. سطرها مطابق فایل متنی‌اند؛ ترتیبِ زمانیِ هم‌خوانی‌های هم‌زمان، مکث واقعی و تعداد اجرای شنیداری باید بعداً در Studio تأیید شود. هیچ ادعای تطبیق با لیریک رسمی یا شنیدن اجرا وجود ندارد.
 - سطح CEFR ارزیابی تحریری است، نه نتیجهٔ آزمون استاندارد. یازده آهنگ به‌دلیل اصطلاحات و استعاره‌ها B2، آهنگ Single Soon در سطح B1 و داستان‌ها از نظر ساختار عمدتاً A2 در نظر گرفته شده‌اند؛ واژه‌های دشوارِ موضوعیِ آهنگ عمداً در داستان تکرار شده‌اند.
-- دربارهٔ ۴ آهنگ در انتظار تولید، هنوز آموزش، داستان، CEFR، شناسهٔ دائمی یا نتیجهٔ اعتبارسنجی اعلام نشده است. در ادامه نباید آن‌ها را تکمیل‌شده یا محتوایی حذف‌شده تلقی کرد.
+- در زمان ثبتِ تولیدِ اولیه، ۴ آهنگ در انتظار تولید بودند. این وضعیت تاریخی است؛ هر چهار مورد اکنون طبق بخشِ تکمیلِ پایانی تولید شده‌اند.
 
 ## کنترل‌های افزوده بر اعتبارسنج Studio
 
@@ -293,7 +293,7 @@ npm run validate:draft -- "/home/user/reedance-doc/drafts/en/01" --strict
 
 **نتیجهٔ تاریخیِ پیش از مهاجرت: ۱۲/۱۲ فقط به دوازده فایل ساخته‌شده اشاره دارد، نه به تکمیل ۳۳ آهنگ.** هیچ ERROR، QUALITY یا warning از اعتبارسنج برای این دوازده فایل باقی نمانده است. پاس شدنِ strict جای بازبینی معنایی و شنیداری انسان را نمی‌گیرد.
 
-## کامیت‌ها و ادامهٔ کار
+## کامیت‌ها و ادامهٔ کارِ تولیدِ اولیه (تاریخی)
 
 - `841ba83` — `content(en/01): Kill Em With Kindness — draft + story`؛ پوش شد.
 - `72a8d25` — `content(en/01): Naturally — draft + story`؛ پوش شد.
@@ -310,14 +310,14 @@ npm run validate:draft -- "/home/user/reedance-doc/drafts/en/01" --strict
 - `d487103` — `content(en/01): Look At Her Now — draft + story`؛ پس از strict کل پوشه با نتیجهٔ ۱۲/۱۲، ثبت و پوش شد.
 - `a06a200` — اصلاحِ سقفِ ۲۰ ردیف در جدول‌های دسته‌ایِ پنج خروجی قدیمی؛ پس از audit و strict مجددِ ۱۲/۱۲، ثبت و پوش شد.
 - گزارش در کامیت مستقل روی همان شاخه ثبت می‌شود.
-- ادامهٔ پیشنهادی: از `It Ain't Me (with Selena Gomez)` و `Let Me Get Me` شروع شود و سپس بقیهٔ ردیف‌های «در انتظار تولید» انجام شوند؛ تصمیم‌های «مرزی» در صورت اصلاحِ معیار توسط صاحب پروژه قابل بازبینی‌اند.
+- پیشنهادِ تاریخیِ آن مرحله، ادامه با چهار ردیف معوق بود؛ اکنون انجام شده است. تصمیم‌های «مرزی»ِ کنارگذاری‌ها در صورت تغییرِ معیارِ صاحب پروژه همچنان قابل بازبینی‌اند.
 - برای دوازده خروجی موجود، songId و id سطرهای بدون تغییر باید ثابت بماند. هیچ شاخهٔ دیگری ساخته نشده است.
 
 ## Migration — 2026-11-27
 
 ### دامنه، منابع و نسخهٔ مرجع
 
-- درخواستِ این نوبت، ارتقای JSONهای موجودِ Selena Gomez در `drafts/en/01` است. همهٔ **۱۲ فایل موجود** از نوع **A (پیش‌نویس Studio)** بودند و در همان مسیر ارتقا یافتند. فرمت قدیمی وب یا ReeTalk در این دامنه وجود نداشت. نتیجهٔ این مرحله: **۱۲ migrated / ۰ new / ۰ flagged**. چهار آهنگِ فاقد JSON از تسکِ تولیدِ قبلی همچنان در انتظار تولیدند؛ مهاجرتِ موفقِ فایل‌های موجود به معنیِ تکمیلِ کلِ ۳۳ آهنگ نیست.
+- درخواستِ این نوبت، ارتقای JSONهای موجودِ Selena Gomez در `drafts/en/01` است. همهٔ **۱۲ فایل موجود** از نوع **A (پیش‌نویس Studio)** بودند و در همان مسیر ارتقا یافتند. فرمت قدیمی وب یا ReeTalk در این دامنه وجود نداشت. نتیجهٔ این مرحله: **۱۲ migrated / ۰ new / ۰ flagged**. در زمانِ پایانِ مهاجرت، چهار آهنگِ فاقد JSON هنوز در انتظار تولید بودند؛ آن وضعیت تاریخی با مرحلهٔ تکمیلِ پایانی برطرف شده است.
 - مرجعِ پیش از تغییر: commit **`e3913e6d9bbe70e97ad5d7affdc638127552c14c`**. پیش از اولین ویرایش، کلِ پوشه در `.content-work/migration-2026-11-27/baseline` کپی شد. baseline و ابزارها در Git وارد نشده‌اند؛ نسخهٔ دقیقِ قبلی در همین commit قابل بازیابی است.
 - مرجع Studio: شاخهٔ درخواستی `arena/0bd4efcc-reedance-desktop`، commit **`20ca3d7c956e4f14613fa467d510042fff3521a4`**، نسخهٔ **1.0.13**. راهنماهای `DRAFT_MIGRATION_PROMPT_FA.md`، `SONG_DRAFT_AGENT_PROMPT_FA.md` و `SYNONYMS_ANTONYMS_FA.md`، قراردادهای draft/lesson، fixture و قراردادِ زبان سطر/صدای کارت بررسی شدند. schema یا اعتبارسنج دستکاری نشده است.
 - `draftSchemaVersion` همچنان **1** است. فیلدهای جدیدِ `synonyms`/`antonyms` طبق `$defs/relatedWord` اضافه شدند؛ مهاجرتِ شناسه یا `idAliases` انجام نشده است. `generator` به `Arena Reedance content migration agent 2.0` و `createdAt` به تاریخ همین مهاجرت به‌روز شده‌اند؛ notes قدیمی حفظ و توضیح مهاجرت به آن افزوده شده است.
@@ -439,4 +439,114 @@ git archive e3913e6d9bbe70e97ad5d7affdc638127552c14c drafts/en/01 | tar -x -C /t
 2. این مهاجرت سطرِ تازه یا متنِ تغییرکرده ندارد؛ با این حال پیش از انتشار، پخشِ کارت‌ها و پروژهٔ واقعی را بررسی کنید. آزمونِ baseline حفظِ شناسه را اثبات می‌کند، نه وجودِ زمان‌بندی در پروژهٔ شخصیِ کاربر.
 3. بسته‌های دارای synonyms/antonyms را فقط پس از انتشار/تأییدِ اندروید **0.1.2 یا بالاتر** منتشر کنید؛ طبق قرارداد، 0.1.1 و قدیمی‌تر این فیلدها را نمی‌پذیرند. در این تسک بستهٔ نهایی منتشر نشده است.
 
-مهاجرتِ **همهٔ فایل‌های موجود** کامل است؛ تولیدِ چهار آهنگِ باقی‌مانده از تسکِ قبلی هنوز انجام نشده است.
+وضعیت در پایانِ مرحلهٔ مهاجرت: همهٔ فایل‌های موجود مهاجرت شده بودند و چهار تولید معوق مانده بود. وضعیتِ فعلی در بخشِ بعد آمده است.
+
+
+## تکمیل چهار آهنگِ معوق — 2026-11-27
+
+### دامنه و نتیجه
+
+- **۰ مهاجرت / ۴ تولید تازه / ۰ مورد تازهٔ «باید حذف شود»**. هر چهار منبع ابتدا دوباره از نظر فیلتر محتوا خوانده شدند؛ مورد ممنوعِ تازه‌ای تشخیص داده نشد. تصمیم‌های ۱۷ کنارگذاریِ تاریخی، با دسته و شمارهٔ سطرهای ثبت‌شدهٔ بالا، تغییر نکرده‌اند.
+- نتیجهٔ کل مجموعه اکنون **۱۶ تولیدشده + ۱۷ کنارگذاشته‌شده = ۳۳ تعیین‌تکلیف‌شده**؛ هیچ تولید معوقی نمانده است.
+- قرارداد: draftSchemaVersion=1، generator=`Arena Reedance content agent 3.0`، منابع Studio همان commit بخش Migration. این چهار فایل تازه baseline قبلی نداشتند و با `--strict` اعتبارسنجی شدند؛ حفظ دوازده فایل قدیمی جداگانه دوباره بررسی شد.
+- ترجمهٔ معناییِ سطرها و ترجمهٔ توکن‌ها، همهٔ لمّاهای آموزشی، IPA و خوانش فارسی، نمونه‌های تازه، صورت‌های جمع، جدول‌های افعال/ضمایر، گرامر و بازسازیِ نثر، اصطلاح‌ها، مترادف/متضاد و تمرین‌های متنوع ساخته شدند. صورتِ غیرفعلی با صرفِ مستقل اشتباه نشده است؛ جدول‌ها فاعلِ فهمیده‌شده و شکلِ ing/اسم‌مفعول یا پایهٔ واقعی را روشن می‌کنند.
+- چهار داستان مستقل با سطحِ تحریری B1 در برابر B2 آهنگ‌ها نوشته شد؛ ادعای کاهشِ دشواریِ عددیِ آزمون‌شده وجود ندارد. هر داستان ۴۰ تا ۴۵ سطر، جمله‌های ۶ تا ۱۴ واژه‌ای، پوشش بیش از ۶۰٪ کارت‌ها و همهٔ افعال اصلی دارد. فایل TXT هر سه بخشِ متن، ترجمهٔ فارسی و انگلیسی را دقیقاً از JSON منعکس می‌کند.
+
+### بازبینی محتوا و تصمیم‌های تحریری
+
+شماره‌های «خام» زیر با احتسابِ برچسب‌ها و سطرهای خالیِ فایل منبع‌اند؛ شماره‌های خروجی جدا ذکر شده‌اند.
+
+- **It Ain’t Me — مجاز:** خام ۳، ۵، ۲۱ و تکرارها دربارهٔ نوشیدنی/سرمستی و مرزبندیِ مراقبت‌اند؛ این موارد جزو فیلترِ ممنوعِ داده‌شده نیستند و سانسور نشده‌اند. خام ۳۹ یادآوری/رؤیای هفده‌سالگی است؛ از مجاورتِ متن، مصرفِ زیرسن یا سنِ قطعیِ نوشیدن نتیجه‌گیری نشده. ۵۸ سطر با تکرارها حفظ شده است. نامِ مکان و گروه کارت ندارند. معنای neat بی‌مخلوط و high enough سرمستی از highest floor جدا آموزش داده شده. داستان «A Ride Before the Exam» دربارهٔ خواهر/برادر بزرگسال، مرزبندی و تاکسیِ امن است، نه بازگوییِ رابطهٔ ترانه.
+- **Let Me Get Me — مجاز:** خام ۲۲–۲۳ در بافتِ پیوندِ گوینده با خود و رقص‌اند؛ شریک یا کنشِ جنسی در متن نام‌برده نشده و intimately به نزدیکیِ درونی با خود تفسیر شده است. therapy در خام ۴ مجازِ آرامش‌بخشی است، نه توصیه/اثباتِ پزشکی. متنِ inside— در خام ۳۹ تکمیلِ ساختگی نشده است. داستان «An Evening Without Scores» دربارهٔ شرکت در کلاسِ بدون رقابت پس از فشارِ کاری است و آرامش را از درمانِ جادویی جدا می‌کند.
+- **Selfish Love — مجاز:** خام ۵ و ۳۰ میل به باهم‌بودن و خام ۲۸ تصویرِ حسادت/انحصارطلبی را می‌رسانند؛ شرحِ صریحِ جنسی/بدن ندارند. ترجمهٔ معنایی، تملک/حسادت را توضیح می‌دهد و آن را رفتارِ سالمِ الزامی معرفی نمی‌کند. تمامِ بخش‌های اسپانیایی حفظ و از آموزشِ انگلیسی جدا شده‌اند. داستان «Room in the Window» دربارهٔ همکاری در کتاب‌فروشی است؛ crushِ برادر به یک زنِ مشتری در گذشته صریحاً مشخص است.
+- **Younger And Hotter Than Me — مجاز:** خام ۱۰ و ۲۴ مقایسهٔ سن/جذابیت و رنجِ جدایی‌اند، نه توصیفِ جنسی؛ hot در این بافت جذاب است. خام ۷–۸ دربارهٔ علامتِ دست و مدرکِ شناسایی است؛ سنِ دقیق، تخلف یا مقرراتِ محل حدس زده نشده. تصویرِ سگ/بند به وابستگی بازگو شده. داستان «A Table by the Window» دربارهٔ بازگشتِ یک بزرگسال به نقاشی و عبور از مقایسهٔ ظاهری است.
+
+### سطربندی و زبان
+
+- منبع‌های خام **هیچ تغییر، حذف یا جابه‌جایی نداشته‌اند**؛ `git diff --exit-code efefefc875a853dcd4217b5bfb65906c42cb4f7c -- reedance/en/01` موفق بود.
+- همانند خروجی‌های قبلی، فقط برچسبِ بخش، پرانتزِ دورِ هم‌خوانی و فاصلهٔ اضافه برداشته شده؛ واژه‌ها/آواها/تکرارها تغییر نکرده‌اند. اتصالِ همهٔ سطرهای خروجی با یک فاصله با توالیِ متنِ غیرساختاریِ منبع برابر است.
+- **Let Me Get Me:** ۳۷ سطرِ غیرساختاری به **۳۹ سطر** تبدیل شد. سطرِ ۳۰ به `line-30` و `line-31` در مرزِ آوا؛ سطرِ ۳۴ به `line-35` و `line-36` در مرزِ تکرار شکسته شد. بقیه به‌ترتیب شماره‌گذاری شدند؛ ارجاع‌ها با آن‌ها همگام‌اند. هیچ سطرِ خروجی بیش از ۱۴ توکن نیست.
+- **Selfish Love:** ۳۷ سطر به **۳۸ سطر** تبدیل شد؛ خطابِ انگلیسیِ خام ۵ به `line-4` (Baby,) و ادامهٔ اسپانیایی به `line-5` شکسته شد. Baby خطابِ واقعی و دارای کارت است، نه آوای بی‌معنا.
+- ۱۴ سطر `language=es`: `line-1`, `line-2`, `line-3`, `line-5`, `line-10`, `line-13`, `line-14`, `line-19`, `line-20`, `line-21`, `line-22`, `line-27`, `line-30`, `line-31`. همه ترجمه و توکنِ کامل دارند؛ هیچ lexemeId یا ارجاعِ گرامر/اصطلاح/جمله/سؤال ندارند. هیچ کارت یا داستانِ اسپانیایی ساخته نشده است.
+- It Ain’t Me همان ۵۸ سطر و Younger همان ۳۱ سطر را دارند. توکن‌های بی‌پیوندِ انگلیسی فقط آواها، نام‌های خاص و علامت X هستند؛ فهرستِ دقیق در کنترلِ افزوده ثبت شده است.
+
+### آمار چهار خروجی و پوشش مترادف/متضاد
+
+«مشمول» در این جدول یک ممیزیِ محافظه‌کارانه است: همهٔ نقش‌های شامل adjective/adverb و افعالِ غیرکمکی، حتی قیدهای جهتی/زمانی. مخرجِ این ممیزی لزوماً مخرجِ داخلیِ Studio نیست؛ هر دو کنترل پاس شده‌اند.
+
+| آهنگ | سطر/زبان دیگر | کارت | جدول دسته‌ای | گرامر | اصطلاح/جمله | سؤال | داستان | کارت در داستان | افعال اصلی در داستان | relatedWords | پوشش مشمول |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| It Ain't Me (with Selena Gomez) | 58/0 | 71 | 13 | 19 | 9/3 | 22 | 41 | 45/71 | 17/17 | 29 | 25/33 (75.8%) |
+| Let Me Get Me | 39/0 | 78 | 15 | 19 | 8/3 | 18 | 45 | 63/78 | 20/20 | 36 | 34/39 (87.2%) |
+| Selfish Love (with Selena Gomez) | 38/14 | 35 | 5 | 14 | 6/3 | 18 | 40 | 29/35 | 6/6 | 17 | 13/14 (92.9%) |
+| Younger And Hotter Than Me | 31/0 | 74 | 11 | 19 | 6/3 | 18 | 41 | 60/74 | 17/17 | 27 | 23/27 (85.2%) |
+
+- مجموعِ این نوبت: **۲۵۸ کارت، ۱۰۹ relatedWords و ۷۶ سؤال**؛ شامل **۸ سؤال مترادف/متضاد**. هر فایل دست‌کم ۳ سؤال صرف و ۳ سؤالِ مستقلِ درک داستان دارد؛ choice/match/order/typing همگی استفاده شده‌اند. سؤالِ order حداقل سه تکه از سطرِ واقعی دارد.
+- جدول‌های دسته‌ای حداکثر ۲۰ ردیف، ابتدا واژه‌های آهنگ با ✓ و سپس حداقل ۱۰ واژهٔ تازه دارند؛ گسترش‌ها به کارت‌های خودِ لیریک اضافه نشده‌اند. واژه‌های تکراریِ جدول‌های مرور، لغتِ تازهٔ یکتای چندباره شمرده نشده‌اند.
+- مترادف/متضادهای نزدیک یادداشتِ دوزبانهٔ تفاوت دارند؛ lexemeId فقط به کارتِ همان آهنگ اشاره می‌کند. پیوندِ آموزشیِ هم‌نویسهٔ اسم/فعل جدا شده است، از جمله dance-noun در برابر dance و used to در برابر use.
+- برای مواردِ زیر، رابطهٔ نامطمئن یا جانشینیِ نادرست تحمیل نشده است:
+  - It Ain't Me (with Selena Gomez): `out`, `where`, `own`, `up`, `somewhere`, `home`, `behind`, `back`.
+  - Let Me Get Me: `once`, `now`, `go`, `so`, `tonight`.
+  - Selfish Love (with Selena Gomez): `over`.
+  - Younger And Hotter Than Me: `now`, `more`, `own`, `any`.
+
+در این شکاف‌ها عمدتاً اداتِ جهتی/نشانگرِ زمان و تأکید یا گروه‌های بافتی‌اند؛ به‌ویژه `go` در Let Me Get Me در go and/let go نقشِ ترکیبی دارد. معنای کل عبارت جدا آموزش داده شده، اما مترادفِ ساختگیِ تک‌واژه‌ای درج نشده است.
+
+### کنترل‌های نهایی و stdout
+
+کنترل افزوده: JSON یکتا، UTF-8 بدون BOM، زیر ۴ MiB، نبود کلیدهای ممنوع، اسلاگ/NFC/IPA، جمعِ اسم‌ها، جدولِ فعل‌ها، توکن‌ها و پیوندهای محلی، سطرهای زبان دیگر، سؤال‌ها، سقف جدول/گسترش، داستان و mirror دقیق TXT، پوشش افعال و توالیِ خام.
+
+```text
+PASS It Ain't Me (with Selena Gomez) lyrics=58 foreign=0 story=41 storyCoverage=45/71 mainVerbs=17 relatedCoverage=25/33 exactTXT=true exactSourceSequence=true
+PASS Let Me Get Me lyrics=39 foreign=0 story=45 storyCoverage=63/78 mainVerbs=20 relatedCoverage=34/39 exactTXT=true exactSourceSequence=true
+PASS Selfish Love (with Selena Gomez) lyrics=38 foreign=14 story=40 storyCoverage=29/35 mainVerbs=6 relatedCoverage=13/14 exactTXT=true exactSourceSequence=true
+PASS Younger And Hotter Than Me lyrics=31 foreign=0 story=41 storyCoverage=60/74 mainVerbs=17 relatedCoverage=23/27 exactTXT=true exactSourceSequence=true
+4/4 new-content audits pass
+```
+
+ممیزیِ حفظِ دوازده خروجیِ مهاجرتی نیز دوباره **۱۲/۱۲ PASS** شد؛ این چهار تولید، هویت یا محتوای آن دوازده فایل را تغییر نداده‌اند. ابزارها و اسکریپت‌های کمکی وارد Git نشده‌اند.
+
+فرمان واقعیِ نهایی:
+
+```sh
+npm --prefix /tmp/reedance-desktop run validate:draft -- "/home/user/reedance-doc/drafts/en/01" --strict
+```
+
+stdout کامل:
+
+```text
+
+> reedance-studio@1.0.13 validate:draft
+> node --import tsx scripts/validate-draft.ts /home/user/reedance-doc/drafts/en/01 --strict
+
+✓ ../../home/user/reedance-doc/drafts/en/01/A Year Without Rain/A Year Without Rain.rddraft.json  lines=52 foreignLines=0 vocabulary=103 grammar=25 idioms=20 sentences=3 questions=30 storyLines=48 lexemeCoverage=94% relatedWords=57
+✓ ../../home/user/reedance-doc/drafts/en/01/Come & Get It/Come & Get It.rddraft.json  lines=62 foreignLines=3 vocabulary=77 grammar=24 idioms=14 sentences=3 questions=26 storyLines=40 lexemeCoverage=90% relatedWords=54
+✓ ../../home/user/reedance-doc/drafts/en/01/It Ain't Me (with Selena Gomez)/It Ain't Me (with Selena Gomez).rddraft.json  lines=58 foreignLines=0 vocabulary=71 grammar=19 idioms=9 sentences=3 questions=22 storyLines=41 lexemeCoverage=95% relatedWords=29
+✓ ../../home/user/reedance-doc/drafts/en/01/Kill Em With Kindness/Kill Em With Kindness.rddraft.json  lines=44 foreignLines=0 vocabulary=60 grammar=22 idioms=12 sentences=4 questions=26 storyLines=40 lexemeCoverage=100% relatedWords=39
+✓ ../../home/user/reedance-doc/drafts/en/01/Let Me Get Me/Let Me Get Me.rddraft.json  lines=39 foreignLines=0 vocabulary=78 grammar=19 idioms=8 sentences=3 questions=18 storyLines=45 lexemeCoverage=95% relatedWords=36
+✓ ../../home/user/reedance-doc/drafts/en/01/Look At Her Now/Look At Her Now.rddraft.json  lines=63 foreignLines=0 vocabulary=90 grammar=30 idioms=16 sentences=3 questions=26 storyLines=48 lexemeCoverage=92% relatedWords=58
+✓ ../../home/user/reedance-doc/drafts/en/01/Lose You To Love Me/Lose You To Love Me.rddraft.json  lines=63 foreignLines=0 vocabulary=79 grammar=26 idioms=16 sentences=3 questions=26 storyLines=48 lexemeCoverage=100% relatedWords=61
+✓ ../../home/user/reedance-doc/drafts/en/01/My Mind & Me/My Mind & Me.rddraft.json  lines=32 foreignLines=0 vocabulary=90 grammar=25 idioms=16 sentences=3 questions=26 storyLines=48 lexemeCoverage=95% relatedWords=55
+✓ ../../home/user/reedance-doc/drafts/en/01/Naturally/Naturally.rddraft.json  lines=48 foreignLines=0 vocabulary=62 grammar=19 idioms=12 sentences=4 questions=26 storyLines=40 lexemeCoverage=99% relatedWords=30
+✓ ../../home/user/reedance-doc/drafts/en/01/People You Know/People You Know.rddraft.json  lines=60 foreignLines=0 vocabulary=61 grammar=23 idioms=13 sentences=3 questions=26 storyLines=40 lexemeCoverage=92% relatedWords=34
+✓ ../../home/user/reedance-doc/drafts/en/01/Rare/Rare.rddraft.json  lines=64 foreignLines=0 vocabulary=78 grammar=25 idioms=16 sentences=3 questions=30 storyLines=48 lexemeCoverage=97% relatedWords=52
+✓ ../../home/user/reedance-doc/drafts/en/01/Round & Round/Round & Round.rddraft.json  lines=63 foreignLines=0 vocabulary=87 grammar=27 idioms=16 sentences=3 questions=30 storyLines=48 lexemeCoverage=98% relatedWords=54
+✓ ../../home/user/reedance-doc/drafts/en/01/Selfish Love (with Selena Gomez)/Selfish Love (with Selena Gomez).rddraft.json  lines=38 foreignLines=14 vocabulary=35 grammar=14 idioms=6 sentences=3 questions=18 storyLines=40 lexemeCoverage=89% relatedWords=17
+✓ ../../home/user/reedance-doc/drafts/en/01/Single Soon/Single Soon.rddraft.json  lines=62 foreignLines=0 vocabulary=79 grammar=25 idioms=14 sentences=3 questions=26 storyLines=48 lexemeCoverage=99% relatedWords=38
+✓ ../../home/user/reedance-doc/drafts/en/01/Who Says/Who Says.rddraft.json  lines=58 foreignLines=0 vocabulary=88 grammar=23 idioms=15 sentences=3 questions=27 storyLines=48 lexemeCoverage=94% relatedWords=52
+✓ ../../home/user/reedance-doc/drafts/en/01/Younger And Hotter Than Me/Younger And Hotter Than Me.rddraft.json  lines=31 foreignLines=0 vocabulary=74 grammar=19 idioms=6 sentences=3 questions=18 storyLines=41 lexemeCoverage=99% relatedWords=27
+
+16/16 draft(s) pass (strict).
+```
+
+نتیجه: **۱۶/۱۶ strict PASS**؛ بدون ERROR/QUALITY/warning. موفقیتِ schema و ممیزیِ برنامه‌ای جای تأییدِ تحریری/شنیداریِ صاحب پروژه را نمی‌گیرد.
+
+### کامیت‌ها و اقدام بعدیِ صاحب پروژه
+
+- `1151c96` — تولید It Ain’t Me؛ `e8d180e` — بازبینیِ معنای بافتی/جدول‌ها و کنترل نهاییِ همان آهنگ.
+- `cf1dfaa` — Let Me Get Me، JSON + داستان.
+- `f645b19` — Selfish Love، JSON + داستان و تفکیک زبان.
+- `566e381` — Younger And Hotter Than Me، JSON + داستان.
+- همه روی همان شاخهٔ `arena/795a5855-reedance-doc` ثبت و push شدند؛ گزارش در کامیت مستقل ذخیره می‌شود.
+- چهار JSON تازه را در Studio وارد کنید، سپس صوت/سطرها/کارت‌ها را در پروژهٔ واقعی مرور و هم‌زمان کنید. برای این چهار آهنگ baseline یا زمان‌بندیِ قبلی ادعا نشده است.
+- برای بسته‌های دارای relatedWords، اندروید **0.1.2 یا بالاتر** لازم است. حقوق لیریک‌ها همچنان `unverified` است؛ فایل صوتی/بستهٔ انتشار ساخته یا منتشر نشده است.
