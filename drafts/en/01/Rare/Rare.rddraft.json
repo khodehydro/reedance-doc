@@ -6,9 +6,9 @@
   "title": "Rare",
   "artist": "Selena Gomez",
   "level": "B2",
-  "createdAt": "2026-11-27T15:19:52Z",
-  "generator": "Reedance content agent",
-  "notes": "کلِ ۶۴ سطرِ غیرساختاریِ فایل با هم‌خوانی و تکرار حفظ شد؛ هیچ سطرِ بیش از ۱۴ واژه یا زبان دیگر ندارد. Ah، Ah-ah، Ah-ha، Mmm و Ooh آوای بی‌پیوند هستند؛ nah و No-oh نفیِ معنی‌دار و متصل به no هستند. baby خطابِ عاطفی و call نامیدن است؛ هیچ سن یا کنشِ بی‌شاهد استنباط نشده است. rare در بافت، خاص و ارزشمند بودنِ شخص است، نه پختِ گوشت یا قیمت‌گذاریِ انسان. have اصلی و have کمکیِ حال کامل دو کارت دارند؛ been به be و older به old متصل‌اند. You’ve been distant حال کاملِ فعل ربطی و نه کامل استمراری است. saw us getting older/burning toast تصویری از زندگیِ مشترکِ تصورشده است؛ خطای روزمرهٔ سوختنِ نان توصیهٔ عملی نیست. Waiting up و Always there بازگوییِ بافتیِ نثر معیار دارند؛ why you act با do بازسازی شده است. I’m not claiming to حذفِ معیارِ متممِ have it all را نشان می‌دهد. No reason به why در سطر بعد وصل است و نتیجه نگرفتنِ فعلی را بی‌توضیح می‌داند، نه اینکه وقوعِ موفقیت را قطعی کند. let you make me cry دو ساختِ سببیِ بدون to دارد و قصدِ مرزبندی را بیان می‌کند، نه سرزنشِ فرد برای گریه. داستانِ مستقل دربارهٔ مدرسِ بزرگسال و تقسیمِ مسئولیتِ یک دوره در مرکزِ محلی است؛ baby در داستان معنای حقیقیِ نوزاد با gloss متفاوت دارد. CEFR تحریری است؛ صوت و متنِ رسمی تطبیق داده نشده و حقوق لیریک تأیید نشده است.",
+  "createdAt": "2026-11-27T18:15:00Z",
+  "generator": "Arena Reedance content migration agent 2.0",
+  "notes": "کلِ ۶۴ سطرِ غیرساختاریِ فایل با هم‌خوانی و تکرار حفظ شد؛ هیچ سطرِ بیش از ۱۴ واژه یا زبان دیگر ندارد. Ah، Ah-ah، Ah-ha، Mmm و Ooh آوای بی‌پیوند هستند؛ nah و No-oh نفیِ معنی‌دار و متصل به no هستند. baby خطابِ عاطفی و call نامیدن است؛ هیچ سن یا کنشِ بی‌شاهد استنباط نشده است. rare در بافت، خاص و ارزشمند بودنِ شخص است، نه پختِ گوشت یا قیمت‌گذاریِ انسان. have اصلی و have کمکیِ حال کامل دو کارت دارند؛ been به be و older به old متصل‌اند. You’ve been distant حال کاملِ فعل ربطی و نه کامل استمراری است. saw us getting older/burning toast تصویری از زندگیِ مشترکِ تصورشده است؛ خطای روزمرهٔ سوختنِ نان توصیهٔ عملی نیست. Waiting up و Always there بازگوییِ بافتیِ نثر معیار دارند؛ why you act با do بازسازی شده است. I’m not claiming to حذفِ معیارِ متممِ have it all را نشان می‌دهد. No reason به why در سطر بعد وصل است و نتیجه نگرفتنِ فعلی را بی‌توضیح می‌داند، نه اینکه وقوعِ موفقیت را قطعی کند. let you make me cry دو ساختِ سببیِ بدون to دارد و قصدِ مرزبندی را بیان می‌کند، نه سرزنشِ فرد برای گریه. داستانِ مستقل دربارهٔ مدرسِ بزرگسال و تقسیمِ مسئولیتِ یک دوره در مرکزِ محلی است؛ baby در داستان معنای حقیقیِ نوزاد با gloss متفاوت دارد. CEFR تحریری است؛ صوت و متنِ رسمی تطبیق داده نشده و حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/Rare.txt",
@@ -3034,6 +3034,16 @@
           "footerFa": "act – acted – acted.",
           "footerEn": "Principal parts: act – acted – acted."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "behave",
+          "translationFa": "رفتار کردن",
+          "translationEn": "behave in a particular manner",
+          "faReading": "بیهِیو",
+          "noteFa": "برای act like در معنای رفتار کردن، نه بازیگری.",
+          "noteEn": "For act like meaning behave, not perform on stage."
+        }
       ]
     },
     {
@@ -3068,7 +3078,15 @@
         "text": "Our manager always arrives early.",
         "translationFa": "مدیر ما همیشه زود می‌رسد.",
         "translationEn": "Our manager always arrives early."
-      }
+      },
+      "antonyms": [
+        {
+          "text": "never",
+          "translationFa": "هرگز",
+          "translationEn": "at no time",
+          "faReading": "نِوِر"
+        }
+      ]
     },
     {
       "lexemeId": "en:and",
@@ -3103,7 +3121,17 @@
         "translationFa": "دلم برایت تنگ شده بود، عزیزم؛ روزت چطور بود؟",
         "translationEn": "I missed you, baby; how was your day?"
       },
-      "plural": "babies"
+      "plural": "babies",
+      "synonyms": [
+        {
+          "text": "darling",
+          "translationFa": "عزیزم",
+          "translationEn": "a person addressed affectionately",
+          "faReading": "دارلینگ",
+          "noteFa": "فقط خطابِ عاطفی، نه نوزاد.",
+          "noteEn": "Only affectionate address, not an infant."
+        }
+      ]
     },
     {
       "lexemeId": "en:but",
@@ -3222,6 +3250,16 @@
           "footerFa": "call – called – called.",
           "footerEn": "Principal parts: call – called – called."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "address",
+          "translationFa": "خطاب کردن",
+          "translationEn": "refer to someone by a name",
+          "faReading": "اِدرِس",
+          "noteFa": "برای call you baby، در address you as darling باید as بیاید.",
+          "noteEn": "For call you baby; address you as darling requires as."
+        }
       ]
     },
     {
@@ -3323,6 +3361,16 @@
           "introEn": "Infinitives and -ing clauses have no independent person/tense. Rows compare possible understood subjects: feel/count/cry are bare after make; getting/burning occur in the saw us vision; find has an unspecified understood finder in hard to find.",
           "footerFa": "cry – cried – cried.",
           "footerEn": "Principal parts: cry – cried – cried."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "weep",
+          "translationFa": "گریستن",
+          "translationEn": "shed tears",
+          "faReading": "ویپ",
+          "noteFa": "ادبی‌تر است و معمولاً غم را پررنگ می‌کند.",
+          "noteEn": "More literary and often emphasizes sorrow."
         }
       ]
     },
@@ -3426,6 +3474,16 @@
           "footerFa": "do – did – done.",
           "footerEn": "Principal parts: do – did – done."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "reciprocate",
+          "translationFa": "متقابلاً پاسخ دادن",
+          "translationEn": "give similar care in return",
+          "faReading": "ریسیپرِکِیت",
+          "noteFa": "برای don’t do the same for me؛ ساختِ فعل عوض می‌شود.",
+          "noteEn": "For don’t do the same for me; the construction changes."
+        }
       ]
     },
     {
@@ -3460,7 +3518,17 @@
         "text": "We have enough chairs for everyone.",
         "translationFa": "برای همه صندلی کافی داریم.",
         "translationEn": "We have enough chairs for everyone."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "sufficient",
+          "translationFa": "کافی",
+          "translationEn": "as much as needed",
+          "faReading": "سِفیشِنت",
+          "noteFa": "صفت است؛ enough قیدی در good enough با sufficiently بازگویی می‌شود.",
+          "noteEn": "Adjectival; adverbial good enough is paraphrased with sufficiently."
+        }
+      ]
     },
     {
       "lexemeId": "en:even",
@@ -3662,6 +3730,16 @@
           "footerFa": "feel – felt – felt.",
           "footerEn": "Principal parts: feel – felt – felt."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "sense",
+          "translationFa": "حس کردن",
+          "translationEn": "perceive or experience",
+          "faReading": "سِنس",
+          "noteFa": "برای ادراکِ احساس؛ feel good / feel like ساختِ یکسانی با sense ندارد.",
+          "noteEn": "For perceiving a feeling; feel good/feel like use different syntax."
+        }
       ]
     },
     {
@@ -3764,6 +3842,16 @@
           "footerFa": "find – found – found.",
           "footerEn": "Principal parts: find – found – found."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "discover",
+          "translationFa": "پیدا کردن؛ کشف کردن",
+          "translationEn": "come upon or become aware of",
+          "faReading": "دیسکاوِر",
+          "noteFa": "discover بر تازه فهمیدن/یافتن تأکید دارد.",
+          "noteEn": "Discover emphasizes coming to know or encounter something."
+        }
       ]
     },
     {
@@ -3815,7 +3903,27 @@
         "text": "A reliable guide can be hard to find.",
         "translationFa": "پیدا کردنِ راهنمای قابل‌اعتماد می‌تواند دشوار باشد.",
         "translationEn": "A reliable guide can be hard to find."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "difficult",
+          "translationFa": "دشوار",
+          "translationEn": "requiring effort",
+          "faReading": "دیفیکِلت",
+          "noteFa": "برای hard to breathe/find؛ hard در falling hard قیدِ شدت است.",
+          "noteEn": "For hard to breathe/find; falling hard uses a degree adverb."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "easy",
+          "translationFa": "آسان",
+          "translationEn": "not difficult",
+          "faReading": "ایزی",
+          "noteFa": "تقابل برای دشواری، نه شدتِ falling hard.",
+          "noteEn": "Opposite for difficulty, not the intensity in falling hard."
+        }
+      ]
     },
     {
       "lexemeId": "en:have",
@@ -3917,6 +4025,16 @@
           "footerFa": "have – had – had.",
           "footerEn": "Principal parts: have – had – had."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "possess",
+          "translationFa": "داشتن",
+          "translationEn": "own or have",
+          "faReading": "پِزِس",
+          "noteFa": "رسمی‌تر؛ برای have اصلی، نه کمکیِ حال کامل.",
+          "noteEn": "Formal; lexical have, not the perfect auxiliary."
+        }
       ]
     },
     {
@@ -3934,7 +4052,17 @@
         "text": "The village stands on a high hill.",
         "translationFa": "روستا روی تپه‌ای بلند قرار دارد.",
         "translationEn": "The village stands on a high hill."
-      }
+      },
+      "antonyms": [
+        {
+          "text": "low",
+          "translationFa": "پایین",
+          "translationEn": "at a lesser level",
+          "faReading": "لو",
+          "noteFa": "برای اوجِ هیجان/بلندپروازی؛ ترکیب high-maintenance جداست.",
+          "noteEn": "For heightened excitement/ambition; high-maintenance needs separate treatment."
+        }
+      ]
     },
     {
       "lexemeId": "en:i",
@@ -4170,6 +4298,16 @@
           "footerFa": "know – knew – known.",
           "footerEn": "Principal parts: know – knew – known."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "understand",
+          "translationFa": "فهمیدن",
+          "translationEn": "grasp or be aware of",
+          "faReading": "آندِرستَند",
+          "noteFa": "understand بر درک تأکید دارد؛ know می‌تواند آشناییِ شخصی هم باشد.",
+          "noteEn": "Understand stresses comprehension; know may also mean personal acquaintance."
+        }
       ]
     },
     {
@@ -4271,6 +4409,16 @@
           "introEn": "Gonna is informal going to and takes a base verb.",
           "footerFa": "let – let – let.",
           "footerEn": "Principal parts: let – let – let."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "allow",
+          "translationFa": "اجازه دادن",
+          "translationEn": "permit something to happen",
+          "faReading": "اِلاو",
+          "noteFa": "allow + مفعول + to، در برابر let + مفعول + فعل پایه.",
+          "noteEn": "Allow uses object + to-infinitive; let uses a bare infinitive."
         }
       ]
     },
@@ -4474,6 +4622,16 @@
           "footerFa": "make – made – made.",
           "footerEn": "Principal parts: make – made – made."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "cause",
+          "translationFa": "باعث شدن",
+          "translationEn": "bring about a result",
+          "faReading": "کاز",
+          "noteFa": "در make someone feel و نتیجهٔ عاطفی؛ cause someone to feel ساخت متفاوتی دارد.",
+          "noteEn": "For causing a feeling/result; cause someone to feel changes the syntax."
+        }
       ]
     },
     {
@@ -4559,7 +4717,17 @@
         "text": "The office is closed now.",
         "translationFa": "اداره الان بسته است.",
         "translationEn": "The office is closed now."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "currently",
+          "translationFa": "در حال حاضر",
+          "translationEn": "at the present time",
+          "faReading": "کِرِنتلی",
+          "noteFa": "رسمی‌تر؛ now همچنین گذار/تأکیدِ گفتاری دارد.",
+          "noteEn": "More formal; now can also mark a discourse shift."
+        }
+      ]
     },
     {
       "lexemeId": "en:oh",
@@ -4593,7 +4761,17 @@
         "text": "Please take the rubbish out.",
         "translationFa": "لطفاً زباله را بیرون ببر.",
         "translationEn": "Please take the rubbish out."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "elsewhere",
+          "translationFa": "جایی دیگر",
+          "translationEn": "in some other place",
+          "faReading": "اِلس‌وِر",
+          "noteFa": "برای somebody else out there؛ صفتِ else در بازگویی ممکن است تکراری شود.",
+          "noteEn": "For somebody else out there; avoid redundant else in a paraphrase."
+        }
+      ]
     },
     {
       "lexemeId": "en:reason",
@@ -4611,7 +4789,17 @@
         "translationFa": "تأخیر دلیلی دارد.",
         "translationEn": "There is a reason for the delay."
       },
-      "plural": "reasons"
+      "plural": "reasons",
+      "synonyms": [
+        {
+          "text": "explanation",
+          "translationFa": "توضیح؛ دلیل",
+          "translationEn": "an account of why something happens",
+          "faReading": "اِکسپلِنِیشِن",
+          "noteFa": "explanation بیانِ دلیل است؛ reason می‌تواند علتِ واقعی باشد.",
+          "noteEn": "Explanation expresses a reason; reason can be the actual cause."
+        }
+      ]
     },
     {
       "lexemeId": "en:right",
@@ -4628,7 +4816,17 @@
         "text": "The bus is right outside the door.",
         "translationFa": "اتوبوس درست بیرون در است.",
         "translationEn": "The bus is right outside the door."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "precisely",
+          "translationFa": "دقیقاً",
+          "translationEn": "exactly",
+          "faReading": "پریسایسلی",
+          "noteFa": "در right now تأکیدِ زمانی است، نه محق/درست بودن.",
+          "noteEn": "Temporal emphasis in right now, not being correct."
+        }
+      ]
     },
     {
       "lexemeId": "en:so",
@@ -4645,7 +4843,17 @@
         "text": "The train arrived so quietly that I missed it.",
         "translationFa": "قطار آن‌قدر بی‌صدا رسید که متوجهش نشدم.",
         "translationEn": "The train arrived so quietly that I missed it."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "very",
+          "translationFa": "بسیار",
+          "translationEn": "to a high degree",
+          "faReading": "وِری",
+          "noteFa": "فقط so درجه‌ای، نه so به معنیِ بنابراین/تا.",
+          "noteEn": "Only degree so, not the conjunction therefore/so that."
+        }
+      ]
     },
     {
       "lexemeId": "en:somebody",
@@ -4764,6 +4972,24 @@
           "footerFa": "stay – stayed – stayed.",
           "footerEn": "Principal parts: stay – stayed – stayed."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "remain",
+          "translationFa": "ماندن",
+          "translationEn": "continue in a place or state",
+          "faReading": "ریمِین",
+          "noteFa": "رسمی‌تر است.",
+          "noteEn": "More formal."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "leave",
+          "translationFa": "رفتن؛ ترک کردن",
+          "translationEn": "go away",
+          "faReading": "لیو"
+        }
       ]
     },
     {
@@ -4866,6 +5092,16 @@
           "footerFa": "tell – told – told.",
           "footerEn": "Principal parts: tell – told – told."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "inform",
+          "translationFa": "خبر دادن",
+          "translationEn": "give someone information",
+          "faReading": "اینفورم",
+          "noteFa": "برای tell someone؛ tell به معنیِ تشخیص دادن جداست.",
+          "noteEn": "For telling someone, not tell meaning discern."
+        }
       ]
     },
     {
@@ -4951,7 +5187,17 @@
         "text": "This bag is too heavy to carry.",
         "translationFa": "این کیف برای حمل کردن زیادی سنگین است.",
         "translationEn": "This bag is too heavy to carry."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "excessively",
+          "translationFa": "بیش از حد",
+          "translationEn": "to an excessive degree",
+          "faReading": "ایکسِسِولی",
+          "noteFa": "برای too wild/shy/high؛ too افزایشی در His too یعنی also.",
+          "noteEn": "For excessive too; additive His too means also."
+        }
+      ]
     },
     {
       "lexemeId": "en:what",
@@ -5138,6 +5384,16 @@
           "footerFa": "want – wanted – wanted.",
           "footerEn": "Principal parts: want – wanted – wanted."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "desire",
+          "translationFa": "خواستن",
+          "translationEn": "wish for",
+          "faReading": "دیزایِر",
+          "noteFa": "رسمی‌تر و گاهی شدیدتر از want است.",
+          "noteEn": "More formal and sometimes stronger than want."
+        }
       ]
     },
     {
@@ -5273,6 +5529,16 @@
           "introEn": "Saw us getting older contextually presents a past vision of a shared future.",
           "footerFa": "see – saw – seen.",
           "footerEn": "Principal parts: see – saw – seen."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "perceive",
+          "translationFa": "دیدن؛ درک کردن",
+          "translationEn": "become aware through sight or understanding",
+          "faReading": "پِرسیو",
+          "noteFa": "رسمی‌تر و گسترده‌تر از دیدنِ ساده است.",
+          "noteEn": "More formal and broader than ordinary seeing."
         }
       ]
     },
@@ -5459,6 +5725,24 @@
           "footerFa": "get – got – gotten (US) / got (UK).",
           "footerEn": "Principal parts: get – got – gotten (US) / got (UK)."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "become",
+          "translationFa": "شدن",
+          "translationEn": "come to be",
+          "faReading": "بیکام",
+          "noteFa": "برای getting older؛ older پس از become می‌ماند.",
+          "noteEn": "For getting older; retain older."
+        },
+        {
+          "text": "receive",
+          "translationFa": "دریافت کردن",
+          "translationEn": "be given something",
+          "faReading": "ریسیو",
+          "noteFa": "برای not getting enough، نه getting older.",
+          "noteEn": "For not getting enough, not getting older."
+        }
       ]
     },
     {
@@ -5561,6 +5845,16 @@
           "footerFa": "burn – burned/burnt – burned/burnt.",
           "footerEn": "Principal parts: burn – burned/burnt – burned/burnt."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "char",
+          "translationFa": "سوزاندن تا سیاه شدن",
+          "translationEn": "scorch or blacken by heat",
+          "faReading": "چار",
+          "noteFa": "برای burning toast؛ char معمولاً سوختگیِ شدیدتر است.",
+          "noteEn": "For burning toast; char usually suggests stronger burning."
+        }
       ]
     },
     {
@@ -5662,6 +5956,16 @@
           "introEn": "Waiting up alone is non-finite. I was waiting up is a natural contextual past-experience reconstruction, not a claim about exact omitted official words.",
           "footerFa": "wait – waited – waited.",
           "footerEn": "Principal parts: wait – waited – waited."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "await",
+          "translationFa": "منتظر بودن",
+          "translationEn": "wait for",
+          "faReading": "اِوِیت",
+          "noteFa": "await گذرا و رسمی‌تر است؛ برخلاف wait for حرفِ for ندارد.",
+          "noteEn": "Await is transitive and formal; unlike wait for, it takes no for."
         }
       ]
     },
@@ -5782,7 +6086,25 @@
         "text": "He seemed distant during our last conversation.",
         "translationFa": "در آخرین گفت‌وگویمان سرد و دور به نظر می‌رسید.",
         "translationEn": "He seemed distant during our last conversation."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "detached",
+          "translationFa": "فاصله‌گرفته؛ سرد",
+          "translationEn": "emotionally uninvolved",
+          "faReading": "دیتَچت",
+          "noteFa": "برای فاصلهٔ عاطفی است، نه مسافت.",
+          "noteEn": "For emotional distance, not physical mileage."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "close",
+          "translationFa": "صمیمی؛ نزدیک",
+          "translationEn": "emotionally connected",
+          "faReading": "کلوس"
+        }
+      ]
     },
     {
       "lexemeId": "en:lately",
@@ -5799,7 +6121,15 @@
         "text": "The buses have been late lately.",
         "translationFa": "اتوبوس‌ها این اواخر تأخیر داشته‌اند.",
         "translationEn": "The buses have been late lately."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "recently",
+          "translationFa": "اخیراً",
+          "translationEn": "in the recent past",
+          "faReading": "ریسِنتلی"
+        }
+      ]
     },
     {
       "lexemeId": "en:us",
@@ -5833,7 +6163,17 @@
         "text": "The old tree gives shade to the house.",
         "translationFa": "درخت قدیمی به خانه سایه می‌دهد.",
         "translationEn": "The old tree gives shade to the house."
-      }
+      },
+      "antonyms": [
+        {
+          "text": "young",
+          "translationFa": "جوان",
+          "translationEn": "not old in age",
+          "faReading": "یانگ",
+          "noteFa": "برای getting older؛ نه هر شیءِ قدیمی.",
+          "noteEn": "For getting older, not every old object."
+        }
+      ]
     },
     {
       "lexemeId": "en:toast",
@@ -5887,7 +6227,17 @@
         "translationFa": "آرزویش این است که مهندس شود.",
         "translationEn": "Her ambition is to train as an engineer."
       },
-      "plural": "ambitions"
+      "plural": "ambitions",
+      "synonyms": [
+        {
+          "text": "aspiration",
+          "translationFa": "آرزو؛ هدف بلند",
+          "translationEn": "a strong hope or aim",
+          "faReading": "اَسپِرِیشِن",
+          "noteFa": "aspiration اغلب آرمانی‌تر است.",
+          "noteEn": "Aspiration often suggests an idealistic aim."
+        }
+      ]
     },
     {
       "lexemeId": "en:up",
@@ -5921,7 +6271,15 @@
         "text": "The quiet reading room is upstairs.",
         "translationFa": "اتاق مطالعهٔ آرام طبقهٔ بالاست.",
         "translationEn": "The quiet reading room is upstairs."
-      }
+      },
+      "antonyms": [
+        {
+          "text": "downstairs",
+          "translationFa": "طبقهٔ پایین",
+          "translationEn": "on or to a lower floor",
+          "faReading": "داون‌اِستِرز"
+        }
+      ]
     },
     {
       "lexemeId": "en:care",
@@ -6022,6 +6380,16 @@
           "introEn": "Several occur negatively or in questions; this table compares affirmative present forms. Do-support for negatives/questions is covered separately.",
           "footerFa": "care – cared – cared.",
           "footerEn": "Principal parts: care – cared – cared."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "value",
+          "translationFa": "اهمیت دادن؛ ارزشمند دانستن",
+          "translationEn": "regard someone as important",
+          "faReading": "وَلیو",
+          "noteFa": "برای don’t care دربارهٔ راوی؛ value مفعولِ شخص می‌گیرد و تأکیدِ ارزش دارد.",
+          "noteEn": "For not caring about the narrator; value takes a person as object and emphasizes importance."
         }
       ]
     },
@@ -6125,6 +6493,16 @@
           "footerFa": "recognize – recognized – recognized.",
           "footerEn": "Principal parts: recognize – recognized – recognized."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "acknowledge",
+          "translationFa": "به رسمیت شناختن",
+          "translationEn": "accept or admit the value/existence of",
+          "faReading": "اِکنالِج",
+          "noteFa": "برای recognize I’m rare؛ نه تشخیصِ چهره.",
+          "noteEn": "For recognizing someone’s value, not identifying a face."
+        }
       ]
     },
     {
@@ -6142,7 +6520,27 @@
         "text": "This is a rare chance to see the old library.",
         "translationFa": "این فرصتی کم‌یاب برای دیدن کتابخانهٔ قدیمی است.",
         "translationEn": "This is a rare chance to see the old library."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "unique",
+          "translationFa": "منحصربه‌فرد",
+          "translationEn": "unlike others",
+          "faReading": "یونیک",
+          "noteFa": "unique بی‌همتاییِ قوی‌تری دارد؛ rare در بافت ارزشِ شخصی است.",
+          "noteEn": "Unique is stronger; rare here emphasizes individual value."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "ordinary",
+          "translationFa": "معمولی",
+          "translationEn": "not unusual",
+          "faReading": "اوردِنِری",
+          "noteFa": "تقابلِ خاص/معمولی است، نه داوریِ ارزشِ انسان.",
+          "noteEn": "Contrast of distinctive/ordinary, not human worth."
+        }
+      ]
     },
     {
       "lexemeId": "en:same",
@@ -6159,7 +6557,15 @@
         "text": "We took the same bus home.",
         "translationFa": "با همان اتوبوس به خانه رفتیم.",
         "translationEn": "We took the same bus home."
-      }
+      },
+      "antonyms": [
+        {
+          "text": "different",
+          "translationFa": "متفاوت",
+          "translationEn": "not the same",
+          "faReading": "دیفِرِنت"
+        }
+      ]
     },
     {
       "lexemeId": "en:fair",
@@ -6176,7 +6582,25 @@
         "text": "The new schedule is fair to everyone.",
         "translationFa": "برنامهٔ تازه برای همه منصفانه است.",
         "translationEn": "The new schedule is fair to everyone."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "equitable",
+          "translationFa": "منصفانه",
+          "translationEn": "fair in treatment",
+          "faReading": "اِکوئیتِبِل",
+          "noteFa": "رسمی‌تر و بیشتر دربارهٔ رفتار/تقسیمِ منصفانه.",
+          "noteEn": "Formal; especially fair treatment or distribution."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "unfair",
+          "translationFa": "ناعادلانه",
+          "translationEn": "not fair",
+          "faReading": "آنفِر"
+        }
+      ]
     },
     {
       "lexemeId": "en:claim",
@@ -6278,6 +6702,16 @@
           "footerFa": "claim – claimed – claimed.",
           "footerEn": "Principal parts: claim – claimed – claimed."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "assert",
+          "translationFa": "با اطمینان بیان کردن",
+          "translationEn": "state something as true",
+          "faReading": "اِسِرت",
+          "noteFa": "assert لزوماً تردیدِ شنونده را که claim ممکن است القا کند ندارد.",
+          "noteEn": "Assert need not imply the listener’s doubt that claim sometimes suggests."
+        }
       ]
     },
     {
@@ -6295,7 +6729,27 @@
         "text": "The town has a special place in her memory.",
         "translationFa": "آن شهر در خاطره‌اش جایگاهِ ویژه‌ای دارد.",
         "translationEn": "The town has a special place in her memory."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "exceptional",
+          "translationFa": "خاص؛ استثنایی",
+          "translationEn": "unusual in a valuable way",
+          "faReading": "ایکسِپشِنِل",
+          "noteFa": "exceptional تأکیدِ قوی‌تری دارد.",
+          "noteEn": "Exceptional is stronger."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "ordinary",
+          "translationFa": "معمولی",
+          "translationEn": "not special or unusual",
+          "faReading": "اوردِنِری",
+          "noteFa": "تقابلِ وصفی است و ارزشِ ذاتیِ شخص را نفی نمی‌کند.",
+          "noteEn": "A descriptive contrast, not denial of inherent worth."
+        }
+      ]
     },
     {
       "lexemeId": "en:bet",
@@ -6396,6 +6850,16 @@
           "introEn": "I’ll bet here is a conversational confident guess, not evidence of actual wagering.",
           "footerFa": "bet – bet/betted – bet/betted.",
           "footerEn": "Principal parts: bet – bet/betted – bet/betted."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "reckon",
+          "translationFa": "گمانِ قوی داشتن",
+          "translationEn": "think or suppose",
+          "faReading": "رِکِن",
+          "noteFa": "در I’ll bet بیان حدسِ مطمئن است؛ reckon معمولاً قطعیتِ کمتری دارد.",
+          "noteEn": "For confident I’ll bet; reckon is often less certain."
         }
       ]
     },
@@ -6499,6 +6963,16 @@
           "footerFa": "count – counted – counted.",
           "footerEn": "Principal parts: count – counted – counted."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "tally",
+          "translationFa": "شمردن",
+          "translationEn": "count and total",
+          "faReading": "تَلی",
+          "noteFa": "برای count up reasons، بر جمع‌بندیِ تعداد تأکید دارد.",
+          "noteEn": "For count up reasons, emphasizing a total."
+        }
       ]
     },
     {
@@ -6600,6 +7074,24 @@
           "introEn": "This is be + not + -ing. Not getting has understood I am from the surrounding first-person context.",
           "footerFa": "succeed – succeeded – succeeded.",
           "footerEn": "Principal parts: succeed – succeeded – succeeded."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "thrive",
+          "translationFa": "پیشرفت و کامیابی داشتن",
+          "translationEn": "develop successfully",
+          "faReading": "ثرایو",
+          "noteFa": "برای موفقیتِ رابطه؛ thrive پیشرفتِ پایدار را پررنگ می‌کند.",
+          "noteEn": "For relational success; thrive stresses sustained flourishing."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "fail",
+          "translationFa": "شکست خوردن",
+          "translationEn": "not achieve the intended result",
+          "faReading": "فِیل"
         }
       ]
     },
@@ -6703,6 +7195,16 @@
           "footerFa": "beg – begged – begged.",
           "footerEn": "Principal parts: beg – begged – begged."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "plead",
+          "translationFa": "التماس کردن",
+          "translationEn": "ask urgently and earnestly",
+          "faReading": "پلید",
+          "noteFa": "plead برای خواهشِ شدید است و می‌تواند با for بیاید.",
+          "noteEn": "Plead denotes an earnest request and can take for."
+        }
       ]
     },
     {
@@ -6741,6 +7243,7 @@
       "lineIds": [
         "line-1",
         "line-5",
+        "line-21",
         "line-24"
       ],
       "takeawayFa": "saw us؛ you and I are.",
@@ -6946,7 +7449,8 @@
       },
       "lineIds": [
         "line-5",
-        "line-6"
+        "line-6",
+        "line-46"
       ],
       "takeawayFa": "saw گذشته است؛ getting مصدرِ ing وابسته.",
       "takeawayEn": "Saw is past; getting is a dependent -ing form.",
@@ -6974,7 +7478,8 @@
       "lineIds": [
         "line-5",
         "line-7",
-        "line-27"
+        "line-27",
+        "line-47"
       ],
       "takeawayFa": "old–older؛ too + صفت یعنی بیش از حد.",
       "takeawayEn": "Old–older; too + adjective means excessively.",
@@ -7029,7 +7534,8 @@
       },
       "lineIds": [
         "line-9",
-        "line-12"
+        "line-12",
+        "line-49"
       ],
       "takeawayFa": "do/does پیش از فاعل؛ فعل اصلی پایه.",
       "takeawayEn": "Do/does precedes the subject; the main verb is base.",
@@ -7057,7 +7563,9 @@
       "lineIds": [
         "line-10",
         "line-11",
-        "line-20"
+        "line-20",
+        "line-31",
+        "line-50"
       ],
       "takeawayFa": "feels سوم‌شخص حال است؛ feel پس از make پایه.",
       "takeawayEn": "Feels is third-person present; feel after make is base.",
@@ -7113,7 +7621,11 @@
       "lineIds": [
         "line-15",
         "line-16",
-        "line-17"
+        "line-17",
+        "line-35",
+        "line-36",
+        "line-37",
+        "line-57"
       ],
       "takeawayFa": "claiming to در بافت، have it all را تکرار نمی‌کند.",
       "takeawayEn": "Claiming to omits understood have it all.",
@@ -7141,7 +7653,9 @@
       "lineIds": [
         "line-12",
         "line-17",
-        "line-20"
+        "line-20",
+        "line-37",
+        "line-57"
       ],
       "takeawayFa": "معنای rare را از بافتِ فرد و رابطه بگیر.",
       "takeawayEn": "Read rare in the context of a person and relationship.",
@@ -7197,7 +7711,11 @@
       "lineIds": [
         "line-18",
         "line-19",
-        "line-20"
+        "line-20",
+        "line-38",
+        "line-39",
+        "line-58",
+        "line-59"
       ],
       "takeawayFa": "make me feel، نه make me to feel.",
       "takeawayEn": "Use make me feel, not make me to feel.",
@@ -7358,6 +7876,7 @@
         "line-27",
         "line-42",
         "line-43",
+        "line-47",
         "line-54",
         "line-61"
       ],
@@ -7388,7 +7907,9 @@
         "line-6",
         "line-7",
         "line-14",
-        "line-22"
+        "line-22",
+        "line-34",
+        "line-46"
       ],
       "takeawayFa": "toast غذا و toaster دستگاه است.",
       "takeawayEn": "Toast is food; a toaster is an appliance.",
@@ -7420,7 +7941,11 @@
         "line-16",
         "line-18",
         "line-24",
-        "line-44"
+        "line-34",
+        "line-36",
+        "line-38",
+        "line-44",
+        "line-58"
       ],
       "takeawayFa": "been لمای تازه نیست؛ اسم مفعول be است.",
       "takeawayEn": "Been is not a new lemma; it is the participle of be.",
@@ -7690,7 +8215,8 @@
       },
       "lineIds": [
         "line-5",
-        "line-6"
+        "line-6",
+        "line-46"
       ],
       "takeawayFa": "صورت شاعرانه را از نثر معیار جدا بشناس.",
       "takeawayEn": "Distinguish the lyric form from standard prose.",
@@ -7746,7 +8272,8 @@
         "translationEn": "Why do you act as if I am not there?"
       },
       "lineIds": [
-        "line-9"
+        "line-9",
+        "line-49"
       ],
       "takeawayFa": "صورت شاعرانه را از نثر معیار جدا بشناس.",
       "takeawayEn": "Distinguish the lyric form from standard prose.",
@@ -9721,6 +10248,70 @@
       ],
       "relatedLexemeIds": [
         "en:claim"
+      ]
+    },
+    {
+      "id": "migration-syn-recognize",
+      "type": "choice",
+      "skillFa": "مترادف و متضاد",
+      "skillEn": "Synonyms and antonyms",
+      "promptFa": "مترادف «recognize» در معنای همین سطر کدام است؟",
+      "promptEn": "Which is a synonym of recognize in this line’s sense?",
+      "options": [
+        {
+          "id": "option-1",
+          "fa": "predict",
+          "en": "predict"
+        },
+        {
+          "id": "option-2",
+          "fa": "acknowledge",
+          "en": "acknowledge"
+        },
+        {
+          "id": "option-3",
+          "fa": "request",
+          "en": "request"
+        }
+      ],
+      "correctId": "option-2",
+      "explanationFa": "recognize = شناختن؛ acknowledge = به رسمیت شناختن. این دو معنای نزدیک دارند. برای recognize I’m rare؛ نه تشخیصِ چهره.",
+      "explanationEn": "recognize: recognize; acknowledge: accept or admit the value/existence of. They have similar meanings here. For recognizing someone’s value, not identifying a face.",
+      "lineId": "line-12",
+      "relatedLexemeIds": [
+        "en:recognize"
+      ]
+    },
+    {
+      "id": "migration-ant-fair",
+      "type": "choice",
+      "skillFa": "مترادف و متضاد",
+      "skillEn": "Synonyms and antonyms",
+      "promptFa": "متضاد «fair» در معنای همین سطر کدام است؟",
+      "promptEn": "Which is an antonym of fair in this line’s sense?",
+      "options": [
+        {
+          "id": "option-1",
+          "fa": "distant",
+          "en": "distant"
+        },
+        {
+          "id": "option-2",
+          "fa": "modest",
+          "en": "modest"
+        },
+        {
+          "id": "option-3",
+          "fa": "unfair",
+          "en": "unfair"
+        }
+      ],
+      "correctId": "option-3",
+      "explanationFa": "fair = منصفانه؛ unfair = ناعادلانه. این دو در این بافت تقابل دارند.",
+      "explanationEn": "fair: fair; unfair: not fair. They contrast in this sense.",
+      "lineId": "line-14",
+      "relatedLexemeIds": [
+        "en:fair"
       ]
     }
   ],
