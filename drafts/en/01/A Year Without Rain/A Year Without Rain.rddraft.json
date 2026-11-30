@@ -6,9 +6,9 @@
   "title": "A Year Without Rain",
   "artist": "Selena Gomez",
   "level": "B2",
-  "createdAt": "2026-11-27T18:15:00Z",
-  "generator": "Arena Reedance content migration agent 2.0",
-  "notes": "تمام ۵۲ سطر غیرساختاری فایل خام با ترتیب و تکرارهای کامل حفظ شده‌اند؛ فقط برچسب بخش، پرانتزِ دور هم‌خوانی و فضای اضافه از نمایش حذف شده‌اند. هیچ سطر زبان دیگر وجود ندارد. آواهای oh/ooh/woah واژهٔ آموزشی نیستند و lexemeId ندارند؛ baby واژهٔ واقعی است. شکل‌های ing کوتاه، gonna و نفیِ don’t … no more بدون اصلاحِ متن اجرا حفظ و در گرامر بازسازی شده‌اند. flower در line-35 فعل است؛ love در in love اسم است. I در جمله‌های Don’t know/Can’t help it فهمیده‌شده است. شبکهٔ بیابان، خشکسالی، اقیانوس و باران موسمی بافتِ دلتنگی دارد و ترجمهٔ آن مجازی است. اصلاح تایپی یا تطبیق رسمی و شنیداری انجام نشده است. در Studio تکرارهای هم‌زمان و مکث واقعی باید بررسی شوند. سطح داستان A2 ارزیابی تحریری است؛ چند واژهٔ دشوارِ موضوعی از خود آهنگ‌اند. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.",
+  "createdAt": "2026-11-27T21:04:30Z",
+  "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
+  "notes": "تمام ۵۲ سطر غیرساختاری فایل خام با ترتیب و تکرارهای کامل حفظ شده‌اند؛ فقط برچسب بخش، پرانتزِ دور هم‌خوانی و فضای اضافه از نمایش حذف شده‌اند. هیچ سطر زبان دیگر وجود ندارد. آواهای oh/ooh/woah واژهٔ آموزشی نیستند و lexemeId ندارند؛ baby واژهٔ واقعی است. شکل‌های ing کوتاه، gonna و نفیِ don’t … no more بدون اصلاحِ متن اجرا حفظ و در گرامر بازسازی شده‌اند. flower در line-35 فعل است؛ love در in love اسم است. I در جمله‌های Don’t know/Can’t help it فهمیده‌شده است. شبکهٔ بیابان، خشکسالی، اقیانوس و باران موسمی بافتِ دلتنگی دارد و ترجمهٔ آن مجازی است. اصلاح تایپی یا تطبیق رسمی و شنیداری انجام نشده است. در Studio تکرارهای هم‌زمان و مکث واقعی باید بررسی شوند. سطح داستان A2 ارزیابی تحریری است؛ چند واژهٔ دشوارِ موضوعی از خود آهنگ‌اند. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/A Year Without Rain.txt",
@@ -7515,11 +7515,39 @@
       },
       "lineIds": [
         "line-3",
+        "line-4",
+        "line-5",
+        "line-6",
+        "line-8",
+        "line-9",
+        "line-10",
+        "line-11",
         "line-12",
+        "line-14",
         "line-18",
+        "line-19",
+        "line-20",
+        "line-21",
         "line-22",
+        "line-23",
         "line-24",
-        "line-34"
+        "line-26",
+        "line-27",
+        "line-28",
+        "line-29",
+        "line-31",
+        "line-34",
+        "line-35",
+        "line-36",
+        "line-37",
+        "line-38",
+        "line-40",
+        "line-41",
+        "line-43",
+        "line-44",
+        "line-45",
+        "line-46",
+        "line-48"
       ],
       "takeawayFa": "بعد از حرف اضافه ضمیر مفعولی، پیش از اسم صفت ملکی می‌آید.",
       "takeawayEn": "Use object pronouns after prepositions and possessive determiners before nouns.",
@@ -7672,10 +7700,15 @@
       "lineIds": [
         "line-3",
         "line-4",
+        "line-5",
         "line-8",
         "line-12",
         "line-13",
         "line-18",
+        "line-29",
+        "line-30",
+        "line-40",
+        "line-46",
         "line-47"
       ],
       "takeawayFa": "فعلِ صرف‌شده را از شکل پایهٔ پس از can جدا کن.",
@@ -7819,7 +7852,8 @@
         "line-20",
         "line-21",
         "line-22",
-        "line-26"
+        "line-26",
+        "line-43"
       ],
       "takeawayFa": "صرف استمراری روی be است؛ ing برای شخص عوض نمی‌شود.",
       "takeawayEn": "Be carries agreement; the -ing form stays unchanged.",
@@ -8285,6 +8319,7 @@
         "line-22",
         "line-28",
         "line-31",
+        "line-41",
         "line-45",
         "line-48"
       ],
@@ -8314,18 +8349,28 @@
       "lineIds": [
         "line-6",
         "line-7",
+        "line-8",
         "line-10",
         "line-11",
         "line-14",
+        "line-15",
         "line-17",
+        "line-20",
         "line-22",
+        "line-24",
         "line-27",
         "line-28",
         "line-31",
+        "line-32",
+        "line-34",
         "line-35",
+        "line-38",
+        "line-41",
+        "line-42",
         "line-44",
         "line-45",
-        "line-48"
+        "line-48",
+        "line-49"
       ],
       "takeawayFa": "نقش واژه را از جمله بگیر؛ flower همیشه اسم نیست.",
       "takeawayEn": "Infer word class from syntax; flower is not always a noun.",
@@ -8356,7 +8401,8 @@
         "line-7",
         "line-9",
         "line-26",
-        "line-39"
+        "line-39",
+        "line-43"
       ],
       "takeawayFa": "every + مفرد؛ thousand + اسم جمع.",
       "takeawayEn": "Use every + singular noun and numeral thousand + plural noun.",
@@ -8383,6 +8429,7 @@
       },
       "lineIds": [
         "line-3",
+        "line-4",
         "line-7",
         "line-11",
         "line-12",
@@ -8391,9 +8438,13 @@
         "line-22",
         "line-24",
         "line-28",
+        "line-29",
         "line-31",
         "line-34",
+        "line-38",
+        "line-41",
         "line-45",
+        "line-46",
         "line-48"
       ],
       "takeawayFa": "حرف اضافه را در ترکیب و بافت یاد بگیر.",
@@ -8505,13 +8556,22 @@
       "lineIds": [
         "line-7",
         "line-9",
+        "line-10",
+        "line-13",
         "line-17",
         "line-19",
         "line-20",
         "line-21",
         "line-22",
+        "line-23",
         "line-24",
-        "line-26"
+        "line-26",
+        "line-27",
+        "line-30",
+        "line-36",
+        "line-43",
+        "line-44",
+        "line-47"
       ],
       "takeawayFa": "تغییر تلفظ را با تغییر زمان اشتباه نگیر.",
       "takeawayEn": "A pronunciation reduction is not a tense change.",
@@ -8630,6 +8690,7 @@
         "line-10",
         "line-13",
         "line-27",
+        "line-30",
         "line-44",
         "line-47"
       ],
@@ -8753,6 +8814,7 @@
         "line-31",
         "line-34",
         "line-35",
+        "line-41",
         "line-45",
         "line-48"
       ],
@@ -8782,12 +8844,17 @@
       "lineIds": [
         "line-10",
         "line-12",
+        "line-13",
         "line-21",
         "line-22",
         "line-23",
         "line-27",
+        "line-29",
+        "line-30",
         "line-37",
-        "line-44"
+        "line-44",
+        "line-46",
+        "line-47"
       ],
       "takeawayFa": "can’t help it یعنی کنترلش دست من نیست.",
       "takeawayEn": "Can’t help it means I cannot control it.",
@@ -8796,6 +8863,71 @@
         "promptEn": "Does help in can’t help it simply mean assist?",
         "answerFa": "نه؛ ترکیب ثابت یعنی نتوانستنِ کنترل یا جلوگیری.",
         "answerEn": "No; the fixed expression means being unable to control or prevent it."
+      }
+    },
+    {
+      "id": "line-vocative-baby",
+      "conceptId": "en:line-vocative-baby",
+      "tagFa": "نکتهٔ معنایی",
+      "tagEn": "Meaning note",
+      "titleFa": "Baby: خطابِ محبت‌آمیز، نه فاعل",
+      "titleEn": "Baby: affectionate address, not a subject",
+      "bodyFa": "Baby در این سطرها خطابِ مستقیم است؛ در نثر معمولاً با ویرگول از جمله جدا می‌شود. خطاب به‌تنهایی فعل یا زمان ندارد. Ba-ba-baby تکرارِ آواییِ آغازِ همان baby است، نه لمّای تازه. این کاربرد به عزیزِ بزرگسال اشاره می‌کند و لزوماً کودک نیست.",
+      "bodyEn": "Baby directly addresses a loved person here; in prose a comma normally separates a vocative from the clause. Address alone has no verb or tense. Ba-ba-baby repeats the start of baby, not a new lemma. This use need not refer to an infant.",
+      "lineIds": [
+        "line-8",
+        "line-25",
+        "line-37",
+        "line-39"
+      ],
+      "example": {
+        "text": "Thanks, my friend, for waiting.",
+        "translationFa": "دوستِ من، ممنون که منتظر ماندی.",
+        "translationEn": "Thanks, my friend, for waiting."
+      },
+      "takeawayFa": "خطاب را با فاعلِ جمله اشتباه نگیر.",
+      "takeawayEn": "Do not mistake a vocative for the subject.",
+      "check": {
+        "promptFa": "در این کاربرد چه تفاوتی مهم است؟",
+        "promptEn": "What distinction matters in this use?",
+        "answerFa": "خطاب را با فاعلِ جمله اشتباه نگیر.",
+        "answerEn": "Do not mistake a vocative for the subject."
+      }
+    },
+    {
+      "id": "line-vocal-refrain",
+      "conceptId": "en:line-vocal-refrain",
+      "tagFa": "نکتهٔ معنایی",
+      "tagEn": "Meaning note",
+      "titleFa": "آواهای هم‌خوانی و تکرارِ هجایی",
+      "titleEn": "Sung vocalizations and syllabic repetition",
+      "bodyFa": "Ooh / Oh / Woah در این سطرها نقشِ آوایی/ریتمیک دارند، نه جمله‌ای با فاعل و فعلِ حذف‌شده. خوانشِ راهنما: /uː/, /oʊ/, /woʊ/. کشش و تعدادِ تکرار را از متن و بعد از صوت دنبال کن؛ معنای واژه‌نامه‌ای یا زمانِ فعل برای هجاها جعل نکن. Yeah می‌تواند تأیید باشد، اما در تکرارِ موسیقایی الزاماً پاسخِ یک پرسش نیست.",
+      "bodyEn": "Ooh / Oh / Woah function as rhythmic vocalizations here, not clauses with omitted subjects and verbs. Approximate readings: /uː/, /oʊ/, /woʊ/. Preserve duration cues and repetitions from the source and verify against audio later. Do not invent a dictionary meaning or tense for syllables. Repeated yeah need not answer a question.",
+      "lineIds": [
+        "line-1",
+        "line-2",
+        "line-15",
+        "line-16",
+        "line-32",
+        "line-33",
+        "line-42",
+        "line-49",
+        "line-50",
+        "line-51",
+        "line-52"
+      ],
+      "example": {
+        "text": "The audience sang a repeated vowel between the verses.",
+        "translationFa": "شنوندگان بینِ بندها آوایی کشیده را تکرار کردند.",
+        "translationEn": "The audience sang a repeated vowel between the verses."
+      },
+      "takeawayFa": "آوا را حفظ کن، اما برایش دستور یا لمّای ساختگی نساز.",
+      "takeawayEn": "Preserve the vocalization without inventing grammar or a lexeme.",
+      "check": {
+        "promptFa": "در این کاربرد چه تفاوتی مهم است؟",
+        "promptEn": "What distinction matters in this use?",
+        "answerFa": "آوا را حفظ کن، اما برایش دستور یا لمّای ساختگی نساز.",
+        "answerEn": "Preserve the vocalization without inventing grammar or a lexeme."
       }
     }
   ],
