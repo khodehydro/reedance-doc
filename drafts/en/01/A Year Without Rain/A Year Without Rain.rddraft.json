@@ -6,9 +6,9 @@
   "title": "A Year Without Rain",
   "artist": "Selena Gomez",
   "level": "B2",
-  "createdAt": "2026-11-27T14:13:03Z",
-  "generator": "Reedance content agent",
-  "notes": "تمام ۵۲ سطر غیرساختاری فایل خام با ترتیب و تکرارهای کامل حفظ شده‌اند؛ فقط برچسب بخش، پرانتزِ دور هم‌خوانی و فضای اضافه از نمایش حذف شده‌اند. هیچ سطر زبان دیگر وجود ندارد. آواهای oh/ooh/woah واژهٔ آموزشی نیستند و lexemeId ندارند؛ baby واژهٔ واقعی است. شکل‌های ing کوتاه، gonna و نفیِ don’t … no more بدون اصلاحِ متن اجرا حفظ و در گرامر بازسازی شده‌اند. flower در line-35 فعل است؛ love در in love اسم است. I در جمله‌های Don’t know/Can’t help it فهمیده‌شده است. شبکهٔ بیابان، خشکسالی، اقیانوس و باران موسمی بافتِ دلتنگی دارد و ترجمهٔ آن مجازی است. اصلاح تایپی یا تطبیق رسمی و شنیداری انجام نشده است. در Studio تکرارهای هم‌زمان و مکث واقعی باید بررسی شوند. سطح داستان A2 ارزیابی تحریری است؛ چند واژهٔ دشوارِ موضوعی از خود آهنگ‌اند. حقوق لیریک تأیید نشده است.",
+  "createdAt": "2026-11-27T18:15:00Z",
+  "generator": "Arena Reedance content migration agent 2.0",
+  "notes": "تمام ۵۲ سطر غیرساختاری فایل خام با ترتیب و تکرارهای کامل حفظ شده‌اند؛ فقط برچسب بخش، پرانتزِ دور هم‌خوانی و فضای اضافه از نمایش حذف شده‌اند. هیچ سطر زبان دیگر وجود ندارد. آواهای oh/ooh/woah واژهٔ آموزشی نیستند و lexemeId ندارند؛ baby واژهٔ واقعی است. شکل‌های ing کوتاه، gonna و نفیِ don’t … no more بدون اصلاحِ متن اجرا حفظ و در گرامر بازسازی شده‌اند. flower در line-35 فعل است؛ love در in love اسم است. I در جمله‌های Don’t know/Can’t help it فهمیده‌شده است. شبکهٔ بیابان، خشکسالی، اقیانوس و باران موسمی بافتِ دلتنگی دارد و ترجمهٔ آن مجازی است. اصلاح تایپی یا تطبیق رسمی و شنیداری انجام نشده است. در Studio تکرارهای هم‌زمان و مکث واقعی باید بررسی شوند. سطح داستان A2 ارزیابی تحریری است؛ چند واژهٔ دشوارِ موضوعی از خود آهنگ‌اند. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/A Year Without Rain.txt",
@@ -2430,7 +2430,15 @@
         "text": "Our manager always arrives early.",
         "translationFa": "مدیر ما همیشه زود می‌رسد.",
         "translationEn": "Our manager always arrives early."
-      }
+      },
+      "antonyms": [
+        {
+          "text": "never",
+          "translationFa": "هرگز",
+          "translationEn": "at no time",
+          "faReading": "نِوِر"
+        }
+      ]
     },
     {
       "lexemeId": "en:and",
@@ -2465,7 +2473,17 @@
         "translationFa": "نوزاد در اتاق کناری خوابیده است.",
         "translationEn": "The baby is sleeping in the next room."
       },
-      "plural": "babies"
+      "plural": "babies",
+      "synonyms": [
+        {
+          "text": "darling",
+          "translationFa": "عزیزم",
+          "translationEn": "a person addressed affectionately",
+          "faReading": "دارلینگ",
+          "noteFa": "فقط خطابِ عاطفی، نه نوزاد.",
+          "noteEn": "Only affectionate address, not an infant."
+        }
+      ]
     },
     {
       "lexemeId": "en:be",
@@ -2619,6 +2637,16 @@
           "footerFa": "come – came – come.",
           "footerEn": "Principal parts: come – came – come."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "conclude",
+          "translationFa": "پایان یافتن",
+          "translationEn": "come to an end",
+          "faReading": "کِنکلود",
+          "noteFa": "برای let this drought come to an end؛ conclude فعلِ ناگذراست.",
+          "noteEn": "For the drought coming to an end; intransitive conclude."
+        }
       ]
     },
     {
@@ -2737,6 +2765,16 @@
           "introEn": "This verb occurs in present-time song clauses; modal contexts use a base form rather than adding person marking to the lexical verb.",
           "footerFa": "شکل‌های اصلی: do – did – done",
           "footerEn": "Principal parts: do – did – done"
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "perform",
+          "translationFa": "انجام دادن",
+          "translationEn": "carry out an action",
+          "faReading": "پِرفورم",
+          "noteFa": "فقط do اصلی؛ برای do کمکی در نفی/پرسش نیست.",
+          "noteEn": "Only lexical do, not auxiliary do in questions or negatives."
         }
       ]
     },
@@ -2857,6 +2895,16 @@
           "footerFa": "شکل‌های اصلی: fall – fell – fallen",
           "footerEn": "Principal parts: fall – fell – fallen"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "drop",
+          "translationFa": "افتادن",
+          "translationEn": "move downward",
+          "faReading": "دراپ",
+          "noteFa": "برای افتادنِ مکانی/جایگاهی؛ fall in love و fall for نیاز به بافت دارند.",
+          "noteEn": "For physical/status descent; fall in love and fall for need contextual treatment."
+        }
       ]
     },
     {
@@ -2958,6 +3006,16 @@
           "introEn": "This verb occurs in present-time song clauses; modal contexts use a base form rather than adding person marking to the lexical verb.",
           "footerFa": "شکل‌های اصلی: feel – felt – felt",
           "footerEn": "Principal parts: feel – felt – felt"
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "sense",
+          "translationFa": "حس کردن",
+          "translationEn": "perceive or experience",
+          "faReading": "سِنس",
+          "noteFa": "برای ادراکِ احساس؛ feel good / feel like ساختِ یکسانی با sense ندارد.",
+          "noteEn": "For perceiving a feeling; feel good/feel like use different syntax."
         }
       ]
     },
@@ -3146,6 +3204,16 @@
           "footerFa": "شکل‌های اصلی: know – knew – known",
           "footerEn": "Principal parts: know – knew – known"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "understand",
+          "translationFa": "فهمیدن",
+          "translationEn": "grasp or be aware of",
+          "faReading": "آندِرستَند",
+          "noteFa": "understand بر درک تأکید دارد؛ know می‌تواند آشناییِ شخصی هم باشد.",
+          "noteEn": "Understand stresses comprehension; know may also mean personal acquaintance."
+        }
       ]
     },
     {
@@ -3232,7 +3300,17 @@
         "translationFa": "لطفاً برای برادرت یک جا نگه دار.",
         "translationEn": "Please keep a place for your brother."
       },
-      "plural": "places"
+      "plural": "places",
+      "synonyms": [
+        {
+          "text": "location",
+          "translationFa": "جا؛ مکان",
+          "translationEn": "a particular position or area",
+          "faReading": "لوکِیشِن",
+          "noteFa": "برای place مکانی؛ world as a place استعاری هم هست.",
+          "noteEn": "For spatial place; the world as a place can also be figurative."
+        }
+      ]
     },
     {
       "lexemeId": "en:run",
@@ -3334,6 +3412,16 @@
           "footerFa": "شکل‌های اصلی: run – ran – run",
           "footerEn": "Principal parts: run – ran – run"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "become",
+          "translationFa": "شدن",
+          "translationEn": "come to be in a state",
+          "faReading": "بیکام",
+          "noteFa": "برای run dry = become dry؛ dry در بازگویی می‌ماند.",
+          "noteEn": "For run dry = become dry; keep dry in the paraphrase."
+        }
       ]
     },
     {
@@ -3351,7 +3439,17 @@
         "text": "The train arrived so quietly that I missed it.",
         "translationFa": "قطار آن‌قدر بی‌صدا رسید که متوجهش نشدم.",
         "translationEn": "The train arrived so quietly that I missed it."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "very",
+          "translationFa": "بسیار",
+          "translationEn": "to a high degree",
+          "faReading": "وِری",
+          "noteFa": "فقط so درجه‌ای، نه so به معنیِ بنابراین/تا.",
+          "noteEn": "Only degree so, not the conjunction therefore/so that."
+        }
+      ]
     },
     {
       "lexemeId": "en:take",
@@ -3452,6 +3550,16 @@
           "introEn": "This verb occurs in present-time song clauses; modal contexts use a base form rather than adding person marking to the lexical verb.",
           "footerFa": "شکل‌های اصلی: take – took – taken",
           "footerEn": "Principal parts: take – took – taken"
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "draw",
+          "translationFa": "نفس کشیدن",
+          "translationEn": "take in a breath",
+          "faReading": "درا",
+          "noteFa": "در draw a breath هم‌آیندِ نفس است، نه کشیدنِ جسم.",
+          "noteEn": "In draw a breath, not drawing an object."
         }
       ]
     },
@@ -3574,7 +3682,17 @@
         "translationFa": "خبر به‌سرعت در سراسر جهان پخش می‌شود.",
         "translationEn": "News travels around the world quickly."
       },
-      "plural": "worlds"
+      "plural": "worlds",
+      "synonyms": [
+        {
+          "text": "realm",
+          "translationFa": "دنیا؛ حوزه",
+          "translationEn": "a sphere of life or experience",
+          "faReading": "رِلم",
+          "noteFa": "برای دنیای تجربهٔ راوی؛ نه هم‌معنیِ دقیقِ کرهٔ زمین.",
+          "noteEn": "For a world of experience, not an exact synonym for Earth."
+        }
+      ]
     },
     {
       "lexemeId": "en:your",
@@ -3659,7 +3777,17 @@
         "text": "Please read the last sentence again.",
         "translationFa": "لطفاً جملهٔ آخر را دوباره بخوان.",
         "translationEn": "Please read the last sentence again."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "anew",
+          "translationFa": "دوباره؛ از نو",
+          "translationEn": "once more or in a new way",
+          "faReading": "اِنیو",
+          "noteFa": "رسمی‌تر است و گاهی شروع تازه می‌رساند.",
+          "noteEn": "More formal and may suggest a fresh start."
+        }
+      ]
     },
     {
       "lexemeId": "en:around",
@@ -3676,7 +3804,17 @@
         "text": "There are trees around the school.",
         "translationFa": "اطراف مدرسه درخت هست.",
         "translationEn": "There are trees around the school."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "nearby",
+          "translationFa": "همین دوروبر",
+          "translationEn": "not far away",
+          "faReading": "نیربای",
+          "noteFa": "برای stick around: نزدیک ماندن؛ نه گردشِ دورِ جسم.",
+          "noteEn": "For stick around as remain nearby, not circle an object."
+        }
+      ]
     },
     {
       "lexemeId": "en:back",
@@ -3812,6 +3950,16 @@
           "footerFa": "شکل‌های اصلی: burn – burned/burnt – burned/burnt",
           "footerEn": "Principal parts: burn – burned/burnt – burned/burnt"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "glow",
+          "translationFa": "درخشیدن",
+          "translationEn": "give out a steady light",
+          "faReading": "گلو",
+          "noteFa": "برای stars are burning؛ glow الزاماً سوختن ندارد.",
+          "noteEn": "For stars are burning; glow need not imply combustion."
+        }
       ]
     },
     {
@@ -3913,6 +4061,16 @@
           "introEn": "Evidence: line-19. Calling after hear is a non-finite perception complement; its full present-continuous paradigm is shown for comparison.",
           "footerFa": "شکل‌های اصلی: call – called – called",
           "footerEn": "Principal parts: call – called – called"
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "cry out",
+          "translationFa": "بلند صدا زدن",
+          "translationEn": "call aloud for attention",
+          "faReading": "کرای آوت",
+          "noteFa": "برای hear me calling؛ cry out می‌تواند اضطرار/شدتِ بیشتری داشته باشد.",
+          "noteEn": "For hear me calling; cry out may suggest more urgency or intensity."
         }
       ]
     },
@@ -4016,6 +4174,16 @@
           "footerFa": "شکل‌های اصلی: catch – caught – caught",
           "footerEn": "Principal parts: catch – caught – caught"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "grab",
+          "translationFa": "گرفتن",
+          "translationEn": "seize quickly",
+          "faReading": "گرَب",
+          "noteFa": "در catch me گرفتنِ سریع را پررنگ می‌کند؛ برای دستگیری نیست.",
+          "noteEn": "Emphasizes quick grasping in catch me, not arrest."
+        }
       ]
     },
     {
@@ -4118,6 +4286,16 @@
           "footerFa": "شکل‌های اصلی: crumble – crumbled – crumbled",
           "footerEn": "Principal parts: crumble – crumbled – crumbled"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "collapse",
+          "translationFa": "فرو ریختن",
+          "translationEn": "fall apart or give way",
+          "faReading": "کِلَپس",
+          "noteFa": "collapse فروپاشیِ کلی است؛ crumble خردخرد شدن را پررنگ می‌کند.",
+          "noteEn": "Collapse is general; crumble emphasizes breaking into fragments."
+        }
       ]
     },
     {
@@ -4154,7 +4332,17 @@
         "translationFa": "آن‌ها با اتوبوس از بیابان گذشتند.",
         "translationEn": "They crossed the desert in a bus."
       },
-      "plural": "deserts"
+      "plural": "deserts",
+      "synonyms": [
+        {
+          "text": "wilderness",
+          "translationFa": "بیابان؛ سرزمینِ بکر",
+          "translationEn": "a wild uncultivated region",
+          "faReading": "ویلدِرنِس",
+          "noteFa": "گسترده‌تر است و الزاماً خشک/شنی نیست.",
+          "noteEn": "Broader; not necessarily dry or sandy."
+        }
+      ]
     },
     {
       "lexemeId": "en:drought",
@@ -4231,6 +4419,16 @@
           "introFa": "در آهنگ شکل پایه آمده؛ جدول، تغییر y به i پیش از er/est را نشان می‌دهد.",
           "introEn": "The song uses the base form; change final y to i before -er/-est."
         }
+      ],
+      "antonyms": [
+        {
+          "text": "wet",
+          "translationFa": "خیس",
+          "translationEn": "covered with or containing water",
+          "faReading": "وِت",
+          "noteFa": "برای خشکیِ تصویرِ آب/بیابان؛ معنای عاطفی از استعاره فهمیده می‌شود.",
+          "noteEn": "For the water/desert image; emotional meaning is metaphorical."
+        }
       ]
     },
     {
@@ -4290,6 +4488,24 @@
           "introFa": "در آهنگ شکل پایه آمده؛ جدول، تغییر y به i پیش از er/est را نشان می‌دهد.",
           "introEn": "The song uses the base form; change final y to i before -er/-est."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "vacant",
+          "translationFa": "خالی",
+          "translationEn": "not occupied or filled",
+          "faReading": "وِیکِنت",
+          "noteFa": "vacant بیشتر نبودِ اشغال/محتواست؛ empty می‌تواند تهی‌بودنِ عاطفی باشد.",
+          "noteEn": "Vacant stresses absence of occupants/content; empty can be emotional."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "full",
+          "translationFa": "پُر",
+          "translationEn": "containing as much as possible",
+          "faReading": "فول"
+        }
       ]
     },
     {
@@ -4308,7 +4524,25 @@
         "translationFa": "انتهای خیابان آرام است.",
         "translationEn": "The end of the street is quiet."
       },
-      "plural": "ends"
+      "plural": "ends",
+      "synonyms": [
+        {
+          "text": "conclusion",
+          "translationFa": "پایان",
+          "translationEn": "the final part",
+          "faReading": "کِنکلوژِن",
+          "noteFa": "رسمی‌تر است.",
+          "noteEn": "More formal."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "beginning",
+          "translationFa": "آغاز",
+          "translationEn": "the starting point",
+          "faReading": "بیگینینگ"
+        }
+      ]
     },
     {
       "lexemeId": "en:explain",
@@ -4410,6 +4644,16 @@
           "footerFa": "شکل‌های اصلی: explain – explained – explained",
           "footerEn": "Principal parts: explain – explained – explained"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "clarify",
+          "translationFa": "روشن کردن",
+          "translationEn": "make easier to understand",
+          "faReading": "کلَریفای",
+          "noteFa": "clarify بر رفعِ ابهام تأکید دارد.",
+          "noteEn": "Clarify emphasizes removing ambiguity."
+        }
       ]
     },
     {
@@ -4428,7 +4672,17 @@
         "translationFa": "لبخندی روی صورتش بود.",
         "translationEn": "There was a smile on his face."
       },
-      "plural": "faces"
+      "plural": "faces",
+      "synonyms": [
+        {
+          "text": "countenance",
+          "translationFa": "چهره",
+          "translationEn": "a person’s face",
+          "faReading": "کاونتِنِنس",
+          "noteFa": "ادبی/رسمی‌تر و کم‌کاربردتر است.",
+          "noteEn": "Literary/formal and less common."
+        }
+      ]
     },
     {
       "lexemeId": "en:find",
@@ -4529,6 +4783,16 @@
           "introEn": "You found me in line-36 refers to the past.",
           "footerFa": "find – found – found؛ found در اینجا گذشتهٔ find است، نه فعلِ تأسیس کردن.",
           "footerEn": "Principal parts: find – found – found. Here found is not the separate verb meaning establish."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "discover",
+          "translationFa": "پیدا کردن؛ کشف کردن",
+          "translationEn": "come upon or become aware of",
+          "faReading": "دیسکاوِر",
+          "noteFa": "discover بر تازه فهمیدن/یافتن تأکید دارد.",
+          "noteEn": "Discover emphasizes coming to know or encounter something."
         }
       ]
     },
@@ -4631,6 +4895,16 @@
           "introEn": "In line-35 flower is a verb, a bare infinitive after make + object, not the noun flower. In a finite third-person causative clause make becomes makes but flower stays unchanged.",
           "footerFa": "flower – flowered – flowered.",
           "footerEn": "Principal parts: flower – flowered – flowered."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "bloom",
+          "translationFa": "شکوفا شدن",
+          "translationEn": "produce flowers or flourish",
+          "faReading": "بلوم",
+          "noteFa": "در make this desert flower؛ فعل است، نه اسمِ شکوفه.",
+          "noteEn": "Verb in make this desert flower, not the noun blossom."
         }
       ]
     },
@@ -4751,6 +5025,16 @@
           "footerFa": "شکل‌های اصلی: get – got – gotten (US) / got (UK)",
           "footerEn": "Principal parts: get – got – gotten (US) / got (UK)"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "return",
+          "translationFa": "برگشتن",
+          "translationEn": "come back",
+          "faReading": "ریتِرن",
+          "noteFa": "برای get back to me؛ در بازگویی back تکرار نمی‌شود.",
+          "noteEn": "For get back to me; do not repeat back after return."
+        }
       ]
     },
     {
@@ -4810,6 +5094,24 @@
           "introFa": "در آهنگ شکل پایه آمده؛ این جدول شکل‌های مقایسه را برای کاربرد خارج از آهنگ نشان می‌دهد. برای glad، gladder/gladdest هم در بعضی کاربردها دیده می‌شود، اما more/most glad معمولاً طبیعی‌تر است.",
           "introEn": "The lyric uses the base form; more/most glad is generally more natural, though gladder/gladdest also occur."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "pleased",
+          "translationFa": "خوشحال",
+          "translationEn": "feeling satisfaction",
+          "faReading": "پلیزد",
+          "noteFa": "کمی رسمی‌تر و گاهی آرام‌تر از glad.",
+          "noteEn": "Slightly more formal and sometimes less exuberant."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "sad",
+          "translationFa": "غمگین",
+          "translationEn": "unhappy",
+          "faReading": "سَد"
+        }
       ]
     },
     {
@@ -4828,7 +5130,17 @@
         "translationFa": "بعد از باران زمین خیس بود.",
         "translationEn": "The ground was wet after the rain."
       },
-      "plural": "ground (earth: uncountable); grounds (areas or reasons)"
+      "plural": "ground (earth: uncountable); grounds (areas or reasons)",
+      "synonyms": [
+        {
+          "text": "earth",
+          "translationFa": "زمین؛ سطحِ خاک",
+          "translationEn": "the surface beneath one’s feet",
+          "faReading": "اِرث",
+          "noteFa": "برای سطحِ زیر پا، نه کرهٔ زمین به‌طور اختصاصی.",
+          "noteEn": "For ground beneath the feet, not specifically the planet."
+        }
+      ]
     },
     {
       "lexemeId": "en:hear",
@@ -4929,6 +5241,16 @@
           "introEn": "This verb occurs in present-time song clauses; modal contexts use a base form rather than adding person marking to the lexical verb.",
           "footerFa": "شکل‌های اصلی: hear – heard – heard",
           "footerEn": "Principal parts: hear – heard – heard"
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "perceive",
+          "translationFa": "شنیدن؛ دریافت کردن",
+          "translationEn": "be aware of sound",
+          "faReading": "پِرسیو",
+          "noteFa": "رسمی‌تر و عام‌تر است؛ اینجا دریافتِ شنیداری، نه ناخواسته شنیدن.",
+          "noteEn": "Formal and broader; auditory perception here, not necessarily overhearing."
         }
       ]
     },
@@ -5050,6 +5372,16 @@
           "footerFa": "شکل‌های اصلی: help – helped – helped",
           "footerEn": "Principal parts: help – helped – helped"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "prevent",
+          "translationFa": "جلوگیری کردن از",
+          "translationEn": "stop something from happening",
+          "faReading": "پریوِنت",
+          "noteFa": "برای can’t help it یعنی نمی‌توان جلوِ احساس را گرفت؛ نه کمک کردن.",
+          "noteEn": "For can’t help it as cannot prevent the feeling, not assist."
+        }
       ]
     },
     {
@@ -5067,7 +5399,17 @@
         "text": "Please leave your bag here.",
         "translationFa": "لطفاً کیفت را اینجا بگذار.",
         "translationEn": "Please leave your bag here."
-      }
+      },
+      "antonyms": [
+        {
+          "text": "elsewhere",
+          "translationFa": "جایی دیگر",
+          "translationEn": "in another place",
+          "faReading": "اِلس‌وِر",
+          "noteFa": "تقابلِ همین‌جا/جایی دیگر؛ به کارتِ there وجودی پیوند داده نمی‌شود.",
+          "noteEn": "Here versus another place; no link to the existential there card."
+        }
+      ]
     },
     {
       "lexemeId": "en:hurry",
@@ -5168,6 +5510,16 @@
           "introEn": "At line-39 the command uses a base verb. English has no six-person imperative inflection; non-addressee rows show let constructions. Waste occurs as negative don’t waste.",
           "footerFa": "شکل‌های اصلی: hurry – hurried – hurried",
           "footerEn": "Principal parts: hurry – hurried – hurried"
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "rush",
+          "translationFa": "عجله کردن",
+          "translationEn": "move or act with speed",
+          "faReading": "راش",
+          "noteFa": "rush ممکن است شتابِ بی‌دقت را القا کند.",
+          "noteEn": "Rush can suggest haste with less care."
         }
       ]
     },
@@ -5288,6 +5640,16 @@
           "footerFa": "شکل‌های اصلی: let – let – let",
           "footerEn": "Principal parts: let – let – let"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "allow",
+          "translationFa": "اجازه دادن",
+          "translationEn": "permit something to happen",
+          "faReading": "اِلاو",
+          "noteFa": "allow + مفعول + to، در برابر let + مفعول + فعل پایه.",
+          "noteEn": "Allow uses object + to-infinitive; let uses a bare infinitive."
+        }
       ]
     },
     {
@@ -5306,7 +5668,17 @@
         "translationFa": "زندگی در این شهر آرام است.",
         "translationEn": "Life in this town is peaceful."
       },
-      "plural": "lives"
+      "plural": "lives",
+      "antonyms": [
+        {
+          "text": "death",
+          "translationFa": "مرگ",
+          "translationEn": "the end of life",
+          "faReading": "دِث",
+          "noteFa": "تقابلِ زیستی؛ کاربردِ رابطه/دردسرِ مرگ‌آسا استعاری است.",
+          "noteEn": "Biological contrast; relationship/death-of-me uses are figurative."
+        }
+      ]
     },
     {
       "lexemeId": "en:like",
@@ -5341,7 +5713,27 @@
         "translationFa": "علاقهٔ مشترکشان به موسیقی آن‌ها را کنار هم آورد.",
         "translationEn": "Their love for music brought them together."
       },
-      "plural": "love (affection: uncountable); loves (beloved people or passions)"
+      "plural": "love (affection: uncountable); loves (beloved people or passions)",
+      "synonyms": [
+        {
+          "text": "affection",
+          "translationFa": "محبت؛ مهر",
+          "translationEn": "a feeling of fondness or love",
+          "faReading": "اِفِکشِن",
+          "noteFa": "معمولاً ملایم‌تر و لزوماً عاشقانه نیست.",
+          "noteEn": "Usually milder and not necessarily romantic."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "aversion",
+          "translationFa": "بیزاری",
+          "translationEn": "a feeling of strong dislike",
+          "faReading": "اِوِرژِن",
+          "noteFa": "اسم است؛ hate فعل به کارتِ اسمی پیوند نمی‌گیرد.",
+          "noteEn": "A noun; verbal hate is not linked to a noun card."
+        }
+      ]
     },
     {
       "lexemeId": "en:make",
@@ -5443,6 +5835,16 @@
           "footerFa": "شکل‌های اصلی: make – made – made",
           "footerEn": "Principal parts: make – made – made"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "cause",
+          "translationFa": "باعث شدن",
+          "translationEn": "bring about a result",
+          "faReading": "کاز",
+          "noteFa": "در make someone feel و نتیجهٔ عاطفی؛ cause someone to feel ساخت متفاوتی دارد.",
+          "noteEn": "For causing a feeling/result; cause someone to feel changes the syntax."
+        }
       ]
     },
     {
@@ -5479,7 +5881,17 @@
         "translationFa": "یک پیاده‌روی کوتاه ذهنم را باز می‌کند.",
         "translationEn": "A short walk clears my mind."
       },
-      "plural": "minds"
+      "plural": "minds",
+      "synonyms": [
+        {
+          "text": "psyche",
+          "translationFa": "ذهن؛ روان",
+          "translationEn": "a person’s mental life",
+          "faReading": "سایکی",
+          "noteFa": "رسمی‌تر و گسترده‌تر است؛ تشخیصِ پزشکی نیست.",
+          "noteEn": "More formal and broader; not a diagnosis."
+        }
+      ]
     },
     {
       "lexemeId": "en:minute",
@@ -5515,7 +5927,17 @@
         "translationFa": "دریاچهٔ دوردست فقط سراب بود.",
         "translationEn": "The distant lake was only a mirage."
       },
-      "plural": "mirages"
+      "plural": "mirages",
+      "synonyms": [
+        {
+          "text": "illusion",
+          "translationFa": "توهمِ دیداری؛ نمودِ غیرواقعی",
+          "translationEn": "an appearance that is not as it seems",
+          "faReading": "ایلوژِن",
+          "noteFa": "illusion عام‌تر است؛ mirage پدیدهٔ نوریِ مشخص هم هست.",
+          "noteEn": "Illusion is broader; mirage is also a specific optical phenomenon."
+        }
+      ]
     },
     {
       "lexemeId": "en:miss",
@@ -5617,6 +6039,16 @@
           "footerFa": "شکل‌های اصلی: miss – missed – missed",
           "footerEn": "Principal parts: miss – missed – missed"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "long",
+          "translationFa": "دلتنگ بودن؛ مشتاق بودن",
+          "translationEn": "desire someone’s presence",
+          "faReading": "لانگ",
+          "noteFa": "در long for someone؛ مصدرِ long نیاز به for دارد.",
+          "noteEn": "Use long for someone; it requires for."
+        }
       ]
     },
     {
@@ -5652,7 +6084,15 @@
         "text": "We need more chairs for the meeting.",
         "translationFa": "برای جلسه به صندلی‌های بیشتری نیاز داریم.",
         "translationEn": "We need more chairs for the meeting."
-      }
+      },
+      "antonyms": [
+        {
+          "text": "less",
+          "translationFa": "کمتر",
+          "translationEn": "a smaller degree or amount",
+          "faReading": "لِس"
+        }
+      ]
     },
     {
       "lexemeId": "en:much",
@@ -5669,7 +6109,17 @@
         "text": "There is not much milk left.",
         "translationFa": "شیر زیادی باقی نمانده است.",
         "translationEn": "There is not much milk left."
-      }
+      },
+      "antonyms": [
+        {
+          "text": "little",
+          "translationFa": "کم",
+          "translationEn": "a small amount",
+          "faReading": "لیتِل",
+          "noteFa": "تقابلِ کمیت/درجه است؛ the most شکلِ عالی است.",
+          "noteEn": "A quantity/degree contrast; the most is superlative."
+        }
+      ]
     },
     {
       "lexemeId": "en:need",
@@ -5771,6 +6221,16 @@
           "footerFa": "شکل‌های اصلی: need – needed – needed",
           "footerEn": "Principal parts: need – needed – needed"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "require",
+          "translationFa": "نیاز داشتن",
+          "translationEn": "have a need for",
+          "faReading": "ریکوایِر",
+          "noteFa": "رسمی‌تر از need است.",
+          "noteEn": "More formal than need."
+        }
       ]
     },
     {
@@ -5789,7 +6249,17 @@
         "translationFa": "از قطار می‌توانستیم اقیانوس را ببینیم.",
         "translationEn": "We could see the ocean from the train."
       },
-      "plural": "oceans"
+      "plural": "oceans",
+      "synonyms": [
+        {
+          "text": "sea",
+          "translationFa": "دریا",
+          "translationEn": "a large body of salt water",
+          "faReading": "سی",
+          "noteFa": "sea اغلب کوچک‌تر یا بخشی از ocean است.",
+          "noteEn": "Sea is often smaller or part of an ocean."
+        }
+      ]
     },
     {
       "lexemeId": "en:rain",
@@ -5909,6 +6379,16 @@
           "footerFa": "شکل‌های اصلی: save – saved – saved",
           "footerEn": "Principal parts: save – saved – saved"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "rescue",
+          "translationFa": "نجات دادن",
+          "translationEn": "bring out of danger",
+          "faReading": "رِسکیو",
+          "noteFa": "rescue نجات از خطرِ مشخص را پررنگ می‌کند؛ در متن عاطفی است.",
+          "noteEn": "Rescue emphasizes danger; figurative here."
+        }
       ]
     },
     {
@@ -6010,6 +6490,16 @@
           "introEn": "This verb occurs in present-time song clauses; modal contexts use a base form rather than adding person marking to the lexical verb.",
           "footerFa": "شکل‌های اصلی: see – saw – seen",
           "footerEn": "Principal parts: see – saw – seen"
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "perceive",
+          "translationFa": "دیدن؛ درک کردن",
+          "translationEn": "become aware through sight or understanding",
+          "faReading": "پِرسیو",
+          "noteFa": "رسمی‌تر و گسترده‌تر از دیدنِ ساده است.",
+          "noteEn": "More formal and broader than ordinary seeing."
         }
       ]
     },
@@ -6149,6 +6639,16 @@
           "footerFa": "شکل‌های اصلی: stick – stuck – stuck",
           "footerEn": "Principal parts: stick – stuck – stuck"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "remain",
+          "translationFa": "ماندن",
+          "translationEn": "stay in a place or relationship",
+          "faReading": "ریمِین",
+          "noteFa": "برای stick around؛ چسباندنِ فیزیکی مقصود نیست.",
+          "noteEn": "For stick around, not physical sticking."
+        }
       ]
     },
     {
@@ -6251,6 +6751,16 @@
           "footerFa": "شکل‌های اصلی: survive – survived – survived",
           "footerEn": "Principal parts: survive – survived – survived"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "endure",
+          "translationFa": "دوام آوردن",
+          "translationEn": "continue despite hardship",
+          "faReading": "ایندیور",
+          "noteFa": "endure می‌تواند تحمل کردن هم باشد؛ زنده ماندن را الزاماً نمی‌رساند.",
+          "noteEn": "Endure may mean tolerate and need not entail biological survival."
+        }
       ]
     },
     {
@@ -6352,6 +6862,16 @@
           "introEn": "This verb occurs in present-time song clauses; modal contexts use a base form rather than adding person marking to the lexical verb.",
           "footerFa": "شکل‌های اصلی: think – thought – thought",
           "footerEn": "Principal parts: think – thought – thought"
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "reflect",
+          "translationFa": "تأمل کردن",
+          "translationEn": "think carefully about",
+          "faReading": "ریفلِکت",
+          "noteFa": "در reflect on/about؛ think about در متن دربارهٔ معشوق است.",
+          "noteEn": "Use reflect on/about; think about concerns the loved person."
         }
       ]
     },
@@ -6524,6 +7044,16 @@
           "footerFa": "wander – wandered – wandered.",
           "footerEn": "Principal parts: wander – wandered – wandered."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "roam",
+          "translationFa": "پرسه زدن",
+          "translationEn": "move without a fixed route",
+          "faReading": "روم",
+          "noteFa": "roam ممکن است محدودهٔ بزرگ‌تری را برساند.",
+          "noteEn": "Roam may imply a wider area."
+        }
       ]
     },
     {
@@ -6626,6 +7156,16 @@
           "footerFa": "شکل‌های اصلی: waste – wasted – wasted",
           "footerEn": "Principal parts: waste – wasted – wasted"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "squander",
+          "translationFa": "هدر دادن",
+          "translationEn": "use carelessly or wastefully",
+          "faReading": "اسکواندِر",
+          "noteFa": "بر مصرفِ بی‌حاصل و بی‌احتیاط تأکید دارد.",
+          "noteEn": "Emphasizes careless, fruitless use."
+        }
       ]
     },
     {
@@ -6678,7 +7218,17 @@
         "translationFa": "بچه‌ها با شگفتی به آسمان نگاه کردند.",
         "translationEn": "The children looked at the sky in wonder."
       },
-      "plural": "wonder (amazement: uncountable); wonders (amazing things)"
+      "plural": "wonder (amazement: uncountable); wonders (amazing things)",
+      "synonyms": [
+        {
+          "text": "amazement",
+          "translationFa": "شگفتی",
+          "translationEn": "a feeling of great surprise",
+          "faReading": "اِمِیزمِنت",
+          "noteFa": "برای حسِ حیرت، نه پرسیدن/فکر کردن.",
+          "noteEn": "For the feeling of wonder, not the verb question."
+        }
+      ]
     },
     {
       "lexemeId": "en:year",
@@ -6797,6 +7347,16 @@
           "introEn": "Evidence: line-20. Run dry is idiomatic becoming dry, not literal running. Personal subjects illustrate agreement; burn and crumble often have nonhuman subjects.",
           "footerFa": "شکل‌های اصلی: yearn – yearned – yearned",
           "footerEn": "Principal parts: yearn – yearned – yearned"
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "long",
+          "translationFa": "مشتاقانه خواستن",
+          "translationEn": "want intensely",
+          "faReading": "لانگ",
+          "noteFa": "هر دو معمولاً با for یا to می‌آیند.",
+          "noteEn": "Both commonly take for or to."
         }
       ]
     },
@@ -7115,7 +7675,8 @@
         "line-8",
         "line-12",
         "line-13",
-        "line-18"
+        "line-18",
+        "line-47"
       ],
       "takeawayFa": "فعلِ صرف‌شده را از شکل پایهٔ پس از can جدا کن.",
       "takeawayEn": "Distinguish a finite verb from a base form after can.",
@@ -7144,7 +7705,9 @@
         "line-3",
         "line-10",
         "line-19",
-        "line-40"
+        "line-27",
+        "line-40",
+        "line-44"
       ],
       "takeawayFa": "can + فعل پایه؛ پرسش: Can + فاعل + فعل؟",
       "takeawayEn": "Use can + base verb; ask Can + subject + verb?",
@@ -7255,7 +7818,8 @@
         "line-17",
         "line-20",
         "line-21",
-        "line-22"
+        "line-22",
+        "line-26"
       ],
       "takeawayFa": "صرف استمراری روی be است؛ ing برای شخص عوض نمی‌شود.",
       "takeawayEn": "Be carries agreement; the -ing form stays unchanged.",
@@ -7716,8 +8280,13 @@
       "lineIds": [
         "line-7",
         "line-11",
+        "line-14",
         "line-20",
-        "line-22"
+        "line-22",
+        "line-28",
+        "line-31",
+        "line-45",
+        "line-48"
       ],
       "takeawayFa": "like در این سطرها ابزار تشبیه است.",
       "takeawayEn": "Like introduces comparisons in these lines.",
@@ -7747,9 +8316,16 @@
         "line-7",
         "line-10",
         "line-11",
+        "line-14",
         "line-17",
         "line-22",
-        "line-35"
+        "line-27",
+        "line-28",
+        "line-31",
+        "line-35",
+        "line-44",
+        "line-45",
+        "line-48"
       ],
       "takeawayFa": "نقش واژه را از جمله بگیر؛ flower همیشه اسم نیست.",
       "takeawayEn": "Infer word class from syntax; flower is not always a noun.",
@@ -7779,6 +8355,7 @@
         "line-5",
         "line-7",
         "line-9",
+        "line-26",
         "line-39"
       ],
       "takeawayFa": "every + مفرد؛ thousand + اسم جمع.",
@@ -7809,10 +8386,15 @@
         "line-7",
         "line-11",
         "line-12",
+        "line-14",
         "line-18",
         "line-22",
         "line-24",
-        "line-34"
+        "line-28",
+        "line-31",
+        "line-34",
+        "line-45",
+        "line-48"
       ],
       "takeawayFa": "حرف اضافه را در ترکیب و بافت یاد بگیر.",
       "takeawayEn": "Learn a preposition in its combination and context.",
@@ -7928,7 +8510,8 @@
         "line-20",
         "line-21",
         "line-22",
-        "line-24"
+        "line-24",
+        "line-26"
       ],
       "takeawayFa": "تغییر تلفظ را با تغییر زمان اشتباه نگیر.",
       "takeawayEn": "A pronunciation reduction is not a tense change.",
@@ -8045,7 +8628,10 @@
       "lineIds": [
         "line-8",
         "line-10",
-        "line-13"
+        "line-13",
+        "line-27",
+        "line-44",
+        "line-47"
       ],
       "takeawayFa": "صورت شاعرانه را از نثر معیار جدا بشناس.",
       "takeawayEn": "Distinguish the lyric form from standard prose.",
@@ -8160,10 +8746,15 @@
         "line-6",
         "line-7",
         "line-11",
+        "line-14",
         "line-20",
         "line-24",
+        "line-28",
+        "line-31",
         "line-34",
-        "line-35"
+        "line-35",
+        "line-45",
+        "line-48"
       ],
       "takeawayFa": "معنای واقعی را با شبکهٔ استعاره‌ها بفهم، نه با هواشناسیِ لفظی.",
       "takeawayEn": "Read the linked emotional imagery rather than literal meteorology.",
@@ -8194,7 +8785,9 @@
         "line-21",
         "line-22",
         "line-23",
-        "line-37"
+        "line-27",
+        "line-37",
+        "line-44"
       ],
       "takeawayFa": "can’t help it یعنی کنترلش دست من نیست.",
       "takeawayEn": "Can’t help it means I cannot control it.",
@@ -11358,6 +11951,70 @@
       ],
       "relatedLexemeIds": [
         "en:rain"
+      ]
+    },
+    {
+      "id": "migration-syn-find",
+      "type": "choice",
+      "skillFa": "مترادف و متضاد",
+      "skillEn": "Synonyms and antonyms",
+      "promptFa": "مترادف «find» در معنای همین سطر کدام است؟",
+      "promptEn": "Which is a synonym of find in this line’s sense?",
+      "options": [
+        {
+          "id": "option-1",
+          "fa": "discover",
+          "en": "discover"
+        },
+        {
+          "id": "option-2",
+          "fa": "discuss",
+          "en": "discuss"
+        },
+        {
+          "id": "option-3",
+          "fa": "borrow",
+          "en": "borrow"
+        }
+      ],
+      "correctId": "option-1",
+      "explanationFa": "find = پیدا کردن؛ discover = پیدا کردن؛ کشف کردن. این دو معنای نزدیک دارند. discover بر تازه فهمیدن/یافتن تأکید دارد.",
+      "explanationEn": "find: find; discover: come upon or become aware of. They have similar meanings here. Discover emphasizes coming to know or encounter something.",
+      "lineId": "line-36",
+      "relatedLexemeIds": [
+        "en:find"
+      ]
+    },
+    {
+      "id": "migration-ant-empty",
+      "type": "choice",
+      "skillFa": "مترادف و متضاد",
+      "skillEn": "Synonyms and antonyms",
+      "promptFa": "متضاد «empty» در معنای همین سطر کدام است؟",
+      "promptEn": "Which is an antonym of empty in this line’s sense?",
+      "options": [
+        {
+          "id": "option-1",
+          "fa": "silent",
+          "en": "silent"
+        },
+        {
+          "id": "option-2",
+          "fa": "full",
+          "en": "full"
+        },
+        {
+          "id": "option-3",
+          "fa": "distant",
+          "en": "distant"
+        }
+      ],
+      "correctId": "option-2",
+      "explanationFa": "empty = خالی؛ full = پُر. این دو در این بافت تقابل دارند.",
+      "explanationEn": "empty: empty; full: containing as much as possible. They contrast in this sense.",
+      "lineId": "line-6",
+      "relatedLexemeIds": [
+        "en:empty"
       ]
     }
   ],
