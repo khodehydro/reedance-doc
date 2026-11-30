@@ -6,9 +6,9 @@
   "title": "Younger And Hotter Than Me",
   "artist": "Selena Gomez",
   "level": "B2",
-  "createdAt": "2026-11-27T18:51:23Z",
-  "generator": "Arena Reedance content agent 3.0",
-  "notes": "تولید تازه؛ بازبینی محتوا: مجاز. مقایسهٔ سن و جذابیت و جدایی بدون توصیفِ جنسی؛ سن یا مقرراتِ ID از متن حدس زده نشده. تمام ۳۱ سطر با تکرارها حفظ شده‌اند؛ فقط برچسب و پرانتزِ آوایی برداشته شده. داستانِ مستقل دربارهٔ کلاسِ بزرگسالان است، نه بازنویسیِ ترانه. شباهت‌های نزدیکِ واژگانی یادداشتِ دوسویه دارند. برای انتشارِ related words اندروید حداقل 0.1.2 لازم است؛ بسته‌ای منتشر نشده است. سطحِ داستان B1 (ساده‌تر از B2 آهنگ)؛ جدولِ غیرفعلی صرفِ مستقلِ ساختگی نیست.",
+  "createdAt": "2026-11-27T21:04:31Z",
+  "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
+  "notes": "تولید تازه؛ بازبینی محتوا: مجاز. مقایسهٔ سن و جذابیت و جدایی بدون توصیفِ جنسی؛ سن یا مقرراتِ ID از متن حدس زده نشده. تمام ۳۱ سطر با تکرارها حفظ شده‌اند؛ فقط برچسب و پرانتزِ آوایی برداشته شده. داستانِ مستقل دربارهٔ کلاسِ بزرگسالان است، نه بازنویسیِ ترانه. شباهت‌های نزدیکِ واژگانی یادداشتِ دوسویه دارند. برای انتشارِ related words اندروید حداقل 0.1.2 لازم است؛ بسته‌ای منتشر نشده است. سطحِ داستان B1 (ساده‌تر از B2 آهنگ)؛ جدولِ غیرفعلی صرفِ مستقلِ ساختگی نیست.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from khodehydro/reedance-doc / reedance/en/01/Younger And Hotter Than Me.txt",
@@ -4455,6 +4455,36 @@
           "footerFa": "صفت ملکی قبل از اسم می‌آید؛ ضمیر ملکی مستقل است. برای it ضمیر ملکی مستقل معمولاً به کار نمی‌رود. yourself با you مفرد و yourselves با you جمع است. ضمیر انعکاسی می‌تواند تأکیدی هم باشد: You did it yourself. I’m / you’re / it’s ترکیب ضمیر و فعل‌اند، نه ضمیر تازه.",
           "footerEn": "Possessive determiners precede nouns; possessive pronouns stand alone. Independent possessive its is normally avoided. Yourself is singular and yourselves plural. A reflexive can also be intensive: You did it yourself. I’m / you’re / it’s combine pronoun and verb."
         }
+      ],
+      "lineIds": [
+        "line-1",
+        "line-2",
+        "line-3",
+        "line-4",
+        "line-6",
+        "line-7",
+        "line-8",
+        "line-9",
+        "line-10",
+        "line-11",
+        "line-12",
+        "line-13",
+        "line-14",
+        "line-15",
+        "line-16",
+        "line-18",
+        "line-19",
+        "line-20",
+        "line-22",
+        "line-23",
+        "line-24",
+        "line-25",
+        "line-26",
+        "line-27",
+        "line-28",
+        "line-29",
+        "line-30",
+        "line-31"
       ]
     },
     {
@@ -4674,6 +4704,7 @@
       "lineIds": [
         "line-5",
         "line-9",
+        "line-10",
         "line-11",
         "line-14",
         "line-19",
@@ -4869,7 +4900,10 @@
       "lineIds": [
         "line-19",
         "line-20",
-        "line-27"
+        "line-26",
+        "line-27",
+        "line-28",
+        "line-29"
       ],
       "takeawayFa": "برای پرسشِ be، do اضافه نکن.",
       "takeawayEn": "Do not add do to a be question.",
