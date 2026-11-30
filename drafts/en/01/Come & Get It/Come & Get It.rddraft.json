@@ -6,9 +6,9 @@
   "title": "Come & Get It",
   "artist": "Selena Gomez",
   "level": "B2",
-  "createdAt": "2026-11-27T18:15:00Z",
-  "generator": "Arena Reedance content migration agent 2.0",
-  "notes": "سه سطر آغازین فایل خام، اردو هستند و با language: ur حفظ شده‌اند؛ ترجمهٔ کامل دارند، هیچ توکنشان lexemeId ندارد و هیچ کارت/گرامر/اصطلاح/جمله/سؤال به آن‌ها ارجاع نمی‌دهد. املای میری محبوب بدون ادعای اصلاح رسمی نگه داشته شده؛ واژهٔ خطابِ محبوب در بافتِ شعر «محبوبم» ترجمه شده است. نشان جهت متن U+200E در آغاز سطر سومِ منبع برای تطابق متن حفظ شد. باقی سطرها انگلیسی‌اند؛ آواهای Na بدون lexemeId هستند. ترجمهٔ come and get it دعوت به پذیرفتن عشق در بافت همین متن است و شیء یا عملِ صریحِ بی‌شاهد نمی‌سازد. ain’t چند بازسازیِ معیارِ بافتی دارد؛ got در I got no regrets داشتنِ حال است؛ real patient و standby با توضیح نثر معیار آمده‌اند. love اسم و فعل کارت جدا دارند. addicted و the death of me اغراق عاطفی‌اند، نه تشخیص پزشکی یا اعلام قصدِ آسیب. هم‌خوانی‌ها و تمام تکرارها حفظ شدند؛ پرانتز فقط از نمایش حذف شد. صوت یا لیریک رسمی تطبیق داده نشده و اپراتور باید مکث و هم‌خوانی‌های هم‌زمان را بررسی کند. سطح داستان A2 ارزیابی تحریری است و چند صورت آیندهٔ استمراریِ آهنگ تمرین می‌شود. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.",
+  "createdAt": "2026-11-27T21:04:30Z",
+  "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
+  "notes": "سه سطر آغازین فایل خام، اردو هستند و با language: ur حفظ شده‌اند؛ ترجمهٔ کامل دارند، هیچ توکنشان lexemeId ندارد و هیچ کارت/گرامر/اصطلاح/جمله/سؤال به آن‌ها ارجاع نمی‌دهد. املای میری محبوب بدون ادعای اصلاح رسمی نگه داشته شده؛ واژهٔ خطابِ محبوب در بافتِ شعر «محبوبم» ترجمه شده است. نشان جهت متن U+200E در آغاز سطر سومِ منبع برای تطابق متن حفظ شد. باقی سطرها انگلیسی‌اند؛ آواهای Na بدون lexemeId هستند. ترجمهٔ come and get it دعوت به پذیرفتن عشق در بافت همین متن است و شیء یا عملِ صریحِ بی‌شاهد نمی‌سازد. ain’t چند بازسازیِ معیارِ بافتی دارد؛ got در I got no regrets داشتنِ حال است؛ real patient و standby با توضیح نثر معیار آمده‌اند. love اسم و فعل کارت جدا دارند. addicted و the death of me اغراق عاطفی‌اند، نه تشخیص پزشکی یا اعلام قصدِ آسیب. هم‌خوانی‌ها و تمام تکرارها حفظ شدند؛ پرانتز فقط از نمایش حذف شد. صوت یا لیریک رسمی تطبیق داده نشده و اپراتور باید مکث و هم‌خوانی‌های هم‌زمان را بررسی کند. سطح داستان A2 ارزیابی تحریری است و چند صورت آیندهٔ استمراریِ آهنگ تمرین می‌شود. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/Come & Get It.txt",
@@ -6378,11 +6378,41 @@
         "translationEn": "This notebook is yours, but that pen is mine."
       },
       "lineIds": [
+        "line-4",
+        "line-6",
+        "line-9",
+        "line-11",
+        "line-13",
+        "line-14",
+        "line-15",
+        "line-16",
+        "line-18",
+        "line-19",
+        "line-20",
+        "line-21",
+        "line-22",
+        "line-24",
+        "line-26",
+        "line-29",
         "line-31",
         "line-32",
         "line-33",
         "line-34",
-        "line-36"
+        "line-35",
+        "line-36",
+        "line-38",
+        "line-39",
+        "line-41",
+        "line-43",
+        "line-46",
+        "line-48",
+        "line-49",
+        "line-51",
+        "line-53",
+        "line-55",
+        "line-57",
+        "line-59",
+        "line-61"
       ],
       "takeawayFa": "your + اسم؛ yours مستقل است.",
       "takeawayEn": "Your precedes a noun; yours stands alone.",
@@ -6568,22 +6598,36 @@
       "lineIds": [
         "line-4",
         "line-6",
+        "line-8",
         "line-9",
         "line-11",
+        "line-12",
         "line-13",
         "line-17",
+        "line-18",
         "line-21",
         "line-22",
+        "line-23",
         "line-24",
         "line-26",
+        "line-28",
         "line-29",
+        "line-33",
+        "line-34",
         "line-36",
+        "line-37",
+        "line-38",
+        "line-40",
         "line-41",
         "line-43",
+        "line-45",
         "line-46",
         "line-53",
         "line-55",
-        "line-59"
+        "line-57",
+        "line-58",
+        "line-59",
+        "line-60"
       ],
       "takeawayFa": "بعد از be ممکن است صفت یا فعلِ ing بیاید؛ نقش‌ها فرق دارند.",
       "takeawayEn": "Be + adjective differs from be + -ing.",
@@ -7375,10 +7419,12 @@
       },
       "lineIds": [
         "line-11",
+        "line-15",
         "line-17",
         "line-19",
         "line-21",
         "line-22",
+        "line-31",
         "line-39",
         "line-48"
       ],
@@ -7410,7 +7456,8 @@
         "line-13",
         "line-16",
         "line-17",
-        "line-34"
+        "line-34",
+        "line-37"
       ],
       "takeawayFa": "for life یعنی مادام‌العمر؛ all day معمولاً بدون for هم می‌آید.",
       "takeawayEn": "For life means for a lifetime; all day can occur without for.",
@@ -7443,6 +7490,7 @@
         "line-23",
         "line-33",
         "line-36",
+        "line-37",
         "line-40",
         "line-51"
       ],
@@ -7723,6 +7771,44 @@
         "answerFa": "دل‌سپردگی و تعهد، نه مالکیتِ حقوقی.",
         "answerEn": "Devotion and commitment, not legal ownership."
       }
+    },
+    {
+      "id": "line-vocal-refrain",
+      "conceptId": "en:line-vocal-refrain",
+      "tagFa": "نکتهٔ معنایی",
+      "tagEn": "Meaning note",
+      "titleFa": "آواهای هم‌خوانی و تکرارِ هجایی",
+      "titleEn": "Sung vocalizations and syllabic repetition",
+      "bodyFa": "Na و Yeah در این سطرها نقشِ آوایی/ریتمیک دارند، نه جمله‌ای با فاعل و فعلِ حذف‌شده. خوانشِ راهنما: /nɑː/ و /jæ/. کشش و تعدادِ تکرار را از متن و بعد از صوت دنبال کن؛ معنای واژه‌نامه‌ای یا زمانِ فعل برای هجاها جعل نکن. Yeah می‌تواند تأیید باشد، اما در تکرارِ موسیقایی الزاماً پاسخِ یک پرسش نیست.",
+      "bodyEn": "Na و Yeah function as rhythmic vocalizations here, not clauses with omitted subjects and verbs. Approximate readings: /nɑː/ و /jæ/. Preserve duration cues and repetitions from the source and verify against audio later. Do not invent a dictionary meaning or tense for syllables. Repeated yeah need not answer a question.",
+      "lineIds": [
+        "line-5",
+        "line-7",
+        "line-10",
+        "line-25",
+        "line-27",
+        "line-30",
+        "line-42",
+        "line-44",
+        "line-47",
+        "line-52",
+        "line-54",
+        "line-56",
+        "line-62"
+      ],
+      "example": {
+        "text": "The audience sang a repeated vowel between the verses.",
+        "translationFa": "شنوندگان بینِ بندها آوایی کشیده را تکرار کردند.",
+        "translationEn": "The audience sang a repeated vowel between the verses."
+      },
+      "takeawayFa": "آوا را حفظ کن، اما برایش دستور یا لمّای ساختگی نساز.",
+      "takeawayEn": "Preserve the vocalization without inventing grammar or a lexeme.",
+      "check": {
+        "promptFa": "در این کاربرد چه تفاوتی مهم است؟",
+        "promptEn": "What distinction matters in this use?",
+        "answerFa": "آوا را حفظ کن، اما برایش دستور یا لمّای ساختگی نساز.",
+        "answerEn": "Preserve the vocalization without inventing grammar or a lexeme."
+      }
     }
   ],
   "idioms": [
@@ -7769,7 +7855,7 @@
       "translationEn": "I am intensely attached",
       "contextFa": "ترجمهٔ کلمه‌به‌کلمه: «من معتادم»؛ اما در زبان محاوره به معنی «سخت دل‌بسته و وابسته‌ام» به کار می‌رود، چون در بافت عاطفی، addicted اغراق در وابستگی است و به‌تنهایی تشخیص پزشکی نمی‌دهد.",
       "contextEn": "Literal wording: “I'm addicted”. In context it means “I am intensely attached”, because the romantic context makes addicted hyperbolic attachment, not a diagnosis.",
-      "lineId": "line-37"
+      "lineId": "line-17"
     },
     {
       "id": "for-life",
@@ -7879,7 +7965,7 @@
       "translationEn": "let me receive that",
       "contextFa": "ترجمهٔ کلمه‌به‌کلمه: «اجازه بده من آن را بگیرم»؛ اما در زبان محاوره به معنی «بگذار آن را بگیرم» به کار می‌رود، چون در مکالمه می‌تواند پیشنهادِ برداشتن یا گرفتنِ چیزی باشد؛ در این آهنگ that به عشق برمی‌گردد.",
       "contextEn": "Literal wording: “Let me get that”. In context it means “let me receive that”, because in conversation it can offer to pick up or receive something; that refers to love here.",
-      "lineId": "line-32"
+      "lineId": "line-31"
     }
   ],
   "vocabularyTables": [
