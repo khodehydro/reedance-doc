@@ -6,9 +6,9 @@
   "title": "Kill Em With Kindness",
   "artist": "Selena Gomez",
   "level": "B2",
-  "createdAt": "2026-11-27T13:51:16Z",
-  "generator": "Reedance content agent",
-  "notes": "منبع: مخزن فعلی، پوشهٔ en/01؛ نام خواننده از دستور کار و پوشه استنباط شد. همهٔ ۴۴ سطر اجراشوندهٔ فایل، با حفظ ترتیب و تکرار، آمده‌اند. سطر زبان دیگر وجود ندارد. املای Everyday در سطر خام ۱۸ (line-13) بدون ادعای تطبیق با منبع رسمی حفظ شده؛ تفاوت every day/everyday در گرامر توضیح داده شده است. mouth's یعنی mouth is. line-14 تا line-15 یک ساخت ناقص شعری با there is فهمیده‌شده است. line-18 تا line-19 و line-32 تا line-33 دو بخش یک جمله‌اند. before igniting مفعولِ فهمیده‌شده دارد؛ بازسازی‌های معیار فقط آموزشی‌اند. fall from grace و chasing our lies خوانش بافتی دارند؛ تطبیق شنیداری و تأیید نهایی تکرارها به اپراتور استودیو واگذار می‌شود. سطح داستان A2 است؛ چند واژهٔ دشوار نمایشگاه عمداً از واژه‌های آهنگ‌اند. حقوق لیریک تأیید نشده است.",
+  "createdAt": "2026-11-27T18:15:00Z",
+  "generator": "Arena Reedance content migration agent 2.0",
+  "notes": "منبع: مخزن فعلی، پوشهٔ en/01؛ نام خواننده از دستور کار و پوشه استنباط شد. همهٔ ۴۴ سطر اجراشوندهٔ فایل، با حفظ ترتیب و تکرار، آمده‌اند. سطر زبان دیگر وجود ندارد. املای Everyday در سطر خام ۱۸ (line-13) بدون ادعای تطبیق با منبع رسمی حفظ شده؛ تفاوت every day/everyday در گرامر توضیح داده شده است. mouth's یعنی mouth is. line-14 تا line-15 یک ساخت ناقص شعری با there is فهمیده‌شده است. line-18 تا line-19 و line-32 تا line-33 دو بخش یک جمله‌اند. before igniting مفعولِ فهمیده‌شده دارد؛ بازسازی‌های معیار فقط آموزشی‌اند. fall from grace و chasing our lies خوانش بافتی دارند؛ تطبیق شنیداری و تأیید نهایی تکرارها به اپراتور استودیو واگذار می‌شود. سطح داستان A2 است؛ چند واژهٔ دشوار نمایشگاه عمداً از واژه‌های آهنگ‌اند. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/Kill Em With Kindness.txt",
@@ -1739,7 +1739,17 @@
         "translationFa": "خبر به‌سرعت در سراسر جهان پخش می‌شود.",
         "translationEn": "News travels around the world quickly."
       },
-      "plural": "worlds"
+      "plural": "worlds",
+      "synonyms": [
+        {
+          "text": "realm",
+          "translationFa": "دنیا؛ حوزه",
+          "translationEn": "a sphere of life or experience",
+          "faReading": "رِلم",
+          "noteFa": "برای دنیای تجربهٔ راوی؛ نه هم‌معنیِ دقیقِ کرهٔ زمین.",
+          "noteEn": "For a world of experience, not an exact synonym for Earth."
+        }
+      ]
     },
     {
       "lexemeId": "en:can",
@@ -1807,7 +1817,25 @@
         "text": "That was a nasty comment about her work.",
         "translationFa": "آن حرف دربارهٔ کار او بدجنسانه بود.",
         "translationEn": "That was a nasty comment about her work."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "unpleasant",
+          "translationFa": "ناخوشایند",
+          "translationEn": "not pleasant",
+          "faReading": "آنپلِزِنت",
+          "noteFa": "ملایم‌تر و عمومی‌تر از nasty است.",
+          "noteEn": "Milder and more general than nasty."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "pleasant",
+          "translationFa": "خوشایند",
+          "translationEn": "agreeable",
+          "faReading": "پلِزِنت"
+        }
+      ]
     },
     {
       "lexemeId": "en:place",
@@ -1825,7 +1853,17 @@
         "translationFa": "لطفاً برای برادرت یک جا نگه دار.",
         "translationEn": "Please keep a place for your brother."
       },
-      "plural": "places"
+      "plural": "places",
+      "synonyms": [
+        {
+          "text": "location",
+          "translationFa": "جا؛ مکان",
+          "translationEn": "a particular position or area",
+          "faReading": "لوکِیشِن",
+          "noteFa": "برای place مکانی؛ world as a place استعاری هم هست.",
+          "noteEn": "For spatial place; the world as a place can also be figurative."
+        }
+      ]
     },
     {
       "lexemeId": "en:you",
@@ -1943,6 +1981,16 @@
           "introEn": "know: line-2.",
           "footerFa": "شکل‌های اصلی: know – knew – known",
           "footerEn": "Principal parts: know – knew – known"
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "understand",
+          "translationFa": "فهمیدن",
+          "translationEn": "grasp or be aware of",
+          "faReading": "آندِرستَند",
+          "noteFa": "understand بر درک تأکید دارد؛ know می‌تواند آشناییِ شخصی هم باشد.",
+          "noteEn": "Understand stresses comprehension; know may also mean personal acquaintance."
         }
       ]
     },
@@ -2165,6 +2213,16 @@
           "footerFa": "شکل‌های اصلی: fall – fell – fallen.",
           "footerEn": "Principal parts: fall – fell – fallen."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "decline",
+          "translationFa": "تنزل کردن",
+          "translationEn": "lose standing or esteem",
+          "faReading": "دیکلاین",
+          "noteFa": "برای fall from grace؛ decline عمومی‌تر است و لزوماً سقوطِ اخلاقی نیست.",
+          "noteEn": "For fall from grace; decline is broader and need not imply moral failure."
+        }
       ]
     },
     {
@@ -2302,6 +2360,24 @@
           "footerFa": "شکل‌های اصلی: put – put – put",
           "footerEn": "Principal parts: put – put – put"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "lay",
+          "translationFa": "زمین گذاشتن",
+          "translationEn": "put something down",
+          "faReading": "لِی",
+          "noteFa": "برای put down the weapons؛ put out در همین متن یعنی extinguish.",
+          "noteEn": "For put down weapons; put out separately means extinguish."
+        },
+        {
+          "text": "extinguish",
+          "translationFa": "خاموش کردن",
+          "translationEn": "put out a fire",
+          "faReading": "ایکستینگوئیش",
+          "noteFa": "فقط برای put out the fire؛ out در بازگویی حذف می‌شود.",
+          "noteEn": "Only for put out the fire; omit out in this paraphrase."
+        }
       ]
     },
     {
@@ -2319,7 +2395,17 @@
         "text": "The child sat down beside his father.",
         "translationFa": "کودک کنار پدرش نشست.",
         "translationEn": "The child sat down beside his father."
-      }
+      },
+      "antonyms": [
+        {
+          "text": "up",
+          "translationFa": "بالا",
+          "translationEn": "toward a higher level",
+          "faReading": "آپ",
+          "noteFa": "تقابلِ سطح/جهت است؛ به‌تنهایی معادلِ مخالفِ همهٔ افعالِ عبارتی نیست.",
+          "noteEn": "A level/direction contrast, not an opposite for every phrasal construction."
+        }
+      ]
     },
     {
       "lexemeId": "en:weapon",
@@ -2522,6 +2608,16 @@
           "footerFa": "شکل‌های اصلی: fight – fought – fought",
           "footerEn": "Principal parts: fight – fought – fought"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "struggle",
+          "translationFa": "مبارزه کردن؛ تقلا کردن",
+          "translationEn": "make strenuous efforts against something",
+          "faReading": "اِسترَگِل",
+          "noteFa": "در مبارزهٔ عاطفی مناسب است؛ لزوماً درگیریِ جسمی نیست.",
+          "noteEn": "Fits emotional struggle without requiring physical combat."
+        }
       ]
     },
     {
@@ -2641,6 +2737,16 @@
           "footerFa": "شکل‌های اصلی: kill – killed – killed (regular)",
           "footerEn": "Principal parts: kill – killed – killed (regular)"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "disarm",
+          "translationFa": "خصومت را خنثی کردن",
+          "translationEn": "neutralize someone’s hostility",
+          "faReading": "دیس‌آرم",
+          "noteFa": "برای کلِ kill them with kindness؛ معنای بافتی، نه قتل و نه خلع سلاحِ قطعیِ فیزیکی.",
+          "noteEn": "For the whole kindness idiom; figurative neutralization, not killing or established physical disarming."
+        }
       ]
     },
     {
@@ -2676,7 +2782,25 @@
         "translationFa": "مهربانی او باعث شد دانش‌آموز جدید احساس کند پذیرفته شده است.",
         "translationEn": "Her kindness made the new student feel welcome."
       },
-      "plural": "kindnesses (acts); kindness (uncountable quality)"
+      "plural": "kindnesses (acts); kindness (uncountable quality)",
+      "synonyms": [
+        {
+          "text": "compassion",
+          "translationFa": "دلسوزی؛ مهربانی",
+          "translationEn": "sympathetic concern for others",
+          "faReading": "کِمپَشِن",
+          "noteFa": "بر درکِ رنجِ دیگری تأکید دارد؛ kindness عام‌تر است.",
+          "noteEn": "Emphasizes others’ suffering; kindness is broader."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "cruelty",
+          "translationFa": "سنگدلی",
+          "translationEn": "deliberate unkindness or causing pain",
+          "faReading": "کروئِلتی"
+        }
+      ]
     },
     {
       "lexemeId": "en:go",
@@ -2778,6 +2902,16 @@
           "footerFa": "شکل‌های اصلی: go – went – gone",
           "footerEn": "Principal parts: go – went – gone"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "proceed",
+          "translationFa": "پیش رفتن؛ ادامه دادن",
+          "translationEn": "continue or move forward",
+          "faReading": "پرِسید",
+          "noteFa": "برای go on/ahead یا پیشرفت؛ برای going to آینده جایگزین نیست.",
+          "noteEn": "For go on/ahead or progress, not future going to."
+        }
       ]
     },
     {
@@ -2795,7 +2929,17 @@
         "text": "The station is just ahead.",
         "translationFa": "ایستگاه درست جلوتر است.",
         "translationEn": "The station is just ahead."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "onward",
+          "translationFa": "به پیش",
+          "translationEn": "forward or further along",
+          "faReading": "آن‌وِرد",
+          "noteFa": "در go ahead دعوت به ادامه دادن است، نه رتبهٔ بالاتر.",
+          "noteEn": "For go ahead as encouragement to continue, not ranking."
+        }
+      ]
     },
     {
       "lexemeId": "en:now",
@@ -2812,7 +2956,17 @@
         "text": "The office is closed now.",
         "translationFa": "اداره الان بسته است.",
         "translationEn": "The office is closed now."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "currently",
+          "translationFa": "در حال حاضر",
+          "translationEn": "at the present time",
+          "faReading": "کِرِنتلی",
+          "noteFa": "رسمی‌تر؛ now همچنین گذار/تأکیدِ گفتاری دارد.",
+          "noteEn": "More formal; now can also mark a discourse shift."
+        }
+      ]
     },
     {
       "lexemeId": "en:run",
@@ -2913,6 +3067,16 @@
           "introEn": "running occurs at line-11; chasing shares its understood subject and auxiliary with the preceding line.",
           "footerFa": "شکل‌های اصلی: run – ran – run",
           "footerEn": "Principal parts: run – ran – run"
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "exhaust",
+          "translationFa": "مصرف کردن تا پایان",
+          "translationEn": "use up a supply",
+          "faReading": "ایگزوست",
+          "noteFa": "برای run out of time؛ exhaust our time ساختِ گذرا و کم‌محاوره‌تر است.",
+          "noteEn": "For run out of time; exhaust our time is transitive and less conversational."
         }
       ]
     },
@@ -3068,6 +3232,16 @@
           "footerFa": "شکل‌های اصلی: chase – chased – chased (regular)",
           "footerEn": "Principal parts: chase – chased – chased (regular)"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "pursue",
+          "translationFa": "دنبال کردن",
+          "translationEn": "follow in an effort to reach",
+          "faReading": "پِرسو",
+          "noteFa": "رسمی‌تر است و در پیگیریِ غیرجسمی هم می‌آید.",
+          "noteEn": "More formal and can describe nonphysical pursuit."
+        }
       ]
     },
     {
@@ -3103,7 +3277,25 @@
         "translationFa": "یک دروغ به اعتبار او آسیب زد.",
         "translationEn": "One lie damaged his reputation."
       },
-      "plural": "lies"
+      "plural": "lies",
+      "synonyms": [
+        {
+          "text": "falsehood",
+          "translationFa": "دروغ",
+          "translationEn": "an untrue statement",
+          "faReading": "فالس‌هود",
+          "noteFa": "رسمی‌تر است.",
+          "noteEn": "More formal."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "truth",
+          "translationFa": "حقیقت",
+          "translationEn": "what is true",
+          "faReading": "تروث"
+        }
+      ]
     },
     {
       "lexemeId": "en:everyday",
@@ -3120,7 +3312,17 @@
         "text": "Cooking is an everyday task for him.",
         "translationFa": "آشپزی برای او کاری روزمره است.",
         "translationEn": "Cooking is an everyday task for him."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "daily",
+          "translationFa": "هر روز؛ روزانه",
+          "translationEn": "each day",
+          "faReading": "دِیلی",
+          "noteFa": "برای کاربردِ قیدیِ منبع؛ املای معیارِ آن every day است.",
+          "noteEn": "For the source’s adverbial use, standardly spelled every day."
+        }
+      ]
     },
     {
       "lexemeId": "en:small",
@@ -3137,7 +3339,25 @@
         "text": "A small change improved the design.",
         "translationFa": "یک تغییر کوچک طرح را بهتر کرد.",
         "translationEn": "A small change improved the design."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "little",
+          "translationFa": "کوچک",
+          "translationEn": "small in size or amount",
+          "faReading": "لیتِل",
+          "noteFa": "در little piece اندازهٔ کوچک مطرح است.",
+          "noteEn": "For a little piece, describing size."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "large",
+          "translationFa": "بزرگ",
+          "translationEn": "great in size",
+          "faReading": "لارج"
+        }
+      ]
     },
     {
       "lexemeId": "en:piece",
@@ -3155,7 +3375,17 @@
         "translationFa": "او تکه‌ای نان خورد.",
         "translationEn": "She ate a piece of bread."
       },
-      "plural": "pieces"
+      "plural": "pieces",
+      "synonyms": [
+        {
+          "text": "fragment",
+          "translationFa": "تکه؛ پاره",
+          "translationEn": "a small part of a whole",
+          "faReading": "فرَگمِنت",
+          "noteFa": "fragment اغلب تکهٔ کوچک/جداشده می‌رساند.",
+          "noteEn": "Often a small or broken-off piece."
+        }
+      ]
     },
     {
       "lexemeId": "en:die",
@@ -3257,6 +3487,16 @@
           "footerFa": "شکل‌های اصلی: die – died – died (regular); dying, not dieing",
           "footerEn": "Principal parts: die – died – died (regular); dying, not dieing"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "fade",
+          "translationFa": "رو به زوال رفتن",
+          "translationEn": "gradually lose strength",
+          "faReading": "فِید",
+          "noteFa": "برای خاموش شدنِ احساس/بخشی از وجود؛ تدریجی است، نه مرگِ زیستی.",
+          "noteEn": "For feelings or a part of oneself fading, not biological death."
+        }
       ]
     },
     {
@@ -3274,7 +3514,15 @@
         "text": "Our manager always arrives early.",
         "translationFa": "مدیر ما همیشه زود می‌رسد.",
         "translationEn": "Our manager always arrives early."
-      }
+      },
+      "antonyms": [
+        {
+          "text": "never",
+          "translationFa": "هرگز",
+          "translationEn": "at no time",
+          "faReading": "نِوِر"
+        }
+      ]
     },
     {
       "lexemeId": "en:somebody",
@@ -3308,7 +3556,25 @@
         "text": "The guide is willing to answer questions.",
         "translationFa": "راهنما حاضر است به سؤال‌ها پاسخ بدهد.",
         "translationEn": "The guide is willing to answer questions."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "prepared",
+          "translationFa": "حاضر؛ مایل",
+          "translationEn": "ready to do something",
+          "faReading": "پریپِرد",
+          "noteFa": "prepared گاهی فقط آمادگی است؛ willing رضایت/تمایل هم دارد.",
+          "noteEn": "Prepared can mean readiness alone; willing includes consent/inclination."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "unwilling",
+          "translationFa": "بی‌میل",
+          "translationEn": "not willing",
+          "faReading": "آنوویلینگ"
+        }
+      ]
     },
     {
       "lexemeId": "en:right",
@@ -3325,7 +3591,27 @@
         "text": "Your answer is right this time.",
         "translationFa": "این بار جوابت درست است.",
         "translationEn": "Your answer is right this time."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "correct",
+          "translationFa": "درست",
+          "translationEn": "not mistaken",
+          "faReading": "کِرِکت",
+          "noteFa": "برای right صفت؛ right now/here قیدِ تأکید است.",
+          "noteEn": "For adjectival right, not emphatic right now/here."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "wrong",
+          "translationFa": "نادرست",
+          "translationEn": "not correct",
+          "faReading": "رانگ",
+          "noteFa": "تقابلِ صفتی، نه حقِ قانونی یا قیدِ دقیقاً.",
+          "noteEn": "Adjectival contrast, not a legal right or the adverb exactly."
+        }
+      ]
     },
     {
       "lexemeId": "en:your",
@@ -3448,7 +3734,25 @@
         "translationFa": "کتاب زندگی پس از جنگ را توصیف می‌کند.",
         "translationEn": "The book describes life after the war."
       },
-      "plural": "wars"
+      "plural": "wars",
+      "synonyms": [
+        {
+          "text": "conflict",
+          "translationFa": "درگیری؛ کشمکش",
+          "translationEn": "a serious dispute or struggle",
+          "faReading": "کانفلیکت",
+          "noteFa": "عام‌تر و ممکن است غیرنظامی باشد؛ در متن استعاری است.",
+          "noteEn": "Broader and possibly nonmilitary; figurative here."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "peace",
+          "translationFa": "صلح",
+          "translationEn": "absence of hostile conflict",
+          "faReading": "پیس"
+        }
+      ]
     },
     {
       "lexemeId": "en:in",
@@ -3483,7 +3787,27 @@
         "translationFa": "او دربارهٔ خشمش با دوستی صحبت کرد.",
         "translationEn": "She spoke about her anger with a friend."
       },
-      "plural": "anger (uncountable)"
+      "plural": "anger (uncountable)",
+      "synonyms": [
+        {
+          "text": "rage",
+          "translationFa": "خشمِ شدید",
+          "translationEn": "intense anger",
+          "faReading": "رِیج",
+          "noteFa": "شدیدتر از anger است.",
+          "noteEn": "Stronger than anger."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "calm",
+          "translationFa": "آرامش",
+          "translationEn": "absence of agitation",
+          "faReading": "کام",
+          "noteFa": "اسم است، نه صفتِ آرام.",
+          "noteEn": "A noun here, not the adjective calm."
+        }
+      ]
     },
     {
       "lexemeId": "en:ever",
@@ -3601,6 +3925,26 @@
           "introEn": "Was won refers to war in lines 19 and 33. Personal subjects are a mechanical paradigm, not equally natural uses: for people, win someone over normally expresses persuasion.",
           "footerFa": "شکل‌های اصلی: win – won – won. won هم گذشته و هم اسم مفعول است.",
           "footerEn": "Principal parts: win – won – won. Won is both the past and the participle."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "prevail",
+          "translationFa": "پیروز شدن",
+          "translationEn": "be victorious",
+          "faReading": "پریوِیل",
+          "noteFa": "ناگذراست؛ برای war was won باید ساخت به prevailing تغییر کند.",
+          "noteEn": "Intransitive; war was won needs a different construction."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "lose",
+          "translationFa": "باختن",
+          "translationEn": "fail to win",
+          "faReading": "لوز",
+          "noteFa": "برای بردنِ جنگ/درگیری، نه lose به معنایِ گم کردن.",
+          "noteEn": "For winning/losing a conflict, not losing an object."
         }
       ]
     },
@@ -3739,6 +4083,24 @@
           "footerFa": "شکل‌های اصلی: ignite – ignited – ignited؛ ing: igniting، با حذف e پایانی.",
           "footerEn": "Principal parts: ignite – ignited – ignited; drop final e in igniting."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "kindle",
+          "translationFa": "برافروختن",
+          "translationEn": "start a fire or feeling",
+          "faReading": "کیندِل",
+          "noteFa": "کمی ادبی‌تر؛ برای آتش و احساس هر دو می‌آید.",
+          "noteEn": "Slightly literary; applies to fire and feelings."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "extinguish",
+          "translationFa": "خاموش کردن",
+          "translationEn": "put out fire or intense feeling",
+          "faReading": "ایکستینگوئیش"
+        }
       ]
     },
     {
@@ -3756,7 +4118,17 @@
         "text": "The next bus arrives at ten.",
         "translationFa": "اتوبوس بعدی ساعت ده می‌رسد.",
         "translationEn": "The next bus arrives at ten."
-      }
+      },
+      "antonyms": [
+        {
+          "text": "previous",
+          "translationFa": "قبلی",
+          "translationEn": "immediately before",
+          "faReading": "پریویِس",
+          "noteFa": "برای ترتیبِ زمانی؛ next person به انتخابِ بعدی هم اشاره دارد.",
+          "noteEn": "For temporal order; next person can also denote the next choice."
+        }
+      ]
     }
   ],
   "grammar": [
@@ -3777,10 +4149,22 @@
       "lineIds": [
         "line-2",
         "line-5",
+        "line-6",
+        "line-8",
+        "line-9",
         "line-12",
         "line-13",
         "line-14",
-        "line-16"
+        "line-16",
+        "line-22",
+        "line-23",
+        "line-25",
+        "line-26",
+        "line-30",
+        "line-36",
+        "line-37",
+        "line-39",
+        "line-40"
       ],
       "takeawayFa": "فاعل را با مفعول و صفت ملکی را با ضمیر ملکی اشتباه نگیر.",
       "takeawayEn": "Separate subject/object case and determiner/pronoun possession.",
@@ -3936,7 +4320,11 @@
         "line-16",
         "line-17",
         "line-19",
-        "line-21"
+        "line-21",
+        "line-30",
+        "line-31",
+        "line-33",
+        "line-35"
       ],
       "takeawayFa": "برای تشخیص نقش be، به واژهٔ پس از آن نگاه کن.",
       "takeawayEn": "Identify be by what follows it.",
@@ -4286,7 +4674,8 @@
       "lineIds": [
         "line-11",
         "line-12",
-        "line-21"
+        "line-21",
+        "line-35"
       ],
       "takeawayFa": "am/is/are + ing؛ run → running.",
       "takeawayEn": "Use am/is/are + -ing; run becomes running.",
@@ -4314,8 +4703,22 @@
       "lineIds": [
         "line-4",
         "line-5",
+        "line-6",
+        "line-8",
+        "line-9",
         "line-10",
-        "line-20"
+        "line-20",
+        "line-22",
+        "line-23",
+        "line-25",
+        "line-26",
+        "line-27",
+        "line-34",
+        "line-36",
+        "line-37",
+        "line-39",
+        "line-40",
+        "line-41"
       ],
       "takeawayFa": "امر با شکل پایه ساخته می‌شود و معمولاً فاعل آشکار ندارد.",
       "takeawayEn": "An imperative uses a base verb and usually no overt subject.",
@@ -4370,10 +4773,22 @@
         "line-1",
         "line-4",
         "line-5",
+        "line-6",
+        "line-8",
+        "line-9",
         "line-11",
         "line-13",
         "line-16",
-        "line-18"
+        "line-18",
+        "line-22",
+        "line-23",
+        "line-25",
+        "line-26",
+        "line-30",
+        "line-36",
+        "line-37",
+        "line-39",
+        "line-40"
       ],
       "takeawayFa": "a با مفرد قابل‌شمارش؛ the برای مرجع مشخص؛ no یعنی هیچ.",
       "takeawayEn": "Use a with a singular count noun, the for a definite reference, no for not any.",
@@ -4430,10 +4845,22 @@
         "line-3",
         "line-4",
         "line-5",
+        "line-6",
+        "line-8",
+        "line-9",
         "line-11",
         "line-13",
         "line-18",
-        "line-20"
+        "line-20",
+        "line-22",
+        "line-23",
+        "line-25",
+        "line-26",
+        "line-34",
+        "line-36",
+        "line-37",
+        "line-39",
+        "line-40"
       ],
       "takeawayFa": "معنی حرف اضافه را ترکیب تعیین می‌کند.",
       "takeawayEn": "A preposition’s meaning depends on its combination.",
@@ -4518,7 +4945,11 @@
         "line-10",
         "line-14",
         "line-19",
-        "line-21"
+        "line-21",
+        "line-27",
+        "line-33",
+        "line-35",
+        "line-41"
       ],
       "takeawayFa": "next time می‌تواند مستقیماً با فاعل و فعل ادامه یابد.",
       "takeawayEn": "Next time can directly introduce a subject and verb.",
@@ -4546,10 +4977,23 @@
       "lineIds": [
         "line-3",
         "line-5",
+        "line-6",
+        "line-8",
+        "line-9",
         "line-11",
         "line-15",
         "line-17",
-        "line-21"
+        "line-21",
+        "line-22",
+        "line-23",
+        "line-25",
+        "line-26",
+        "line-31",
+        "line-35",
+        "line-36",
+        "line-37",
+        "line-39",
+        "line-40"
       ],
       "takeawayFa": "آپستروف را با نقش دستوری بخوان، نه فقط شکل ظاهری.",
       "takeawayEn": "Interpret an apostrophe through syntax.",
@@ -4746,7 +5190,9 @@
       },
       "lineIds": [
         "line-20",
-        "line-21"
+        "line-21",
+        "line-34",
+        "line-35"
       ],
       "takeawayFa": "صورت شعری را از الگوی معیار جدا بشناس.",
       "takeawayEn": "Distinguish the lyric form from ordinary standard prose.",
@@ -4804,9 +5250,23 @@
       "lineIds": [
         "line-4",
         "line-5",
+        "line-6",
+        "line-8",
+        "line-9",
         "line-16",
         "line-17",
-        "line-20"
+        "line-20",
+        "line-22",
+        "line-23",
+        "line-25",
+        "line-26",
+        "line-30",
+        "line-31",
+        "line-34",
+        "line-36",
+        "line-37",
+        "line-39",
+        "line-40"
       ],
       "takeawayFa": "استعارهٔ جنگ را به دستورِ خشونت تبدیل نکن.",
       "takeawayEn": "Do not read the conflict metaphor as a violent instruction.",
@@ -4865,7 +5325,12 @@
         "line-10",
         "line-11",
         "line-18",
-        "line-20"
+        "line-20",
+        "line-24",
+        "line-27",
+        "line-34",
+        "line-38",
+        "line-41"
       ],
       "takeawayFa": "برای فعل عبارتی، معنای کل و جای مفعول را با هم یاد بگیر.",
       "takeawayEn": "Learn both the meaning and object placement of a phrasal verb.",
@@ -7210,6 +7675,70 @@
       "context": "You ____ it, I know it, yeah",
       "accepted": [
         "know"
+      ]
+    },
+    {
+      "id": "migration-syn-chase",
+      "type": "choice",
+      "skillFa": "مترادف و متضاد",
+      "skillEn": "Synonyms and antonyms",
+      "promptFa": "مترادف «chase» در معنای همین سطر کدام است؟",
+      "promptEn": "Which is a synonym of chase in this line’s sense?",
+      "options": [
+        {
+          "id": "option-1",
+          "fa": "forgive",
+          "en": "forgive"
+        },
+        {
+          "id": "option-2",
+          "fa": "pursue",
+          "en": "pursue"
+        },
+        {
+          "id": "option-3",
+          "fa": "doubt",
+          "en": "doubt"
+        }
+      ],
+      "correctId": "option-2",
+      "explanationFa": "chase = دنبال کردن؛ pursue = دنبال کردن. این دو معنای نزدیک دارند. رسمی‌تر است و در پیگیریِ غیرجسمی هم می‌آید.",
+      "explanationEn": "chase: chase; pursue: follow in an effort to reach. They have similar meanings here. More formal and can describe nonphysical pursuit.",
+      "lineId": "line-12",
+      "relatedLexemeIds": [
+        "en:chase"
+      ]
+    },
+    {
+      "id": "migration-ant-nasty",
+      "type": "choice",
+      "skillFa": "مترادف و متضاد",
+      "skillEn": "Synonyms and antonyms",
+      "promptFa": "متضاد «nasty» در معنای همین سطر کدام است؟",
+      "promptEn": "Which is an antonym of nasty in this line’s sense?",
+      "options": [
+        {
+          "id": "option-1",
+          "fa": "fragile",
+          "en": "fragile"
+        },
+        {
+          "id": "option-2",
+          "fa": "quiet",
+          "en": "quiet"
+        },
+        {
+          "id": "option-3",
+          "fa": "pleasant",
+          "en": "pleasant"
+        }
+      ],
+      "correctId": "option-3",
+      "explanationFa": "nasty = ناخوشایند؛ pleasant = خوشایند. این دو در این بافت تقابل دارند.",
+      "explanationEn": "nasty: unpleasant; pleasant: agreeable. They contrast in this sense.",
+      "lineId": "line-1",
+      "relatedLexemeIds": [
+        "en:nasty"
       ]
     }
   ],
