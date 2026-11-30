@@ -6,9 +6,9 @@
   "title": "My Mind & Me",
   "artist": "Selena Gomez",
   "level": "B2",
-  "createdAt": "2026-11-27T15:13:03Z",
-  "generator": "Reedance content agent",
-  "notes": "کلِ ۳۲ سطر غیرساختاری با تکرارها و هم‌خوانی حفظ شد؛ هیچ سطر بیشتر از ۱۴ واژه یا زبان دیگر ندارد. Ah آوای بی‌پیوند است و باقی واژه‌های آموزشی پیوند دارند. part to my story و sweep under the table عینِ منبع حفظ شده‌اند؛ نثرِ معمول‌تر part of و اصطلاحِ مرسوم‌تر under the rug/carpet جدا آموزش داده شده‌اند، نه اینکه خام اصلاح شود. Never check جملهٔ امری علیهِ مراقبت نیست؛ فاعل از people/they فهمیده می‌شود. My mind and me گروه مستقلِ عنوانی و شخصیت‌پردازی است؛ قاعدهٔ فاعلِ رسمی My mind and I توضیح داده شده و تشخیصِ بالینی یا هویتِ چندگانه ادعا نشده است. get along، feel heard، crash and burn و pull back the curtain با معنای بافتی و لفظی توضیح دارند. somebody با they مفرد و مطابقتِ sees در شرط آموزش داده شده است. heard اسم مفعول در متمم feel و lost صفت است؛ show و mind در این متن اسم‌اند. اشارهٔ دشواریِ نفس کشیدن به علتِ پزشکیِ قطعی تعبیر نشده؛ متن دربارهٔ تجربهٔ راوی است، نه راهنمای درمان. داستان مستقل دربارهٔ مجریِ سابقِ رادیو و انتخابِ داوطلبانهٔ بخش کوتاهی از روایتش برای گروه نوشتن است؛ حریم خصوصی و حقِ نخواندن رعایت می‌شود و جلسه درمان یا تضمینِ بهبود معرفی نشده است. CEFR تحریری است؛ صوت و لیریک رسمی تطبیق داده نشده و حقوق لیریک تأیید نشده است.",
+  "createdAt": "2026-11-27T18:15:00Z",
+  "generator": "Arena Reedance content migration agent 2.0",
+  "notes": "کلِ ۳۲ سطر غیرساختاری با تکرارها و هم‌خوانی حفظ شد؛ هیچ سطر بیشتر از ۱۴ واژه یا زبان دیگر ندارد. Ah آوای بی‌پیوند است و باقی واژه‌های آموزشی پیوند دارند. part to my story و sweep under the table عینِ منبع حفظ شده‌اند؛ نثرِ معمول‌تر part of و اصطلاحِ مرسوم‌تر under the rug/carpet جدا آموزش داده شده‌اند، نه اینکه خام اصلاح شود. Never check جملهٔ امری علیهِ مراقبت نیست؛ فاعل از people/they فهمیده می‌شود. My mind and me گروه مستقلِ عنوانی و شخصیت‌پردازی است؛ قاعدهٔ فاعلِ رسمی My mind and I توضیح داده شده و تشخیصِ بالینی یا هویتِ چندگانه ادعا نشده است. get along، feel heard، crash and burn و pull back the curtain با معنای بافتی و لفظی توضیح دارند. somebody با they مفرد و مطابقتِ sees در شرط آموزش داده شده است. heard اسم مفعول در متمم feel و lost صفت است؛ show و mind در این متن اسم‌اند. اشارهٔ دشواریِ نفس کشیدن به علتِ پزشکیِ قطعی تعبیر نشده؛ متن دربارهٔ تجربهٔ راوی است، نه راهنمای درمان. داستان مستقل دربارهٔ مجریِ سابقِ رادیو و انتخابِ داوطلبانهٔ بخش کوتاهی از روایتش برای گروه نوشتن است؛ حریم خصوصی و حقِ نخواندن رعایت می‌شود و جلسه درمان یا تضمینِ بهبود معرفی نشده است. CEFR تحریری است؛ صوت و لیریک رسمی تطبیق داده نشده و حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/My Mind & Me.txt",
@@ -1851,7 +1851,16 @@
         "text": "Our manager always arrives early.",
         "translationFa": "مدیر ما همیشه زود می‌رسد.",
         "translationEn": "Our manager always arrives early."
-      }
+      },
+      "antonyms": [
+        {
+          "text": "never",
+          "translationFa": "هرگز",
+          "translationEn": "at no time",
+          "faReading": "نِوِر",
+          "lexemeId": "en:never"
+        }
+      ]
     },
     {
       "lexemeId": "en:and",
@@ -1885,7 +1894,17 @@
         "text": "Please bring the book back tomorrow.",
         "translationFa": "لطفاً فردا کتاب را برگردان.",
         "translationEn": "Please bring the book back tomorrow."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "backward",
+          "translationFa": "به عقب",
+          "translationEn": "toward a former position",
+          "faReading": "بَکوِرد",
+          "noteFa": "در pull back جهتِ عقب؛ در get/bring back بازگشت به وضعیتِ پیشین است.",
+          "noteEn": "Backward for pull back; get/bring back instead restores a previous state."
+        }
+      ]
     },
     {
       "lexemeId": "en:be",
@@ -2003,6 +2022,16 @@
           "introEn": "These occurrences have no independent person/tense. Sweep coordinates with hide under tried to; crash/burn/break are nominalized -ing activities. Rows compare possible understood subjects, not invented finite conjugations.",
           "footerFa": "breathe – breathed – breathed.",
           "footerEn": "Principal parts: breathe – breathed – breathed."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "respire",
+          "translationFa": "تنفس کردن",
+          "translationEn": "draw air in and out",
+          "faReading": "ریسپایِر",
+          "noteFa": "فنی و بسیار رسمی‌تر از breathe است.",
+          "noteEn": "Technical and much more formal than breathe."
         }
       ]
     },
@@ -2122,6 +2151,16 @@
           "introEn": "Would/will/can takes a base verb without third-person -s; infer modality from context rather than automatically reading past time.",
           "footerFa": "change – changed – changed.",
           "footerEn": "Principal parts: change – changed – changed."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "alter",
+          "translationFa": "تغییر دادن",
+          "translationEn": "make different",
+          "faReading": "آلتِر",
+          "noteFa": "کمی رسمی‌تر؛ لزوماً تغییرِ کامل نیست.",
+          "noteEn": "Slightly more formal; need not mean a complete change."
         }
       ]
     },
@@ -2391,6 +2430,16 @@
           "footerFa": "feel – felt – felt.",
           "footerEn": "Principal parts: feel – felt – felt."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "sense",
+          "translationFa": "حس کردن",
+          "translationEn": "perceive or experience",
+          "faReading": "سِنس",
+          "noteFa": "برای ادراکِ احساس؛ feel good / feel like ساختِ یکسانی با sense ندارد.",
+          "noteEn": "For perceiving a feeling; feel good/feel like use different syntax."
+        }
       ]
     },
     {
@@ -2492,6 +2541,16 @@
           "introEn": "These occurrences have no independent person/tense. Sweep coordinates with hide under tried to; crash/burn/break are nominalized -ing activities. Rows compare possible understood subjects, not invented finite conjugations.",
           "footerFa": "fight – fought – fought.",
           "footerEn": "Principal parts: fight – fought – fought."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "struggle",
+          "translationFa": "مبارزه کردن؛ تقلا کردن",
+          "translationEn": "make strenuous efforts against something",
+          "faReading": "اِسترَگِل",
+          "noteFa": "در مبارزهٔ عاطفی مناسب است؛ لزوماً درگیریِ جسمی نیست.",
+          "noteEn": "Fits emotional struggle without requiring physical combat."
         }
       ]
     },
@@ -2595,6 +2654,24 @@
           "footerFa": "get – got – gotten (US) / got (UK).",
           "footerEn": "Principal parts: get – got – gotten (US) / got (UK)."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "become",
+          "translationFa": "شدن",
+          "translationEn": "come to be",
+          "faReading": "بیکام",
+          "noteFa": "برای gets hard to breathe؛ hard در بازگویی می‌ماند.",
+          "noteEn": "For gets hard to breathe; retain hard."
+        },
+        {
+          "text": "agree",
+          "translationFa": "کنار آمدن؛ توافق داشتن",
+          "translationEn": "be in harmony",
+          "faReading": "اِگری",
+          "noteFa": "برای get along در بافتِ ذهن و خود؛ agree تمامِ سازگاریِ رابطه را نمی‌رساند.",
+          "noteEn": "For get along; agree is narrower than sustained harmony."
+        }
       ]
     },
     {
@@ -2612,7 +2689,27 @@
         "text": "The question was hard to answer honestly.",
         "translationFa": "پاسخِ صادقانه دادن به آن پرسش دشوار بود.",
         "translationEn": "The question was hard to answer honestly."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "difficult",
+          "translationFa": "دشوار",
+          "translationEn": "requiring effort",
+          "faReading": "دیفیکِلت",
+          "noteFa": "برای hard to breathe/find؛ hard در falling hard قیدِ شدت است.",
+          "noteEn": "For hard to breathe/find; falling hard uses a degree adverb."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "easy",
+          "translationFa": "آسان",
+          "translationEn": "not difficult",
+          "faReading": "ایزی",
+          "noteFa": "تقابل برای دشواری، نه شدتِ falling hard.",
+          "noteEn": "Opposite for difficulty, not the intensity in falling hard."
+        }
+      ]
     },
     {
       "lexemeId": "en:hear",
@@ -2797,6 +2894,16 @@
           "footerFa": "hear – heard – heard.",
           "footerEn": "Principal parts: hear – heard – heard."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "perceive",
+          "translationFa": "شنیدن؛ دریافت کردن",
+          "translationEn": "be aware of sound",
+          "faReading": "پِرسیو",
+          "noteFa": "رسمی‌تر و عام‌تر است؛ اینجا دریافتِ شنیداری، نه ناخواسته شنیدن.",
+          "noteEn": "Formal and broader; auditory perception here, not necessarily overhearing."
+        }
       ]
     },
     {
@@ -2899,6 +3006,24 @@
           "footerFa": "hide – hid – hidden.",
           "footerEn": "Principal parts: hide – hid – hidden."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "conceal",
+          "translationFa": "پنهان کردن",
+          "translationEn": "keep from being seen or known",
+          "faReading": "کِنسیل",
+          "noteFa": "رسمی‌تر است.",
+          "noteEn": "More formal."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "reveal",
+          "translationFa": "آشکار کردن",
+          "translationEn": "make visible or known",
+          "faReading": "ریویل"
+        }
       ]
     },
     {
@@ -2984,7 +3109,17 @@
         "text": "I just need a quiet minute.",
         "translationFa": "فقط به یک دقیقه آرامش نیاز دارم.",
         "translationEn": "I just need a quiet minute."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "simply",
+          "translationFa": "صرفاً",
+          "translationEn": "merely or only",
+          "faReading": "سیمپلی",
+          "noteFa": "برای just قیدی، نه just به معنیِ عادل.",
+          "noteEn": "For focusing just, not the adjective fair."
+        }
+      ]
     },
     {
       "lexemeId": "en:know",
@@ -3169,6 +3304,16 @@
           "footerFa": "know – knew – known.",
           "footerEn": "Principal parts: know – knew – known."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "understand",
+          "translationFa": "فهمیدن",
+          "translationEn": "grasp or be aware of",
+          "faReading": "آندِرستَند",
+          "noteFa": "understand بر درک تأکید دارد؛ know می‌تواند آشناییِ شخصی هم باشد.",
+          "noteEn": "Understand stresses comprehension; know may also mean personal acquaintance."
+        }
       ]
     },
     {
@@ -3187,7 +3332,17 @@
         "translationFa": "زندگی در این شهر آرام است.",
         "translationEn": "Life in this town is peaceful."
       },
-      "plural": "lives"
+      "plural": "lives",
+      "antonyms": [
+        {
+          "text": "death",
+          "translationFa": "مرگ",
+          "translationEn": "the end of life",
+          "faReading": "دِث",
+          "noteFa": "تقابلِ زیستی؛ کاربردِ رابطه/دردسرِ مرگ‌آسا استعاری است.",
+          "noteEn": "Biological contrast; relationship/death-of-me uses are figurative."
+        }
+      ]
     },
     {
       "lexemeId": "en:like",
@@ -3221,7 +3376,17 @@
         "text": "Leave a little space between the boxes.",
         "translationFa": "بین جعبه‌ها کمی فاصله بگذار.",
         "translationEn": "Leave a little space between the boxes."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "slight",
+          "translationFa": "اندک",
+          "translationEn": "small in degree",
+          "faReading": "اسلایت",
+          "noteFa": "صفت است؛ a little در جایگاه قیدی با slightly بازگویی می‌شود.",
+          "noteEn": "Adjective; adverbial a little corresponds to slightly."
+        }
+      ]
     },
     {
       "lexemeId": "en:look",
@@ -3323,6 +3488,16 @@
           "footerFa": "look – looked – looked.",
           "footerEn": "Principal parts: look – looked – looked."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "gaze",
+          "translationFa": "نگاه کردن",
+          "translationEn": "direct one’s eyes steadily",
+          "faReading": "گِیز",
+          "noteFa": "gaze نگاهِ طولانی‌تر است و معمولاً at می‌گیرد.",
+          "noteEn": "Gaze implies a longer look and usually takes at."
+        }
       ]
     },
     {
@@ -3340,7 +3515,17 @@
         "text": "Maybe the next train will be quieter.",
         "translationFa": "شاید قطار بعدی خلوت‌تر باشد.",
         "translationEn": "Maybe the next train will be quieter."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "perhaps",
+          "translationFa": "شاید",
+          "translationEn": "possibly",
+          "faReading": "پِرهَپس",
+          "noteFa": "کمی رسمی‌تر است.",
+          "noteEn": "Slightly more formal."
+        }
+      ]
     },
     {
       "lexemeId": "en:me",
@@ -3375,7 +3560,17 @@
         "translationFa": "پیاده‌روی آرام کمک کرد ذهنش روشن‌تر شود.",
         "translationEn": "A quiet walk helped clear her mind."
       },
-      "plural": "minds"
+      "plural": "minds",
+      "synonyms": [
+        {
+          "text": "psyche",
+          "translationFa": "ذهن؛ روان",
+          "translationEn": "a person’s mental life",
+          "faReading": "سایکی",
+          "noteFa": "رسمی‌تر و گسترده‌تر است؛ تشخیصِ پزشکی نیست.",
+          "noteEn": "More formal and broader; not a diagnosis."
+        }
+      ]
     },
     {
       "lexemeId": "en:more",
@@ -3392,7 +3587,15 @@
         "text": "We need more chairs for the meeting.",
         "translationFa": "برای جلسه به صندلی‌های بیشتری نیاز داریم.",
         "translationEn": "We need more chairs for the meeting."
-      }
+      },
+      "antonyms": [
+        {
+          "text": "less",
+          "translationFa": "کمتر",
+          "translationEn": "a smaller degree or amount",
+          "faReading": "لِس"
+        }
+      ]
     },
     {
       "lexemeId": "en:my",
@@ -3426,7 +3629,16 @@
         "text": "She never parks in front of the gate.",
         "translationFa": "او هیچ‌وقت جلوی در پارک نمی‌کند.",
         "translationEn": "She never parks in front of the gate."
-      }
+      },
+      "antonyms": [
+        {
+          "text": "always",
+          "translationFa": "همیشه",
+          "translationEn": "at all times",
+          "faReading": "آلوِیز",
+          "lexemeId": "en:always"
+        }
+      ]
     },
     {
       "lexemeId": "en:not",
@@ -3460,7 +3672,17 @@
         "text": "The office is closed now.",
         "translationFa": "اداره الان بسته است.",
         "translationEn": "The office is closed now."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "currently",
+          "translationFa": "در حال حاضر",
+          "translationEn": "at the present time",
+          "faReading": "کِرِنتلی",
+          "noteFa": "رسمی‌تر؛ now همچنین گذار/تأکیدِ گفتاری دارد.",
+          "noteEn": "More formal; now can also mark a discourse shift."
+        }
+      ]
     },
     {
       "lexemeId": "en:of",
@@ -3545,7 +3767,17 @@
         "text": "This is the only key to the gate.",
         "translationFa": "این تنها کلید دروازه است.",
         "translationEn": "This is the only key to the gate."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "merely",
+          "translationFa": "فقط؛ صرفاً",
+          "translationEn": "only and nothing more",
+          "faReading": "میرلی",
+          "noteFa": "در it’s only my mind and me؛ بارِ کم‌اهمیت‌کردنِ merely قطعی نیست.",
+          "noteEn": "For it’s only my mind and me; merely can sound minimizing."
+        }
+      ]
     },
     {
       "lexemeId": "en:pull",
@@ -3646,6 +3878,26 @@
           "introEn": "Future-referring if-clauses also use present simple; get means become or get along depending on its complement.",
           "footerFa": "pull – pulled – pulled.",
           "footerEn": "Principal parts: pull – pulled – pulled."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "draw",
+          "translationFa": "به سوی خود کشیدن",
+          "translationEn": "move something toward oneself",
+          "faReading": "درا",
+          "noteFa": "در pull close/back؛ draw نیز به ساختِ جهت نیاز دارد.",
+          "noteEn": "For pull close/back; draw also needs directional context."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "push",
+          "translationFa": "هل دادن",
+          "translationEn": "move away by pressure",
+          "faReading": "پوش",
+          "noteFa": "در جهتِ حرکتِ جسم/احساس؛ استعاره بافت را حفظ می‌کند.",
+          "noteEn": "Directional contrast; the emotional metaphor remains contextual."
         }
       ]
     },
@@ -3832,6 +4084,16 @@
           "footerFa": "see – saw – seen.",
           "footerEn": "Principal parts: see – saw – seen."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "perceive",
+          "translationFa": "دیدن؛ درک کردن",
+          "translationEn": "become aware through sight or understanding",
+          "faReading": "پِرسیو",
+          "noteFa": "رسمی‌تر و گسترده‌تر از دیدنِ ساده است.",
+          "noteEn": "More formal and broader than ordinary seeing."
+        }
       ]
     },
     {
@@ -3850,7 +4112,17 @@
         "translationFa": "نمایش رایگان تماشاگران زیادی جذب کرد.",
         "translationEn": "The free show attracted a large audience."
       },
-      "plural": "shows"
+      "plural": "shows",
+      "synonyms": [
+        {
+          "text": "spectacle",
+          "translationFa": "نمایشِ تماشایی",
+          "translationEn": "something presented for people to watch",
+          "faReading": "اِسپِکتِکِل",
+          "noteFa": "برای free show؛ گاهی بارِ تماشای رنجِ شخص دارد.",
+          "noteEn": "For free show; can suggest making a spectacle of someone’s pain."
+        }
+      ]
     },
     {
       "lexemeId": "en:so",
@@ -3935,7 +4207,17 @@
         "text": "Read the message and then call me.",
         "translationFa": "پیام را بخوان و بعد به من زنگ بزن.",
         "translationEn": "Read the message and then call me."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "afterward",
+          "translationFa": "پس از آن",
+          "translationEn": "at a later time",
+          "faReading": "اَفتِروِرد",
+          "noteFa": "در توالیِ رخدادها؛ then در نتیجهٔ شرط نیز می‌آید.",
+          "noteEn": "For event sequence; conditional then can mean in that case."
+        }
+      ]
     },
     {
       "lexemeId": "en:they",
@@ -4087,6 +4369,16 @@
           "introEn": "Future-referring if-clauses also use present simple; get means become or get along depending on its complement.",
           "footerFa": "want – wanted – wanted.",
           "footerEn": "Principal parts: want – wanted – wanted."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "desire",
+          "translationFa": "خواستن",
+          "translationEn": "wish for",
+          "faReading": "دیزایِر",
+          "noteFa": "رسمی‌تر و گاهی شدیدتر از want است.",
+          "noteEn": "More formal and sometimes stronger than want."
         }
       ]
     },
@@ -4375,6 +4667,16 @@
           "footerFa": "try – tried – tried.",
           "footerEn": "Principal parts: try – tried – tried."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "attempt",
+          "translationFa": "تلاش کردن",
+          "translationEn": "make an effort",
+          "faReading": "اِتِمپت",
+          "noteFa": "برای تلاش؛ try on لباس، پوشیدنِ آزمایشی است و جدا توضیح دارد.",
+          "noteEn": "For trying as effort, not trying on clothes."
+        }
       ]
     },
     {
@@ -4476,6 +4778,16 @@
           "introEn": "These occurrences have no independent person/tense. Sweep coordinates with hide under tried to; crash/burn/break are nominalized -ing activities. Rows compare possible understood subjects, not invented finite conjugations.",
           "footerFa": "burn – burned/burnt – burned/burnt.",
           "footerEn": "Principal parts: burn – burned/burnt – burned/burnt."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "fail",
+          "translationFa": "شکست خوردن",
+          "translationEn": "be unsuccessful",
+          "faReading": "فِیل",
+          "noteFa": "در crash and burn تصویرِ شکستِ شدید است؛ نه فقط سوختنِ فیزیکی.",
+          "noteEn": "For crash and burn as major failure, not just combustion."
         }
       ]
     },
@@ -4579,6 +4891,16 @@
           "footerFa": "break – broke – broken.",
           "footerEn": "Principal parts: break – broke – broken."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "collapse",
+          "translationFa": "از هم پاشیدن",
+          "translationEn": "break down under pressure",
+          "faReading": "کِلَپس",
+          "noteFa": "برای breaking اسم‌شده در شبکهٔ فشارِ عاطفی؛ فعلِ واژه‌نامه‌ای آمده است.",
+          "noteEn": "For nominalized breaking in the emotional-pressure image; dictionary-form verb."
+        }
       ]
     },
     {
@@ -4631,7 +4953,15 @@
         "translationFa": "این بخشِ کتاب سفر را توضیح می‌دهد.",
         "translationEn": "This part of the book explains the journey."
       },
-      "plural": "parts"
+      "plural": "parts",
+      "synonyms": [
+        {
+          "text": "section",
+          "translationFa": "بخش",
+          "translationEn": "a distinct portion of a whole",
+          "faReading": "سِکشِن"
+        }
+      ]
     },
     {
       "lexemeId": "en:story",
@@ -4649,7 +4979,17 @@
         "translationFa": "سرگذشتش کمک کرد تصمیم را بفهمیم.",
         "translationEn": "Her story helped us understand the decision."
       },
-      "plural": "stories"
+      "plural": "stories",
+      "synonyms": [
+        {
+          "text": "account",
+          "translationFa": "روایت؛ شرح",
+          "translationEn": "a description of events",
+          "faReading": "اِکاونت",
+          "noteFa": "واقع‌گراتر از داستانِ تخیلی است؛ روایتِ شخصی را می‌رساند.",
+          "noteEn": "Suggests an account of events rather than necessarily fiction."
+        }
+      ]
     },
     {
       "lexemeId": "en:glory",
@@ -4667,7 +5007,17 @@
         "translationFa": "پس از مسابقهٔ نهایی اعضای گروه در افتخار شریک شدند.",
         "translationEn": "The team shared the glory after the final match."
       },
-      "plural": "glory (honor, uncountable); glories (splendid things)"
+      "plural": "glory (honor, uncountable); glories (splendid things)",
+      "synonyms": [
+        {
+          "text": "fame",
+          "translationFa": "شهرت",
+          "translationEn": "being widely known",
+          "faReading": "فِیم",
+          "noteFa": "برای پنهان شدن پشتِ شهرت؛ glory می‌تواند شکوه/افتخار هم باشد.",
+          "noteEn": "For hiding behind fame; glory also includes splendor/honor."
+        }
+      ]
     },
     {
       "lexemeId": "en:sweep",
@@ -4769,6 +5119,16 @@
           "footerFa": "sweep – swept – swept.",
           "footerEn": "Principal parts: sweep – swept – swept."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "brush",
+          "translationFa": "کنار زدن؛ جارو کردن",
+          "translationEn": "move aside with a sweeping motion",
+          "faReading": "براش",
+          "noteFa": "برای استعارهٔ پنهان/کنار زدن؛ brush it aside با under the table یکسان نیست.",
+          "noteEn": "For brushing aside figuratively; syntax differs from under the table."
+        }
       ]
     },
     {
@@ -4821,7 +5181,17 @@
         "text": "Sometimes the office closes early.",
         "translationFa": "گاهی اداره زود تعطیل می‌شود.",
         "translationEn": "Sometimes the office closes early."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "occasionally",
+          "translationFa": "گاهی",
+          "translationEn": "from time to time",
+          "faReading": "اِکِیژِنِلی",
+          "noteFa": "occasionally اغلب بسامدِ کمتری می‌رساند.",
+          "noteEn": "Occasionally often suggests lower frequency."
+        }
+      ]
     },
     {
       "lexemeId": "en:accident",
@@ -4857,7 +5227,17 @@
         "translationFa": "یک نفر ماند تا برای تمیزکاری کمک کند.",
         "translationEn": "One person stayed to help us clean."
       },
-      "plural": "people (usual); persons (formal/legal)"
+      "plural": "people (usual); persons (formal/legal)",
+      "synonyms": [
+        {
+          "text": "individual",
+          "translationFa": "فرد",
+          "translationEn": "a single human being",
+          "faReading": "ایندیویجوئِل",
+          "noteFa": "رسمی‌تر است.",
+          "noteEn": "More formal."
+        }
+      ]
     },
     {
       "lexemeId": "en:pass",
@@ -4958,6 +5338,16 @@
           "introEn": "Be + -ing forms the continuous. In I’m constantly / Tryna …, the adverb and verb span lines; tryna reduces trying to.",
           "footerFa": "pass – passed – passed.",
           "footerEn": "Principal parts: pass – passed – passed."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "go past",
+          "translationFa": "از کنار گذشتن",
+          "translationEn": "move past something",
+          "faReading": "گو پَست",
+          "noteFa": "برای passing an accident؛ نوعِ حرکت پیاده/سواره تعیین نشده است.",
+          "noteEn": "For passing an accident without specifying walking or driving."
         }
       ]
     },
@@ -5061,6 +5451,16 @@
           "footerFa": "check – checked – checked.",
           "footerEn": "Principal parts: check – checked – checked."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "inquire",
+          "translationFa": "جویا شدن",
+          "translationEn": "ask to find out how someone is",
+          "faReading": "اینکوایِر",
+          "noteFa": "در check on a person؛ inquire about someone ساختِ جایگزین است.",
+          "noteEn": "For check on a person; use inquire about someone."
+        }
       ]
     },
     {
@@ -5096,7 +5496,27 @@
         "text": "The museum offers a free tour on Fridays.",
         "translationFa": "موزه جمعه‌ها گردشِ رایگان ارائه می‌دهد.",
         "translationEn": "The museum offers a free tour on Fridays."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "complimentary",
+          "translationFa": "رایگان",
+          "translationEn": "provided without payment",
+          "faReading": "کامپلی‌مِنتِری",
+          "noteFa": "برای free show؛ رسمی‌تر و مربوط به هزینه است، نه آزادی.",
+          "noteEn": "For free show; formal and about cost, not liberty."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "paid",
+          "translationFa": "پولی؛ نیازمند پرداخت",
+          "translationEn": "requiring payment",
+          "faReading": "پِید",
+          "noteFa": "در تقابلِ نمایشِ رایگان/پولی.",
+          "noteEn": "Contrasts free and paid admission/content."
+        }
+      ]
     },
     {
       "lexemeId": "en:constantly",
@@ -5113,7 +5533,17 @@
         "text": "The old clock constantly loses time.",
         "translationFa": "ساعت قدیمی مدام عقب می‌افتد.",
         "translationEn": "The old clock constantly loses time."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "continually",
+          "translationFa": "مدام",
+          "translationEn": "repeatedly or continuously",
+          "faReading": "کِنتینیوِلی",
+          "noteFa": "ممکن است تکرار با وقفه داشته باشد؛ constantly پیوستگی را پررنگ می‌کند.",
+          "noteEn": "May allow interruptions; constantly stresses persistence."
+        }
+      ]
     },
     {
       "lexemeId": "en:something",
@@ -5267,6 +5697,16 @@
           "footerFa": "crash – crashed – crashed.",
           "footerEn": "Principal parts: crash – crashed – crashed."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "collapse",
+          "translationFa": "فروپاشیدن",
+          "translationEn": "break down suddenly",
+          "faReading": "کِلَپس",
+          "noteFa": "در تصویرِ شکست و فروپاشی؛ نه لزوماً برخوردِ خودرو.",
+          "noteEn": "For figurative breakdown, not necessarily a vehicle collision."
+        }
       ]
     },
     {
@@ -5284,7 +5724,17 @@
         "text": "She did not want to wait alone.",
         "translationFa": "نمی‌خواست تنها منتظر بماند.",
         "translationEn": "She did not want to wait alone."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "isolated",
+          "translationFa": "احساسِ تنهایی و جدایی داشتن",
+          "translationEn": "feeling separated from others",
+          "faReading": "آیسِلِیتِد",
+          "noteFa": "برای feel alone، نه الزاماً تنها بودنِ فیزیکی.",
+          "noteEn": "For feel alone, not necessarily physical solitude."
+        }
+      ]
     },
     {
       "lexemeId": "en:talk",
@@ -5386,6 +5836,16 @@
           "footerFa": "talk – talked – talked.",
           "footerEn": "Principal parts: talk – talked – talked."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "speak",
+          "translationFa": "حرف زدن",
+          "translationEn": "use words orally",
+          "faReading": "اسپیک",
+          "noteFa": "speak کمی رسمی‌تر است؛ هر هم‌آیندِ talk را نمی‌گیرد.",
+          "noteEn": "Slightly more formal and not interchangeable in every construction."
+        }
       ]
     },
     {
@@ -5404,7 +5864,17 @@
         "translationFa": "کارِ اضافه برای گروه باری سنگین شد.",
         "translationEn": "The extra work became a burden for the team."
       },
-      "plural": "burdens"
+      "plural": "burdens",
+      "synonyms": [
+        {
+          "text": "load",
+          "translationFa": "بار؛ فشار",
+          "translationEn": "something difficult to carry or bear",
+          "faReading": "لود",
+          "noteFa": "در حسِ فشار استعاری است؛ شخص واقعاً بارِ بی‌ارزش نیست.",
+          "noteEn": "Figurative pressure, not a judgment that a person is worthless."
+        }
+      ]
     },
     {
       "lexemeId": "en:add",
@@ -5506,6 +5976,16 @@
           "footerFa": "add – added – added.",
           "footerEn": "Principal parts: add – added – added."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "increase",
+          "translationFa": "افزایش دادن",
+          "translationEn": "make an amount greater",
+          "faReading": "اینکریس",
+          "noteFa": "در add to concern افزایش نگرانی است؛ جایگزینی ساختاری می‌خواهد.",
+          "noteEn": "For add to concern: increase concern; the construction changes."
+        }
       ]
     },
     {
@@ -5524,7 +6004,17 @@
         "translationFa": "تأخیر طولانی خانواده‌ها را نگران کرد.",
         "translationEn": "The long delay caused concern among the families."
       },
-      "plural": "concern (worry, uncountable); concerns (specific worries)"
+      "plural": "concern (worry, uncountable); concerns (specific worries)",
+      "synonyms": [
+        {
+          "text": "worry",
+          "translationFa": "نگرانی",
+          "translationEn": "an anxious feeling",
+          "faReading": "وِری",
+          "noteFa": "کاربردِ اسمی؛ worry فعل در همین آهنگ کارت ندارد.",
+          "noteEn": "Noun use, not a verbal relation."
+        }
+      ]
     },
     {
       "lexemeId": "en:already",
@@ -5541,7 +6031,17 @@
         "text": "The room is already full.",
         "translationFa": "اتاق همین حالا هم پر است.",
         "translationEn": "The room is already full."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "by now",
+          "translationFa": "تا همین حالا",
+          "translationEn": "before or at the present time",
+          "faReading": "بای ناو",
+          "noteFa": "گروهِ قیدی برای already got؛ گاهی جابه‌جاییِ جایگاه لازم است.",
+          "noteEn": "Adverbial phrase for already got; placement may change."
+        }
+      ]
     },
     {
       "lexemeId": "en:curtain",
@@ -5678,6 +6178,16 @@
           "footerFa": "hurt – hurt – hurt.",
           "footerEn": "Principal parts: hurt – hurt – hurt."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "suffer",
+          "translationFa": "رنج کشیدن",
+          "translationEn": "experience pain or distress",
+          "faReading": "سافِر",
+          "noteFa": "برای hurt ناگذرا؛ برای hurt someone از cause pain استفاده می‌شود.",
+          "noteEn": "For intransitive hurt; transitive hurt means cause pain."
+        }
       ]
     },
     {
@@ -5695,7 +6205,23 @@
         "text": "I am not certain which key opens this door.",
         "translationFa": "مطمئن نیستم کدام کلید این در را باز می‌کند.",
         "translationEn": "I am not certain which key opens this door."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "sure",
+          "translationFa": "مطمئن",
+          "translationEn": "confident that something is true",
+          "faReading": "شور"
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "uncertain",
+          "translationFa": "نامطمئن",
+          "translationEn": "not sure",
+          "faReading": "آنسِرتِن"
+        }
+      ]
     },
     {
       "lexemeId": "en:lost",
@@ -5712,7 +6238,17 @@
         "text": "Without clear instructions, the new staff felt lost.",
         "translationFa": "بدون دستورهای روشن کارکنان تازه احساس سردرگمی کردند.",
         "translationEn": "Without clear instructions, the new staff felt lost."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "adrift",
+          "translationFa": "سرگشته",
+          "translationEn": "without direction or certainty",
+          "faReading": "اِدریفت",
+          "noteFa": "برای سرگشتگیِ عاطفی است، نه الزاماً گم شدنِ مکانی.",
+          "noteEn": "For emotional disorientation, not necessarily being physically lost."
+        }
+      ]
     }
   ],
   "grammar": [
@@ -5733,7 +6269,11 @@
       "lineIds": [
         "line-7",
         "line-12",
-        "line-17"
+        "line-13",
+        "line-17",
+        "line-20",
+        "line-25",
+        "line-32"
       ],
       "takeawayFa": "my + اسم؛ singular they همچنان are می‌گیرد.",
       "takeawayEn": "My precedes a noun; singular they still takes are.",
@@ -5887,7 +6427,10 @@
         "line-1",
         "line-5",
         "line-6",
-        "line-11"
+        "line-11",
+        "line-18",
+        "line-19",
+        "line-24"
       ],
       "takeawayFa": "wanna با tryna یکسان نیست.",
       "takeawayEn": "Wanna and tryna are different reductions.",
@@ -6046,7 +6589,11 @@
       },
       "lineIds": [
         "line-7",
-        "line-8"
+        "line-8",
+        "line-13",
+        "line-20",
+        "line-21",
+        "line-32"
       ],
       "takeawayFa": "get along = کنار آمدن، نه فقط حرکت در امتداد راه.",
       "takeawayEn": "Get along means be in harmony, not merely move along a path.",
@@ -6072,7 +6619,8 @@
         "translationEn": "It gets hard to read when the light fades."
       },
       "lineIds": [
-        "line-9"
+        "line-9",
+        "line-22"
       ],
       "takeawayFa": "breathe فعل است؛ hard + to + پایه.",
       "takeawayEn": "Breathe is a verb; hard takes to + base.",
@@ -6099,7 +6647,8 @@
       },
       "lineIds": [
         "line-2",
-        "line-10"
+        "line-10",
+        "line-23"
       ],
       "takeawayFa": "wouldn’t = would not؛ تغییر ندادنِ زندگی نفیِ نیاز به حمایت نیست.",
       "takeawayEn": "Wouldn’t = would not; valuing life does not negate a need for support.",
@@ -6316,7 +6865,9 @@
         "line-5",
         "line-8",
         "line-15",
-        "line-17"
+        "line-17",
+        "line-18",
+        "line-21"
       ],
       "takeawayFa": "a little more + صفت؛ تفاوتِ بسامدها را نگه دار.",
       "takeawayEn": "A little more + adjective; distinguish frequencies.",
@@ -6346,7 +6897,11 @@
         "line-3",
         "line-4",
         "line-6",
-        "line-7"
+        "line-7",
+        "line-13",
+        "line-19",
+        "line-20",
+        "line-32"
       ],
       "takeawayFa": "person → people؛ story → stories.",
       "takeawayEn": "Person → people; story → stories.",
@@ -6378,7 +6933,12 @@
         "line-10",
         "line-12",
         "line-15",
-        "line-17"
+        "line-17",
+        "line-18",
+        "line-19",
+        "line-21",
+        "line-23",
+        "line-25"
       ],
       "takeawayFa": "شخص روی be/do اثر می‌گذارد، نه روی can/will/would.",
       "takeawayEn": "Person changes be/do, not can/will/would.",
@@ -6678,7 +7238,9 @@
       },
       "lineIds": [
         "line-5",
-        "line-6"
+        "line-6",
+        "line-18",
+        "line-19"
       ],
       "takeawayFa": "صورت شاعرانه را از نثر معیار جدا بشناس.",
       "takeawayEn": "Distinguish the lyric form from standard prose.",
@@ -6791,7 +7353,9 @@
       },
       "lineIds": [
         "line-11",
-        "line-12"
+        "line-12",
+        "line-24",
+        "line-25"
       ],
       "takeawayFa": "صورت شاعرانه را از نثر معیار جدا بشناس.",
       "takeawayEn": "Distinguish the lyric form from standard prose.",
@@ -8580,6 +9144,70 @@
       ],
       "relatedLexemeIds": [
         "en:something"
+      ]
+    },
+    {
+      "id": "migration-syn-hide",
+      "type": "choice",
+      "skillFa": "مترادف و متضاد",
+      "skillEn": "Synonyms and antonyms",
+      "promptFa": "مترادف «hide» در معنای همین سطر کدام است؟",
+      "promptEn": "Which is a synonym of hide in this line’s sense?",
+      "options": [
+        {
+          "id": "option-1",
+          "fa": "explain",
+          "en": "explain"
+        },
+        {
+          "id": "option-2",
+          "fa": "conceal",
+          "en": "conceal"
+        },
+        {
+          "id": "option-3",
+          "fa": "notice",
+          "en": "notice"
+        }
+      ],
+      "correctId": "option-2",
+      "explanationFa": "hide = پنهان کردن؛ conceal = پنهان کردن. این دو معنای نزدیک دارند. رسمی‌تر است.",
+      "explanationEn": "hide: hide; conceal: keep from being seen or known. They have similar meanings here. More formal.",
+      "lineId": "line-1",
+      "relatedLexemeIds": [
+        "en:hide"
+      ]
+    },
+    {
+      "id": "migration-ant-certain",
+      "type": "choice",
+      "skillFa": "مترادف و متضاد",
+      "skillEn": "Synonyms and antonyms",
+      "promptFa": "متضاد «certain» در معنای همین سطر کدام است؟",
+      "promptEn": "Which is an antonym of certain in this line’s sense?",
+      "options": [
+        {
+          "id": "option-1",
+          "fa": "distant",
+          "en": "distant"
+        },
+        {
+          "id": "option-2",
+          "fa": "quiet",
+          "en": "quiet"
+        },
+        {
+          "id": "option-3",
+          "fa": "uncertain",
+          "en": "uncertain"
+        }
+      ],
+      "correctId": "option-3",
+      "explanationFa": "certain = مطمئن؛ uncertain = نامطمئن. این دو در این بافت تقابل دارند.",
+      "explanationEn": "certain: certain; uncertain: not sure. They contrast in this sense.",
+      "lineId": "line-17",
+      "relatedLexemeIds": [
+        "en:certain"
       ]
     }
   ],
