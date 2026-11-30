@@ -2,6 +2,8 @@
 
 **وضعیت: ناتمام؛ این گزارش، گزارشِ پایان کل تسک نیست.** از ۳۳ فایل منبع، ۱۲ آهنگ خروجی کاملِ اعتبارسنجی‌شده دارند، ۱۷ آهنگ طبق فیلتر محتوایی کنار گذاشته شده‌اند و **۴ آهنگِ باقی‌مانده هنوز تولید نشده‌اند**. برای آن ۴ آهنگ نه خروجی ناقص ساخته شده و نه دلیل حذف ساختگی ثبت شده است. الزامِ «تکمیل همهٔ آهنگ‌ها در همین تسک» هنوز محقق نشده است.
 
+**به‌روزرسانی این نوبت:** هر ۱۲ JSON موجود درجا مهاجرت کرده‌اند؛ ۵۸۴ مدخل مترادف/متضاد و ۲۴ سؤال افزوده شده‌اند. هیچ متنِ سطر یا شناسه‌ای عوض نشده است. جزئیات و آخرین خروجیِ `--strict --baseline` در بخش «Migration — 2026-11-27» در انتهای همین گزارش است. جدول کلی آمار فعلی را دارد؛ شرحِ تولید و لاگ‌های قدیمی برای سابقه حفظ شده‌اند.
+
 ## متغیرهای استفاده‌شده
 
 متغیرهای داخل پرامپت جای‌نگهدار بودند. این مقادیر از ساختار تنها خوانندهٔ مخزن و مثالِ نام خواننده در دستور استنباط شد؛ تأیید جداگانه‌ای از صاحب پروژه گرفته نشد.
@@ -14,7 +16,7 @@
 - پایهٔ لیریک‌ها: `efefefc875a853dcd4217b5bfb65906c42cb4f7c`
 - تاریخ: ۲۰۲۶-۱۱-۲۷ (UTC).
 
-## منابع و قرارداد
+## منابع و قراردادِ تولیدِ اولیه (سوابق؛ منابع فعلی در بخش Migration)
 
 - هر ۳۳ فایل متنیِ پوشهٔ خواننده از ابتدا تا انتها خوانده و از نظر فیلتر محتوایی مرور شد. هیچ فایل خالی در این مجموعه دیده نشد.
 - در مخزن پایه هیچ JSON آموزشی قدیمی وجود نداشت؛ بنابراین نمونهٔ قدیمی برای مقایسهٔ عمق محتوا در دسترس نبود.
@@ -28,41 +30,41 @@
 
 سطرها در این جدول، سطرهای خروجیِ بدون برچسب بخش‌اند. «—» یعنی خروجی موجود نیست و هیچ آماری برای آن ساخته نشده است. پوشش لغات ستون آخرِ مربوط به پوشش، مطابق مخرج اعتبارسنج Studio است؛ آواهای Mm/Mmm، Oh/Ooh/Woah، Dum/Da، Na، Ha-ah و Ah/Ah-ha نیز در مخرج آن شمرده می‌شوند. سطرهای اردو در Come & Get It با language=ur از آموزش و پوششِ انگلیسی کنار گذاشته شده‌اند؛ جز اردو، همهٔ توکن‌های بدون پیوند فقط آواهای بی‌معنا هستند.
 
-| نام آهنگ | وضعیت | songId | سطح آهنگ | سطح داستان | سطرها | سطرهای زبان دیگر | لغات | جدول‌های دسته‌ای | گرامر | اصطلاحات | جمله‌ها | سؤال‌ها | سطرهای داستان | پوشش lexemeId | نتیجهٔ اعتبارسنج |
-|---|---|---|---|---|---:|---|---:|---:|---:|---:|---:|---:|---:|---|---|
-| A Year Without Rain | ساخته شد | `selena-gomez-a-year-without-rain` | B2 | A2 | 52 | ۰؛ ندارد | 103 | 11 | 25 | 20 | 3 | 28 | 48 | 94% | ✓ strict؛ بدون warning/QUALITY |
-| Bad Liar | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Bluest Flame | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Come & Get It | ساخته شد | `selena-gomez-come-get-it` | B2 | A2 | 62 | ۳؛ `ur`: line-1 تا line-3 | 77 | 6 | 24 | 14 | 3 | 24 | 40 | 90% | ✓ strict؛ بدون warning/QUALITY |
-| Feel me | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| good for you | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| How Does It Feel To Be Forgotten | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Ice Cream | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| It Ain't Me (with Selena Gomez) | **در انتظار تولید** | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Kill Em With Kindness | ساخته شد | `selena-gomez-kill-em-with-kindness` | B2 | A2 | 44 | ۰؛ ندارد | 60 | 8 | 22 | 12 | 4 | 24 | 40 | 100% | ✓ strict؛ بدون warning/QUALITY |
-| Let Me Get Me | **در انتظار تولید** | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Look At Her Now | ساخته شد | `selena-gomez-look-at-her-now` | B2 | A2 | 63 | ۰؛ ندارد | 90 | 5 | 30 | 16 | 3 | 24 | 48 | 92% | ✓ strict؛ بدون warning/QUALITY |
-| Lose You To Love Me | ساخته شد | `selena-gomez-lose-you-to-love-me` | B2 | A2 | 63 | ۰؛ ندارد | 79 | 5 | 26 | 16 | 3 | 24 | 48 | 100% | ✓ strict؛ بدون warning/QUALITY |
-| Love On | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Love You Like A Love Song | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Me & My Girls | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Me & The Rhythm | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| My Mind & Me | ساخته شد | `selena-gomez-my-mind-me` | B2 | A2 | 32 | ۰؛ ندارد | 90 | 5 | 25 | 16 | 3 | 24 | 48 | 95% | ✓ strict؛ بدون warning/QUALITY |
-| Naturally | ساخته شد | `selena-gomez-naturally` | B2 | A2 | 48 | ۰؛ ندارد | 62 | 8 | 19 | 12 | 4 | 24 | 40 | 99% | ✓ strict؛ بدون warning/QUALITY |
-| People You Know | ساخته شد | `selena-gomez-people-you-know` | B2 | A2 | 60 | ۰؛ ندارد | 61 | 7 | 23 | 13 | 3 | 24 | 40 | 92% | ✓ strict؛ بدون warning/QUALITY |
-| Perfect | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Rare | ساخته شد | `selena-gomez-rare` | B2 | A2 | 64 | ۰؛ ندارد | 78 | 5 | 25 | 16 | 3 | 28 | 48 | 97% | ✓ strict؛ بدون warning/QUALITY |
-| Round & Round | ساخته شد | `selena-gomez-round-round` | B2 | A2 | 63 | ۰؛ ندارد | 87 | 5 | 27 | 16 | 3 | 28 | 48 | 98% | ✓ strict؛ بدون warning/QUALITY |
-| Same Old Love | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Scared Of Loving You | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Selfish Love (with Selena Gomez) | **در انتظار تولید** | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Single Soon | ساخته شد | `selena-gomez-single-soon` | B1 | A2 | 62 | ۰؛ ندارد | 79 | 5 | 25 | 14 | 3 | 24 | 48 | 99% | ✓ strict؛ بدون warning/QUALITY |
-| Sunset Blvd | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Talk | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| The Heart Wants What It Wants | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Who Says | ساخته شد | `selena-gomez-who-says` | B2 | A2 | 58 | ۰؛ ندارد | 88 | 5 | 23 | 15 | 3 | 25 | 48 | 94% | ✓ strict؛ بدون warning/QUALITY |
-| Wolves | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Younger And Hotter Than Me | **در انتظار تولید** | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| نام آهنگ | وضعیت | songId | سطح آهنگ | سطح داستان | سطرها | سطرهای زبان دیگر | لغات | جدول‌های دسته‌ای | گرامر | اصطلاحات | جمله‌ها | سؤال‌ها | سطرهای داستان | پوشش lexemeId | relatedWords | نتیجهٔ اعتبارسنج |
+| --- | --- | --- | --- | --- | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | --- |
+| A Year Without Rain | ساخته شد | `selena-gomez-a-year-without-rain` | B2 | A2 | 52 | ۰؛ ندارد | 103 | 11 | 25 | 20 | 3 | 30 | 48 | 94% | 57 | ✓ strict؛ بدون warning/QUALITY |
+| Bad Liar | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Bluest Flame | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Come & Get It | ساخته شد | `selena-gomez-come-get-it` | B2 | A2 | 62 | ۳؛ `ur`: line-1 تا line-3 | 77 | 6 | 24 | 14 | 3 | 26 | 40 | 90% | 54 | ✓ strict؛ بدون warning/QUALITY |
+| Feel me | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| good for you | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| How Does It Feel To Be Forgotten | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Ice Cream | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| It Ain't Me (with Selena Gomez) | **در انتظار تولید** | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Kill Em With Kindness | ساخته شد | `selena-gomez-kill-em-with-kindness` | B2 | A2 | 44 | ۰؛ ندارد | 60 | 8 | 22 | 12 | 4 | 26 | 40 | 100% | 39 | ✓ strict؛ بدون warning/QUALITY |
+| Let Me Get Me | **در انتظار تولید** | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Look At Her Now | ساخته شد | `selena-gomez-look-at-her-now` | B2 | A2 | 63 | ۰؛ ندارد | 90 | 5 | 30 | 16 | 3 | 26 | 48 | 92% | 58 | ✓ strict؛ بدون warning/QUALITY |
+| Lose You To Love Me | ساخته شد | `selena-gomez-lose-you-to-love-me` | B2 | A2 | 63 | ۰؛ ندارد | 79 | 5 | 26 | 16 | 3 | 26 | 48 | 100% | 61 | ✓ strict؛ بدون warning/QUALITY |
+| Love On | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Love You Like A Love Song | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Me & My Girls | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Me & The Rhythm | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| My Mind & Me | ساخته شد | `selena-gomez-my-mind-me` | B2 | A2 | 32 | ۰؛ ندارد | 90 | 5 | 25 | 16 | 3 | 26 | 48 | 95% | 55 | ✓ strict؛ بدون warning/QUALITY |
+| Naturally | ساخته شد | `selena-gomez-naturally` | B2 | A2 | 48 | ۰؛ ندارد | 62 | 8 | 19 | 12 | 4 | 26 | 40 | 99% | 30 | ✓ strict؛ بدون warning/QUALITY |
+| People You Know | ساخته شد | `selena-gomez-people-you-know` | B2 | A2 | 60 | ۰؛ ندارد | 61 | 7 | 23 | 13 | 3 | 26 | 40 | 92% | 34 | ✓ strict؛ بدون warning/QUALITY |
+| Perfect | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Rare | ساخته شد | `selena-gomez-rare` | B2 | A2 | 64 | ۰؛ ندارد | 78 | 5 | 25 | 16 | 3 | 30 | 48 | 97% | 52 | ✓ strict؛ بدون warning/QUALITY |
+| Round & Round | ساخته شد | `selena-gomez-round-round` | B2 | A2 | 63 | ۰؛ ندارد | 87 | 5 | 27 | 16 | 3 | 30 | 48 | 98% | 54 | ✓ strict؛ بدون warning/QUALITY |
+| Same Old Love | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Scared Of Loving You | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Selfish Love (with Selena Gomez) | **در انتظار تولید** | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Single Soon | ساخته شد | `selena-gomez-single-soon` | B1 | A2 | 62 | ۰؛ ندارد | 79 | 5 | 25 | 14 | 3 | 26 | 48 | 99% | 38 | ✓ strict؛ بدون warning/QUALITY |
+| Sunset Blvd | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Talk | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| The Heart Wants What It Wants | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Who Says | ساخته شد | `selena-gomez-who-says` | B2 | A2 | 58 | ۰؛ ندارد | 88 | 5 | 23 | 15 | 3 | 27 | 48 | 94% | 52 | ✓ strict؛ بدون warning/QUALITY |
+| Wolves | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Younger And Hotter Than Me | **در انتظار تولید** | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
 
 ## آهنگ‌های کنارگذاشته‌شده
 
@@ -89,6 +91,8 @@
 | Wolves | مرزی | ۳۲–۳۴ | توصیف تماس روی پوست و ادامهٔ استعاری آن، خوانش حسی/جنسیِ نامطمئن دارد؛ طبق قاعدهٔ شک کنار گذاشته شد. |
 
 ## ابهام‌ها و تصمیم‌های ویرایشیِ خروجی‌های ساخته‌شده
+
+> آمارِ تعداد سؤال‌ها در شرحِ تاریخیِ هر آهنگ، مربوط به زمانِ تولیدِ قبل از مهاجرت است؛ در مهاجرت به هر آهنگ دو سؤال افزوده شده است. جدول کلی و جدول Migration آمار فعلی را نشان می‌دهند.
 
 ### Kill Em With Kindness
 
@@ -257,7 +261,7 @@
 - دست‌نخوردنِ فایل‌های خام با `git diff efefefc875a853dcd4217b5bfb65906c42cb4f7c -- reedance`؛ خروجی خالی بود.
 - هر فایل JSON کمتر از ۴ MiB و UTF-8 بدون BOM است. ابزارها و مخزن کلون‌شده در کامیت‌ها نیستند.
 
-## آخرین اجرای کامل اعتبارسنج strict
+## اجرای کامل اعتبارسنج strict پیش از مهاجرت (ثبت تاریخی)
 
 محل اجرا: `/tmp/reedance-desktop`
 
@@ -287,7 +291,7 @@ npm run validate:draft -- "/home/user/reedance-doc/drafts/en/01" --strict
 12/12 draft(s) pass (strict).
 ```
 
-**۱۲/۱۲ فقط به دوازده فایل ساخته‌شده اشاره دارد، نه به تکمیل ۳۳ آهنگ.** هیچ ERROR، QUALITY یا warning از اعتبارسنج برای این دوازده فایل باقی نمانده است. پاس شدنِ strict جای بازبینی معنایی و شنیداری انسان را نمی‌گیرد.
+**نتیجهٔ تاریخیِ پیش از مهاجرت: ۱۲/۱۲ فقط به دوازده فایل ساخته‌شده اشاره دارد، نه به تکمیل ۳۳ آهنگ.** هیچ ERROR، QUALITY یا warning از اعتبارسنج برای این دوازده فایل باقی نمانده است. پاس شدنِ strict جای بازبینی معنایی و شنیداری انسان را نمی‌گیرد.
 
 ## کامیت‌ها و ادامهٔ کار
 
@@ -308,3 +312,131 @@ npm run validate:draft -- "/home/user/reedance-doc/drafts/en/01" --strict
 - گزارش در کامیت مستقل روی همان شاخه ثبت می‌شود.
 - ادامهٔ پیشنهادی: از `It Ain't Me (with Selena Gomez)` و `Let Me Get Me` شروع شود و سپس بقیهٔ ردیف‌های «در انتظار تولید» انجام شوند؛ تصمیم‌های «مرزی» در صورت اصلاحِ معیار توسط صاحب پروژه قابل بازبینی‌اند.
 - برای دوازده خروجی موجود، songId و id سطرهای بدون تغییر باید ثابت بماند. هیچ شاخهٔ دیگری ساخته نشده است.
+
+## Migration — 2026-11-27
+
+### دامنه، منابع و نسخهٔ مرجع
+
+- درخواستِ این نوبت، ارتقای JSONهای موجودِ Selena Gomez در `drafts/en/01` است. همهٔ **۱۲ فایل موجود** از نوع **A (پیش‌نویس Studio)** بودند و در همان مسیر ارتقا یافتند. فرمت قدیمی وب یا ReeTalk در این دامنه وجود نداشت. نتیجهٔ این مرحله: **۱۲ migrated / ۰ new / ۰ flagged**. چهار آهنگِ فاقد JSON از تسکِ تولیدِ قبلی همچنان در انتظار تولیدند؛ مهاجرتِ موفقِ فایل‌های موجود به معنیِ تکمیلِ کلِ ۳۳ آهنگ نیست.
+- مرجعِ پیش از تغییر: commit **`e3913e6d9bbe70e97ad5d7affdc638127552c14c`**. پیش از اولین ویرایش، کلِ پوشه در `.content-work/migration-2026-11-27/baseline` کپی شد. baseline و ابزارها در Git وارد نشده‌اند؛ نسخهٔ دقیقِ قبلی در همین commit قابل بازیابی است.
+- مرجع Studio: شاخهٔ درخواستی `arena/0bd4efcc-reedance-desktop`، commit **`20ca3d7c956e4f14613fa467d510042fff3521a4`**، نسخهٔ **1.0.13**. راهنماهای `DRAFT_MIGRATION_PROMPT_FA.md`، `SONG_DRAFT_AGENT_PROMPT_FA.md` و `SYNONYMS_ANTONYMS_FA.md`، قراردادهای draft/lesson، fixture و قراردادِ زبان سطر/صدای کارت بررسی شدند. schema یا اعتبارسنج دستکاری نشده است.
+- `draftSchemaVersion` همچنان **1** است. فیلدهای جدیدِ `synonyms`/`antonyms` طبق `$defs/relatedWord` اضافه شدند؛ مهاجرتِ شناسه یا `idAliases` انجام نشده است. `generator` به `Arena Reedance content migration agent 2.0` و `createdAt` به تاریخ همین مهاجرت به‌روز شده‌اند؛ notes قدیمی حفظ و توضیح مهاجرت به آن افزوده شده است.
+- **۶۷۱ سطر لیریک و ۹۵۴ کارتِ قبلی** با همان شناسه و ترتیب باقی مانده‌اند. متن، ترجمه‌ها و توکن‌های لیریک و داستان ثابت‌اند؛ محتوای قدیمیِ کارت‌ها نیز جز اصلاحِ بافتیِ مستندِ `en:mean` در Who Says حفظ شده است. فایل‌های `.story.txt` بایت‌به‌بایت با baseline برابرند و نیازی به بازنویسی نداشتند.
+
+### محتوای افزوده‌شده و کنترل کیفیت
+
+- **۵۸۴ مدخل ارتباط واژگانی:** ۴۴۶ مترادف و ۱۳۸ متضاد؛ این تعدادِ اعضای فهرست‌های کارت‌هاست، نه تعداد واژه‌های یکتای کل مجموعه. هر عضو `text`، معنی FA/EN و `faReading` دارد. تفاوتِ معنی/شدت، رسمیت و تغییرِ ساختِ جمله با noteFa/noteEn توضیح داده شده است. هیچ فهرست خالی، خودواژه، تکرار درون فهرست یا اشتراک میان دو فهرستِ یک کارت وجود ندارد.
+- **۲۶ پیوندِ درون‌آهنگی** به کارتِ واقعیِ همان آهنگ وجود دارد. هم‌نویسه‌های اسم/فعل با هم قاطی نشده‌اند؛ مثلاً love اسمی، tear به معنیِ اشک و try اسمی از روابطِ هم‌نویسهٔ فعلی جدا هستند. شناسهٔ واژهٔ بیرون از آهنگ جعل نشده است.
+- پوشش صفت/قید/فعل با **همان معیار eligibility اعتبارسنج** بین **۸۷٫۰٪ تا ۹۵٫۵٪** است؛ همه بالاتر از کف ۷۰٪ هستند. مواردِ بی‌جفت عمدتاً اجزای دستوری/افعال عبارتی یا صفت‌های رابطه‌ای‌اند و در ادامه به‌طور کامل فهرست شده‌اند؛ برای بالا بردنِ مصنوعیِ درصد، معنای نامرتبط اضافه نشده است.
+- **۲۴ سؤال choice تازه**، برای هر آهنگ یک سؤال مترادف و یک سؤال متضاد، با `skillFa: مترادف و متضاد` و پیوند به لغتِ اصلی افزوده شد. گزینه‌های غلط هم‌نقش‌اند؛ پاسخِ درست واقعاً در فهرستِ رابطهٔ همان کارت وجود دارد. تمام سؤال‌ها و شناسه‌های قبلی بدون تغییر نگه داشته شدند.
+- نکات گرامری از قبل `lineIds` داشتند؛ **۶۰۳ ارجاعِ اضافه** فقط به تکرارهای **دقیقاً هم‌متنِ سطرهای مرجع قبلی** افزوده شد، نه به سطرهای حدسی. تمام شناسه‌ها، متن، مثال‌ها و جدول‌های گرامر ثابت ماندند؛ تعداد ارجاع اضافهٔ هر آهنگ در جدول زیر آمده است.
+- در Come & Get It، `line-1` تا `line-3` همچنان `language: ur` دارند و هیچ lexemeId یا ارجاعِ آموزشی، از جمله در سؤال‌های جدید و ارجاع‌های گرامر، به آن‌ها متصل نشده است. هیچ کارتِ صرفاً خارجی برای حذف وجود نداشت.
+- بازبینیِ محتواییِ ۱۲ فایل موجود مورد تازه‌ای برای وضعیت «باید حذف شود» ایجاد نکرد؛ تصمیم‌های تحریریِ مستندِ قبلی، از جمله بافتِ get off on و fast nights و مرزِ استعاره/کنشِ نام‌برده‌نشده، حفظ شده‌اند. ۱۷ کنارگذاریِ قبلی و دلیل/سطرهای خامشان در بخش‌های پیشین باقی‌اند. این بررسی فقط متن بوده؛ صوت یا محتوای بیرون از فایل‌ها تطبیق داده نشده است.
+
+### جدول مهاجرت
+
+در ستون پوشش، کسرِ «دارای رابطه / واجد معیارِ اعتبارسنج» آمده است. `changedLines` برای تمام فایل‌ها صفر است. شمارِ جدول‌ها و گرامرها تغییر نکرده است؛ فقط شواهدِ سطریِ تکرارشدهٔ گرامر بیشتر شده‌اند.
+
+| آهنگ | نوع | songId | سطرها قبل ← بعد | changedLines | زبان دیگر | لغات قبل ← بعد | relatedWords | پوشش رابطه | سؤال‌ها قبل ← بعد | داستان قبل ← بعد | ارجاع گرامر افزوده | نتیجه | commit |
+|---|---|---|---|---:|---|---|---:|---|---|---|---:|---|---|
+| A Year Without Rain | A؛ ارتقا | `selena-gomez-a-year-without-rain` | 52 ← 52 | 0 | ندارد | 103 ← 103 | 57 | 40/44؛ 90.9% | 28 ← 30 | 48 ← 48 | 33 | ✓ strict + baseline | `37d7d06` |
+| Come & Get It | A؛ ارتقا | `selena-gomez-come-get-it` | 62 ← 62 | 0 | ۳؛ ur: line-1 تا line-3 | 77 ← 77 | 54 | 32/35؛ 91.4% | 24 ← 26 | 40 ← 40 | 52 | ✓ strict + baseline | `7379897` |
+| Kill Em With Kindness | A؛ ارتقا | `selena-gomez-kill-em-with-kindness` | 44 ← 44 | 0 | ندارد | 60 ← 60 | 39 | 21/23؛ 91.3% | 24 ← 26 | 40 ← 40 | 93 | ✓ strict + baseline | `e90d74c` |
+| Look At Her Now | A؛ ارتقا | `selena-gomez-look-at-her-now` | 63 ← 63 | 0 | ندارد | 90 ← 90 | 58 | 36/39؛ 92.3% | 24 ← 26 | 48 ← 48 | 22 | ✓ strict + baseline | `f0fc8c9` |
+| Lose You To Love Me | A؛ ارتقا | `selena-gomez-lose-you-to-love-me` | 63 ← 63 | 0 | ندارد | 79 ← 79 | 61 | 42/44؛ 95.5% | 24 ← 26 | 48 ← 48 | 42 | ✓ strict + baseline | `b6854cb` |
+| My Mind & Me | A؛ ارتقا | `selena-gomez-my-mind-me` | 32 ← 32 | 0 | ندارد | 90 ← 90 | 55 | 40/42؛ 95.2% | 24 ← 26 | 48 ← 48 | 28 | ✓ strict + baseline | `a0d7dfd` |
+| Naturally | A؛ ارتقا | `selena-gomez-naturally` | 48 ← 48 | 0 | ندارد | 62 ← 62 | 30 | 23/25؛ 92.0% | 24 ← 26 | 40 ← 40 | 52 | ✓ strict + baseline | `529cff8` |
+| People You Know | A؛ ارتقا | `selena-gomez-people-you-know` | 60 ← 60 | 0 | ندارد | 61 ← 61 | 34 | 27/29؛ 93.1% | 24 ← 26 | 40 ← 40 | 101 | ✓ strict + baseline | `4d12260` |
+| Rare | A؛ ارتقا | `selena-gomez-rare` | 64 ← 64 | 0 | ندارد | 78 ← 78 | 52 | 41/46؛ 89.1% | 28 ← 30 | 48 ← 48 | 25 | ✓ strict + baseline | `be0c01f` |
+| Round & Round | A؛ ارتقا | `selena-gomez-round-round` | 63 ← 63 | 0 | ندارد | 87 ← 87 | 54 | 40/46؛ 87.0% | 28 ← 30 | 48 ← 48 | 39 | ✓ strict + baseline | `972b004` |
+| Single Soon | A؛ ارتقا | `selena-gomez-single-soon` | 62 ← 62 | 0 | ندارد | 79 ← 79 | 38 | 27/31؛ 87.1% | 24 ← 26 | 48 ← 48 | 104 | ✓ strict + baseline | `1b0a81b` |
+| Who Says | A؛ ارتقا | `selena-gomez-who-says` | 58 ← 58 | 0 | ندارد | 88 ← 88 | 52 | 33/35؛ 94.3% | 25 ← 27 | 48 ← 48 | 12 | ✓ strict + baseline | `1434db6` |
+
+### تغییر متن، شکست سطر و حذف شناسه
+
+- **متنِ تغییریافته: هیچ موردی نیست**؛ برای هر ۱۲ فایل `changedLines=0` است. حتی ترجمه‌ها و توکن‌های لیریک هم با baseline دقیقاً برابرند، نه فقط متنِ نرمال‌شدهٔ مقایسهٔ CLI.
+- **سطرِ شکسته‌شده، جدید، حذف‌شده یا جابه‌جا‌شده: هیچ موردی نیست.** نیازی به فهرستِ زمان‌بندیِ مجدد از بابتِ متنِ این مهاجرت وجود ندارد. ورود/جایگزینیِ واقعی در پروژهٔ شخصیِ Studio و شنیدنِ صوت در این محیط انجام نشده است.
+- **lexemeId حذف‌شده/جایگزین‌شده: هیچ موردی نیست.** songId، targetLanguage و تمام شناسه‌های قبلیِ گرامر، اصطلاح، جمله، سؤال و داستان نیز حفظ شده‌اند. هیچ استثنای QUALITY برای شناسهٔ خارجی یا آهنگِ جدید استفاده نشده است.
+
+### اصلاحِ بافتیِ یک کارتِ قبلی، بدون تغییرِ شناسه
+
+- در Who Says، کارتِ `en:mean` از قبل ترجمه و مثالِ be meant to be («مقدر/مناسب بودن») را در اولویت داشت؛ اما کاربردِ همین آهنگ `what you mean`، «منظور داشتن» است. ترجمهٔ اولِ FA/EN به همین معنی تصحیح شد و مثالِ مستقل به `By a short break, I mean ten minutes.` تغییر کرد. intro جدولِ همان کارت نیز به کاربردِ حال سادهٔ mean اشاره می‌کند؛ هیچ ردیف یا صورتِ صرف عوض نشده است.
+- شناسهٔ `en:mean`، نقش دستوری، IPA، ترتیبِ کارت و همهٔ توکن‌ها/سطرها ثابت ماندند. این اصلاحِ تحریری در commit **`f3851d4`**، پس از اجرای مجددِ strict + baseline ثبت و push شد. تعدادِ relatedWords و `changedLines=0` تغییری نکردند؛ برای متنِ لیریک نیازی به باززمان‌بندی ایجاد نشد.
+
+### واژه‌های واجد معیارِ صوری که رابطهٔ مستقل نگرفته‌اند
+
+این جدول فهرستِ کاملِ مواردِ بی‌رابطه در مخرجِ درصدِ اعتبارسنج است. ضمیرها، حرف تعریف/ربط، فعل‌های کمکی و اسم‌های بدون جفتِ رایج اصولاً هدفِ درصد نیستند و برای آن‌ها رابطه جعل نشده است.
+
+| آهنگ | واژه/شناسه‌های بی‌رابطه | دلیلِ بافتی |
+|---|---|---|
+| A Year Without Rain | how، back، there، go | how پرسشی؛ back جزء get back؛ there وجودی؛ go فقط در gonna آینده آمده است، نه رفتنِ مکانی. |
+| Come & Get It | go، once، even | go در آیندهٔ gonna؛ once در once I get it پیوندِ زمانی؛ even تمرکزِ «حتی» است، نه قیدِ شگفتیِ surprisingly. |
+| Kill Em With Kindness | out، ever | out در run out/put out؛ ever در was ever won نشانگرِ زمانی/قطبیت است و never متضادِ سادهٔ آن نیست. |
+| Look At Her Now | other، out، human | other جزء each other؛ out جزء find out؛ human در be human صفتِ انسانی است و fallible فقط یک ویژگیِ انسان، نه مترادفِ دقیقِ آن است. |
+| Lose You To Love Me | down، off | down در tear down و off در get off on اجزای ساخت‌اند؛ up/on مخالفِ بافتیِ آن‌ها نیستند. thick در کاربردِ اسم‌شدهٔ the thick of، رابطهٔ midst با توضیحِ نقشِ اسمی گرفته است. |
+| My Mind & Me | so، along | so در so you would never know پیوندِ هدف است، نه very؛ along جزء get along است. |
+| Naturally | how، away | how ساختِ شیوه/نسبی؛ away جزء takes my breath away و مخالفِ مکانیِ near در این بافت نادرست است. |
+| People You Know | back، how | back جزء take it back و how پرسشی است؛ معنای واقعیِ undo روی کارتِ take آمده است. |
+| Rare | even، there، why، go، up | even/why تمرکزی/پرسشی‌اند؛ there در دسترس بودن و وجود را می‌رساند و جفتِ واحد ندارد؛ go در gonna آینده؛ up در wait up/count up جهتِ بالا نیست. |
+| Round & Round | back، out، there، why، where، off | back/out/off اجزای bring back/cry out/pick off؛ why/where دستوری‌اند. برای there کارتِ بی‌رابطه نگه داشته شده، اما here در تقابلِ مکانی به همان کارتِ واقعیِ there پیوند دارد. |
+| Single Soon | here، out، go، why | here در weekend’s almost here زمانی است، نه تقابلِ مکانی با there؛ out در pick out/stay out؛ go در آیندهٔ I’ma؛ why پرسشی/نسبی است. |
+| Who Says | out، presidential | out جزء white out؛ presidential صفتِ رابطه‌ایِ ریاست‌جمهوری است و executive هم‌معنای دقیق نیست. |
+
+نمونهٔ تمایزهای معناییِ اعمال‌شده: fall برای عاشق شدن با become attached و برای فریب خوردن با be deceived؛ dry در فرسودگی با drained و نه wet؛ call در نامیدن با address و در تماس با contact؛ break the news با announce؛ high-maintenance با demanding و نه نشئگی؛ hurt در آسیب‌رساندن با wound و در رنج کشیدن با suffer. در هر مورد note تفاوتِ ساخت یا محدودهٔ معنایی را روشن می‌کند. روابطِ یک ساختِ چندواژه‌ای لزوماً جایگزینِ مکانیکیِ تک‌تکِ اجزای آن نیستند.
+
+### بررسیِ مستقلِ حفظ داده و تست‌ها
+
+- auditِ هر ۱۲ فایل: برابریِ دقیقِ lyrics، story و TXT با نسخهٔ مرجع؛ برابری فیلدهای قدیمیِ کارت‌ها به‌جز افزودن synonyms/antonyms و allowlist دقیقِ اصلاحِ `en:mean` که در بالا آمده؛ حفظِ پیشوندِ کلِ آرایهٔ سؤال‌های قبلی؛ گرامر فقط با افزودن/مرتب‌کردنِ lineIds؛ حفظ تمام کلیدهای دیگر به‌جز متادیتای اعلام‌شده. در کارتِ اصلاح‌شده نیز شناسه، نقش، IPA، صورت‌های صرف و ردیف‌های جدول ثابت‌اند. **۱۲/۱۲ موفق**.
+- بازسازیِ دقیقِ همهٔ سطرها از توکن‌ها، وجودِ پیوندهای داستان، حداقل ۶۰٪ پوششِ کارت در داستان و همهٔ افعالِ اصلی، جدول‌های صرف، ۳ سؤال صرف و ۳ سؤال داستان، و سقفِ جدول‌های دسته‌ای مجدداً بررسی شد. JSONها UTF-8 بدون BOM، بدون کلید تکراری و زیر ۴ MiB هستند؛ `idAliases`، رسانه یا زمان‌بندی اضافه نشده است.
+- `git diff e3913e6 -- reedance` و مقایسهٔ TXTها با baseline خالی است؛ لیریک‌های خام و فایل‌های داستان تغییر نکرده‌اند. فقط ۱۲ JSON همین خواننده و همین REPORT تغییر کرده‌اند.
+- خودِ Studio در commit بالا: `npm run typecheck` موفق؛ `npm test`: **100 tests / 100 pass / 0 fail**، شامل تستِ مترادف/متضاد و تستِ `validate:draft --baseline guards the ids a migration must keep`. این تست‌ها روی کدِ بدون تغییرِ Studio اجرا شدند؛ جایگزینیِ واقعیِ پروژهٔ کاربر یا رابط اندروید آزمایش نشده است.
+- `ELECTRON_SKIP_BINARY_DOWNLOAD=1 npm ci` موفق بود؛ npm شش آسیب‌پذیری متوسط در وابستگی‌های ابزار گزارش کرد. dependency/lockfile یا کدِ Studio برای مهاجرت تغییر داده نشد.
+- هر آهنگ پس از strict + baseline کل پوشه در commit مستقلِ بالا ثبت و به همان شاخه push شد. قبل از هر commit، اعتبارسنج مجدداً اجرا شد. baseline، اسکریپت‌ها، تست‌لاگ‌های موقت و کلونِ Studio کامیت نشده‌اند.
+
+### آخرین اجرای کامل `--strict --baseline`
+
+فرمان از `/tmp/reedance-desktop`:
+
+```bash
+npm run validate:draft -- "/home/user/reedance-doc/drafts/en/01" --strict --baseline "/home/user/reedance-doc/.content-work/migration-2026-11-27/baseline"
+```
+
+برای بازسازیِ baseline در محیطی که فایل‌های موقت باقی نمانده‌اند:
+
+```bash
+mkdir -p /tmp/reedance-migration-baseline
+git archive e3913e6d9bbe70e97ad5d7affdc638127552c14c drafts/en/01 | tar -x -C /tmp/reedance-migration-baseline
+# مسیر --baseline: /tmp/reedance-migration-baseline/drafts/en/01
+```
+
+خروجی کاملِ آخرین اجرای واقعی (exit code: `0`):
+
+```text
+> reedance-studio@1.0.13 validate:draft
+> node --import tsx scripts/validate-draft.ts /home/user/reedance-doc/drafts/en/01 --strict --baseline /home/user/reedance-doc/.content-work/migration-2026-11-27/baseline
+
+✓ ../../home/user/reedance-doc/drafts/en/01/A Year Without Rain/A Year Without Rain.rddraft.json  lines=52 foreignLines=0 vocabulary=103 grammar=25 idioms=20 sentences=3 questions=30 storyLines=48 lexemeCoverage=94% relatedWords=57 baseline=A Year Without Rain.rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/Come & Get It/Come & Get It.rddraft.json  lines=62 foreignLines=3 vocabulary=77 grammar=24 idioms=14 sentences=3 questions=26 storyLines=40 lexemeCoverage=90% relatedWords=54 baseline=Come & Get It.rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/Kill Em With Kindness/Kill Em With Kindness.rddraft.json  lines=44 foreignLines=0 vocabulary=60 grammar=22 idioms=12 sentences=4 questions=26 storyLines=40 lexemeCoverage=100% relatedWords=39 baseline=Kill Em With Kindness.rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/Look At Her Now/Look At Her Now.rddraft.json  lines=63 foreignLines=0 vocabulary=90 grammar=30 idioms=16 sentences=3 questions=26 storyLines=48 lexemeCoverage=92% relatedWords=58 baseline=Look At Her Now.rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/Lose You To Love Me/Lose You To Love Me.rddraft.json  lines=63 foreignLines=0 vocabulary=79 grammar=26 idioms=16 sentences=3 questions=26 storyLines=48 lexemeCoverage=100% relatedWords=61 baseline=Lose You To Love Me.rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/My Mind & Me/My Mind & Me.rddraft.json  lines=32 foreignLines=0 vocabulary=90 grammar=25 idioms=16 sentences=3 questions=26 storyLines=48 lexemeCoverage=95% relatedWords=55 baseline=My Mind & Me.rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/Naturally/Naturally.rddraft.json  lines=48 foreignLines=0 vocabulary=62 grammar=19 idioms=12 sentences=4 questions=26 storyLines=40 lexemeCoverage=99% relatedWords=30 baseline=Naturally.rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/People You Know/People You Know.rddraft.json  lines=60 foreignLines=0 vocabulary=61 grammar=23 idioms=13 sentences=3 questions=26 storyLines=40 lexemeCoverage=92% relatedWords=34 baseline=People You Know.rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/Rare/Rare.rddraft.json  lines=64 foreignLines=0 vocabulary=78 grammar=25 idioms=16 sentences=3 questions=30 storyLines=48 lexemeCoverage=97% relatedWords=52 baseline=Rare.rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/Round & Round/Round & Round.rddraft.json  lines=63 foreignLines=0 vocabulary=87 grammar=27 idioms=16 sentences=3 questions=30 storyLines=48 lexemeCoverage=98% relatedWords=54 baseline=Round & Round.rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/Single Soon/Single Soon.rddraft.json  lines=62 foreignLines=0 vocabulary=79 grammar=25 idioms=14 sentences=3 questions=26 storyLines=48 lexemeCoverage=99% relatedWords=38 baseline=Single Soon.rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/Who Says/Who Says.rddraft.json  lines=58 foreignLines=0 vocabulary=88 grammar=23 idioms=15 sentences=3 questions=27 storyLines=48 lexemeCoverage=94% relatedWords=52 baseline=Who Says.rddraft.json changedLines=0
+
+12/12 draft(s) pass (strict).
+```
+
+**۱۲/۱۲ draft(s) pass (strict)**؛ هیچ ERROR، QUALITY یا warning باقی نمانده و تمام فایل‌ها baseline پیدا کرده‌اند. مجموع `changedLines=0` است.
+
+### اقدام صاحب پروژه
+
+1. برای هر آهنگِ موجود در Studio، JSON جدیدِ **همان مسیر** را با «جایگزینی JSON» وارد کنید. songId و idهای سطرها حفظ شده‌اند تا Studio بتواند زمان‌بندیِ قبلی را بر اساس شناسه نگه دارد.
+2. این مهاجرت سطرِ تازه یا متنِ تغییرکرده ندارد؛ با این حال پیش از انتشار، پخشِ کارت‌ها و پروژهٔ واقعی را بررسی کنید. آزمونِ baseline حفظِ شناسه را اثبات می‌کند، نه وجودِ زمان‌بندی در پروژهٔ شخصیِ کاربر.
+3. بسته‌های دارای synonyms/antonyms را فقط پس از انتشار/تأییدِ اندروید **0.1.2 یا بالاتر** منتشر کنید؛ طبق قرارداد، 0.1.1 و قدیمی‌تر این فیلدها را نمی‌پذیرند. در این تسک بستهٔ نهایی منتشر نشده است.
+
+مهاجرتِ **همهٔ فایل‌های موجود** کامل است؛ تولیدِ چهار آهنگِ باقی‌مانده از تسکِ قبلی هنوز انجام نشده است.
