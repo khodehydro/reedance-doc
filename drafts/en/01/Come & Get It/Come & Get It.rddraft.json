@@ -6,9 +6,9 @@
   "title": "Come & Get It",
   "artist": "Selena Gomez",
   "level": "B2",
-  "createdAt": "2026-11-27T14:32:49Z",
-  "generator": "Reedance content agent",
-  "notes": "سه سطر آغازین فایل خام، اردو هستند و با language: ur حفظ شده‌اند؛ ترجمهٔ کامل دارند، هیچ توکنشان lexemeId ندارد و هیچ کارت/گرامر/اصطلاح/جمله/سؤال به آن‌ها ارجاع نمی‌دهد. املای میری محبوب بدون ادعای اصلاح رسمی نگه داشته شده؛ واژهٔ خطابِ محبوب در بافتِ شعر «محبوبم» ترجمه شده است. نشان جهت متن U+200E در آغاز سطر سومِ منبع برای تطابق متن حفظ شد. باقی سطرها انگلیسی‌اند؛ آواهای Na بدون lexemeId هستند. ترجمهٔ come and get it دعوت به پذیرفتن عشق در بافت همین متن است و شیء یا عملِ صریحِ بی‌شاهد نمی‌سازد. ain’t چند بازسازیِ معیارِ بافتی دارد؛ got در I got no regrets داشتنِ حال است؛ real patient و standby با توضیح نثر معیار آمده‌اند. love اسم و فعل کارت جدا دارند. addicted و the death of me اغراق عاطفی‌اند، نه تشخیص پزشکی یا اعلام قصدِ آسیب. هم‌خوانی‌ها و تمام تکرارها حفظ شدند؛ پرانتز فقط از نمایش حذف شد. صوت یا لیریک رسمی تطبیق داده نشده و اپراتور باید مکث و هم‌خوانی‌های هم‌زمان را بررسی کند. سطح داستان A2 ارزیابی تحریری است و چند صورت آیندهٔ استمراریِ آهنگ تمرین می‌شود. حقوق لیریک تأیید نشده است.",
+  "createdAt": "2026-11-27T18:15:00Z",
+  "generator": "Arena Reedance content migration agent 2.0",
+  "notes": "سه سطر آغازین فایل خام، اردو هستند و با language: ur حفظ شده‌اند؛ ترجمهٔ کامل دارند، هیچ توکنشان lexemeId ندارد و هیچ کارت/گرامر/اصطلاح/جمله/سؤال به آن‌ها ارجاع نمی‌دهد. املای میری محبوب بدون ادعای اصلاح رسمی نگه داشته شده؛ واژهٔ خطابِ محبوب در بافتِ شعر «محبوبم» ترجمه شده است. نشان جهت متن U+200E در آغاز سطر سومِ منبع برای تطابق متن حفظ شد. باقی سطرها انگلیسی‌اند؛ آواهای Na بدون lexemeId هستند. ترجمهٔ come and get it دعوت به پذیرفتن عشق در بافت همین متن است و شیء یا عملِ صریحِ بی‌شاهد نمی‌سازد. ain’t چند بازسازیِ معیارِ بافتی دارد؛ got در I got no regrets داشتنِ حال است؛ real patient و standby با توضیح نثر معیار آمده‌اند. love اسم و فعل کارت جدا دارند. addicted و the death of me اغراق عاطفی‌اند، نه تشخیص پزشکی یا اعلام قصدِ آسیب. هم‌خوانی‌ها و تمام تکرارها حفظ شدند؛ پرانتز فقط از نمایش حذف شد. صوت یا لیریک رسمی تطبیق داده نشده و اپراتور باید مکث و هم‌خوانی‌های هم‌زمان را بررسی کند. سطح داستان A2 ارزیابی تحریری است و چند صورت آیندهٔ استمراریِ آهنگ تمرین می‌شود. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/Come & Get It.txt",
@@ -2721,7 +2721,17 @@
         "translationFa": "نوزاد در اتاق کناری خوابیده است.",
         "translationEn": "The baby is sleeping in the next room."
       },
-      "plural": "babies"
+      "plural": "babies",
+      "synonyms": [
+        {
+          "text": "darling",
+          "translationFa": "عزیزم",
+          "translationEn": "a person addressed affectionately",
+          "faReading": "دارلینگ",
+          "noteFa": "فقط خطابِ عاطفی، نه نوزاد.",
+          "noteEn": "Only affectionate address, not an infant."
+        }
+      ]
     },
     {
       "lexemeId": "en:be",
@@ -2891,6 +2901,16 @@
           "footerFa": "come – came – come",
           "footerEn": "Principal parts: come – came – come"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "arrive",
+          "translationFa": "رسیدن",
+          "translationEn": "reach a place or point",
+          "faReading": "اِرایو",
+          "noteFa": "برای حرکت/رسیدن؛ در come naturally یا come to me جایگزینِ مستقیم نیست.",
+          "noteEn": "For arrival, not a direct replacement in come naturally or come to me."
+        }
       ]
     },
     {
@@ -2909,7 +2929,18 @@
         "translationFa": "اداره یک روز بسته است.",
         "translationEn": "The office is closed for one day."
       },
-      "plural": "days"
+      "plural": "days",
+      "antonyms": [
+        {
+          "text": "night",
+          "translationFa": "شب",
+          "translationEn": "the dark part of a daily cycle",
+          "faReading": "نایت",
+          "noteFa": "تقابلِ روز/شب، نه day به معنیِ ۲۴ ساعت.",
+          "noteEn": "Daylight/night contrast, not day as a full 24-hour period.",
+          "lexemeId": "en:night"
+        }
+      ]
     },
     {
       "lexemeId": "en:die",
@@ -3010,6 +3041,16 @@
           "introEn": "Evidence: line-49. Can/will takes a base verb with no third-person -s.",
           "footerFa": "die – died – died",
           "footerEn": "Principal parts: die – died – died"
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "fade",
+          "translationFa": "رو به زوال رفتن",
+          "translationEn": "gradually lose strength",
+          "faReading": "فِید",
+          "noteFa": "برای خاموش شدنِ احساس/بخشی از وجود؛ تدریجی است، نه مرگِ زیستی.",
+          "noteEn": "For feelings or a part of oneself fading, not biological death."
         }
       ]
     },
@@ -3377,6 +3418,16 @@
           "footerFa": "get – got – gotten (US) / got (UK).",
           "footerEn": "Principal parts: get – got – gotten (US) / got (UK)."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "receive",
+          "translationFa": "دریافت کردن",
+          "translationEn": "be given or obtain",
+          "faReading": "ریسیو",
+          "noteFa": "برای گرفتنِ عشق/پذیرفتنِ دعوت؛ got برای داشتن نیز آمده و آن کاربرد با have بازگویی می‌شود.",
+          "noteEn": "For receiving love/accepting the invitation; possessive got separately means have."
+        }
       ]
     },
     {
@@ -3581,6 +3632,27 @@
           "footerFa": "hate – hated – hated",
           "footerEn": "Principal parts: hate – hated – hated"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "detest",
+          "translationFa": "بسیار بیزار بودن",
+          "translationEn": "dislike intensely",
+          "faReading": "دیتِست",
+          "noteFa": "شدیدتر از کاربردِ معمولِ hate است.",
+          "noteEn": "Stronger than everyday hate in some contexts."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "love",
+          "translationFa": "دوست داشتن",
+          "translationEn": "feel deep affection for",
+          "faReading": "لاو",
+          "noteFa": "تقابلِ فعلِ عاطفی است؛ اگر کارتِ love اسم باشد پیوندِ فعل به اسم درست نیست.",
+          "noteEn": "A verb contrast; a noun card for love is not the same grammatical use.",
+          "lexemeId": "en:love-verb"
+        }
       ]
     },
     {
@@ -3615,7 +3687,17 @@
         "text": "Please leave your bag here.",
         "translationFa": "لطفاً کیفت را اینجا بگذار.",
         "translationEn": "Please leave your bag here."
-      }
+      },
+      "antonyms": [
+        {
+          "text": "there",
+          "translationFa": "آنجا",
+          "translationEn": "in or at that place",
+          "faReading": "ذِر",
+          "noteFa": "تقابلِ اشارهٔ مکانیِ نزدیک/دور، نه there وجودی.",
+          "noteEn": "A near/far place contrast, not existential there."
+        }
+      ]
     },
     {
       "lexemeId": "en:the",
@@ -3868,6 +3950,16 @@
           "footerFa": "know – knew – known.",
           "footerEn": "Principal parts: know – knew – known."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "understand",
+          "translationFa": "فهمیدن",
+          "translationEn": "grasp or be aware of",
+          "faReading": "آندِرستَند",
+          "noteFa": "understand بر درک تأکید دارد؛ know می‌تواند آشناییِ شخصی هم باشد.",
+          "noteEn": "Understand stresses comprehension; know may also mean personal acquaintance."
+        }
       ]
     },
     {
@@ -3969,6 +4061,16 @@
           "introEn": "I ain’t leavin’ in line-34 expands to I am not leaving; the continuous can also express a commitment about the near future.",
           "footerFa": "leave – left – left.",
           "footerEn": "Principal parts: leave – left – left."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "depart",
+          "translationFa": "رفتن؛ ترک کردن",
+          "translationEn": "go away",
+          "faReading": "دیپارت",
+          "noteFa": "برای ترکِ مکان/رابطه؛ leave a note یا leave someone dry ساخت دیگری دارد.",
+          "noteEn": "For going away; leave a note or leave someone dry need different paraphrases."
         }
       ]
     },
@@ -4072,6 +4174,16 @@
           "footerFa": "let – let – let",
           "footerEn": "Principal parts: let – let – let"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "allow",
+          "translationFa": "اجازه دادن",
+          "translationEn": "permit something to happen",
+          "faReading": "اِلاو",
+          "noteFa": "allow + مفعول + to، در برابر let + مفعول + فعل پایه.",
+          "noteEn": "Allow uses object + to-infinitive; let uses a bare infinitive."
+        }
       ]
     },
     {
@@ -4090,7 +4202,25 @@
         "translationFa": "یک دروغ به اعتبار او آسیب زد.",
         "translationEn": "One lie damaged his reputation."
       },
-      "plural": "lies"
+      "plural": "lies",
+      "synonyms": [
+        {
+          "text": "falsehood",
+          "translationFa": "دروغ",
+          "translationEn": "an untrue statement",
+          "faReading": "فالس‌هود",
+          "noteFa": "رسمی‌تر است.",
+          "noteEn": "More formal."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "truth",
+          "translationFa": "حقیقت",
+          "translationEn": "what is true",
+          "faReading": "تروث"
+        }
+      ]
     },
     {
       "lexemeId": "en:life",
@@ -4108,7 +4238,17 @@
         "translationFa": "زندگی در این شهر آرام است.",
         "translationEn": "Life in this town is peaceful."
       },
-      "plural": "lives"
+      "plural": "lives",
+      "synonyms": [
+        {
+          "text": "lifetime",
+          "translationFa": "تمامِ عمر",
+          "translationEn": "the duration of a person’s life",
+          "faReading": "لایف‌تایم",
+          "noteFa": "برای for life؛ با a lifetime بازگویی می‌شود و death of me استعارهٔ جداست.",
+          "noteEn": "For for life, paraphrase with a lifetime; death of me is a separate metaphor."
+        }
+      ]
     },
     {
       "lexemeId": "en:love-noun",
@@ -4126,7 +4266,27 @@
         "translationFa": "علاقهٔ مشترکشان به موسیقی آن‌ها را کنار هم آورد.",
         "translationEn": "Their love for music brought them together."
       },
-      "plural": "love (affection: uncountable); loves (beloved people or passions)"
+      "plural": "love (affection: uncountable); loves (beloved people or passions)",
+      "synonyms": [
+        {
+          "text": "affection",
+          "translationFa": "محبت؛ مهر",
+          "translationEn": "a feeling of fondness or love",
+          "faReading": "اِفِکشِن",
+          "noteFa": "معمولاً ملایم‌تر و لزوماً عاشقانه نیست.",
+          "noteEn": "Usually milder and not necessarily romantic."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "aversion",
+          "translationFa": "بیزاری",
+          "translationEn": "a feeling of strong dislike",
+          "faReading": "اِوِرژِن",
+          "noteFa": "اسم است؛ hate فعل به کارتِ اسمی پیوند نمی‌گیرد.",
+          "noteEn": "A noun; verbal hate is not linked to a noun card."
+        }
+      ]
     },
     {
       "lexemeId": "en:me",
@@ -4160,7 +4320,17 @@
         "text": "There is not much milk left.",
         "translationFa": "شیر زیادی باقی نمانده است.",
         "translationEn": "There is not much milk left."
-      }
+      },
+      "antonyms": [
+        {
+          "text": "little",
+          "translationFa": "کم",
+          "translationEn": "a small amount",
+          "faReading": "لیتِل",
+          "noteFa": "تقابلِ کمیت/درجه است؛ the most شکلِ عالی است.",
+          "noteEn": "A quantity/degree contrast; the most is superlative."
+        }
+      ]
     },
     {
       "lexemeId": "en:night",
@@ -4178,7 +4348,16 @@
         "translationFa": "مغازه تمام شب باز می‌ماند.",
         "translationEn": "The shop stays open all night."
       },
-      "plural": "nights"
+      "plural": "nights",
+      "antonyms": [
+        {
+          "text": "day",
+          "translationFa": "روز",
+          "translationEn": "the light part of a daily cycle",
+          "faReading": "دِی",
+          "lexemeId": "en:day"
+        }
+      ]
     },
     {
       "lexemeId": "en:no",
@@ -4247,7 +4426,17 @@
         "text": "The train arrived so quietly that I missed it.",
         "translationFa": "قطار آن‌قدر بی‌صدا رسید که متوجهش نشدم.",
         "translationEn": "The train arrived so quietly that I missed it."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "very",
+          "translationFa": "بسیار",
+          "translationEn": "to a high degree",
+          "faReading": "وِری",
+          "noteFa": "فقط so درجه‌ای، نه so به معنیِ بنابراین/تا.",
+          "noteEn": "Only degree so, not the conjunction therefore/so that."
+        }
+      ]
     },
     {
       "lexemeId": "en:this",
@@ -4383,6 +4572,16 @@
           "footerFa": "want – wanted – wanted",
           "footerEn": "Principal parts: want – wanted – wanted"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "desire",
+          "translationFa": "خواستن",
+          "translationEn": "wish for",
+          "faReading": "دیزایِر",
+          "noteFa": "رسمی‌تر و گاهی شدیدتر از want است.",
+          "noteEn": "More formal and sometimes stronger than want."
+        }
       ]
     },
     {
@@ -4401,7 +4600,17 @@
         "translationFa": "راه سریع‌تری برای تمیز کردن این کف هست.",
         "translationEn": "There is a faster way to clean this floor."
       },
-      "plural": "ways"
+      "plural": "ways",
+      "synonyms": [
+        {
+          "text": "manner",
+          "translationFa": "شیوه",
+          "translationEn": "a way of doing something",
+          "faReading": "مَنِر",
+          "noteFa": "برای the way you do، نه way down شدت‌دهنده.",
+          "noteEn": "For a manner of doing, not intensifying way down."
+        }
+      ]
     },
     {
       "lexemeId": "en:when",
@@ -4671,6 +4880,27 @@
           "footerFa": "love – loved – loved.",
           "footerEn": "Principal parts: love – loved – loved."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "cherish",
+          "translationFa": "عزیز داشتن",
+          "translationEn": "hold dear",
+          "faReading": "چِریش",
+          "noteFa": "برای love فعل، تأکید بر ارزشمند دانستن.",
+          "noteEn": "For verbal love, emphasizing holding dear."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "hate",
+          "translationFa": "بیزار بودن",
+          "translationEn": "feel strong dislike",
+          "faReading": "هِیت",
+          "noteFa": "برای love فعل است؛ صورتِ اسمی جدا بررسی می‌شود.",
+          "noteEn": "For the verb love; noun relations are handled separately.",
+          "lexemeId": "en:hate"
+        }
       ]
     },
     {
@@ -4688,7 +4918,23 @@
         "text": "The room is ready for our guests.",
         "translationFa": "اتاق برای مهمان‌هایمان آماده است.",
         "translationEn": "The room is ready for our guests."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "prepared",
+          "translationFa": "آماده",
+          "translationEn": "in a state to act",
+          "faReading": "پریپِرد"
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "unprepared",
+          "translationFa": "ناآماده",
+          "translationEn": "not prepared",
+          "faReading": "آنپریپِرد"
+        }
+      ]
     },
     {
       "lexemeId": "en:worry",
@@ -4790,6 +5036,16 @@
           "footerFa": "worry – worried – worried",
           "footerEn": "Principal parts: worry – worried – worried"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "fret",
+          "translationFa": "نگران بودن",
+          "translationEn": "feel anxious repeatedly",
+          "faReading": "فرِت",
+          "noteFa": "fret نگرانیِ تکرارشونده یا جزئی را پررنگ می‌کند.",
+          "noteEn": "Fret emphasizes repeated or sometimes minor anxiety."
+        }
       ]
     },
     {
@@ -4807,7 +5063,17 @@
         "text": "The library is open until eight.",
         "translationFa": "کتابخانه تا ساعت هشت باز است.",
         "translationEn": "The library is open until eight."
-      }
+      },
+      "antonyms": [
+        {
+          "text": "closed",
+          "translationFa": "بسته؛ محدود",
+          "translationEn": "not open",
+          "faReading": "کلوزد",
+          "noteFa": "برای دعوتِ باز/محدود؛ نه قطعی دربارهٔ رابطه.",
+          "noteEn": "For an open versus restricted invitation, not a definite relationship status."
+        }
+      ]
     },
     {
       "lexemeId": "en:invitation",
@@ -4825,7 +5091,17 @@
         "translationFa": "دعوت‌نامه‌ای برای نمایشگاه دریافت کردیم.",
         "translationEn": "We received an invitation to the exhibition."
       },
-      "plural": "invitations"
+      "plural": "invitations",
+      "synonyms": [
+        {
+          "text": "offer",
+          "translationFa": "پیشنهاد؛ دعوت",
+          "translationEn": "an opportunity extended to someone",
+          "faReading": "آفِر",
+          "noteFa": "offer گسترده‌تر است؛ اینجا فرصتِ پذیرفتنِ عشق.",
+          "noteEn": "Broader than invitation; here an offered opportunity to accept affection."
+        }
+      ]
     },
     {
       "lexemeId": "en:sit",
@@ -4927,6 +5203,16 @@
           "footerFa": "sit – sat – sat",
           "footerEn": "Principal parts: sit – sat – sat"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "settle",
+          "translationFa": "جاگیر شدن؛ نشستن",
+          "translationEn": "take a seated position",
+          "faReading": "سِتِل",
+          "noteFa": "در settle into a seat؛ settle معانیِ دیگری هم دارد.",
+          "noteEn": "Use settle into a seat; settle has other senses too."
+        }
       ]
     },
     {
@@ -4944,7 +5230,17 @@
         "text": "The keys are right beside the lamp.",
         "translationFa": "کلیدها درست کنار چراغ‌اند.",
         "translationEn": "The keys are right beside the lamp."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "exactly",
+          "translationFa": "دقیقاً",
+          "translationEn": "precisely",
+          "faReading": "ایگزَکتلی",
+          "noteFa": "در right here تأکیدِ مکانی است، نه صفتِ درست.",
+          "noteEn": "In right here, locative emphasis, not the adjective correct."
+        }
+      ]
     },
     {
       "lexemeId": "en:real",
@@ -4961,7 +5257,17 @@
         "text": "That is a real problem for our team.",
         "translationFa": "آن برای گروه ما مشکلی واقعی است.",
         "translationEn": "That is a real problem for our team."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "very",
+          "translationFa": "خیلی",
+          "translationEn": "to a high degree",
+          "faReading": "وِری",
+          "noteFa": "در real patient، real قیدِ محاوره‌ای است؛ در نثر very patient.",
+          "noteEn": "Real is informal degree marking in real patient; prose uses very patient."
+        }
+      ]
     },
     {
       "lexemeId": "en:patient",
@@ -4978,7 +5284,25 @@
         "text": "The teacher was patient with our questions.",
         "translationFa": "معلم برای سؤال‌هایمان صبور بود.",
         "translationEn": "The teacher was patient with our questions."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "tolerant",
+          "translationFa": "بردبار",
+          "translationEn": "able to accept delay or difficulty",
+          "faReading": "تالِرِنت",
+          "noteFa": "tolerant بیشتر پذیرفتنِ دشواری/تفاوت است، patient تحملِ انتظار.",
+          "noteEn": "Tolerant emphasizes accepting difficulty/difference; patient tolerates waiting."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "impatient",
+          "translationFa": "بی‌صبر",
+          "translationEn": "unable to wait calmly",
+          "faReading": "ایمپِیشِنت"
+        }
+      ]
     },
     {
       "lexemeId": "en:wait",
@@ -5079,6 +5403,16 @@
           "introEn": "Line-13 has I’ll be + -ing; reducing -ing does not change the tense.",
           "footerFa": "wait – waited – waited",
           "footerEn": "Principal parts: wait – waited – waited"
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "await",
+          "translationFa": "منتظر بودن",
+          "translationEn": "wait for",
+          "faReading": "اِوِیت",
+          "noteFa": "await گذرا و رسمی‌تر است؛ برخلاف wait for حرفِ for ندارد.",
+          "noteEn": "Await is transitive and formal; unlike wait for, it takes no for."
         }
       ]
     },
@@ -5200,6 +5534,24 @@
           "footerFa": "stop – stopped – stopped",
           "footerEn": "Principal parts: stop – stopped – stopped"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "cease",
+          "translationFa": "متوقف کردن/شدن",
+          "translationEn": "bring or come to an end",
+          "faReading": "سیس",
+          "noteFa": "رسمی‌تر است.",
+          "noteEn": "More formal."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "continue",
+          "translationFa": "ادامه دادن",
+          "translationEn": "keep doing something",
+          "faReading": "کِنتینیو"
+        }
       ]
     },
     {
@@ -5217,7 +5569,17 @@
         "text": "Maybe the next train will be quieter.",
         "translationFa": "شاید قطار بعدی خلوت‌تر باشد.",
         "translationEn": "Maybe the next train will be quieter."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "perhaps",
+          "translationFa": "شاید",
+          "translationEn": "possibly",
+          "faReading": "پِرهَپس",
+          "noteFa": "کمی رسمی‌تر است.",
+          "noteEn": "Slightly more formal."
+        }
+      ]
     },
     {
       "lexemeId": "en:addicted",
@@ -5234,7 +5596,17 @@
         "text": "He jokes that he is addicted to crossword puzzles.",
         "translationFa": "او به شوخی می‌گوید به جدول کلمات معتاد است.",
         "translationEn": "He jokes that he is addicted to crossword puzzles."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "dependent",
+          "translationFa": "وابسته",
+          "translationEn": "strongly reliant or attached",
+          "faReading": "دیپِندِنت",
+          "noteFa": "در این بافت دل‌بستگی شدید است، نه تشخیص وابستگی پزشکی.",
+          "noteEn": "Here strong attachment, not a medical diagnosis."
+        }
+      ]
     },
     {
       "lexemeId": "en:not",
@@ -5268,7 +5640,17 @@
         "text": "This bag is too heavy to carry.",
         "translationFa": "این کیف برای حمل کردن زیادی سنگین است.",
         "translationEn": "This bag is too heavy to carry."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "excessively",
+          "translationFa": "بیش از حد",
+          "translationEn": "to an excessive degree",
+          "faReading": "ایکسِسِولی",
+          "noteFa": "برای too wild/shy/high؛ too افزایشی در His too یعنی also.",
+          "noteEn": "For excessive too; additive His too means also."
+        }
+      ]
     },
     {
       "lexemeId": "en:shy",
@@ -5285,7 +5667,27 @@
         "text": "She was shy on her first day at work.",
         "translationFa": "او در اولین روز کارش کم‌رو بود.",
         "translationEn": "She was shy on her first day at work."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "bashful",
+          "translationFa": "کم‌رو",
+          "translationEn": "socially timid",
+          "faReading": "بَشفُل",
+          "noteFa": "بیشتر در موقعیتِ اجتماعی؛ ممکن است ملایم‌تر باشد.",
+          "noteEn": "Especially social timidity, sometimes milder."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "confident",
+          "translationFa": "بااعتمادبه‌نفس",
+          "translationEn": "self-assured",
+          "faReading": "کانفیدِنت",
+          "noteFa": "تقابلِ رفتاری در ابراز احساس؛ صفات همیشه دوگانهٔ مطلق نیستند.",
+          "noteEn": "Contrast in expressing feelings, not an absolute personality binary."
+        }
+      ]
     },
     {
       "lexemeId": "en:show",
@@ -5387,6 +5789,16 @@
           "footerFa": "show – showed – shown",
           "footerEn": "Principal parts: show – showed – shown"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "reveal",
+          "translationFa": "آشکار کردن",
+          "translationEn": "make visible or known",
+          "faReading": "ریویل",
+          "noteFa": "برای show گذرا؛ it’s showing به become apparent بازگویی می‌شود.",
+          "noteEn": "For transitive show; it’s showing means become apparent."
+        }
       ]
     },
     {
@@ -5405,7 +5817,17 @@
         "translationFa": "تنها حسرتش زود رفتن بود.",
         "translationEn": "Her only regret was leaving too early."
       },
-      "plural": "regrets"
+      "plural": "regrets",
+      "synonyms": [
+        {
+          "text": "remorse",
+          "translationFa": "پشیمانیِ عمیق",
+          "translationEn": "deep sorrow over a past action",
+          "faReading": "ریمورس",
+          "noteFa": "شدیدتر و معمولاً همراه با حسِ تقصیر است.",
+          "noteEn": "Stronger and usually includes guilt."
+        }
+      ]
     },
     {
       "lexemeId": "en:hide",
@@ -5507,6 +5929,24 @@
           "footerFa": "hide – hid – hidden",
           "footerEn": "Principal parts: hide – hid – hidden"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "conceal",
+          "translationFa": "پنهان کردن",
+          "translationEn": "keep from being seen or known",
+          "faReading": "کِنسیل",
+          "noteFa": "رسمی‌تر است.",
+          "noteEn": "More formal."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "reveal",
+          "translationFa": "آشکار کردن",
+          "translationEn": "make visible or known",
+          "faReading": "ریویل"
+        }
       ]
     },
     {
@@ -5524,7 +5964,25 @@
         "text": "The finished report is on your desk.",
         "translationFa": "گزارشِ تکمیل‌شده روی میز توست.",
         "translationEn": "The finished report is on your desk."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "over",
+          "translationFa": "تمام‌شده",
+          "translationEn": "ended",
+          "faReading": "اووِر",
+          "noteFa": "برای love ain’t finished؛ over صفتِ خبری است.",
+          "noteEn": "For love ain’t finished; over is predicative."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "ongoing",
+          "translationFa": "ادامه‌دار",
+          "translationEn": "still in progress",
+          "faReading": "آنگوئینگ"
+        }
+      ]
     },
     {
       "lexemeId": "en:yet",
@@ -5541,7 +5999,17 @@
         "text": "The bus has not arrived yet.",
         "translationFa": "اتوبوس هنوز نرسیده است.",
         "translationEn": "The bus has not arrived yet."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "still",
+          "translationFa": "هنوز",
+          "translationEn": "continuing up to now",
+          "faReading": "اِستیل",
+          "noteFa": "در not finished yet، still not finished ساختِ جایگزین است.",
+          "noteEn": "Not finished yet becomes still not finished; syntax differs."
+        }
+      ]
     },
     {
       "lexemeId": "en:whenever",
@@ -5576,7 +6044,17 @@
         "translationFa": "از چه نوع کتاب‌هایی خوشت می‌آید؟",
         "translationEn": "What kind of books do you enjoy?"
       },
-      "plural": "kinds"
+      "plural": "kinds",
+      "synonyms": [
+        {
+          "text": "type",
+          "translationFa": "نوع",
+          "translationEn": "a class or category",
+          "faReading": "تایپ",
+          "noteFa": "برای kind of love، نه kind صفتِ مهربان.",
+          "noteEn": "For kind of love, not the adjective kind."
+        }
+      ]
     },
     {
       "lexemeId": "en:that",
@@ -5764,6 +6242,16 @@
           "footerFa": "knock – knocked – knocked",
           "footerEn": "Principal parts: knock – knocked – knocked"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "criticize",
+          "translationFa": "ایراد گرفتن از",
+          "translationEn": "express disapproval of",
+          "faReading": "کریتیسایز",
+          "noteFa": "برای knock it به معنیِ بد گفتن؛ محاوره‌ای‌تر از criticize است.",
+          "noteEn": "For colloquial knock it as criticize, not physical knocking."
+        }
       ]
     },
     {
@@ -5781,7 +6269,17 @@
         "text": "This photograph will stay with me forever.",
         "translationFa": "این عکس برای همیشه پیشم می‌ماند.",
         "translationEn": "This photograph will stay with me forever."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "eternally",
+          "translationFa": "تا ابد",
+          "translationEn": "for all time",
+          "faReading": "ایتِرنِلی",
+          "noteFa": "رسمی‌تر/ادبی‌تر است.",
+          "noteEn": "More formal/literary."
+        }
+      ]
     },
     {
       "lexemeId": "en:mine",
@@ -5816,7 +6314,17 @@
         "translationFa": "کتاب با دقت دربارهٔ زندگی و مرگ حرف می‌زند.",
         "translationEn": "The book discusses life and death with care."
       },
-      "plural": "deaths (events); death (state: uncountable)"
+      "plural": "deaths (events); death (state: uncountable)",
+      "synonyms": [
+        {
+          "text": "ruin",
+          "translationFa": "مایهٔ فرسودگی/تباهی",
+          "translationEn": "a cause of severe distress",
+          "faReading": "روئِن",
+          "noteFa": "برای the death of me؛ اسمِ ruin بافت را بازگویی می‌کند و مرگِ واقعی ادعا نمی‌شود.",
+          "noteEn": "For the death of me; nominal ruin paraphrases distress without asserting literal death."
+        }
+      ]
     },
     {
       "lexemeId": "en:happily",
@@ -5833,7 +6341,25 @@
         "text": "They happily accepted the new timetable.",
         "translationFa": "آن‌ها با خوشحالی برنامهٔ زمانی جدید را پذیرفتند.",
         "translationEn": "They happily accepted the new timetable."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "joyfully",
+          "translationFa": "با شادی",
+          "translationEn": "with happiness",
+          "faReading": "جویفُلی",
+          "noteFa": "joyfully شادیِ آشکارتری را می‌رساند.",
+          "noteEn": "Joyfully suggests more evident joy."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "sadly",
+          "translationFa": "با غم",
+          "translationEn": "in an unhappy way",
+          "faReading": "سَدلی"
+        }
+      ]
     }
   ],
   "grammar": [
@@ -6012,6 +6538,7 @@
         "line-18",
         "line-20",
         "line-31",
+        "line-38",
         "line-49",
         "line-51"
       ],
@@ -6040,11 +6567,23 @@
       },
       "lineIds": [
         "line-4",
+        "line-6",
+        "line-9",
         "line-11",
         "line-13",
         "line-17",
         "line-21",
-        "line-36"
+        "line-22",
+        "line-24",
+        "line-26",
+        "line-29",
+        "line-36",
+        "line-41",
+        "line-43",
+        "line-46",
+        "line-53",
+        "line-55",
+        "line-59"
       ],
       "takeawayFa": "بعد از be ممکن است صفت یا فعلِ ing بیاید؛ نقش‌ها فرق دارند.",
       "takeawayEn": "Be + adjective differs from be + -ing.",
@@ -6154,6 +6693,15 @@
         "line-4",
         "line-6",
         "line-9",
+        "line-24",
+        "line-26",
+        "line-29",
+        "line-41",
+        "line-43",
+        "line-46",
+        "line-53",
+        "line-55",
+        "line-59",
         "line-61"
       ],
       "takeawayFa": "امر با فعل پایه ساخته می‌شود و and دو عمل را وصل می‌کند.",
@@ -6592,11 +7140,25 @@
       },
       "lineIds": [
         "line-4",
+        "line-6",
         "line-8",
+        "line-9",
         "line-23",
+        "line-24",
+        "line-26",
+        "line-28",
+        "line-29",
         "line-33",
         "line-40",
-        "line-58"
+        "line-41",
+        "line-43",
+        "line-45",
+        "line-46",
+        "line-53",
+        "line-55",
+        "line-58",
+        "line-59",
+        "line-60"
       ],
       "takeawayFa": "در بندِ زمانیِ آینده، معمولاً حال ساده می‌آید.",
       "takeawayEn": "Future time clauses normally use a present form.",
@@ -6650,7 +7212,8 @@
       "lineIds": [
         "line-15",
         "line-18",
-        "line-31"
+        "line-31",
+        "line-38"
       ],
       "takeawayFa": "that می‌تواند موصول یا پیوندِ متمم باشد؛ نقش را از جمله بگیر.",
       "takeawayEn": "That can be relative or a complementizer; infer its role from syntax.",
@@ -6815,6 +7378,8 @@
         "line-17",
         "line-19",
         "line-21",
+        "line-22",
+        "line-39",
         "line-48"
       ],
       "takeawayFa": "حرف تعریف را با صدای واژهٔ بعد انتخاب کن.",
@@ -6874,9 +7439,11 @@
         "line-17",
         "line-20",
         "line-21",
+        "line-22",
         "line-23",
         "line-33",
         "line-36",
+        "line-40",
         "line-51"
       ],
       "takeawayFa": "یک واژه مثل so با نقش‌های مختلف، ترجمهٔ ثابت ندارد.",
@@ -7132,10 +7699,21 @@
       },
       "lineIds": [
         "line-4",
+        "line-6",
+        "line-9",
         "line-11",
+        "line-24",
+        "line-26",
+        "line-29",
         "line-31",
         "line-33",
-        "line-36"
+        "line-36",
+        "line-41",
+        "line-43",
+        "line-46",
+        "line-53",
+        "line-55",
+        "line-59"
       ],
       "takeawayFa": "مرجعِ it و معنیِ مالکیت را با بافتِ عاطفی بخوان.",
       "takeawayEn": "Read it and possessive language in their emotional context.",
@@ -9200,6 +9778,70 @@
       ],
       "relatedLexemeIds": [
         "en:yours"
+      ]
+    },
+    {
+      "id": "migration-syn-show",
+      "type": "choice",
+      "skillFa": "مترادف و متضاد",
+      "skillEn": "Synonyms and antonyms",
+      "promptFa": "مترادف «show» در معنای همین سطر کدام است؟",
+      "promptEn": "Which is a synonym of show in this line’s sense?",
+      "options": [
+        {
+          "id": "option-1",
+          "fa": "reject",
+          "en": "reject"
+        },
+        {
+          "id": "option-2",
+          "fa": "delay",
+          "en": "delay"
+        },
+        {
+          "id": "option-3",
+          "fa": "reveal",
+          "en": "reveal"
+        }
+      ],
+      "correctId": "option-3",
+      "explanationFa": "show = نشان دادن؛ reveal = آشکار کردن. این دو معنای نزدیک دارند. برای show گذرا؛ it’s showing به become apparent بازگویی می‌شود.",
+      "explanationEn": "show: show; reveal: make visible or known. They have similar meanings here. For transitive show; it’s showing means become apparent.",
+      "lineId": "line-18",
+      "relatedLexemeIds": [
+        "en:show"
+      ]
+    },
+    {
+      "id": "migration-ant-patient",
+      "type": "choice",
+      "skillFa": "مترادف و متضاد",
+      "skillEn": "Synonyms and antonyms",
+      "promptFa": "متضاد «patient» در معنای همین سطر کدام است؟",
+      "promptEn": "Which is an antonym of patient in this line’s sense?",
+      "options": [
+        {
+          "id": "option-1",
+          "fa": "impatient",
+          "en": "impatient"
+        },
+        {
+          "id": "option-2",
+          "fa": "careful",
+          "en": "careful"
+        },
+        {
+          "id": "option-3",
+          "fa": "modest",
+          "en": "modest"
+        }
+      ],
+      "correctId": "option-1",
+      "explanationFa": "patient = صبور؛ impatient = بی‌صبر. این دو در این بافت تقابل دارند.",
+      "explanationEn": "patient: patient; impatient: unable to wait calmly. They contrast in this sense.",
+      "lineId": "line-12",
+      "relatedLexemeIds": [
+        "en:patient"
       ]
     }
   ],
