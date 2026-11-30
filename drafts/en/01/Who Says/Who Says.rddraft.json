@@ -6,9 +6,9 @@
   "title": "Who Says",
   "artist": "Selena Gomez",
   "level": "B2",
-  "createdAt": "2026-11-27T14:55:44Z",
-  "generator": "Reedance content agent",
-  "notes": "همهٔ ۵۸ سطرِ غیرساختاری با تکرار و هم‌خوانی حفظ شدند؛ هیچ سطر بیش از ۱۴ واژه یا سطرِ زبان دیگر وجود ندارد. واژه‌های حقیقی پیوند آموزشی دارند؛ Na-na-na-na و Na-na-na-na-na آوای بی‌پیوندند. ’em به کارتِ they و در توضیح به شکل مفعولی them متصل است. like در would like فعل و در It’s like حرف اضافه است و کارتِ جدا دارد. whitin’ دقیقاً املای فایل است و شکل کاملش whiting از white در white out، نه whiten، آموزش داده شده است. beautiful me و star potential بازگوییِ نثر معیار دارند؛ در سطر Keep you beneath … فاعل و پیوند از بافت بازسازی شده و قطعی بودنِ واژه‌های حذف‌شده ادعا نشده است. perfect و price of beauty در بافتِ حمایتی و فشارِ قضاوت زیبایی توضیح داده شده‌اند؛ ارزش انسان به ظاهر محدود نشده و کمالِ واقعیِ بی‌نقص ادعا نشده است. اثر هنریِ ندیده‌شده، الماسِ تراش‌نخورده و آسمان استعاری ترجمه و با معنای لفظی مقایسه شده‌اند. داستانِ مستقل دربارهٔ تصویرگرِ بزرگسال و نمایشگاهِ کتابخانه است. CEFR تحریری است؛ صوت و لیریک رسمی تطبیق داده نشده و حقوق لیریک تأیید نشده است.",
+  "createdAt": "2026-11-27T18:15:00Z",
+  "generator": "Arena Reedance content migration agent 2.0",
+  "notes": "همهٔ ۵۸ سطرِ غیرساختاری با تکرار و هم‌خوانی حفظ شدند؛ هیچ سطر بیش از ۱۴ واژه یا سطرِ زبان دیگر وجود ندارد. واژه‌های حقیقی پیوند آموزشی دارند؛ Na-na-na-na و Na-na-na-na-na آوای بی‌پیوندند. ’em به کارتِ they و در توضیح به شکل مفعولی them متصل است. like در would like فعل و در It’s like حرف اضافه است و کارتِ جدا دارد. whitin’ دقیقاً املای فایل است و شکل کاملش whiting از white در white out، نه whiten، آموزش داده شده است. beautiful me و star potential بازگوییِ نثر معیار دارند؛ در سطر Keep you beneath … فاعل و پیوند از بافت بازسازی شده و قطعی بودنِ واژه‌های حذف‌شده ادعا نشده است. perfect و price of beauty در بافتِ حمایتی و فشارِ قضاوت زیبایی توضیح داده شده‌اند؛ ارزش انسان به ظاهر محدود نشده و کمالِ واقعیِ بی‌نقص ادعا نشده است. اثر هنریِ ندیده‌شده، الماسِ تراش‌نخورده و آسمان استعاری ترجمه و با معنای لفظی مقایسه شده‌اند. داستانِ مستقل دربارهٔ تصویرگرِ بزرگسال و نمایشگاهِ کتابخانه است. CEFR تحریری است؛ صوت و لیریک رسمی تطبیق داده نشده و حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/Who Says.txt",
@@ -3065,6 +3065,16 @@
           "footerFa": "come – came – come.",
           "footerEn": "Principal parts: come – came – come."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "concern",
+          "translationFa": "مربوط شدن به",
+          "translationEn": "relate to someone or something",
+          "faReading": "کِنسِرن",
+          "noteFa": "برای when it comes to me؛ come on در همین آهنگ تشویق است و معادلِ همین concern نیست.",
+          "noteEn": "For when it comes to me; come on is separate encouragement, not concern."
+        }
       ]
     },
     {
@@ -3082,7 +3092,17 @@
         "text": "We have enough chairs for everyone.",
         "translationFa": "برای همه صندلی کافی داریم.",
         "translationEn": "We have enough chairs for everyone."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "sufficient",
+          "translationFa": "کافی",
+          "translationEn": "as much as needed",
+          "faReading": "سِفیشِنت",
+          "noteFa": "صفت است؛ enough قیدی در good enough با sufficiently بازگویی می‌شود.",
+          "noteEn": "Adjectival; adverbial good enough is paraphrased with sufficiently."
+        }
+      ]
     },
     {
       "lexemeId": "en:every",
@@ -3116,7 +3136,17 @@
         "text": "The weather was good for walking.",
         "translationFa": "هوا برای پیاده‌روی خوب بود.",
         "translationEn": "The weather was good for walking."
-      }
+      },
+      "antonyms": [
+        {
+          "text": "bad",
+          "translationFa": "بد",
+          "translationEn": "not good or satisfactory",
+          "faReading": "بَد",
+          "noteFa": "در ارزیابیِ good enough؛ این تقابلِ واژگانی ارزشِ ذاتیِ شخص را تعیین نمی‌کند.",
+          "noteEn": "For the good enough judgment; lexical contrast does not determine inherent personal worth."
+        }
+      ]
     },
     {
       "lexemeId": "en:i",
@@ -3184,7 +3214,17 @@
         "text": "I just need a quiet minute.",
         "translationFa": "فقط به یک دقیقه آرامش نیاز دارم.",
         "translationEn": "I just need a quiet minute."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "simply",
+          "translationFa": "صرفاً",
+          "translationEn": "merely or only",
+          "faReading": "سیمپلی",
+          "noteFa": "برای just قیدی، نه just به معنیِ عادل.",
+          "noteEn": "For focusing just, not the adjective fair."
+        }
+      ]
     },
     {
       "lexemeId": "en:let",
@@ -3286,6 +3326,16 @@
           "footerFa": "let – let – let.",
           "footerEn": "Principal parts: let – let – let."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "allow",
+          "translationFa": "اجازه دادن",
+          "translationEn": "permit something to happen",
+          "faReading": "اِلاو",
+          "noteFa": "allow + مفعول + to، در برابر let + مفعول + فعل پایه.",
+          "noteEn": "Allow uses object + to-infinitive; let uses a bare infinitive."
+        }
       ]
     },
     {
@@ -3304,7 +3354,17 @@
         "translationFa": "زندگی در این شهر آرام است.",
         "translationEn": "Life in this town is peaceful."
       },
-      "plural": "lives"
+      "plural": "lives",
+      "antonyms": [
+        {
+          "text": "death",
+          "translationFa": "مرگ",
+          "translationEn": "the end of life",
+          "faReading": "دِث",
+          "noteFa": "تقابلِ زیستی؛ کاربردِ رابطه/دردسرِ مرگ‌آسا استعاری است.",
+          "noteEn": "Biological contrast; relationship/death-of-me uses are figurative."
+        }
+      ]
     },
     {
       "lexemeId": "en:like",
@@ -3405,6 +3465,17 @@
           "introEn": "Would/will takes a base verb; would here does not necessarily report a past event.",
           "footerFa": "like – liked – liked.",
           "footerEn": "Principal parts: like – liked – liked."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "want",
+          "translationFa": "خواستن",
+          "translationEn": "have a desire to do something",
+          "faReading": "وانت",
+          "noteFa": "برای کلِ would like؛ want مستقیم‌تر و کم‌تعارف‌تر است و معمولاً would در بازگویی حذف می‌شود.",
+          "noteEn": "For the whole would like construction; want is more direct and usually replaces would like as a unit.",
+          "lexemeId": "en:want"
         }
       ]
     },
@@ -3525,6 +3596,16 @@
           "footerFa": "mean – meant – meant.",
           "footerEn": "Principal parts: mean – meant – meant."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "intend",
+          "translationFa": "منظور داشتن",
+          "translationEn": "have as an intention",
+          "faReading": "اینتِند",
+          "noteFa": "برای mean گفتاری؛ be meant to be معنای مقدر/مناسب بودن دارد.",
+          "noteEn": "For intended meaning; be meant to be means destined/suited."
+        }
       ]
     },
     {
@@ -3542,7 +3623,15 @@
         "text": "She never parks in front of the gate.",
         "translationFa": "او هیچ‌وقت جلوی در پارک نمی‌کند.",
         "translationEn": "She never parks in front of the gate."
-      }
+      },
+      "antonyms": [
+        {
+          "text": "always",
+          "translationFa": "همیشه",
+          "translationEn": "at all times",
+          "faReading": "آلوِیز"
+        }
+      ]
     },
     {
       "lexemeId": "en:no",
@@ -3593,7 +3682,17 @@
         "text": "The office is closed now.",
         "translationFa": "اداره الان بسته است.",
         "translationEn": "The office is closed now."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "currently",
+          "translationFa": "در حال حاضر",
+          "translationEn": "at the present time",
+          "faReading": "کِرِنتلی",
+          "noteFa": "رسمی‌تر؛ now همچنین گذار/تأکیدِ گفتاری دارد.",
+          "noteEn": "More formal; now can also mark a discourse shift."
+        }
+      ]
     },
     {
       "lexemeId": "en:of",
@@ -3762,6 +3861,16 @@
           "introEn": "This occurrence has no independent tense/person: judge/change/see are to-infinitives, touch is a bare infinitive after let, and whiting is an -ing complement of keep. Rows compare understood subjects, not invented finite inflections.",
           "footerFa": "see – saw – seen.",
           "footerEn": "Principal parts: see – saw – seen."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "perceive",
+          "translationFa": "دیدن؛ درک کردن",
+          "translationEn": "become aware through sight or understanding",
+          "faReading": "پِرسیو",
+          "noteFa": "رسمی‌تر و گسترده‌تر از دیدنِ ساده است.",
+          "noteEn": "More formal and broader than ordinary seeing."
         }
       ]
     },
@@ -4049,6 +4158,16 @@
           "footerFa": "tell – told – told.",
           "footerEn": "Principal parts: tell – told – told."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "inform",
+          "translationFa": "خبر دادن",
+          "translationEn": "give someone information",
+          "faReading": "اینفورم",
+          "noteFa": "برای tell someone؛ tell به معنیِ تشخیص دادن جداست.",
+          "noteEn": "For telling someone, not tell meaning discern."
+        }
       ]
     },
     {
@@ -4168,7 +4287,17 @@
         "text": "The museum is worth a visit.",
         "translationFa": "موزه ارزش دیدن دارد.",
         "translationEn": "The museum is worth a visit."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "valuable",
+          "translationFa": "ارزشمند",
+          "translationEn": "having value",
+          "faReading": "وَلیوِبِل",
+          "noteFa": "worth it/a try با متمم می‌آید؛ valuable صفتِ مستقل است.",
+          "noteEn": "Worth takes a complement; valuable is a stand-alone adjective."
+        }
+      ]
     },
     {
       "lexemeId": "en:yeah",
@@ -4321,6 +4450,16 @@
           "footerFa": "want – wanted – wanted.",
           "footerEn": "Principal parts: want – wanted – wanted."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "desire",
+          "translationFa": "خواستن",
+          "translationEn": "wish for",
+          "faReading": "دیزایِر",
+          "noteFa": "رسمی‌تر و گاهی شدیدتر از want است.",
+          "noteEn": "More formal and sometimes stronger than want."
+        }
       ]
     },
     {
@@ -4457,6 +4596,16 @@
           "footerFa": "make – made – made.",
           "footerEn": "Principal parts: make – made – made."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "cause",
+          "translationFa": "باعث شدن",
+          "translationEn": "bring about a result",
+          "faReading": "کاز",
+          "noteFa": "در make someone feel و نتیجهٔ عاطفی؛ cause someone to feel ساخت متفاوتی دارد.",
+          "noteEn": "For causing a feeling/result; cause someone to feel changes the syntax."
+        }
       ]
     },
     {
@@ -4559,6 +4708,16 @@
           "footerFa": "get – got – gotten (US) / got (UK).",
           "footerEn": "Principal parts: get – got – gotten (US) / got (UK)."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "have the chance",
+          "translationFa": "فرصت داشتن",
+          "translationEn": "be able or allowed to do something",
+          "faReading": "هَو ذِ چَنس",
+          "noteFa": "برای gets to see the light؛ to see در بازگویی می‌ماند و have صرف می‌شود.",
+          "noteEn": "For gets to see the light; retain to see and conjugate have."
+        }
       ]
     },
     {
@@ -4644,7 +4803,25 @@
         "text": "She felt insecure during her first presentation.",
         "translationFa": "او هنگام نخستین ارائه‌اش به خود مطمئن نبود.",
         "translationEn": "She felt insecure during her first presentation."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "self-doubting",
+          "translationFa": "نامطمئن به خود",
+          "translationEn": "lacking confidence in oneself",
+          "faReading": "سِلف‌داوتینگ",
+          "noteFa": "برای ناامنیِ عاطفی/اعتمادبه‌نفس، نه امنیتِ ساختمان.",
+          "noteEn": "For confidence, not physical security of a building."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "confident",
+          "translationFa": "بااعتمادبه‌نفس",
+          "translationEn": "sure of oneself",
+          "faReading": "کانفیدِنت"
+        }
+      ]
     },
     {
       "lexemeId": "en:judge",
@@ -4746,6 +4923,16 @@
           "footerFa": "judge – judged – judged.",
           "footerEn": "Principal parts: judge – judged – judged."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "evaluate",
+          "translationFa": "ارزیابی کردن",
+          "translationEn": "form an opinion about",
+          "faReading": "ایوَلیوِیت",
+          "noteFa": "خنثی‌تر از قضاوتِ انتقادیِ judge است.",
+          "noteEn": "More neutral than critical judging."
+        }
       ]
     },
     {
@@ -4782,7 +4969,25 @@
         "translationFa": "نجار سطح زبر چوب را لمس کرد.",
         "translationEn": "The carpenter felt the rough surface of the wood."
       },
-      "plural": "— (the rough: nominalized state)"
+      "plural": "— (the rough: nominalized state)",
+      "synonyms": [
+        {
+          "text": "unpolished",
+          "translationFa": "صیقل‌نخورده",
+          "translationEn": "not yet refined",
+          "faReading": "آنپالیشت",
+          "noteFa": "برای diamond in the rough؛ دربارهٔ ظرفیتِ شکوفانشده هم استعاری است.",
+          "noteEn": "For diamond in the rough, also figurative unrealized potential."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "polished",
+          "translationFa": "پرداخته؛ صیقل‌یافته",
+          "translationEn": "refined or smoothed",
+          "faReading": "پالیشت"
+        }
+      ]
     },
     {
       "lexemeId": "en:sure",
@@ -4799,7 +5004,23 @@
         "text": "I am sure the office opens at nine.",
         "translationFa": "مطمئنم اداره ساعت نه باز می‌شود.",
         "translationEn": "I am sure the office opens at nine."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "certain",
+          "translationFa": "مطمئن",
+          "translationEn": "confident of the truth",
+          "faReading": "سِرتِن"
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "unsure",
+          "translationFa": "نامطمئن",
+          "translationEn": "not certain",
+          "faReading": "آنشور"
+        }
+      ]
     },
     {
       "lexemeId": "en:some",
@@ -4936,6 +5157,16 @@
           "footerFa": "change – changed – changed.",
           "footerEn": "Principal parts: change – changed – changed."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "alter",
+          "translationFa": "تغییر دادن",
+          "translationEn": "make different",
+          "faReading": "آلتِر",
+          "noteFa": "کمی رسمی‌تر؛ لزوماً تغییرِ کامل نیست.",
+          "noteEn": "Slightly more formal; need not mean a complete change."
+        }
       ]
     },
     {
@@ -4954,7 +5185,17 @@
         "translationFa": "عکس زیبایی دره را ثبت می‌کند.",
         "translationEn": "The photograph captures the beauty of the valley."
       },
-      "plural": "beauty (quality, uncountable); beauties (beautiful people or things)"
+      "plural": "beauty (quality, uncountable); beauties (beautiful people or things)",
+      "synonyms": [
+        {
+          "text": "loveliness",
+          "translationFa": "زیبایی؛ دل‌نشینی",
+          "translationEn": "the quality of being beautiful",
+          "faReading": "لاولی‌نِس",
+          "noteFa": "می‌تواند زیباییِ غیرظاهری را هم برساند.",
+          "noteEn": "Can include nonvisual beauty."
+        }
+      ]
     },
     {
       "lexemeId": "en:queen",
@@ -4989,7 +5230,27 @@
         "text": "The old station has a beautiful ceiling.",
         "translationFa": "ایستگاه قدیمی سقف زیبایی دارد.",
         "translationEn": "The old station has a beautiful ceiling."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "lovely",
+          "translationFa": "زیبا؛ دل‌نشین",
+          "translationEn": "beautiful or delightful",
+          "faReading": "لاولی",
+          "noteFa": "می‌تواند دل‌نشینیِ کلی، نه فقط ظاهر، را برساند.",
+          "noteEn": "Can describe general delight, not only appearance."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "unattractive",
+          "translationFa": "نازیبا؛ کم‌جذاب",
+          "translationEn": "not aesthetically appealing",
+          "faReading": "آنِترَکتیو",
+          "noteFa": "تقابلِ وصفی است، نه داوری دربارهٔ ارزش انسان.",
+          "noteEn": "A descriptive contrast, not a judgment of human worth."
+        }
+      ]
     },
     {
       "lexemeId": "en:right",
@@ -5007,7 +5268,17 @@
         "translationFa": "همه حقِ برخورد عادلانه دارند.",
         "translationEn": "Everyone has a right to fair treatment."
       },
-      "plural": "rights"
+      "plural": "rights",
+      "synonyms": [
+        {
+          "text": "entitlement",
+          "translationFa": "حق؛ استحقاق",
+          "translationEn": "a legitimate claim to something",
+          "faReading": "اینتایتِل‌مِنت",
+          "noteFa": "برای right to a beautiful life؛ نه right صفتِ درست.",
+          "noteEn": "For a right to a beautiful life, not correct."
+        }
+      ]
     },
     {
       "lexemeId": "en:say",
@@ -5192,6 +5463,16 @@
           "footerFa": "say – said – said.",
           "footerEn": "Principal parts: say – said – said."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "state",
+          "translationFa": "بیان کردن",
+          "translationEn": "express in words",
+          "faReading": "اِستِیت",
+          "noteFa": "رسمی‌تر و معمولاً محتوای مشخص‌تری دارد.",
+          "noteEn": "More formal and usually a definite statement."
+        }
       ]
     },
     {
@@ -5209,7 +5490,23 @@
         "text": "No first draft is perfect.",
         "translationFa": "هیچ پیش‌نویس اولیه‌ای بی‌نقص نیست.",
         "translationEn": "No first draft is perfect."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "flawless",
+          "translationFa": "بی‌عیب",
+          "translationEn": "without defects",
+          "faReading": "فلالِس"
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "imperfect",
+          "translationFa": "دارای نقص",
+          "translationEn": "not perfect",
+          "faReading": "ایمپِرفِکت"
+        }
+      ]
     },
     {
       "lexemeId": "en:only",
@@ -5226,7 +5523,17 @@
         "text": "This is the only key to the gate.",
         "translationFa": "این تنها کلید دروازه است.",
         "translationEn": "This is the only key to the gate."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "sole",
+          "translationFa": "یگانه",
+          "translationEn": "the one and no other",
+          "faReading": "سول",
+          "noteFa": "صفت است؛ only قیدی با solely بیان می‌شود.",
+          "noteEn": "Adjectival; adverbial only corresponds to solely."
+        }
+      ]
     },
     {
       "lexemeId": "en:hurt",
@@ -5327,6 +5634,16 @@
           "introEn": "That’s hurtin’ expands to that is hurting and describes ongoing pain.",
           "footerFa": "hurt – hurt – hurt.",
           "footerEn": "Principal parts: hurt – hurt – hurt."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "suffer",
+          "translationFa": "رنج کشیدن",
+          "translationEn": "experience pain or distress",
+          "faReading": "سافِر",
+          "noteFa": "برای hurt ناگذرا؛ برای hurt someone از cause pain استفاده می‌شود.",
+          "noteEn": "For intransitive hurt; transitive hurt means cause pain."
         }
       ]
     },
@@ -5430,6 +5747,16 @@
           "footerFa": "trust – trusted – trusted.",
           "footerEn": "Principal parts: trust – trusted – trusted."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "believe",
+          "translationFa": "باور داشتن",
+          "translationEn": "accept someone as truthful or reliable",
+          "faReading": "بیلیو",
+          "noteFa": "برای trust me؛ trust تکیه/اطمینانِ بیشتری به شخص می‌رساند.",
+          "noteEn": "For trust me; trust adds reliance on a person."
+        }
       ]
     },
     {
@@ -5448,7 +5775,17 @@
         "translationFa": "بهای بلیت شامل ناهار است.",
         "translationEn": "The price of the ticket includes lunch."
       },
-      "plural": "prices"
+      "plural": "prices",
+      "synonyms": [
+        {
+          "text": "cost",
+          "translationFa": "بها؛ هزینه",
+          "translationEn": "what must be paid or endured",
+          "faReading": "کاست",
+          "noteFa": "برای price of beauty، هزینهٔ عاطفی/اجتماعی استعاری است.",
+          "noteEn": "For price of beauty as figurative emotional/social cost."
+        }
+      ]
     },
     {
       "lexemeId": "en:pretty",
@@ -5465,7 +5802,27 @@
         "text": "The garden looks pretty in spring.",
         "translationFa": "باغ در بهار زیبا به نظر می‌رسد.",
         "translationEn": "The garden looks pretty in spring."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "attractive",
+          "translationFa": "زیبا؛ جذاب",
+          "translationEn": "pleasing to look at",
+          "faReading": "اِترَکتیو",
+          "noteFa": "attractive عمومی‌تر از زیباییِ ظریفِ pretty است.",
+          "noteEn": "Attractive is broader than pretty’s delicate beauty."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "unattractive",
+          "translationFa": "نازیبا",
+          "translationEn": "not visually appealing",
+          "faReading": "آنِترَکتیو",
+          "noteFa": "تقابلِ وصفی است، نه ارزشِ شخص.",
+          "noteEn": "A descriptive contrast, not personal worth."
+        }
+      ]
     },
     {
       "lexemeId": "en:such",
@@ -5499,7 +5856,17 @@
         "text": "There is something funny about that sound.",
         "translationFa": "یک چیز عجیب دربارهٔ آن صدا وجود دارد.",
         "translationEn": "There is something funny about that sound."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "strange",
+          "translationFa": "عجیب",
+          "translationEn": "unusual or puzzling",
+          "faReading": "اِسترِینج",
+          "noteFa": "برای funny thing؛ در nothing’s funny معنیِ خنده‌دار نیز هست.",
+          "noteEn": "For funny thing; nothing’s funny also activates humorous."
+        }
+      ]
     },
     {
       "lexemeId": "en:nothing",
@@ -5635,6 +6002,16 @@
           "footerFa": "keep – kept – kept.",
           "footerEn": "Principal parts: keep – kept – kept."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "continue",
+          "translationFa": "ادامه دادن",
+          "translationEn": "persist in an action",
+          "faReading": "کِنتینیو",
+          "noteFa": "در keep whiting out و keep someone beneath؛ ساختِ دوم مفعول/حالت دارد.",
+          "noteEn": "For continuing an action; keep someone beneath has an object-state construction."
+        }
       ]
     },
     {
@@ -5737,6 +6114,16 @@
           "footerFa": "white – whited – whited.",
           "footerEn": "Principal parts: white – whited – whited."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "erase",
+          "translationFa": "محو کردن",
+          "translationEn": "remove written or visible content",
+          "faReading": "ایرِیس",
+          "noteFa": "برای white out the truth؛ erase پوششِ سفید را الزاماً نمی‌رساند.",
+          "noteEn": "For white out the truth; erase need not use white covering."
+        }
       ]
     },
     {
@@ -5755,7 +6142,25 @@
         "translationFa": "گزارش باید تمام حقیقت را بگوید.",
         "translationEn": "The report should tell the whole truth."
       },
-      "plural": "truth (general, uncountable); truths (facts)"
+      "plural": "truth (general, uncountable); truths (facts)",
+      "synonyms": [
+        {
+          "text": "reality",
+          "translationFa": "واقعیت",
+          "translationEn": "what is actually the case",
+          "faReading": "ریَلِتی",
+          "noteFa": "truth راستیِ سخن هم هست؛ reality بیشتر وضعیتِ واقعی.",
+          "noteEn": "Truth includes truthfulness of statements; reality is the actual state."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "lie",
+          "translationFa": "دروغ",
+          "translationEn": "a deliberately false statement",
+          "faReading": "لای"
+        }
+      ]
     },
     {
       "lexemeId": "en:like-preposition",
@@ -5790,7 +6195,17 @@
         "translationFa": "هر اثر در نگارخانه توضیح کوتاهی دارد.",
         "translationEn": "Each work in the gallery has a short description."
       },
-      "plural": "works (creative products); work (labor, uncountable)"
+      "plural": "works (creative products); work (labor, uncountable)",
+      "synonyms": [
+        {
+          "text": "creation",
+          "translationFa": "اثر؛ آفریده",
+          "translationEn": "a product of creative effort",
+          "faReading": "کریِیشِن",
+          "noteFa": "برای work of art، نه کار/شغل.",
+          "noteEn": "For a work of art, not labor or employment."
+        }
+      ]
     },
     {
       "lexemeId": "en:art",
@@ -5826,7 +6241,17 @@
         "translationFa": "نور ملایمی از پنجره وارد شد.",
         "translationEn": "Soft light entered through the window."
       },
-      "plural": "light (illumination, uncountable); lights (sources)"
+      "plural": "light (illumination, uncountable); lights (sources)",
+      "synonyms": [
+        {
+          "text": "illumination",
+          "translationFa": "روشنایی",
+          "translationEn": "light that makes things visible",
+          "faReading": "ایلومِنِیشِن",
+          "noteFa": "برای see the light؛ دیده شدن/عرضه شدن در متن استعاری است.",
+          "noteEn": "For the light image; public visibility is metaphorical here."
+        }
+      ]
     },
     {
       "lexemeId": "en:beneath",
@@ -5945,6 +6370,16 @@
           "footerFa": "touch – touched – touched.",
           "footerEn": "Principal parts: touch – touched – touched."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "reach",
+          "translationFa": "دست یافتن به",
+          "translationEn": "get as far as",
+          "faReading": "ریچ",
+          "noteFa": "برای touch the sky استعارهٔ دست یافتن به آرزو است.",
+          "noteEn": "For touch the sky as reaching aspirations."
+        }
       ]
     },
     {
@@ -5963,7 +6398,17 @@
         "translationFa": "پس از طوفان آسمان صاف بود.",
         "translationEn": "The sky was clear after the storm."
       },
-      "plural": "skies"
+      "plural": "skies",
+      "synonyms": [
+        {
+          "text": "heavens",
+          "translationFa": "آسمان",
+          "translationEn": "the sky above",
+          "faReading": "هِوِنز",
+          "noteFa": "صورتِ ادبیِ جمع است؛ بهشتی بودنِ شخص/محل را ادعا نمی‌کند.",
+          "noteEn": "Literary plural form; does not assert a religious afterlife context."
+        }
+      ]
     },
     {
       "lexemeId": "en:potential",
@@ -5981,7 +6426,17 @@
         "translationFa": "گروه کوچک ظرفیتِ رشدِ زیادی دارد.",
         "translationEn": "The small team has great potential."
       },
-      "plural": "— (uncountable)"
+      "plural": "— (uncountable)",
+      "synonyms": [
+        {
+          "text": "promise",
+          "translationFa": "استعدادِ نهفته",
+          "translationEn": "capacity for future achievement",
+          "faReading": "پرامیس",
+          "noteFa": "promise اینجا اسمِ امیدبخشی/استعداد است، نه فعلِ قول دادن.",
+          "noteEn": "Noun promise meaning capacity, not the verb make a pledge."
+        }
+      ]
     },
     {
       "lexemeId": "en:presidential",
@@ -6016,7 +6471,15 @@
         "translationFa": "فیلمی دربارهٔ نجات در کوهستان تماشا کردیم.",
         "translationEn": "We watched a movie about mountain rescue."
       },
-      "plural": "movies"
+      "plural": "movies",
+      "synonyms": [
+        {
+          "text": "film",
+          "translationFa": "فیلم سینمایی",
+          "translationEn": "a motion picture",
+          "faReading": "فیلم"
+        }
+      ]
     },
     {
       "lexemeId": "en:listen",
@@ -6117,6 +6580,16 @@
           "introEn": "English has no six-person imperative inflection; non-addressee rows use let for proposals or permission.",
           "footerFa": "listen – listened – listened.",
           "footerEn": "Principal parts: listen – listened – listened."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "pay attention",
+          "translationFa": "توجه کردن؛ گوش دادن",
+          "translationEn": "listen with attention",
+          "faReading": "پِی اِتِنشِن",
+          "noteFa": "گروهِ فعلیِ عام‌تر؛ برای شنیدن به شخص، معمولاً to می‌گیرد.",
+          "noteEn": "Broader verb phrase; usually followed by to for listening to someone."
         }
       ]
     },
@@ -6220,6 +6693,26 @@
           "footerFa": "pass – passed – passed.",
           "footerEn": "Principal parts: pass – passed – passed."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "succeed",
+          "translationFa": "موفق شدن",
+          "translationEn": "achieve a satisfactory result",
+          "faReading": "سِکسید",
+          "noteFa": "برای pass the test؛ معمولاً succeed in با ساختِ متفاوت.",
+          "noteEn": "For pass the test; often rephrase as succeed in."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "fail",
+          "translationFa": "مردود شدن",
+          "translationEn": "not pass an examination",
+          "faReading": "فِیل",
+          "noteFa": "برای آزمون، نه عبور از کنارِ چیزی.",
+          "noteEn": "For an exam, not passing by something."
+        }
       ]
     },
     {
@@ -6238,7 +6731,17 @@
         "translationFa": "آزمون شامل گفت‌وگویی کوتاه است.",
         "translationEn": "The test includes a short conversation."
       },
-      "plural": "tests"
+      "plural": "tests",
+      "synonyms": [
+        {
+          "text": "exam",
+          "translationFa": "امتحان",
+          "translationEn": "a formal assessment",
+          "faReading": "ایگزَم",
+          "noteFa": "exam رسمی‌تر/تحصیلی‌تر از test عام است.",
+          "noteEn": "More academic/formal than general test."
+        }
+      ]
     },
     {
       "lexemeId": "en:will",
@@ -6294,7 +6797,8 @@
         "line-3",
         "line-5",
         "line-9",
-        "line-20"
+        "line-20",
+        "line-25"
       ],
       "takeawayFa": "’em = them؛ yourself مفرد و yourselves جمع است.",
       "takeawayEn": "’Em = them; yourself is singular, yourselves plural.",
@@ -6448,7 +6952,8 @@
         "line-3",
         "line-5",
         "line-13",
-        "line-19"
+        "line-19",
+        "line-30"
       ],
       "takeawayFa": "wasn’t گذشته است؛ aren’t حال است.",
       "takeawayEn": "Wasn’t is past; aren’t is present.",
@@ -6558,6 +7063,7 @@
       },
       "lineIds": [
         "line-13",
+        "line-30",
         "line-42",
         "line-43"
       ],
@@ -6855,7 +7361,9 @@
       "lineIds": [
         "line-15",
         "line-21",
-        "line-43"
+        "line-32",
+        "line-43",
+        "line-54"
       ],
       "takeawayFa": "نقشِ that را از جمله بگیر.",
       "takeawayEn": "Infer that’s role from syntax.",
@@ -7178,7 +7686,10 @@
         "line-9",
         "line-12",
         "line-15",
-        "line-19"
+        "line-19",
+        "line-25",
+        "line-32",
+        "line-54"
       ],
       "takeawayFa": "such a + صفت + اسم.",
       "takeawayEn": "Such a + adjective + noun.",
@@ -7232,7 +7743,11 @@
       "lineIds": [
         "line-13",
         "line-14",
-        "line-16"
+        "line-16",
+        "line-30",
+        "line-31",
+        "line-33",
+        "line-53"
       ],
       "takeawayFa": "استعارهٔ ارزش و بها را مالی یا مالکیتی نخوان.",
       "takeawayEn": "Do not interpret worth and price as literal financial ownership.",
@@ -9219,6 +9734,70 @@
       ],
       "relatedLexemeIds": [
         "en:good"
+      ]
+    },
+    {
+      "id": "migration-syn-change",
+      "type": "choice",
+      "skillFa": "مترادف و متضاد",
+      "skillEn": "Synonyms and antonyms",
+      "promptFa": "مترادف «change» در معنای همین سطر کدام است؟",
+      "promptEn": "Which is a synonym of change in this line’s sense?",
+      "options": [
+        {
+          "id": "option-1",
+          "fa": "describe",
+          "en": "describe"
+        },
+        {
+          "id": "option-2",
+          "fa": "alter",
+          "en": "alter"
+        },
+        {
+          "id": "option-3",
+          "fa": "compare",
+          "en": "compare"
+        }
+      ],
+      "correctId": "option-2",
+      "explanationFa": "change = تغییر دادن؛ alter = تغییر دادن. این دو معنای نزدیک دارند. کمی رسمی‌تر؛ لزوماً تغییرِ کامل نیست.",
+      "explanationEn": "change: change; alter: make different. They have similar meanings here. Slightly more formal; need not mean a complete change.",
+      "lineId": "line-5",
+      "relatedLexemeIds": [
+        "en:change"
+      ]
+    },
+    {
+      "id": "migration-ant-sure",
+      "type": "choice",
+      "skillFa": "مترادف و متضاد",
+      "skillEn": "Synonyms and antonyms",
+      "promptFa": "متضاد «sure» در معنای همین سطر کدام است؟",
+      "promptEn": "Which is an antonym of sure in this line’s sense?",
+      "options": [
+        {
+          "id": "option-1",
+          "fa": "quiet",
+          "en": "quiet"
+        },
+        {
+          "id": "option-2",
+          "fa": "patient",
+          "en": "patient"
+        },
+        {
+          "id": "option-3",
+          "fa": "unsure",
+          "en": "unsure"
+        }
+      ],
+      "correctId": "option-3",
+      "explanationFa": "sure = مطمئن؛ unsure = نامطمئن. این دو در این بافت تقابل دارند.",
+      "explanationEn": "sure: sure; unsure: not certain. They contrast in this sense.",
+      "lineId": "line-5",
+      "relatedLexemeIds": [
+        "en:sure"
       ]
     }
   ],
