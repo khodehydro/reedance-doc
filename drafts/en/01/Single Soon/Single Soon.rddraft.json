@@ -6,9 +6,9 @@
   "title": "Single Soon",
   "artist": "Selena Gomez",
   "level": "B1",
-  "createdAt": "2026-11-27T14:38:49Z",
-  "generator": "Reedance content agent",
-  "notes": "متن کاملِ همین فایل بررسی شد؛ رابطهٔ بزرگسالانه و جدایی بدون بیان جنسی یا ناسزا است. high در سطر ۲۲ با Maintenance در سطر ۲۳ ترکیب high-maintenance می‌سازد و شاهدِ مصرف ماده نیست؛ در ترجمه و گرامر بافتِ دو سطر روشن شده است. section labels حذف شده‌اند، پرانتزِ آواها حذف و خودِ آواها و تمام تکرارها حفظ شده‌اند. I’ma به I am going to، wanna به want to، ’Cause به because و weekend’s به weekend is توضیح داده شده‌اند. همهٔ توکن‌های واقعی انگلیسی پیوند دارند؛ Ha-ah آوای بی‌معنا و بی‌پیوند است. Oh در Oh well واکنشِ گفتمانیِ معنادار است و کارت مستقل دارد. فعل try و اسم try دو کارت دارند. high-maintenance در دو سطر حفظ شده تا شناسه‌ها با منبعِ اولیه سازگار بمانند؛ sentence و grammar هر دو به ادامهٔ آن تصریح می‌کنند. داستانِ مستقل دربارهٔ تعمیرکار لباس و انتقال کسب‌وکار پس از ناایمن شدن سقف است، نه بازنویسیِ داستانِ جداییِ ترانه؛ tear در داستان پارگی با تلفظ /ter/ است و عمداً به tear به معنی اشک با /tɪr/ پیوند ندارد. well به معنی خوب در داستان نیز به کارتِ گفتمانی well پیوند ندارد. ارزیابی سطح B1/A2 تحریری است؛ صوت و متن رسمیِ دارای مجوز تطبیق داده نشده‌اند و حقوق لیریک تأیید نشده است.",
+  "createdAt": "2026-11-27T18:15:00Z",
+  "generator": "Arena Reedance content migration agent 2.0",
+  "notes": "متن کاملِ همین فایل بررسی شد؛ رابطهٔ بزرگسالانه و جدایی بدون بیان جنسی یا ناسزا است. high در سطر ۲۲ با Maintenance در سطر ۲۳ ترکیب high-maintenance می‌سازد و شاهدِ مصرف ماده نیست؛ در ترجمه و گرامر بافتِ دو سطر روشن شده است. section labels حذف شده‌اند، پرانتزِ آواها حذف و خودِ آواها و تمام تکرارها حفظ شده‌اند. I’ma به I am going to، wanna به want to، ’Cause به because و weekend’s به weekend is توضیح داده شده‌اند. همهٔ توکن‌های واقعی انگلیسی پیوند دارند؛ Ha-ah آوای بی‌معنا و بی‌پیوند است. Oh در Oh well واکنشِ گفتمانیِ معنادار است و کارت مستقل دارد. فعل try و اسم try دو کارت دارند. high-maintenance در دو سطر حفظ شده تا شناسه‌ها با منبعِ اولیه سازگار بمانند؛ sentence و grammar هر دو به ادامهٔ آن تصریح می‌کنند. داستانِ مستقل دربارهٔ تعمیرکار لباس و انتقال کسب‌وکار پس از ناایمن شدن سقف است، نه بازنویسیِ داستانِ جداییِ ترانه؛ tear در داستان پارگی با تلفظ /ter/ است و عمداً به tear به معنی اشک با /tɪr/ پیوند ندارد. well به معنی خوب در داستان نیز به کارتِ گفتمانی well پیوند ندارد. ارزیابی سطح B1/A2 تحریری است؛ صوت و متن رسمیِ دارای مجوز تطبیق داده نشده‌اند و حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/Single Soon.txt",
@@ -2692,6 +2692,16 @@
           "footerFa": "do – did – done.",
           "footerEn": "Principal parts: do – did – done."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "perform",
+          "translationFa": "انجام دادن",
+          "translationEn": "carry out an action",
+          "faReading": "پِرفورم",
+          "noteFa": "فقط do اصلی؛ برای do کمکی در نفی/پرسش نیست.",
+          "noteEn": "Only lexical do, not auxiliary do in questions or negatives."
+        }
       ]
     },
     {
@@ -2794,6 +2804,16 @@
           "footerFa": "find – found – found.",
           "footerEn": "Principal parts: find – found – found."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "discover",
+          "translationFa": "پیدا کردن؛ کشف کردن",
+          "translationEn": "come upon or become aware of",
+          "faReading": "دیسکاوِر",
+          "noteFa": "discover بر تازه فهمیدن/یافتن تأکید دارد.",
+          "noteEn": "Discover emphasizes coming to know or encounter something."
+        }
       ]
     },
     {
@@ -2828,7 +2848,17 @@
         "text": "The shelf is too high for me.",
         "translationFa": "قفسه برای من زیادی بالاست.",
         "translationEn": "The shelf is too high for me."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "demanding",
+          "translationFa": "نیازمندِ توجه/رسیدگیِ زیاد",
+          "translationEn": "requiring much attention",
+          "faReading": "دیمَندینگ",
+          "noteFa": "بازگوییِ کلِ high-maintenance است؛ نه high به معنیِ نشئگی یا ارتفاع.",
+          "noteEn": "Paraphrases the whole high-maintenance compound, not intoxication or height."
+        }
+      ]
     },
     {
       "lexemeId": "en:i",
@@ -2998,6 +3028,16 @@
           "footerFa": "know – knew – known.",
           "footerEn": "Principal parts: know – knew – known."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "understand",
+          "translationFa": "فهمیدن",
+          "translationEn": "grasp or be aware of",
+          "faReading": "آندِرستَند",
+          "noteFa": "understand بر درک تأکید دارد؛ know می‌تواند آشناییِ شخصی هم باشد.",
+          "noteEn": "Understand stresses comprehension; know may also mean personal acquaintance."
+        }
       ]
     },
     {
@@ -3100,6 +3140,16 @@
           "footerFa": "leave – left – left.",
           "footerEn": "Principal parts: leave – left – left."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "place",
+          "translationFa": "گذاشتن",
+          "translationEn": "put something in a location",
+          "faReading": "پلِیس",
+          "noteFa": "برای leave a note in a pocket؛ معنایِ رفتن مقصود نیست.",
+          "noteEn": "For leaving a note in a pocket, not departing."
+        }
       ]
     },
     {
@@ -3117,7 +3167,17 @@
         "text": "Maybe the next train will be quieter.",
         "translationFa": "شاید قطار بعدی خلوت‌تر باشد.",
         "translationEn": "Maybe the next train will be quieter."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "perhaps",
+          "translationFa": "شاید",
+          "translationEn": "possibly",
+          "faReading": "پِرهَپس",
+          "noteFa": "کمی رسمی‌تر است.",
+          "noteEn": "Slightly more formal."
+        }
+      ]
     },
     {
       "lexemeId": "en:next",
@@ -3134,7 +3194,17 @@
         "text": "The next bus arrives at ten.",
         "translationFa": "اتوبوس بعدی ساعت ده می‌رسد.",
         "translationEn": "The next bus arrives at ten."
-      }
+      },
+      "antonyms": [
+        {
+          "text": "previous",
+          "translationFa": "قبلی",
+          "translationEn": "immediately before",
+          "faReading": "پریویِس",
+          "noteFa": "برای ترتیبِ زمانی؛ next person به انتخابِ بعدی هم اشاره دارد.",
+          "noteEn": "For temporal order; next person can also denote the next choice."
+        }
+      ]
     },
     {
       "lexemeId": "en:not",
@@ -3303,6 +3373,16 @@
           "introEn": "This occurrence has no independent tense/person; the rows compare possible understood subjects of the infinitive or -ing clause.",
           "footerFa": "see – saw – seen.",
           "footerEn": "Principal parts: see – saw – seen."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "perceive",
+          "translationFa": "دیدن؛ درک کردن",
+          "translationEn": "become aware through sight or understanding",
+          "faReading": "پِرسیو",
+          "noteFa": "رسمی‌تر و گسترده‌تر از دیدنِ ساده است.",
+          "noteEn": "More formal and broader than ordinary seeing."
         }
       ]
     },
@@ -3492,6 +3572,16 @@
           "footerFa": "try – tried – tried.",
           "footerEn": "Principal parts: try – tried – tried."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "test",
+          "translationFa": "امتحان کردن",
+          "translationEn": "check suitability by use",
+          "faReading": "تِست",
+          "noteFa": "برای try on shoes، یعنی امتحانِ تناسب با پوشیدن؛ test shoes معنای عام‌تری دارد.",
+          "noteEn": "For trying on shoes to check fit; test shoes is broader."
+        }
       ]
     },
     {
@@ -3678,6 +3768,16 @@
           "introEn": "These are present forms, including future-referring when/if clauses.",
           "footerFa": "want – wanted – wanted.",
           "footerEn": "Principal parts: want – wanted – wanted."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "desire",
+          "translationFa": "خواستن",
+          "translationEn": "wish for",
+          "faReading": "دیزایِر",
+          "noteFa": "رسمی‌تر و گاهی شدیدتر از want است.",
+          "noteEn": "More formal and sometimes stronger than want."
         }
       ]
     },
@@ -3883,6 +3983,16 @@
           "footerFa": "feel – felt – felt.",
           "footerEn": "Principal parts: feel – felt – felt."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "sense",
+          "translationFa": "حس کردن",
+          "translationEn": "perceive or experience",
+          "faReading": "سِنس",
+          "noteFa": "برای ادراکِ احساس؛ feel good / feel like ساختِ یکسانی با sense ندارد.",
+          "noteEn": "For perceiving a feeling; feel good/feel like use different syntax."
+        }
       ]
     },
     {
@@ -3918,7 +4028,17 @@
         "translationFa": "تلفنم در آشپزخانه است.",
         "translationEn": "My phone is in the kitchen."
       },
-      "plural": "phones"
+      "plural": "phones",
+      "synonyms": [
+        {
+          "text": "telephone",
+          "translationFa": "تلفن",
+          "translationEn": "a device for voice communication",
+          "faReading": "تِلِفون",
+          "noteFa": "صورتِ کامل‌تر و رسمی‌تر.",
+          "noteEn": "Fuller, more formal form."
+        }
+      ]
     },
     {
       "lexemeId": "en:little",
@@ -3935,7 +4055,17 @@
         "text": "Leave a little space between the boxes.",
         "translationFa": "بین جعبه‌ها کمی فاصله بگذار.",
         "translationEn": "Leave a little space between the boxes."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "slight",
+          "translationFa": "اندک",
+          "translationEn": "small in degree",
+          "faReading": "اسلایت",
+          "noteFa": "صفت است؛ a little در جایگاه قیدی با slightly بازگویی می‌شود.",
+          "noteEn": "Adjective; adverbial a little corresponds to slightly."
+        }
+      ]
     },
     {
       "lexemeId": "en:note",
@@ -3953,7 +4083,17 @@
         "translationFa": "او یادداشتی روی میز گذاشت.",
         "translationEn": "She left a note on the desk."
       },
-      "plural": "notes"
+      "plural": "notes",
+      "synonyms": [
+        {
+          "text": "message",
+          "translationFa": "پیام",
+          "translationEn": "a brief written communication",
+          "faReading": "مِسِج",
+          "noteFa": "برای یادداشتِ گذاشته‌شده؛ message می‌تواند شفاهی/دیجیتال هم باشد.",
+          "noteEn": "For a left note; message can also be oral or digital."
+        }
+      ]
     },
     {
       "lexemeId": "en:pocket",
@@ -4023,7 +4163,17 @@
         "text": "I just need a quiet minute.",
         "translationFa": "فقط به یک دقیقه آرامش نیاز دارم.",
         "translationEn": "I just need a quiet minute."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "simply",
+          "translationFa": "صرفاً",
+          "translationEn": "merely or only",
+          "faReading": "سیمپلی",
+          "noteFa": "برای just قیدی، نه just به معنیِ عادل.",
+          "noteEn": "For focusing just, not the adjective fair."
+        }
+      ]
     },
     {
       "lexemeId": "en:disappear",
@@ -4125,6 +4275,24 @@
           "footerFa": "disappear – disappeared – disappeared.",
           "footerEn": "Principal parts: disappear – disappeared – disappeared."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "vanish",
+          "translationFa": "ناپدید شدن",
+          "translationEn": "cease to be seen",
+          "faReading": "وَنیش",
+          "noteFa": "vanish ممکن است ناگهانی‌تر باشد.",
+          "noteEn": "Vanish may suggest greater suddenness."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "appear",
+          "translationFa": "ظاهر شدن",
+          "translationEn": "come into view",
+          "faReading": "اِپیر"
+        }
       ]
     },
     {
@@ -4143,7 +4311,17 @@
         "translationFa": "اشکی روی گونه‌اش سرازیر شد.",
         "translationEn": "A tear rolled down her cheek."
       },
-      "plural": "tears"
+      "plural": "tears",
+      "synonyms": [
+        {
+          "text": "teardrop",
+          "translationFa": "قطرهٔ اشک",
+          "translationEn": "a drop of liquid from an eye",
+          "faReading": "تیر‌دراپ",
+          "noteFa": "برای اسمِ tear، نه فعلِ دریدن.",
+          "noteEn": "For the eye-drop noun, not the verb rip."
+        }
+      ]
     },
     {
       "lexemeId": "en:weekend",
@@ -4178,7 +4356,15 @@
         "text": "The soup is almost ready.",
         "translationFa": "سوپ تقریباً آماده است.",
         "translationEn": "The soup is almost ready."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "nearly",
+          "translationFa": "تقریباً",
+          "translationEn": "not quite but very close",
+          "faReading": "نیرلی"
+        }
+      ]
     },
     {
       "lexemeId": "en:pick",
@@ -4280,6 +4466,16 @@
           "footerFa": "pick – picked – picked.",
           "footerEn": "Principal parts: pick – picked – picked."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "select",
+          "translationFa": "انتخاب کردن",
+          "translationEn": "choose from alternatives",
+          "faReading": "سِلِکت",
+          "noteFa": "برای pick out clothes؛ چیدنِ گلبرگ جداست.",
+          "noteEn": "For selecting clothes; plucking petals needs a different relation."
+        }
       ]
     },
     {
@@ -4367,7 +4563,17 @@
         "text": "She is single and enjoys living alone.",
         "translationFa": "او مجرد است و از تنها زندگی کردن لذت می‌برد.",
         "translationEn": "She is single and enjoys living alone."
-      }
+      },
+      "antonyms": [
+        {
+          "text": "partnered",
+          "translationFa": "در رابطهٔ عاطفی",
+          "translationEn": "having a romantic partner",
+          "faReading": "پارتنِرد",
+          "noteFa": "مخالفِ مجرد بودن در این بافت؛ الزاماً متأهل نیست.",
+          "noteEn": "Contrasts romantic singleness, not necessarily marriage."
+        }
+      ]
     },
     {
       "lexemeId": "en:soon",
@@ -4384,7 +4590,15 @@
         "text": "The new library will open soon.",
         "translationFa": "کتابخانهٔ جدید به‌زودی باز می‌شود.",
         "translationEn": "The new library will open soon."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "shortly",
+          "translationFa": "به‌زودی",
+          "translationEn": "after a short time",
+          "faReading": "شورتلی"
+        }
+      ]
     },
     {
       "lexemeId": "en:he",
@@ -4419,7 +4633,17 @@
         "translationFa": "پس از تماس، حالش آشفته بود.",
         "translationEn": "After the call, he was a mess."
       },
-      "plural": "messes (states or situations)"
+      "plural": "messes (states or situations)",
+      "synonyms": [
+        {
+          "text": "turmoil",
+          "translationFa": "آشفتگی",
+          "translationEn": "a state of emotional confusion",
+          "faReading": "تِرمویل",
+          "noteFa": "برای حالِ آشفتهٔ شخص، نه اتاقِ نامرتب.",
+          "noteEn": "For emotional distress, not an untidy room."
+        }
+      ]
     },
     {
       "lexemeId": "en:break",
@@ -4521,6 +4745,16 @@
           "footerFa": "break – broke – broken.",
           "footerEn": "Principal parts: break – broke – broken."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "announce",
+          "translationFa": "اعلام کردن",
+          "translationEn": "make news known",
+          "faReading": "اِناونس",
+          "noteFa": "برای break the news؛ announce بارِ دشواریِ خبر را الزاماً ندارد.",
+          "noteEn": "For break the news; announce does not necessarily imply difficult news."
+        }
       ]
     },
     {
@@ -4539,7 +4773,17 @@
         "translationFa": "خبر از آنچه انتظار داشتیم بهتر است.",
         "translationEn": "The news is better than we expected."
       },
-      "plural": "— (uncountable; an item / items of news)"
+      "plural": "— (uncountable; an item / items of news)",
+      "synonyms": [
+        {
+          "text": "announcement",
+          "translationFa": "خبرِ اعلام‌شده",
+          "translationEn": "information made known",
+          "faReading": "اِناونس‌مِنت",
+          "noteFa": "announcement قابل‌شمارش و رسمی‌تر است؛ news غیرقابل‌شمارش.",
+          "noteEn": "Countable and more formal; news is uncountable."
+        }
+      ]
     },
     {
       "lexemeId": "en:date",
@@ -4640,6 +4884,16 @@
           "introEn": "I’ma expands to I am going to. In Stay out, subject and future force are understood from the adjacent lines.",
           "footerFa": "date – dated – dated.",
           "footerEn": "Principal parts: date – dated – dated."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "court",
+          "translationFa": "ابراز علاقه با قصدِ رابطه کردن",
+          "translationEn": "seek a romantic relationship",
+          "faReading": "کورت",
+          "noteFa": "قدیمی‌تر/رسمی‌تر و معمولاً هدفمندتر از date است.",
+          "noteEn": "Old-fashioned/formal and usually more purposeful than date."
         }
       ]
     },
@@ -4743,6 +4997,26 @@
           "footerFa": "stay – stayed – stayed.",
           "footerEn": "Principal parts: stay – stayed – stayed."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "remain",
+          "translationFa": "ماندن",
+          "translationEn": "continue in a place",
+          "faReading": "ریمِین",
+          "noteFa": "برای stay out late، out و late در بازگویی می‌مانند.",
+          "noteEn": "For stay out late; retain out and late."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "come home",
+          "translationFa": "به خانه برگشتن",
+          "translationEn": "return to one’s home",
+          "faReading": "کام هوم",
+          "noteFa": "تقابلِ کلِ stay out/come home در همین بافت؛ نه جایگزینِ مکانیکیِ stay به‌تنهایی.",
+          "noteEn": "Contrasts the full stay out/come home expressions here, not an isolated substitution for stay."
+        }
       ]
     },
     {
@@ -4760,7 +5034,15 @@
         "text": "The train arrived late this morning.",
         "translationFa": "قطار امروز صبح دیر رسید.",
         "translationEn": "The train arrived late this morning."
-      }
+      },
+      "antonyms": [
+        {
+          "text": "early",
+          "translationFa": "زود",
+          "translationEn": "before the usual time",
+          "faReading": "اِرلی"
+        }
+      ]
     },
     {
       "lexemeId": "en:maintenance",
@@ -4795,7 +5077,17 @@
         "text": "The museum is worth a visit.",
         "translationFa": "موزه ارزش دیدن دارد.",
         "translationEn": "The museum is worth a visit."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "valuable",
+          "translationFa": "ارزشمند",
+          "translationEn": "having value",
+          "faReading": "وَلیوِبِل",
+          "noteFa": "worth it/a try با متمم می‌آید؛ valuable صفتِ مستقل است.",
+          "noteEn": "Worth takes a complement; valuable is a stand-alone adjective."
+        }
+      ]
     },
     {
       "lexemeId": "en:try-noun",
@@ -4813,7 +5105,17 @@
         "translationFa": "مسیر جدید را یک بار امتحان کن.",
         "translationEn": "Give the new route a try."
       },
-      "plural": "tries"
+      "plural": "tries",
+      "synonyms": [
+        {
+          "text": "attempt",
+          "translationFa": "تلاش؛ امتحان",
+          "translationEn": "an effort to do something",
+          "faReading": "اِتِمپت",
+          "noteFa": "کاربردِ اسمی، نه فعلِ try on.",
+          "noteEn": "Noun use, not the verb try on."
+        }
+      ]
     },
     {
       "lexemeId": "en:might",
@@ -4932,6 +5234,16 @@
           "footerFa": "give – gave – given.",
           "footerEn": "Principal parts: give – gave – given."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "offer",
+          "translationFa": "ارائه دادن",
+          "translationEn": "make available to someone",
+          "faReading": "آفِر",
+          "noteFa": "offer پیشنهادِ دادن است و الزاماً تحویلِ نهایی نیست.",
+          "noteEn": "Offer makes something available without guaranteeing transfer."
+        }
       ]
     },
     {
@@ -4950,7 +5262,17 @@
         "translationFa": "تأخیر دلیلی دارد.",
         "translationEn": "There is a reason for the delay."
       },
-      "plural": "reasons"
+      "plural": "reasons",
+      "synonyms": [
+        {
+          "text": "explanation",
+          "translationFa": "توضیح؛ دلیل",
+          "translationEn": "an account of why something happens",
+          "faReading": "اِکسپلِنِیشِن",
+          "noteFa": "explanation بیانِ دلیل است؛ reason می‌تواند علتِ واقعی باشد.",
+          "noteEn": "Explanation expresses a reason; reason can be the actual cause."
+        }
+      ]
     },
     {
       "lexemeId": "en:why",
@@ -5103,6 +5425,16 @@
           "footerFa": "have – had – had.",
           "footerEn": "Principal parts: have – had – had."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "enjoy oneself",
+          "translationFa": "خوش گذراندن",
+          "translationEn": "have an enjoyable time",
+          "faReading": "اینجوی وان‌سِلف",
+          "noteFa": "برای had a lot of fun؛ ضمیرِ انعکاسی با فاعل عوض می‌شود.",
+          "noteEn": "For had a lot of fun; change the reflexive to agree with the subject."
+        }
       ]
     },
     {
@@ -5139,7 +5471,17 @@
         "translationFa": "بازی برای همه لذت‌بخش بود.",
         "translationEn": "The game was fun for everyone."
       },
-      "plural": "— (uncountable)"
+      "plural": "— (uncountable)",
+      "synonyms": [
+        {
+          "text": "enjoyment",
+          "translationFa": "خوشی؛ لذت",
+          "translationEn": "pleasure from an activity",
+          "faReading": "اینجوی‌مِنت",
+          "noteFa": "اسم است؛ نه funny به معنیِ خنده‌دار.",
+          "noteEn": "A noun, not funny meaning humorous."
+        }
+      ]
     },
     {
       "lexemeId": "en:another",
@@ -5275,6 +5617,16 @@
           "footerFa": "blame – blamed – blamed.",
           "footerEn": "Principal parts: blame – blamed – blamed."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "fault",
+          "translationFa": "مقصر دانستن",
+          "translationEn": "hold responsible for a problem",
+          "faReading": "فالت",
+          "noteFa": "fault معمولاً شخص را مفعول می‌گیرد؛ blame it on ساخت متفاوت دارد.",
+          "noteEn": "Fault usually takes a person as object; blame it on has different syntax."
+        }
       ]
     },
     {
@@ -5292,7 +5644,25 @@
         "text": "The young engineer asked a careful question.",
         "translationFa": "مهندس جوان سؤال دقیقی پرسید.",
         "translationEn": "The young engineer asked a careful question."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "youthful",
+          "translationFa": "جوان‌وار",
+          "translationEn": "having qualities of youth",
+          "faReading": "یوثفُل",
+          "noteFa": "youthful لزوماً سنِ کم نیست؛ می‌تواند حس/ظاهرِ جوان باشد.",
+          "noteEn": "Youthful can describe a feeling or appearance rather than age."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "old",
+          "translationFa": "پیر؛ مسن",
+          "translationEn": "advanced in age",
+          "faReading": "اولد"
+        }
+      ]
     },
     {
       "lexemeId": "en:oh",
@@ -5333,6 +5703,10 @@
         "line-11",
         "line-15",
         "line-25",
+        "line-32",
+        "line-36",
+        "line-51",
+        "line-55",
         "line-62"
       ],
       "takeawayFa": "his می‌تواند قبل از اسم یا مستقل باشد؛ he فاعل است.",
@@ -5489,7 +5863,25 @@
         "line-10",
         "line-11",
         "line-13",
-        "line-43"
+        "line-14",
+        "line-20",
+        "line-21",
+        "line-30",
+        "line-31",
+        "line-32",
+        "line-34",
+        "line-35",
+        "line-41",
+        "line-42",
+        "line-43",
+        "line-45",
+        "line-49",
+        "line-50",
+        "line-51",
+        "line-53",
+        "line-54",
+        "line-60",
+        "line-61"
       ],
       "takeawayFa": "will be برای همهٔ شخص‌ها ثابت است.",
       "takeawayEn": "Will be is the same for every subject.",
@@ -5712,7 +6104,17 @@
         "line-12",
         "line-15",
         "line-16",
-        "line-17"
+        "line-17",
+        "line-32",
+        "line-33",
+        "line-36",
+        "line-37",
+        "line-38",
+        "line-51",
+        "line-52",
+        "line-55",
+        "line-56",
+        "line-57"
       ],
       "takeawayFa": "در بند زمانی آینده، معمولاً حال ساده می‌آید.",
       "takeawayEn": "Future-referring time clauses normally use a present form.",
@@ -5741,7 +6143,15 @@
         "line-7",
         "line-8",
         "line-18",
-        "line-19"
+        "line-19",
+        "line-28",
+        "line-29",
+        "line-39",
+        "line-40",
+        "line-47",
+        "line-48",
+        "line-58",
+        "line-59"
       ],
       "takeawayFa": "trying، نه triing؛ picking، نه pickking.",
       "takeawayEn": "Write trying, not triing, and picking, not pickking.",
@@ -5770,7 +6180,9 @@
         "line-15",
         "line-17",
         "line-36",
-        "line-38"
+        "line-38",
+        "line-55",
+        "line-57"
       ],
       "takeawayFa": "I’ma + فعل پایه؛ در نثر معیار am going to.",
       "takeawayEn": "I’ma + base verb; standard prose uses am going to.",
@@ -5799,7 +6211,13 @@
         "line-5",
         "line-15",
         "line-16",
-        "line-17"
+        "line-17",
+        "line-36",
+        "line-37",
+        "line-38",
+        "line-55",
+        "line-56",
+        "line-57"
       ],
       "takeawayFa": "برای فهمِ wanna، فعلِ حذف‌شده را از بافت بردار.",
       "takeawayEn": "Recover an omitted verb after wanna from context.",
@@ -5827,7 +6245,9 @@
       "lineIds": [
         "line-1",
         "line-5",
-        "line-17"
+        "line-17",
+        "line-38",
+        "line-57"
       ],
       "takeawayFa": "doesn’t + want، نه wants.",
       "takeawayEn": "Use doesn’t want, not doesn’t wants.",
@@ -6071,7 +6491,19 @@
       "lineIds": [
         "line-7",
         "line-8",
-        "line-16"
+        "line-16",
+        "line-18",
+        "line-19",
+        "line-28",
+        "line-29",
+        "line-37",
+        "line-39",
+        "line-40",
+        "line-47",
+        "line-48",
+        "line-56",
+        "line-58",
+        "line-59"
       ],
       "takeawayFa": "try them on، نه try on them.",
       "takeawayEn": "Use try them on, not try on them.",
@@ -6229,8 +6661,20 @@
         "line-7",
         "line-8",
         "line-12",
+        "line-18",
+        "line-19",
         "line-23",
-        "line-25"
+        "line-25",
+        "line-28",
+        "line-29",
+        "line-33",
+        "line-39",
+        "line-40",
+        "line-47",
+        "line-48",
+        "line-52",
+        "line-58",
+        "line-59"
       ],
       "takeawayFa": "news is، نه news are.",
       "takeawayEn": "Use news is, not news are.",
@@ -6335,7 +6779,11 @@
       },
       "lineIds": [
         "line-15",
-        "line-17"
+        "line-17",
+        "line-36",
+        "line-38",
+        "line-55",
+        "line-57"
       ],
       "takeawayFa": "what خودش مفهوم «آنچه» را دارد.",
       "takeawayEn": "What can itself mean the thing that.",
@@ -6362,7 +6810,11 @@
       },
       "lineIds": [
         "line-12",
-        "line-16"
+        "line-16",
+        "line-33",
+        "line-37",
+        "line-52",
+        "line-56"
       ],
       "takeawayFa": "if برای شرط و when برای زمان.",
       "takeawayEn": "If introduces a condition; when introduces time.",
@@ -6447,8 +6899,15 @@
         "line-6",
         "line-9",
         "line-16",
+        "line-20",
         "line-22",
-        "line-25"
+        "line-25",
+        "line-30",
+        "line-37",
+        "line-41",
+        "line-49",
+        "line-56",
+        "line-60"
       ],
       "takeawayFa": "قیدها می‌توانند زمان، مقدار یا شدت را تغییر دهند.",
       "takeawayEn": "Adverbs can modify time, quantity or degree.",
@@ -6477,6 +6936,7 @@
         "line-3",
         "line-24",
         "line-43",
+        "line-45",
         "line-62"
       ],
       "takeawayFa": "well همیشه «خوب» نیست.",
@@ -6561,7 +7021,17 @@
       },
       "lineIds": [
         "line-7",
-        "line-8"
+        "line-8",
+        "line-18",
+        "line-19",
+        "line-28",
+        "line-29",
+        "line-39",
+        "line-40",
+        "line-47",
+        "line-48",
+        "line-58",
+        "line-59"
       ],
       "takeawayFa": "صورت شاعرانه را از نثر معیار جدا بشناس.",
       "takeawayEn": "Distinguish the lyric form from standard prose.",
@@ -6730,7 +7200,11 @@
       },
       "lineIds": [
         "line-15",
-        "line-16"
+        "line-16",
+        "line-36",
+        "line-37",
+        "line-55",
+        "line-56"
       ],
       "takeawayFa": "صورت شاعرانه را از نثر معیار جدا بشناس.",
       "takeawayEn": "Distinguish the lyric form from standard prose.",
@@ -8519,6 +8993,70 @@
       ],
       "relatedLexemeIds": [
         "en:feel"
+      ]
+    },
+    {
+      "id": "migration-syn-pick",
+      "type": "choice",
+      "skillFa": "مترادف و متضاد",
+      "skillEn": "Synonyms and antonyms",
+      "promptFa": "مترادف «pick» در معنای همین سطر کدام است؟",
+      "promptEn": "Which is a synonym of pick in this line’s sense?",
+      "options": [
+        {
+          "id": "option-1",
+          "fa": "borrow",
+          "en": "borrow"
+        },
+        {
+          "id": "option-2",
+          "fa": "fold",
+          "en": "fold"
+        },
+        {
+          "id": "option-3",
+          "fa": "select",
+          "en": "select"
+        }
+      ],
+      "correctId": "option-3",
+      "explanationFa": "pick = انتخاب کردن؛ select = انتخاب کردن. این دو معنای نزدیک دارند. برای pick out clothes؛ چیدنِ گلبرگ جداست.",
+      "explanationEn": "pick: pick; select: choose from alternatives. They have similar meanings here. For selecting clothes; plucking petals needs a different relation.",
+      "lineId": "line-7",
+      "relatedLexemeIds": [
+        "en:pick"
+      ]
+    },
+    {
+      "id": "migration-ant-young",
+      "type": "choice",
+      "skillFa": "مترادف و متضاد",
+      "skillEn": "Synonyms and antonyms",
+      "promptFa": "متضاد «young» در معنای همین سطر کدام است؟",
+      "promptEn": "Which is an antonym of young in this line’s sense?",
+      "options": [
+        {
+          "id": "option-1",
+          "fa": "old",
+          "en": "old"
+        },
+        {
+          "id": "option-2",
+          "fa": "tired",
+          "en": "tired"
+        },
+        {
+          "id": "option-3",
+          "fa": "small",
+          "en": "small"
+        }
+      ],
+      "correctId": "option-1",
+      "explanationFa": "young = جوان؛ old = پیر؛ مسن. این دو در این بافت تقابل دارند.",
+      "explanationEn": "young: young; old: advanced in age. They contrast in this sense.",
+      "lineId": "line-27",
+      "relatedLexemeIds": [
+        "en:young"
       ]
     }
   ],
