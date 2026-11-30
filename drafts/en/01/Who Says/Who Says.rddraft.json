@@ -8,7 +8,7 @@
   "level": "B2",
   "createdAt": "2026-11-27T18:15:00Z",
   "generator": "Arena Reedance content migration agent 2.0",
-  "notes": "همهٔ ۵۸ سطرِ غیرساختاری با تکرار و هم‌خوانی حفظ شدند؛ هیچ سطر بیش از ۱۴ واژه یا سطرِ زبان دیگر وجود ندارد. واژه‌های حقیقی پیوند آموزشی دارند؛ Na-na-na-na و Na-na-na-na-na آوای بی‌پیوندند. ’em به کارتِ they و در توضیح به شکل مفعولی them متصل است. like در would like فعل و در It’s like حرف اضافه است و کارتِ جدا دارد. whitin’ دقیقاً املای فایل است و شکل کاملش whiting از white در white out، نه whiten، آموزش داده شده است. beautiful me و star potential بازگوییِ نثر معیار دارند؛ در سطر Keep you beneath … فاعل و پیوند از بافت بازسازی شده و قطعی بودنِ واژه‌های حذف‌شده ادعا نشده است. perfect و price of beauty در بافتِ حمایتی و فشارِ قضاوت زیبایی توضیح داده شده‌اند؛ ارزش انسان به ظاهر محدود نشده و کمالِ واقعیِ بی‌نقص ادعا نشده است. اثر هنریِ ندیده‌شده، الماسِ تراش‌نخورده و آسمان استعاری ترجمه و با معنای لفظی مقایسه شده‌اند. داستانِ مستقل دربارهٔ تصویرگرِ بزرگسال و نمایشگاهِ کتابخانه است. CEFR تحریری است؛ صوت و لیریک رسمی تطبیق داده نشده و حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.",
+  "notes": "همهٔ ۵۸ سطرِ غیرساختاری با تکرار و هم‌خوانی حفظ شدند؛ هیچ سطر بیش از ۱۴ واژه یا سطرِ زبان دیگر وجود ندارد. واژه‌های حقیقی پیوند آموزشی دارند؛ Na-na-na-na و Na-na-na-na-na آوای بی‌پیوندند. ’em به کارتِ they و در توضیح به شکل مفعولی them متصل است. like در would like فعل و در It’s like حرف اضافه است و کارتِ جدا دارد. whitin’ دقیقاً املای فایل است و شکل کاملش whiting از white در white out، نه whiten، آموزش داده شده است. beautiful me و star potential بازگوییِ نثر معیار دارند؛ در سطر Keep you beneath … فاعل و پیوند از بافت بازسازی شده و قطعی بودنِ واژه‌های حذف‌شده ادعا نشده است. perfect و price of beauty در بافتِ حمایتی و فشارِ قضاوت زیبایی توضیح داده شده‌اند؛ ارزش انسان به ظاهر محدود نشده و کمالِ واقعیِ بی‌نقص ادعا نشده است. اثر هنریِ ندیده‌شده، الماسِ تراش‌نخورده و آسمان استعاری ترجمه و با معنای لفظی مقایسه شده‌اند. داستانِ مستقل دربارهٔ تصویرگرِ بزرگسال و نمایشگاهِ کتابخانه است. CEFR تحریری است؛ صوت و لیریک رسمی تطبیق داده نشده و حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nMigration editorial correction: en:mean in Who Says now prioritizes intended meaning, with a new non-lyric example and a contextual table introduction; its ID and conjugation forms are unchanged.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/Who Says.txt",
@@ -3500,17 +3500,17 @@
       "lexemeId": "en:mean",
       "lemma": "mean",
       "normalizedKey": "mean",
-      "translationFa": "در be meant to be: مقدر یا مناسبِ هم بودن؛ قصد داشتن؛ معنی دادن",
-      "translationEn": "in be meant to be: be destined or suitable; intend; signify",
+      "translationFa": "منظور داشتن؛ قصد داشتن؛ معنی دادن",
+      "translationEn": "mean; intend to convey; signify",
       "ipa": "/miːn/",
       "faReading": "مین",
       "partFa": "فعل",
       "partEn": "verb",
       "tone": "blue",
       "example": {
-        "text": "This room is meant to be quiet.",
-        "translationFa": "قرار است این اتاق ساکت باشد.",
-        "translationEn": "This room is meant to be quiet."
+        "text": "By a short break, I mean ten minutes.",
+        "translationFa": "منظورم از استراحتِ کوتاه، ده دقیقه است.",
+        "translationEn": "By a short break, I mean ten minutes."
       },
       "tables": [
         {
@@ -3591,8 +3591,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "سطرِ متن از حال ساده استفاده می‌کند؛ comes در when it comes to در سوم‌شخص ثابتِ همان اصطلاح آمده است.",
-          "introEn": "The lyric uses present simple; comes in when it comes to is the idiom’s fixed third-person form.",
+          "introFa": "در You tell ’em what you mean، mean حالِ ساده و به معنیِ منظور داشتن است؛ سوم‌شخص مفرد means می‌گیرد.",
+          "introEn": "In You tell ’em what you mean, mean is present simple meaning intend to convey; third-person singular takes means.",
           "footerFa": "mean – meant – meant.",
           "footerEn": "Principal parts: mean – meant – meant."
         }
@@ -3603,8 +3603,8 @@
           "translationFa": "منظور داشتن",
           "translationEn": "have as an intention",
           "faReading": "اینتِند",
-          "noteFa": "برای mean گفتاری؛ be meant to be معنای مقدر/مناسب بودن دارد.",
-          "noteEn": "For intended meaning; be meant to be means destined/suited."
+          "noteFa": "برای what you mean: منظوری که در گفتار داری؛ نه be meant to be به معنیِ مقدر بودن.",
+          "noteEn": "For what you mean: what you intend to convey, not be meant to be meaning destined."
         }
       ]
     },
