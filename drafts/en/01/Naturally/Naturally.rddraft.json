@@ -6,9 +6,9 @@
   "title": "Naturally",
   "artist": "Selena Gomez",
   "level": "B2",
-  "createdAt": "2026-11-27T18:15:00Z",
-  "generator": "Arena Reedance content migration agent 2.0",
-  "notes": "همهٔ ۴۸ سطر غیرساختاری فایل خام به همان ترتیب حفظ شده‌اند. پرانتزهای هم‌خوانی فقط از ظاهر متن حذف شده و خودِ واژه‌های خوانده‌شده در همان جای سطر مانده‌اند؛ تکرارهای انتهایی Naturally نیز کامل‌اند. Mm/Mmm آوای زمزمه است و lexemeId ندارد؛ yeah و baby واژهٔ واقعی‌اند. Ba-ba-baby یک توکن با تکرار آوایی و متصل به baby است. سطر زبان دیگر وجود ندارد. mean در be meant to be بافتِ سازگاری/سرنوشت دارد. line-1 و line-2، line-8 و line-9 و line-19 بازسازیِ نثر معیار دارند؛ line-35 عمداً ناتمام است. collide و sparks fly در این بافت تصویرِ کشش متقابل‌اند. هیچ غلط تایپی بدون منبع رسمی اصلاح نشده و تطبیق شنیداری انجام نشده است. سطح داستان A2 است؛ چند واژهٔ دشوار از خود آهنگ گرفته شده‌اند. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.",
+  "createdAt": "2026-11-27T21:04:31Z",
+  "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
+  "notes": "همهٔ ۴۸ سطر غیرساختاری فایل خام به همان ترتیب حفظ شده‌اند. پرانتزهای هم‌خوانی فقط از ظاهر متن حذف شده و خودِ واژه‌های خوانده‌شده در همان جای سطر مانده‌اند؛ تکرارهای انتهایی Naturally نیز کامل‌اند. Mm/Mmm آوای زمزمه است و lexemeId ندارد؛ yeah و baby واژهٔ واقعی‌اند. Ba-ba-baby یک توکن با تکرار آوایی و متصل به baby است. سطر زبان دیگر وجود ندارد. mean در be meant to be بافتِ سازگاری/سرنوشت دارد. line-1 و line-2، line-8 و line-9 و line-19 بازسازیِ نثر معیار دارند؛ line-35 عمداً ناتمام است. collide و sparks fly در این بافت تصویرِ کشش متقابل‌اند. هیچ غلط تایپی بدون منبع رسمی اصلاح نشده و تطبیق شنیداری انجام نشده است. سطح داستان A2 است؛ چند واژهٔ دشوار از خود آهنگ گرفته شده‌اند. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/Naturally.txt",
@@ -4885,17 +4885,46 @@
       "lineIds": [
         "line-1",
         "line-2",
+        "line-3",
+        "line-4",
+        "line-5",
+        "line-6",
+        "line-7",
         "line-8",
+        "line-9",
+        "line-10",
+        "line-11",
         "line-12",
+        "line-13",
         "line-14",
+        "line-15",
         "line-16",
         "line-18",
+        "line-19",
+        "line-20",
+        "line-21",
+        "line-22",
+        "line-23",
+        "line-24",
+        "line-25",
         "line-26",
+        "line-27",
         "line-28",
+        "line-29",
         "line-30",
+        "line-32",
+        "line-33",
+        "line-34",
+        "line-35",
+        "line-36",
+        "line-37",
         "line-38",
+        "line-39",
         "line-40",
-        "line-42"
+        "line-41",
+        "line-42",
+        "line-47",
+        "line-48"
       ],
       "takeawayFa": "خودِ فاعل که مفعول هم باشد، ضمیر انعکاسی می‌خواهد.",
       "takeawayEn": "Use a reflexive when subject and object refer to the same participant.",
@@ -5046,17 +5075,24 @@
         "translationEn": "Every student brings a notebook, but the teachers bring tablets."
       },
       "lineIds": [
+        "line-2",
         "line-3",
         "line-6",
+        "line-7",
         "line-8",
         "line-14",
         "line-16",
         "line-20",
+        "line-21",
+        "line-22",
         "line-28",
         "line-30",
         "line-32",
+        "line-34",
         "line-40",
-        "line-42"
+        "line-42",
+        "line-47",
+        "line-48"
       ],
       "takeawayFa": "everything مفرد است؛ sparks جمع است.",
       "takeawayEn": "Everything is singular; sparks is plural.",
@@ -5091,6 +5127,7 @@
         "line-26",
         "line-27",
         "line-29",
+        "line-35",
         "line-36",
         "line-38",
         "line-39",
@@ -5509,14 +5546,28 @@
         "translationEn": "The instructions are clear, and she explains them clearly."
       },
       "lineIds": [
+        "line-2",
         "line-3",
         "line-5",
         "line-6",
+        "line-7",
         "line-9",
         "line-12",
+        "line-14",
+        "line-16",
+        "line-20",
+        "line-21",
         "line-23",
         "line-26",
-        "line-38"
+        "line-28",
+        "line-30",
+        "line-38",
+        "line-40",
+        "line-42",
+        "line-44",
+        "line-46",
+        "line-47",
+        "line-48"
       ],
       "takeawayFa": "صفت ویژگیِ چیز را می‌گوید؛ قید چگونگیِ عمل را.",
       "takeawayEn": "An adjective describes a thing; an adverb can describe an action.",
@@ -5544,11 +5595,14 @@
       "lineIds": [
         "line-8",
         "line-10",
+        "line-11",
         "line-18",
         "line-19",
         "line-24",
+        "line-25",
         "line-32",
-        "line-36"
+        "line-36",
+        "line-37"
       ],
       "takeawayFa": "برای یک آذرخش می‌توان گفت a flash of lightning.",
       "takeawayEn": "Use a flash of lightning for one visible flash.",
@@ -6011,8 +6065,12 @@
       "lineIds": [
         "line-8",
         "line-10",
+        "line-18",
+        "line-19",
+        "line-22",
         "line-24",
         "line-32",
+        "line-34",
         "line-36"
       ],
       "takeawayFa": "بافت تعیین می‌کند sparks fly کشش است یا دعوا.",
@@ -6023,6 +6081,40 @@
         "answerFa": "کشش و هیجان متقابل.",
         "answerEn": "Mutual attraction and excitement."
       }
+    },
+    {
+      "id": "line-vocative-baby",
+      "conceptId": "en:line-vocative-baby",
+      "tagFa": "نکتهٔ معنایی",
+      "tagEn": "Meaning note",
+      "titleFa": "Baby: خطابِ محبت‌آمیز، نه فاعل",
+      "titleEn": "Baby: affectionate address, not a subject",
+      "bodyFa": "Baby در این سطرها خطابِ مستقیم است؛ در نثر معمولاً با ویرگول از جمله جدا می‌شود. خطاب به‌تنهایی فعل یا زمان ندارد. Ba-ba-baby تکرارِ آواییِ آغازِ همان baby است، نه لمّای تازه. این کاربرد به عزیزِ بزرگسال اشاره می‌کند و لزوماً کودک نیست.",
+      "bodyEn": "Baby directly addresses a loved person here; in prose a comma normally separates a vocative from the clause. Address alone has no verb or tense. Ba-ba-baby repeats the start of baby, not a new lemma. This use need not refer to an infant.",
+      "lineIds": [
+        "line-15",
+        "line-17",
+        "line-29",
+        "line-31",
+        "line-41",
+        "line-43",
+        "line-45",
+        "line-47",
+        "line-48"
+      ],
+      "example": {
+        "text": "Thanks, my friend, for waiting.",
+        "translationFa": "دوستِ من، ممنون که منتظر ماندی.",
+        "translationEn": "Thanks, my friend, for waiting."
+      },
+      "takeawayFa": "خطاب را با فاعلِ جمله اشتباه نگیر.",
+      "takeawayEn": "Do not mistake a vocative for the subject.",
+      "check": {
+        "promptFa": "در این کاربرد چه تفاوتی مهم است؟",
+        "promptEn": "What distinction matters in this use?",
+        "answerFa": "خطاب را با فاعلِ جمله اشتباه نگیر.",
+        "answerEn": "Do not mistake a vocative for the subject."
+      }
     }
   ],
   "idioms": [
@@ -6031,7 +6123,7 @@
       "text": "comes naturally",
       "translationFa": "بی‌تکلف و بدون تلاشِ ساختگی انجام می‌شود",
       "translationEn": "happens easily and without forced effort",
-      "lineId": "line-3",
+      "lineId": "line-2",
       "contextFa": "ترجمهٔ کلمه‌به‌کلمه: «به‌طور طبیعی می‌آید»؛ اما در زبان محاوره به معنی «بی‌تکلف و بدون تلاشِ ساختگی انجام می‌شود» به کار می‌رود، چون come در این ترکیب به رخ دادن یا از کسی برآمدن اشاره می‌کند، نه آمدن به مکان.",
       "contextEn": "Literal wording: “comes naturally”. In this context it means “happens easily and without forced effort”, because come describes something arising easily, not someone arriving at a place."
     },
