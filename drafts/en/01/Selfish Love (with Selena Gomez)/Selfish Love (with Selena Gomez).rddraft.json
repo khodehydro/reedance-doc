@@ -6,9 +6,9 @@
   "title": "Selfish Love (with Selena Gomez)",
   "artist": "Selena Gomez",
   "level": "B2",
-  "createdAt": "2026-11-27T18:51:23Z",
-  "generator": "Arena Reedance content agent 3.0",
-  "notes": "تولید تازه؛ غربال محتوا: مجاز؛ حسادت و میل به باهم‌بودنِ عاشقانه، بدون توصیفِ صریحِ جنسی یا بدن. ۳۷ سطرِ منبع به ۳۸ سطر تبدیل شد: Baby, از ادامهٔ اسپانیایی جدا شد. ۱۴ سطر language=es؛ ترجمه و توکن کامل، بدون lexemeId یا ارجاع آموزشی. نامِ هنرمند و آواها حفظ و بدون کارت‌اند؛ Baby خطابِ واقعی است و کارت دارد. داستان مستقل دربارهٔ همکاریِ خواهر و برادر است؛ crush در داستان دل‌باختگیِ گذشتهٔ برادر به یک زنِ مشتری است. related words نیازمند Android>=0.1.2؛ بسته منتشر نشده. سطحِ داستان B1 (ساده‌تر از B2 آهنگ)؛ جدولِ غیرفعلی صرفِ مستقلِ ساختگی نیست.",
+  "createdAt": "2026-11-27T21:04:31Z",
+  "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
+  "notes": "تولید تازه؛ غربال محتوا: مجاز؛ حسادت و میل به باهم‌بودنِ عاشقانه، بدون توصیفِ صریحِ جنسی یا بدن. ۳۷ سطرِ منبع به ۳۸ سطر تبدیل شد: Baby, از ادامهٔ اسپانیایی جدا شد. ۱۴ سطر language=es؛ ترجمه و توکن کامل، بدون lexemeId یا ارجاع آموزشی. نامِ هنرمند و آواها حفظ و بدون کارت‌اند؛ Baby خطابِ واقعی است و کارت دارد. داستان مستقل دربارهٔ همکاریِ خواهر و برادر است؛ crush در داستان دل‌باختگیِ گذشتهٔ برادر به یک زنِ مشتری است. related words نیازمند Android>=0.1.2؛ بسته منتشر نشده. سطحِ داستان B1 (ساده‌تر از B2 آهنگ)؛ جدولِ غیرفعلی صرفِ مستقلِ ساختگی نیست.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from khodehydro/reedance-doc / reedance/en/01/Selfish Love (with Selena Gomez).txt",
@@ -3240,6 +3240,22 @@
           "footerFa": "صفت ملکی قبل از اسم می‌آید؛ ضمیر ملکی مستقل است. برای it ضمیر ملکی مستقل معمولاً به کار نمی‌رود. yourself با you مفرد و yourselves با you جمع است. ضمیر انعکاسی می‌تواند تأکیدی هم باشد: You did it yourself. I’m / you’re / it’s ترکیب ضمیر و فعل‌اند، نه ضمیر تازه.",
           "footerEn": "Possessive determiners precede nouns; possessive pronouns stand alone. Independent possessive its is normally avoided. Yourself is singular and yourselves plural. A reflexive can also be intensive: You did it yourself. I’m / you’re / it’s combine pronoun and verb."
         }
+      ],
+      "lineIds": [
+        "line-6",
+        "line-7",
+        "line-8",
+        "line-9",
+        "line-11",
+        "line-12",
+        "line-16",
+        "line-23",
+        "line-24",
+        "line-25",
+        "line-26",
+        "line-28",
+        "line-29",
+        "line-33"
       ]
     },
     {
@@ -3470,6 +3486,7 @@
       },
       "lineIds": [
         "line-12",
+        "line-25",
         "line-29"
       ],
       "takeawayFa": "make + object + adjective تغییرِ حالت را می‌رساند.",
@@ -3763,6 +3780,65 @@
           ]
         }
       ]
+    },
+    {
+      "id": "line-vocative-baby",
+      "conceptId": "en:line-vocative-baby",
+      "tagFa": "نکتهٔ معنایی",
+      "tagEn": "Meaning note",
+      "titleFa": "Baby: خطابِ محبت‌آمیز، نه فاعل",
+      "titleEn": "Baby: affectionate address, not a subject",
+      "bodyFa": "Baby در این سطرها خطابِ مستقیم است؛ در نثر معمولاً با ویرگول از جمله جدا می‌شود. خطاب به‌تنهایی فعل یا زمان ندارد. Ba-ba-baby تکرارِ آواییِ آغازِ همان baby است، نه لمّای تازه. این کاربرد به عزیزِ بزرگسال اشاره می‌کند و لزوماً کودک نیست.",
+      "bodyEn": "Baby directly addresses a loved person here; in prose a comma normally separates a vocative from the clause. Address alone has no verb or tense. Ba-ba-baby repeats the start of baby, not a new lemma. This use need not refer to an infant.",
+      "lineIds": [
+        "line-4"
+      ],
+      "example": {
+        "text": "Thanks, my friend, for waiting.",
+        "translationFa": "دوستِ من، ممنون که منتظر ماندی.",
+        "translationEn": "Thanks, my friend, for waiting."
+      },
+      "takeawayFa": "خطاب را با فاعلِ جمله اشتباه نگیر.",
+      "takeawayEn": "Do not mistake a vocative for the subject.",
+      "check": {
+        "promptFa": "در این کاربرد چه تفاوتی مهم است؟",
+        "promptEn": "What distinction matters in this use?",
+        "answerFa": "خطاب را با فاعلِ جمله اشتباه نگیر.",
+        "answerEn": "Do not mistake a vocative for the subject."
+      }
+    },
+    {
+      "id": "line-vocal-refrain",
+      "conceptId": "en:line-vocal-refrain",
+      "tagFa": "نکتهٔ معنایی",
+      "tagEn": "Meaning note",
+      "titleFa": "آواهای هم‌خوانی و تکرارِ هجایی",
+      "titleEn": "Sung vocalizations and syllabic repetition",
+      "bodyFa": "Yeah / Ayy در این سطرها نقشِ آوایی/ریتمیک دارند، نه جمله‌ای با فاعل و فعلِ حذف‌شده. خوانشِ راهنما: /jæ/ و آوای /eɪ/. کشش و تعدادِ تکرار را از متن و بعد از صوت دنبال کن؛ معنای واژه‌نامه‌ای یا زمانِ فعل برای هجاها جعل نکن. Yeah می‌تواند تأیید باشد، اما در تکرارِ موسیقایی الزاماً پاسخِ یک پرسش نیست.",
+      "bodyEn": "Yeah / Ayy function as rhythmic vocalizations here, not clauses with omitted subjects and verbs. Approximate readings: /jæ/ و آوای /eɪ/. Preserve duration cues and repetitions from the source and verify against audio later. Do not invent a dictionary meaning or tense for syllables. Repeated yeah need not answer a question.",
+      "lineIds": [
+        "line-15",
+        "line-17",
+        "line-18",
+        "line-32",
+        "line-34",
+        "line-35",
+        "line-37",
+        "line-38"
+      ],
+      "example": {
+        "text": "The audience sang a repeated vowel between the verses.",
+        "translationFa": "شنوندگان بینِ بندها آوایی کشیده را تکرار کردند.",
+        "translationEn": "The audience sang a repeated vowel between the verses."
+      },
+      "takeawayFa": "آوا را حفظ کن، اما برایش دستور یا لمّای ساختگی نساز.",
+      "takeawayEn": "Preserve the vocalization without inventing grammar or a lexeme.",
+      "check": {
+        "promptFa": "در این کاربرد چه تفاوتی مهم است؟",
+        "promptEn": "What distinction matters in this use?",
+        "answerFa": "آوا را حفظ کن، اما برایش دستور یا لمّای ساختگی نساز.",
+        "answerEn": "Preserve the vocalization without inventing grammar or a lexeme."
+      }
     }
   ],
   "idioms": [
@@ -3791,7 +3867,7 @@
       "translationEn": "a small surge of excitement",
       "contextFa": "ترجمهٔ کلمه‌به‌کلمه: «یک هجومِ کوچک»؛ معنای بافتی: «موجِ کوچکی از هیجان». معنیِ بافتیِ کلِ عبارت در ترجمه آمده است.",
       "contextEn": "Literal wording: “a little rush”. Contextual meaning: “a small surge of excitement”. Rush metaphorically conveys sudden excitement.",
-      "lineId": "line-6"
+      "lineId": "line-23"
     },
     {
       "id": "time",
