@@ -6,9 +6,9 @@
   "title": "Naturally",
   "artist": "Selena Gomez",
   "level": "B2",
-  "createdAt": "2026-11-27T13:57:24Z",
-  "generator": "Reedance content agent",
-  "notes": "همهٔ ۴۸ سطر غیرساختاری فایل خام به همان ترتیب حفظ شده‌اند. پرانتزهای هم‌خوانی فقط از ظاهر متن حذف شده و خودِ واژه‌های خوانده‌شده در همان جای سطر مانده‌اند؛ تکرارهای انتهایی Naturally نیز کامل‌اند. Mm/Mmm آوای زمزمه است و lexemeId ندارد؛ yeah و baby واژهٔ واقعی‌اند. Ba-ba-baby یک توکن با تکرار آوایی و متصل به baby است. سطر زبان دیگر وجود ندارد. mean در be meant to be بافتِ سازگاری/سرنوشت دارد. line-1 و line-2، line-8 و line-9 و line-19 بازسازیِ نثر معیار دارند؛ line-35 عمداً ناتمام است. collide و sparks fly در این بافت تصویرِ کشش متقابل‌اند. هیچ غلط تایپی بدون منبع رسمی اصلاح نشده و تطبیق شنیداری انجام نشده است. سطح داستان A2 است؛ چند واژهٔ دشوار از خود آهنگ گرفته شده‌اند. حقوق لیریک تأیید نشده است.",
+  "createdAt": "2026-11-27T18:15:00Z",
+  "generator": "Arena Reedance content migration agent 2.0",
+  "notes": "همهٔ ۴۸ سطر غیرساختاری فایل خام به همان ترتیب حفظ شده‌اند. پرانتزهای هم‌خوانی فقط از ظاهر متن حذف شده و خودِ واژه‌های خوانده‌شده در همان جای سطر مانده‌اند؛ تکرارهای انتهایی Naturally نیز کامل‌اند. Mm/Mmm آوای زمزمه است و lexemeId ندارد؛ yeah و baby واژهٔ واقعی‌اند. Ba-ba-baby یک توکن با تکرار آوایی و متصل به baby است. سطر زبان دیگر وجود ندارد. mean در be meant to be بافتِ سازگاری/سرنوشت دارد. line-1 و line-2، line-8 و line-9 و line-19 بازسازیِ نثر معیار دارند؛ line-35 عمداً ناتمام است. collide و sparks fly در این بافت تصویرِ کشش متقابل‌اند. هیچ غلط تایپی بدون منبع رسمی اصلاح نشده و تطبیق شنیداری انجام نشده است. سطح داستان A2 است؛ چند واژهٔ دشوار از خود آهنگ گرفته شده‌اند. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/Naturally.txt",
@@ -2279,6 +2279,16 @@
           "footerFa": "شکل‌های اصلی: know – knew – known",
           "footerEn": "Principal parts: know – knew – known"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "understand",
+          "translationFa": "فهمیدن",
+          "translationEn": "grasp or be aware of",
+          "faReading": "آندِرستَند",
+          "noteFa": "understand بر درک تأکید دارد؛ know می‌تواند آشناییِ شخصی هم باشد.",
+          "noteEn": "Understand stresses comprehension; know may also mean personal acquaintance."
+        }
       ]
     },
     {
@@ -2586,6 +2596,16 @@
           "footerFa": "شکل‌های اصلی: choose – chose – chosen",
           "footerEn": "Principal parts: choose – chose – chosen"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "select",
+          "translationFa": "انتخاب کردن",
+          "translationEn": "pick from alternatives",
+          "faReading": "سِلِکت",
+          "noteFa": "select کمی رسمی‌تر است.",
+          "noteEn": "Select is slightly more formal."
+        }
       ]
     },
     {
@@ -2688,6 +2708,16 @@
           "footerFa": "شکل‌های اصلی: express – expressed – expressed",
           "footerEn": "Principal parts: express – expressed – expressed"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "convey",
+          "translationFa": "منتقل کردن؛ بیان کردن",
+          "translationEn": "communicate a feeling or idea",
+          "faReading": "کِنوِی",
+          "noteFa": "برای express yourself باید ساخت را به convey your feelings تغییر داد.",
+          "noteEn": "Express yourself becomes convey your feelings; syntax changes."
+        }
       ]
     },
     {
@@ -2739,7 +2769,17 @@
         "text": "My brother has his own room.",
         "translationFa": "برادرم اتاق مخصوص خودش را دارد.",
         "translationEn": "My brother has his own room."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "personal",
+          "translationFa": "شخصی؛ مخصوصِ خود",
+          "translationEn": "belonging to that individual",
+          "faReading": "پِرسِنِل",
+          "noteFa": "personal مالکیتِ انحصاریِ تأکیدیِ own را همیشه نمی‌رساند.",
+          "noteEn": "Personal may lack own’s emphatic exclusive ownership."
+        }
+      ]
     },
     {
       "lexemeId": "en:tell",
@@ -2840,6 +2880,16 @@
           "introEn": "Line-2 has can tell; tell remains base form after a modal for every person.",
           "footerFa": "شکل‌های اصلی: tell – told – told.",
           "footerEn": "Principal parts: tell – told – told."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "discern",
+          "translationFa": "تشخیص دادن",
+          "translationEn": "recognize or make out",
+          "faReading": "دیسِرن",
+          "noteFa": "برای I can tell it comes naturally؛ نه خبر دادن به شخص.",
+          "noteEn": "For I can tell, not informing another person."
         }
       ]
     },
@@ -2943,6 +2993,16 @@
           "footerFa": "شکل‌های اصلی: come – came – come",
           "footerEn": "Principal parts: come – came – come"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "happen",
+          "translationFa": "رخ دادن؛ پیش آمدن",
+          "translationEn": "occur",
+          "faReading": "هَپِن",
+          "noteFa": "comes naturally با happens effortlessly بازگویی می‌شود؛ naturally/effortlessly باید بماند.",
+          "noteEn": "Comes naturally can be paraphrased happens effortlessly; retain the manner expression."
+        }
       ]
     },
     {
@@ -2960,7 +3020,17 @@
         "text": "He speaks naturally in front of a camera.",
         "translationFa": "او جلوی دوربین بی‌تکلف حرف می‌زند.",
         "translationEn": "He speaks naturally in front of a camera."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "effortlessly",
+          "translationFa": "بی‌زحمت",
+          "translationEn": "without conscious effort",
+          "faReading": "اِفِرتلِسلی",
+          "noteFa": "برای comes naturally؛ نه naturally به معنای البته.",
+          "noteEn": "For comes naturally, not naturally meaning of course."
+        }
+      ]
     },
     {
       "lexemeId": "en:follow",
@@ -3061,6 +3131,16 @@
           "introEn": "Present-simple forms of this verb; evidence is linked on the grammar cards.",
           "footerFa": "شکل‌های اصلی: follow – followed – followed",
           "footerEn": "Principal parts: follow – followed – followed"
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "heed",
+          "translationFa": "توجه و عمل کردن به",
+          "translationEn": "pay attention to and act on",
+          "faReading": "هید",
+          "noteFa": "برای پیروی از حسِ درونی؛ رسمی‌تر از follow است.",
+          "noteEn": "For following an inner feeling; more formal."
         }
       ]
     },
@@ -3181,6 +3261,16 @@
           "footerFa": "شکل‌های اصلی: feel – felt – felt",
           "footerEn": "Principal parts: feel – felt – felt"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "sense",
+          "translationFa": "حس کردن",
+          "translationEn": "perceive or experience",
+          "faReading": "سِنس",
+          "noteFa": "برای ادراکِ احساس؛ feel good / feel like ساختِ یکسانی با sense ندارد.",
+          "noteEn": "For perceiving a feeling; feel good/feel like use different syntax."
+        }
       ]
     },
     {
@@ -3198,7 +3288,15 @@
         "text": "It is cold outside but warm inside.",
         "translationFa": "بیرون سرد است اما داخل گرم است.",
         "translationEn": "It is cold outside but warm inside."
-      }
+      },
+      "antonyms": [
+        {
+          "text": "outside",
+          "translationFa": "بیرون",
+          "translationEn": "on the exterior",
+          "faReading": "آوتساید"
+        }
+      ]
     },
     {
       "lexemeId": "en:intuitive",
@@ -3215,7 +3313,17 @@
         "text": "The new app has an intuitive design.",
         "translationFa": "برنامهٔ جدید طراحیِ قابل‌فهم و شهودی دارد.",
         "translationEn": "The new app has an intuitive design."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "instinctive",
+          "translationFa": "غریزی؛ بی‌تأمل",
+          "translationEn": "arising from immediate feeling",
+          "faReading": "اینستینکتیو",
+          "noteFa": "instinctive بیشتر غریزه است؛ intuitive می‌تواند دریافتِ بی‌استدلال باشد.",
+          "noteEn": "Instinctive emphasizes instinct; intuitive may be insight without explicit reasoning."
+        }
+      ]
     },
     {
       "lexemeId": "en:try",
@@ -3316,6 +3424,16 @@
           "introEn": "In line-5 try follows have to in its base form; tense and person are carried by the auxiliary.",
           "footerFa": "try – tried – tried؛ حال سوم‌شخص tries است.",
           "footerEn": "Principal parts: try – tried – tried; third-person present: tries."
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "attempt",
+          "translationFa": "تلاش کردن",
+          "translationEn": "make an effort",
+          "faReading": "اِتِمپت",
+          "noteFa": "برای تلاش؛ try on لباس، پوشیدنِ آزمایشی است و جدا توضیح دارد.",
+          "noteEn": "For trying as effort, not trying on clothes."
         }
       ]
     },
@@ -3418,6 +3536,16 @@
           "introEn": "Present-simple forms of this verb; evidence is linked on the grammar cards.",
           "footerFa": "شکل‌های اصلی: take – took – taken",
           "footerEn": "Principal parts: take – took – taken"
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "astonish",
+          "translationFa": "حیرت‌زده کردن",
+          "translationEn": "surprise greatly",
+          "faReading": "اِستانیش",
+          "noteFa": "برای takes my breath away؛ ساخت به astonishes me تغییر می‌کند.",
+          "noteEn": "For takes my breath away; rephrase as astonishes me."
         }
       ]
     },
@@ -3573,6 +3701,16 @@
           "footerFa": "شکل‌های اصلی: do – did – done",
           "footerEn": "Principal parts: do – did – done"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "perform",
+          "translationFa": "انجام دادن",
+          "translationEn": "carry out an action",
+          "faReading": "پِرفورم",
+          "noteFa": "فقط do اصلی؛ برای do کمکی در نفی/پرسش نیست.",
+          "noteEn": "Only lexical do, not auxiliary do in questions or negatives."
+        }
       ]
     },
     {
@@ -3590,7 +3728,17 @@
         "text": "The train arrived so quietly that I missed it.",
         "translationFa": "قطار آن‌قدر بی‌صدا رسید که متوجهش نشدم.",
         "translationEn": "The train arrived so quietly that I missed it."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "very",
+          "translationFa": "بسیار",
+          "translationEn": "to a high degree",
+          "faReading": "وِری",
+          "noteFa": "فقط so درجه‌ای، نه so به معنیِ بنابراین/تا.",
+          "noteEn": "Only degree so, not the conjunction therefore/so that."
+        }
+      ]
     },
     {
       "lexemeId": "en:thunder",
@@ -3626,7 +3774,17 @@
         "translationFa": "آذرخش یک لحظه آسمان را روشن کرد.",
         "translationEn": "Lightning lit the sky for a second."
       },
-      "plural": "lightning (uncountable); flashes of lightning"
+      "plural": "lightning (uncountable); flashes of lightning",
+      "synonyms": [
+        {
+          "text": "thunderbolt",
+          "translationFa": "آذرخش",
+          "translationEn": "a flash or stroke of lightning",
+          "faReading": "ثاندِربولت",
+          "noteFa": "یک ضربه/رگهٔ مشخص، نه همهٔ پدیدهٔ برق.",
+          "noteEn": "A particular stroke, not the whole phenomenon."
+        }
+      ]
     },
     {
       "lexemeId": "en:love",
@@ -3728,6 +3886,26 @@
           "footerFa": "شکل‌های اصلی: love – loved – loved",
           "footerEn": "Principal parts: love – loved – loved"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "cherish",
+          "translationFa": "عزیز داشتن",
+          "translationEn": "hold dear",
+          "faReading": "چِریش",
+          "noteFa": "برای love فعل، تأکید بر ارزشمند دانستن.",
+          "noteEn": "For verbal love, emphasizing holding dear."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "hate",
+          "translationFa": "بیزار بودن",
+          "translationEn": "feel strong dislike",
+          "faReading": "هِیت",
+          "noteFa": "برای love فعل است؛ صورتِ اسمی جدا بررسی می‌شود.",
+          "noteEn": "For the verb love; noun relations are handled separately."
+        }
       ]
     },
     {
@@ -3746,7 +3924,17 @@
         "translationFa": "راه سریع‌تری برای تمیز کردن این کف هست.",
         "translationEn": "There is a faster way to clean this floor."
       },
-      "plural": "ways"
+      "plural": "ways",
+      "synonyms": [
+        {
+          "text": "manner",
+          "translationFa": "شیوه",
+          "translationEn": "a way of doing something",
+          "faReading": "مَنِر",
+          "noteFa": "برای the way you do، نه way down شدت‌دهنده.",
+          "noteEn": "For a manner of doing, not intensifying way down."
+        }
+      ]
     },
     {
       "lexemeId": "en:who",
@@ -3797,7 +3985,25 @@
         "text": "The team has an exciting new project.",
         "translationFa": "گروه پروژهٔ جدید هیجان‌انگیزی دارد.",
         "translationEn": "The team has an exciting new project."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "thrilling",
+          "translationFa": "بسیار هیجان‌انگیز",
+          "translationEn": "causing great excitement",
+          "faReading": "ثریلینگ",
+          "noteFa": "شدیدتر از exciting است.",
+          "noteEn": "Stronger than exciting."
+        }
+      ],
+      "antonyms": [
+        {
+          "text": "boring",
+          "translationFa": "کسل‌کننده",
+          "translationEn": "not interesting or exciting",
+          "faReading": "بورینگ"
+        }
+      ]
     },
     {
       "lexemeId": "en:when",
@@ -3916,6 +4122,16 @@
           "footerFa": "mean – meant – meant؛ meant به صورت /mɛnt/، «مِنت» تلفظ می‌شود.",
           "footerEn": "Principal parts: mean – meant – meant; meant is pronounced /mɛnt/."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "destine",
+          "translationFa": "مقدر کردن",
+          "translationEn": "determine a future course for",
+          "faReading": "دِستین",
+          "noteFa": "در be meant to be، بازگوییِ مجهول be destined to be است؛ الزامِ واقعیِ سرنوشت ادعا نمی‌شود.",
+          "noteEn": "For be meant to be, use passive be destined to be; no factual destiny is asserted."
+        }
       ]
     },
     {
@@ -3951,7 +4167,17 @@
         "translationFa": "نوزاد در اتاق کناری خوابیده است.",
         "translationEn": "The baby is sleeping in the next room."
       },
-      "plural": "babies"
+      "plural": "babies",
+      "synonyms": [
+        {
+          "text": "darling",
+          "translationFa": "عزیزم",
+          "translationEn": "a person addressed affectionately",
+          "faReading": "دارلینگ",
+          "noteFa": "فقط خطابِ عاطفی، نه نوزاد.",
+          "noteEn": "Only affectionate address, not an infant."
+        }
+      ]
     },
     {
       "lexemeId": "en:have-verb",
@@ -4052,6 +4278,16 @@
           "introEn": "Present-simple forms of this verb; evidence is linked on the grammar cards.",
           "footerFa": "شکل‌های اصلی: have – had – had",
           "footerEn": "Principal parts: have – had – had"
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "possess",
+          "translationFa": "داشتن",
+          "translationEn": "own or have",
+          "faReading": "پِزِس",
+          "noteFa": "رسمی‌تر؛ برای have اصلی، نه کمکیِ حال کامل.",
+          "noteEn": "Formal; lexical have, not the perfect auxiliary."
         }
       ]
     },
@@ -4155,6 +4391,16 @@
           "footerFa": "move – moved – moved؛ moving با حذف e پایانی ساخته می‌شود.",
           "footerEn": "Principal parts: move – moved – moved; drop final e before -ing."
         }
+      ],
+      "synonyms": [
+        {
+          "text": "touch",
+          "translationFa": "تحت‌تأثیر قرار دادن",
+          "translationEn": "affect emotionally",
+          "faReading": "تاچ",
+          "noteFa": "برای moving me؛ لمسِ جسمی مقصود نیست.",
+          "noteEn": "For moving me emotionally, not physical touching."
+        }
       ]
     },
     {
@@ -4173,7 +4419,17 @@
         "translationFa": "قدرت باد شاخه‌ای را شکست.",
         "translationEn": "The force of the wind broke a branch."
       },
-      "plural": "forces"
+      "plural": "forces",
+      "synonyms": [
+        {
+          "text": "power",
+          "translationFa": "قدرت؛ نیرو",
+          "translationEn": "capacity to produce an effect",
+          "faReading": "پاوِر",
+          "noteFa": "قدرتِ اثرگذاری در تصویرِ نیروی طبیعت.",
+          "noteEn": "Power of influence in the force-of-nature image."
+        }
+      ]
     },
     {
       "lexemeId": "en:nature",
@@ -4209,7 +4465,17 @@
         "translationFa": "او بعد از خواب خوب شبانه انرژی بیشتری دارد.",
         "translationEn": "He has more energy after a good night’s sleep."
       },
-      "plural": "energy (uncountable vitality); energies (efforts or types)"
+      "plural": "energy (uncountable vitality); energies (efforts or types)",
+      "synonyms": [
+        {
+          "text": "vitality",
+          "translationFa": "سرزندگی؛ نیرو",
+          "translationEn": "liveliness and strength",
+          "faReading": "وایتَلِتی",
+          "noteFa": "برای شورِ انسانی، نه کمیتِ فیزیکیِ انرژی.",
+          "noteEn": "For personal liveliness, not physical energy as a measured quantity."
+        }
+      ]
     },
     {
       "lexemeId": "en:every",
@@ -4327,6 +4593,16 @@
           "introEn": "Present-simple forms of this verb; evidence is linked on the grammar cards.",
           "footerFa": "شکل‌های اصلی: collide – collided – collided",
           "footerEn": "Principal parts: collide – collided – collided"
+        }
+      ],
+      "synonyms": [
+        {
+          "text": "meet",
+          "translationFa": "به هم رسیدن",
+          "translationEn": "come into contact",
+          "faReading": "میت",
+          "noteFa": "ملایم‌تر از collide؛ در بافت به هم رسیدنِ پرانرژی است، نه لزوماً دعوا.",
+          "noteEn": "Milder than collide; energetic contact here, not necessarily conflict."
         }
       ]
     },
@@ -4448,6 +4724,16 @@
           "footerFa": "شکل‌های اصلی: fly – flew – flown",
           "footerEn": "Principal parts: fly – flew – flown"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "flare",
+          "translationFa": "ناگهان شعله/درخشش زدن",
+          "translationEn": "burst into brightness or intensity",
+          "faReading": "فلِر",
+          "noteFa": "برای sparks fly بازگوییِ درخشش/هیجان است، نه پروازِ پرنده.",
+          "noteEn": "For sparks fly as a burst of light/excitement, not bird flight."
+        }
       ]
     },
     {
@@ -4550,6 +4836,16 @@
           "footerFa": "شکل‌های اصلی: look – looked – looked",
           "footerEn": "Principal parts: look – looked – looked"
         }
+      ],
+      "synonyms": [
+        {
+          "text": "gaze",
+          "translationFa": "نگاه کردن",
+          "translationEn": "direct one’s eyes steadily",
+          "faReading": "گِیز",
+          "noteFa": "gaze نگاهِ طولانی‌تر است و معمولاً at می‌گیرد.",
+          "noteEn": "Gaze implies a longer look and usually takes at."
+        }
       ]
     },
     {
@@ -4592,7 +4888,14 @@
         "line-8",
         "line-12",
         "line-14",
-        "line-18"
+        "line-16",
+        "line-18",
+        "line-26",
+        "line-28",
+        "line-30",
+        "line-38",
+        "line-40",
+        "line-42"
       ],
       "takeawayFa": "خودِ فاعل که مفعول هم باشد، ضمیر انعکاسی می‌خواهد.",
       "takeawayEn": "Use a reflexive when subject and object refer to the same participant.",
@@ -4744,10 +5047,16 @@
       },
       "lineIds": [
         "line-3",
+        "line-6",
         "line-8",
         "line-14",
+        "line-16",
         "line-20",
-        "line-32"
+        "line-28",
+        "line-30",
+        "line-32",
+        "line-40",
+        "line-42"
       ],
       "takeawayFa": "everything مفرد است؛ sparks جمع است.",
       "takeawayEn": "Everything is singular; sparks is plural.",
@@ -4777,7 +5086,15 @@
         "line-10",
         "line-12",
         "line-13",
-        "line-15"
+        "line-15",
+        "line-24",
+        "line-26",
+        "line-27",
+        "line-29",
+        "line-36",
+        "line-38",
+        "line-39",
+        "line-41"
       ],
       "takeawayFa": "I am، you/we/they are، he/she/it is.",
       "takeawayEn": "I am; you/we/they are; he/she/it is.",
@@ -5101,7 +5418,11 @@
       "lineIds": [
         "line-1",
         "line-12",
-        "line-13"
+        "line-13",
+        "line-26",
+        "line-27",
+        "line-38",
+        "line-39"
       ],
       "takeawayFa": "to + فعل پایه با to + اسم یا ضمیر یک نقش ندارد.",
       "takeawayEn": "To + base verb differs from prepositional to + noun/pronoun.",
@@ -5129,7 +5450,9 @@
       "lineIds": [
         "line-1",
         "line-2",
-        "line-11"
+        "line-11",
+        "line-25",
+        "line-37"
       ],
       "takeawayFa": "پرسش مستقیم با بندِ پرسشیِ وابسته ترتیب یکسان ندارد.",
       "takeawayEn": "Direct questions and embedded questions have different word order.",
@@ -5157,7 +5480,10 @@
       "lineIds": [
         "line-4",
         "line-9",
-        "line-11"
+        "line-11",
+        "line-23",
+        "line-25",
+        "line-37"
       ],
       "takeawayFa": "what می‌تواند بدون اسمِ قبل از خود، «آنچه» باشد.",
       "takeawayEn": "What can mean the thing that without an antecedent noun.",
@@ -5185,8 +5511,12 @@
       "lineIds": [
         "line-3",
         "line-5",
+        "line-6",
         "line-9",
-        "line-12"
+        "line-12",
+        "line-23",
+        "line-26",
+        "line-38"
       ],
       "takeawayFa": "صفت ویژگیِ چیز را می‌گوید؛ قید چگونگیِ عمل را.",
       "takeawayEn": "An adjective describes a thing; an adverb can describe an action.",
@@ -5216,7 +5546,9 @@
         "line-10",
         "line-18",
         "line-19",
-        "line-32"
+        "line-24",
+        "line-32",
+        "line-36"
       ],
       "takeawayFa": "برای یک آذرخش می‌توان گفت a flash of lightning.",
       "takeawayEn": "Use a flash of lightning for one visible flash.",
@@ -5245,7 +5577,11 @@
         "line-12",
         "line-15",
         "line-18",
-        "line-33"
+        "line-26",
+        "line-29",
+        "line-33",
+        "line-38",
+        "line-41"
       ],
       "takeawayFa": "of + ing؛ to me یعنی از نظر من و with me یعنی با من.",
       "takeawayEn": "Use of + -ing; to me marks viewpoint, with me company.",
@@ -5274,9 +5610,18 @@
         "line-13",
         "line-14",
         "line-15",
+        "line-16",
         "line-22",
+        "line-27",
+        "line-28",
+        "line-29",
+        "line-30",
         "line-32",
-        "line-33"
+        "line-33",
+        "line-39",
+        "line-40",
+        "line-41",
+        "line-42"
       ],
       "takeawayFa": "every + اسم مفرد؛ everything + فعل مفرد.",
       "takeawayEn": "Every takes a singular noun; everything takes a singular verb.",
@@ -5495,7 +5840,8 @@
       },
       "lineIds": [
         "line-8",
-        "line-9"
+        "line-9",
+        "line-23"
       ],
       "takeawayFa": "قطعهٔ شعری می‌تواند با سطر کناری کامل شود.",
       "takeawayEn": "A lyric fragment can depend on a neighboring line.",
@@ -5665,7 +6011,9 @@
       "lineIds": [
         "line-8",
         "line-10",
-        "line-32"
+        "line-24",
+        "line-32",
+        "line-36"
       ],
       "takeawayFa": "بافت تعیین می‌کند sparks fly کشش است یا دعوا.",
       "takeawayEn": "Context decides whether sparks fly signals attraction or conflict.",
@@ -7918,6 +8266,70 @@
       "context": "How you choose to express ____",
       "accepted": [
         "yourself"
+      ]
+    },
+    {
+      "id": "migration-syn-choose",
+      "type": "choice",
+      "skillFa": "مترادف و متضاد",
+      "skillEn": "Synonyms and antonyms",
+      "promptFa": "مترادف «choose» در معنای همین سطر کدام است؟",
+      "promptEn": "Which is a synonym of choose in this line’s sense?",
+      "options": [
+        {
+          "id": "option-1",
+          "fa": "select",
+          "en": "select"
+        },
+        {
+          "id": "option-2",
+          "fa": "describe",
+          "en": "describe"
+        },
+        {
+          "id": "option-3",
+          "fa": "follow",
+          "en": "follow"
+        }
+      ],
+      "correctId": "option-1",
+      "explanationFa": "choose = انتخاب کردن؛ select = انتخاب کردن. این دو معنای نزدیک دارند. select کمی رسمی‌تر است.",
+      "explanationEn": "choose: choose; select: pick from alternatives. They have similar meanings here. Select is slightly more formal.",
+      "lineId": "line-1",
+      "relatedLexemeIds": [
+        "en:choose"
+      ]
+    },
+    {
+      "id": "migration-ant-exciting",
+      "type": "choice",
+      "skillFa": "مترادف و متضاد",
+      "skillEn": "Synonyms and antonyms",
+      "promptFa": "متضاد «exciting» در معنای همین سطر کدام است؟",
+      "promptEn": "Which is an antonym of exciting in this line’s sense?",
+      "options": [
+        {
+          "id": "option-1",
+          "fa": "gentle",
+          "en": "gentle"
+        },
+        {
+          "id": "option-2",
+          "fa": "boring",
+          "en": "boring"
+        },
+        {
+          "id": "option-3",
+          "fa": "familiar",
+          "en": "familiar"
+        }
+      ],
+      "correctId": "option-2",
+      "explanationFa": "exciting = هیجان‌انگیز؛ boring = کسل‌کننده. این دو در این بافت تقابل دارند.",
+      "explanationEn": "exciting: exciting; boring: not interesting or exciting. They contrast in this sense.",
+      "lineId": "line-12",
+      "relatedLexemeIds": [
+        "en:exciting"
       ]
     }
   ],
