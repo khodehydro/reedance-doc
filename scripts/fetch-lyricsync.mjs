@@ -36,6 +36,7 @@ async function getJson(url) {
 }
 
 await mkdir('.lyricsync-raw', { recursive: true });
+process.on('unhandledRejection', (e) => { console.error('FATAL', e); });
 for (const [slug, title, duration] of SONGS) {
   const q = new URLSearchParams({ track_name: title, artist_name: 'Selena Gomez' });
   const search = await getJson(`https://lrclib.net/api/search?${q}`);
