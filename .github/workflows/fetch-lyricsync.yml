@@ -1,0 +1,24 @@
+name: fetch-lyricsync
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/fetch-lyricsync.mjs'
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Fetch LRCLIB records
+        run: node scripts/fetch-lyricsync.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lyricsync-raw
+          path: .lyricsync-raw/
+          retention-days: 2
