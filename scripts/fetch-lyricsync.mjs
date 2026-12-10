@@ -57,5 +57,6 @@ for (const [slug, title, duration] of SONGS) {
     if (!record.candidates.length) record.candidates = all.slice(0, 3);
   }
   await writeFile(`.lyricsync-raw/${slug}.json`, JSON.stringify(record, null, 1));
-  console.log(slug, record.error ?? record.candidates.map((c) => `${c.id}@${c.duration}Δ${c.delta}`).join(' | ') || 'none');
+  const summary = record.error ?? (record.candidates.map((c) => `${c.id}@${c.duration}d${c.delta}`).join(' | ') || 'none');
+  console.log(slug, summary);
 }
