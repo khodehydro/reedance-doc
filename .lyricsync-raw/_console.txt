@@ -1,12 +1,16 @@
-file:///home/runner/work/reedance-doc/reedance-doc/scripts/fetch-lyricsync.mjs:60
-  console.log(slug, record.error ?? record.candidates.map((c) => `${c.id}@${c.duration}Δ${c.delta}`).join(' | ') || 'none');
-                                                                                                               ^
-
-SyntaxError: missing ) after argument list
-    at compileSourceTextModule (node:internal/modules/esm/utils:346:16)
-    at ModuleLoader.moduleStrategy (node:internal/modules/esm/translators:146:18)
-    at #translate (node:internal/modules/esm/loader:497:12)
-    at ModuleLoader.loadAndTranslate (node:internal/modules/esm/loader:544:27)
-    at async ModuleJob._link (node:internal/modules/esm/module_job:148:19)
-
-Node.js v20.20.2
+a-year-without-rain 3959552@234d0 | 2786976@234d0 | 2206325@234d0 | 29667076@234d0
+come-and-get-it 7796662@232d0 | 8493610@232d0 | 7603188@232d0 | 7370041@232d0
+it-aint-me 2337104@221d0 | 2735908@221d0 | 9292583@221d0 | 34737722@221d0
+kill-em-with-kindness 7370810@218d0 | 7856401@218d0 | 7145006@218d0 | 8184230@218d0
+let-me-get-me 4781297@189d0 | 5245830@189d0 | 4817801@189d0 | 3004641@189d0
+look-at-her-now 7370890@163d0 | 4903843@163d0 | 4818095@163d0 | 5246273@163d0
+lose-you-to-love-me 7234768@206d0 | 7859783@206d0 | 8277452@206d0 | 8110187@206d0
+my-mind-and-me 8110435@148d0 | 8364406@148d0 | 3365119@148d0 | 2162142@148d0
+naturally 7865444@203d0 | 4425475@203d0 | 3961054@203d0 | 3213889@203d0
+people-you-know 4781311@195d0 | 5248617@195d0 | 4819596@195d0 | 3927809@195d0
+rare 7371485@221d0 | 8133288@221d0 | 7871153@221d0 | 4781135@221d0
+round-and-round 2268642@186d0 | 2206610@186d0 | 32644066@186d0 | 32688839@186d0
+selfish-love 2211315@169d0 | 1036047@169d0 | 17422438@169d0 | 7170665@169d0
+single-soon 40756736@172d0 | 7521660@172d0 | 8186200@172d0 | 5299502@172d0
+who-says 7146705@196d0 | 2847356@196d0 | 3002502@196d0 | 2512971@196d0
+younger-and-hotter-than-me 18161230@189d0 | 18621076@189d0 | 22355609@189d0 | 37586022@189d0
