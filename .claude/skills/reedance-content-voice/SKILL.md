@@ -8,6 +8,11 @@ description: House style for Reedance song content (English songs → Persian le
 Two rules override everything else in this repo. If a note or a translation
 breaks them, the note is wrong even when it is grammatically correct.
 
+> This skill governs **voice only**. For the whole job — filtering, line
+> cleaning, tokens, vocabulary, tables, grammar, questions, highlights, story,
+> sync, schema, validation and commit — read
+> `drafts/en/01/DRAFT_GENERATION_GUIDE_FA.md` first.
+
 ## Rule 1 — the Persian is the way the song *feels*, not the way a machine parses it
 
 Each song has a mood; the Persian has to sit inside it. A sad, slow song
@@ -70,9 +75,13 @@ Rules for quoting:
 
 1. Write a JSON patch file: `{ "<Song Title>": { "translationFa": {"line-2": "…"},
    "translationEn": {"line-2": "…"}, "notes": {"pronouns": {"bodyFa": "…",
-   "bodyEn": "…", "titleFa": "…", "titleEn": "…"}} } }`.
-2. Apply with `python3 scripts/apply-text-patch.py drafts/en/01 patch.json`.
-   The script refuses to touch `text`, `tokens`, ids or any other key.
+   "bodyEn": "…", "titleFa": "…", "titleEn": "…"}} } }`. `notes` is the patch
+   key for a card id in `grammar[]`, `idioms[]` **or** `sentences[]` (the script
+   looks the id up in all three); per-section allowed fields are in
+   `drafts/en/01/DRAFT_GENERATION_GUIDE_FA.md` §۱۵-۲.
+2. Apply with `python3 scripts/apply-text-patch.py drafts/en/01 patch.json --dry-run`
+   first, then without `--dry-run`. The script refuses to touch `text`, `tokens`,
+   ids or any other key.
 3. Re-check: `node --import tsx scripts/validate-draft.ts drafts/en/01 --strict --baseline <baseline>`
    and confirm `changedLines=0` (no lyric text changed) and that no note text
    still matches `line-\d+|خطِ?\s*\d+|سطرِ?\s*\d+`.
