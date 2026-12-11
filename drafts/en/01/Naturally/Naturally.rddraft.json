@@ -8,7 +8,7 @@
   "level": "B2",
   "createdAt": "2026-11-27T21:04:31Z",
   "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
-  "notes": "همهٔ ۴۸ سطر غیرساختاری فایل خام به همان ترتیب حفظ شده‌اند. پرانتزهای هم‌خوانی فقط از ظاهر متن حذف شده و خودِ واژه‌های خوانده‌شده در همان جای سطر مانده‌اند؛ تکرارهای انتهایی Naturally نیز کامل‌اند. Mm/Mmm آوای زمزمه است و lexemeId ندارد؛ yeah و baby واژهٔ واقعی‌اند. Ba-ba-baby یک توکن با تکرار آوایی و متصل به baby است. سطر زبان دیگر وجود ندارد. mean در be meant to be بافتِ سازگاری/سرنوشت دارد. line-1 و line-2، line-8 و line-9 و line-19 بازسازیِ نثر معیار دارند؛ line-35 عمداً ناتمام است. collide و sparks fly در این بافت تصویرِ کشش متقابل‌اند. هیچ غلط تایپی بدون منبع رسمی اصلاح نشده و تطبیق شنیداری انجام نشده است. سطح داستان A2 است؛ چند واژهٔ دشوار از خود آهنگ گرفته شده‌اند. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
+  "notes": "همهٔ ۴۸ سطر غیرساختاری فایل خام به همان ترتیب حفظ شده‌اند. پرانتزهای هم‌خوانی فقط از ظاهر متن حذف شده و خودِ واژه‌های خوانده‌شده در همان جای سطر مانده‌اند، تکرارهای انتهایی Naturally نیز کامل‌اند. Mm/Mmm آوای زمزمه است و lexemeId ندارد، yeah و baby واژهٔ واقعی‌اند. Ba-ba-baby یک توکن با تکرار آوایی و متصل به baby است. سطر زبان دیگر وجود ندارد. mean در be meant to be بافتِ سازگاری/سرنوشت دارد. line-1 و line-2، line-8 و line-9 و line-19 بازسازیِ نثر معیار دارند، line-35 عمداً ناتمام است. collide و sparks fly در این بافت تصویرِ کشش متقابل‌اند. هیچ غلط تایپی بدون منبع رسمی اصلاح نشده و تطبیق شنیداری انجام نشده است. سطح داستان A2 است، چند واژهٔ دشوار از خود آهنگ گرفته شده‌اند. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/Naturally.txt",
@@ -34,7 +34,7 @@
       "tokens": [
         {
           "surface": "How",
-          "translationFa": "شیوه‌ای که؛ چگونه",
+          "translationFa": "شیوه‌ای که، چگونه",
           "translationEn": "how; the way in which",
           "lexemeId": "en:how"
         },
@@ -58,7 +58,7 @@
         },
         {
           "surface": "express",
-          "translationFa": "ابراز کردن؛ بیان کردن",
+          "translationFa": "ابراز کردن، بیان کردن",
           "translationEn": "express",
           "lexemeId": "en:express"
         },
@@ -84,19 +84,19 @@
       "tokens": [
         {
           "surface": "It's",
-          "translationFa": "این است؛ it is",
+          "translationFa": "این است، it is",
           "translationEn": "it is",
           "lexemeId": "en:be"
         },
         {
           "surface": "all",
-          "translationFa": "تمامِ آن؛ همه",
+          "translationFa": "تمامِ آن، همه",
           "translationEn": "all",
           "lexemeId": "en:all"
         },
         {
           "surface": "your",
-          "translationFa": "ـِ تو؛ مال تو",
+          "translationFa": "ـِ تو، مال تو",
           "translationEn": "your",
           "lexemeId": "en:your"
         },
@@ -132,19 +132,19 @@
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "comes",
-          "translationFa": "از راه می‌رسد؛ در اصطلاح: رخ می‌دهد",
+          "translationFa": "از راه می‌رسد، در اصطلاح: رخ می‌دهد",
           "translationEn": "comes",
           "lexemeId": "en:come"
         },
         {
           "surface": "naturally",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         }
@@ -164,19 +164,19 @@
       "tokens": [
         {
           "surface": "It",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "comes",
-          "translationFa": "از راه می‌رسد؛ در اصطلاح: رخ می‌دهد",
+          "translationFa": "از راه می‌رسد، در اصطلاح: رخ می‌دهد",
           "translationEn": "comes",
           "lexemeId": "en:come"
         },
         {
           "surface": "naturally",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         }
@@ -246,7 +246,7 @@
       "tokens": [
         {
           "surface": "It's",
-          "translationFa": "این است؛ it is",
+          "translationFa": "این است، it is",
           "translationEn": "it is",
           "lexemeId": "en:be"
         },
@@ -264,7 +264,7 @@
         },
         {
           "surface": "don't",
-          "translationFa": "نمیـ؛ do not، کمکیِ منفی",
+          "translationFa": "نمیـ، do not، کمکیِ منفی",
           "translationEn": "do not",
           "lexemeId": "en:do-auxiliary"
         },
@@ -302,19 +302,19 @@
       "tokens": [
         {
           "surface": "It",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "comes",
-          "translationFa": "از راه می‌رسد؛ در اصطلاح: رخ می‌دهد",
+          "translationFa": "از راه می‌رسد، در اصطلاح: رخ می‌دهد",
           "translationEn": "comes",
           "lexemeId": "en:come"
         },
         {
           "surface": "naturally",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         }
@@ -334,24 +334,24 @@
       "tokens": [
         {
           "surface": "Mm,",
-          "translationFa": "مم؛ آوای زمزمه",
+          "translationFa": "مم، آوای زمزمه",
           "translationEn": "mm (hummed sound)"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "comes",
-          "translationFa": "از راه می‌رسد؛ در اصطلاح: رخ می‌دهد",
+          "translationFa": "از راه می‌رسد، در اصطلاح: رخ می‌دهد",
           "translationEn": "comes",
           "lexemeId": "en:come"
         },
         {
           "surface": "naturally",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         }
@@ -371,13 +371,13 @@
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "takes",
-          "translationFa": "می‌گیرد؛ می‌برد",
+          "translationFa": "می‌گیرد، می‌برد",
           "translationEn": "takes",
           "lexemeId": "en:take"
         },
@@ -395,7 +395,7 @@
         },
         {
           "surface": "away",
-          "translationFa": "دور؛ از دسترس",
+          "translationFa": "دور، از دسترس",
           "translationEn": "away",
           "lexemeId": "en:away"
         }
@@ -439,7 +439,7 @@
         },
         {
           "surface": "naturally",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         }
@@ -563,13 +563,13 @@
         },
         {
           "surface": "know",
-          "translationFa": "می‌شناسی؛ می‌دانی",
+          "translationFa": "می‌شناسی، می‌دانی",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "who",
-          "translationFa": "چه کسی؛ هویتِ",
+          "translationFa": "چه کسی، هویتِ",
           "translationEn": "who; which person",
           "lexemeId": "en:who"
         },
@@ -607,7 +607,7 @@
         },
         {
           "surface": "to",
-          "translationFa": "برای؛ از نظرِ",
+          "translationFa": "برای، از نظرِ",
           "translationEn": "to; in the opinion of",
           "lexemeId": "en:to"
         },
@@ -619,7 +619,7 @@
         },
         {
           "surface": "it's",
-          "translationFa": "این است؛ it is",
+          "translationFa": "این است، it is",
           "translationEn": "it is",
           "lexemeId": "en:be"
         },
@@ -657,19 +657,19 @@
         },
         {
           "surface": "know",
-          "translationFa": "می‌دانی؛ می‌شناسی",
+          "translationFa": "می‌دانی، می‌شناسی",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "it's",
-          "translationFa": "این است؛ it is",
+          "translationFa": "این است، it is",
           "translationEn": "it is",
           "lexemeId": "en:be"
         },
         {
           "surface": "meant",
-          "translationFa": "مقدر؛ اسم مفعول mean",
+          "translationFa": "مقدر، اسم مفعول mean",
           "translationEn": "meant; destined",
           "lexemeId": "en:mean"
         },
@@ -707,31 +707,31 @@
         },
         {
           "surface": "comes",
-          "translationFa": "از راه می‌رسد؛ در اصطلاح: رخ می‌دهد",
+          "translationFa": "از راه می‌رسد، در اصطلاح: رخ می‌دهد",
           "translationEn": "comes",
           "lexemeId": "en:come"
         },
         {
           "surface": "naturally,",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "comes",
-          "translationFa": "از راه می‌رسد؛ در اصطلاح: رخ می‌دهد",
+          "translationFa": "از راه می‌رسد، در اصطلاح: رخ می‌دهد",
           "translationEn": "comes",
           "lexemeId": "en:come"
         },
         {
           "surface": "naturally",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         }
@@ -757,13 +757,13 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
         {
           "surface": "with",
-          "translationFa": "با؛ کنار",
+          "translationFa": "با، کنار",
           "translationEn": "with",
           "lexemeId": "en:with"
         },
@@ -801,31 +801,31 @@
         },
         {
           "surface": "comes",
-          "translationFa": "از راه می‌رسد؛ در اصطلاح: رخ می‌دهد",
+          "translationFa": "از راه می‌رسد، در اصطلاح: رخ می‌دهد",
           "translationEn": "comes",
           "lexemeId": "en:come"
         },
         {
           "surface": "naturally,",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "comes",
-          "translationFa": "از راه می‌رسد؛ در اصطلاح: رخ می‌دهد",
+          "translationFa": "از راه می‌رسد، در اصطلاح: رخ می‌دهد",
           "translationEn": "comes",
           "lexemeId": "en:come"
         },
         {
           "surface": "naturally",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         }
@@ -845,7 +845,7 @@
       "tokens": [
         {
           "surface": "Ba-ba-baby",
-          "translationFa": "عزیزم؛ با تکرار آوایی بخش اول",
+          "translationFa": "عزیزم، با تکرار آوایی بخش اول",
           "translationEn": "baby (sung with initial syllable repetitions)",
           "lexemeId": "en:baby"
         }
@@ -877,7 +877,7 @@
         },
         {
           "surface": "a",
-          "translationFa": "یک؛ حرف تعریف نکره",
+          "translationFa": "یک، حرف تعریف نکره",
           "translationEn": "a (indefinite article)",
           "lexemeId": "en:a"
         },
@@ -889,7 +889,7 @@
         },
         {
           "surface": "of",
-          "translationFa": "ـِ؛ از",
+          "translationFa": "ـِ، از",
           "translationEn": "of",
           "lexemeId": "en:of"
         },
@@ -921,7 +921,7 @@
       "tokens": [
         {
           "surface": "A",
-          "translationFa": "یک؛ حرف تعریف نکره",
+          "translationFa": "یک، حرف تعریف نکره",
           "translationEn": "a (indefinite article)",
           "lexemeId": "en:a"
         },
@@ -933,7 +933,7 @@
         },
         {
           "surface": "of",
-          "translationFa": "ـِ؛ از",
+          "translationFa": "ـِ، از",
           "translationEn": "of",
           "lexemeId": "en:of"
         },
@@ -945,7 +945,7 @@
         },
         {
           "surface": "your",
-          "translationFa": "ـِ تو؛ مال تو",
+          "translationFa": "ـِ تو، مال تو",
           "translationEn": "your",
           "lexemeId": "en:your"
         },
@@ -971,19 +971,19 @@
       "tokens": [
         {
           "surface": "It",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "comes",
-          "translationFa": "از راه می‌رسد؛ در اصطلاح: رخ می‌دهد",
+          "translationFa": "از راه می‌رسد، در اصطلاح: رخ می‌دهد",
           "translationEn": "comes",
           "lexemeId": "en:come"
         },
         {
           "surface": "naturally",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         },
@@ -995,19 +995,19 @@
         },
         {
           "surface": "know",
-          "translationFa": "می‌دانی؛ می‌شناسی",
+          "translationFa": "می‌دانی، می‌شناسی",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "does",
-          "translationFa": "انجام می‌دهد؛ جانشین comes naturally",
+          "translationFa": "انجام می‌دهد، جانشین comes naturally",
           "translationEn": "does (substitutes for comes naturally)",
           "lexemeId": "en:do-auxiliary"
         }
@@ -1027,25 +1027,25 @@
       "tokens": [
         {
           "surface": "It",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "comes",
-          "translationFa": "از راه می‌رسد؛ در اصطلاح: رخ می‌دهد",
+          "translationFa": "از راه می‌رسد، در اصطلاح: رخ می‌دهد",
           "translationEn": "comes",
           "lexemeId": "en:come"
         },
         {
           "surface": "naturally",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         },
         {
           "surface": "Mmm,",
-          "translationFa": "مم؛ آوای زمزمه",
+          "translationFa": "مم، آوای زمزمه",
           "translationEn": "mmm (hummed sound)"
         },
         {
@@ -1070,13 +1070,13 @@
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "takes",
-          "translationFa": "می‌گیرد؛ می‌برد",
+          "translationFa": "می‌گیرد، می‌برد",
           "translationEn": "takes",
           "lexemeId": "en:take"
         },
@@ -1094,7 +1094,7 @@
         },
         {
           "surface": "away",
-          "translationFa": "دور؛ از دسترس",
+          "translationFa": "دور، از دسترس",
           "translationEn": "away",
           "lexemeId": "en:away"
         },
@@ -1150,7 +1150,7 @@
         },
         {
           "surface": "naturally",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         }
@@ -1274,13 +1274,13 @@
         },
         {
           "surface": "know",
-          "translationFa": "می‌شناسی؛ می‌دانی",
+          "translationFa": "می‌شناسی، می‌دانی",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "who",
-          "translationFa": "چه کسی؛ هویتِ",
+          "translationFa": "چه کسی، هویتِ",
           "translationEn": "who; which person",
           "lexemeId": "en:who"
         },
@@ -1317,7 +1317,7 @@
         },
         {
           "surface": "to",
-          "translationFa": "برای؛ از نظرِ",
+          "translationFa": "برای، از نظرِ",
           "translationEn": "to; in the opinion of",
           "lexemeId": "en:to"
         },
@@ -1329,7 +1329,7 @@
         },
         {
           "surface": "it's",
-          "translationFa": "این است؛ it is",
+          "translationFa": "این است، it is",
           "translationEn": "it is",
           "lexemeId": "en:be"
         },
@@ -1367,19 +1367,19 @@
         },
         {
           "surface": "know",
-          "translationFa": "می‌دانی؛ می‌شناسی",
+          "translationFa": "می‌دانی، می‌شناسی",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "it's",
-          "translationFa": "این است؛ it is",
+          "translationFa": "این است، it is",
           "translationEn": "it is",
           "lexemeId": "en:be"
         },
         {
           "surface": "meant",
-          "translationFa": "مقدر؛ اسم مفعول mean",
+          "translationFa": "مقدر، اسم مفعول mean",
           "translationEn": "meant; destined",
           "lexemeId": "en:mean"
         },
@@ -1417,31 +1417,31 @@
         },
         {
           "surface": "comes",
-          "translationFa": "از راه می‌رسد؛ در اصطلاح: رخ می‌دهد",
+          "translationFa": "از راه می‌رسد، در اصطلاح: رخ می‌دهد",
           "translationEn": "comes",
           "lexemeId": "en:come"
         },
         {
           "surface": "naturally,",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "comes",
-          "translationFa": "از راه می‌رسد؛ در اصطلاح: رخ می‌دهد",
+          "translationFa": "از راه می‌رسد، در اصطلاح: رخ می‌دهد",
           "translationEn": "comes",
           "lexemeId": "en:come"
         },
         {
           "surface": "naturally",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         }
@@ -1467,13 +1467,13 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
         {
           "surface": "with",
-          "translationFa": "با؛ کنار",
+          "translationFa": "با، کنار",
           "translationEn": "with",
           "lexemeId": "en:with"
         },
@@ -1511,31 +1511,31 @@
         },
         {
           "surface": "comes",
-          "translationFa": "از راه می‌رسد؛ در اصطلاح: رخ می‌دهد",
+          "translationFa": "از راه می‌رسد، در اصطلاح: رخ می‌دهد",
           "translationEn": "comes",
           "lexemeId": "en:come"
         },
         {
           "surface": "naturally,",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "comes",
-          "translationFa": "از راه می‌رسد؛ در اصطلاح: رخ می‌دهد",
+          "translationFa": "از راه می‌رسد، در اصطلاح: رخ می‌دهد",
           "translationEn": "comes",
           "lexemeId": "en:come"
         },
         {
           "surface": "naturally",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         }
@@ -1555,7 +1555,7 @@
       "tokens": [
         {
           "surface": "Ba-ba-baby",
-          "translationFa": "عزیزم؛ با تکرار آوایی بخش اول",
+          "translationFa": "عزیزم، با تکرار آوایی بخش اول",
           "translationEn": "baby (sung with initial syllable repetitions)",
           "lexemeId": "en:baby"
         }
@@ -1587,7 +1587,7 @@
         },
         {
           "surface": "collide,",
-          "translationFa": "به هم برخورد می‌کنیم؛ مجازی",
+          "translationFa": "به هم برخورد می‌کنیم، مجازی",
           "translationEn": "collide",
           "lexemeId": "en:collide"
         },
@@ -1599,7 +1599,7 @@
         },
         {
           "surface": "fly",
-          "translationFa": "به پرواز درمی‌آیند؛ مجازی",
+          "translationFa": "به پرواز درمی‌آیند، مجازی",
           "translationEn": "fly",
           "lexemeId": "en:fly"
         }
@@ -1668,13 +1668,13 @@
       "tokens": [
         {
           "surface": "It",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "takes",
-          "translationFa": "می‌گیرد؛ می‌برد",
+          "translationFa": "می‌گیرد، می‌برد",
           "translationEn": "takes",
           "lexemeId": "en:take"
         },
@@ -1692,7 +1692,7 @@
         },
         {
           "surface": "away",
-          "translationFa": "دور؛ از دسترس",
+          "translationFa": "دور، از دسترس",
           "translationEn": "away",
           "lexemeId": "en:away"
         }
@@ -1842,13 +1842,13 @@
         },
         {
           "surface": "know",
-          "translationFa": "می‌شناسی؛ می‌دانی",
+          "translationFa": "می‌شناسی، می‌دانی",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "who",
-          "translationFa": "چه کسی؛ هویتِ",
+          "translationFa": "چه کسی، هویتِ",
           "translationEn": "who; which person",
           "lexemeId": "en:who"
         },
@@ -1886,7 +1886,7 @@
         },
         {
           "surface": "to",
-          "translationFa": "برای؛ از نظرِ",
+          "translationFa": "برای، از نظرِ",
           "translationEn": "to; in the opinion of",
           "lexemeId": "en:to"
         },
@@ -1898,7 +1898,7 @@
         },
         {
           "surface": "it's",
-          "translationFa": "این است؛ it is",
+          "translationFa": "این است، it is",
           "translationEn": "it is",
           "lexemeId": "en:be"
         },
@@ -1936,19 +1936,19 @@
         },
         {
           "surface": "know",
-          "translationFa": "می‌دانی؛ می‌شناسی",
+          "translationFa": "می‌دانی، می‌شناسی",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "it's",
-          "translationFa": "این است؛ it is",
+          "translationFa": "این است، it is",
           "translationEn": "it is",
           "lexemeId": "en:be"
         },
         {
           "surface": "meant",
-          "translationFa": "مقدر؛ اسم مفعول mean",
+          "translationFa": "مقدر، اسم مفعول mean",
           "translationEn": "meant; destined",
           "lexemeId": "en:mean"
         },
@@ -1986,31 +1986,31 @@
         },
         {
           "surface": "comes",
-          "translationFa": "از راه می‌رسد؛ در اصطلاح: رخ می‌دهد",
+          "translationFa": "از راه می‌رسد، در اصطلاح: رخ می‌دهد",
           "translationEn": "comes",
           "lexemeId": "en:come"
         },
         {
           "surface": "naturally,",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "comes",
-          "translationFa": "از راه می‌رسد؛ در اصطلاح: رخ می‌دهد",
+          "translationFa": "از راه می‌رسد، در اصطلاح: رخ می‌دهد",
           "translationEn": "comes",
           "lexemeId": "en:come"
         },
         {
           "surface": "naturally",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         }
@@ -2036,13 +2036,13 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
         {
           "surface": "with",
-          "translationFa": "با؛ کنار",
+          "translationFa": "با، کنار",
           "translationEn": "with",
           "lexemeId": "en:with"
         },
@@ -2080,31 +2080,31 @@
         },
         {
           "surface": "comes",
-          "translationFa": "از راه می‌رسد؛ در اصطلاح: رخ می‌دهد",
+          "translationFa": "از راه می‌رسد، در اصطلاح: رخ می‌دهد",
           "translationEn": "comes",
           "lexemeId": "en:come"
         },
         {
           "surface": "naturally,",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "comes",
-          "translationFa": "از راه می‌رسد؛ در اصطلاح: رخ می‌دهد",
+          "translationFa": "از راه می‌رسد، در اصطلاح: رخ می‌دهد",
           "translationEn": "comes",
           "lexemeId": "en:come"
         },
         {
           "surface": "naturally",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         }
@@ -2124,7 +2124,7 @@
       "tokens": [
         {
           "surface": "Ba-ba-baby",
-          "translationFa": "عزیزم؛ با تکرار آوایی بخش اول",
+          "translationFa": "عزیزم، با تکرار آوایی بخش اول",
           "translationEn": "baby (sung with initial syllable repetitions)",
           "lexemeId": "en:baby"
         }
@@ -2144,31 +2144,31 @@
       "tokens": [
         {
           "surface": "Naturally",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         },
         {
           "surface": "Naturally",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         },
         {
           "surface": "Naturally,",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         },
         {
           "surface": "naturally",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         },
         {
           "surface": "Naturally",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         }
@@ -2188,7 +2188,7 @@
       "tokens": [
         {
           "surface": "Ba-ba-baby",
-          "translationFa": "عزیزم؛ با تکرار آوایی بخش اول",
+          "translationFa": "عزیزم، با تکرار آوایی بخش اول",
           "translationEn": "baby (sung with initial syllable repetitions)",
           "lexemeId": "en:baby"
         }
@@ -2207,31 +2207,31 @@
       "tokens": [
         {
           "surface": "Naturally",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         },
         {
           "surface": "Naturally",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         },
         {
           "surface": "Naturally,",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         },
         {
           "surface": "naturally",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         },
         {
           "surface": "Naturally",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         }
@@ -2263,13 +2263,13 @@
         },
         {
           "surface": "comes",
-          "translationFa": "از راه می‌رسد؛ در اصطلاح: رخ می‌دهد",
+          "translationFa": "از راه می‌رسد، در اصطلاح: رخ می‌دهد",
           "translationEn": "comes",
           "lexemeId": "en:come"
         },
         {
           "surface": "naturally",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         }
@@ -2289,13 +2289,13 @@
       "tokens": [
         {
           "surface": "Naturally,",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         },
         {
           "surface": "naturally,",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         },
@@ -2313,13 +2313,13 @@
         },
         {
           "surface": "comes",
-          "translationFa": "از راه می‌رسد؛ در اصطلاح: رخ می‌دهد",
+          "translationFa": "از راه می‌رسد، در اصطلاح: رخ می‌دهد",
           "translationEn": "comes",
           "lexemeId": "en:come"
         },
         {
           "surface": "naturally",
-          "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+          "translationFa": "به‌طور طبیعی، بی‌تکلف",
           "translationEn": "naturally; effortlessly",
           "lexemeId": "en:naturally"
         }
@@ -2336,7 +2336,7 @@
       "lexemeId": "en:a",
       "lemma": "a",
       "normalizedKey": "a",
-      "translationFa": "یک؛ حرف تعریف نکره",
+      "translationFa": "یک، حرف تعریف نکره",
       "translationEn": "a; an unspecified single thing",
       "ipa": "/ə/",
       "faReading": "اِ",
@@ -2370,7 +2370,7 @@
       "lexemeId": "en:be",
       "lemma": "be",
       "normalizedKey": "be",
-      "translationFa": "بودن؛ است؛ سازندهٔ استمراری و مجهول",
+      "translationFa": "بودن، است، سازندهٔ استمراری و مجهول",
       "translationEn": "be; exist; form continuous and passive constructions",
       "ipa": "/biː/",
       "faReading": "بی",
@@ -2387,7 +2387,7 @@
       "lexemeId": "en:can",
       "lemma": "can",
       "normalizedKey": "can",
-      "translationFa": "توانستن؛ امکان یا توانِ تشخیص داشتن",
+      "translationFa": "توانستن، امکان یا توانِ تشخیص داشتن",
       "translationEn": "can; be able to; here, be able to recognize",
       "ipa": "/kæn/",
       "faReading": "کَن",
@@ -2421,7 +2421,7 @@
       "lexemeId": "en:in",
       "lemma": "in",
       "normalizedKey": "in",
-      "translationFa": "در؛ در حالتِ",
+      "translationFa": "در، در حالتِ",
       "translationEn": "in; inside; in a state of",
       "ipa": "/ɪn/",
       "faReading": "این",
@@ -2438,7 +2438,7 @@
       "lexemeId": "en:it",
       "lemma": "it",
       "normalizedKey": "it",
-      "translationFa": "آن؛ این موضوع",
+      "translationFa": "آن، این موضوع",
       "translationEn": "it; the thing or situation already mentioned",
       "ipa": "/ɪt/",
       "faReading": "ایت",
@@ -2455,7 +2455,7 @@
       "lexemeId": "en:know",
       "lemma": "know",
       "normalizedKey": "know",
-      "translationFa": "دانستن؛ شناختن",
+      "translationFa": "دانستن، شناختن",
       "translationEn": "know; be aware of; be acquainted with",
       "ipa": "/noʊ/",
       "faReading": "نو",
@@ -2546,7 +2546,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شکل‌های حال سادهٔ همین فعل؛ شواهد دقیق آهنگ در کارت‌های گرامر پیوند خورده‌اند.",
+          "introFa": "شکل‌های حال سادهٔ همین فعل، شواهد دقیق آهنگ در کارت‌های گرامر پیوند خورده‌اند.",
           "introEn": "Present-simple forms of this verb; evidence is linked on the grammar cards.",
           "footerFa": "شکل‌های اصلی: know – knew – known",
           "footerEn": "Principal parts: know – knew – known"
@@ -2558,7 +2558,7 @@
           "translationFa": "فهمیدن",
           "translationEn": "grasp or be aware of",
           "faReading": "آندِرستَند",
-          "noteFa": "understand بر درک تأکید دارد؛ know می‌تواند آشناییِ شخصی هم باشد.",
+          "noteFa": "understand بر درک تأکید دارد، know می‌تواند آشناییِ شخصی هم باشد.",
           "noteEn": "Understand stresses comprehension; know may also mean personal acquaintance."
         }
       ]
@@ -2567,7 +2567,7 @@
       "lexemeId": "en:of",
       "lemma": "of",
       "normalizedKey": "of",
-      "translationFa": "از؛ ـِ؛ رابطهٔ جزء و کل",
+      "translationFa": "از، ـِ، رابطهٔ جزء و کل",
       "translationEn": "of; belonging to; part of",
       "ipa": "/əv/",
       "faReading": "اِو",
@@ -2584,7 +2584,7 @@
       "lexemeId": "en:the",
       "lemma": "the",
       "normalizedKey": "the",
-      "translationFa": "حرف تعریف معین؛ آنِ مشخص",
+      "translationFa": "حرف تعریف معین، آنِ مشخص",
       "translationEn": "the specific or already known",
       "ipa": "/ðə/",
       "faReading": "ذِ",
@@ -2601,7 +2601,7 @@
       "lexemeId": "en:time",
       "lemma": "time",
       "normalizedKey": "time",
-      "translationFa": "وقت؛ زمان؛ نوبت",
+      "translationFa": "وقت، زمان، نوبت",
       "translationEn": "time; duration; occasion",
       "ipa": "/taɪm/",
       "faReading": "تایم",
@@ -2619,7 +2619,7 @@
       "lexemeId": "en:to",
       "lemma": "to",
       "normalizedKey": "to",
-      "translationFa": "نشانهٔ مصدر؛ به",
+      "translationFa": "نشانهٔ مصدر، به",
       "translationEn": "infinitive marker; to",
       "ipa": "/tə/",
       "faReading": "تِ",
@@ -2653,7 +2653,7 @@
       "lexemeId": "en:with",
       "lemma": "with",
       "normalizedKey": "with",
-      "translationFa": "با؛ به‌وسیلهٔ",
+      "translationFa": "با، به‌وسیلهٔ",
       "translationEn": "with; together with; using",
       "ipa": "/wɪð/",
       "faReading": "ویذ",
@@ -2670,7 +2670,7 @@
       "lexemeId": "en:yeah",
       "lemma": "yeah",
       "normalizedKey": "yeah",
-      "translationFa": "آره؛ بلهٔ خودمانی",
+      "translationFa": "آره، بلهٔ خودمانی",
       "translationEn": "yeah; informal yes",
       "ipa": "/jæ/",
       "faReading": "یَـه",
@@ -2687,7 +2687,7 @@
       "lexemeId": "en:you",
       "lemma": "you",
       "normalizedKey": "you",
-      "translationFa": "تو؛ شما؛ تو را؛ شما را",
+      "translationFa": "تو، شما، تو را، شما را",
       "translationEn": "you; singular or plural, subject or object",
       "ipa": "/juː/",
       "faReading": "یو",
@@ -2704,7 +2704,7 @@
       "lexemeId": "en:your",
       "lemma": "your",
       "normalizedKey": "your",
-      "translationFa": "مال تو؛ مال شما؛ ـِ تو",
+      "translationFa": "مال تو، مال شما، ـِ تو",
       "translationEn": "your; belonging to you",
       "ipa": "/jʊr/",
       "faReading": "یور",
@@ -2755,7 +2755,7 @@
       "lexemeId": "en:how",
       "lemma": "how",
       "normalizedKey": "how",
-      "translationFa": "چگونه؛ شیوه‌ای که",
+      "translationFa": "چگونه، شیوه‌ای که",
       "translationEn": "how; the way in which",
       "ipa": "/haʊ/",
       "faReading": "هاو",
@@ -2863,7 +2863,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شکل‌های حال سادهٔ همین فعل؛ شواهد دقیق آهنگ در کارت‌های گرامر پیوند خورده‌اند.",
+          "introFa": "شکل‌های حال سادهٔ همین فعل، شواهد دقیق آهنگ در کارت‌های گرامر پیوند خورده‌اند.",
           "introEn": "Present-simple forms of this verb; evidence is linked on the grammar cards.",
           "footerFa": "شکل‌های اصلی: choose – chose – chosen",
           "footerEn": "Principal parts: choose – chose – chosen"
@@ -2884,7 +2884,7 @@
       "lexemeId": "en:express",
       "lemma": "express",
       "normalizedKey": "express",
-      "translationFa": "بیان کردن؛ ابراز کردن",
+      "translationFa": "بیان کردن، ابراز کردن",
       "translationEn": "express; communicate feelings or ideas",
       "ipa": "/ɪkˈsprɛs/",
       "faReading": "ایکس‌پرِس",
@@ -2975,7 +2975,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در آهنگ express پس از to مصدر است و شخص یا زمان مستقل ندارد؛ این جدولِ مکمل، حال سادهٔ آن را برای مقایسه نشان می‌دهد.",
+          "introFa": "در آهنگ express پس از to مصدر است و شخص یا زمان مستقل ندارد، این جدولِ مکمل، حال سادهٔ آن را برای مقایسه نشان می‌دهد.",
           "introEn": "In the song express is a non-finite to-infinitive. This supplementary table shows its finite present-simple paradigm for comparison.",
           "footerFa": "شکل‌های اصلی: express – expressed – expressed",
           "footerEn": "Principal parts: express – expressed – expressed"
@@ -2984,7 +2984,7 @@
       "synonyms": [
         {
           "text": "convey",
-          "translationFa": "منتقل کردن؛ بیان کردن",
+          "translationFa": "منتقل کردن، بیان کردن",
           "translationEn": "communicate a feeling or idea",
           "faReading": "کِنوِی",
           "noteFa": "برای express yourself باید ساخت را به convey your feelings تغییر داد.",
@@ -2996,7 +2996,7 @@
       "lexemeId": "en:yourself",
       "lemma": "yourself",
       "normalizedKey": "yourself",
-      "translationFa": "خودت؛ خودِ شما",
+      "translationFa": "خودت، خودِ شما",
       "translationEn": "yourself; the same person as you",
       "ipa": "/jʊrˈsɛlf/",
       "faReading": "یورسِلف",
@@ -3013,7 +3013,7 @@
       "lexemeId": "en:all",
       "lemma": "all",
       "normalizedKey": "all",
-      "translationFa": "همه؛ تمامِ آن",
+      "translationFa": "همه، تمامِ آن",
       "translationEn": "all; the whole amount",
       "ipa": "/ɔl/",
       "faReading": "آل",
@@ -3030,7 +3030,7 @@
       "lexemeId": "en:own",
       "lemma": "own",
       "normalizedKey": "own",
-      "translationFa": "متعلق به خود؛ مخصوصِ خود",
+      "translationFa": "متعلق به خود، مخصوصِ خود",
       "translationEn": "own; belonging specifically to someone",
       "ipa": "/oʊn/",
       "faReading": "اوْن",
@@ -3045,7 +3045,7 @@
       "synonyms": [
         {
           "text": "personal",
-          "translationFa": "شخصی؛ مخصوصِ خود",
+          "translationFa": "شخصی، مخصوصِ خود",
           "translationEn": "belonging to that individual",
           "faReading": "پِرسِنِل",
           "noteFa": "personal مالکیتِ انحصاریِ تأکیدیِ own را همیشه نمی‌رساند.",
@@ -3057,7 +3057,7 @@
       "lexemeId": "en:tell",
       "lemma": "tell",
       "normalizedKey": "tell",
-      "translationFa": "تشخیص دادن؛ گفتن؛ خبر دادن",
+      "translationFa": "تشخیص دادن، گفتن، خبر دادن",
       "translationEn": "tell; recognize; inform",
       "ipa": "/tɛl/",
       "faReading": "تِل",
@@ -3106,7 +3106,7 @@
               "can tell",
               "کَن تِل",
               {
-                "fa": "توانِ تشخیص؛ تو",
+                "fa": "توانِ تشخیص، تو",
                 "en": "you can recognize"
               }
             ],
@@ -3115,7 +3115,7 @@
               "can tell",
               "کَن تِل",
               {
-                "fa": "توانِ تشخیص؛ او",
+                "fa": "توانِ تشخیص، او",
                 "en": "he/she/it can recognize"
               }
             ],
@@ -3124,7 +3124,7 @@
               "can tell",
               "کَن تِل",
               {
-                "fa": "توانِ تشخیص؛ ما",
+                "fa": "توانِ تشخیص، ما",
                 "en": "we can recognize"
               }
             ],
@@ -3133,7 +3133,7 @@
               "can tell",
               "کَن تِل",
               {
-                "fa": "توانِ تشخیص؛ شما",
+                "fa": "توانِ تشخیص، شما",
                 "en": "you can recognize"
               }
             ],
@@ -3142,13 +3142,13 @@
               "can tell",
               "کَن تِل",
               {
-                "fa": "توانِ تشخیص؛ آن‌ها",
+                "fa": "توانِ تشخیص، آن‌ها",
                 "en": "they can recognize"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-2، can tell آمده است؛ tell پس از فعل وجهی برای همهٔ شخص‌ها ثابت می‌ماند.",
+          "introFa": "در line-2، can tell آمده است، tell پس از فعل وجهی برای همهٔ شخص‌ها ثابت می‌ماند.",
           "introEn": "Line-2 has can tell; tell remains base form after a modal for every person.",
           "footerFa": "شکل‌های اصلی: tell – told – told.",
           "footerEn": "Principal parts: tell – told – told."
@@ -3160,7 +3160,7 @@
           "translationFa": "تشخیص دادن",
           "translationEn": "recognize or make out",
           "faReading": "دیسِرن",
-          "noteFa": "برای I can tell it comes naturally؛ نه خبر دادن به شخص.",
+          "noteFa": "برای I can tell it comes naturally، نه خبر دادن به شخص.",
           "noteEn": "For I can tell, not informing another person."
         }
       ]
@@ -3169,7 +3169,7 @@
       "lexemeId": "en:come",
       "lemma": "come",
       "normalizedKey": "come",
-      "translationFa": "آمدن؛ در come naturally: بی‌تکلف انجام شدن",
+      "translationFa": "آمدن، در come naturally: بی‌تکلف انجام شدن",
       "translationEn": "come; happen; arise easily in come naturally",
       "ipa": "/kʌm/",
       "faReading": "کام",
@@ -3260,7 +3260,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شکل‌های حال سادهٔ همین فعل؛ شواهد دقیق آهنگ در کارت‌های گرامر پیوند خورده‌اند.",
+          "introFa": "شکل‌های حال سادهٔ همین فعل، شواهد دقیق آهنگ در کارت‌های گرامر پیوند خورده‌اند.",
           "introEn": "Present-simple forms of this verb; evidence is linked on the grammar cards.",
           "footerFa": "شکل‌های اصلی: come – came – come",
           "footerEn": "Principal parts: come – came – come"
@@ -3269,10 +3269,10 @@
       "synonyms": [
         {
           "text": "happen",
-          "translationFa": "رخ دادن؛ پیش آمدن",
+          "translationFa": "رخ دادن، پیش آمدن",
           "translationEn": "occur",
           "faReading": "هَپِن",
-          "noteFa": "comes naturally با happens effortlessly بازگویی می‌شود؛ naturally/effortlessly باید بماند.",
+          "noteFa": "comes naturally با happens effortlessly بازگویی می‌شود، naturally/effortlessly باید بماند.",
           "noteEn": "Comes naturally can be paraphrased happens effortlessly; retain the manner expression."
         }
       ]
@@ -3281,7 +3281,7 @@
       "lexemeId": "en:naturally",
       "lemma": "naturally",
       "normalizedKey": "naturally",
-      "translationFa": "به‌طور طبیعی؛ بی‌تکلف؛ مسلماً",
+      "translationFa": "به‌طور طبیعی، بی‌تکلف، مسلماً",
       "translationEn": "naturally; without effort; of course",
       "ipa": "/ˈnætʃərəli/",
       "faReading": "نَچِرِلی",
@@ -3299,7 +3299,7 @@
           "translationFa": "بی‌زحمت",
           "translationEn": "without conscious effort",
           "faReading": "اِفِرتلِسلی",
-          "noteFa": "برای comes naturally؛ نه naturally به معنای البته.",
+          "noteFa": "برای comes naturally، نه naturally به معنای البته.",
           "noteEn": "For comes naturally, not naturally meaning of course."
         }
       ]
@@ -3308,7 +3308,7 @@
       "lexemeId": "en:follow",
       "lemma": "follow",
       "normalizedKey": "follow",
-      "translationFa": "دنبال کردن؛ پیروی کردن",
+      "translationFa": "دنبال کردن، پیروی کردن",
       "translationEn": "follow; go after; act according to",
       "ipa": "/ˈfɑloʊ/",
       "faReading": "فالو",
@@ -3399,7 +3399,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شکل‌های حال سادهٔ همین فعل؛ شواهد دقیق آهنگ در کارت‌های گرامر پیوند خورده‌اند.",
+          "introFa": "شکل‌های حال سادهٔ همین فعل، شواهد دقیق آهنگ در کارت‌های گرامر پیوند خورده‌اند.",
           "introEn": "Present-simple forms of this verb; evidence is linked on the grammar cards.",
           "footerFa": "شکل‌های اصلی: follow – followed – followed",
           "footerEn": "Principal parts: follow – followed – followed"
@@ -3411,7 +3411,7 @@
           "translationFa": "توجه و عمل کردن به",
           "translationEn": "pay attention to and act on",
           "faReading": "هید",
-          "noteFa": "برای پیروی از حسِ درونی؛ رسمی‌تر از follow است.",
+          "noteFa": "برای پیروی از حسِ درونی، رسمی‌تر از follow است.",
           "noteEn": "For following an inner feeling; more formal."
         }
       ]
@@ -3420,7 +3420,7 @@
       "lexemeId": "en:what",
       "lemma": "what",
       "normalizedKey": "what",
-      "translationFa": "آنچه؛ چه چیزی",
+      "translationFa": "آنچه، چه چیزی",
       "translationEn": "what; the thing that; which thing",
       "ipa": "/wʌt/",
       "faReading": "وات",
@@ -3437,7 +3437,7 @@
       "lexemeId": "en:feel",
       "lemma": "feel",
       "normalizedKey": "feel",
-      "translationFa": "احساس کردن؛ حس کردن",
+      "translationFa": "احساس کردن، حس کردن",
       "translationEn": "feel; experience an emotion or sensation",
       "ipa": "/fiːl/",
       "faReading": "فیل",
@@ -3528,7 +3528,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شکل‌های حال سادهٔ همین فعل؛ شواهد دقیق آهنگ در کارت‌های گرامر پیوند خورده‌اند.",
+          "introFa": "شکل‌های حال سادهٔ همین فعل، شواهد دقیق آهنگ در کارت‌های گرامر پیوند خورده‌اند.",
           "introEn": "Present-simple forms of this verb; evidence is linked on the grammar cards.",
           "footerFa": "شکل‌های اصلی: feel – felt – felt",
           "footerEn": "Principal parts: feel – felt – felt"
@@ -3540,7 +3540,7 @@
           "translationFa": "حس کردن",
           "translationEn": "perceive or experience",
           "faReading": "سِنس",
-          "noteFa": "برای ادراکِ احساس؛ feel good / feel like ساختِ یکسانی با sense ندارد.",
+          "noteFa": "برای ادراکِ احساس، feel good / feel like ساختِ یکسانی با sense ندارد.",
           "noteEn": "For perceiving a feeling; feel good/feel like use different syntax."
         }
       ]
@@ -3549,7 +3549,7 @@
       "lexemeId": "en:inside",
       "lemma": "inside",
       "normalizedKey": "inside",
-      "translationFa": "در درون؛ داخل",
+      "translationFa": "در درون، داخل",
       "translationEn": "inside; inwardly",
       "ipa": "/ɪnˈsaɪd/",
       "faReading": "اینساید",
@@ -3574,7 +3574,7 @@
       "lexemeId": "en:intuitive",
       "lemma": "intuitive",
       "normalizedKey": "intuitive",
-      "translationFa": "شهودی؛ برخاسته از حس درونی",
+      "translationFa": "شهودی، برخاسته از حس درونی",
       "translationEn": "intuitive; understood or done through instinct",
       "ipa": "/ɪnˈtuːɪtɪv/",
       "faReading": "اینتوئیتیو",
@@ -3589,10 +3589,10 @@
       "synonyms": [
         {
           "text": "instinctive",
-          "translationFa": "غریزی؛ بی‌تأمل",
+          "translationFa": "غریزی، بی‌تأمل",
           "translationEn": "arising from immediate feeling",
           "faReading": "اینستینکتیو",
-          "noteFa": "instinctive بیشتر غریزه است؛ intuitive می‌تواند دریافتِ بی‌استدلال باشد.",
+          "noteFa": "instinctive بیشتر غریزه است، intuitive می‌تواند دریافتِ بی‌استدلال باشد.",
           "noteEn": "Instinctive emphasizes instinct; intuitive may be insight without explicit reasoning."
         }
       ]
@@ -3601,7 +3601,7 @@
       "lexemeId": "en:try",
       "lemma": "try",
       "normalizedKey": "try",
-      "translationFa": "تلاش کردن؛ امتحان کردن",
+      "translationFa": "تلاش کردن، امتحان کردن",
       "translationEn": "try; make an effort; test",
       "ipa": "/traɪ/",
       "faReading": "ترای",
@@ -3641,7 +3641,7 @@
               "don’t have to try",
               "دونت هَو تِ ترای",
               {
-                "fa": "نیازی به تلاش کردن نیست؛ من",
+                "fa": "نیازی به تلاش کردن نیست، من",
                 "en": "I don’t need to make an effort"
               }
             ],
@@ -3650,7 +3650,7 @@
               "don’t have to try",
               "دونت هَو تِ ترای",
               {
-                "fa": "نیازی به تلاش کردن نیست؛ تو",
+                "fa": "نیازی به تلاش کردن نیست، تو",
                 "en": "you don’t need to make an effort"
               }
             ],
@@ -3659,7 +3659,7 @@
               "doesn’t have to try",
               "دازِنت هَو تِ ترای",
               {
-                "fa": "نیازی به تلاش کردن نیست؛ او",
+                "fa": "نیازی به تلاش کردن نیست، او",
                 "en": "he/she/it doesn’t need to make an effort"
               }
             ],
@@ -3668,7 +3668,7 @@
               "don’t have to try",
               "دونت هَو تِ ترای",
               {
-                "fa": "نیازی به تلاش کردن نیست؛ ما",
+                "fa": "نیازی به تلاش کردن نیست، ما",
                 "en": "we don’t need to make an effort"
               }
             ],
@@ -3677,7 +3677,7 @@
               "don’t have to try",
               "دونت هَو تِ ترای",
               {
-                "fa": "نیازی به تلاش کردن نیست؛ شما",
+                "fa": "نیازی به تلاش کردن نیست، شما",
                 "en": "you don’t need to make an effort"
               }
             ],
@@ -3686,15 +3686,15 @@
               "don’t have to try",
               "دونت هَو تِ ترای",
               {
-                "fa": "نیازی به تلاش کردن نیست؛ آن‌ها",
+                "fa": "نیازی به تلاش کردن نیست، آن‌ها",
                 "en": "they don’t need to make an effort"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-5، try بعد از have to به شکل پایه است؛ زمان و شخص روی فعل کمکی می‌آید.",
+          "introFa": "در line-5، try بعد از have to به شکل پایه است، زمان و شخص روی فعل کمکی می‌آید.",
           "introEn": "In line-5 try follows have to in its base form; tense and person are carried by the auxiliary.",
-          "footerFa": "try – tried – tried؛ حال سوم‌شخص tries است.",
+          "footerFa": "try – tried – tried، حال سوم‌شخص tries است.",
           "footerEn": "Principal parts: try – tried – tried; third-person present: tries."
         }
       ],
@@ -3704,7 +3704,7 @@
           "translationFa": "تلاش کردن",
           "translationEn": "make an effort",
           "faReading": "اِتِمپت",
-          "noteFa": "برای تلاش؛ try on لباس، پوشیدنِ آزمایشی است و جدا توضیح دارد.",
+          "noteFa": "برای تلاش، try on لباس، پوشیدنِ آزمایشی است و جدا توضیح دارد.",
           "noteEn": "For trying as effort, not trying on clothes."
         }
       ]
@@ -3713,7 +3713,7 @@
       "lexemeId": "en:take",
       "lemma": "take",
       "normalizedKey": "take",
-      "translationFa": "گرفتن؛ بردن",
+      "translationFa": "گرفتن، بردن",
       "translationEn": "take; remove; carry",
       "ipa": "/teɪk/",
       "faReading": "تِیک",
@@ -3804,7 +3804,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شکل‌های حال سادهٔ همین فعل؛ شواهد دقیق آهنگ در کارت‌های گرامر پیوند خورده‌اند.",
+          "introFa": "شکل‌های حال سادهٔ همین فعل، شواهد دقیق آهنگ در کارت‌های گرامر پیوند خورده‌اند.",
           "introEn": "Present-simple forms of this verb; evidence is linked on the grammar cards.",
           "footerFa": "شکل‌های اصلی: take – took – taken",
           "footerEn": "Principal parts: take – took – taken"
@@ -3816,7 +3816,7 @@
           "translationFa": "حیرت‌زده کردن",
           "translationEn": "surprise greatly",
           "faReading": "اِستانیش",
-          "noteFa": "برای takes my breath away؛ ساخت به astonishes me تغییر می‌کند.",
+          "noteFa": "برای takes my breath away، ساخت به astonishes me تغییر می‌کند.",
           "noteEn": "For takes my breath away; rephrase as astonishes me."
         }
       ]
@@ -3825,7 +3825,7 @@
       "lexemeId": "en:my",
       "lemma": "my",
       "normalizedKey": "my",
-      "translationFa": "ـِ من؛ مال من",
+      "translationFa": "ـِ من، مال من",
       "translationEn": "my; belonging to me",
       "ipa": "/maɪ/",
       "faReading": "مای",
@@ -3860,7 +3860,7 @@
       "lexemeId": "en:away",
       "lemma": "away",
       "normalizedKey": "away",
-      "translationFa": "دور؛ از دسترس",
+      "translationFa": "دور، از دسترس",
       "translationEn": "away; off; at a distance",
       "ipa": "/əˈweɪ/",
       "faReading": "اِوِی",
@@ -3968,7 +3968,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شکل‌های حال سادهٔ همین فعل؛ شواهد دقیق آهنگ در کارت‌های گرامر پیوند خورده‌اند.",
+          "introFa": "شکل‌های حال سادهٔ همین فعل، شواهد دقیق آهنگ در کارت‌های گرامر پیوند خورده‌اند.",
           "introEn": "Present-simple forms of this verb; evidence is linked on the grammar cards.",
           "footerFa": "شکل‌های اصلی: do – did – done",
           "footerEn": "Principal parts: do – did – done"
@@ -3980,7 +3980,7 @@
           "translationFa": "انجام دادن",
           "translationEn": "carry out an action",
           "faReading": "پِرفورم",
-          "noteFa": "فقط do اصلی؛ برای do کمکی در نفی/پرسش نیست.",
+          "noteFa": "فقط do اصلی، برای do کمکی در نفی/پرسش نیست.",
           "noteEn": "Only lexical do, not auxiliary do in questions or negatives."
         }
       ]
@@ -3989,7 +3989,7 @@
       "lexemeId": "en:so",
       "lemma": "so",
       "normalizedKey": "so",
-      "translationFa": "این‌قدر؛ چنین",
+      "translationFa": "این‌قدر، چنین",
       "translationEn": "so; to such a degree",
       "ipa": "/soʊ/",
       "faReading": "سو",
@@ -4016,7 +4016,7 @@
       "lexemeId": "en:thunder",
       "lemma": "thunder",
       "normalizedKey": "thunder",
-      "translationFa": "رعد؛ صدای غرشِ آسمان",
+      "translationFa": "رعد، صدای غرشِ آسمان",
       "translationEn": "thunder; the sound of a storm",
       "ipa": "/ˈθʌndər/",
       "faReading": "ثاندِر",
@@ -4034,7 +4034,7 @@
       "lexemeId": "en:lightning",
       "lemma": "lightning",
       "normalizedKey": "lightning",
-      "translationFa": "برقِ آسمان؛ آذرخش",
+      "translationFa": "برقِ آسمان، آذرخش",
       "translationEn": "lightning; the flash in a storm",
       "ipa": "/ˈlaɪtnɪŋ/",
       "faReading": "لایتنینگ",
@@ -4062,7 +4062,7 @@
       "lexemeId": "en:love",
       "lemma": "love",
       "normalizedKey": "love",
-      "translationFa": "دوست داشتن؛ عاشق بودن",
+      "translationFa": "دوست داشتن، عاشق بودن",
       "translationEn": "love; feel deep affection; enjoy greatly",
       "ipa": "/lʌv/",
       "faReading": "لاو",
@@ -4153,7 +4153,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شکل‌های حال سادهٔ همین فعل؛ شواهد دقیق آهنگ در کارت‌های گرامر پیوند خورده‌اند.",
+          "introFa": "شکل‌های حال سادهٔ همین فعل، شواهد دقیق آهنگ در کارت‌های گرامر پیوند خورده‌اند.",
           "introEn": "Present-simple forms of this verb; evidence is linked on the grammar cards.",
           "footerFa": "شکل‌های اصلی: love – loved – loved",
           "footerEn": "Principal parts: love – loved – loved"
@@ -4175,7 +4175,7 @@
           "translationFa": "بیزار بودن",
           "translationEn": "feel strong dislike",
           "faReading": "هِیت",
-          "noteFa": "برای love فعل است؛ صورتِ اسمی جدا بررسی می‌شود.",
+          "noteFa": "برای love فعل است، صورتِ اسمی جدا بررسی می‌شود.",
           "noteEn": "For the verb love; noun relations are handled separately."
         }
       ]
@@ -4184,7 +4184,7 @@
       "lexemeId": "en:way",
       "lemma": "way",
       "normalizedKey": "way",
-      "translationFa": "شیوه؛ روش؛ راه",
+      "translationFa": "شیوه، روش، راه",
       "translationEn": "way; manner; method; path",
       "ipa": "/weɪ/",
       "faReading": "وِی",
@@ -4212,7 +4212,7 @@
       "lexemeId": "en:who",
       "lemma": "who",
       "normalizedKey": "who",
-      "translationFa": "چه کسی؛ هویتِ کسی که",
+      "translationFa": "چه کسی، هویتِ کسی که",
       "translationEn": "who; which person",
       "ipa": "/huː/",
       "faReading": "هو",
@@ -4229,7 +4229,7 @@
       "lexemeId": "en:me",
       "lemma": "me",
       "normalizedKey": "me",
-      "translationFa": "من را؛ به من؛ برای من",
+      "translationFa": "من را، به من، برای من",
       "translationEn": "me; first-person singular object",
       "ipa": "/miː/",
       "faReading": "می",
@@ -4281,7 +4281,7 @@
       "lexemeId": "en:when",
       "lemma": "when",
       "normalizedKey": "when",
-      "translationFa": "وقتی که؛ هنگامی که",
+      "translationFa": "وقتی که، هنگامی که",
       "translationEn": "when; at the time that",
       "ipa": "/wɛn/",
       "faReading": "وِن",
@@ -4298,7 +4298,7 @@
       "lexemeId": "en:mean",
       "lemma": "mean",
       "normalizedKey": "mean",
-      "translationFa": "در be meant to be: مقدر یا مناسبِ هم بودن؛ قصد داشتن؛ معنی دادن",
+      "translationFa": "در be meant to be: مقدر یا مناسبِ هم بودن، قصد داشتن، معنی دادن",
       "translationEn": "in be meant to be: be destined or suitable; intend; signify",
       "ipa": "/miːn/",
       "faReading": "مین",
@@ -4338,7 +4338,7 @@
               "am meant to be",
               "اَم مِنت تِ بی",
               {
-                "fa": "مقدر / مناسب بودن؛ من",
+                "fa": "مقدر / مناسب بودن، من",
                 "en": "I am meant to be"
               }
             ],
@@ -4347,7 +4347,7 @@
               "are meant to be",
               "آر مِنت تِ بی",
               {
-                "fa": "مقدر / مناسب بودن؛ تو",
+                "fa": "مقدر / مناسب بودن، تو",
                 "en": "you are meant to be"
               }
             ],
@@ -4356,7 +4356,7 @@
               "is meant to be",
               "ایز مِنت تِ بی",
               {
-                "fa": "مقدر / مناسب بودن؛ او",
+                "fa": "مقدر / مناسب بودن، او",
                 "en": "he/she/it is meant to be"
               }
             ],
@@ -4365,7 +4365,7 @@
               "are meant to be",
               "آر مِنت تِ بی",
               {
-                "fa": "مقدر / مناسب بودن؛ ما",
+                "fa": "مقدر / مناسب بودن، ما",
                 "en": "we are meant to be"
               }
             ],
@@ -4374,7 +4374,7 @@
               "are meant to be",
               "آر مِنت تِ بی",
               {
-                "fa": "مقدر / مناسب بودن؛ شما",
+                "fa": "مقدر / مناسب بودن، شما",
                 "en": "you are meant to be"
               }
             ],
@@ -4383,15 +4383,15 @@
               "are meant to be",
               "آر مِنت تِ بی",
               {
-                "fa": "مقدر / مناسب بودن؛ آن‌ها",
+                "fa": "مقدر / مناسب بودن، آن‌ها",
                 "en": "they are meant to be"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-13، it’s meant to be آمده؛ meant اسم مفعول mean است. این تعبیر در این بافت از مناسب و مقدر بودن رابطه حرف می‌زند، نه دستور یا الزام.",
+          "introFa": "در line-13، it’s meant to be آمده، meant اسم مفعول mean است. این تعبیر در این بافت از مناسب و مقدر بودن رابطه حرف می‌زند، نه دستور یا الزام.",
           "introEn": "Line-13 has it’s meant to be. Meant is the participle of mean; the idiom here describes a relationship as fitting or destined, not an obligation.",
-          "footerFa": "mean – meant – meant؛ meant به صورت /mɛnt/، «مِنت» تلفظ می‌شود.",
+          "footerFa": "mean – meant – meant، meant به صورت /mɛnt/، «مِنت» تلفظ می‌شود.",
           "footerEn": "Principal parts: mean – meant – meant; meant is pronounced /mɛnt/."
         }
       ],
@@ -4401,7 +4401,7 @@
           "translationFa": "مقدر کردن",
           "translationEn": "determine a future course for",
           "faReading": "دِستین",
-          "noteFa": "در be meant to be، بازگوییِ مجهول be destined to be است؛ الزامِ واقعیِ سرنوشت ادعا نمی‌شود.",
+          "noteFa": "در be meant to be، بازگوییِ مجهول be destined to be است، الزامِ واقعیِ سرنوشت ادعا نمی‌شود.",
           "noteEn": "For be meant to be, use passive be destined to be; no factual destiny is asserted."
         }
       ]
@@ -4427,7 +4427,7 @@
       "lexemeId": "en:baby",
       "lemma": "baby",
       "normalizedKey": "baby",
-      "translationFa": "عزیزم؛ نوزاد",
+      "translationFa": "عزیزم، نوزاد",
       "translationEn": "baby; affectionate address to a loved one; infant",
       "ipa": "/ˈbeɪbi/",
       "faReading": "بِیبی",
@@ -4546,7 +4546,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شکل‌های حال سادهٔ همین فعل؛ شواهد دقیق آهنگ در کارت‌های گرامر پیوند خورده‌اند.",
+          "introFa": "شکل‌های حال سادهٔ همین فعل، شواهد دقیق آهنگ در کارت‌های گرامر پیوند خورده‌اند.",
           "introEn": "Present-simple forms of this verb; evidence is linked on the grammar cards.",
           "footerFa": "شکل‌های اصلی: have – had – had",
           "footerEn": "Principal parts: have – had – had"
@@ -4558,7 +4558,7 @@
           "translationFa": "داشتن",
           "translationEn": "own or have",
           "faReading": "پِزِس",
-          "noteFa": "رسمی‌تر؛ برای have اصلی، نه کمکیِ حال کامل.",
+          "noteFa": "رسمی‌تر، برای have اصلی، نه کمکیِ حال کامل.",
           "noteEn": "Formal; lexical have, not the perfect auxiliary."
         }
       ]
@@ -4567,7 +4567,7 @@
       "lexemeId": "en:move",
       "lemma": "move",
       "normalizedKey": "move",
-      "translationFa": "تحت تأثیر قرار دادن؛ حرکت دادن یا کردن",
+      "translationFa": "تحت تأثیر قرار دادن، حرکت دادن یا کردن",
       "translationEn": "move; affect emotionally; change position",
       "ipa": "/muːv/",
       "faReading": "موو",
@@ -4607,7 +4607,7 @@
               "a way of moving me",
               "اِ وِی اِو مووینگ می",
               {
-                "fa": "روشی برای تحت تأثیر قرار دادن من؛ فاعلِ فهمیده‌شده: من",
+                "fa": "روشی برای تحت تأثیر قرار دادن من، فاعلِ فهمیده‌شده: من",
                 "en": "a way of affecting me; understood subject: I"
               }
             ],
@@ -4616,7 +4616,7 @@
               "a way of moving me",
               "اِ وِی اِو مووینگ می",
               {
-                "fa": "روشی برای تحت تأثیر قرار دادن من؛ فاعلِ فهمیده‌شده: تو",
+                "fa": "روشی برای تحت تأثیر قرار دادن من، فاعلِ فهمیده‌شده: تو",
                 "en": "a way of affecting me; understood subject: you"
               }
             ],
@@ -4625,7 +4625,7 @@
               "a way of moving me",
               "اِ وِی اِو مووینگ می",
               {
-                "fa": "روشی برای تحت تأثیر قرار دادن من؛ فاعلِ فهمیده‌شده: او",
+                "fa": "روشی برای تحت تأثیر قرار دادن من، فاعلِ فهمیده‌شده: او",
                 "en": "a way of affecting me; understood subject: he/she/it"
               }
             ],
@@ -4634,7 +4634,7 @@
               "a way of moving me",
               "اِ وِی اِو مووینگ می",
               {
-                "fa": "روشی برای تحت تأثیر قرار دادن من؛ فاعلِ فهمیده‌شده: ما",
+                "fa": "روشی برای تحت تأثیر قرار دادن من، فاعلِ فهمیده‌شده: ما",
                 "en": "a way of affecting me; understood subject: we"
               }
             ],
@@ -4643,7 +4643,7 @@
               "a way of moving me",
               "اِ وِی اِو مووینگ می",
               {
-                "fa": "روشی برای تحت تأثیر قرار دادن من؛ فاعلِ فهمیده‌شده: شما",
+                "fa": "روشی برای تحت تأثیر قرار دادن من، فاعلِ فهمیده‌شده: شما",
                 "en": "a way of affecting me; understood subject: you (plural)"
               }
             ],
@@ -4652,15 +4652,15 @@
               "a way of moving me",
               "اِ وِی اِو مووینگ می",
               {
-                "fa": "روشی برای تحت تأثیر قرار دادن من؛ فاعلِ فهمیده‌شده: آن‌ها",
+                "fa": "روشی برای تحت تأثیر قرار دادن من، فاعلِ فهمیده‌شده: آن‌ها",
                 "en": "a way of affecting me; understood subject: they"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-18، moving پس از of به شکل ing آمده؛ خودش زمان یا شخص ندارد. ردیف‌ها فاعل‌های فهمیده‌شده را نشان می‌دهند، نه شش صرف متفاوت.",
+          "introFa": "در line-18، moving پس از of به شکل ing آمده، خودش زمان یا شخص ندارد. ردیف‌ها فاعل‌های فهمیده‌شده را نشان می‌دهند، نه شش صرف متفاوت.",
           "introEn": "Moving in line-18 follows of and has no independent tense or person. These rows compare understood subjects rather than invent six different gerund inflections.",
-          "footerFa": "move – moved – moved؛ moving با حذف e پایانی ساخته می‌شود.",
+          "footerFa": "move – moved – moved، moving با حذف e پایانی ساخته می‌شود.",
           "footerEn": "Principal parts: move – moved – moved; drop final e before -ing."
         }
       ],
@@ -4670,7 +4670,7 @@
           "translationFa": "تحت‌تأثیر قرار دادن",
           "translationEn": "affect emotionally",
           "faReading": "تاچ",
-          "noteFa": "برای moving me؛ لمسِ جسمی مقصود نیست.",
+          "noteFa": "برای moving me، لمسِ جسمی مقصود نیست.",
           "noteEn": "For moving me emotionally, not physical touching."
         }
       ]
@@ -4679,7 +4679,7 @@
       "lexemeId": "en:force",
       "lemma": "force",
       "normalizedKey": "force",
-      "translationFa": "نیرو؛ قدرت اثرگذار",
+      "translationFa": "نیرو، قدرت اثرگذار",
       "translationEn": "force; power that causes an effect",
       "ipa": "/fɔrs/",
       "faReading": "فورس",
@@ -4695,7 +4695,7 @@
       "synonyms": [
         {
           "text": "power",
-          "translationFa": "قدرت؛ نیرو",
+          "translationFa": "قدرت، نیرو",
           "translationEn": "capacity to produce an effect",
           "faReading": "پاوِر",
           "noteFa": "قدرتِ اثرگذاری در تصویرِ نیروی طبیعت.",
@@ -4707,7 +4707,7 @@
       "lexemeId": "en:nature",
       "lemma": "nature",
       "normalizedKey": "nature",
-      "translationFa": "طبیعت؛ سرشت",
+      "translationFa": "طبیعت، سرشت",
       "translationEn": "nature; the natural world; essential character",
       "ipa": "/ˈneɪtʃər/",
       "faReading": "نِیچِر",
@@ -4725,7 +4725,7 @@
       "lexemeId": "en:energy",
       "lemma": "energy",
       "normalizedKey": "energy",
-      "translationFa": "انرژی؛ شور و توان",
+      "translationFa": "انرژی، شور و توان",
       "translationEn": "energy; vitality; power to act",
       "ipa": "/ˈɛnərdʒi/",
       "faReading": "اِنِرجی",
@@ -4741,7 +4741,7 @@
       "synonyms": [
         {
           "text": "vitality",
-          "translationFa": "سرزندگی؛ نیرو",
+          "translationFa": "سرزندگی، نیرو",
           "translationEn": "liveliness and strength",
           "faReading": "وایتَلِتی",
           "noteFa": "برای شورِ انسانی، نه کمیتِ فیزیکیِ انرژی.",
@@ -4753,7 +4753,7 @@
       "lexemeId": "en:every",
       "lemma": "every",
       "normalizedKey": "every",
-      "translationFa": "هر؛ تک‌تکِ",
+      "translationFa": "هر، تک‌تکِ",
       "translationEn": "every; each one of a group",
       "ipa": "/ˈɛvri/",
       "faReading": "اِوری",
@@ -4770,7 +4770,7 @@
       "lexemeId": "en:collide",
       "lemma": "collide",
       "normalizedKey": "collide",
-      "translationFa": "برخورد کردن؛ در اینجا به هم رسیدن با کشش متقابل",
+      "translationFa": "برخورد کردن، در اینجا به هم رسیدن با کشش متقابل",
       "translationEn": "collide; crash into; here meet with strong mutual attraction",
       "ipa": "/kəˈlaɪd/",
       "faReading": "کِلاید",
@@ -4861,7 +4861,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شکل‌های حال سادهٔ همین فعل؛ شواهد دقیق آهنگ در کارت‌های گرامر پیوند خورده‌اند.",
+          "introFa": "شکل‌های حال سادهٔ همین فعل، شواهد دقیق آهنگ در کارت‌های گرامر پیوند خورده‌اند.",
           "introEn": "Present-simple forms of this verb; evidence is linked on the grammar cards.",
           "footerFa": "شکل‌های اصلی: collide – collided – collided",
           "footerEn": "Principal parts: collide – collided – collided"
@@ -4873,7 +4873,7 @@
           "translationFa": "به هم رسیدن",
           "translationEn": "come into contact",
           "faReading": "میت",
-          "noteFa": "ملایم‌تر از collide؛ در بافت به هم رسیدنِ پرانرژی است، نه لزوماً دعوا.",
+          "noteFa": "ملایم‌تر از collide، در بافت به هم رسیدنِ پرانرژی است، نه لزوماً دعوا.",
           "noteEn": "Milder than collide; energetic contact here, not necessarily conflict."
         }
       ]
@@ -4882,7 +4882,7 @@
       "lexemeId": "en:spark",
       "lemma": "spark",
       "normalizedKey": "spark",
-      "translationFa": "جرقه؛ نشانهٔ کشش یا شروع انرژی",
+      "translationFa": "جرقه، نشانهٔ کشش یا شروع انرژی",
       "translationEn": "spark; a tiny flash; a sign of attraction or a beginning",
       "ipa": "/spɑrk/",
       "faReading": "اسپارک",
@@ -4900,7 +4900,7 @@
       "lexemeId": "en:fly",
       "lemma": "fly",
       "normalizedKey": "fly",
-      "translationFa": "پرواز کردن؛ در sparks fly: جرقه زدن و اوج گرفتن هیجان",
+      "translationFa": "پرواز کردن، در sparks fly: جرقه زدن و اوج گرفتن هیجان",
       "translationEn": "fly; move through the air; flare in sparks fly",
       "ipa": "/flaɪ/",
       "faReading": "فلای",
@@ -4991,7 +4991,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شکل‌های حال سادهٔ همین فعل؛ شواهد دقیق آهنگ در کارت‌های گرامر پیوند خورده‌اند.",
+          "introFa": "شکل‌های حال سادهٔ همین فعل، شواهد دقیق آهنگ در کارت‌های گرامر پیوند خورده‌اند.",
           "introEn": "Present-simple forms of this verb; evidence is linked on the grammar cards.",
           "footerFa": "شکل‌های اصلی: fly – flew – flown",
           "footerEn": "Principal parts: fly – flew – flown"
@@ -5012,7 +5012,7 @@
       "lexemeId": "en:look",
       "lemma": "look",
       "normalizedKey": "look",
-      "translationFa": "نگاه کردن؛ به نظر رسیدن",
+      "translationFa": "نگاه کردن، به نظر رسیدن",
       "translationEn": "look; direct one’s eyes; seem",
       "ipa": "/lʊk/",
       "faReading": "لوک",
@@ -5103,7 +5103,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شکل‌های حال سادهٔ همین فعل؛ شواهد دقیق آهنگ در کارت‌های گرامر پیوند خورده‌اند.",
+          "introFa": "شکل‌های حال سادهٔ همین فعل، شواهد دقیق آهنگ در کارت‌های گرامر پیوند خورده‌اند.",
           "introEn": "Present-simple forms of this verb; evidence is linked on the grammar cards.",
           "footerFa": "شکل‌های اصلی: look – looked – looked",
           "footerEn": "Principal parts: look – looked – looked"
@@ -5147,8 +5147,8 @@
       "tagEn": "Pronouns",
       "titleFa": "«express yourself» و «your energy»",
       "titleEn": "Pronouns and express yourself",
-      "bodyFa": "در «How you choose to express yourself» فعل express مفعولِ انعکاسی می‌گیرد، چون فاعل و مفعول یکی‌اند: خودت را بیان می‌کنی. در «It’s all your own» مالکیت با your own تأکید می‌شود و در «What you do so naturally» فاعلِ بند you است. در «A force of nature, your energy» هم your پیش از اسمِ انرژی می‌آید. everything در «Everything comes naturally» ضمیرِ مفرد است، پس فعلش comes می‌گیرد، نه come. جدول پایین همهٔ شخص‌ها را کنار هم می‌گذارد.",
-      "bodyEn": "In «How you choose to express yourself», express takes a reflexive object because subject and object are the same person. «It’s all your own» doubles the ownership with own, and in «What you do so naturally» the clause subject is you. In «A force of nature, your energy», your sits before the noun. Everything in «Everything comes naturally» is a singular pronoun and takes comes, not come. The table below sets every person side by side.",
+      "bodyFa": "در «How you choose to express yourself» فعل express مفعولِ انعکاسی می‌گیرد، چون فاعل و مفعول یکی‌اند: خودت را بیان می‌کنی. در «It's all your own» مالکیت با your own تأکید می‌شود و در «What you do so naturally» فاعلِ بند you است. در «A force of nature, your energy» هم your پیش از اسمِ انرژی می‌آید. everything در «Everything comes naturally» ضمیرِ مفرد است، پس فعلش comes می‌گیرد، نه come. جدول پایین همهٔ شخص‌ها را کنار هم می‌گذارد.",
+      "bodyEn": "In “How you choose to express yourself”, express takes a reflexive object because subject and object are the same person. “It's all your own” doubles the ownership with own, and in “What you do so naturally” the clause subject is you. In “A force of nature, your energy”, your sits before the noun. Everything in “Everything comes naturally” is a singular pronoun and takes comes, not come. The table below sets every person side by side.",
       "example": {
         "text": "He taught himself to cook.",
         "translationFa": "او خودش آشپزی یاد گرفت.",
@@ -5321,13 +5321,13 @@
               "theirs",
               "themselves",
               {
-                "fa": "آن‌ها؛ نیز they مفرد برای شخص با جنسیت نامشخص",
+                "fa": "آن‌ها، نیز they مفرد برای شخص با جنسیت نامشخص",
                 "en": "they; also singular gender-neutral they"
               }
             ]
           ],
           "rowHeader": true,
-          "footerFa": "صفت ملکی قبل از اسم می‌آید؛ ضمیر ملکی مستقل است. برای it ضمیر ملکی مستقل معمولاً به کار نمی‌رود. yourself با you مفرد و yourselves با you جمع است. ضمیر انعکاسی می‌تواند تأکیدی هم باشد: You did it yourself. I’m / you’re / it’s ترکیب ضمیر و فعل‌اند، نه ضمیر تازه.",
+          "footerFa": "صفت ملکی قبل از اسم می‌آید، ضمیر ملکی مستقل است. برای it ضمیر ملکی مستقل معمولاً به کار نمی‌رود. yourself با you مفرد و yourselves با you جمع است. ضمیر انعکاسی می‌تواند تأکیدی هم باشد: You did it yourself. I’m / you’re / it’s ترکیب ضمیر و فعل‌اند، نه ضمیر تازه.",
           "footerEn": "Possessive determiners precede nouns; possessive pronouns stand alone. Independent possessive its is normally avoided. Yourself is singular and yourselves plural. A reflexive can also be intensive: You did it yourself. I’m / you’re / it’s combine pronoun and verb."
         }
       ]
@@ -5340,7 +5340,7 @@
       "titleFa": "«it comes» و «it takes» و «sparks fly»",
       "titleEn": "Present simple and third-person forms",
       "bodyFa": "در «It comes naturally» و «And it takes my breath away» حال ساده یک ویژگیِ همیشگی را نشان می‌دهد، نه کاری در همین لحظه. در «Everything comes naturally» فاعلِ everything مفرد است و comes می‌گیرد، ولی در «When we collide, sparks fly» فاعل جمع است و fly بی‌s می‌ماند. y بعد از حرف بی‌صدا در سوم‌شخص به ies تبدیل می‌شود: fly → flies. اینجا چون فاعل جمع است نیازی نیست.",
-      "bodyEn": "«It comes naturally» and «And it takes my breath away» use the simple present for a permanent trait, not for this moment. «Everything comes naturally» has the singular everything and takes comes, while «When we collide, sparks fly» has a plural subject and keeps fly bare. After a consonant, y becomes ies in the third person (fly → flies), but the plural subject here does not need it.",
+      "bodyEn": "“It comes naturally” and “And it takes my breath away” use the simple present for a permanent trait, not for this moment. “Everything comes naturally” has the singular everything and takes comes, while “When we collide, sparks fly” has a plural subject and keeps fly bare. After a consonant, y becomes ies in the third person (fly → flies), but the plural subject here does not need it.",
       "example": {
         "text": "Every student brings a notebook, but the teachers bring tablets.",
         "translationFa": "هر دانش‌آموز دفتر می‌آورد، اما معلم‌ها تبلت می‌آورند.",
@@ -5382,8 +5382,8 @@
       "tagEn": "Linking verb",
       "titleFa": "«You are the thunder and I am the lightning»",
       "titleEn": "Am, are, is and linking be",
-      "bodyFa": "در «You are the thunder and I am the lightning» فعلِ ربطی are و am دو نفر را به thunder و lightning وصل می‌کند. با you همیشه are و با I همیشه am. در «It’s intuitive» و «And to me, it’s exciting» هم is صفت را به فاعل می‌چسباند. it’s در همهٔ این سطرها it is است، نه it has. در «When you know it’s meant to be» هم همین is بخشی از ساختِ مجهولِ mean است.",
-      "bodyEn": "«You are the thunder and I am the lightning» uses the linking are and am to tie two people to thunder and lightning — you always takes are, I always takes am. «It’s intuitive» and «And to me, it’s exciting» use is to attach an adjective to the subject. Every it’s here is it is, never it has. In «When you know it’s meant to be», the same is belongs to the passive of mean.",
+      "bodyFa": "در «You are the thunder and I am the lightning» فعلِ ربطی are و am دو نفر را به thunder و lightning وصل می‌کند. با you همیشه are و با I همیشه am. در «It's intuitive» و «And to me, it's exciting» هم is صفت را به فاعل می‌چسباند. it’s در همهٔ این سطرها it is است، نه it has. در «When you know it's meant to be» هم همین is بخشی از ساختِ مجهولِ mean است.",
+      "bodyEn": "“You are the thunder and I am the lightning” uses the linking are and am to tie two people to thunder and lightning — you always takes are, I always takes am. “It's intuitive” and “And to me, it's exciting” use is to attach an adjective to the subject. Every it’s here is it is, never it has. In “When you know it's meant to be”, the same is belongs to the passive of mean.",
       "example": {
         "text": "The road is quiet and we are ready.",
         "translationFa": "جاده خلوت است و ما آماده‌ایم.",
@@ -5502,8 +5502,8 @@
       "tagEn": "Modal verb",
       "titleFa": "«I can tell it comes naturally»",
       "titleEn": "Can tell means be able to recognize",
-      "bodyFa": "در «It’s all your own and I can tell it comes naturally» عبارت can tell یعنی «می‌فهمم/تشخیص می‌دهم»، نه «می‌توانم بگویم» به معنی حرف زدن. can برای همهٔ شخص‌ها یک شکل دارد و بعدش فعلِ پایه می‌آید: can tell، بدون to و بدون s. after tell هم می‌توان that آورد: I can tell (that) it comes naturally.",
-      "bodyEn": "In «It’s all your own and I can tell it comes naturally», can tell means «I can see it / I can tell», not «I am able to speak». Can has one form for every person and takes a bare verb: can tell, with no to and no -s. Tell can also take that: I can tell (that) it comes naturally.",
+      "bodyFa": "در «It's all your own and I can tell it comes naturally» عبارت can tell یعنی «می‌فهمم/تشخیص می‌دهم»، نه «می‌توانم بگویم» به معنی حرف زدن. can برای همهٔ شخص‌ها یک شکل دارد و بعدش فعلِ پایه می‌آید: can tell، بدون to و بدون s. after tell هم می‌توان that آورد: I can tell (that) it comes naturally.",
+      "bodyEn": "In “It's all your own and I can tell it comes naturally”, can tell means “I can see it / I can tell”, not “I am able to speak”. Can has one form for every person and takes a bare verb: can tell, with no to and no -s. Tell can also take that: I can tell (that) it comes naturally.",
       "example": {
         "text": "She can tell the paint is still wet.",
         "translationFa": "او می‌تواند بفهمد که رنگ هنوز خیس است.",
@@ -5607,10 +5607,10 @@
       "conceptId": "en:no-obligation",
       "tagFa": "وجه و منفی",
       "tagEn": "Modality and negation",
-      "titleFa": "«you don’t have to try»",
+      "titleFa": "«you don't have to try»",
       "titleEn": "Don’t have to try: no need for effort",
-      "bodyFa": "در «It’s intuitive, you don’t have to try» عبارت don’t have to یعنی «لازم نیست»، نه «نباید». اگر بنویسیم mustn’t، معنا عوض می‌شود و به «ممنوع است» می‌رسد. با he/she/it همین ساخت doesn’t have to می‌شود و have صرف نمی‌شود. have در «You have a way of moving me» اما فعلِ اصلی است و معنی «داشتن» می‌دهد. این دو نقش have را قاطی نکن.",
-      "bodyEn": "In «It’s intuitive, you don’t have to try», don’t have to means «there is no need», not «you must not». Mustn’t would flip it into a prohibition. With he/she/it the frame becomes doesn’t have to and have stays uninflected. In «You have a way of moving me», have is the main verb meaning «possess» — do not mix the two jobs.",
+      "bodyFa": "در «It's intuitive, you don't have to try» عبارت don’t have to یعنی «لازم نیست»، نه «نباید». اگر بنویسیم mustn’t، معنا عوض می‌شود و به «ممنوع است» می‌رسد. با he/she/it همین ساخت doesn’t have to می‌شود و have صرف نمی‌شود. have در «You have a way of moving me» اما فعلِ اصلی است و معنی «داشتن» می‌دهد. این دو نقش have را قاطی نکن.",
+      "bodyEn": "In “It's intuitive, you don't have to try”, don’t have to means “there is no need”, not “you must not”. Mustn’t would flip it into a prohibition. With he/she/it the frame becomes doesn’t have to and have stays uninflected. In “You have a way of moving me”, have is the main verb meaning “possess” — do not mix the two jobs.",
       "example": {
         "text": "We don’t have to book a table today.",
         "translationFa": "لازم نیست امروز میز رزرو کنیم.",
@@ -5656,7 +5656,7 @@
               "do not have to try",
               "دو نات هَو تِ ترای",
               {
-                "fa": "نیازی به تلاش نیست؛ من",
+                "fa": "نیازی به تلاش نیست، من",
                 "en": "no need to try"
               }
             ],
@@ -5665,7 +5665,7 @@
               "do not have to try",
               "دو نات هَو تِ ترای",
               {
-                "fa": "نیازی به تلاش نیست؛ تو",
+                "fa": "نیازی به تلاش نیست، تو",
                 "en": "no need to try"
               }
             ],
@@ -5674,7 +5674,7 @@
               "does not have to try",
               "داز نات هَو تِ ترای",
               {
-                "fa": "نیازی به تلاش نیست؛ او",
+                "fa": "نیازی به تلاش نیست، او",
                 "en": "no need to try"
               }
             ],
@@ -5683,7 +5683,7 @@
               "do not have to try",
               "دو نات هَو تِ ترای",
               {
-                "fa": "نیازی به تلاش نیست؛ ما",
+                "fa": "نیازی به تلاش نیست، ما",
                 "en": "no need to try"
               }
             ],
@@ -5692,7 +5692,7 @@
               "do not have to try",
               "دو نات هَو تِ ترای",
               {
-                "fa": "نیازی به تلاش نیست؛ شما",
+                "fa": "نیازی به تلاش نیست، شما",
                 "en": "no need to try"
               }
             ],
@@ -5701,7 +5701,7 @@
               "do not have to try",
               "دو نات هَو تِ ترای",
               {
-                "fa": "نیازی به تلاش نیست؛ آن‌ها",
+                "fa": "نیازی به تلاش نیست، آن‌ها",
                 "en": "no need to try"
               }
             ]
@@ -5717,8 +5717,8 @@
       "tagEn": "Infinitive",
       "titleFa": "«choose to express» و «meant to be»",
       "titleEn": "Choose to and be meant to be",
-      "bodyFa": "در «How you choose to express yourself» فعل choose صرف شده و to express مصدرِ متممِ آن است. مصدر خودش شخص و زمان ندارد. در «When you know it’s meant to be» هم to be همان نقش را دارد. to در «And to me, it’s exciting» حرف اضافه است، نه مصدر، پس بعدش ضمیر مفعولی me می‌آید.",
-      "bodyEn": "In «How you choose to express yourself», choose is the finite verb and to express is its infinitive complement; the infinitive carries no person or tense of its own. In «When you know it’s meant to be», to be does the same job. The to in «And to me, it’s exciting» is a preposition, so the object pronoun me follows it.",
+      "bodyFa": "در «How you choose to express yourself» فعل choose صرف شده و to express مصدرِ متممِ آن است. مصدر خودش شخص و زمان ندارد. در «When you know it's meant to be» هم to be همان نقش را دارد. to در «And to me, it's exciting» حرف اضافه است، نه مصدر، پس بعدش ضمیر مفعولی me می‌آید.",
+      "bodyEn": "In “How you choose to express yourself”, choose is the finite verb and to express is its infinitive complement; the infinitive carries no person or tense of its own. In “When you know it's meant to be”, to be does the same job. The to in “And to me, it's exciting” is a preposition, so the object pronoun me follows it.",
       "example": {
         "text": "They choose to work near home.",
         "translationFa": "آن‌ها انتخاب می‌کنند نزدیک خانه کار کنند.",
@@ -5750,7 +5750,7 @@
       "titleFa": "«How you choose…» — بند، نه پرسش",
       "titleEn": "How you choose: an embedded clause",
       "bodyFa": "«How you choose to express yourself» پرسش نیست. یک بندِ اسمی است که موضوعِ جملهٔ بعدی می‌شود: شیوهٔ بیانِ تو کاملاً مالِ خودت است. در پرسشِ مستقیم می‌گفتیم How do you choose…?، ولی در بندِ وابسته do نمی‌آید و ترتیب you choose سر جایش می‌ماند. همین تفاوت را با «What you do so naturally» هم ببین: آن هم بند است، نه پرسش.",
-      "bodyEn": "«How you choose to express yourself» is not a question; it is a noun clause that becomes the topic of the next line: the way you express yourself is entirely your own. A direct question would be How do you choose…?, but the embedded clause takes no do and keeps the order you choose. Compare «What you do so naturally»: also a clause, not a question.",
+      "bodyEn": "“How you choose to express yourself” is not a question; it is a noun clause that becomes the topic of the next line: the way you express yourself is entirely your own. A direct question would be How do you choose…?, but the embedded clause takes no do and keeps the order you choose. Compare “What you do so naturally”: also a clause, not a question.",
       "example": {
         "text": "I understand how you make these decisions.",
         "translationFa": "می‌فهمم چطور این تصمیم‌ها را می‌گیری.",
@@ -5780,7 +5780,7 @@
       "titleFa": "«what you feel inside» و «the way you know»",
       "titleEn": "What as the thing that; the way as manner",
       "bodyFa": "در «You follow what you feel inside» کلمهٔ what بندِ موصولیِ آزاد می‌سازد و کلِ آن مفعولِ follow است: «هرچی دلت می‌گه». در «And I love the way you know who you are» کلمهٔ way اسم است و بندِ you know who you are آن را توصیف می‌کند. می‌شود that یا in which هم آورد، ولی در گفتار حذف می‌شود. who you are هم بندِ غیرمستقیم است، نه پرسش.",
-      "bodyEn": "In «You follow what you feel inside», what builds a free relative clause and the whole thing is the object of follow. In «And I love the way you know who you are», way is a noun described by the clause you know who you are; that or in which can appear, but speech drops them. Who you are is another embedded clause, not a question.",
+      "bodyEn": "In “You follow what you feel inside”, what builds a free relative clause and the whole thing is the object of follow. In “And I love the way you know who you are”, way is a noun described by the clause you know who you are; that or in which can appear, but speech drops them. Who you are is another embedded clause, not a question.",
       "example": {
         "text": "We respect the way she explains what she needs.",
         "translationFa": "به شیوه‌ای که نیازهایش را توضیح می‌دهد احترام می‌گذاریم.",
@@ -5810,8 +5810,8 @@
       "tagEn": "Adjectives and adverbs",
       "titleFa": "«naturally» قید، «intuitive» صفت",
       "titleEn": "Naturally versus intuitive and exciting",
-      "bodyFa": "در «It comes naturally» کلمهٔ naturally چگونگیِ آمدن را می‌گوید و قید است. در «It’s intuitive» و «And to me, it’s exciting» اما بعد از is صفت می‌آید. exciting چیزی را توصیف می‌کند که هیجان می‌دهد، ولی excited حالِ کسی است که هیجان‌زده است. در «And to me, it’s exciting» همین exciting درست است، چون فاعلِ it خودِ ماجراست. so در «What you do so naturally» شدتِ naturally را زیاد می‌کند.",
-      "bodyEn": "In «It comes naturally», naturally says how it comes and is an adverb. In «It’s intuitive» and «And to me, it’s exciting», an adjective follows is. Exciting describes the thing that gives excitement, while excited is the person feeling it; «And to me, it’s exciting» needs exciting because the subject it is the situation. So in «What you do so naturally» raises the degree of naturally.",
+      "bodyFa": "در «It comes naturally» کلمهٔ naturally چگونگیِ آمدن را می‌گوید و قید است. در «It's intuitive» و «And to me, it's exciting» اما بعد از is صفت می‌آید. exciting چیزی را توصیف می‌کند که هیجان می‌دهد، ولی excited حالِ کسی است که هیجان‌زده است. در «And to me, it's exciting» همین exciting درست است، چون فاعلِ it خودِ ماجراست. so در «What you do so naturally» شدتِ naturally را زیاد می‌کند.",
+      "bodyEn": "In “It comes naturally”, naturally says how it comes and is an adverb. In “It's intuitive” and “And to me, it's exciting”, an adjective follows is. Exciting describes the thing that gives excitement, while excited is the person feeling it; “And to me, it's exciting” needs exciting because the subject it is the situation. So in “What you do so naturally” raises the degree of naturally.",
       "example": {
         "text": "The instructions are clear, and she explains them clearly.",
         "translationFa": "دستورها روشن‌اند و او آن‌ها را روشن توضیح می‌دهد.",
@@ -5858,7 +5858,7 @@
       "titleFa": "«the thunder» و «a way» و «your energy»",
       "titleEn": "The thunder, a way and mass nouns",
       "bodyFa": "thunder و lightning و energy اسم‌های غیرقابل‌شمارشاند و s جمع نمی‌گیرند. در «You are the thunder and I am the lightning» حرف تعریف the از تصویرِ مشخصِ همین رابطه می‌آید، نه از اینکه این اسم‌ها همیشه the بخواهند. way و force قابل‌شمارشاند: «You have a way of moving me» و «A force of nature». در «When we collide, sparks fly» هم sparks جمعِ spark است.",
-      "bodyEn": "Thunder, lightning and energy are uncountable and take no plural -s; the in «You are the thunder and I am the lightning» comes from the specific picture of this relationship, not from the nouns themselves. Way and force are countable: «You have a way of moving me», «A force of nature». In «When we collide, sparks fly», sparks is the plural of spark.",
+      "bodyEn": "Thunder, lightning and energy are uncountable and take no plural -s; the in “You are the thunder and I am the lightning” comes from the specific picture of this relationship, not from the nouns themselves. Way and force are countable: “You have a way of moving me”, “A force of nature”. In “When we collide, sparks fly”, sparks is the plural of spark.",
       "example": {
         "text": "A flash of lightning lit the window.",
         "translationFa": "برقی از آذرخش پنجره را روشن کرد.",
@@ -5893,7 +5893,7 @@
       "titleFa": "«a way of moving me» و «look in my eyes»",
       "titleEn": "A way of moving and look in my eyes",
       "bodyFa": "در «You have a way of moving me» پس از of فعل به شکل moving می‌آید. این ing اسم‌واره است و به‌تنهایی زمان ندارد. move somebody اینجا «دلمو بردن، تحتِ تأثیر گذاشتن» است، نه جابه‌جا کردنِ فیزیکی. در «When you look in my eyes» حرف اضافهٔ in نگاه را به درونِ چشم‌ها می‌برد. look at هم درست است، ولی تصویرش کمی دورتر است. of در «A force of nature» مالکیت/نوع را نشان می‌دهد.",
-      "bodyEn": "In «You have a way of moving me», the -ing after of is a gerund and has no tense on its own. Move somebody here means to stir someone emotionally, not to shift them physically. In «When you look in my eyes», in sends the look inside the eyes; look at also works but stands further back. Of in «A force of nature» marks type and source.",
+      "bodyEn": "In “You have a way of moving me”, the -ing after of is a gerund and has no tense on its own. Move somebody here means to stir someone emotionally, not to shift them physically. In “When you look in my eyes”, in sends the look inside the eyes; look at also works but stands further back. Of in “A force of nature” marks type and source.",
       "example": {
         "text": "He has a way of making difficult ideas clear.",
         "translationFa": "او روشی برای روشن کردن ایده‌های دشوار دارد.",
@@ -5925,8 +5925,8 @@
       "tagEn": "Time clause",
       "titleFa": "«when you’re with me» و «every time»",
       "titleEn": "When and every time",
-      "bodyFa": "when در «When you’re with me, baby» و در «When we collide, sparks fly» بندِ زمانی می‌سازد و می‌تواند اول یا آخرِ جمله بیاید. در «When you know it’s meant to be» هم when شرطِ زمانیِ نزدیک به «هر وقت» است، نه «اگر». every time در «And it takes my breath away Every time» با اسمِ مفرد می‌آید و هر بارِ تکرارشونده را می‌رساند. بندِ when برای آینده هم فعلِ حال می‌گیرد، نه will.",
-      "bodyEn": "When in «When you’re with me, baby» and «When we collide, sparks fly» builds a time clause that can open or close the sentence. «When you know it’s meant to be» is a when of occasion, close to «whenever», not a hypothetical if. Every time in «And it takes my breath away Every time» takes a singular noun and covers each repetition. A when clause about the future still takes the present verb, not will.",
+      "bodyFa": "when در «When you're with me, baby» و در «When we collide, sparks fly» بندِ زمانی می‌سازد و می‌تواند اول یا آخرِ جمله بیاید. در «When you know it's meant to be» هم when شرطِ زمانیِ نزدیک به «هر وقت» است، نه «اگر». every time در «And it takes my breath away Every time» با اسمِ مفرد می‌آید و هر بارِ تکرارشونده را می‌رساند. بندِ when برای آینده هم فعلِ حال می‌گیرد، نه will.",
+      "bodyEn": "When in “When you're with me, baby” and “When we collide, sparks fly” builds a time clause that can open or close the sentence. “When you know it's meant to be” is a when of occasion, close to “whenever”, not a hypothetical if. Every time in “And it takes my breath away Every time” takes a singular noun and covers each repetition. A when clause about the future still takes the present verb, not will.",
       "example": {
         "text": "When she visits, we cook together every time.",
         "translationFa": "هر وقت به دیدنمان می‌آید، هر بار با هم آشپزی می‌کنیم.",
@@ -5966,7 +5966,7 @@
       "titleFa": "«You know it does»",
       "titleEn": "You know it does: does as a substitute",
       "bodyFa": "در «It comes naturally You know it does» کلمهٔ does جانشینِ کلِ عبارت comes naturally شده است و تکرارش را حذف می‌کند: خودت هم می‌دونی که از خودت میاد. این جانشینی با do در انگلیسیِ معیار کاملاً درست است، نه خطای شعری. فاعلش it است، پس does می‌گیرد. با I/you/we/they همان do می‌آمد.",
-      "bodyEn": "In «It comes naturally You know it does», does stands in for the whole of comes naturally and saves repeating it. This do-substitution is standard English, not a lyric error. Its subject is it, so it takes does; with I/you/we/they it would be do.",
+      "bodyEn": "In “It comes naturally You know it does”, does stands in for the whole of comes naturally and saves repeating it. This do-substitution is standard English, not a lyric error. Its subject is it, so it takes does; with I/you/we/they it would be do.",
       "example": {
         "text": "She likes this café, and I do too.",
         "translationFa": "او این کافه را دوست دارد و من هم همین‌طور.",
@@ -6011,7 +6011,7 @@
               "do",
               "دو",
               {
-                "fa": "جانشین فعل قبلی؛ مطابق شخص",
+                "fa": "جانشین فعل قبلی، مطابق شخص",
                 "en": "substitute auxiliary agreeing with the subject"
               }
             ],
@@ -6020,7 +6020,7 @@
               "do",
               "دو",
               {
-                "fa": "جانشین فعل قبلی؛ مطابق شخص",
+                "fa": "جانشین فعل قبلی، مطابق شخص",
                 "en": "substitute auxiliary agreeing with the subject"
               }
             ],
@@ -6029,7 +6029,7 @@
               "does",
               "داز",
               {
-                "fa": "جانشین فعل قبلی؛ مطابق شخص",
+                "fa": "جانشین فعل قبلی، مطابق شخص",
                 "en": "substitute auxiliary agreeing with the subject"
               }
             ],
@@ -6038,7 +6038,7 @@
               "do",
               "دو",
               {
-                "fa": "جانشین فعل قبلی؛ مطابق شخص",
+                "fa": "جانشین فعل قبلی، مطابق شخص",
                 "en": "substitute auxiliary agreeing with the subject"
               }
             ],
@@ -6047,7 +6047,7 @@
               "do",
               "دو",
               {
-                "fa": "جانشین فعل قبلی؛ مطابق شخص",
+                "fa": "جانشین فعل قبلی، مطابق شخص",
                 "en": "substitute auxiliary agreeing with the subject"
               }
             ],
@@ -6056,7 +6056,7 @@
               "do",
               "دو",
               {
-                "fa": "جانشین فعل قبلی؛ مطابق شخص",
+                "fa": "جانشین فعل قبلی، مطابق شخص",
                 "en": "substitute auxiliary agreeing with the subject"
               }
             ]
@@ -6070,10 +6070,10 @@
       "conceptId": "en:be-meant-to-be",
       "tagFa": "ساخت مجهول و معنا",
       "tagEn": "Passive construction and meaning",
-      "titleFa": "«it’s meant to be»",
+      "titleFa": "«it's meant to be»",
       "titleEn": "It’s meant to be: a seemingly destined connection",
-      "bodyFa": "در «When you know it’s meant to be» کلمهٔ meant اسم مفعولِ mean است و is meant صورتِ مجهول می‌سازد. to be هم مصدر. در بافتِ عاشقانه یعنی «این‌طوری باید باشه، قسمت بوده»، نه «قرار است طبق دستور انجام شود» — همان معنایی که در جملهٔ اداری The room is meant to be quiet دیده می‌شود. همین ساخت در فارسی محاوره می‌شود «این‌طوری باید باشه».",
-      "bodyEn": "In «When you know it’s meant to be», meant is the participle of mean and is meant makes the passive; to be is the infinitive. In a love song it means «this is how it is supposed to be, it was fated», not the bureaucratic sense in The room is meant to be quiet. Spoken Persian lands on «این‌طوری باید باشه».",
+      "bodyFa": "در «When you know it's meant to be» کلمهٔ meant اسم مفعولِ mean است و is meant صورتِ مجهول می‌سازد. to be هم مصدر. در بافتِ عاشقانه یعنی «این‌طوری باید باشه، قسمت بوده»، نه «قرار است طبق دستور انجام شود» — همان معنایی که در جملهٔ اداری The room is meant to be quiet دیده می‌شود. همین ساخت در فارسی محاوره می‌شود «این‌طوری باید باشه».",
+      "bodyEn": "In “When you know it's meant to be”, meant is the participle of mean and is meant makes the passive; to be is the infinitive. In a love song it means “this is how it is supposed to be, it was fated”, not the bureaucratic sense in The room is meant to be quiet. Spoken Persian lands on “این‌طوری باید باشه”.",
       "example": {
         "text": "They feel their partnership is meant to be.",
         "translationFa": "آن‌ها احساس می‌کنند همکاری‌شان انگار مقدر بوده است.",
@@ -6098,10 +6098,10 @@
       "conceptId": "en:topic-resumption",
       "tagFa": "نکتهٔ شعری",
       "tagEn": "Poetic license",
-      "titleFa": "«How you choose to express yourself / It’s all your own»",
+      "titleFa": "«How you choose to express yourself / It's all your own»",
       "titleEn": "Lyric and standard form: topic resumption",
-      "bodyFa": "در آهنگ: «How you choose to express yourself / It’s all your own». بندِ how جلو آمده و بعد با it دوباره برداشته شده است. نثر معیار همین را در یک جمله می‌گوید: How you choose to express yourself is entirely your own. این تکرارِ فاعل با ضمیر در گفتار خیلی رایج است، نه خطای دستوری. در فارسی هم «اینکه چطور خودتو نشون می‌دی، کاملاً مالِ خودته» طبیعی است. متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: «How you choose to express yourself / It’s all your own». The how clause comes forward and is then picked up again with it; standard prose says it in one sentence: How you choose to express yourself is entirely your own. Picking the topic up again with a pronoun is normal speech, not an error. The performed text is left untouched.",
+      "bodyFa": "در آهنگ: «How you choose to express yourself / It's all your own». بندِ how جلو آمده و بعد با it دوباره برداشته شده است. نثر معیار همین را در یک جمله می‌گوید: How you choose to express yourself is entirely your own. این تکرارِ فاعل با ضمیر در گفتار خیلی رایج است، نه خطای دستوری. در فارسی هم «اینکه چطور خودتو نشون می‌دی، کاملاً مالِ خودته» طبیعی است. متنِ اجرا دست نمی‌خورد.",
+      "bodyEn": "In the song: “How you choose to express yourself / It's all your own”. The how clause comes forward and is then picked up again with it; standard prose says it in one sentence: How you choose to express yourself is entirely your own. Picking the topic up again with a pronoun is normal speech, not an error. The performed text is left untouched.",
       "example": {
         "text": "How you choose to express yourself is entirely your own.",
         "translationFa": "شیوه‌ای که برای ابراز خودت انتخاب می‌کنی، کاملاً مخصوص خودت است.",
@@ -6116,7 +6116,7 @@
       "check": {
         "promptFa": "در شکل معیار چه چیزی روشن‌تر شده است؟",
         "promptEn": "What is made explicit in the standard form?",
-        "answerFa": "بندِ how به‌صورت موضوعِ جدا آورده شده و it دوباره به آن اشاره می‌کند؛ این ساخت در گفتار نیز ممکن است، اما در نثر یکپارچه معمولاً فاعل را تکرار نمی‌کنیم.",
+        "answerFa": "بندِ how به‌صورت موضوعِ جدا آورده شده و it دوباره به آن اشاره می‌کند، این ساخت در گفتار نیز ممکن است، اما در نثر یکپارچه معمولاً فاعل را تکرار نمی‌کنیم.",
         "answerEn": "the how-clause is set off as a topic and resumed by it; conversational topic resumption is possible, but integrated prose usually avoids repeating the subject."
       },
       "tables": [
@@ -6142,7 +6142,7 @@
               "How you choose to express yourself / It’s all your own",
               "How you choose to express yourself is entirely your own.",
               {
-                "fa": "بندِ how به‌صورت موضوعِ جدا آورده شده و it دوباره به آن اشاره می‌کند؛ این ساخت در گفتار نیز ممکن است، اما در نثر یکپارچه معمولاً فاعل را تکرار نمی‌کنیم.",
+                "fa": "بندِ how به‌صورت موضوعِ جدا آورده شده و it دوباره به آن اشاره می‌کند، این ساخت در گفتار نیز ممکن است، اما در نثر یکپارچه معمولاً فاعل را تکرار نمی‌کنیم.",
                 "en": "the how-clause is set off as a topic and resumed by it; conversational topic resumption is possible, but integrated prose usually avoids repeating the subject."
               }
             ]
@@ -6158,7 +6158,7 @@
       "titleFa": "«it takes my breath away / What you do so naturally»",
       "titleEn": "Lyric and standard form: subject afterthought",
       "bodyFa": "در آهنگ: «And it takes my breath away / What you do so naturally». اول واکنش می‌آید و بعد فاعلِ واقعی به‌صورتِ پس‌اندیشه: همان کاری که راحت ازت میاد. نثر معیار: What you do so naturally takes my breath away. این جابه‌جایی در گفتار برای تأکید روی واکنش است و در فارسی هم می‌شود اول «نفسمو بند میاره» را گفت و بعد گفت «کاری که ازت میاد». متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: «And it takes my breath away / What you do so naturally». The reaction comes first and the real subject trails after it as an afterthought. Standard prose: What you do so naturally takes my breath away. Speech moves the reaction forward for emphasis, and Persian can do the same, naming the reaction first. The performed text is left untouched.",
+      "bodyEn": "In the song: “And it takes my breath away / What you do so naturally”. The reaction comes first and the real subject trails after it as an afterthought. Standard prose: What you do so naturally takes my breath away. Speech moves the reaction forward for emphasis, and Persian can do the same, naming the reaction first. The performed text is left untouched.",
       "example": {
         "text": "What you do so naturally takes my breath away.",
         "translationFa": "آنچه این‌قدر طبیعی انجام می‌دهی، مبهوتَم می‌کند.",
@@ -6216,7 +6216,7 @@
       "titleFa": "«A force of nature, your energy»",
       "titleEn": "Lyric and standard form: energy fragment",
       "bodyFa": "در آهنگ: «A force of nature, your energy». خبر جلو آمده و فاعل بعدش آمده و فعلِ is کلاً حذف شده است. نثر معیار: Your energy is a force of nature. این حذفِ فعلِ ربطی در تیترها و شعر عادی است و در فارسی هم «انرژی‌ات مثل یه نیروی طبیعته» همان تصویر را می‌دهد، بدون اینکه جمله را خشک کند. متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: «A force of nature, your energy». The complement comes first, the subject follows, and is is gone entirely. Standard prose: Your energy is a force of nature. Dropping the linking verb is normal in titles and lyrics, and Persian keeps the picture with «انرژی‌ات مثل یه نیروی طبیعته» without stiffening it. The performed text is left untouched.",
+      "bodyEn": "In the song: “A force of nature, your energy”. The complement comes first, the subject follows, and is is gone entirely. Standard prose: Your energy is a force of nature. Dropping the linking verb is normal in titles and lyrics, and Persian keeps the picture with “انرژی‌ات مثل یه نیروی طبیعته” without stiffening it. The performed text is left untouched.",
       "example": {
         "text": "Your energy is a force of nature.",
         "translationFa": "انرژی تو نیرویی مهارنشدنی از طبیعت است.",
@@ -6230,7 +6230,7 @@
       "check": {
         "promptFa": "در شکل معیار چه چیزی روشن‌تر شده است؟",
         "promptEn": "What is made explicit in the standard form?",
-        "answerFa": "گروه اسمیِ خبری جلو آمده و فعلِ ربطی is حذف شده است؛ این یک خوانش طبیعی از تصویر است، نه اصلاحِ متن اجرا.",
+        "answerFa": "گروه اسمیِ خبری جلو آمده و فعلِ ربطی is حذف شده است، این یک خوانش طبیعی از تصویر است، نه اصلاحِ متن اجرا.",
         "answerEn": "the predicative noun phrase comes first and linking is is unspoken; this is a natural contextual reconstruction rather than a correction to the performance."
       },
       "tables": [
@@ -6256,7 +6256,7 @@
               "A force of nature, your energy",
               "Your energy is a force of nature.",
               {
-                "fa": "گروه اسمیِ خبری جلو آمده و فعلِ ربطی is حذف شده است؛ این یک خوانش طبیعی از تصویر است، نه اصلاحِ متن اجرا.",
+                "fa": "گروه اسمیِ خبری جلو آمده و فعلِ ربطی is حذف شده است، این یک خوانش طبیعی از تصویر است، نه اصلاحِ متن اجرا.",
                 "en": "the predicative noun phrase comes first and linking is is unspoken; this is a natural contextual reconstruction rather than a correction to the performance."
               }
             ]
@@ -6272,7 +6272,7 @@
       "titleFa": "«You are» پیش از «the thunder»",
       "titleEn": "Lyric and standard form: unfinished you are",
       "bodyFa": "در آهنگ: «You are». جمله پیش از خبر تمام می‌شود و سطرِ بعد «You are the thunder and I am the lightning» خبر را می‌آورد. در نثر معیار: You are the thunder. این تعلیقِ اجرایی است، نه جملهٔ ناقصِ دستوری. خواننده عمداً مکث می‌کند. در فارسی هم «تو...» با سه‌نقطه همین تعلیق را نگه می‌دارد و بهتر است به «تو هستی» کامل نشود. متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: «You are». The sentence stops before its complement and the next line, «You are the thunder and I am the lightning», supplies it. Standard prose: You are the thunder. This is performed suspense, not a broken sentence — the singer chooses the pause. Persian keeps it with «تو...» rather than closing it into «تو هستی». The performed text is left untouched.",
+      "bodyEn": "In the song: “You are”. The sentence stops before its complement and the next line, “You are the thunder and I am the lightning”, supplies it. Standard prose: You are the thunder. This is performed suspense, not a broken sentence — the singer chooses the pause. Persian keeps it with “تو...” rather than closing it into “تو هستی”. The performed text is left untouched.",
       "example": {
         "text": "You are the thunder.",
         "translationFa": "تو همان رعدی.",
@@ -6286,7 +6286,7 @@
       "check": {
         "promptFa": "در شکل معیار چه چیزی روشن‌تر شده است؟",
         "promptEn": "What is made explicit in the standard form?",
-        "answerFa": "جمله پیش از خبر ناتمام می‌ماند و سطر بعد خبرِ thunder را بازمی‌آورد؛ این تعلیقِ اجرایی است، نه الگوی جملهٔ مستقل کامل.",
+        "answerFa": "جمله پیش از خبر ناتمام می‌ماند و سطر بعد خبرِ thunder را بازمی‌آورد، این تعلیقِ اجرایی است، نه الگوی جملهٔ مستقل کامل.",
         "answerEn": "the line stops before its complement and the next line restarts with thunder; it is a performance suspension, not a complete standalone sentence."
       },
       "tables": [
@@ -6312,7 +6312,7 @@
               "You are",
               "You are the thunder.",
               {
-                "fa": "جمله پیش از خبر ناتمام می‌ماند و سطر بعد خبرِ thunder را بازمی‌آورد؛ این تعلیقِ اجرایی است، نه الگوی جملهٔ مستقل کامل.",
+                "fa": "جمله پیش از خبر ناتمام می‌ماند و سطر بعد خبرِ thunder را بازمی‌آورد، این تعلیقِ اجرایی است، نه الگوی جملهٔ مستقل کامل.",
                 "en": "the line stops before its complement and the next line restarts with thunder; it is a performance suspension, not a complete standalone sentence."
               }
             ]
@@ -6328,7 +6328,7 @@
       "titleFa": "رعد و برق، جرقه و «force of nature»",
       "titleEn": "Thunder, lightning and sparks of attraction",
       "bodyFa": "در «You are the thunder and I am the lightning» دو نفر رعد و برق می‌شوند: دو نیروی پرانرژی که با هم کار می‌کنند. این ادعای هواشناسی نیست و ترتیبِ فیزیکیِ رعد و برق هم موضوعِ درس نیست. در «When we collide, sparks fly» جرقه تصویرِ کششِ عاشقانه است و در «A force of nature, your energy» انرژیِ او چیزی مهارنشدنی است. در فارسی هر سه تصویر باید بمانند: «رعد»، «برق»، «جرقه».",
-      "bodyEn": "In «You are the thunder and I am the lightning», two people become thunder and lightning — two high-energy forces that work together. It is not a weather claim, and the physical order of thunder and lightning is not the lesson. In «When we collide, sparks fly», sparks are romantic attraction, and in «A force of nature, your energy» the energy is something unstoppable. Persian keeps all three pictures: thunder, lightning, sparks.",
+      "bodyEn": "In “You are the thunder and I am the lightning”, two people become thunder and lightning — two high-energy forces that work together. It is not a weather claim, and the physical order of thunder and lightning is not the lesson. In “When we collide, sparks fly”, sparks are romantic attraction, and in “A force of nature, your energy” the energy is something unstoppable. Persian keeps all three pictures: thunder, lightning, sparks.",
       "example": {
         "text": "Their different styles create an exciting partnership.",
         "translationFa": "سبک‌های متفاوتشان همکاری هیجان‌انگیزی می‌سازد.",
@@ -6361,8 +6361,8 @@
       "tagEn": "Meaning note",
       "titleFa": "«baby» در پایانِ سطرها",
       "titleEn": "Baby: affectionate address, not a subject",
-      "bodyFa": "در «When you’re with me, baby» و «Everything, baby, comes naturally» کلمهٔ baby کسی را صدا می‌زند و در فارسی «عزیزم» است، جدا شده با ویرگول. در «Ba-ba-baby» فقط هجای اول تکرار شده و همان خطاب است، نه یک واژهٔ تازه و نه اشاره به کودک. در «Naturally, naturally, everything, baby, comes naturally» هم خطاب وسطِ جمله می‌نشیند و ترجمهٔ فارسی همان‌جا نگهش می‌دارد.",
-      "bodyEn": "In «When you’re with me, baby» and «Everything, baby, comes naturally», baby addresses someone and Persian uses «عزیزم», set off by a comma. «Ba-ba-baby» only repeats the first syllable of the same address — no new word, no child. In «Naturally, naturally, everything, baby, comes naturally» the address sits mid-sentence, and Persian keeps it there.",
+      "bodyFa": "در «When you're with me, baby» و «Everything, baby, comes naturally» کلمهٔ baby کسی را صدا می‌زند و در فارسی «عزیزم» است، جدا شده با ویرگول. در «Ba-ba-baby» فقط هجای اول تکرار شده و همان خطاب است، نه یک واژهٔ تازه و نه اشاره به کودک. در «Naturally, naturally, everything, baby, comes naturally» هم خطاب وسطِ جمله می‌نشیند و ترجمهٔ فارسی همان‌جا نگهش می‌دارد.",
+      "bodyEn": "In “When you're with me, baby” and “Everything, baby, comes naturally”, baby addresses someone and Persian uses “عزیزم”, set off by a comma. “Ba-ba-baby” only repeats the first syllable of the same address — no new word, no child. In “Naturally, naturally, everything, baby, comes naturally” the address sits mid-sentence, and Persian keeps it there.",
       "lineIds": [
         "line-15",
         "line-17",
@@ -6397,7 +6397,7 @@
       "translationEn": "happens easily and without forced effort",
       "lineId": "line-2",
       "contextFa": "در «It's all your own and I can tell it comes naturally» عبارت come naturally یعنی خودبه‌خود و بی‌زحمت پیش آمدن، مثلِ استعدادی که کسی یاد نگرفته. come با صفتِ naturally می‌آید، نه با hard.",
-      "contextEn": "In «It's all your own and I can tell it comes naturally», come naturally means happening on its own, with no effort, like an untaught gift. Come takes naturally, not hard."
+      "contextEn": "In “It's all your own and I can tell it comes naturally”, come naturally means happening on its own, with no effort, like an untaught gift. Come takes naturally, not hard."
     },
     {
       "id": "take-breath-away",
@@ -6406,7 +6406,7 @@
       "translationEn": "amazes me deeply",
       "lineId": "line-8",
       "contextFa": "در «And it takes my breath away» عبارت take someone's breath away یعنی نفس را بند آوردن از شدتِ زیبایی یا هیجان. جمله نمی‌گوید کسی نفسش را گرفته. استعاره است.",
-      "contextEn": "In «And it takes my breath away», take someone's breath away means stunning them. Nobody is actually squeezing anything; it is a figure of speech."
+      "contextEn": "In “And it takes my breath away”, take someone's breath away means stunning them. Nobody is actually squeezing anything; it is a figure of speech."
     },
     {
       "id": "your-own",
@@ -6415,7 +6415,7 @@
       "translationEn": "entirely your own and personal to you",
       "lineId": "line-2",
       "contextFa": "در «It's all your own and I can tell it comes naturally» عبارت all your own یعنی کاملاً از خودت و مالِ خودت. something of your own. all شدت را زیاد می‌کند، نه شمارش.",
-      "contextEn": "In «It's all your own and I can tell it comes naturally», all your own means entirely yours. All adds intensity, not counting."
+      "contextEn": "In “It's all your own and I can tell it comes naturally”, all your own means entirely yours. All adds intensity, not counting."
     },
     {
       "id": "can-tell",
@@ -6423,8 +6423,8 @@
       "translationFa": "می‌فهمم، از نشانه‌ها تشخیص می‌دم",
       "translationEn": "I can recognize or see that it is true",
       "lineId": "line-2",
-      "contextFa": "در «It’s all your own and I can tell it comes naturally» عبارت can tell یعنی «می‌فهمم/تشخیص می‌دهم»، نه «می‌توانم بگویم» به معنی حرف زدن. can برای همهٔ شخص‌ها یک شکل دارد و بعدش فعلِ پایه می‌آید: can tell، بدون to و بدون s. after tell هم می‌توان that آورد: I can tell (that) it comes naturally.",
-      "contextEn": "In «It’s all your own and I can tell it comes naturally», can tell means «I can see it / I can tell», not «I am able to speak». Can has one form for every person and takes a bare verb: can tell, with no to and no -s. Tell can also take that: I can tell (that) it comes naturally."
+      "contextFa": "در «It's all your own and I can tell it comes naturally» عبارت can tell یعنی «می‌فهمم/تشخیص می‌دهم»، نه «می‌توانم بگویم» به معنی حرف زدن. can برای همهٔ شخص‌ها یک شکل دارد و بعدش فعلِ پایه می‌آید: can tell، بدون to و بدون s. after tell هم می‌توان that آورد: I can tell (that) it comes naturally.",
+      "contextEn": "In “It's all your own and I can tell it comes naturally”, can tell means “I can see it / I can tell”, not “I am able to speak”. Can has one form for every person and takes a bare verb: can tell, with no to and no -s. Tell can also take that: I can tell (that) it comes naturally."
     },
     {
       "id": "express-yourself",
@@ -6433,7 +6433,7 @@
       "translationEn": "show your feelings and personality",
       "lineId": "line-1",
       "contextFa": "در «How you choose to express yourself» عبارت express yourself یعنی خودت را نشان دادن و بیرون ریختنِ آنچه هستی. فعلِ express مفعولِ انعکاسی می‌گیرد و how you choose نحوهٔ آن را می‌گوید.",
-      "contextEn": "In «How you choose to express yourself», express yourself means showing who you are. The verb takes a reflexive object, and how you choose gives the manner."
+      "contextEn": "In “How you choose to express yourself”, express yourself means showing who you are. The verb takes a reflexive object, and how you choose gives the manner."
     },
     {
       "id": "follow-feelings",
@@ -6442,7 +6442,7 @@
       "translationEn": "act according to your inner feelings",
       "lineId": "line-4",
       "contextFa": "در «You follow what you feel inside» عبارت follow what you feel inside یعنی به حسِ درونیِ خودت گوش کن و پشتش برو. inside قید است و inside feelings در انگلیسیِ معیار جای دیگری می‌نشیند. همین ترتیب، حسِ درونی را برجسته می‌کند.",
-      "contextEn": "In «You follow what you feel inside», follow what you feel inside means trusting your inner sense and going with it. Inside is an adverb, and the order puts the inner feeling in front."
+      "contextEn": "In “You follow what you feel inside”, follow what you feel inside means trusting your inner sense and going with it. Inside is an adverb, and the order puts the inner feeling in front."
     },
     {
       "id": "meant-to-be",
@@ -6451,7 +6451,7 @@
       "translationEn": "it feels destined or right",
       "lineId": "line-13",
       "contextFa": "در «When you know it's meant to be» عبارت meant to be یعنی مقدر و سرنوشت‌شده. meant اسم مفعولِ mean است و با be می‌آید. یعنی چیزی که قرار بوده اتفاق بیفتد.",
-      "contextEn": "In «When you know it's meant to be», meant to be means destined. Meant is the participle of mean plus be: the thing that was supposed to happen."
+      "contextEn": "In “When you know it's meant to be”, meant to be means destined. Meant is the participle of mean plus be: the thing that was supposed to happen."
     },
     {
       "id": "way-moving",
@@ -6460,7 +6460,7 @@
       "translationEn": "a special way of affecting me emotionally",
       "lineId": "line-18",
       "contextFa": "در «You have a way of moving me» عبارت have a way of doing something یعنی در کاری استاد و اثرگذار بودن. move اینجا اثر گذاشتن روی دل است، نه جابه‌جا کردنِ جسم.",
-      "contextEn": "In «You have a way of moving me», have a way of doing something means being good at it and having an effect. Move here is emotional, not physical."
+      "contextEn": "In “You have a way of moving me”, have a way of doing something means being good at it and having an effect. Move here is emotional, not physical."
     },
     {
       "id": "force-nature",
@@ -6469,7 +6469,7 @@
       "translationEn": "a powerful, irresistible force",
       "lineId": "line-19",
       "contextFa": "در «A force of nature, your energy» عبارت force of nature یعنی نیرویی طبیعی و رام‌نشدنی. برای آدم هم به کار می‌رود: کسی که قدرتش مثلِ طوفان است. اسمِ a force خودش قدرت را می‌رساند.",
-      "contextEn": "In «A force of nature, your energy», a force of nature is an unstoppable natural power, and it describes a person whose energy is like weather. The noun force already carries the strength."
+      "contextEn": "In “A force of nature, your energy”, a force of nature is an unstoppable natural power, and it describes a person whose energy is like weather. The noun force already carries the strength."
     },
     {
       "id": "sparks-fly",
@@ -6478,7 +6478,7 @@
       "translationEn": "mutual attraction flares up",
       "lineId": "line-32",
       "contextFa": "در «When we collide, sparks fly» عبارت sparks fly یعنی جرقه پریدن از برخورد، و در بافتِ عشق یعنی کششِ ناگهانی و انفجاری. collide برخوردِ دو نیرو است، نه دعوای فیزیکی.",
-      "contextEn": "In «When we collide, sparks fly», sparks fly comes from things striking together, and here it means sudden electric attraction. Collide is two forces meeting, not a fight."
+      "contextEn": "In “When we collide, sparks fly”, sparks fly comes from things striking together, and here it means sudden electric attraction. Collide is two forces meeting, not a fight."
     },
     {
       "id": "thunder-lightning",
@@ -6487,7 +6487,7 @@
       "translationEn": "you and I are energetic, complementary forces",
       "lineId": "line-10",
       "contextFa": "در «You are the thunder and I am the lightning» تشبیه دو نیمهٔ یک طوفان است: رعد صدا و برق نور. جمله می‌گوید ما با هم یک نیرو می‌سازیم، نه این‌که یکی بر دیگری برتری دارد.",
-      "contextEn": "In «You are the thunder and I am the lightning», two halves of one storm: thunder is the sound, lightning the light. The line says together they make one force, not that one outranks the other."
+      "contextEn": "In “You are the thunder and I am the lightning”, two halves of one storm: thunder is the sound, lightning the light. The line says together they make one force, not that one outranks the other."
     },
     {
       "id": "when-collide",
@@ -6496,7 +6496,7 @@
       "translationEn": "when we meet with strong chemistry",
       "lineId": "line-32",
       "contextFa": "در «When we collide, sparks fly» بندِ when وضعیتِ هم‌زمان را می‌گوید و جملهٔ اصلی بعدش می‌آید. وقتی به هم می‌خوریم، جرقه می‌پرد. حالِ ساده برای هر دو تکه درست است، چون نتیجهٔ همیشگی است.",
-      "contextEn": "In «When we collide, sparks fly», the when clause sets the moment and the main clause follows. Simple present on both sides works because the result is always true."
+      "contextEn": "In “When we collide, sparks fly”, the when clause sets the moment and the main clause follows. Simple present on both sides works because the result is always true."
     }
   ],
   "sentences": [
@@ -6506,7 +6506,7 @@
       "translationFa": "لازم نیست برایش زور بزنی",
       "translationEn": "You do not need to force it.",
       "contextFa": "در «It's intuitive, you don't have to try» عبارت don't have to یعنی لازم نیست، نه ممنوع است. intuitive صفت است: بدیهی و بی‌نیاز از فکر. جمله می‌گوید این کار خودبه‌خود می‌آید.",
-      "contextEn": "In «It's intuitive, you don't have to try», don't have to means there is no need, not that it is forbidden. Intuitive is an adjective: obvious, needing no thought. The line says it comes on its own.",
+      "contextEn": "In “It's intuitive, you don't have to try”, don't have to means there is no need, not that it is forbidden. Intuitive is an adjective: obvious, needing no thought. The line says it comes on its own.",
       "lineId": "line-5"
     },
     {
@@ -6515,7 +6515,7 @@
       "translationFa": "از نظر من هیجان‌انگیز است",
       "translationEn": "I find it exciting.",
       "contextFa": "در «And to me, it's exciting» عبارت to me دیدگاهِ شخصی را جدا می‌کند: برای من. exciting صفتِ حال است و با excited که حسِ خودِ آدم است فرق دارد.",
-      "contextEn": "In «And to me, it's exciting», to me sets off the personal view: as far as I am concerned. Exciting describes what something does to you, unlike excited, which is how you feel.",
+      "contextEn": "In “And to me, it's exciting”, to me sets off the personal view: as far as I am concerned. Exciting describes what something does to you, unlike excited, which is how you feel.",
       "lineId": "line-12"
     },
     {
@@ -6524,7 +6524,7 @@
       "translationFa": "وقتی کنار منی، عزیزم",
       "translationEn": "When you are with me, my dear.",
       "contextFa": "در «When you're with me, baby» بندِ when زمان را می‌گوید و baby خطابِ مستقیم است، پس فعلِ جمله را صرف نمی‌کند. جمله به ادامهٔ سطرِ بعد نیاز دارد تا کامل شود.",
-      "contextEn": "In «When you're with me, baby», the when clause gives the time and baby is direct address, so it does not affect the verb. The line needs the next one to finish.",
+      "contextEn": "In “When you're with me, baby”, the when clause gives the time and baby is direct address, so it does not affect the verb. The line needs the next one to finish.",
       "lineId": "line-15"
     },
     {
@@ -6533,7 +6533,7 @@
       "translationFa": "خودت هم می‌دانی همین‌طور است",
       "translationEn": "You know it really does.",
       "contextFa": "در «It comes naturally You know it does» فعلِ does جانشینِ کلِ عبارتِ comes naturally شده است: خودت می‌دانی که همین‌طور است. این جانشینی از تکرار جلوگیری می‌کند و در گفتار بسیار رایج است.",
-      "contextEn": "In «It comes naturally You know it does», does stands in for the whole phrase comes naturally: you know it does. The substitute avoids repetition and is everywhere in speech.",
+      "contextEn": "In “It comes naturally You know it does”, does stands in for the whole phrase comes naturally: you know it does. The substitute avoids repetition and is everywhere in speech.",
       "lineId": "line-20"
     }
   ],
@@ -7245,7 +7245,7 @@
           "where",
           "وِر",
           {
-            "fa": "کجا؛ جایی که",
+            "fa": "کجا، جایی که",
             "en": "where"
           },
           "—"
@@ -7290,7 +7290,7 @@
           "how much",
           "هاو ماچ",
           {
-            "fa": "چقدر؛ مقدار",
+            "fa": "چقدر، مقدار",
             "en": "how much"
           },
           "—"
@@ -7527,7 +7527,7 @@
           "—"
         ]
       ],
-      "introFa": "این بخش ادامهٔ همان دسته است؛ واژه‌های تازهٔ مشترک برای مرور در همهٔ بخش‌های این دسته تکرار شده‌اند و در شمارشِ واژه‌های تازهٔ یکتا دوباره شمرده نمی‌شوند.",
+      "introFa": "این بخش ادامهٔ همان دسته است، واژه‌های تازهٔ مشترک برای مرور در همهٔ بخش‌های این دسته تکرار شده‌اند و در شمارشِ واژه‌های تازهٔ یکتا دوباره شمرده نمی‌شوند.",
       "introEn": "This continues the same category. Shared new words repeat across its parts for review and are not additional unique expansion words."
     },
     {
@@ -7715,7 +7715,7 @@
           "—"
         ]
       ],
-      "introFa": "این بخش ادامهٔ همان دسته است؛ واژه‌های تازهٔ مشترک برای مرور در همهٔ بخش‌های این دسته تکرار شده‌اند و در شمارشِ واژه‌های تازهٔ یکتا دوباره شمرده نمی‌شوند.",
+      "introFa": "این بخش ادامهٔ همان دسته است، واژه‌های تازهٔ مشترک برای مرور در همهٔ بخش‌های این دسته تکرار شده‌اند و در شمارشِ واژه‌های تازهٔ یکتا دوباره شمرده نمی‌شوند.",
       "introEn": "This continues the same category. Shared new words repeat across its parts for review and are not additional unique expansion words."
     },
     {
@@ -7870,7 +7870,7 @@
           "across",
           "اِکراس",
           {
-            "fa": "آن‌سوی؛ عرضِ",
+            "fa": "آن‌سوی، عرضِ",
             "en": "across"
           },
           "—"
@@ -8230,7 +8230,7 @@
       "skillEn": "Pronouns",
       "promptFa": "با you مفرد: express ___ .",
       "promptEn": "With singular you: express ___ .",
-      "explanationFa": "فاعل و مفعول به یک نفر اشاره می‌کنند؛ yourself انعکاسی است.",
+      "explanationFa": "فاعل و مفعول به یک نفر اشاره می‌کنند، yourself انعکاسی است.",
       "explanationEn": "Subject and object refer to the same person, requiring reflexive yourself.",
       "options": [
         {
@@ -8289,7 +8289,7 @@
       "skillEn": "Tense recognition",
       "promptFa": "it is meant زمان حال دارد یا گذشته؟",
       "promptEn": "Is it is meant present or past?",
-      "explanationFa": "meant اسم مفعول است؛ زمانِ جمله را is تعیین می‌کند.",
+      "explanationFa": "meant اسم مفعول است، زمانِ جمله را is تعیین می‌کند.",
       "explanationEn": "Meant is a participle; is determines the tense.",
       "options": [
         {
@@ -8373,7 +8373,7 @@
       "skillEn": "Story comprehension",
       "promptFa": "نورا در پایان چه چیزی را فهمید؟",
       "promptEn": "What did Nora understand at the end?",
-      "explanationFa": "نورا صریح می‌گوید اکنون می‌داند صدایش کافی است؛ شیوهٔ کارشان تغییر کرده است.",
+      "explanationFa": "نورا صریح می‌گوید اکنون می‌داند صدایش کافی است، شیوهٔ کارشان تغییر کرده است.",
       "explanationEn": "Nora explicitly says her voice is enough, and their way of working changes.",
       "options": [
         {
@@ -8401,7 +8401,7 @@
       "skillEn": "Word matching",
       "promptFa": "هر واژه را به معنی‌اش وصل کن.",
       "promptEn": "Match each word to its meaning.",
-      "explanationFa": "معنی هر واژه از نقش آن در بافت گرفته شده؛ thunder صدا و lightning برقِ آسمان است.",
+      "explanationFa": "معنی هر واژه از نقش آن در بافت گرفته شده، thunder صدا و lightning برقِ آسمان است.",
       "explanationEn": "Thunder is the sound; lightning is the flash. Spark is a small flash, energy is vitality.",
       "lineId": "line-10",
       "pairs": [
@@ -8657,7 +8657,7 @@
         }
       ],
       "correctId": "option-1",
-      "explanationFa": "choose = انتخاب کردن؛ select = انتخاب کردن. این دو معنای نزدیک دارند. select کمی رسمی‌تر است.",
+      "explanationFa": "choose = انتخاب کردن، select = انتخاب کردن. این دو معنای نزدیک دارند. select کمی رسمی‌تر است.",
       "explanationEn": "choose: choose; select: pick from alternatives. They have similar meanings here. Select is slightly more formal.",
       "lineId": "line-1",
       "relatedLexemeIds": [
@@ -8689,7 +8689,7 @@
         }
       ],
       "correctId": "option-2",
-      "explanationFa": "exciting = هیجان‌انگیز؛ boring = کسل‌کننده. این دو در این بافت تقابل دارند.",
+      "explanationFa": "exciting = هیجان‌انگیز، boring = کسل‌کننده. این دو در این بافت تقابل دارند.",
       "explanationEn": "exciting: exciting; boring: not interesting or exciting. They contrast in this sense.",
       "lineId": "line-12",
       "relatedLexemeIds": [
@@ -8701,27 +8701,27 @@
     "vocabulary": [
       {
         "lexemeId": "en:naturally",
-        "reasonFa": "اصل ۲٫۱: قیدِ پایه و معنای «به‌طور طبیعی/بی‌تکلف»؛ در متن ۳۴ بار.",
+        "reasonFa": "اصل ۲٫۱: قیدِ پایه و معنای «به‌طور طبیعی/بی‌تکلف»، در متن ۳۴ بار.",
         "reasonEn": "§2.1: the core adverb naturally — effortlessly, of course; heard 34 times."
       },
       {
         "lexemeId": "en:mean",
-        "reasonFa": "اصل ۲٫۱: فعلِ پرکاربرد در be meant to be و I mean؛ در متن ۳ بار.",
+        "reasonFa": "اصل ۲٫۱: فعلِ پرکاربرد در be meant to be و I mean، در متن ۳ بار.",
         "reasonEn": "§2.1: the frequent verb in be meant to be and I mean; heard 3 times."
       },
       {
         "lexemeId": "en:everything",
-        "reasonFa": "اصل ۲٫۱: ضمیرِ نامعینِ پرکاربرد؛ در متن ۸ بار.",
+        "reasonFa": "اصل ۲٫۱: ضمیرِ نامعینِ پرکاربرد، در متن ۸ بار.",
         "reasonEn": "§2.1: the frequent indefinite pronoun everything; heard 8 times."
       },
       {
         "lexemeId": "en:way",
-        "reasonFa": "اصل ۲٫۱: اسمِ چندکارهٔ راه/شیوه؛ در the way you move.",
+        "reasonFa": "اصل ۲٫۱: اسمِ چندکارهٔ راه/شیوه، در the way you move.",
         "reasonEn": "§2.1: the multi-use noun way — the way you move."
       },
       {
         "lexemeId": "en:choose",
-        "reasonFa": "اصل ۲٫۱: فعلِ پایهٔ انتخاب؛ در choose to.",
+        "reasonFa": "اصل ۲٫۱: فعلِ پایهٔ انتخاب، در choose to.",
         "reasonEn": "§2.1: the core verb choose, as in choose to."
       },
       {
@@ -8736,12 +8736,12 @@
       },
       {
         "lexemeId": "en:energy",
-        "reasonFa": "اصل ۲٫۱: اسمِ پرکاربردِ انرژی؛ در گفتارِ روزمره.",
+        "reasonFa": "اصل ۲٫۱: اسمِ پرکاربردِ انرژی، در گفتارِ روزمره.",
         "reasonEn": "§2.1: the frequent noun energy in everyday talk."
       },
       {
         "lexemeId": "en:inside",
-        "reasonFa": "اصل ۲٫۱: قیدِ پرکاربردِ درون؛ در feel inside.",
+        "reasonFa": "اصل ۲٫۱: قیدِ پرکاربردِ درون، در feel inside.",
         "reasonEn": "§2.1: the frequent adverb inside — feel it inside."
       },
       {
@@ -8753,7 +8753,7 @@
     "grammar": [
       {
         "grammarId": "no-obligation",
-        "reasonFa": "اصل ۳: don't have to یعنی لازم نیست؛ تفاوت با mustn't.",
+        "reasonFa": "اصل ۳: don't have to یعنی لازم نیست، تفاوت با mustn't.",
         "reasonEn": "§3: don't have to means it is not necessary — not the same as mustn't."
       },
       {
@@ -8763,7 +8763,7 @@
       },
       {
         "grammarId": "be-meant-to-be",
-        "reasonFa": "اصل ۳: is meant to be ساختِ مجهول + معنای اصطلاحی؛ پرکاربرد.",
+        "reasonFa": "اصل ۳: is meant to be ساختِ مجهول + معنای اصطلاحی، پرکاربرد.",
         "reasonEn": "§3: is meant to be — passive form with an idiomatic meaning."
       }
     ],
@@ -8822,7 +8822,7 @@
               },
               {
                 "surface": "a",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a (indefinite article)",
                 "lexemeId": "en:a"
               },
@@ -8917,7 +8917,7 @@
             "tokens": [
               {
                 "surface": "Her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -8938,7 +8938,7 @@
               },
               {
                 "surface": "to",
-                "translationFa": "برای؛ نشانهٔ مصدر",
+                "translationFa": "برای، نشانهٔ مصدر",
                 "translationEn": "to (infinitive of purpose)",
                 "lexemeId": "en:to"
               },
@@ -8973,7 +8973,7 @@
             "tokens": [
               {
                 "surface": "How",
-                "translationFa": "شیوه‌ای که؛ چگونه",
+                "translationFa": "شیوه‌ای که، چگونه",
                 "translationEn": "how; the way in which",
                 "lexemeId": "en:how"
               },
@@ -9003,7 +9003,7 @@
               },
               {
                 "surface": "right",
-                "translationFa": "مناسب؛ درست",
+                "translationFa": "مناسب، درست",
                 "translationEn": "right"
               },
               {
@@ -9078,7 +9078,7 @@
               },
               {
                 "surface": "him.",
-                "translationFa": "او را؛ به او",
+                "translationFa": "او را، به او",
                 "translationEn": "him"
               }
             ]
@@ -9107,7 +9107,7 @@
               },
               {
                 "surface": "wrong",
-                "translationFa": "بد؛ نادرست",
+                "translationFa": "بد، نادرست",
                 "translationEn": "wrong"
               },
               {
@@ -9141,7 +9141,7 @@
             "tokens": [
               {
                 "surface": "Her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -9167,7 +9167,7 @@
               },
               {
                 "surface": "away",
-                "translationFa": "دور؛ از دسترس",
+                "translationFa": "دور، از دسترس",
                 "translationEn": "away",
                 "lexemeId": "en:away"
               },
@@ -9178,7 +9178,7 @@
               },
               {
                 "surface": "her.",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               }
             ]
@@ -9208,7 +9208,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -9311,13 +9311,13 @@
               },
               {
                 "surface": "takes",
-                "translationFa": "می‌کشد؛ می‌گیرد",
+                "translationFa": "می‌کشد، می‌گیرد",
                 "translationEn": "takes",
                 "lexemeId": "en:take"
               },
               {
                 "surface": "a",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a (indefinite article)",
                 "lexemeId": "en:a"
               },
@@ -9392,7 +9392,7 @@
               },
               {
                 "surface": "of",
-                "translationFa": "ـِ؛ از",
+                "translationFa": "ـِ، از",
                 "translationEn": "of",
                 "lexemeId": "en:of"
               },
@@ -9439,13 +9439,13 @@
               },
               {
                 "surface": "with",
-                "translationFa": "با؛ کنار",
+                "translationFa": "با، کنار",
                 "translationEn": "with",
                 "lexemeId": "en:with"
               },
               {
                 "surface": "a",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a (indefinite article)",
                 "lexemeId": "en:a"
               },
@@ -9485,12 +9485,12 @@
               },
               {
                 "surface": "go",
-                "translationFa": "می‌روند؛ در go out: خاموش شدن",
+                "translationFa": "می‌روند، در go out: خاموش شدن",
                 "translationEn": "go"
               },
               {
                 "surface": "out,",
-                "translationFa": "بیرون؛ جزء فعل عبارتی",
+                "translationFa": "بیرون، جزء فعل عبارتی",
                 "translationEn": "out"
               },
               {
@@ -9530,7 +9530,7 @@
               },
               {
                 "surface": "one",
-                "translationFa": "یک؛ در no one: کس",
+                "translationFa": "یک، در no one: کس",
                 "translationEn": "one"
               },
               {
@@ -9553,12 +9553,12 @@
               },
               {
                 "surface": "power",
-                "translationFa": "برق؛ انرژی",
+                "translationFa": "برق، انرژی",
                 "translationEn": "power"
               },
               {
                 "surface": "will",
-                "translationFa": "خواهد؛ نشانهٔ آینده",
+                "translationFa": "خواهد، نشانهٔ آینده",
                 "translationEn": "will"
               },
               {
@@ -9638,7 +9638,7 @@
             "tokens": [
               {
                 "surface": "All",
-                "translationFa": "تمامِ آن؛ همه",
+                "translationFa": "تمامِ آن، همه",
                 "translationEn": "all",
                 "lexemeId": "en:all"
               },
@@ -9650,7 +9650,7 @@
               },
               {
                 "surface": "work",
-                "translationFa": "کار؛ زحمت",
+                "translationFa": "کار، زحمت",
                 "translationEn": "work"
               },
               {
@@ -9677,7 +9677,7 @@
               },
               {
                 "surface": "him.",
-                "translationFa": "او را؛ به او",
+                "translationFa": "او را، به او",
                 "translationEn": "him"
               }
             ]
@@ -9723,7 +9723,7 @@
               },
               {
                 "surface": "a",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a (indefinite article)",
                 "lexemeId": "en:a"
               },
@@ -9735,7 +9735,7 @@
               },
               {
                 "surface": "of",
-                "translationFa": "ـِ؛ از",
+                "translationFa": "ـِ، از",
                 "translationEn": "of",
                 "lexemeId": "en:of"
               },
@@ -9771,7 +9771,7 @@
               },
               {
                 "surface": "not",
-                "translationFa": "نفی؛ نه",
+                "translationFa": "نفی، نه",
                 "translationEn": "not"
               },
               {
@@ -9840,7 +9840,7 @@
               },
               {
                 "surface": "with",
-                "translationFa": "با؛ کنار",
+                "translationFa": "با، کنار",
                 "translationEn": "with",
                 "lexemeId": "en:with"
               },
@@ -9886,7 +9886,7 @@
               },
               {
                 "surface": "not",
-                "translationFa": "نفی؛ نه",
+                "translationFa": "نفی، نه",
                 "translationEn": "not"
               },
               {
@@ -9942,7 +9942,7 @@
               },
               {
                 "surface": "a",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a (indefinite article)",
                 "lexemeId": "en:a"
               },
@@ -9958,7 +9958,7 @@
               },
               {
                 "surface": "of",
-                "translationFa": "ـِ؛ از",
+                "translationFa": "ـِ، از",
                 "translationEn": "of",
                 "lexemeId": "en:of"
               },
@@ -10133,7 +10133,7 @@
               },
               {
                 "surface": "her.",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               }
             ]
@@ -10162,7 +10162,7 @@
               },
               {
                 "surface": "who",
-                "translationFa": "چه کسی؛ هویتِ",
+                "translationFa": "چه کسی، هویتِ",
                 "translationEn": "who; which person",
                 "lexemeId": "en:who"
               },
@@ -10203,7 +10203,7 @@
             "tokens": [
               {
                 "surface": "Her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -10244,7 +10244,7 @@
               },
               {
                 "surface": "naturally.",
-                "translationFa": "به‌طور طبیعی؛ بی‌تکلف",
+                "translationFa": "به‌طور طبیعی، بی‌تکلف",
                 "translationEn": "naturally",
                 "lexemeId": "en:naturally"
               }
@@ -10258,7 +10258,7 @@
             "tokens": [
               {
                 "surface": "Her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -10328,7 +10328,7 @@
               },
               {
                 "surface": "a",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a (indefinite article)",
                 "lexemeId": "en:a"
               },
@@ -10340,7 +10340,7 @@
               },
               {
                 "surface": "of",
-                "translationFa": "ـِ؛ از",
+                "translationFa": "ـِ، از",
                 "translationEn": "of",
                 "lexemeId": "en:of"
               },
@@ -10382,13 +10382,13 @@
               },
               {
                 "surface": "of",
-                "translationFa": "ـِ؛ از",
+                "translationFa": "ـِ، از",
                 "translationEn": "of",
                 "lexemeId": "en:of"
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -10444,7 +10444,7 @@
               },
               {
                 "surface": "a",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a (indefinite article)",
                 "lexemeId": "en:a"
               },
@@ -10456,7 +10456,7 @@
               },
               {
                 "surface": "of",
-                "translationFa": "ـِ؛ از",
+                "translationFa": "ـِ، از",
                 "translationEn": "of",
                 "lexemeId": "en:of"
               },
@@ -10491,13 +10491,13 @@
               },
               {
                 "surface": "fly",
-                "translationFa": "پرواز می‌کنند؛ مجازی",
+                "translationFa": "پرواز می‌کنند، مجازی",
                 "translationEn": "fly (figurative)",
                 "lexemeId": "en:fly"
               },
               {
                 "surface": "through",
-                "translationFa": "در میان؛ در سراسر",
+                "translationFa": "در میان، در سراسر",
                 "translationEn": "through"
               },
               {
@@ -10553,12 +10553,12 @@
               },
               {
                 "surface": "for",
-                "translationFa": "برای؛ به مدت",
+                "translationFa": "برای، به مدت",
                 "translationEn": "for"
               },
               {
                 "surface": "a",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a (indefinite article)",
                 "lexemeId": "en:a"
               },
@@ -10619,7 +10619,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -10647,7 +10647,7 @@
             "tokens": [
               {
                 "surface": "That",
-                "translationFa": "آن؛ که",
+                "translationFa": "آن، که",
                 "translationEn": "that"
               },
               {
@@ -10731,7 +10731,7 @@
               },
               {
                 "surface": "meant",
-                "translationFa": "در نظر گرفته‌شده؛ قرار بوده",
+                "translationFa": "در نظر گرفته‌شده، قرار بوده",
                 "translationEn": "meant; intended",
                 "lexemeId": "en:mean"
               },
@@ -10846,7 +10846,7 @@
               },
               {
                 "surface": "how",
-                "translationFa": "شیوه‌ای که؛ چگونه",
+                "translationFa": "شیوه‌ای که، چگونه",
                 "translationEn": "how; the way in which",
                 "lexemeId": "en:how"
               },
@@ -10875,7 +10875,7 @@
             "tokens": [
               {
                 "surface": "That",
-                "translationFa": "آن؛ که",
+                "translationFa": "آن، که",
                 "translationEn": "that"
               },
               {
@@ -10942,7 +10942,7 @@
               },
               {
                 "surface": "not",
-                "translationFa": "نفی؛ نه",
+                "translationFa": "نفی، نه",
                 "translationEn": "not"
               },
               {
@@ -10968,13 +10968,13 @@
               },
               {
                 "surface": "tell",
-                "translationFa": "بگوید؛ روایت کند",
+                "translationFa": "بگوید، روایت کند",
                 "translationEn": "tell; narrate",
                 "lexemeId": "en:tell"
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -10992,7 +10992,7 @@
             "tokens": [
               {
                 "surface": "Come",
-                "translationFa": "بیا؛ برگرد",
+                "translationFa": "بیا، برگرد",
                 "translationEn": "come",
                 "lexemeId": "en:come"
               },
@@ -11025,7 +11025,7 @@
               },
               {
                 "surface": "him",
-                "translationFa": "او را؛ به او",
+                "translationFa": "او را، به او",
                 "translationEn": "him"
               },
               {

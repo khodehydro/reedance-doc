@@ -8,7 +8,7 @@
   "level": "B2",
   "createdAt": "2026-11-27T21:04:31Z",
   "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
-  "notes": "تولید تازه؛ بازبینی محتوا: مجاز. مقایسهٔ سن و جذابیت و جدایی بدون توصیفِ جنسی؛ سن یا مقرراتِ ID از متن حدس زده نشده. تمام ۳۱ سطر با تکرارها حفظ شده‌اند؛ فقط برچسب و پرانتزِ آوایی برداشته شده. داستانِ مستقل دربارهٔ کلاسِ بزرگسالان است، نه بازنویسیِ ترانه. شباهت‌های نزدیکِ واژگانی یادداشتِ دوسویه دارند. برای انتشارِ related words اندروید حداقل 0.1.2 لازم است؛ بسته‌ای منتشر نشده است. سطحِ داستان B1 (ساده‌تر از B2 آهنگ)؛ جدولِ غیرفعلی صرفِ مستقلِ ساختگی نیست.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
+  "notes": "تولید تازه، بازبینی محتوا: مجاز. مقایسهٔ سن و جذابیت و جدایی بدون توصیفِ جنسی، سن یا مقرراتِ ID از متن حدس زده نشده. تمام ۳۱ سطر با تکرارها حفظ شده‌اند، فقط برچسب و پرانتزِ آوایی برداشته شده. داستانِ مستقل دربارهٔ کلاسِ بزرگسالان است، نه بازنویسیِ ترانه. شباهت‌های نزدیکِ واژگانی یادداشتِ دوسویه دارند. برای انتشارِ related words اندروید حداقل 0.1.2 لازم است، بسته‌ای منتشر نشده است. سطحِ داستان B1 (ساده‌تر از B2 آهنگ)، جدولِ غیرفعلی صرفِ مستقلِ ساختگی نیست.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from khodehydro/reedance-doc / reedance/en/01/Younger And Hotter Than Me.txt",
@@ -77,7 +77,7 @@
         },
         {
           "surface": "used",
-          "translationFa": "عادت داشتی؛ used to",
+          "translationFa": "عادت داشتی، used to",
           "translationEn": "used to",
           "lexemeId": "en:use-auxiliary"
         },
@@ -107,7 +107,7 @@
         },
         {
           "surface": "me",
-          "translationFa": "من؛ شکلِ مفعولی",
+          "translationFa": "من، شکلِ مفعولی",
           "translationEn": "me; object form",
           "lexemeId": "en:me"
         }
@@ -133,7 +133,7 @@
         },
         {
           "surface": "used",
-          "translationFa": "عادت داشتی؛ used to",
+          "translationFa": "عادت داشتی، used to",
           "translationEn": "used to",
           "lexemeId": "en:use-auxiliary"
         },
@@ -207,7 +207,7 @@
         },
         {
           "surface": "on",
-          "translationFa": "روی؛ در ترکیبِ حالت/وابستگی",
+          "translationFa": "روی، در ترکیبِ حالت/وابستگی",
           "translationEn": "on; in a state or relation",
           "lexemeId": "en:on"
         },
@@ -239,7 +239,7 @@
       "tokens": [
         {
           "surface": "Begging",
-          "translationFa": "التماس کردن؛ التماس می‌کردم",
+          "translationFa": "التماس کردن، التماس می‌کردم",
           "translationEn": "begging",
           "lexemeId": "en:beg"
         },
@@ -271,12 +271,12 @@
       "tokens": [
         {
           "surface": "X",
-          "translationFa": "ایکس؛ علامتِ ضربدر",
+          "translationFa": "ایکس، علامتِ ضربدر",
           "translationEn": "the letter X; a mark"
         },
         {
           "surface": "on",
-          "translationFa": "روی؛ در ترکیبِ حالت/وابستگی",
+          "translationFa": "روی، در ترکیبِ حالت/وابستگی",
           "translationEn": "on; in a state or relation",
           "lexemeId": "en:on"
         },
@@ -294,7 +294,7 @@
         },
         {
           "surface": "drawn",
-          "translationFa": "کشیده‌شده؛ نقش‌بسته",
+          "translationFa": "کشیده‌شده، نقش‌بسته",
           "translationEn": "drawn",
           "lexemeId": "en:draw"
         },
@@ -306,7 +306,7 @@
         },
         {
           "surface": "Sharpie",
-          "translationFa": "شارپی؛ نامِ تجاریِ ماژیک",
+          "translationFa": "شارپی، نامِ تجاریِ ماژیک",
           "translationEn": "Sharpie; a marker brand"
         }
       ],
@@ -393,13 +393,13 @@
         },
         {
           "surface": "girls",
-          "translationFa": "دخترها؛ زنانِ جوان",
+          "translationFa": "دخترها، زنانِ جوان",
           "translationEn": "girls",
           "lexemeId": "en:girl"
         },
         {
           "surface": "at",
-          "translationFa": "در؛ نزدِ",
+          "translationFa": "در، نزدِ",
           "translationEn": "at",
           "lexemeId": "en:at"
         },
@@ -461,7 +461,7 @@
         },
         {
           "surface": "me",
-          "translationFa": "من؛ شکلِ مفعولی",
+          "translationFa": "من، شکلِ مفعولی",
           "translationEn": "me; object form",
           "lexemeId": "en:me"
         }
@@ -511,7 +511,7 @@
         },
         {
           "surface": "wore",
-          "translationFa": "پوشیدم؛ به تن داشتم",
+          "translationFa": "پوشیدم، به تن داشتم",
           "translationEn": "wore",
           "lexemeId": "en:wear"
         }
@@ -593,7 +593,7 @@
         },
         {
           "surface": "were",
-          "translationFa": "بودی؛ بودند",
+          "translationFa": "بودی، بودند",
           "translationEn": "were",
           "lexemeId": "en:be"
         },
@@ -845,7 +845,7 @@
         },
         {
           "surface": "at",
-          "translationFa": "در؛ نزدِ",
+          "translationFa": "در، نزدِ",
           "translationEn": "at",
           "lexemeId": "en:at"
         },
@@ -857,7 +857,7 @@
         },
         {
           "surface": "movies",
-          "translationFa": "سینما؛ فیلم‌ها",
+          "translationFa": "سینما، فیلم‌ها",
           "translationEn": "movies",
           "lexemeId": "en:movie"
         }
@@ -913,7 +913,7 @@
         },
         {
           "surface": "me?",
-          "translationFa": "من؛ شکلِ مفعولی",
+          "translationFa": "من، شکلِ مفعولی",
           "translationEn": "me; object form",
           "lexemeId": "en:me"
         }
@@ -963,7 +963,7 @@
         },
         {
           "surface": "head?",
-          "translationFa": "سر؛ مجازاً ذهن",
+          "translationFa": "سر، مجازاً ذهن",
           "translationEn": "head; mind figuratively",
           "lexemeId": "en:head"
         }
@@ -995,13 +995,13 @@
         },
         {
           "surface": "moved",
-          "translationFa": "عبور کرده بودم؛ حرکت کرده بودم",
+          "translationFa": "عبور کرده بودم، حرکت کرده بودم",
           "translationEn": "moved",
           "lexemeId": "en:move"
         },
         {
           "surface": "on",
-          "translationFa": "روی؛ در ترکیبِ حالت/وابستگی",
+          "translationFa": "روی، در ترکیبِ حالت/وابستگی",
           "translationEn": "on; in a state or relation",
           "lexemeId": "en:on"
         },
@@ -1045,7 +1045,7 @@
         },
         {
           "surface": "were",
-          "translationFa": "بودی؛ بودند",
+          "translationFa": "بودی، بودند",
           "translationEn": "were",
           "lexemeId": "en:be"
         },
@@ -1369,7 +1369,7 @@
         },
         {
           "surface": "used",
-          "translationFa": "عادت داشتی؛ used to",
+          "translationFa": "عادت داشتی، used to",
           "translationEn": "used to",
           "lexemeId": "en:use-auxiliary"
         },
@@ -1399,7 +1399,7 @@
         },
         {
           "surface": "me",
-          "translationFa": "من؛ شکلِ مفعولی",
+          "translationFa": "من، شکلِ مفعولی",
           "translationEn": "me; object form",
           "lexemeId": "en:me"
         }
@@ -1508,7 +1508,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-1, line-30؛ مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
+          "introFa": "شاهد در line-1, line-30، مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
           "introEn": "Evidence: line-1, line-30. All-person comparison of the tense found in the text or its standard reconstruction explained in grammar.",
           "footerFa": "wait – waited – waited.",
           "footerEn": "Principal parts: wait – waited – waited."
@@ -1520,7 +1520,7 @@
           "translationFa": "منتظر بودن",
           "translationEn": "wait for",
           "faReading": "اِوِیت",
-          "noteFa": "await گذرا و رسمی‌تر است؛ برخلاف wait for حرفِ for ندارد.",
+          "noteFa": "await گذرا و رسمی‌تر است، برخلاف wait for حرفِ for ندارد.",
           "noteEn": "Await is transitive and formal; unlike wait for, it takes no for."
         }
       ]
@@ -1529,7 +1529,7 @@
       "lexemeId": "en:your",
       "lemma": "your",
       "normalizedKey": "your",
-      "translationFa": "مال تو؛ مال شما؛ ـِ تو",
+      "translationFa": "مال تو، مال شما، ـِ تو",
       "translationEn": "your; belonging to you",
       "ipa": "/jʊr/",
       "faReading": "یور",
@@ -1546,7 +1546,7 @@
       "lexemeId": "en:you",
       "lemma": "you",
       "normalizedKey": "you",
-      "translationFa": "تو؛ شما؛ تو را؛ شما را",
+      "translationFa": "تو، شما، تو را، شما را",
       "translationEn": "you; singular or plural, subject or object",
       "ipa": "/juː/",
       "faReading": "یو",
@@ -1563,7 +1563,7 @@
       "lexemeId": "en:to",
       "lemma": "to",
       "normalizedKey": "to",
-      "translationFa": "نشانهٔ مصدر؛ به",
+      "translationFa": "نشانهٔ مصدر، به",
       "translationEn": "infinitive marker; to",
       "ipa": "/tə/",
       "faReading": "تِ",
@@ -1580,7 +1580,7 @@
       "lexemeId": "en:come",
       "lemma": "come",
       "normalizedKey": "come",
-      "translationFa": "آمدن؛ در come down: پایین آمدن",
+      "translationFa": "آمدن، در come down: پایین آمدن",
       "translationEn": "come; approach; come down: descend",
       "ipa": "/kʌm/",
       "faReading": "کام",
@@ -1620,7 +1620,7 @@
               "come",
               "کام",
               {
-                "fa": "آمدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
+                "fa": "آمدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
                 "en": "Form: come; understood subject: I"
               }
             ],
@@ -1629,7 +1629,7 @@
               "come",
               "کام",
               {
-                "fa": "آمدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
+                "fa": "آمدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
                 "en": "Form: come; understood subject: you"
               }
             ],
@@ -1638,7 +1638,7 @@
               "come",
               "کام",
               {
-                "fa": "آمدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
+                "fa": "آمدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
                 "en": "Form: come; understood subject: he/she/it"
               }
             ],
@@ -1647,7 +1647,7 @@
               "come",
               "کام",
               {
-                "fa": "آمدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
+                "fa": "آمدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
                 "en": "Form: come; understood subject: we"
               }
             ],
@@ -1656,7 +1656,7 @@
               "come",
               "کام",
               {
-                "fa": "آمدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
+                "fa": "آمدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
                 "en": "Form: come; understood subject: you (plural)"
               }
             ],
@@ -1665,13 +1665,13 @@
               "come",
               "کام",
               {
-                "fa": "آمدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
+                "fa": "آمدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
                 "en": "Form: come; understood subject: they"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-2, line-31؛ صورتِ غیرفعلی شخص/زمانِ مستقل ندارد؛ هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
+          "introFa": "شاهد در line-2, line-31، صورتِ غیرفعلی شخص/زمانِ مستقل ندارد، هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
           "introEn": "Evidence: line-2, line-31. This non-finite form has no independent person/tense; rows compare understood subjects only.",
           "footerFa": "come – came – come.",
           "footerEn": "Principal parts: come – came – come."
@@ -1683,7 +1683,7 @@
           "translationFa": "رسیدن",
           "translationEn": "reach a place",
           "faReading": "اَرایو",
-          "noteFa": "arrive بر رسیدن تأکید دارد؛ come حرکت به سوی مرجع است.",
+          "noteFa": "arrive بر رسیدن تأکید دارد، come حرکت به سوی مرجع است.",
           "noteEn": "Arrive emphasizes reaching; come is movement toward a reference point."
         }
       ]
@@ -1692,7 +1692,7 @@
       "lexemeId": "en:down",
       "lemma": "down",
       "normalizedKey": "down",
-      "translationFa": "پایین؛ بر زمین",
+      "translationFa": "پایین، بر زمین",
       "translationEn": "down; toward a lower position",
       "ipa": "/daʊn/",
       "faReading": "داوْن",
@@ -1710,7 +1710,7 @@
           "translationFa": "بالا",
           "translationEn": "toward a higher position",
           "faReading": "آپ",
-          "noteFa": "تقابلِ جهت در come down؛ متضادِ همهٔ افعالِ عبارتیِ down نیست.",
+          "noteFa": "تقابلِ جهت در come down، متضادِ همهٔ افعالِ عبارتیِ down نیست.",
           "noteEn": "Directional contrast in come down, not an opposite for every down phrasal verb."
         }
       ]
@@ -1719,7 +1719,7 @@
       "lexemeId": "en:for",
       "lemma": "for",
       "normalizedKey": "for",
-      "translationFa": "برای؛ در for thinking: به‌خاطرِ",
+      "translationFa": "برای، در for thinking: به‌خاطرِ",
       "translationEn": "for; because of with an -ing clause",
       "ipa": "/fər/",
       "faReading": "فِر",
@@ -1736,7 +1736,7 @@
       "lexemeId": "en:me",
       "lemma": "me",
       "normalizedKey": "me",
-      "translationFa": "من را؛ به من؛ برای من",
+      "translationFa": "من را، به من، برای من",
       "translationEn": "me; first-person singular object",
       "ipa": "/miː/",
       "faReading": "می",
@@ -1810,7 +1810,7 @@
               "feel",
               "فیل",
               {
-                "fa": "احساس کردن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
+                "fa": "احساس کردن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
                 "en": "Form: feel; understood subject: I"
               }
             ],
@@ -1819,7 +1819,7 @@
               "feel",
               "فیل",
               {
-                "fa": "احساس کردن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
+                "fa": "احساس کردن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
                 "en": "Form: feel; understood subject: you"
               }
             ],
@@ -1828,7 +1828,7 @@
               "feel",
               "فیل",
               {
-                "fa": "احساس کردن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
+                "fa": "احساس کردن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
                 "en": "Form: feel; understood subject: he/she/it"
               }
             ],
@@ -1837,7 +1837,7 @@
               "feel",
               "فیل",
               {
-                "fa": "احساس کردن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
+                "fa": "احساس کردن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
                 "en": "Form: feel; understood subject: we"
               }
             ],
@@ -1846,7 +1846,7 @@
               "feel",
               "فیل",
               {
-                "fa": "احساس کردن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
+                "fa": "احساس کردن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
                 "en": "Form: feel; understood subject: you (plural)"
               }
             ],
@@ -1855,13 +1855,13 @@
               "feel",
               "فیل",
               {
-                "fa": "احساس کردن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
+                "fa": "احساس کردن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
                 "en": "Form: feel; understood subject: they"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-3؛ صورتِ غیرفعلی شخص/زمانِ مستقل ندارد؛ هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
+          "introFa": "شاهد در line-3، صورتِ غیرفعلی شخص/زمانِ مستقل ندارد، هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
           "introEn": "Evidence: line-3. This non-finite form has no independent person/tense; rows compare understood subjects only.",
           "footerFa": "feel – felt – felt.",
           "footerEn": "Principal parts: feel – felt – felt."
@@ -1870,10 +1870,10 @@
       "synonyms": [
         {
           "text": "experience",
-          "translationFa": "احساس کردن؛ تجربه کردن",
+          "translationFa": "احساس کردن، تجربه کردن",
           "translationEn": "have a feeling",
           "faReading": "ایکسپیریِنس",
-          "noteFa": "عام‌تر است؛ تجربهٔ احساسیِ فعل در بافت منظور است.",
+          "noteFa": "عام‌تر است، تجربهٔ احساسیِ فعل در بافت منظور است.",
           "noteEn": "Broader; the emotional-experience sense is intended."
         }
       ]
@@ -1882,7 +1882,7 @@
       "lexemeId": "en:like",
       "lemma": "like",
       "normalizedKey": "like",
-      "translationFa": "مثلِ؛ شبیه به",
+      "translationFa": "مثلِ، شبیه به",
       "translationEn": "like; similar to",
       "ipa": "/laɪk/",
       "faReading": "لایک",
@@ -1899,7 +1899,7 @@
       "lexemeId": "en:now",
       "lemma": "now",
       "normalizedKey": "now",
-      "translationFa": "حالا؛ اکنون",
+      "translationFa": "حالا، اکنون",
       "translationEn": "now; at the present time",
       "ipa": "/naʊ/",
       "faReading": "ناو",
@@ -1916,7 +1916,7 @@
       "lexemeId": "en:be",
       "lemma": "be",
       "normalizedKey": "be",
-      "translationFa": "بودن؛ است؛ سازندهٔ استمراری و مجهول",
+      "translationFa": "بودن، است، سازندهٔ استمراری و مجهول",
       "translationEn": "be; exist; form continuous and passive constructions",
       "ipa": "/biː/",
       "faReading": "بی",
@@ -1933,7 +1933,7 @@
       "lexemeId": "en:a",
       "lemma": "a",
       "normalizedKey": "a",
-      "translationFa": "یک؛ حرف تعریف نکره",
+      "translationFa": "یک، حرف تعریف نکره",
       "translationEn": "a; an unspecified single thing",
       "ipa": "/ə/",
       "faReading": "اِ",
@@ -1950,7 +1950,7 @@
       "lexemeId": "en:on",
       "lemma": "on",
       "normalizedKey": "on",
-      "translationFa": "روی؛ در ترکیبِ موقعیت یا وابستگی",
+      "translationFa": "روی، در ترکیبِ موقعیت یا وابستگی",
       "translationEn": "on; on a surface; in a state or relation",
       "ipa": "/ɑn/",
       "faReading": "آن",
@@ -1967,7 +1967,7 @@
       "lexemeId": "en:my",
       "lemma": "my",
       "normalizedKey": "my",
-      "translationFa": "ـِ من؛ مال من",
+      "translationFa": "ـِ من، مال من",
       "translationEn": "my; belonging to me",
       "ipa": "/maɪ/",
       "faReading": "مای",
@@ -1984,7 +1984,7 @@
       "lexemeId": "en:more",
       "lemma": "more",
       "normalizedKey": "more",
-      "translationFa": "بیشتر؛ دیگر",
+      "translationFa": "بیشتر، دیگر",
       "translationEn": "more; an additional amount",
       "ipa": "/mɔr/",
       "faReading": "مور",
@@ -2001,7 +2001,7 @@
       "lexemeId": "en:in",
       "lemma": "in",
       "normalizedKey": "in",
-      "translationFa": "در؛ در حالتِ",
+      "translationFa": "در، در حالتِ",
       "translationEn": "in; inside; in a state of",
       "ipa": "/ɪn/",
       "faReading": "این",
@@ -2018,7 +2018,7 @@
       "lexemeId": "en:own",
       "lemma": "own",
       "normalizedKey": "own",
-      "translationFa": "متعلق به خود؛ مخصوصِ خود",
+      "translationFa": "متعلق به خود، مخصوصِ خود",
       "translationEn": "own; belonging specifically to someone",
       "ipa": "/oʊn/",
       "faReading": "اوْن",
@@ -2035,7 +2035,7 @@
       "lexemeId": "en:all",
       "lemma": "all",
       "normalizedKey": "all",
-      "translationFa": "همه؛ تمامِ آن",
+      "translationFa": "همه، تمامِ آن",
       "translationEn": "all; the whole amount",
       "ipa": "/ɔl/",
       "faReading": "آل",
@@ -2052,7 +2052,7 @@
       "lexemeId": "en:of",
       "lemma": "of",
       "normalizedKey": "of",
-      "translationFa": "از؛ ـِ؛ رابطهٔ جزء و کل",
+      "translationFa": "از، ـِ، رابطهٔ جزء و کل",
       "translationEn": "of; belonging to; part of",
       "ipa": "/əv/",
       "faReading": "اِو",
@@ -2069,7 +2069,7 @@
       "lexemeId": "en:the",
       "lemma": "the",
       "normalizedKey": "the",
-      "translationFa": "حرف تعریف معین؛ آنِ مشخص",
+      "translationFa": "حرف تعریف معین، آنِ مشخص",
       "translationEn": "the specific or already known",
       "ipa": "/ðə/",
       "faReading": "ذِ",
@@ -2086,7 +2086,7 @@
       "lexemeId": "en:at",
       "lemma": "at",
       "normalizedKey": "at",
-      "translationFa": "به؛ در نقطهٔ",
+      "translationFa": "به، در نقطهٔ",
       "translationEn": "at; directed towards; located at",
       "ipa": "/æt/",
       "faReading": "اَت",
@@ -2162,7 +2162,7 @@
       "lexemeId": "en:hate",
       "lemma": "hate",
       "normalizedKey": "hate",
-      "translationFa": "بیزار بودن؛ متنفر بودن",
+      "translationFa": "بیزار بودن، متنفر بودن",
       "translationEn": "hate; strongly dislike",
       "ipa": "/heɪt/",
       "faReading": "هِیت",
@@ -2253,7 +2253,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-10, line-11؛ مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
+          "introFa": "شاهد در line-10, line-11، مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
           "introEn": "Evidence: line-10, line-11. All-person comparison of the tense found in the text or its standard reconstruction explained in grammar.",
           "footerFa": "hate – hated – hated.",
           "footerEn": "Principal parts: hate – hated – hated."
@@ -2275,7 +2275,7 @@
           "translationFa": "دوست داشتن",
           "translationEn": "feel deep affection for",
           "faReading": "لاو",
-          "noteFa": "تقابلِ فعلِ عاطفی است؛ اگر کارتِ love اسم باشد پیوندِ فعل به اسم درست نیست.",
+          "noteFa": "تقابلِ فعلِ عاطفی است، اگر کارتِ love اسم باشد پیوندِ فعل به اسم درست نیست.",
           "noteEn": "A verb contrast; a noun card for love is not the same grammatical use.",
           "lexemeId": "en:love"
         }
@@ -2285,7 +2285,7 @@
       "lexemeId": "en:what",
       "lemma": "what",
       "normalizedKey": "what",
-      "translationFa": "آنچه؛ چه چیزی",
+      "translationFa": "آنچه، چه چیزی",
       "translationEn": "what; the thing that; which thing",
       "ipa": "/wʌt/",
       "faReading": "وات",
@@ -2302,7 +2302,7 @@
       "lexemeId": "en:but",
       "lemma": "but",
       "normalizedKey": "but",
-      "translationFa": "اما؛ ولی",
+      "translationFa": "اما، ولی",
       "translationEn": "but; contrasts two ideas",
       "ipa": "/bʌt/",
       "faReading": "بات",
@@ -2319,7 +2319,7 @@
       "lexemeId": "en:think",
       "lemma": "think",
       "normalizedKey": "think",
-      "translationFa": "فکر کردن؛ اندیشیدن",
+      "translationFa": "فکر کردن، اندیشیدن",
       "translationEn": "think; have thoughts; consider",
       "ipa": "/θɪŋk/",
       "faReading": "ثینک",
@@ -2359,7 +2359,7 @@
               "thinking",
               "ثینکینگ",
               {
-                "fa": "فکر کردن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
+                "fa": "فکر کردن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
                 "en": "Form: thinking; understood subject: I"
               }
             ],
@@ -2368,7 +2368,7 @@
               "thinking",
               "ثینکینگ",
               {
-                "fa": "فکر کردن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
+                "fa": "فکر کردن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
                 "en": "Form: thinking; understood subject: you"
               }
             ],
@@ -2377,7 +2377,7 @@
               "thinking",
               "ثینکینگ",
               {
-                "fa": "فکر کردن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
+                "fa": "فکر کردن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
                 "en": "Form: thinking; understood subject: he/she/it"
               }
             ],
@@ -2386,7 +2386,7 @@
               "thinking",
               "ثینکینگ",
               {
-                "fa": "فکر کردن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
+                "fa": "فکر کردن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
                 "en": "Form: thinking; understood subject: we"
               }
             ],
@@ -2395,7 +2395,7 @@
               "thinking",
               "ثینکینگ",
               {
-                "fa": "فکر کردن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
+                "fa": "فکر کردن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
                 "en": "Form: thinking; understood subject: you (plural)"
               }
             ],
@@ -2404,13 +2404,13 @@
               "thinking",
               "ثینکینگ",
               {
-                "fa": "فکر کردن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
+                "fa": "فکر کردن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
                 "en": "Form: thinking; understood subject: they"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-12, line-22؛ صورتِ غیرفعلی شخص/زمانِ مستقل ندارد؛ هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
+          "introFa": "شاهد در line-12, line-22، صورتِ غیرفعلی شخص/زمانِ مستقل ندارد، هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
           "introEn": "Evidence: line-12, line-22. This non-finite form has no independent person/tense; rows compare understood subjects only.",
           "footerFa": "think – thought – thought.",
           "footerEn": "Principal parts: think – thought – thought."
@@ -2419,10 +2419,10 @@
       "synonyms": [
         {
           "text": "believe",
-          "translationFa": "باور داشتن؛ فکر کردن",
+          "translationFa": "باور داشتن، فکر کردن",
           "translationEn": "hold an opinion or belief",
           "faReading": "بیلیو",
-          "noteFa": "برای think در باور؛ think about یعنی اندیشیدن دربارهٔ چیزی.",
+          "noteFa": "برای think در باور، think about یعنی اندیشیدن دربارهٔ چیزی.",
           "noteEn": "For think as a belief; think about is reflective thought."
         }
       ]
@@ -2431,7 +2431,7 @@
       "lexemeId": "en:wish",
       "lemma": "wish",
       "normalizedKey": "wish",
-      "translationFa": "آرزو داشتن؛ کاش خواستن",
+      "translationFa": "آرزو داشتن، کاش خواستن",
       "translationEn": "wish; desire a different situation",
       "ipa": "/wɪʃ/",
       "faReading": "ویش",
@@ -2522,7 +2522,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-13, line-23؛ مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
+          "introFa": "شاهد در line-13, line-23، مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
           "introEn": "Evidence: line-13, line-23. All-person comparison of the tense found in the text or its standard reconstruction explained in grammar.",
           "footerFa": "wish – wished – wished.",
           "footerEn": "Principal parts: wish – wished – wished."
@@ -2531,10 +2531,10 @@
       "synonyms": [
         {
           "text": "long",
-          "translationFa": "آرزو داشتن؛ مشتاق بودن",
+          "translationFa": "آرزو داشتن، مشتاق بودن",
           "translationEn": "desire strongly",
           "faReading": "لانگ",
-          "noteFa": "long for با اسم/long to با مصدر؛ wish I could با بند می‌آید.",
+          "noteFa": "long for با اسم/long to با مصدر، wish I could با بند می‌آید.",
           "noteEn": "Use long for/to, unlike wish I could with a clause."
         }
       ]
@@ -2543,7 +2543,7 @@
       "lexemeId": "en:never",
       "lemma": "never",
       "normalizedKey": "never",
-      "translationFa": "هرگز؛ هیچ‌وقت",
+      "translationFa": "هرگز، هیچ‌وقت",
       "translationEn": "never; at no time",
       "ipa": "/ˈnɛvər/",
       "faReading": "نِوِر",
@@ -2568,7 +2568,7 @@
       "lexemeId": "en:love",
       "lemma": "love",
       "normalizedKey": "love",
-      "translationFa": "دوست داشتن؛ عاشق بودن",
+      "translationFa": "دوست داشتن، عاشق بودن",
       "translationEn": "love; feel deep affection; enjoy greatly",
       "ipa": "/lʌv/",
       "faReading": "لاو",
@@ -2659,7 +2659,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-13, line-23؛ مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
+          "introFa": "شاهد در line-13, line-23، مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
           "introEn": "Evidence: line-13, line-23. All-person comparison of the tense found in the text or its standard reconstruction explained in grammar.",
           "footerFa": "love – loved – loved.",
           "footerEn": "Principal parts: love – loved – loved."
@@ -2742,7 +2742,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-13, line-23؛ مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
+          "introFa": "شاهد در line-13, line-23، مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
           "introEn": "Evidence: line-13, line-23. All-person comparison of the tense found in the text or its standard reconstruction explained in grammar.",
           "footerFa": "love – loved – loved.",
           "footerEn": "Principal parts: love – loved – loved."
@@ -2764,7 +2764,7 @@
           "translationFa": "بیزار بودن",
           "translationEn": "feel strong dislike",
           "faReading": "هِیت",
-          "noteFa": "برای love فعل است؛ صورتِ اسمی جدا بررسی می‌شود.",
+          "noteFa": "برای love فعل است، صورتِ اسمی جدا بررسی می‌شود.",
           "noteEn": "For the verb love; noun relations are handled separately.",
           "lexemeId": "en:hate"
         }
@@ -2791,7 +2791,7 @@
       "lexemeId": "en:not",
       "lemma": "not",
       "normalizedKey": "not",
-      "translationFa": "نه؛ منفی‌ساز",
+      "translationFa": "نه، منفی‌ساز",
       "translationEn": "not; negative marker",
       "ipa": "/nɑt/",
       "faReading": "نات",
@@ -2808,7 +2808,7 @@
       "lexemeId": "en:get",
       "lemma": "get",
       "normalizedKey": "get",
-      "translationFa": "شدن؛ در getting younger: کم‌سن‌تر شدن",
+      "translationFa": "شدن، در getting younger: کم‌سن‌تر شدن",
       "translationEn": "get; become",
       "ipa": "/ɡɛt/",
       "faReading": "گِت",
@@ -2899,7 +2899,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-14, line-24؛ مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
+          "introFa": "شاهد در line-14, line-24، مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
           "introEn": "Evidence: line-14, line-24. All-person comparison of the tense found in the text or its standard reconstruction explained in grammar.",
           "footerFa": "get – got – gotten.",
           "footerEn": "Principal parts: get – got – gotten."
@@ -2918,7 +2918,7 @@
       "lexemeId": "en:look",
       "lemma": "look",
       "normalizedKey": "look",
-      "translationFa": "در look for: جست‌وجو کردن؛ نگاه کردن",
+      "translationFa": "در look for: جست‌وجو کردن، نگاه کردن",
       "translationEn": "look; search with for",
       "ipa": "/lʊk/",
       "faReading": "لوک",
@@ -3009,7 +3009,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-16, line-17؛ مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
+          "introFa": "شاهد در line-16, line-17، مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
           "introEn": "Evidence: line-16, line-17. All-person comparison of the tense found in the text or its standard reconstruction explained in grammar.",
           "footerFa": "look – looked – looked.",
           "footerEn": "Principal parts: look – looked – looked."
@@ -3047,7 +3047,7 @@
       "lexemeId": "en:tell",
       "lemma": "tell",
       "normalizedKey": "tell",
-      "translationFa": "گفتن؛ بیان کردن به کسی",
+      "translationFa": "گفتن، بیان کردن به کسی",
       "translationEn": "tell; communicate something to someone",
       "ipa": "/tɛl/",
       "faReading": "تِل",
@@ -3087,7 +3087,7 @@
               "tell",
               "تِل",
               {
-                "fa": "گفتن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
+                "fa": "گفتن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
                 "en": "Form: tell; understood subject: I"
               }
             ],
@@ -3096,7 +3096,7 @@
               "tell",
               "تِل",
               {
-                "fa": "گفتن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
+                "fa": "گفتن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
                 "en": "Form: tell; understood subject: you"
               }
             ],
@@ -3105,7 +3105,7 @@
               "tell",
               "تِل",
               {
-                "fa": "گفتن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
+                "fa": "گفتن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
                 "en": "Form: tell; understood subject: he/she/it"
               }
             ],
@@ -3114,7 +3114,7 @@
               "tell",
               "تِل",
               {
-                "fa": "گفتن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
+                "fa": "گفتن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
                 "en": "Form: tell; understood subject: we"
               }
             ],
@@ -3123,7 +3123,7 @@
               "tell",
               "تِل",
               {
-                "fa": "گفتن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
+                "fa": "گفتن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
                 "en": "Form: tell; understood subject: you (plural)"
               }
             ],
@@ -3132,13 +3132,13 @@
               "tell",
               "تِل",
               {
-                "fa": "گفتن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
+                "fa": "گفتن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
                 "en": "Form: tell; understood subject: they"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-16؛ صورتِ غیرفعلی شخص/زمانِ مستقل ندارد؛ هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
+          "introFa": "شاهد در line-16، صورتِ غیرفعلی شخص/زمانِ مستقل ندارد، هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
           "introEn": "Evidence: line-16. This non-finite form has no independent person/tense; rows compare understood subjects only.",
           "footerFa": "tell – told – told.",
           "footerEn": "Principal parts: tell – told – told."
@@ -3150,7 +3150,7 @@
           "translationFa": "خبر دادن",
           "translationEn": "give someone information",
           "faReading": "اینفورم",
-          "noteFa": "برای tell someone؛ tell به معنیِ تشخیص دادن جداست.",
+          "noteFa": "برای tell someone، tell به معنیِ تشخیص دادن جداست.",
           "noteEn": "For telling someone, not tell meaning discern."
         }
       ]
@@ -3175,10 +3175,10 @@
       "synonyms": [
         {
           "text": "explanation",
-          "translationFa": "توضیح؛ دلیل",
+          "translationFa": "توضیح، دلیل",
           "translationEn": "an account of why something happens",
           "faReading": "اِکسپلِنِیشِن",
-          "noteFa": "explanation بیانِ دلیل است؛ reason می‌تواند علتِ واقعی باشد.",
+          "noteFa": "explanation بیانِ دلیل است، reason می‌تواند علتِ واقعی باشد.",
           "noteEn": "Explanation expresses a reason; reason can be the actual cause."
         }
       ]
@@ -3230,7 +3230,7 @@
       "lexemeId": "en:it",
       "lemma": "it",
       "normalizedKey": "it",
-      "translationFa": "آن؛ این موضوع",
+      "translationFa": "آن، این موضوع",
       "translationEn": "it; the thing or situation already mentioned",
       "ipa": "/ɪt/",
       "faReading": "ایت",
@@ -3247,7 +3247,7 @@
       "lexemeId": "en:should",
       "lemma": "should",
       "normalizedKey": "should",
-      "translationFa": "بهتر است؛ باید برای مشورت",
+      "translationFa": "بهتر است، باید برای مشورت",
       "translationEn": "should; advice or deliberation",
       "ipa": "/ʃʊd/",
       "faReading": "شود",
@@ -3281,7 +3281,7 @@
       "lexemeId": "en:move",
       "lemma": "move",
       "normalizedKey": "move",
-      "translationFa": "در move on: از گذشته گذشتن؛ حرکت کردن",
+      "translationFa": "در move on: از گذشته گذشتن، حرکت کردن",
       "translationEn": "move; move on: progress beyond a past experience",
       "ipa": "/muːv/",
       "faReading": "موو",
@@ -3372,7 +3372,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-21؛ مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
+          "introFa": "شاهد در line-21، مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
           "introEn": "Evidence: line-21. All-person comparison of the tense found in the text or its standard reconstruction explained in grammar.",
           "footerFa": "move – moved – moved.",
           "footerEn": "Principal parts: move – moved – moved."
@@ -3384,7 +3384,7 @@
           "translationFa": "پیش رفتن",
           "translationEn": "advance beyond a past stage",
           "faReading": "پراگرِس",
-          "noteFa": "برای معنای move on؛ نه جابه‌جاییِ جسم.",
+          "noteFa": "برای معنای move on، نه جابه‌جاییِ جسم.",
           "noteEn": "For move on, not physical relocation."
         }
       ]
@@ -3393,7 +3393,7 @@
       "lexemeId": "en:someone",
       "lemma": "someone",
       "normalizedKey": "someone",
-      "translationFa": "کسی؛ یک نفر",
+      "translationFa": "کسی، یک نفر",
       "translationEn": "someone; an unspecified person",
       "ipa": "/ˈsʌmˌwʌn/",
       "faReading": "سام‌وان",
@@ -3410,7 +3410,7 @@
       "lexemeId": "en:else",
       "lemma": "else",
       "normalizedKey": "else",
-      "translationFa": "دیگر؛ دیگری",
+      "translationFa": "دیگر، دیگری",
       "translationEn": "else; other; different",
       "ipa": "/ɛls/",
       "faReading": "اِلس",
@@ -3462,7 +3462,7 @@
       "lexemeId": "en:angel",
       "lemma": "angel",
       "normalizedKey": "angel",
-      "translationFa": "فرشته؛ مجازاً عزیز و ارزشمند",
+      "translationFa": "فرشته، مجازاً عزیز و ارزشمند",
       "translationEn": "angel; a heavenly being; a cherished person figuratively",
       "ipa": "/ˈeɪndʒəl/",
       "faReading": "اِینجِل",
@@ -3480,7 +3480,7 @@
       "lexemeId": "en:dog",
       "lemma": "dog",
       "normalizedKey": "dog",
-      "translationFa": "سگ؛ در بافت فردِ مطیع و وابسته",
+      "translationFa": "سگ، در بافت فردِ مطیع و وابسته",
       "translationEn": "dog; an animal; figuratively a subservient person here",
       "ipa": "/dɔɡ/",
       "faReading": "داگ",
@@ -3534,7 +3534,7 @@
       "lexemeId": "en:draw",
       "lemma": "draw",
       "normalizedKey": "draw",
-      "translationFa": "کشیدن؛ نوشتن/علامت زدن",
+      "translationFa": "کشیدن، نوشتن/علامت زدن",
       "translationEn": "draw; make a picture or mark",
       "ipa": "/drɔ/",
       "faReading": "درا",
@@ -3574,7 +3574,7 @@
               "drawn",
               "دران",
               {
-                "fa": "کشیدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
+                "fa": "کشیدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
                 "en": "Form: drawn; understood subject: I"
               }
             ],
@@ -3583,7 +3583,7 @@
               "drawn",
               "دران",
               {
-                "fa": "کشیدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
+                "fa": "کشیدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
                 "en": "Form: drawn; understood subject: you"
               }
             ],
@@ -3592,7 +3592,7 @@
               "drawn",
               "دران",
               {
-                "fa": "کشیدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
+                "fa": "کشیدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
                 "en": "Form: drawn; understood subject: he/she/it"
               }
             ],
@@ -3601,7 +3601,7 @@
               "drawn",
               "دران",
               {
-                "fa": "کشیدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
+                "fa": "کشیدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
                 "en": "Form: drawn; understood subject: we"
               }
             ],
@@ -3610,7 +3610,7 @@
               "drawn",
               "دران",
               {
-                "fa": "کشیدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
+                "fa": "کشیدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
                 "en": "Form: drawn; understood subject: you (plural)"
               }
             ],
@@ -3619,13 +3619,13 @@
               "drawn",
               "دران",
               {
-                "fa": "کشیدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
+                "fa": "کشیدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
                 "en": "Form: drawn; understood subject: they"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-6؛ صورتِ غیرفعلی شخص/زمانِ مستقل ندارد؛ هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
+          "introFa": "شاهد در line-6، صورتِ غیرفعلی شخص/زمانِ مستقل ندارد، هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
           "introEn": "Evidence: line-6. This non-finite form has no independent person/tense; rows compare understood subjects only.",
           "footerFa": "draw – drew – drawn.",
           "footerEn": "Principal parts: draw – drew – drawn."
@@ -3737,7 +3737,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-7؛ مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
+          "introFa": "شاهد در line-7، مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
           "introEn": "Evidence: line-7. All-person comparison of the tense found in the text or its standard reconstruction explained in grammar.",
           "footerFa": "use – used – used.",
           "footerEn": "Principal parts: use – used – used."
@@ -3774,7 +3774,7 @@
       "lexemeId": "en:girl",
       "lemma": "girl",
       "normalizedKey": "girl",
-      "translationFa": "دختر؛ زنِ جوان در خطابِ محاوره",
+      "translationFa": "دختر، زنِ جوان در خطابِ محاوره",
       "translationEn": "girl; a female child or young woman colloquially",
       "ipa": "/ɡɝl/",
       "faReading": "گِرل",
@@ -3810,7 +3810,7 @@
       "lexemeId": "en:hot",
       "lemma": "hot",
       "normalizedKey": "hot",
-      "translationFa": "جذاب؛ در این بافت نه داغیِ جسم",
+      "translationFa": "جذاب، در این بافت نه داغیِ جسم",
       "translationEn": "hot; attractive in this context; also high in temperature",
       "ipa": "/hɑt/",
       "faReading": "هات",
@@ -3835,7 +3835,7 @@
       "lexemeId": "en:wear",
       "lemma": "wear",
       "normalizedKey": "wear",
-      "translationFa": "پوشیدن؛ به تن داشتن",
+      "translationFa": "پوشیدن، به تن داشتن",
       "translationEn": "wear; have clothing on",
       "ipa": "/wɛr/",
       "faReading": "وِر",
@@ -3926,7 +3926,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-10؛ مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
+          "introFa": "شاهد در line-10، مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
           "introEn": "Evidence: line-10. All-person comparison of the tense found in the text or its standard reconstruction explained in grammar.",
           "footerFa": "wear – wore – worn.",
           "footerEn": "Principal parts: wear – wore – worn."
@@ -3970,7 +3970,7 @@
       "lexemeId": "en:girlfriend",
       "lemma": "girlfriend",
       "normalizedKey": "girlfriend",
-      "translationFa": "دوست‌دختر؛ شریکِ عاطفیِ زن",
+      "translationFa": "دوست‌دختر، شریکِ عاطفیِ زن",
       "translationEn": "girlfriend; a female romantic partner",
       "ipa": "/ˈɡɝlfrɛnd/",
       "faReading": "گِرل‌فرِند",
@@ -4079,7 +4079,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-15, line-25؛ مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
+          "introFa": "شاهد در line-15, line-25، مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
           "introEn": "Evidence: line-15, line-25. All-person comparison of the tense found in the text or its standard reconstruction explained in grammar.",
           "footerFa": "seem – seemed – seemed.",
           "footerEn": "Principal parts: seem – seemed – seemed."
@@ -4098,7 +4098,7 @@
       "lexemeId": "en:speak",
       "lemma": "speak",
       "normalizedKey": "speak",
-      "translationFa": "حرف زدن؛ صحبت کردن",
+      "translationFa": "حرف زدن، صحبت کردن",
       "translationEn": "speak; express oneself in speech",
       "ipa": "/spiːk/",
       "faReading": "اسپیک",
@@ -4138,7 +4138,7 @@
               "speak",
               "اسپیک",
               {
-                "fa": "حرف زدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
+                "fa": "حرف زدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
                 "en": "Form: speak; understood subject: I"
               }
             ],
@@ -4147,7 +4147,7 @@
               "speak",
               "اسپیک",
               {
-                "fa": "حرف زدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
+                "fa": "حرف زدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
                 "en": "Form: speak; understood subject: you"
               }
             ],
@@ -4156,7 +4156,7 @@
               "speak",
               "اسپیک",
               {
-                "fa": "حرف زدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
+                "fa": "حرف زدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
                 "en": "Form: speak; understood subject: he/she/it"
               }
             ],
@@ -4165,7 +4165,7 @@
               "speak",
               "اسپیک",
               {
-                "fa": "حرف زدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
+                "fa": "حرف زدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
                 "en": "Form: speak; understood subject: we"
               }
             ],
@@ -4174,7 +4174,7 @@
               "speak",
               "اسپیک",
               {
-                "fa": "حرف زدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
+                "fa": "حرف زدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
                 "en": "Form: speak; understood subject: you (plural)"
               }
             ],
@@ -4183,13 +4183,13 @@
               "speak",
               "اسپیک",
               {
-                "fa": "حرف زدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
+                "fa": "حرف زدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
                 "en": "Form: speak; understood subject: they"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-17؛ صورتِ غیرفعلی شخص/زمانِ مستقل ندارد؛ هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
+          "introFa": "شاهد در line-17، صورتِ غیرفعلی شخص/زمانِ مستقل ندارد، هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
           "introEn": "Evidence: line-17. This non-finite form has no independent person/tense; rows compare understood subjects only.",
           "footerFa": "speak – spoke – spoken.",
           "footerEn": "Principal parts: speak – spoke – spoken."
@@ -4208,7 +4208,7 @@
       "lexemeId": "en:picture",
       "lemma": "picture",
       "normalizedKey": "picture",
-      "translationFa": "عکس؛ تصویر",
+      "translationFa": "عکس، تصویر",
       "translationEn": "picture; an image or photograph",
       "ipa": "/ˈpɪktʃər/",
       "faReading": "پیکچِر",
@@ -4226,7 +4226,7 @@
       "lexemeId": "en:head",
       "lemma": "head",
       "normalizedKey": "head",
-      "translationFa": "سر؛ در in my head: ذهن/تصور",
+      "translationFa": "سر، در in my head: ذهن/تصور",
       "translationEn": "head; here the mind or imagination",
       "ipa": "/hɛd/",
       "faReading": "هِد",
@@ -4259,7 +4259,7 @@
       "synonyms": [
         {
           "text": "alternatively",
-          "translationFa": "به‌جای آن؛ به‌عنوان جایگزین",
+          "translationFa": "به‌جای آن، به‌عنوان جایگزین",
           "translationEn": "as an alternative",
           "faReading": "آلترنِتیولی"
         }
@@ -4286,7 +4286,7 @@
       "lexemeId": "en:an",
       "lemma": "an",
       "normalizedKey": "an",
-      "translationFa": "یک؛ حرفِ نکره",
+      "translationFa": "یک، حرفِ نکره",
       "translationEn": "an; indefinite article before a vowel sound",
       "ipa": "/ən/",
       "faReading": "اَن",
@@ -4303,7 +4303,7 @@
       "lexemeId": "en:than",
       "lemma": "than",
       "normalizedKey": "than",
-      "translationFa": "از؛ در مقایسه",
+      "translationFa": "از، در مقایسه",
       "translationEn": "than; introduces the comparison standard",
       "ipa": "/ðæn/",
       "faReading": "ذَن",
@@ -4337,7 +4337,7 @@
       "lexemeId": "en:any",
       "lemma": "any",
       "normalizedKey": "any",
-      "translationFa": "هیچ؛ مقداری؛ در any younger برای تأکید بر میزان",
+      "translationFa": "هیچ، مقداری، در any younger برای تأکید بر میزان",
       "translationEn": "any; any amount, here a degree modifier",
       "ipa": "/ˈɛni/",
       "faReading": "اِنی",
@@ -4354,7 +4354,7 @@
       "lexemeId": "en:beg",
       "lemma": "beg",
       "normalizedKey": "beg",
-      "translationFa": "التماس کردن؛ خواهشِ مصرانه کردن",
+      "translationFa": "التماس کردن، خواهشِ مصرانه کردن",
       "translationEn": "beg; ask earnestly or desperately",
       "ipa": "/bɛɡ/",
       "faReading": "بِگ",
@@ -4445,7 +4445,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-5؛ مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
+          "introFa": "شاهد در line-5، مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
           "introEn": "Evidence: line-5. All-person comparison of the tense found in the text or its standard reconstruction explained in grammar.",
           "footerFa": "beg – begged – begged.",
           "footerEn": "Principal parts: beg – begged – begged."
@@ -4601,13 +4601,13 @@
               "theirs",
               "themselves",
               {
-                "fa": "آن‌ها؛ نیز they مفرد برای شخص با جنسیت نامشخص",
+                "fa": "آن‌ها، نیز they مفرد برای شخص با جنسیت نامشخص",
                 "en": "they; also singular gender-neutral they"
               }
             ]
           ],
           "rowHeader": true,
-          "footerFa": "صفت ملکی قبل از اسم می‌آید؛ ضمیر ملکی مستقل است. برای it ضمیر ملکی مستقل معمولاً به کار نمی‌رود. yourself با you مفرد و yourselves با you جمع است. ضمیر انعکاسی می‌تواند تأکیدی هم باشد: You did it yourself. I’m / you’re / it’s ترکیب ضمیر و فعل‌اند، نه ضمیر تازه.",
+          "footerFa": "صفت ملکی قبل از اسم می‌آید، ضمیر ملکی مستقل است. برای it ضمیر ملکی مستقل معمولاً به کار نمی‌رود. yourself با you مفرد و yourselves با you جمع است. ضمیر انعکاسی می‌تواند تأکیدی هم باشد: You did it yourself. I’m / you’re / it’s ترکیب ضمیر و فعل‌اند، نه ضمیر تازه.",
           "footerEn": "Possessive determiners precede nouns; possessive pronouns stand alone. Independent possessive its is normally avoided. Yourself is singular and yourselves plural. A reflexive can also be intensive: You did it yourself. I’m / you’re / it’s combine pronoun and verb."
         }
       ],
@@ -4672,7 +4672,7 @@
       "check": {
         "promptFa": "پس از will، فعل s می‌گیرد؟",
         "promptEn": "Does a verb take -s after will?",
-        "answerFa": "نه؛ شکلِ پایه.",
+        "answerFa": "نه، شکلِ پایه.",
         "answerEn": "No; base form."
       },
       "tables": [
@@ -4736,7 +4736,7 @@
             ]
           ],
           "rowHeader": true,
-          "footerFa": "be–was/were–been؛ have–had–had؛ do–did–done؛ will/should ثابت‌اند.",
+          "footerFa": "be–was/were–been، have–had–had، do–did–done، will/should ثابت‌اند.",
           "footerEn": "Be–was/were–been; have–had–had; do–did–done; will/should are invariant."
         }
       ]
@@ -4837,7 +4837,7 @@
             ]
           ],
           "rowHeader": true,
-          "footerFa": "صورتِ used to در همهٔ شخص‌ها ثابت است؛ پس از did صورتِ use to می‌آید. تلفظِ رایج: /ˈjuːstə/.",
+          "footerFa": "صورتِ used to در همهٔ شخص‌ها ثابت است، پس از did صورتِ use to می‌آید. تلفظِ رایج: /ˈjuːstə/.",
           "footerEn": "Used to is invariant across persons; after did, use to is standard. Common pronunciation: /ˈjuːstə/."
         }
       ]
@@ -4923,7 +4923,7 @@
       "check": {
         "promptFa": "این ساخت در این بافت چه می‌رساند؟",
         "promptEn": "What does this construction express here?",
-        "answerFa": "draw–drew–drawn؛ drawn صفت‌وار آمده است.",
+        "answerFa": "draw–drew–drawn، drawn صفت‌وار آمده است.",
         "answerEn": "Draw–drew–drawn; drawn is participial here."
       }
     },
@@ -5427,7 +5427,7 @@
       "check": {
         "promptFa": "نثرِ معیار چه چیزی را روشن می‌کند؟",
         "promptEn": "What does the standard prose clarify?",
-        "answerFa": "گروهِ اسمی به جملهٔ وجودی بازگو شده است؛ زمان/عاملِ دقیق ادعا نشده.",
+        "answerFa": "گروهِ اسمی به جملهٔ وجودی بازگو شده است، زمان/عاملِ دقیق ادعا نشده.",
         "answerEn": "the noun phrase is expanded to an existential clause without claiming exact tense/agent."
       },
       "tables": [
@@ -5453,7 +5453,7 @@
               "X on my hand drawn in Sharpie",
               "There was an X drawn on my hand with a Sharpie.",
               {
-                "fa": "گروهِ اسمی به جملهٔ وجودی بازگو شده است؛ زمان/عاملِ دقیق ادعا نشده.",
+                "fa": "گروهِ اسمی به جملهٔ وجودی بازگو شده است، زمان/عاملِ دقیق ادعا نشده.",
                 "en": "the noun phrase is expanded to an existential clause without claiming exact tense/agent."
               }
             ]
@@ -5469,7 +5469,7 @@
       "translationFa": "زیرِ فرمانِ تو",
       "translationEn": "under your control",
       "contextFa": "در «Now I'm a dog on your leash» عبارت on a leash یعنی قلاده به گردن داشتن: کسی که به دیگری وابسته و تحتِ کنترل است. تصویرِ قلاده استعاری است و از سطرِ «angel» تا «dog» همان سقوط را نشان می‌دهد.",
-      "contextEn": "In «Now I'm a dog on your leash», on a leash means tied and controlled. The leash is a metaphor, and the drop from angel to dog is the fall.",
+      "contextEn": "In “Now I'm a dog on your leash”, on a leash means tied and controlled. The leash is a metaphor, and the drop from angel to dog is the fall.",
       "lineId": "line-4"
     },
     {
@@ -5478,7 +5478,7 @@
       "translationFa": "در تصورِ من",
       "translationEn": "in my imagination",
       "contextFa": "در «Is it all in my head?» عبارت all in my head یعنی ساختهٔ ذهنِ خودم و واقعیت نداشتن. حالا خودش شک می‌کند که آن نگرانی‌ها را از خودش درآورده.",
-      "contextEn": "In «Is it all in my head?», all in my head means made up by me, not real. Now she doubts her own suspicions.",
+      "contextEn": "In “Is it all in my head?”, all in my head means made up by me, not real. Now she doubts her own suspicions.",
       "lineId": "line-20"
     },
     {
@@ -5487,7 +5487,7 @@
       "translationFa": "از گذشته عبور کردن",
       "translationEn": "progress beyond a past experience",
       "contextFa": "در «Should have moved on instead» ساختِ should have + اسم مفعول یعنی کاری را که نکردی و حالا حسرتش را می‌خوری. move on یعنی گذشتن از یک رابطه و ادامه دادن. instead هم می‌گوید به‌جای این کار، آن کار را می‌کردم.",
-      "contextEn": "In «Should have moved on instead», should have + participle is the regret for the thing you did not do. Move on is to leave a relationship behind. Instead says what she should have done in place of it.",
+      "contextEn": "In “Should have moved on instead”, should have + participle is the regret for the thing you did not do. Move on is to leave a relationship behind. Instead says what she should have done in place of it.",
       "lineId": "line-21"
     },
     {
@@ -5496,7 +5496,7 @@
       "translationFa": "دنبالِ چیزی گشتن",
       "translationEn": "search for",
       "contextFa": "در «Lookin' for something to tell you» عبارت look for یعنی دنبالِ چیزی گشتن. برای گفتن دنبالِ موضوع می‌گردد، یعنی حرفی برای گفتن ندارد.",
-      "contextEn": "In «Lookin' for something to tell you», look for is to search. She is hunting for a topic, which means she has nothing to say.",
+      "contextEn": "In “Lookin' for something to tell you”, look for is to search. She is hunting for a topic, which means she has nothing to say.",
       "lineId": "line-16"
     },
     {
@@ -5505,7 +5505,7 @@
       "translationFa": "در سینما",
       "translationEn": "at the cinema",
       "contextFa": "در «Pictures of you at the movies» عبارت at the movies یعنی در سینما، نه در حالِ تماشای فیلم در خانه. pictures جمع است و عکس‌ها را می‌گوید.",
-      "contextEn": "In «Pictures of you at the movies», at the movies means at the cinema, not watching at home. Pictures is a plural: photographs.",
+      "contextEn": "In “Pictures of you at the movies”, at the movies means at the cinema, not watching at home. Pictures is a plural: photographs.",
       "lineId": "line-18"
     },
     {
@@ -5514,7 +5514,7 @@
       "translationFa": "جوون‌تر نشدن، سن که داره می‌ره بالا",
       "translationEn": "aging rather than becoming younger",
       "contextFa": "در «We're not gettin' any younger» عبارت not getting any younger یعنی دارد پیر می‌شود و وقت کم است. any در جملهٔ منفی تأکید می‌کند و صفتِ تفضیلیِ younger ثابت می‌ماند.",
-      "contextEn": "In «We're not gettin' any younger», not getting any younger means time is passing and there is less of it. Any adds emphasis in the negative, and the comparative younger stays put.",
+      "contextEn": "In “We're not gettin' any younger”, not getting any younger means time is passing and there is less of it. Any adds emphasis in the negative, and the comparative younger stays put.",
       "lineId": "line-14"
     }
   ],
@@ -5525,7 +5525,7 @@
       "translationFa": "حالا از مدرکِ شناساییِ خودم استفاده می‌کنم",
       "translationEn": "Now I use my own ID.",
       "contextFa": "در «Now I use my own ID» جمله با now تقابل می‌سازد: قبلاً با کارتِ او وارد می‌شد و حالا با شناسهٔ خودش. ID یعنی کارتِ شناسایی، نه هویت به‌طور کلی.",
-      "contextEn": "In «Now I use my own ID», now sets the contrast: before she used his card, now her own. ID is the card, not identity in the abstract.",
+      "contextEn": "In “Now I use my own ID”, now sets the contrast: before she used his card, now her own. ID is the card, not identity in the abstract.",
       "lineId": "line-7"
     },
     {
@@ -5534,7 +5534,7 @@
       "translationFa": "آیا همه‌اش ساختهٔ ذهنِ من است؟",
       "translationEn": "Is it all only in my imagination?",
       "contextFa": "در «Is it all in my head?» پرسشِ خودشک است: آیا همه‌اش را خودم ساخته‌ام؟ all درجهٔ شک را زیاد می‌کند و in my head منبعش را می‌گوید.",
-      "contextEn": "In «Is it all in my head?», the question is self-doubt: did I make all of it up? All widens the doubt and in my head names its source.",
+      "contextEn": "In “Is it all in my head?”, the question is self-doubt: did I make all of it up? All widens the doubt and in my head names its source.",
       "lineId": "line-20"
     },
     {
@@ -5543,7 +5543,7 @@
       "translationFa": "کسی دیگر",
       "translationEn": "Someone else.",
       "contextFa": "در «Someone else» و «Was I someone else?» و «Now you are someone else» یک عبارت سه بار با فاعلِ مختلف تکرار می‌شود و هر بار معنا عوض می‌شود: کسِ دیگر، کسِ دیگر بودم، تو کسِ دیگر شدی.",
-      "contextEn": "In «Someone else», «Was I someone else?» and «Now you are someone else», one phrase returns three times with a different subject and a different meaning each time.",
+      "contextEn": "In “Someone else”, “Was I someone else?” and “Now you are someone else”, one phrase returns three times with a different subject and a different meaning each time.",
       "lineId": "line-26"
     }
   ],
@@ -6336,7 +6336,7 @@
           "across",
           "اَکراس",
           {
-            "fa": "آن سوی؛ از عرضِ",
+            "fa": "آن سوی، از عرضِ",
             "en": "across"
           },
           "—"
@@ -7652,7 +7652,7 @@
       "skillEn": "Word matching",
       "promptFa": "هر واژه را به معنی وصل کن.",
       "promptEn": "Match each word to its meaning.",
-      "explanationFa": "معنی‌ها: apartment = آپارتمان؛ angel = فرشته؛ مجازاً عزیز و ارزشمند؛ leash = قلاده/بندِ مهار؛ picture = عکس؛ تصویر",
+      "explanationFa": "معنی‌ها: apartment = آپارتمان، angel = فرشته، مجازاً عزیز و ارزشمند، leash = قلاده/بندِ مهار، picture = عکس، تصویر",
       "explanationEn": "Meanings: apartment = apartment; a set of rooms to live in; angel = angel; a heavenly being; a cherished person figuratively; leash = leash; a lead used to control an animal; picture = picture; an image or photograph",
       "lineId": "line-1",
       "pairs": [
@@ -7666,7 +7666,7 @@
         {
           "id": "angel",
           "text": "angel",
-          "fa": "فرشته؛ مجازاً عزیز و ارزشمند",
+          "fa": "فرشته، مجازاً عزیز و ارزشمند",
           "en": "angel; a heavenly being; a cherished person figuratively",
           "lexemeId": "en:angel"
         },
@@ -7680,7 +7680,7 @@
         {
           "id": "picture",
           "text": "picture",
-          "fa": "عکس؛ تصویر",
+          "fa": "عکس، تصویر",
           "en": "picture; an image or photograph",
           "lexemeId": "en:picture"
         }
@@ -7722,7 +7722,7 @@
         }
       ],
       "correctId": "o-2",
-      "explanationFa": "سالخورده؛ این رابطه برای معنای بافتی است.",
+      "explanationFa": "سالخورده، این رابطه برای معنای بافتی است.",
       "explanationEn": "advanced in age. This relation is sense-specific.",
       "lineId": "line-9",
       "relatedLexemeIds": [
@@ -7759,7 +7759,7 @@
         }
       ],
       "correctId": "o-3",
-      "explanationFa": "مشابه؛ این رابطه برای معنای بافتی است.",
+      "explanationFa": "مشابه، این رابطه برای معنای بافتی است.",
       "explanationEn": "alike. This relation is sense-specific.",
       "lineId": "line-12",
       "relatedLexemeIds": [
@@ -7771,17 +7771,17 @@
     "vocabulary": [
       {
         "lexemeId": "en:young",
-        "reasonFa": "اصل ۲٫۱: صفتِ پایهٔ سن؛ در متن ۴ بار.",
+        "reasonFa": "اصل ۲٫۱: صفتِ پایهٔ سن، در متن ۴ بار.",
         "reasonEn": "§2.1: the core age adjective young; heard 4 times."
       },
       {
         "lexemeId": "en:wish",
-        "reasonFa": "اصل ۲٫۱: فعلِ پرکاربردِ آرزو؛ در متن ۲ بار.",
+        "reasonFa": "اصل ۲٫۱: فعلِ پرکاربردِ آرزو، در متن ۲ بار.",
         "reasonEn": "§2.1: the frequent verb wish; heard twice."
       },
       {
         "lexemeId": "en:seem",
-        "reasonFa": "اصل ۲٫۱: فعلِ پرکاربردِ «به نظر رسیدن»؛ در متن ۲ بار.",
+        "reasonFa": "اصل ۲٫۱: فعلِ پرکاربردِ «به نظر رسیدن»، در متن ۲ بار.",
         "reasonEn": "§2.1: the frequent verb seem; heard twice."
       },
       {
@@ -7791,56 +7791,56 @@
       },
       {
         "lexemeId": "en:different",
-        "reasonFa": "اصل ۲٫۱: صفتِ روزمرهٔ متفاوت؛ در متن ۲ بار.",
+        "reasonFa": "اصل ۲٫۱: صفتِ روزمرهٔ متفاوت، در متن ۲ بار.",
         "reasonEn": "§2.1: the everyday adjective different; heard twice."
       },
       {
         "lexemeId": "en:wear",
-        "reasonFa": "اصل ۲٫۱: فعلِ روزمرهٔ پوشیدن؛ در هر گفت‌وگوی روزانه.",
+        "reasonFa": "اصل ۲٫۱: فعلِ روزمرهٔ پوشیدن، در هر گفت‌وگوی روزانه.",
         "reasonEn": "§2.1: the everyday verb wear."
       },
       {
         "lexemeId": "en:party",
-        "reasonFa": "اصل ۲٫۱: اسمِ روزمرهٔ مهمانی؛ در هر گفت‌وگوی اجتماعی.",
+        "reasonFa": "اصل ۲٫۱: اسمِ روزمرهٔ مهمانی، در هر گفت‌وگوی اجتماعی.",
         "reasonEn": "§2.1: the everyday noun party."
       },
       {
         "lexemeId": "en:speak",
-        "reasonFa": "اصل ۲٫۱: فعلِ پایهٔ صحبت کردن؛ در speak to someone.",
+        "reasonFa": "اصل ۲٫۱: فعلِ پایهٔ صحبت کردن، در speak to someone.",
         "reasonEn": "§2.1: the core verb speak — speak to someone."
       },
       {
         "lexemeId": "en:myself",
-        "reasonFa": "اصل ۲٫۱: ضمیرِ انعکاسیِ پرکاربرد (myself)؛ الگوی گفتاریِ روزمره.",
+        "reasonFa": "اصل ۲٫۱: ضمیرِ انعکاسیِ پرکاربرد (myself)، الگوی گفتاریِ روزمره.",
         "reasonEn": "§2.1: the frequent reflexive myself — an everyday spoken pattern."
       },
       {
         "lexemeId": "en:than",
-        "reasonFa": "اصل ۲٫۱: واژهٔ مقایسه در younger than me؛ ساختِ هر مقایسه.",
+        "reasonFa": "اصل ۲٫۱: واژهٔ مقایسه در younger than me، ساختِ هر مقایسه.",
         "reasonEn": "§2.1: the comparison word in younger than me — part of every comparison."
       }
     ],
     "grammar": [
       {
         "grammarId": "habit",
-        "reasonFa": "اصل ۳: used to + پایه برای عادتِ گذشته؛ در I used to …؛ خطای رایج.",
+        "reasonFa": "اصل ۳: used to + پایه برای عادتِ گذشته، در I used to …، خطای رایج.",
         "reasonEn": "§3: used to plus base for past habits — a common error point."
       },
       {
         "grammarId": "comparison",
-        "reasonFa": "اصل ۳: مقایسهٔ صفت کوتاه (younger, hotter than)؛ الگوی روزمره.",
+        "reasonFa": "اصل ۳: مقایسهٔ صفت کوتاه (younger, hotter than)، الگوی روزمره.",
         "reasonEn": "§3: comparison of short adjectives — younger, hotter than."
       },
       {
         "grammarId": "regret",
-        "reasonFa": "اصل ۳: should have + اسم مفعول برای حسرت؛ الگوی پرکاربرد.",
+        "reasonFa": "اصل ۳: should have + اسم مفعول برای حسرت، الگوی پرکاربرد.",
         "reasonEn": "§3: should have plus past participle for regret — a common pattern."
       }
     ],
     "idioms": [
       {
         "idiomId": "past",
-        "reasonFa": "اصل ۴٫۱: move on یعنی از گذشته گذشتن؛ فعلِ عبارتیِ بسیار رایج.",
+        "reasonFa": "اصل ۴٫۱: move on یعنی از گذشته گذشتن، فعلِ عبارتیِ بسیار رایج.",
         "reasonEn": "§4.1: move on — a very common phrasal verb for moving past something."
       },
       {
@@ -7934,7 +7934,7 @@
             "tokens": [
               {
                 "surface": "Her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -7955,7 +7955,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -7996,7 +7996,7 @@
               },
               {
                 "surface": "were",
-                "translationFa": "بودی؛ بودند",
+                "translationFa": "بودی، بودند",
                 "translationEn": "were",
                 "lexemeId": "en:be"
               },
@@ -8054,7 +8054,7 @@
               },
               {
                 "surface": "used",
-                "translationFa": "استفاده کرد؛ used to عادت داشت",
+                "translationFa": "استفاده کرد، used to عادت داشت",
                 "translationEn": "used",
                 "lexemeId": "en:use-auxiliary"
               },
@@ -8169,7 +8169,7 @@
             "tokens": [
               {
                 "surface": "Her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -8242,7 +8242,7 @@
               },
               {
                 "surface": "them",
-                "translationFa": "آن‌ها را؛ به آن‌ها",
+                "translationFa": "آن‌ها را، به آن‌ها",
                 "translationEn": "them"
               },
               {
@@ -8316,7 +8316,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -8403,7 +8403,7 @@
             "tokens": [
               {
                 "surface": "Her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -8588,7 +8588,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -8657,7 +8657,7 @@
               },
               {
                 "surface": "X",
-                "translationFa": "ایکس؛ علامتِ ضربدر",
+                "translationFa": "ایکس، علامتِ ضربدر",
                 "translationEn": "the letter X; a mark"
               },
               {
@@ -8668,7 +8668,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -8744,7 +8744,7 @@
             "tokens": [
               {
                 "surface": "Some",
-                "translationFa": "چند؛ مقداری",
+                "translationFa": "چند، مقداری",
                 "translationEn": "some"
               },
               {
@@ -8754,7 +8754,7 @@
               },
               {
                 "surface": "were",
-                "translationFa": "بودی؛ بودند",
+                "translationFa": "بودی، بودند",
                 "translationEn": "were",
                 "lexemeId": "en:be"
               },
@@ -8891,7 +8891,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -8959,7 +8959,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -9010,7 +9010,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -9152,7 +9152,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -9317,7 +9317,7 @@
             "tokens": [
               {
                 "surface": "Her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -9373,7 +9373,7 @@
             "tokens": [
               {
                 "surface": "That",
-                "translationFa": "آن؛ که",
+                "translationFa": "آن، که",
                 "translationEn": "that"
               },
               {
@@ -9410,7 +9410,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -9575,7 +9575,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -9746,7 +9746,7 @@
               },
               {
                 "surface": "her.",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               }
             ]
@@ -9782,7 +9782,7 @@
               },
               {
                 "surface": "that",
-                "translationFa": "آن؛ که",
+                "translationFa": "آن، که",
                 "translationEn": "that"
               },
               {
@@ -9881,7 +9881,7 @@
               },
               {
                 "surface": "used",
-                "translationFa": "استفاده کرد؛ used to عادت داشت",
+                "translationFa": "استفاده کرد، used to عادت داشت",
                 "translationEn": "used",
                 "lexemeId": "en:use"
               },
@@ -9904,7 +9904,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -9933,7 +9933,7 @@
               },
               {
                 "surface": "leaving,",
-                "translationFa": "ترک کردن؛ رفتن",
+                "translationFa": "ترک کردن، رفتن",
                 "translationEn": "leaving"
               },
               {
@@ -9949,7 +9949,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -9989,7 +9989,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -10129,7 +10129,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -10164,12 +10164,12 @@
               },
               {
                 "surface": "once,",
-                "translationFa": "همین که؛ برای یک بار",
+                "translationFa": "همین که، برای یک بار",
                 "translationEn": "once"
               },
               {
                 "surface": "making",
-                "translationFa": "باعث شدن؛ موفق کردن",
+                "translationFa": "باعث شدن، موفق کردن",
                 "translationEn": "making"
               },
               {

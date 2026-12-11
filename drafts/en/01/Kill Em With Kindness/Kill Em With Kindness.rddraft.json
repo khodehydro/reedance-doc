@@ -8,7 +8,7 @@
   "level": "B2",
   "createdAt": "2026-11-27T21:04:31Z",
   "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
-  "notes": "منبع: مخزن فعلی، پوشهٔ en/01؛ نام خواننده از دستور کار و پوشه استنباط شد. همهٔ ۴۴ سطر اجراشوندهٔ فایل، با حفظ ترتیب و تکرار، آمده‌اند. سطر زبان دیگر وجود ندارد. املای Everyday در سطر خام ۱۸ (line-13) بدون ادعای تطبیق با منبع رسمی حفظ شده؛ تفاوت every day/everyday در گرامر توضیح داده شده است. mouth's یعنی mouth is. line-14 تا line-15 یک ساخت ناقص شعری با there is فهمیده‌شده است. line-18 تا line-19 و line-32 تا line-33 دو بخش یک جمله‌اند. before igniting مفعولِ فهمیده‌شده دارد؛ بازسازی‌های معیار فقط آموزشی‌اند. fall from grace و chasing our lies خوانش بافتی دارند؛ تطبیق شنیداری و تأیید نهایی تکرارها به اپراتور استودیو واگذار می‌شود. سطح داستان A2 است؛ چند واژهٔ دشوار نمایشگاه عمداً از واژه‌های آهنگ‌اند. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
+  "notes": "منبع: مخزن فعلی، پوشهٔ en/01، نام خواننده از دستور کار و پوشه استنباط شد. همهٔ ۴۴ سطر اجراشوندهٔ فایل، با حفظ ترتیب و تکرار، آمده‌اند. سطر زبان دیگر وجود ندارد. املای Everyday در سطر خام ۱۸ (line-13) بدون ادعای تطبیق با منبع رسمی حفظ شده، تفاوت every day/everyday در گرامر توضیح داده شده است. mouth's یعنی mouth is. line-14 تا line-15 یک ساخت ناقص شعری با there is فهمیده‌شده است. line-18 تا line-19 و line-32 تا line-33 دو بخش یک جمله‌اند. before igniting مفعولِ فهمیده‌شده دارد، بازسازی‌های معیار فقط آموزشی‌اند. fall from grace و chasing our lies خوانش بافتی دارند، تطبیق شنیداری و تأیید نهایی تکرارها به اپراتور استودیو واگذار می‌شود. سطح داستان A2 است، چند واژهٔ دشوار نمایشگاه عمداً از واژه‌های آهنگ‌اند. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/Kill Em With Kindness.txt",
@@ -52,13 +52,13 @@
         },
         {
           "surface": "be",
-          "translationFa": "باشد؛ بودن",
+          "translationFa": "باشد، بودن",
           "translationEn": "be",
           "lexemeId": "en:be"
         },
         {
           "surface": "a",
-          "translationFa": "یک؛ حرف تعریف نکره",
+          "translationFa": "یک، حرف تعریف نکره",
           "translationEn": "a (indefinite article)",
           "lexemeId": "en:a"
         },
@@ -152,7 +152,7 @@
         },
         {
           "surface": "don’t",
-          "translationFa": "نمیـ؛ do not، کمکیِ منفی",
+          "translationFa": "نمیـ، do not، کمکیِ منفی",
           "translationEn": "do not (negative auxiliary)",
           "lexemeId": "en:do"
         },
@@ -202,7 +202,7 @@
       "tokens": [
         {
           "surface": "Put",
-          "translationFa": "بگذار؛ قرار بده",
+          "translationFa": "بگذار، قرار بده",
           "translationEn": "put",
           "lexemeId": "en:put"
         },
@@ -220,25 +220,25 @@
         },
         {
           "surface": "weapons",
-          "translationFa": "سلاح‌ها؛ ابزارهای آسیب",
+          "translationFa": "سلاح‌ها، ابزارهای آسیب",
           "translationEn": "weapons",
           "lexemeId": "en:weapon"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ فاعلِ fight",
+          "translationFa": "تو، فاعلِ fight",
           "translationEn": "you (subject)",
           "lexemeId": "en:you"
         },
         {
           "surface": "fight",
-          "translationFa": "بجنگی؛ دعوا کنی",
+          "translationFa": "بجنگی، دعوا کنی",
           "translationEn": "fight; argue",
           "lexemeId": "en:fight"
         },
         {
           "surface": "with",
-          "translationFa": "با؛ به‌وسیلهٔ",
+          "translationFa": "با، به‌وسیلهٔ",
           "translationEn": "with; using",
           "lexemeId": "en:with"
         }
@@ -258,19 +258,19 @@
       "tokens": [
         {
           "surface": "Kill",
-          "translationFa": "بکش؛ کاربرد مجازی",
+          "translationFa": "بکش، کاربرد مجازی",
           "translationEn": "kill (figurative)",
           "lexemeId": "en:kill"
         },
         {
           "surface": "'em",
-          "translationFa": "آن‌ها را؛ کوتاه‌شدهٔ them",
+          "translationFa": "آن‌ها را، کوتاه‌شدهٔ them",
           "translationEn": "them (reduced form)",
           "lexemeId": "en:them"
         },
         {
           "surface": "with",
-          "translationFa": "با؛ به‌وسیلهٔ",
+          "translationFa": "با، به‌وسیلهٔ",
           "translationEn": "with; using",
           "lexemeId": "en:with"
         },
@@ -296,19 +296,19 @@
       "tokens": [
         {
           "surface": "Kill",
-          "translationFa": "بکش؛ کاربرد مجازی",
+          "translationFa": "بکش، کاربرد مجازی",
           "translationEn": "kill (figurative)",
           "lexemeId": "en:kill"
         },
         {
           "surface": "'em",
-          "translationFa": "آن‌ها را؛ کوتاه‌شدهٔ them",
+          "translationFa": "آن‌ها را، کوتاه‌شدهٔ them",
           "translationEn": "them (reduced form)",
           "lexemeId": "en:them"
         },
         {
           "surface": "with",
-          "translationFa": "با؛ به‌وسیلهٔ",
+          "translationFa": "با، به‌وسیلهٔ",
           "translationEn": "with; using",
           "lexemeId": "en:with"
         },
@@ -334,43 +334,43 @@
       "tokens": [
         {
           "surface": "Kill",
-          "translationFa": "بکش؛ کاربرد مجازی",
+          "translationFa": "بکش، کاربرد مجازی",
           "translationEn": "kill (figurative)",
           "lexemeId": "en:kill"
         },
         {
           "surface": "'em,",
-          "translationFa": "آن‌ها را؛ کوتاه‌شدهٔ them",
+          "translationFa": "آن‌ها را، کوتاه‌شدهٔ them",
           "translationEn": "them (reduced form)",
           "lexemeId": "en:them"
         },
         {
           "surface": "kill",
-          "translationFa": "بکش؛ کاربرد مجازی",
+          "translationFa": "بکش، کاربرد مجازی",
           "translationEn": "kill (figurative)",
           "lexemeId": "en:kill"
         },
         {
           "surface": "'em,",
-          "translationFa": "آن‌ها را؛ کوتاه‌شدهٔ them",
+          "translationFa": "آن‌ها را، کوتاه‌شدهٔ them",
           "translationEn": "them (reduced form)",
           "lexemeId": "en:them"
         },
         {
           "surface": "kill",
-          "translationFa": "بکش؛ کاربرد مجازی",
+          "translationFa": "بکش، کاربرد مجازی",
           "translationEn": "kill (figurative)",
           "lexemeId": "en:kill"
         },
         {
           "surface": "'em",
-          "translationFa": "آن‌ها را؛ کوتاه‌شدهٔ them",
+          "translationFa": "آن‌ها را، کوتاه‌شدهٔ them",
           "translationEn": "them (reduced form)",
           "lexemeId": "en:them"
         },
         {
           "surface": "with",
-          "translationFa": "با؛ به‌وسیلهٔ",
+          "translationFa": "با، به‌وسیلهٔ",
           "translationEn": "with; using",
           "lexemeId": "en:with"
         },
@@ -396,19 +396,19 @@
       "tokens": [
         {
           "surface": "Kill",
-          "translationFa": "بکش؛ کاربرد مجازی",
+          "translationFa": "بکش، کاربرد مجازی",
           "translationEn": "kill (figurative)",
           "lexemeId": "en:kill"
         },
         {
           "surface": "'em",
-          "translationFa": "آن‌ها را؛ کوتاه‌شدهٔ them",
+          "translationFa": "آن‌ها را، کوتاه‌شدهٔ them",
           "translationEn": "them (reduced form)",
           "lexemeId": "en:them"
         },
         {
           "surface": "with",
-          "translationFa": "با؛ به‌وسیلهٔ",
+          "translationFa": "با، به‌وسیلهٔ",
           "translationEn": "with; using",
           "lexemeId": "en:with"
         },
@@ -434,19 +434,19 @@
       "tokens": [
         {
           "surface": "Kill",
-          "translationFa": "بکش؛ کاربرد مجازی",
+          "translationFa": "بکش، کاربرد مجازی",
           "translationEn": "kill (figurative)",
           "lexemeId": "en:kill"
         },
         {
           "surface": "'em",
-          "translationFa": "آن‌ها را؛ کوتاه‌شدهٔ them",
+          "translationFa": "آن‌ها را، کوتاه‌شدهٔ them",
           "translationEn": "them (reduced form)",
           "lexemeId": "en:them"
         },
         {
           "surface": "with",
-          "translationFa": "با؛ به‌وسیلهٔ",
+          "translationFa": "با، به‌وسیلهٔ",
           "translationEn": "with; using",
           "lexemeId": "en:with"
         },
@@ -472,37 +472,37 @@
       "tokens": [
         {
           "surface": "Go",
-          "translationFa": "برو؛ در go ahead: ادامه بده",
+          "translationFa": "برو، در go ahead: ادامه بده",
           "translationEn": "go; proceed in go ahead",
           "lexemeId": "en:go"
         },
         {
           "surface": "ahead,",
-          "translationFa": "پیش؛ جزء go ahead",
+          "translationFa": "پیش، جزء go ahead",
           "translationEn": "ahead; forward",
           "lexemeId": "en:ahead"
         },
         {
           "surface": "go",
-          "translationFa": "برو؛ در go ahead: ادامه بده",
+          "translationFa": "برو، در go ahead: ادامه بده",
           "translationEn": "go; proceed in go ahead",
           "lexemeId": "en:go"
         },
         {
           "surface": "ahead,",
-          "translationFa": "پیش؛ جزء go ahead",
+          "translationFa": "پیش، جزء go ahead",
           "translationEn": "ahead; forward",
           "lexemeId": "en:ahead"
         },
         {
           "surface": "go",
-          "translationFa": "برو؛ در go ahead: ادامه بده",
+          "translationFa": "برو، در go ahead: ادامه بده",
           "translationEn": "go; proceed in go ahead",
           "lexemeId": "en:go"
         },
         {
           "surface": "ahead",
-          "translationFa": "پیش؛ جزء go ahead",
+          "translationFa": "پیش، جزء go ahead",
           "translationEn": "ahead; forward",
           "lexemeId": "en:ahead"
         },
@@ -528,25 +528,25 @@
       "tokens": [
         {
           "surface": "We’re",
-          "translationFa": "ما داریم؛ we are",
+          "translationFa": "ما داریم، we are",
           "translationEn": "we are",
           "lexemeId": "en:be"
         },
         {
           "surface": "running",
-          "translationFa": "در حال دویدن؛ در عبارت: رو به اتمام",
+          "translationFa": "در حال دویدن، در عبارت: رو به اتمام",
           "translationEn": "running",
           "lexemeId": "en:run"
         },
         {
           "surface": "out",
-          "translationFa": "بیرون؛ جزء فعل عبارتی",
+          "translationFa": "بیرون، جزء فعل عبارتی",
           "translationEn": "out (phrasal-verb particle)",
           "lexemeId": "en:out"
         },
         {
           "surface": "of",
-          "translationFa": "از؛ جزء run out of",
+          "translationFa": "از، جزء run out of",
           "translationEn": "of (part of run out of)",
           "lexemeId": "en:of"
         },
@@ -604,13 +604,13 @@
       "tokens": [
         {
           "surface": "Everyday",
-          "translationFa": "هر روز؛ در این سطر کاربرد قیدی",
+          "translationFa": "هر روز، در این سطر کاربرد قیدی",
           "translationEn": "every day (nonstandard spelling here)",
           "lexemeId": "en:everyday"
         },
         {
           "surface": "a",
-          "translationFa": "یک؛ حرف تعریف نکره",
+          "translationFa": "یک، حرف تعریف نکره",
           "translationEn": "a (indefinite article)",
           "lexemeId": "en:a"
         },
@@ -628,19 +628,19 @@
         },
         {
           "surface": "of",
-          "translationFa": "ـِ؛ بخشی از",
+          "translationFa": "ـِ، بخشی از",
           "translationEn": "of; part of",
           "lexemeId": "en:of"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ متممِ of",
+          "translationFa": "تو، متممِ of",
           "translationEn": "you (object of of)",
           "lexemeId": "en:you"
         },
         {
           "surface": "dies",
-          "translationFa": "از بین می‌رود؛ می‌میرد",
+          "translationFa": "از بین می‌رود، می‌میرد",
           "translationEn": "dies; fades",
           "lexemeId": "en:die"
         }
@@ -686,7 +686,7 @@
       "tokens": [
         {
           "surface": "You’re",
-          "translationFa": "تو هستی / داری؛ you are",
+          "translationFa": "تو هستی / داری، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -704,7 +704,7 @@
         },
         {
           "surface": "fight,",
-          "translationFa": "بجنگی؛ دعوا کنی",
+          "translationFa": "بجنگی، دعوا کنی",
           "translationEn": "fight; argue",
           "lexemeId": "en:fight"
         },
@@ -716,7 +716,7 @@
         },
         {
           "surface": "be",
-          "translationFa": "باشد؛ بودن",
+          "translationFa": "باشد، بودن",
           "translationEn": "be",
           "lexemeId": "en:be"
         },
@@ -742,7 +742,7 @@
       "tokens": [
         {
           "surface": "Your",
-          "translationFa": "ـِ تو؛ مال تو",
+          "translationFa": "ـِ تو، مال تو",
           "translationEn": "your",
           "lexemeId": "en:your"
         },
@@ -780,19 +780,19 @@
       "tokens": [
         {
           "surface": "Your",
-          "translationFa": "ـِ تو؛ مال تو",
+          "translationFa": "ـِ تو، مال تو",
           "translationEn": "your",
           "lexemeId": "en:your"
         },
         {
           "surface": "mouth's",
-          "translationFa": "دهانت است؛ mouth is",
+          "translationFa": "دهانت است، mouth is",
           "translationEn": "mouth is (contracted copula)",
           "lexemeId": "en:mouth"
         },
         {
           "surface": "a",
-          "translationFa": "یک؛ حرف تعریف نکره",
+          "translationFa": "یک، حرف تعریف نکره",
           "translationEn": "a (indefinite article)",
           "lexemeId": "en:a"
         },
@@ -856,19 +856,19 @@
       "tokens": [
         {
           "surface": "Was",
-          "translationFa": "بود؛ کمکیِ گذشتهٔ مجهول",
+          "translationFa": "بود، کمکیِ گذشتهٔ مجهول",
           "translationEn": "was (past passive auxiliary)",
           "lexemeId": "en:be"
         },
         {
           "surface": "ever",
-          "translationFa": "در هیچ زمانی؛ همراه no",
+          "translationFa": "در هیچ زمانی، همراه no",
           "translationEn": "ever; at any time",
           "lexemeId": "en:ever"
         },
         {
           "surface": "won",
-          "translationFa": "بُرده‌شده؛ به پیروزی رسیده",
+          "translationFa": "بُرده‌شده، به پیروزی رسیده",
           "translationEn": "won (past participle)",
           "lexemeId": "en:win"
         }
@@ -888,13 +888,13 @@
       "tokens": [
         {
           "surface": "Put",
-          "translationFa": "بگذار؛ قرار بده",
+          "translationFa": "بگذار، قرار بده",
           "translationEn": "put",
           "lexemeId": "en:put"
         },
         {
           "surface": "out",
-          "translationFa": "بیرون؛ جزء فعل عبارتی",
+          "translationFa": "بیرون، جزء فعل عبارتی",
           "translationEn": "out (phrasal-verb particle)",
           "lexemeId": "en:out"
         },
@@ -950,7 +950,7 @@
         },
         {
           "surface": "you’re",
-          "translationFa": "تو هستی / داری؛ you are",
+          "translationFa": "تو هستی / داری، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -976,19 +976,19 @@
       "tokens": [
         {
           "surface": "Kill",
-          "translationFa": "بکش؛ کاربرد مجازی",
+          "translationFa": "بکش، کاربرد مجازی",
           "translationEn": "kill (figurative)",
           "lexemeId": "en:kill"
         },
         {
           "surface": "'em",
-          "translationFa": "آن‌ها را؛ کوتاه‌شدهٔ them",
+          "translationFa": "آن‌ها را، کوتاه‌شدهٔ them",
           "translationEn": "them (reduced form)",
           "lexemeId": "en:them"
         },
         {
           "surface": "with",
-          "translationFa": "با؛ به‌وسیلهٔ",
+          "translationFa": "با، به‌وسیلهٔ",
           "translationEn": "with; using",
           "lexemeId": "en:with"
         },
@@ -1014,19 +1014,19 @@
       "tokens": [
         {
           "surface": "Kill",
-          "translationFa": "بکش؛ کاربرد مجازی",
+          "translationFa": "بکش، کاربرد مجازی",
           "translationEn": "kill (figurative)",
           "lexemeId": "en:kill"
         },
         {
           "surface": "'em",
-          "translationFa": "آن‌ها را؛ کوتاه‌شدهٔ them",
+          "translationFa": "آن‌ها را، کوتاه‌شدهٔ them",
           "translationEn": "them (reduced form)",
           "lexemeId": "en:them"
         },
         {
           "surface": "with",
-          "translationFa": "با؛ به‌وسیلهٔ",
+          "translationFa": "با، به‌وسیلهٔ",
           "translationEn": "with; using",
           "lexemeId": "en:with"
         },
@@ -1052,43 +1052,43 @@
       "tokens": [
         {
           "surface": "Kill",
-          "translationFa": "بکش؛ کاربرد مجازی",
+          "translationFa": "بکش، کاربرد مجازی",
           "translationEn": "kill (figurative)",
           "lexemeId": "en:kill"
         },
         {
           "surface": "'em,",
-          "translationFa": "آن‌ها را؛ کوتاه‌شدهٔ them",
+          "translationFa": "آن‌ها را، کوتاه‌شدهٔ them",
           "translationEn": "them (reduced form)",
           "lexemeId": "en:them"
         },
         {
           "surface": "kill",
-          "translationFa": "بکش؛ کاربرد مجازی",
+          "translationFa": "بکش، کاربرد مجازی",
           "translationEn": "kill (figurative)",
           "lexemeId": "en:kill"
         },
         {
           "surface": "'em,",
-          "translationFa": "آن‌ها را؛ کوتاه‌شدهٔ them",
+          "translationFa": "آن‌ها را، کوتاه‌شدهٔ them",
           "translationEn": "them (reduced form)",
           "lexemeId": "en:them"
         },
         {
           "surface": "kill",
-          "translationFa": "بکش؛ کاربرد مجازی",
+          "translationFa": "بکش، کاربرد مجازی",
           "translationEn": "kill (figurative)",
           "lexemeId": "en:kill"
         },
         {
           "surface": "'em",
-          "translationFa": "آن‌ها را؛ کوتاه‌شدهٔ them",
+          "translationFa": "آن‌ها را، کوتاه‌شدهٔ them",
           "translationEn": "them (reduced form)",
           "lexemeId": "en:them"
         },
         {
           "surface": "with",
-          "translationFa": "با؛ به‌وسیلهٔ",
+          "translationFa": "با، به‌وسیلهٔ",
           "translationEn": "with; using",
           "lexemeId": "en:with"
         },
@@ -1114,19 +1114,19 @@
       "tokens": [
         {
           "surface": "Kill",
-          "translationFa": "بکش؛ کاربرد مجازی",
+          "translationFa": "بکش، کاربرد مجازی",
           "translationEn": "kill (figurative)",
           "lexemeId": "en:kill"
         },
         {
           "surface": "'em",
-          "translationFa": "آن‌ها را؛ کوتاه‌شدهٔ them",
+          "translationFa": "آن‌ها را، کوتاه‌شدهٔ them",
           "translationEn": "them (reduced form)",
           "lexemeId": "en:them"
         },
         {
           "surface": "with",
-          "translationFa": "با؛ به‌وسیلهٔ",
+          "translationFa": "با، به‌وسیلهٔ",
           "translationEn": "with; using",
           "lexemeId": "en:with"
         },
@@ -1152,19 +1152,19 @@
       "tokens": [
         {
           "surface": "Kill",
-          "translationFa": "بکش؛ کاربرد مجازی",
+          "translationFa": "بکش، کاربرد مجازی",
           "translationEn": "kill (figurative)",
           "lexemeId": "en:kill"
         },
         {
           "surface": "'em",
-          "translationFa": "آن‌ها را؛ کوتاه‌شدهٔ them",
+          "translationFa": "آن‌ها را، کوتاه‌شدهٔ them",
           "translationEn": "them (reduced form)",
           "lexemeId": "en:them"
         },
         {
           "surface": "with",
-          "translationFa": "با؛ به‌وسیلهٔ",
+          "translationFa": "با، به‌وسیلهٔ",
           "translationEn": "with; using",
           "lexemeId": "en:with"
         },
@@ -1189,37 +1189,37 @@
       "tokens": [
         {
           "surface": "Go",
-          "translationFa": "برو؛ در go ahead: ادامه بده",
+          "translationFa": "برو، در go ahead: ادامه بده",
           "translationEn": "go; proceed in go ahead",
           "lexemeId": "en:go"
         },
         {
           "surface": "ahead,",
-          "translationFa": "پیش؛ جزء go ahead",
+          "translationFa": "پیش، جزء go ahead",
           "translationEn": "ahead; forward",
           "lexemeId": "en:ahead"
         },
         {
           "surface": "go",
-          "translationFa": "برو؛ در go ahead: ادامه بده",
+          "translationFa": "برو، در go ahead: ادامه بده",
           "translationEn": "go; proceed in go ahead",
           "lexemeId": "en:go"
         },
         {
           "surface": "ahead,",
-          "translationFa": "پیش؛ جزء go ahead",
+          "translationFa": "پیش، جزء go ahead",
           "translationEn": "ahead; forward",
           "lexemeId": "en:ahead"
         },
         {
           "surface": "go",
-          "translationFa": "برو؛ در go ahead: ادامه بده",
+          "translationFa": "برو، در go ahead: ادامه بده",
           "translationEn": "go; proceed in go ahead",
           "lexemeId": "en:go"
         },
         {
           "surface": "ahead",
-          "translationFa": "پیش؛ جزء go ahead",
+          "translationFa": "پیش، جزء go ahead",
           "translationEn": "ahead; forward",
           "lexemeId": "en:ahead"
         },
@@ -1245,25 +1245,25 @@
       "tokens": [
         {
           "surface": "Go",
-          "translationFa": "برو؛ در go ahead: ادامه بده",
+          "translationFa": "برو، در go ahead: ادامه بده",
           "translationEn": "go; proceed in go ahead",
           "lexemeId": "en:go"
         },
         {
           "surface": "ahead,",
-          "translationFa": "پیش؛ جزء go ahead",
+          "translationFa": "پیش، جزء go ahead",
           "translationEn": "ahead; forward",
           "lexemeId": "en:ahead"
         },
         {
           "surface": "go",
-          "translationFa": "برو؛ در go ahead: ادامه بده",
+          "translationFa": "برو، در go ahead: ادامه بده",
           "translationEn": "go; proceed in go ahead",
           "lexemeId": "en:go"
         },
         {
           "surface": "ahead",
-          "translationFa": "پیش؛ جزء go ahead",
+          "translationFa": "پیش، جزء go ahead",
           "translationEn": "ahead; forward",
           "lexemeId": "en:ahead"
         },
@@ -1289,25 +1289,25 @@
       "tokens": [
         {
           "surface": "Go",
-          "translationFa": "برو؛ در go ahead: ادامه بده",
+          "translationFa": "برو، در go ahead: ادامه بده",
           "translationEn": "go; proceed in go ahead",
           "lexemeId": "en:go"
         },
         {
           "surface": "ahead,",
-          "translationFa": "پیش؛ جزء go ahead",
+          "translationFa": "پیش، جزء go ahead",
           "translationEn": "ahead; forward",
           "lexemeId": "en:ahead"
         },
         {
           "surface": "go",
-          "translationFa": "برو؛ در go ahead: ادامه بده",
+          "translationFa": "برو، در go ahead: ادامه بده",
           "translationEn": "go; proceed in go ahead",
           "lexemeId": "en:go"
         },
         {
           "surface": "ahead",
-          "translationFa": "پیش؛ جزء go ahead",
+          "translationFa": "پیش، جزء go ahead",
           "translationEn": "ahead; forward",
           "lexemeId": "en:ahead"
         },
@@ -1333,7 +1333,7 @@
       "tokens": [
         {
           "surface": "Your",
-          "translationFa": "ـِ تو؛ مال تو",
+          "translationFa": "ـِ تو، مال تو",
           "translationEn": "your",
           "lexemeId": "en:your"
         },
@@ -1371,19 +1371,19 @@
       "tokens": [
         {
           "surface": "Your",
-          "translationFa": "ـِ تو؛ مال تو",
+          "translationFa": "ـِ تو، مال تو",
           "translationEn": "your",
           "lexemeId": "en:your"
         },
         {
           "surface": "mouth's",
-          "translationFa": "دهانت است؛ mouth is",
+          "translationFa": "دهانت است، mouth is",
           "translationEn": "mouth is (contracted copula)",
           "lexemeId": "en:mouth"
         },
         {
           "surface": "a",
-          "translationFa": "یک؛ حرف تعریف نکره",
+          "translationFa": "یک، حرف تعریف نکره",
           "translationEn": "a (indefinite article)",
           "lexemeId": "en:a"
         },
@@ -1441,19 +1441,19 @@
       "tokens": [
         {
           "surface": "Was",
-          "translationFa": "بود؛ کمکیِ گذشتهٔ مجهول",
+          "translationFa": "بود، کمکیِ گذشتهٔ مجهول",
           "translationEn": "was (past passive auxiliary)",
           "lexemeId": "en:be"
         },
         {
           "surface": "ever",
-          "translationFa": "در هیچ زمانی؛ همراه no",
+          "translationFa": "در هیچ زمانی، همراه no",
           "translationEn": "ever; at any time",
           "lexemeId": "en:ever"
         },
         {
           "surface": "won",
-          "translationFa": "بُرده‌شده؛ به پیروزی رسیده",
+          "translationFa": "بُرده‌شده، به پیروزی رسیده",
           "translationEn": "won (past participle)",
           "lexemeId": "en:win"
         }
@@ -1473,13 +1473,13 @@
       "tokens": [
         {
           "surface": "Put",
-          "translationFa": "بگذار؛ قرار بده",
+          "translationFa": "بگذار، قرار بده",
           "translationEn": "put",
           "lexemeId": "en:put"
         },
         {
           "surface": "out",
-          "translationFa": "بیرون؛ جزء فعل عبارتی",
+          "translationFa": "بیرون، جزء فعل عبارتی",
           "translationEn": "out (phrasal-verb particle)",
           "lexemeId": "en:out"
         },
@@ -1535,7 +1535,7 @@
         },
         {
           "surface": "you’re",
-          "translationFa": "تو هستی / داری؛ you are",
+          "translationFa": "تو هستی / داری، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -1561,19 +1561,19 @@
       "tokens": [
         {
           "surface": "Kill",
-          "translationFa": "بکش؛ کاربرد مجازی",
+          "translationFa": "بکش، کاربرد مجازی",
           "translationEn": "kill (figurative)",
           "lexemeId": "en:kill"
         },
         {
           "surface": "'em",
-          "translationFa": "آن‌ها را؛ کوتاه‌شدهٔ them",
+          "translationFa": "آن‌ها را، کوتاه‌شدهٔ them",
           "translationEn": "them (reduced form)",
           "lexemeId": "en:them"
         },
         {
           "surface": "with",
-          "translationFa": "با؛ به‌وسیلهٔ",
+          "translationFa": "با، به‌وسیلهٔ",
           "translationEn": "with; using",
           "lexemeId": "en:with"
         },
@@ -1599,19 +1599,19 @@
       "tokens": [
         {
           "surface": "Kill",
-          "translationFa": "بکش؛ کاربرد مجازی",
+          "translationFa": "بکش، کاربرد مجازی",
           "translationEn": "kill (figurative)",
           "lexemeId": "en:kill"
         },
         {
           "surface": "'em",
-          "translationFa": "آن‌ها را؛ کوتاه‌شدهٔ them",
+          "translationFa": "آن‌ها را، کوتاه‌شدهٔ them",
           "translationEn": "them (reduced form)",
           "lexemeId": "en:them"
         },
         {
           "surface": "with",
-          "translationFa": "با؛ به‌وسیلهٔ",
+          "translationFa": "با، به‌وسیلهٔ",
           "translationEn": "with; using",
           "lexemeId": "en:with"
         },
@@ -1637,43 +1637,43 @@
       "tokens": [
         {
           "surface": "Kill",
-          "translationFa": "بکش؛ کاربرد مجازی",
+          "translationFa": "بکش، کاربرد مجازی",
           "translationEn": "kill (figurative)",
           "lexemeId": "en:kill"
         },
         {
           "surface": "'em,",
-          "translationFa": "آن‌ها را؛ کوتاه‌شدهٔ them",
+          "translationFa": "آن‌ها را، کوتاه‌شدهٔ them",
           "translationEn": "them (reduced form)",
           "lexemeId": "en:them"
         },
         {
           "surface": "kill",
-          "translationFa": "بکش؛ کاربرد مجازی",
+          "translationFa": "بکش، کاربرد مجازی",
           "translationEn": "kill (figurative)",
           "lexemeId": "en:kill"
         },
         {
           "surface": "'em,",
-          "translationFa": "آن‌ها را؛ کوتاه‌شدهٔ them",
+          "translationFa": "آن‌ها را، کوتاه‌شدهٔ them",
           "translationEn": "them (reduced form)",
           "lexemeId": "en:them"
         },
         {
           "surface": "kill",
-          "translationFa": "بکش؛ کاربرد مجازی",
+          "translationFa": "بکش، کاربرد مجازی",
           "translationEn": "kill (figurative)",
           "lexemeId": "en:kill"
         },
         {
           "surface": "'em",
-          "translationFa": "آن‌ها را؛ کوتاه‌شدهٔ them",
+          "translationFa": "آن‌ها را، کوتاه‌شدهٔ them",
           "translationEn": "them (reduced form)",
           "lexemeId": "en:them"
         },
         {
           "surface": "with",
-          "translationFa": "با؛ به‌وسیلهٔ",
+          "translationFa": "با، به‌وسیلهٔ",
           "translationEn": "with; using",
           "lexemeId": "en:with"
         },
@@ -1699,19 +1699,19 @@
       "tokens": [
         {
           "surface": "Kill",
-          "translationFa": "بکش؛ کاربرد مجازی",
+          "translationFa": "بکش، کاربرد مجازی",
           "translationEn": "kill (figurative)",
           "lexemeId": "en:kill"
         },
         {
           "surface": "'em",
-          "translationFa": "آن‌ها را؛ کوتاه‌شدهٔ them",
+          "translationFa": "آن‌ها را، کوتاه‌شدهٔ them",
           "translationEn": "them (reduced form)",
           "lexemeId": "en:them"
         },
         {
           "surface": "with",
-          "translationFa": "با؛ به‌وسیلهٔ",
+          "translationFa": "با، به‌وسیلهٔ",
           "translationEn": "with; using",
           "lexemeId": "en:with"
         },
@@ -1737,19 +1737,19 @@
       "tokens": [
         {
           "surface": "Kill",
-          "translationFa": "بکش؛ کاربرد مجازی",
+          "translationFa": "بکش، کاربرد مجازی",
           "translationEn": "kill (figurative)",
           "lexemeId": "en:kill"
         },
         {
           "surface": "'em",
-          "translationFa": "آن‌ها را؛ کوتاه‌شدهٔ them",
+          "translationFa": "آن‌ها را، کوتاه‌شدهٔ them",
           "translationEn": "them (reduced form)",
           "lexemeId": "en:them"
         },
         {
           "surface": "with",
-          "translationFa": "با؛ به‌وسیلهٔ",
+          "translationFa": "با، به‌وسیلهٔ",
           "translationEn": "with; using",
           "lexemeId": "en:with"
         },
@@ -1775,37 +1775,37 @@
       "tokens": [
         {
           "surface": "Go",
-          "translationFa": "برو؛ در go ahead: ادامه بده",
+          "translationFa": "برو، در go ahead: ادامه بده",
           "translationEn": "go; proceed in go ahead",
           "lexemeId": "en:go"
         },
         {
           "surface": "ahead,",
-          "translationFa": "پیش؛ جزء go ahead",
+          "translationFa": "پیش، جزء go ahead",
           "translationEn": "ahead; forward",
           "lexemeId": "en:ahead"
         },
         {
           "surface": "go",
-          "translationFa": "برو؛ در go ahead: ادامه بده",
+          "translationFa": "برو، در go ahead: ادامه بده",
           "translationEn": "go; proceed in go ahead",
           "lexemeId": "en:go"
         },
         {
           "surface": "ahead,",
-          "translationFa": "پیش؛ جزء go ahead",
+          "translationFa": "پیش، جزء go ahead",
           "translationEn": "ahead; forward",
           "lexemeId": "en:ahead"
         },
         {
           "surface": "go",
-          "translationFa": "برو؛ در go ahead: ادامه بده",
+          "translationFa": "برو، در go ahead: ادامه بده",
           "translationEn": "go; proceed in go ahead",
           "lexemeId": "en:go"
         },
         {
           "surface": "ahead",
-          "translationFa": "پیش؛ جزء go ahead",
+          "translationFa": "پیش، جزء go ahead",
           "translationEn": "ahead; forward",
           "lexemeId": "en:ahead"
         },
@@ -1831,25 +1831,25 @@
       "tokens": [
         {
           "surface": "Go",
-          "translationFa": "برو؛ در go ahead: ادامه بده",
+          "translationFa": "برو، در go ahead: ادامه بده",
           "translationEn": "go; proceed in go ahead",
           "lexemeId": "en:go"
         },
         {
           "surface": "ahead,",
-          "translationFa": "پیش؛ جزء go ahead",
+          "translationFa": "پیش، جزء go ahead",
           "translationEn": "ahead; forward",
           "lexemeId": "en:ahead"
         },
         {
           "surface": "go",
-          "translationFa": "برو؛ در go ahead: ادامه بده",
+          "translationFa": "برو، در go ahead: ادامه بده",
           "translationEn": "go; proceed in go ahead",
           "lexemeId": "en:go"
         },
         {
           "surface": "ahead",
-          "translationFa": "پیش؛ جزء go ahead",
+          "translationFa": "پیش، جزء go ahead",
           "translationEn": "ahead; forward",
           "lexemeId": "en:ahead"
         },
@@ -1875,25 +1875,25 @@
       "tokens": [
         {
           "surface": "Go",
-          "translationFa": "برو؛ در go ahead: ادامه بده",
+          "translationFa": "برو، در go ahead: ادامه بده",
           "translationEn": "go; proceed in go ahead",
           "lexemeId": "en:go"
         },
         {
           "surface": "ahead,",
-          "translationFa": "پیش؛ جزء go ahead",
+          "translationFa": "پیش، جزء go ahead",
           "translationEn": "ahead; forward",
           "lexemeId": "en:ahead"
         },
         {
           "surface": "go",
-          "translationFa": "برو؛ در go ahead: ادامه بده",
+          "translationFa": "برو، در go ahead: ادامه بده",
           "translationEn": "go; proceed in go ahead",
           "lexemeId": "en:go"
         },
         {
           "surface": "ahead",
-          "translationFa": "پیش؛ جزء go ahead",
+          "translationFa": "پیش، جزء go ahead",
           "translationEn": "ahead; forward",
           "lexemeId": "en:ahead"
         },
@@ -1919,25 +1919,25 @@
       "tokens": [
         {
           "surface": "Go",
-          "translationFa": "برو؛ در go ahead: ادامه بده",
+          "translationFa": "برو، در go ahead: ادامه بده",
           "translationEn": "go; proceed in go ahead",
           "lexemeId": "en:go"
         },
         {
           "surface": "ahead,",
-          "translationFa": "پیش؛ جزء go ahead",
+          "translationFa": "پیش، جزء go ahead",
           "translationEn": "ahead; forward",
           "lexemeId": "en:ahead"
         },
         {
           "surface": "go",
-          "translationFa": "برو؛ در go ahead: ادامه بده",
+          "translationFa": "برو، در go ahead: ادامه بده",
           "translationEn": "go; proceed in go ahead",
           "lexemeId": "en:go"
         },
         {
           "surface": "ahead",
-          "translationFa": "پیش؛ جزء go ahead",
+          "translationFa": "پیش، جزء go ahead",
           "translationEn": "ahead; forward",
           "lexemeId": "en:ahead"
         },
@@ -1961,7 +1961,7 @@
       "lexemeId": "en:the",
       "lemma": "the",
       "normalizedKey": "the",
-      "translationFa": "حرف تعریف معین؛ آنِ مشخص",
+      "translationFa": "حرف تعریف معین، آنِ مشخص",
       "translationEn": "the specific or already known",
       "ipa": "/ðə/",
       "faReading": "ذِ",
@@ -1978,7 +1978,7 @@
       "lexemeId": "en:world",
       "lemma": "world",
       "normalizedKey": "world",
-      "translationFa": "دنیا؛ جهان",
+      "translationFa": "دنیا، جهان",
       "translationEn": "the world; the earth and its people",
       "ipa": "/wɝld/",
       "faReading": "وِرلد",
@@ -1994,10 +1994,10 @@
       "synonyms": [
         {
           "text": "realm",
-          "translationFa": "دنیا؛ حوزه",
+          "translationFa": "دنیا، حوزه",
           "translationEn": "a sphere of life or experience",
           "faReading": "رِلم",
-          "noteFa": "برای دنیای تجربهٔ راوی؛ نه هم‌معنیِ دقیقِ کرهٔ زمین.",
+          "noteFa": "برای دنیای تجربهٔ راوی، نه هم‌معنیِ دقیقِ کرهٔ زمین.",
           "noteEn": "For a world of experience, not an exact synonym for Earth."
         }
       ]
@@ -2006,7 +2006,7 @@
       "lexemeId": "en:can",
       "lemma": "can",
       "normalizedKey": "can",
-      "translationFa": "ممکن است؛ توانستن",
+      "translationFa": "ممکن است، توانستن",
       "translationEn": "can; be able to; sometimes be",
       "ipa": "/kæn/",
       "faReading": "کَن",
@@ -2023,7 +2023,7 @@
       "lexemeId": "en:be",
       "lemma": "be",
       "normalizedKey": "be",
-      "translationFa": "بودن؛ است؛ سازندهٔ استمراری و مجهول",
+      "translationFa": "بودن، است، سازندهٔ استمراری و مجهول",
       "translationEn": "be; exist; form continuous and passive constructions",
       "ipa": "/biː/",
       "faReading": "بی",
@@ -2040,7 +2040,7 @@
       "lexemeId": "en:a",
       "lemma": "a",
       "normalizedKey": "a",
-      "translationFa": "یک؛ حرف تعریف نکره",
+      "translationFa": "یک، حرف تعریف نکره",
       "translationEn": "a; an unspecified single thing",
       "ipa": "/ə/",
       "faReading": "اِ",
@@ -2057,7 +2057,7 @@
       "lexemeId": "en:nasty",
       "lemma": "nasty",
       "normalizedKey": "nasty",
-      "translationFa": "ناخوشایند؛ بدجنس؛ زننده",
+      "translationFa": "ناخوشایند، بدجنس، زننده",
       "translationEn": "unpleasant; unkind; nasty",
       "ipa": "/ˈnæsti/",
       "faReading": "نَستی",
@@ -2092,7 +2092,7 @@
       "lexemeId": "en:place",
       "lemma": "place",
       "normalizedKey": "place",
-      "translationFa": "جا؛ مکان؛ موقعیت",
+      "translationFa": "جا، مکان، موقعیت",
       "translationEn": "place; location; position",
       "ipa": "/pleɪs/",
       "faReading": "پلِیس",
@@ -2108,10 +2108,10 @@
       "synonyms": [
         {
           "text": "location",
-          "translationFa": "جا؛ مکان",
+          "translationFa": "جا، مکان",
           "translationEn": "a particular position or area",
           "faReading": "لوکِیشِن",
-          "noteFa": "برای place مکانی؛ world as a place استعاری هم هست.",
+          "noteFa": "برای place مکانی، world as a place استعاری هم هست.",
           "noteEn": "For spatial place; the world as a place can also be figurative."
         }
       ]
@@ -2120,7 +2120,7 @@
       "lexemeId": "en:you",
       "lemma": "you",
       "normalizedKey": "you",
-      "translationFa": "تو؛ شما؛ تو را؛ شما را",
+      "translationFa": "تو، شما، تو را، شما را",
       "translationEn": "you; singular or plural, subject or object",
       "ipa": "/juː/",
       "faReading": "یو",
@@ -2137,7 +2137,7 @@
       "lexemeId": "en:know",
       "lemma": "know",
       "normalizedKey": "know",
-      "translationFa": "دانستن؛ شناختن",
+      "translationFa": "دانستن، شناختن",
       "translationEn": "know; be aware of; be acquainted with",
       "ipa": "/noʊ/",
       "faReading": "نو",
@@ -2240,7 +2240,7 @@
           "translationFa": "فهمیدن",
           "translationEn": "grasp or be aware of",
           "faReading": "آندِرستَند",
-          "noteFa": "understand بر درک تأکید دارد؛ know می‌تواند آشناییِ شخصی هم باشد.",
+          "noteFa": "understand بر درک تأکید دارد، know می‌تواند آشناییِ شخصی هم باشد.",
           "noteEn": "Understand stresses comprehension; know may also mean personal acquaintance."
         }
       ]
@@ -2249,7 +2249,7 @@
       "lexemeId": "en:it",
       "lemma": "it",
       "normalizedKey": "it",
-      "translationFa": "آن؛ این موضوع",
+      "translationFa": "آن، این موضوع",
       "translationEn": "it; the thing or situation already mentioned",
       "ipa": "/ɪt/",
       "faReading": "ایت",
@@ -2283,7 +2283,7 @@
       "lexemeId": "en:yeah",
       "lemma": "yeah",
       "normalizedKey": "yeah",
-      "translationFa": "آره؛ بلهٔ خودمانی",
+      "translationFa": "آره، بلهٔ خودمانی",
       "translationEn": "yeah; informal yes",
       "ipa": "/jæ/",
       "faReading": "یَـه",
@@ -2317,7 +2317,7 @@
       "lexemeId": "en:do",
       "lemma": "do",
       "normalizedKey": "do",
-      "translationFa": "کمکیِ منفی‌سازی حال؛ انجام دادن",
+      "translationFa": "کمکیِ منفی‌سازی حال، انجام دادن",
       "translationEn": "auxiliary for present negatives and questions; do",
       "ipa": "/duː/",
       "faReading": "دو",
@@ -2334,7 +2334,7 @@
       "lexemeId": "en:have",
       "lemma": "have",
       "normalizedKey": "have",
-      "translationFa": "در have to: مجبور بودن؛ داشتن",
+      "translationFa": "در have to: مجبور بودن، داشتن",
       "translationEn": "have to: be obliged to; have: possess",
       "ipa": "/hæv/",
       "faReading": "هَو",
@@ -2351,7 +2351,7 @@
       "lexemeId": "en:to",
       "lemma": "to",
       "normalizedKey": "to",
-      "translationFa": "نشانهٔ مصدر؛ به",
+      "translationFa": "نشانهٔ مصدر، به",
       "translationEn": "infinitive marker; to",
       "ipa": "/tə/",
       "faReading": "تِ",
@@ -2368,7 +2368,7 @@
       "lexemeId": "en:fall",
       "lemma": "fall",
       "normalizedKey": "fall",
-      "translationFa": "افتادن؛ سقوط کردن؛ از دست دادن جایگاه",
+      "translationFa": "افتادن، سقوط کردن، از دست دادن جایگاه",
       "translationEn": "fall; drop; lose a position",
       "ipa": "/fɔl/",
       "faReading": "فال",
@@ -2459,7 +2459,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-3 عبارت منفی don’t have to fall آمده است. خود fall بعد از to تغییر نمی‌کند؛ have صرف می‌شود.",
+          "introFa": "در line-3 عبارت منفی don’t have to fall آمده است. خود fall بعد از to تغییر نمی‌کند، have صرف می‌شود.",
           "introEn": "Line-3 has don’t have to fall. Fall stays in the base form after to; have carries person marking.",
           "footerFa": "شکل‌های اصلی: fall – fell – fallen.",
           "footerEn": "Principal parts: fall – fell – fallen."
@@ -2471,7 +2471,7 @@
           "translationFa": "تنزل کردن",
           "translationEn": "lose standing or esteem",
           "faReading": "دیکلاین",
-          "noteFa": "برای fall from grace؛ decline عمومی‌تر است و لزوماً سقوطِ اخلاقی نیست.",
+          "noteFa": "برای fall from grace، decline عمومی‌تر است و لزوماً سقوطِ اخلاقی نیست.",
           "noteEn": "For fall from grace; decline is broader and need not imply moral failure."
         }
       ]
@@ -2480,7 +2480,7 @@
       "lexemeId": "en:from",
       "lemma": "from",
       "normalizedKey": "from",
-      "translationFa": "از؛ از مبدأِ",
+      "translationFa": "از، از مبدأِ",
       "translationEn": "from; starting at or leaving",
       "ipa": "/frəm/",
       "faReading": "فرِم",
@@ -2497,7 +2497,7 @@
       "lexemeId": "en:grace",
       "lemma": "grace",
       "normalizedKey": "grace",
-      "translationFa": "خوش‌نامی و مقبولیت؛ لطف؛ وقار",
+      "translationFa": "خوش‌نامی و مقبولیت، لطف، وقار",
       "translationEn": "favor or approval; grace; elegance",
       "ipa": "/ɡreɪs/",
       "faReading": "گرِیس",
@@ -2515,7 +2515,7 @@
       "lexemeId": "en:put",
       "lemma": "put",
       "normalizedKey": "put",
-      "translationFa": "گذاشتن؛ قرار دادن",
+      "translationFa": "گذاشتن، قرار دادن",
       "translationEn": "put; place something somewhere",
       "ipa": "/pʊt/",
       "faReading": "پوت",
@@ -2606,7 +2606,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-4 شکل پایهٔ put امر به مخاطب است. انگلیسی امرِ صرف‌شده برای شش شخص ندارد؛ ردیف‌های دیگر ساخت‌های let را نشان می‌دهند.",
+          "introFa": "در line-4 شکل پایهٔ put امر به مخاطب است. انگلیسی امرِ صرف‌شده برای شش شخص ندارد، ردیف‌های دیگر ساخت‌های let را نشان می‌دهند.",
           "introEn": "At line-4, put is a second-person imperative. English has no six-person imperative conjugation; other persons use let constructions.",
           "footerFa": "شکل‌های اصلی: put – put – put",
           "footerEn": "Principal parts: put – put – put"
@@ -2618,7 +2618,7 @@
           "translationFa": "زمین گذاشتن",
           "translationEn": "put something down",
           "faReading": "لِی",
-          "noteFa": "برای put down the weapons؛ put out در همین متن یعنی extinguish.",
+          "noteFa": "برای put down the weapons، put out در همین متن یعنی extinguish.",
           "noteEn": "For put down weapons; put out separately means extinguish."
         },
         {
@@ -2626,7 +2626,7 @@
           "translationFa": "خاموش کردن",
           "translationEn": "put out a fire",
           "faReading": "ایکستینگوئیش",
-          "noteFa": "فقط برای put out the fire؛ out در بازگویی حذف می‌شود.",
+          "noteFa": "فقط برای put out the fire، out در بازگویی حذف می‌شود.",
           "noteEn": "Only for put out the fire; omit out in this paraphrase."
         }
       ]
@@ -2635,7 +2635,7 @@
       "lexemeId": "en:down",
       "lemma": "down",
       "normalizedKey": "down",
-      "translationFa": "پایین؛ بر زمین",
+      "translationFa": "پایین، بر زمین",
       "translationEn": "down; toward a lower position",
       "ipa": "/daʊn/",
       "faReading": "داوْن",
@@ -2653,7 +2653,7 @@
           "translationFa": "بالا",
           "translationEn": "toward a higher level",
           "faReading": "آپ",
-          "noteFa": "تقابلِ سطح/جهت است؛ به‌تنهایی معادلِ مخالفِ همهٔ افعالِ عبارتی نیست.",
+          "noteFa": "تقابلِ سطح/جهت است، به‌تنهایی معادلِ مخالفِ همهٔ افعالِ عبارتی نیست.",
           "noteEn": "A level/direction contrast, not an opposite for every phrasal construction."
         }
       ]
@@ -2662,7 +2662,7 @@
       "lexemeId": "en:weapon",
       "lemma": "weapon",
       "normalizedKey": "weapon",
-      "translationFa": "سلاح؛ ابزار آسیب‌رساندن",
+      "translationFa": "سلاح، ابزار آسیب‌رساندن",
       "translationEn": "weapon; something used to cause harm",
       "ipa": "/ˈwɛpən/",
       "faReading": "وِپِن",
@@ -2680,7 +2680,7 @@
       "lexemeId": "en:fight",
       "lemma": "fight",
       "normalizedKey": "fight",
-      "translationFa": "جنگیدن؛ دعوا کردن؛ مبارزه کردن",
+      "translationFa": "جنگیدن، دعوا کردن، مبارزه کردن",
       "translationEn": "fight; argue; struggle against",
       "ipa": "/faɪt/",
       "faReading": "فایت",
@@ -2854,7 +2854,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شکل fighting در line-21 آمده است؛ در chasing، فاعل و فعل کمکی از سطر قبلی فهمیده می‌شوند.",
+          "introFa": "شکل fighting در line-21 آمده است، در chasing، فاعل و فعل کمکی از سطر قبلی فهمیده می‌شوند.",
           "introEn": "fighting occurs at line-21; chasing shares its understood subject and auxiliary with the preceding line.",
           "footerFa": "شکل‌های اصلی: fight – fought – fought",
           "footerEn": "Principal parts: fight – fought – fought"
@@ -2863,10 +2863,10 @@
       "synonyms": [
         {
           "text": "struggle",
-          "translationFa": "مبارزه کردن؛ تقلا کردن",
+          "translationFa": "مبارزه کردن، تقلا کردن",
           "translationEn": "make strenuous efforts against something",
           "faReading": "اِسترَگِل",
-          "noteFa": "در مبارزهٔ عاطفی مناسب است؛ لزوماً درگیریِ جسمی نیست.",
+          "noteFa": "در مبارزهٔ عاطفی مناسب است، لزوماً درگیریِ جسمی نیست.",
           "noteEn": "Fits emotional struggle without requiring physical combat."
         }
       ]
@@ -2875,7 +2875,7 @@
       "lexemeId": "en:with",
       "lemma": "with",
       "normalizedKey": "with",
-      "translationFa": "با؛ به‌وسیلهٔ",
+      "translationFa": "با، به‌وسیلهٔ",
       "translationEn": "with; together with; using",
       "ipa": "/wɪð/",
       "faReading": "ویذ",
@@ -2892,7 +2892,7 @@
       "lexemeId": "en:kill",
       "lemma": "kill",
       "normalizedKey": "kill",
-      "translationFa": "کشتن؛ در این اصطلاح: خنثی‌کردن بدرفتاری",
+      "translationFa": "کشتن، در این اصطلاح: خنثی‌کردن بدرفتاری",
       "translationEn": "kill; here, disarm hostility through kindness",
       "ipa": "/kɪl/",
       "faReading": "کیل",
@@ -2983,7 +2983,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-5 شکل پایهٔ kill امر به مخاطب است. انگلیسی امرِ صرف‌شده برای شش شخص ندارد؛ ردیف‌های دیگر ساخت‌های let را نشان می‌دهند.",
+          "introFa": "در line-5 شکل پایهٔ kill امر به مخاطب است. انگلیسی امرِ صرف‌شده برای شش شخص ندارد، ردیف‌های دیگر ساخت‌های let را نشان می‌دهند.",
           "introEn": "At line-5, kill is a second-person imperative. English has no six-person imperative conjugation; other persons use let constructions.",
           "footerFa": "شکل‌های اصلی: kill – killed – killed (regular)",
           "footerEn": "Principal parts: kill – killed – killed (regular)"
@@ -2995,7 +2995,7 @@
           "translationFa": "خصومت را خنثی کردن",
           "translationEn": "neutralize someone’s hostility",
           "faReading": "دیس‌آرم",
-          "noteFa": "برای کلِ kill them with kindness؛ معنای بافتی، نه قتل و نه خلع سلاحِ قطعیِ فیزیکی.",
+          "noteFa": "برای کلِ kill them with kindness، معنای بافتی، نه قتل و نه خلع سلاحِ قطعیِ فیزیکی.",
           "noteEn": "For the whole kindness idiom; figurative neutralization, not killing or established physical disarming."
         }
       ]
@@ -3004,7 +3004,7 @@
       "lexemeId": "en:them",
       "lemma": "them",
       "normalizedKey": "them",
-      "translationFa": "آن‌ها را؛ به آن‌ها",
+      "translationFa": "آن‌ها را، به آن‌ها",
       "translationEn": "them; third-person plural object",
       "ipa": "/ðɛm/",
       "faReading": "ذِم",
@@ -3013,7 +3013,7 @@
       "tone": "amber",
       "example": {
         "text": "The keys are here; please take them.",
-        "translationFa": "کلیدها اینجاست؛ لطفاً آن‌ها را بردار.",
+        "translationFa": "کلیدها اینجاست، لطفاً آن‌ها را بردار.",
         "translationEn": "The keys are here; please take them."
       }
     },
@@ -3021,7 +3021,7 @@
       "lexemeId": "en:kindness",
       "lemma": "kindness",
       "normalizedKey": "kindness",
-      "translationFa": "مهربانی؛ لطف",
+      "translationFa": "مهربانی، لطف",
       "translationEn": "kindness; considerate and helpful behavior",
       "ipa": "/ˈkaɪndnəs/",
       "faReading": "کایندْنِس",
@@ -3037,10 +3037,10 @@
       "synonyms": [
         {
           "text": "compassion",
-          "translationFa": "دلسوزی؛ مهربانی",
+          "translationFa": "دلسوزی، مهربانی",
           "translationEn": "sympathetic concern for others",
           "faReading": "کِمپَشِن",
-          "noteFa": "بر درکِ رنجِ دیگری تأکید دارد؛ kindness عام‌تر است.",
+          "noteFa": "بر درکِ رنجِ دیگری تأکید دارد، kindness عام‌تر است.",
           "noteEn": "Emphasizes others’ suffering; kindness is broader."
         }
       ],
@@ -3057,7 +3057,7 @@
       "lexemeId": "en:go",
       "lemma": "go",
       "normalizedKey": "go",
-      "translationFa": "رفتن؛ در go ahead: ادامه دادن",
+      "translationFa": "رفتن، در go ahead: ادامه دادن",
       "translationEn": "go; move; proceed in go ahead",
       "ipa": "/ɡoʊ/",
       "faReading": "گو",
@@ -3148,7 +3148,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-10 شکل پایهٔ go امر به مخاطب است. انگلیسی امرِ صرف‌شده برای شش شخص ندارد؛ ردیف‌های دیگر ساخت‌های let را نشان می‌دهند.",
+          "introFa": "در line-10 شکل پایهٔ go امر به مخاطب است. انگلیسی امرِ صرف‌شده برای شش شخص ندارد، ردیف‌های دیگر ساخت‌های let را نشان می‌دهند.",
           "introEn": "At line-10, go is a second-person imperative. English has no six-person imperative conjugation; other persons use let constructions.",
           "footerFa": "شکل‌های اصلی: go – went – gone",
           "footerEn": "Principal parts: go – went – gone"
@@ -3157,10 +3157,10 @@
       "synonyms": [
         {
           "text": "proceed",
-          "translationFa": "پیش رفتن؛ ادامه دادن",
+          "translationFa": "پیش رفتن، ادامه دادن",
           "translationEn": "continue or move forward",
           "faReading": "پرِسید",
-          "noteFa": "برای go on/ahead یا پیشرفت؛ برای going to آینده جایگزین نیست.",
+          "noteFa": "برای go on/ahead یا پیشرفت، برای going to آینده جایگزین نیست.",
           "noteEn": "For go on/ahead or progress, not future going to."
         }
       ]
@@ -3169,7 +3169,7 @@
       "lexemeId": "en:ahead",
       "lemma": "ahead",
       "normalizedKey": "ahead",
-      "translationFa": "جلو؛ پیش؛ در go ahead: ادامه بده",
+      "translationFa": "جلو، پیش، در go ahead: ادامه بده",
       "translationEn": "ahead; forward; on with an action",
       "ipa": "/əˈhɛd/",
       "faReading": "اِهِد",
@@ -3196,7 +3196,7 @@
       "lexemeId": "en:now",
       "lemma": "now",
       "normalizedKey": "now",
-      "translationFa": "حالا؛ اکنون",
+      "translationFa": "حالا، اکنون",
       "translationEn": "now; at the present time",
       "ipa": "/naʊ/",
       "faReading": "ناو",
@@ -3214,7 +3214,7 @@
           "translationFa": "در حال حاضر",
           "translationEn": "at the present time",
           "faReading": "کِرِنتلی",
-          "noteFa": "رسمی‌تر؛ now همچنین گذار/تأکیدِ گفتاری دارد.",
+          "noteFa": "رسمی‌تر، now همچنین گذار/تأکیدِ گفتاری دارد.",
           "noteEn": "More formal; now can also mark a discourse shift."
         }
       ]
@@ -3223,7 +3223,7 @@
       "lexemeId": "en:run",
       "lemma": "run",
       "normalizedKey": "run",
-      "translationFa": "دویدن؛ در run out of: تمام کردن ذخیرهٔ چیزی",
+      "translationFa": "دویدن، در run out of: تمام کردن ذخیرهٔ چیزی",
       "translationEn": "run; move quickly; use up in run out of",
       "ipa": "/rʌn/",
       "faReading": "ران",
@@ -3314,7 +3314,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شکل running در line-11 آمده است؛ در chasing، فاعل و فعل کمکی از سطر قبلی فهمیده می‌شوند.",
+          "introFa": "شکل running در line-11 آمده است، در chasing، فاعل و فعل کمکی از سطر قبلی فهمیده می‌شوند.",
           "introEn": "running occurs at line-11; chasing shares its understood subject and auxiliary with the preceding line.",
           "footerFa": "شکل‌های اصلی: run – ran – run",
           "footerEn": "Principal parts: run – ran – run"
@@ -3326,7 +3326,7 @@
           "translationFa": "مصرف کردن تا پایان",
           "translationEn": "use up a supply",
           "faReading": "ایگزوست",
-          "noteFa": "برای run out of time؛ exhaust our time ساختِ گذرا و کم‌محاوره‌تر است.",
+          "noteFa": "برای run out of time، exhaust our time ساختِ گذرا و کم‌محاوره‌تر است.",
           "noteEn": "For run out of time; exhaust our time is transitive and less conversational."
         }
       ]
@@ -3335,7 +3335,7 @@
       "lexemeId": "en:out",
       "lemma": "out",
       "normalizedKey": "out",
-      "translationFa": "بیرون؛ در run out of: تمام؛ در put out: خاموش",
+      "translationFa": "بیرون، در run out of: تمام، در put out: خاموش",
       "translationEn": "out; outside; exhausted or extinguished in these phrases",
       "ipa": "/aʊt/",
       "faReading": "آوْت",
@@ -3352,7 +3352,7 @@
       "lexemeId": "en:of",
       "lemma": "of",
       "normalizedKey": "of",
-      "translationFa": "از؛ ـِ؛ رابطهٔ جزء و کل",
+      "translationFa": "از، ـِ، رابطهٔ جزء و کل",
       "translationEn": "of; belonging to; part of",
       "ipa": "/əv/",
       "faReading": "اِو",
@@ -3369,7 +3369,7 @@
       "lexemeId": "en:time",
       "lemma": "time",
       "normalizedKey": "time",
-      "translationFa": "وقت؛ زمان؛ نوبت",
+      "translationFa": "وقت، زمان، نوبت",
       "translationEn": "time; duration; occasion",
       "ipa": "/taɪm/",
       "faReading": "تایم",
@@ -3387,7 +3387,7 @@
       "lexemeId": "en:chase",
       "lemma": "chase",
       "normalizedKey": "chase",
-      "translationFa": "دنبال کردن؛ تعقیب کردن",
+      "translationFa": "دنبال کردن، تعقیب کردن",
       "translationEn": "chase; follow in order to catch",
       "ipa": "/tʃeɪs/",
       "faReading": "چِیس",
@@ -3478,7 +3478,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شکل chasing در line-12 آمده است؛ در chasing، فاعل و فعل کمکی از سطر قبلی فهمیده می‌شوند.",
+          "introFa": "شکل chasing در line-12 آمده است، در chasing، فاعل و فعل کمکی از سطر قبلی فهمیده می‌شوند.",
           "introEn": "chasing occurs at line-12; chasing shares its understood subject and auxiliary with the preceding line.",
           "footerFa": "شکل‌های اصلی: chase – chased – chased (regular)",
           "footerEn": "Principal parts: chase – chased – chased (regular)"
@@ -3499,7 +3499,7 @@
       "lexemeId": "en:our",
       "lemma": "our",
       "normalizedKey": "our",
-      "translationFa": "مال ما؛ ـِ ما",
+      "translationFa": "مال ما، ـِ ما",
       "translationEn": "our; belonging to us",
       "ipa": "/aʊr/",
       "faReading": "آوِر",
@@ -3552,11 +3552,11 @@
       "lexemeId": "en:everyday",
       "lemma": "everyday",
       "normalizedKey": "everyday",
-      "translationFa": "در این سطر: هر روز؛ در نوشتار معیار: روزمره",
+      "translationFa": "در این سطر: هر روز، در نوشتار معیار: روزمره",
       "translationEn": "here: every day; standard adjective: ordinary or daily",
       "ipa": "/ˈɛvriˌdeɪ/",
       "faReading": "اِوری‌دِی",
-      "partFa": "صفت؛ کاربرد قیدی غیراستاندارد در منبع",
+      "partFa": "صفت، کاربرد قیدی غیراستاندارد در منبع",
       "partEn": "adjective; nonstandard adverbial use here",
       "tone": "blue",
       "example": {
@@ -3567,10 +3567,10 @@
       "synonyms": [
         {
           "text": "daily",
-          "translationFa": "هر روز؛ روزانه",
+          "translationFa": "هر روز، روزانه",
           "translationEn": "each day",
           "faReading": "دِیلی",
-          "noteFa": "برای کاربردِ قیدیِ منبع؛ املای معیارِ آن every day است.",
+          "noteFa": "برای کاربردِ قیدیِ منبع، املای معیارِ آن every day است.",
           "noteEn": "For the source’s adverbial use, standardly spelled every day."
         }
       ]
@@ -3579,7 +3579,7 @@
       "lexemeId": "en:small",
       "lemma": "small",
       "normalizedKey": "small",
-      "translationFa": "کوچک؛ اندک",
+      "translationFa": "کوچک، اندک",
       "translationEn": "small; little in size or amount",
       "ipa": "/smɔl/",
       "faReading": "اسمال",
@@ -3614,7 +3614,7 @@
       "lexemeId": "en:piece",
       "lemma": "piece",
       "normalizedKey": "piece",
-      "translationFa": "تکه؛ بخشی از یک کل",
+      "translationFa": "تکه، بخشی از یک کل",
       "translationEn": "piece; a part of something",
       "ipa": "/piːs/",
       "faReading": "پیس",
@@ -3630,7 +3630,7 @@
       "synonyms": [
         {
           "text": "fragment",
-          "translationFa": "تکه؛ پاره",
+          "translationFa": "تکه، پاره",
           "translationEn": "a small part of a whole",
           "faReading": "فرَگمِنت",
           "noteFa": "fragment اغلب تکهٔ کوچک/جداشده می‌رساند.",
@@ -3642,7 +3642,7 @@
       "lexemeId": "en:die",
       "lemma": "die",
       "normalizedKey": "die",
-      "translationFa": "مردن؛ از بین رفتن؛ خاموش شدن احساس",
+      "translationFa": "مردن، از بین رفتن، خاموش شدن احساس",
       "translationEn": "die; stop living; fade away",
       "ipa": "/daɪ/",
       "faReading": "دای",
@@ -3745,7 +3745,7 @@
           "translationFa": "رو به زوال رفتن",
           "translationEn": "gradually lose strength",
           "faReading": "فِید",
-          "noteFa": "برای خاموش شدنِ احساس/بخشی از وجود؛ تدریجی است، نه مرگِ زیستی.",
+          "noteFa": "برای خاموش شدنِ احساس/بخشی از وجود، تدریجی است، نه مرگِ زیستی.",
           "noteEn": "For feelings or a part of oneself fading, not biological death."
         }
       ]
@@ -3754,7 +3754,7 @@
       "lexemeId": "en:always",
       "lemma": "always",
       "normalizedKey": "always",
-      "translationFa": "همیشه؛ پیوسته",
+      "translationFa": "همیشه، پیوسته",
       "translationEn": "always; every time",
       "ipa": "/ˈɔlweɪz/",
       "faReading": "آلوِیز",
@@ -3779,7 +3779,7 @@
       "lexemeId": "en:somebody",
       "lemma": "somebody",
       "normalizedKey": "somebody",
-      "translationFa": "کسی؛ یک نفر",
+      "translationFa": "کسی، یک نفر",
       "translationEn": "somebody; someone",
       "ipa": "/ˈsʌmˌbɑdi/",
       "faReading": "سام‌بادی",
@@ -3796,7 +3796,7 @@
       "lexemeId": "en:willing",
       "lemma": "willing",
       "normalizedKey": "willing",
-      "translationFa": "مایل؛ حاضر به انجام کاری",
+      "translationFa": "مایل، حاضر به انجام کاری",
       "translationEn": "willing; ready and prepared to do something",
       "ipa": "/ˈwɪlɪŋ/",
       "faReading": "ویلینگ",
@@ -3811,10 +3811,10 @@
       "synonyms": [
         {
           "text": "prepared",
-          "translationFa": "حاضر؛ مایل",
+          "translationFa": "حاضر، مایل",
           "translationEn": "ready to do something",
           "faReading": "پریپِرد",
-          "noteFa": "prepared گاهی فقط آمادگی است؛ willing رضایت/تمایل هم دارد.",
+          "noteFa": "prepared گاهی فقط آمادگی است، willing رضایت/تمایل هم دارد.",
           "noteEn": "Prepared can mean readiness alone; willing includes consent/inclination."
         }
       ],
@@ -3831,7 +3831,7 @@
       "lexemeId": "en:right",
       "lemma": "right",
       "normalizedKey": "right",
-      "translationFa": "محق؛ درست",
+      "translationFa": "محق، درست",
       "translationEn": "right; correct; justified",
       "ipa": "/raɪt/",
       "faReading": "رایت",
@@ -3849,7 +3849,7 @@
           "translationFa": "درست",
           "translationEn": "not mistaken",
           "faReading": "کِرِکت",
-          "noteFa": "برای right صفت؛ right now/here قیدِ تأکید است.",
+          "noteFa": "برای right صفت، right now/here قیدِ تأکید است.",
           "noteEn": "For adjectival right, not emphatic right now/here."
         }
       ],
@@ -3868,7 +3868,7 @@
       "lexemeId": "en:your",
       "lemma": "your",
       "normalizedKey": "your",
-      "translationFa": "مال تو؛ مال شما؛ ـِ تو",
+      "translationFa": "مال تو، مال شما، ـِ تو",
       "translationEn": "your; belonging to you",
       "ipa": "/jʊr/",
       "faReading": "یور",
@@ -3885,7 +3885,7 @@
       "lexemeId": "en:bullet",
       "lemma": "bullet",
       "normalizedKey": "bullet",
-      "translationFa": "گلوله؛ استعاره از حرف آسیب‌زننده",
+      "translationFa": "گلوله، استعاره از حرف آسیب‌زننده",
       "translationEn": "bullet; a projectile; here a hurtful lie",
       "ipa": "/ˈbʊlɪt/",
       "faReading": "بولیت",
@@ -3921,7 +3921,7 @@
       "lexemeId": "en:gun",
       "lemma": "gun",
       "normalizedKey": "gun",
-      "translationFa": "تفنگ؛ سلاح گرم",
+      "translationFa": "تفنگ، سلاح گرم",
       "translationEn": "gun; a firearm",
       "ipa": "/ɡʌn/",
       "faReading": "گان",
@@ -3956,7 +3956,7 @@
       "lexemeId": "en:no",
       "lemma": "no",
       "normalizedKey": "no",
-      "translationFa": "هیچ؛ نه",
+      "translationFa": "هیچ، نه",
       "translationEn": "no; not any",
       "ipa": "/noʊ/",
       "faReading": "نو",
@@ -3973,7 +3973,7 @@
       "lexemeId": "en:war",
       "lemma": "war",
       "normalizedKey": "war",
-      "translationFa": "جنگ؛ کشمکش شدید",
+      "translationFa": "جنگ، کشمکش شدید",
       "translationEn": "war; armed conflict; a fierce dispute",
       "ipa": "/wɔr/",
       "faReading": "وُر",
@@ -3989,10 +3989,10 @@
       "synonyms": [
         {
           "text": "conflict",
-          "translationFa": "درگیری؛ کشمکش",
+          "translationFa": "درگیری، کشمکش",
           "translationEn": "a serious dispute or struggle",
           "faReading": "کانفلیکت",
-          "noteFa": "عام‌تر و ممکن است غیرنظامی باشد؛ در متن استعاری است.",
+          "noteFa": "عام‌تر و ممکن است غیرنظامی باشد، در متن استعاری است.",
           "noteEn": "Broader and possibly nonmilitary; figurative here."
         }
       ],
@@ -4009,7 +4009,7 @@
       "lexemeId": "en:in",
       "lemma": "in",
       "normalizedKey": "in",
-      "translationFa": "در؛ در حالتِ",
+      "translationFa": "در، در حالتِ",
       "translationEn": "in; inside; in a state of",
       "ipa": "/ɪn/",
       "faReading": "این",
@@ -4026,7 +4026,7 @@
       "lexemeId": "en:anger",
       "lemma": "anger",
       "normalizedKey": "anger",
-      "translationFa": "خشم؛ عصبانیت",
+      "translationFa": "خشم، عصبانیت",
       "translationEn": "anger; a strong feeling of displeasure",
       "ipa": "/ˈæŋɡər/",
       "faReading": "اَنگِر",
@@ -4064,7 +4064,7 @@
       "lexemeId": "en:ever",
       "lemma": "ever",
       "normalizedKey": "ever",
-      "translationFa": "هیچ‌وقت؛ تا به حال؛ در هیچ زمانی",
+      "translationFa": "هیچ‌وقت، تا به حال، در هیچ زمانی",
       "translationEn": "ever; at any time",
       "ipa": "/ˈɛvər/",
       "faReading": "اِوِر",
@@ -4081,7 +4081,7 @@
       "lexemeId": "en:win",
       "lemma": "win",
       "normalizedKey": "win",
-      "translationFa": "بردن؛ پیروز شدن؛ به دست آوردن",
+      "translationFa": "بردن، پیروز شدن، به دست آوردن",
       "translationEn": "win; be victorious; gain",
       "ipa": "/wɪn/",
       "faReading": "وین",
@@ -4172,7 +4172,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-19 و line-33، was won با فاعل war آمده است. ردیف‌های شخصی صرفاً الگو را نشان می‌دهند؛ برای شخص معمولاً win someone over به معنی جلب نظر به کار می‌رود، نه این مجهولِ بی‌متمم.",
+          "introFa": "در line-19 و line-33، was won با فاعل war آمده است. ردیف‌های شخصی صرفاً الگو را نشان می‌دهند، برای شخص معمولاً win someone over به معنی جلب نظر به کار می‌رود، نه این مجهولِ بی‌متمم.",
           "introEn": "Was won refers to war in lines 19 and 33. Personal subjects are a mechanical paradigm, not equally natural uses: for people, win someone over normally expresses persuasion.",
           "footerFa": "شکل‌های اصلی: win – won – won. won هم گذشته و هم اسم مفعول است.",
           "footerEn": "Principal parts: win – won – won. Won is both the past and the participle."
@@ -4184,7 +4184,7 @@
           "translationFa": "پیروز شدن",
           "translationEn": "be victorious",
           "faReading": "پریوِیل",
-          "noteFa": "ناگذراست؛ برای war was won باید ساخت به prevailing تغییر کند.",
+          "noteFa": "ناگذراست، برای war was won باید ساخت به prevailing تغییر کند.",
           "noteEn": "Intransitive; war was won needs a different construction."
         }
       ],
@@ -4203,7 +4203,7 @@
       "lexemeId": "en:fire",
       "lemma": "fire",
       "normalizedKey": "fire",
-      "translationFa": "آتش؛ استعاره از درگیری و خشم",
+      "translationFa": "آتش، استعاره از درگیری و خشم",
       "translationEn": "fire; burning; here a growing conflict",
       "ipa": "/faɪr/",
       "faReading": "فایِر",
@@ -4221,7 +4221,7 @@
       "lexemeId": "en:before",
       "lemma": "before",
       "normalizedKey": "before",
-      "translationFa": "پیش از؛ قبل از",
+      "translationFa": "پیش از، قبل از",
       "translationEn": "before; earlier than",
       "ipa": "/bɪˈfɔr/",
       "faReading": "بیفور",
@@ -4238,7 +4238,7 @@
       "lexemeId": "en:ignite",
       "lemma": "ignite",
       "normalizedKey": "ignite",
-      "translationFa": "شعله‌ور کردن؛ برافروختن",
+      "translationFa": "شعله‌ور کردن، برافروختن",
       "translationEn": "ignite; set alight; trigger a strong reaction",
       "ipa": "/ɪɡˈnaɪt/",
       "faReading": "ایگ‌نایت",
@@ -4278,7 +4278,7 @@
               "before igniting",
               "بیفور ایگ‌نایتینگ",
               {
-                "fa": "پیش از شعله‌ور کردن؛ فاعلِ فهمیده‌شده: من",
+                "fa": "پیش از شعله‌ور کردن، فاعلِ فهمیده‌شده: من",
                 "en": "before igniting; understood subject: I"
               }
             ],
@@ -4287,7 +4287,7 @@
               "before igniting",
               "بیفور ایگ‌نایتینگ",
               {
-                "fa": "پیش از شعله‌ور کردن؛ فاعلِ فهمیده‌شده: تو",
+                "fa": "پیش از شعله‌ور کردن، فاعلِ فهمیده‌شده: تو",
                 "en": "before igniting; understood subject: you"
               }
             ],
@@ -4296,7 +4296,7 @@
               "before igniting",
               "بیفور ایگ‌نایتینگ",
               {
-                "fa": "پیش از شعله‌ور کردن؛ فاعلِ فهمیده‌شده: او",
+                "fa": "پیش از شعله‌ور کردن، فاعلِ فهمیده‌شده: او",
                 "en": "before igniting; understood subject: he/she/it"
               }
             ],
@@ -4305,7 +4305,7 @@
               "before igniting",
               "بیفور ایگ‌نایتینگ",
               {
-                "fa": "پیش از شعله‌ور کردن؛ فاعلِ فهمیده‌شده: ما",
+                "fa": "پیش از شعله‌ور کردن، فاعلِ فهمیده‌شده: ما",
                 "en": "before igniting; understood subject: we"
               }
             ],
@@ -4314,7 +4314,7 @@
               "before igniting",
               "بیفور ایگ‌نایتینگ",
               {
-                "fa": "پیش از شعله‌ور کردن؛ فاعلِ فهمیده‌شده: شما",
+                "fa": "پیش از شعله‌ور کردن، فاعلِ فهمیده‌شده: شما",
                 "en": "before igniting; understood subject: you (plural)"
               }
             ],
@@ -4323,7 +4323,7 @@
               "before igniting",
               "بیفور ایگ‌نایتینگ",
               {
-                "fa": "پیش از شعله‌ور کردن؛ فاعلِ فهمیده‌شده: آن‌ها",
+                "fa": "پیش از شعله‌ور کردن، فاعلِ فهمیده‌شده: آن‌ها",
                 "en": "before igniting; understood subject: they"
               }
             ]
@@ -4331,7 +4331,7 @@
           "rowHeader": true,
           "introFa": "در line-20، igniting پس از حرف اضافهٔ before آمده و زمان یا شخص مستقل ندارد. شش ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کنند.",
           "introEn": "In line-20, igniting follows the preposition before and has no independent tense or person. The six rows show possible understood subjects, not six distinct conjugations.",
-          "footerFa": "شکل‌های اصلی: ignite – ignited – ignited؛ ing: igniting، با حذف e پایانی.",
+          "footerFa": "شکل‌های اصلی: ignite – ignited – ignited، ing: igniting، با حذف e پایانی.",
           "footerEn": "Principal parts: ignite – ignited – ignited; drop final e in igniting."
         }
       ],
@@ -4341,7 +4341,7 @@
           "translationFa": "برافروختن",
           "translationEn": "start a fire or feeling",
           "faReading": "کیندِل",
-          "noteFa": "کمی ادبی‌تر؛ برای آتش و احساس هر دو می‌آید.",
+          "noteFa": "کمی ادبی‌تر، برای آتش و احساس هر دو می‌آید.",
           "noteEn": "Slightly literary; applies to fire and feelings."
         }
       ],
@@ -4358,7 +4358,7 @@
       "lexemeId": "en:next",
       "lemma": "next",
       "normalizedKey": "next",
-      "translationFa": "بعدی؛ آینده",
+      "translationFa": "بعدی، آینده",
       "translationEn": "next; following the present one",
       "ipa": "/nɛkst/",
       "faReading": "نِکست",
@@ -4376,7 +4376,7 @@
           "translationFa": "قبلی",
           "translationEn": "immediately before",
           "faReading": "پریویِس",
-          "noteFa": "برای ترتیبِ زمانی؛ next person به انتخابِ بعدی هم اشاره دارد.",
+          "noteFa": "برای ترتیبِ زمانی، next person به انتخابِ بعدی هم اشاره دارد.",
           "noteEn": "For temporal order; next person can also denote the next choice."
         }
       ]
@@ -4391,7 +4391,7 @@
       "titleFa": "«You know it, I know it» و «kill 'em»",
       "titleEn": "Subjects, objects and possession",
       "bodyFa": "در «You know it, I know it, yeah» فاعل‌ها You و I هستند و it مفعولِ know. در «Put down the weapons you fight with» هم you فاعلِ بندِ موصول است. در «Kill 'em with kindness» کلمهٔ 'em صورتِ گفتاریِ them است و به همان آدم‌های آزاردهنده برمی‌گردد: بکششون. در «Chasing our lies» هم our پیش از lies می‌آید. در فارسی «دروغ‌های خودمون» همین را می‌رساند. جدولِ پایین همهٔ شخص‌ها را کنار هم می‌گذارد.",
-      "bodyEn": "In «You know it, I know it, yeah», You and I are the subjects and it is the object of know. In «Put down the weapons you fight with», you is the subject of the relative clause. In «Kill 'em with kindness», 'em is the spoken form of them, pointing back at the people who hurt you. In «Chasing our lies», our comes before lies. The table below sets every person side by side.",
+      "bodyEn": "In “You know it, I know it, yeah”, You and I are the subjects and it is the object of know. In “Put down the weapons you fight with”, you is the subject of the relative clause. In “Kill 'em with kindness”, 'em is the spoken form of them, pointing back at the people who hurt you. In “Chasing our lies”, our comes before lies. The table below sets every person side by side.",
       "example": {
         "text": "Our teacher gave us her notes.",
         "translationFa": "معلممان یادداشت‌هایش را به ما داد.",
@@ -4547,13 +4547,13 @@
               "theirs",
               "themselves",
               {
-                "fa": "آن‌ها؛ نیز they مفرد برای شخص با جنسیت نامشخص",
+                "fa": "آن‌ها، نیز they مفرد برای شخص با جنسیت نامشخص",
                 "en": "they; also singular gender-neutral they"
               }
             ]
           ],
           "rowHeader": true,
-          "footerFa": "صفت ملکی قبل از اسم می‌آید؛ ضمیر ملکی مستقل است. myself در I did it myself تأکیدی و در I hurt myself انعکاسی است. برای singular they، themselves رایج و themself نیز در برخی سبک‌ها پذیرفته است. صورت کم‌تکیهٔ them در آهنگ ’em است؛ I’m / you’re / we’re ضمیر + be هستند، نه ضمیر مستقل تازه.",
+          "footerFa": "صفت ملکی قبل از اسم می‌آید، ضمیر ملکی مستقل است. myself در I did it myself تأکیدی و در I hurt myself انعکاسی است. برای singular they، themselves رایج و themself نیز در برخی سبک‌ها پذیرفته است. صورت کم‌تکیهٔ them در آهنگ ’em است، I’m / you’re / we’re ضمیر + be هستند، نه ضمیر مستقل تازه.",
           "footerEn": "Possessive determiners precede nouns; possessive pronouns stand alone. Reflexives can also be intensive: I did it myself. Singular they usually takes themselves; themself occurs in some styles. Song ’em reduces them; I’m / you’re / we’re combine pronouns with be."
         }
       ]
@@ -4565,8 +4565,8 @@
       "tagEn": "Auxiliary verb",
       "titleFa": "«can be» و «are bullets» و «was ever won»",
       "titleEn": "Be: linking, continuous and passive",
-      "bodyFa": "در «The world can be a nasty place» فعل be بعد از can پایه می‌ماند. در «Your lies are bullets» و «Your mouth's a gun» فعلِ ربطی دو چیز را به هم وصل می‌کند. در «We're running out of time» و «Next time you're fighting» همین are استمراری می‌سازد. در «Was ever won» اما was با اسم مفعولِ won مجهول می‌سازد. یک فعل، سه نقش. همین سه نقش را با هم قاطی نکن.",
-      "bodyEn": "In «The world can be a nasty place», be stays bare after can. In «Your lies are bullets» and «Your mouth's a gun», the linking verb ties two things together. In «We're running out of time» and «Next time you're fighting», are builds the continuous. In «Was ever won», was plus the participle won builds the passive. One verb, three jobs — do not merge them.",
+      "bodyFa": "در «The world can be a nasty place» فعل be بعد از can پایه می‌ماند. در «Your lies are bullets» و «Your mouth's a gun» فعلِ ربطی دو چیز را به هم وصل می‌کند. در «We’re running out of time» و «Next time you’re fighting» همین are استمراری می‌سازد. در «Was ever won» اما was با اسم مفعولِ won مجهول می‌سازد. یک فعل، سه نقش. همین سه نقش را با هم قاطی نکن.",
+      "bodyEn": "In “The world can be a nasty place”, be stays bare after can. In “Your lies are bullets” and “Your mouth's a gun”, the linking verb ties two things together. In “We’re running out of time” and “Next time you’re fighting”, are builds the continuous. In “Was ever won”, was plus the participle won builds the passive. One verb, three jobs — do not merge them.",
       "example": {
         "text": "The rooms are clean, but one room was locked.",
         "translationFa": "اتاق‌ها تمیزند، اما یک اتاق قفل بود.",
@@ -4685,7 +4685,7 @@
       "titleFa": "«The world can be a nasty place»",
       "titleEn": "Can for possibility and occasional behavior",
       "bodyFa": "در «The world can be a nasty place» فعل can امکان و ویژگیِ گاه‌به‌گاه را می‌رساند: دنیا می‌تونه جای بدی باشه، نه اینکه همیشه بد است. بعد از can فعلِ پایه می‌آید و s سوم‌شخص نمی‌گیرد. منفی‌اش can't و پرسشی‌اش Can + فاعل + فعل است. can برای همهٔ شخص‌ها یک شکل دارد، پس «The world cans be» همیشه غلط است.",
-      "bodyEn": "In «The world can be a nasty place», can marks possibility and occasional character: the world can be nasty, not that it always is. Can takes a bare verb and never -s. The negative is can't and the question is Can + subject + verb. Can has one form for every person, so «the world cans be» is always wrong.",
+      "bodyEn": "In “The world can be a nasty place”, can marks possibility and occasional character: the world can be nasty, not that it always is. Can takes a bare verb and never -s. The negative is can't and the question is Can + subject + verb. Can has one form for every person, so “the world cans be” is always wrong.",
       "example": {
         "text": "The sea can look gray in winter.",
         "translationFa": "دریا ممکن است در زمستان خاکستری به نظر برسد.",
@@ -4789,10 +4789,10 @@
       "conceptId": "en:no-obligation",
       "tagFa": "منفی‌سازی و وجه",
       "tagEn": "Negation and modality",
-      "titleFa": "«We don't have to fall from grace»",
+      "titleFa": "«We don’t have to fall from grace»",
       "titleEn": "Don’t have to versus mustn’t",
-      "bodyFa": "در «We don't have to fall from grace» عبارت don't have to یعنی «لازم نیست»، نه «نباید». اگر mustn't می‌آمد، معنا به «ممنوع است» می‌چرخید و کل پیام آهنگ عوض می‌شد. با he/she/it همین ساخت doesn't have to می‌شود و have صرف نمی‌شود. in the pocket of his coat در Single Soon هم نشان می‌دهد چطور یک انتخابِ کوچک جای اجبار می‌نشیند. اینجا هم انتخاب داری که از چشم نیفتی.",
-      "bodyEn": "In «We don't have to fall from grace», don't have to means «there is no need», not «we must not». Mustn't would turn it into a prohibition and change the whole message. With he/she/it the frame becomes doesn't have to and have stays uninflected. Single Soon's small detail does the same work there: a choice instead of a demand.",
+      "bodyFa": "در «We don’t have to fall from grace» عبارت don't have to یعنی «لازم نیست»، نه «نباید». اگر mustn't می‌آمد، معنا به «ممنوع است» می‌چرخید و کل پیام آهنگ عوض می‌شد. با he/she/it همین ساخت doesn't have to می‌شود و have صرف نمی‌شود. یک don't خالی فقط یعنی «نمی‌کنیم»، ولی اینجا have to وسط است و بارِ معنا را برمی‌دارد: اجبار برداشته شده، نه عمل.",
+      "bodyEn": "In “We don’t have to fall from grace”, don't have to means “there is no need”, not “we must not”. Mustn't would turn it into a prohibition and change the whole message. With he/she/it the frame becomes doesn't have to and have stays uninflected. A bare don't would only mean “we don't”; have to is what carries the permission here: the obligation is gone, not the action.",
       "example": {
         "text": "She doesn’t have to work on Sunday.",
         "translationFa": "لازم نیست یکشنبه کار کند.",
@@ -4899,7 +4899,7 @@
       "titleFa": "«I know it» و «a small piece dies»",
       "titleEn": "Present simple and third-person agreement",
       "bodyFa": "در «You know it, I know it, yeah» فعل know حالِ دانستنِ اکنون است. در «Everyday a small piece of you dies» فاعل a small piece مفرد است، پس dies می‌گیرد. you بعد از of فاعل نیست. die با s می‌شود dies، نه dys. در «Your mouth's a gun» هم ’s کوتاه‌شدهٔ is است. در فارسی «می‌دونی» و «می‌میره» همین حال را می‌رسانند، بدون s و بدون ساختِ خشک.",
-      "bodyEn": "In «You know it, I know it, yeah», know is present knowledge. In «Everyday a small piece of you dies», the subject a small piece is singular and takes dies; you after of is not the subject. Die becomes dies with -s, never dys. In «Your mouth's a gun», ’s is is. Persian «می‌دونی» and «می‌میره» carry the same present.",
+      "bodyEn": "In “You know it, I know it, yeah”, know is present knowledge. In “Everyday a small piece of you dies”, the subject a small piece is singular and takes dies; you after of is not the subject. Die becomes dies with -s, never dys. In “Your mouth's a gun”, ’s is is. Persian “می‌دونی” and “می‌میره” carry the same present.",
       "example": {
         "text": "A piece of glass lies on the floor.",
         "translationFa": "تکه‌ای شیشه روی زمین است.",
@@ -4915,7 +4915,7 @@
       "check": {
         "promptFa": "A small piece of paper ___ : falls یا fall؟",
         "promptEn": "A small piece of paper ___ : falls or fall?",
-        "answerFa": "falls؛ piece مفرد است.",
+        "answerFa": "falls، piece مفرد است.",
         "answerEn": "falls; piece is singular."
       }
     },
@@ -4924,10 +4924,10 @@
       "conceptId": "en:present-continuous",
       "tagFa": "زمان فعل",
       "tagEn": "Verb tense",
-      "titleFa": "«We're running out of time»",
+      "titleFa": "«We’re running out of time»",
       "titleEn": "Present continuous and ongoing change",
-      "bodyFa": "در «We're running out of time» ساخت are + ing کم‌شدنِ تدریجیِ فرصت را نشان می‌دهد. run out of یعنی ته کشیدنِ چیزی. در «Next time you're fighting» همین are + ing یک درگیریِ در جریان را تصویر می‌کند، و در «Chasing our lies» ادامهٔ همان ساخت است با فاعلِ حذف‌شدهٔ we. در نوشتن، running با n دوتایی است. در فارسی «وقتمون داره تموم می‌شه» و «دنبال ... می‌دویم» همین جریان را نگه می‌دارند.",
-      "bodyEn": "In «We're running out of time», are + -ing shows the gradual loss of time; run out of is to exhaust a supply. In «Next time you're fighting», the same frame pictures a fight in progress, and «Chasing our lies» continues it with we understood. In writing, running doubles the n. Persian «وقتمون داره تموم می‌شه» and «دنبال ... می‌دویم» keep it moving.",
+      "bodyFa": "در «We’re running out of time» ساخت are + ing کم‌شدنِ تدریجیِ فرصت را نشان می‌دهد. run out of یعنی ته کشیدنِ چیزی. در «Next time you’re fighting» همین are + ing یک درگیریِ در جریان را تصویر می‌کند، و در «Chasing our lies» ادامهٔ همان ساخت است با فاعلِ حذف‌شدهٔ we. در نوشتن، running با n دوتایی است. در فارسی «وقتمون داره تموم می‌شه» و «دنبال ... می‌دویم» همین جریان را نگه می‌دارند.",
+      "bodyEn": "In “We’re running out of time”, are + -ing shows the gradual loss of time; run out of is to exhaust a supply. In “Next time you’re fighting”, the same frame pictures a fight in progress, and “Chasing our lies” continues it with we understood. In writing, running doubles the n. Persian “وقتمون داره تموم می‌شه” and “دنبال ... می‌دویم” keep it moving.",
       "example": {
         "text": "They are running out of clean cups.",
         "translationFa": "فنجان‌های تمیزشان دارد تمام می‌شود.",
@@ -4955,8 +4955,8 @@
       "tagEn": "Sentence structure",
       "titleFa": "«Put down the weapons» و «Kill 'em»",
       "titleEn": "Imperatives and the understood you",
-      "bodyFa": "در «Put down the weapons you fight with» و «Kill 'em with kindness» و «Put out the fire before igniting» فعل‌های put و kill امرند و فاعلِ you گفته نمی‌شود. حذفِ فاعل در امر قاعدهٔ عادی است، نه خطای شعری. در «Go ahead, go ahead, go ahead now» هم go ahead تشویق است و تکرارش تأکید. منفیِ امر با don’t + فعلِ پایه ساخته می‌شود، مثل «Don't make me count up» در Rare.",
-      "bodyEn": "In «Put down the weapons you fight with», «Kill 'em with kindness» and «Put out the fire before igniting», put and kill are imperatives with you left unsaid — the normal shape, not a lyric error. «Go ahead, go ahead, go ahead now» repeats go ahead for encouragement. The negative imperative takes don’t + bare verb, as in Rare's «Don't make me count up».",
+      "bodyFa": "در «Put down the weapons you fight with» و «Kill 'em with kindness» و «Put out the fire before igniting» فعل‌های put و kill امرند و فاعلِ you گفته نمی‌شود. حذفِ فاعل در امر قاعدهٔ عادی است، نه خطای شعری. در «Go ahead, go ahead, go ahead now» هم go ahead تشویق است و تکرارش تأکید. منفیِ امر با don’t + فعلِ پایه ساخته می‌شود، ولی در این آهنگ نمونهٔ منفی ندارد و همهٔ امرها مثبت‌اند.",
+      "bodyEn": "In “Put down the weapons you fight with”, “Kill 'em with kindness” and “Put out the fire before igniting”, put and kill are imperatives with you left unsaid — the normal shape, not a lyric error. “Go ahead, go ahead, go ahead now” repeats go ahead for encouragement. The negative imperative takes don’t + bare verb, but this song has no negative one: every command here is positive.",
       "example": {
         "text": "Put your bag here and don’t block the door.",
         "translationFa": "کیفت را اینجا بگذار و راه در را نبند.",
@@ -5007,7 +5007,7 @@
       "titleFa": "«the weapons you fight with»",
       "titleEn": "Zero relative and a final preposition",
       "bodyFa": "در «Put down the weapons you fight with» عبارت کامل weapons that you fight with است. چون ضمیرِ موصولی مفعولِ with است، حذفش مجاز است و with در پایان می‌ماند. در «Everyday a small piece of you dies» هم حرفِ اضافهٔ of رابطهٔ جزء و کل را می‌سازد. با مفعولِ ضمیری اما جای with عوض می‌شود: the weapons you fight with them غلط است، چون ضمیر تکرار می‌شود.",
-      "bodyEn": "In «Put down the weapons you fight with», the full form is weapons that you fight with; because the relative pronoun is the object of with, it can be dropped and with stays at the end. In «Everyday a small piece of you dies», of marks part and whole. With a pronoun object the preposition does not change place: the weapons you fight with them is wrong because the pronoun repeats.",
+      "bodyEn": "In “Put down the weapons you fight with”, the full form is weapons that you fight with; because the relative pronoun is the object of with, it can be dropped and with stays at the end. In “Everyday a small piece of you dies”, of marks part and whole. With a pronoun object the preposition does not change place: the weapons you fight with them is wrong because the pronoun repeats.",
       "example": {
         "text": "This is the pen I write with.",
         "translationFa": "این همان خودکاری است که با آن می‌نویسم.",
@@ -5033,7 +5033,7 @@
       "titleFa": "«a nasty place» و «no war»",
       "titleEn": "A, the, no and countability",
       "bodyFa": "در «The world can be a nasty place» حرفِ تعریف the جهانِ مشخص را می‌آورد و a یک نمونه از مکانِ ناخوشایند را. در «And no war in anger» کلمهٔ no جای a/an نشسته و جمله را منفی می‌کند: هیچ جنگی. در «Everyday a small piece of you dies» قطعه قابل‌شمارش است و a می‌گیرد. kindness غیرقابل‌شمارش است و a نمی‌گیرد، ولی weapons و lies و bullets جمع‌اند.",
-      "bodyEn": "In «The world can be a nasty place», the picks out the world and a offers one instance of a nasty place. In «And no war in anger», no stands where a would and negates: no war at all. In «Everyday a small piece of you dies», piece is countable and takes a. Kindness is uncountable and takes no a, while weapons, lies and bullets are plural.",
+      "bodyEn": "In “The world can be a nasty place”, the picks out the world and a offers one instance of a nasty place. In “And no war in anger”, no stands where a would and negates: no war at all. In “Everyday a small piece of you dies”, piece is countable and takes a. Kindness is uncountable and takes no a, while weapons, lies and bullets are plural.",
       "example": {
         "text": "A visitor asked about the history of the town.",
         "translationFa": "یک بازدیدکننده دربارهٔ تاریخ شهر پرسید.",
@@ -5083,8 +5083,8 @@
       "tagEn": "Adjective and infinitive",
       "titleFa": "«willing to fight» و «to be right»",
       "titleEn": "Willing to and adjective placement",
-      "bodyFa": "در «You're willing to fight, to be right» کلمهٔ willing صفت است، نه فعلِ استمراری. الگویش be willing to + فعلِ پایه است. to be right هدفِ دعوا را می‌گوید. nasty در «a nasty place» پیش از اسم می‌آید و small در «a small piece» هم همین‌طور، ولی right بعد از be می‌نشیند. در فارسی «حاضری بجنگی» و «تا ثابت کنی حق با توئه» همان دو نقش را دارند.",
-      "bodyEn": "In «You're willing to fight, to be right», willing is an adjective, not a continuous verb; the pattern is be willing to + bare verb. To be right gives the purpose of the fight. Nasty in «a nasty place» and small in «a small piece» sit before their nouns, while right follows be. Persian «حاضری بجنگی» and «تا ثابت کنی حق با توئه» keep both roles.",
+      "bodyFa": "در «You’re willing to fight, to be right» کلمهٔ willing صفت است، نه فعلِ استمراری. الگویش be willing to + فعلِ پایه است. to be right هدفِ دعوا را می‌گوید. nasty در «a nasty place» پیش از اسم می‌آید و small در «a small piece» هم همین‌طور، ولی right بعد از be می‌نشیند. در فارسی «حاضری بجنگی» و «تا ثابت کنی حق با توئه» همان دو نقش را دارند.",
+      "bodyEn": "In “You’re willing to fight, to be right”, willing is an adjective, not a continuous verb; the pattern is be willing to + bare verb. To be right gives the purpose of the fight. Nasty in “a nasty place” and small in “a small piece” sit before their nouns, while right follows be. Persian “حاضری بجنگی” and “تا ثابت کنی حق با توئه” keep both roles.",
       "example": {
         "text": "We are willing to wait for a fair answer.",
         "translationFa": "حاضریم برای پاسخی عادلانه صبر کنیم.",
@@ -5111,8 +5111,8 @@
       "tagEn": "Prepositions",
       "titleFa": "«fall from grace» و «with kindness»",
       "titleEn": "From, with, of, in and before",
-      "bodyFa": "در «We don't have to fall from grace» حرفِ اضافهٔ from جهتِ افتادن را می‌رساند: از جایگاهِ قبلی جدا شدن. in در «no war in anger» حالتِ خشم را نشان می‌دهد و with در «Kill 'em with kindness» ابزار یا شیوه. of در «a small piece of you» جزء را به کل وصل می‌کند و before در «before igniting» تقدمِ زمانی. همین حروف اضافه معنا را می‌سازند، پس در ترجمه هم نباید گم شوند: «از چشم افتادن»، «با مهربونی»، «قبل از».",
-      "bodyEn": "In «We don't have to fall from grace», from marks the direction of the fall: leaving the place you stood. In in «no war in anger» marks the state, and with in «Kill 'em with kindness» marks means. Of in «a small piece of you» ties part to whole, and before in «before igniting» marks time order. These prepositions carry the meaning, so none of them should vanish in translation.",
+      "bodyFa": "در «We don’t have to fall from grace» حرفِ اضافهٔ from جهتِ افتادن را می‌رساند: از جایگاهِ قبلی جدا شدن. in در «no war in anger» حالتِ خشم را نشان می‌دهد و with در «Kill 'em with kindness» ابزار یا شیوه. of در «a small piece of you» جزء را به کل وصل می‌کند و before در «before igniting» تقدمِ زمانی. همین حروف اضافه معنا را می‌سازند، پس در ترجمه هم نباید گم شوند: «از چشم افتادن»، «با مهربونی»، «قبل از».",
+      "bodyEn": "In “We don’t have to fall from grace”, from marks the direction of the fall: leaving the place you stood. In in “no war in anger” marks the state, and with in “Kill 'em with kindness” marks means. Of in “a small piece of you” ties part to whole, and before in “before igniting” marks time order. These prepositions carry the meaning, so none of them should vanish in translation.",
       "example": {
         "text": "He paused before answering in anger.",
         "translationFa": "پیش از پاسخ دادن از روی عصبانیت مکث کرد.",
@@ -5159,7 +5159,7 @@
       "titleFa": "«no war in anger was ever won»",
       "titleEn": "Past passive and no-negation",
       "bodyFa": "در «And no war in anger / Was ever won» این دو سطر یک جمله‌اند: هیچ جنگی که از خشم بپا شده هیچ‌وقت برده نشده. فاعل war مفرد است و was می‌گیرد. was + won مجهول می‌سازد و کسی که می‌جنگد گفته نمی‌شود. no خودش نفی می‌سازد، پس not اضافه لازم نیست. ever در دامنهٔ نفی معنی «هیچ‌وقت» می‌دهد. در فارسی «هیچ‌وقت برده نشده» همین ساختِ مجهول را دارد.",
-      "bodyEn": "In «And no war in anger / Was ever won», the two lines are one sentence: no war fought in anger has ever been won. The subject war is singular and takes was; was + won is the passive, with the fighters left out. No already negates, so no not is needed. Ever inside that negative means «never». Persian «هیچ‌وقت برده نشده» keeps the passive.",
+      "bodyEn": "In “And no war in anger / Was ever won”, the two lines are one sentence: no war fought in anger has ever been won. The subject war is singular and takes was; was + won is the passive, with the fighters left out. No already negates, so no not is needed. Ever inside that negative means “never”. Persian “هیچ‌وقت برده نشده” keeps the passive.",
       "example": {
         "text": "No seats were ever reserved for that event.",
         "translationFa": "برای آن رویداد هیچ صندلی‌ای رزرو نشده بود.",
@@ -5188,7 +5188,7 @@
       "titleFa": "«before igniting»",
       "titleEn": "Before + -ing and an understood object",
       "bodyFa": "در «Put out the fire before igniting» بعد از before فعل به شکلِ ing آمده و فاعلش از امرِ put out فهمیده می‌شود: before you ignite it. مفعولِ ignite هم ذکر نشده و از fire می‌آید. این ing استمراری نیست. فقط after/before را به فعل وصل می‌کند. در فارسی «قبل از این‌که آتیشش بزنه» فاعل و مفعول را روشن می‌کند، هم طبیعی و هم دقیق.",
-      "bodyEn": "In «Put out the fire before igniting», the verb after before takes -ing and its subject comes from the imperative put out: before you ignite it. The object of ignite is unstated and comes from fire. This -ing is not continuous; it only links the verb to before. Persian «قبل از این‌که آتیشش بزنه» restores the subject and object and stays natural.",
+      "bodyEn": "In “Put out the fire before igniting”, the verb after before takes -ing and its subject comes from the imperative put out: before you ignite it. The object of ignite is unstated and comes from fire. This -ing is not continuous; it only links the verb to before. Persian “قبل از این‌که آتیشش بزنه” restores the subject and object and stays natural.",
       "example": {
         "text": "Check the address before sending the letter.",
         "translationFa": "پیش از فرستادن نامه نشانی را بررسی کن.",
@@ -5214,8 +5214,8 @@
       "tagEn": "Adverbs and time",
       "titleFa": "«now» و «ever» و «next time»",
       "titleEn": "Always, now, ever and next time",
-      "bodyFa": "در «Go ahead, go ahead, go ahead now» کلمهٔ now فوریت می‌دهد. در «Was ever won» ever در دامنهٔ نفی معنی «هیچ‌وقت» می‌گیرد، نه «همیشه». در «Next time you're fighting» عبارت next time یک قیدِ زمانی است و بندِ بعدش بدون when می‌آید. در «Always somebody» هم always تکرارِ همیشگی را می‌رساند و جمله را ناقص می‌گذارد تا سطرِ بعد کاملش کند.",
-      "bodyEn": "In «Go ahead, go ahead, go ahead now», now adds urgency. In «Was ever won», ever inside the negative means «never», not «always». In «Next time you're fighting», next time is a time adverbial and the clause follows without when. Always in «Always somebody» marks constant repetition and leaves the sentence open for the next line to finish.",
+      "bodyFa": "در «Go ahead, go ahead, go ahead now» کلمهٔ now فوریت می‌دهد. در «Was ever won» ever در دامنهٔ نفی معنی «هیچ‌وقت» می‌گیرد، نه «همیشه». در «Next time you’re fighting» عبارت next time یک قیدِ زمانی است و بندِ بعدش بدون when می‌آید. در «Always somebody» هم always تکرارِ همیشگی را می‌رساند و جمله را ناقص می‌گذارد تا سطرِ بعد کاملش کند.",
+      "bodyEn": "In “Go ahead, go ahead, go ahead now”, now adds urgency. In “Was ever won”, ever inside the negative means “never”, not “always”. In “Next time you’re fighting”, next time is a time adverbial and the clause follows without when. Always in “Always somebody” marks constant repetition and leaves the sentence open for the next line to finish.",
       "example": {
         "text": "Next time you visit, bring your notebook.",
         "translationFa": "دفعهٔ بعد که آمدی، دفترت را بیاور.",
@@ -5250,10 +5250,10 @@
       "conceptId": "en:contractions",
       "tagFa": "شکل محاوره‌ای",
       "tagEn": "Informal forms",
-      "titleFa": "«don’t» و «mouth’s» و «’em»",
+      "titleFa": "«don’t» و «mouth's» و «'em»",
       "titleEn": "Contractions and reduced them",
-      "bodyFa": "در «We don’t have to fall from grace» کلمهٔ don’t کوتاه‌شدهٔ do not است. در «We’re running out of time» و «Next time you’re fighting» هم are در we’re و you’re پنهان شده. در «Your mouth’s a gun» این ’s کوتاه‌شدهٔ is است، نه مالکیت. مقایسه کن با «Your lies are bullets» که are کامل دارد. در «Kill 'em with kindness» هم 'em همان them است و h ندارد.",
-      "bodyEn": "In «We don’t have to fall from grace», don’t is do not. In «We’re running out of time» and «Next time you’re fighting», are hides inside we’re and you’re. In «Your mouth’s a gun», ’s is is, not possession — compare «Your lies are bullets», which keeps are. In «Kill 'em with kindness», 'em is them with no h.",
+      "bodyFa": "در «We don’t have to fall from grace» کلمهٔ don’t کوتاه‌شدهٔ do not است. در «We’re running out of time» و «Next time you’re fighting» هم are در we’re و you’re پنهان شده. در «Your mouth's a gun» این ’s کوتاه‌شدهٔ is است، نه مالکیت. مقایسه کن با «Your lies are bullets» که are کامل دارد. در «Kill 'em with kindness» هم 'em همان them است و h ندارد.",
+      "bodyEn": "In “We don’t have to fall from grace”, don’t is do not. In “We’re running out of time” and “Next time you’re fighting”, are hides inside we’re and you’re. In “Your mouth's a gun”, ’s is is, not possession — compare “Your lies are bullets”, which keeps are. In “Kill 'em with kindness”, 'em is them with no h.",
       "example": {
         "text": "You’re welcome to bring your friends.",
         "translationFa": "می‌توانی دوستانت را هم بیاوری.",
@@ -5300,7 +5300,7 @@
       "titleFa": "«We’re running out of time / Chasing our lies»",
       "titleEn": "Lyric versus standard prose: shared subject chasing",
       "bodyFa": "در آهنگ: «We’re running out of time / Chasing our lies». سطرِ دوم ادامهٔ همان فاعل و فعلِ کمکی است: while we are chasing our lies. در نثر معیار: We are running out of time while we are chasing our lies. این حذف در شعر و گفتار عادی است و معنا را نمی‌بندد. در فارسی هم «وقتمون داره تموم می‌شه / دنبال دروغ‌های خودمون می‌دویم» همین ادامه را نگه می‌دارد. متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: «We’re running out of time / Chasing our lies». The second line continues the same subject and auxiliary: while we are chasing our lies. Standard prose: We are running out of time while we are chasing our lies. The ellipsis is normal in lyrics and speech and keeps the meaning whole. Persian «وقتمون داره تموم می‌شه / دنبال دروغ‌های خودمون می‌دویم» carries the same continuation. The performed text is left untouched.",
+      "bodyEn": "In the song: “We’re running out of time / Chasing our lies”. The second line continues the same subject and auxiliary: while we are chasing our lies. Standard prose: We are running out of time while we are chasing our lies. The ellipsis is normal in lyrics and speech and keeps the meaning whole. Persian “وقتمون داره تموم می‌شه / دنبال دروغ‌های خودمون می‌دویم” carries the same continuation. The performed text is left untouched.",
       "example": {
         "text": "We are running out of time while we are chasing our lies.",
         "translationFa": "در حالی که دنبال دروغ‌های خودمان هستیم، وقت ما دارد تمام می‌شود.",
@@ -5357,7 +5357,7 @@
       "titleFa": "«Always somebody / You’re willing to fight»",
       "titleEn": "Lyric versus standard prose: fragment somebody",
       "bodyFa": "در آهنگ: «Always somebody / You’re willing to fight, to be right». سطرِ اول جملهٔ ناقص است و ساختِ وجودیِ there is ندارد. در نثر معیار: There is always somebody you are willing to fight in order to be right. در فارسی هم می‌شود اول «همیشه یه کسی هست» را گفت و بعد با «که» ادامه داد. دقیقاً همان کاری که ترجمه می‌کند. این جمله دربارهٔ خودِ راوی است، نه قضاوتِ دیگران. متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: «Always somebody / You’re willing to fight, to be right». The first line is a fragment with no existential there is. Standard prose: There is always somebody you are willing to fight in order to be right. Persian does the same: «همیشه یه کسی هست» and then «که» to continue. The sentence is about the narrator, not a judgement of others. The performed text is left untouched.",
+      "bodyEn": "In the song: “Always somebody / You’re willing to fight, to be right”. The first line is a fragment with no existential there is. Standard prose: There is always somebody you are willing to fight in order to be right. Persian does the same: “همیشه یه کسی هست” and then “که” to continue. The sentence is about the narrator, not a judgement of others. The performed text is left untouched.",
       "example": {
         "text": "There is always somebody you are willing to fight in order to be right.",
         "translationFa": "همیشه کسی هست که حاضری برای اثبات حقانیتت با او بجنگی.",
@@ -5372,7 +5372,7 @@
       "check": {
         "promptFa": "چه چیزی در بازسازی اضافه یا اصلاح شده؟",
         "promptEn": "What is restored or corrected? ",
-        "answerFa": "ساخت وجودی there is حذف شده است؛ you’re willing to fight یک موصولِ مفعولیِ بی‌that است و to be right را می‌توان هدف دانست.",
+        "answerFa": "ساخت وجودی there is حذف شده است، you’re willing to fight یک موصولِ مفعولیِ بی‌that است و to be right را می‌توان هدف دانست.",
         "answerEn": "the existential there is is left unstated; the following zero relative modifies somebody, and to be right can be read as purpose."
       },
       "tables": [
@@ -5398,7 +5398,7 @@
               "Always somebody / You’re willing to fight, to be right",
               "There is always somebody you are willing to fight in order to be right.",
               {
-                "fa": "ساخت وجودی there is حذف شده است؛ you’re willing to fight یک موصولِ مفعولیِ بی‌that است و to be right را می‌توان هدف دانست.",
+                "fa": "ساخت وجودی there is حذف شده است، you’re willing to fight یک موصولِ مفعولیِ بی‌that است و to be right را می‌توان هدف دانست.",
                 "en": "the existential there is is left unstated; the following zero relative modifies somebody, and to be right can be read as purpose."
               }
             ]
@@ -5414,7 +5414,7 @@
       "titleFa": "«Everyday a small piece of you dies»",
       "titleEn": "Lyric versus standard prose: everyday spacing",
       "bodyFa": "در آهنگ: «Everyday a small piece of you dies». در نثر معیار دو کلمه است: Every day a small piece of you dies. everyday سرهم صفت است و معنی «روزمره» می‌دهد (everyday clothes)، ولی every day قیدِ زمان است و «هر روز». در آهنگ منبع سرهم آمده و ما متن را عوض نمی‌کنیم، فقط در ترجمه «هر روز» می‌نویسیم تا معنا درست منتقل شود. متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: «Everyday a small piece of you dies». Standard prose splits it: Every day a small piece of you dies. Everyday as one word is an adjective meaning ordinary (everyday clothes); every day is the time adverb meaning each day. The source writes it joined, and we do not change the text — the Persian just says «هر روز» so the meaning lands. The performed text is left untouched.",
+      "bodyEn": "In the song: “Everyday a small piece of you dies”. Standard prose splits it: Every day a small piece of you dies. Everyday as one word is an adjective meaning ordinary (everyday clothes); every day is the time adverb meaning each day. The source writes it joined, and we do not change the text — the Persian just says “هر روز” so the meaning lands. The performed text is left untouched.",
       "example": {
         "text": "Every day a small piece of you dies.",
         "translationFa": "هر روز تکهٔ کوچکی از وجودت از بین می‌رود.",
@@ -5428,7 +5428,7 @@
       "check": {
         "promptFa": "چه چیزی در بازسازی اضافه یا اصلاح شده؟",
         "promptEn": "What is restored or corrected? ",
-        "answerFa": "عبارت قیدی every day در فایل منبع سرهم نوشته شده؛ در نثر معیار everyday صفتِ «روزمره» است. این تفاوت نوشتاری است و نه تفاوت تلفظ یا ادعای شنیداری.",
+        "answerFa": "عبارت قیدی every day در فایل منبع سرهم نوشته شده، در نثر معیار everyday صفتِ «روزمره» است. این تفاوت نوشتاری است و نه تفاوت تلفظ یا ادعای شنیداری.",
         "answerEn": "the source writes adverbial every day as everyday, which is normally an adjective; this is orthography, not a different pronunciation."
       },
       "tables": [
@@ -5454,7 +5454,7 @@
               "Everyday a small piece of you dies",
               "Every day a small piece of you dies.",
               {
-                "fa": "عبارت قیدی every day در فایل منبع سرهم نوشته شده؛ در نثر معیار everyday صفتِ «روزمره» است. این تفاوت نوشتاری است و نه تفاوت تلفظ یا ادعای شنیداری.",
+                "fa": "عبارت قیدی every day در فایل منبع سرهم نوشته شده، در نثر معیار everyday صفتِ «روزمره» است. این تفاوت نوشتاری است و نه تفاوت تلفظ یا ادعای شنیداری.",
                 "en": "the source writes adverbial every day as everyday, which is normally an adjective; this is orthography, not a different pronunciation."
               }
             ]
@@ -5470,7 +5470,7 @@
       "titleFa": "«before igniting / Next time you’re fighting»",
       "titleEn": "Lyric versus standard prose: time clause fronting",
       "bodyFa": "در آهنگ: «Put out the fire before igniting / Next time you’re fighting». بندِ زمانی به آخر رانده شده و در ترجمه هم می‌شود اول آورد. در نثر معیار: Next time you are fighting, put out the fire before igniting it. ترتیبِ آهنگ برای وزن است، نه تغییرِ معنا. در فارسی «قبل از این‌که آتیشش بزنه، خاموشش کن / دفعهٔ بعد که داشتی می‌جنگیدی» همان دو تکه را نگه می‌دارد. متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: «Put out the fire before igniting / Next time you’re fighting». The time clause is pushed to the end, and Persian can keep it there or move it forward. Standard prose: Next time you are fighting, put out the fire before igniting it. The song's order serves the rhythm, not a different meaning. The performed text is left untouched.",
+      "bodyEn": "In the song: “Put out the fire before igniting / Next time you’re fighting”. The time clause is pushed to the end, and Persian can keep it there or move it forward. Standard prose: Next time you are fighting, put out the fire before igniting it. The song's order serves the rhythm, not a different meaning. The performed text is left untouched.",
       "example": {
         "text": "Next time you are fighting, put out the fire before igniting it.",
         "translationFa": "دفعهٔ بعد که دعوا می‌کنی، پیش از شعله‌ور کردن آتش، خاموشش کن.",
@@ -5487,7 +5487,7 @@
       "check": {
         "promptFa": "چه چیزی در بازسازی اضافه یا اصلاح شده؟",
         "promptEn": "What is restored or corrected? ",
-        "answerFa": "بند زمانی پس از امر آمده و مفعول igniting بیان نشده است؛ بازسازی، زمان را به ابتدا می‌آورد و it را روشن می‌کند. جابه‌جاییِ بند زمانی در انگلیسی مجاز است؛ خودِ ترتیب لزوماً غلط نیست.",
+        "answerFa": "بند زمانی پس از امر آمده و مفعول igniting بیان نشده است، بازسازی، زمان را به ابتدا می‌آورد و it را روشن می‌کند. جابه‌جاییِ بند زمانی در انگلیسی مجاز است، خودِ ترتیب لزوماً غلط نیست.",
         "answerEn": "the time clause is delayed until after the command and igniting has an implicit object; the teaching version fronts the clause and supplies it. Delayed time clauses are themselves grammatical."
       },
       "tables": [
@@ -5513,7 +5513,7 @@
               "Put out the fire before igniting / Next time you’re fighting",
               "Next time you are fighting, put out the fire before igniting it.",
               {
-                "fa": "بند زمانی پس از امر آمده و مفعول igniting بیان نشده است؛ بازسازی، زمان را به ابتدا می‌آورد و it را روشن می‌کند. جابه‌جاییِ بند زمانی در انگلیسی مجاز است؛ خودِ ترتیب لزوماً غلط نیست.",
+                "fa": "بند زمانی پس از امر آمده و مفعول igniting بیان نشده است، بازسازی، زمان را به ابتدا می‌آورد و it را روشن می‌کند. جابه‌جاییِ بند زمانی در انگلیسی مجاز است، خودِ ترتیب لزوماً غلط نیست.",
                 "en": "the time clause is delayed until after the command and igniting has an implicit object; the teaching version fronts the clause and supplies it. Delayed time clauses are themselves grammatical."
               }
             ]
@@ -5529,7 +5529,7 @@
       "titleFa": "«Kill 'em with kindness»",
       "titleEn": "Disarming hostility, not harming people",
       "bodyFa": "در «Kill 'em with kindness» و «Kill 'em, kill 'em, kill 'em with kindness» عبارت یک اصطلاح است: با آن‌قدر مهربانی جواب بده که دشمنیِ طرف بی‌اثر شود. ترجمهٔ لفظی «با مهربانی بکششون» در فارسی هم همین اصطلاح است و همان را نگه می‌داریم. آهنگ در بقیهٔ سطرها همین را باز می‌کند: weapons، bullets، gun و war همه ابزارهای دعوایند که زمین گذاشته می‌شوند. kill اینجا کشتنِ واقعی نیست. خنثی کردنِ خصومت است.",
-      "bodyEn": "«Kill 'em with kindness» and «Kill 'em, kill 'em, kill 'em with kindness» use a fixed idiom: answer with so much kindness that the hostility dies. The literal Persian «با مهربانی بکششون» is the same idiom, so it stays. The rest of the song unpacks it: weapons, bullets, gun and war are the tools of the fight being put down. Kill here is not literal killing; it is disarming hostility.",
+      "bodyEn": "“Kill 'em with kindness” and “Kill 'em, kill 'em, kill 'em with kindness” use a fixed idiom: answer with so much kindness that the hostility dies. The literal Persian “با مهربانی بکششون” is the same idiom, so it stays. The rest of the song unpacks it: weapons, bullets, gun and war are the tools of the fight being put down. Kill here is not literal killing; it is disarming hostility.",
       "example": {
         "text": "She answered the unfair review with patience and kindness.",
         "translationFa": "او با صبر و مهربانی به نقد ناعادلانه پاسخ داد.",
@@ -5568,7 +5568,7 @@
       "check": {
         "promptFa": "آیا kill در این اصطلاح معنای تحت‌اللفظی دارد؟",
         "promptEn": "Is kill literal in this idiom?",
-        "answerFa": "خیر؛ منظور بی‌اثر کردن دشمنی با مهربانی است.",
+        "answerFa": "خیر، منظور بی‌اثر کردن دشمنی با مهربانی است.",
         "answerEn": "No; it means disarming hostility through kindness."
       }
     },
@@ -5579,8 +5579,8 @@
       "tagEn": "Meaning note",
       "titleFa": "«fall from grace» و «chasing our lies»",
       "titleEn": "Grace, lies and inner erosion",
-      "bodyFa": "در «We don't have to fall from grace» عبارت fall from grace یعنی از چشم افتادن و آبرو از دست دادن. دعوت آهنگ این است که در برابر زشتیِ دنیا خودمان بدرفتار نشویم. در «Chasing our lies» هم دنبالِ دروغ‌های خودمان دویدن تصویرِ توجیه‌های تکراری است: با دروغ از خودمان دفاع می‌کنیم و همین ما را می‌فرساید. در «Everyday a small piece of you dies» نتیجهٔ همین فرسایش است. فارسی «از چشم بیفتیم» و «دنبال دروغ‌های خودمون» همین زنجیره را نگه می‌دارند.",
-      "bodyEn": "In «We don't have to fall from grace», fall from grace means losing standing and dignity; the song asks us not to become cruel back at a cruel world. In «Chasing our lies», running after our own lies pictures the excuses we keep telling, defending ourselves with untruths and wearing ourselves down. «Everyday a small piece of you dies» is the cost. Persian «از چشم بیفتیم» and «دنبال دروغ‌های خودمون» hold the chain together.",
+      "bodyFa": "در «We don’t have to fall from grace» عبارت fall from grace یعنی از چشم افتادن و آبرو از دست دادن. دعوت آهنگ این است که در برابر زشتیِ دنیا خودمان بدرفتار نشویم. در «Chasing our lies» هم دنبالِ دروغ‌های خودمان دویدن تصویرِ توجیه‌های تکراری است: با دروغ از خودمان دفاع می‌کنیم و همین ما را می‌فرساید. در «Everyday a small piece of you dies» نتیجهٔ همین فرسایش است. فارسی «از چشم بیفتیم» و «دنبال دروغ‌های خودمون» همین زنجیره را نگه می‌دارند.",
+      "bodyEn": "In “We don’t have to fall from grace”, fall from grace means losing standing and dignity; the song asks us not to become cruel back at a cruel world. In “Chasing our lies”, running after our own lies pictures the excuses we keep telling, defending ourselves with untruths and wearing ourselves down. “Everyday a small piece of you dies” is the cost. Persian “از چشم بیفتیم” and “دنبال دروغ‌های خودمون” hold the chain together.",
       "example": {
         "text": "The endless arguments slowly wore down her confidence.",
         "translationFa": "بحث‌های بی‌پایان کم‌کم اعتمادبه‌نفسش را فرسوده کرد.",
@@ -5595,7 +5595,7 @@
       "takeawayEn": "Separate established idioms from context-specific imagery.",
       "check": {
         "promptFa": "در «Everyday a small piece of you dies» چه چیزی تحلیل می‌رود؟",
-        "promptEn": "In «Everyday a small piece of you dies», what fades?",
+        "promptEn": "In “Everyday a small piece of you dies”, what fades?",
         "answerFa": "بخشی از احساس و وجود درونی، نه لزوماً جسم.",
         "answerEn": "Part of one's inner self, not necessarily the physical body."
       }
@@ -5608,10 +5608,10 @@
       "titleFa": "«put down» و «put out»",
       "titleEn": "Particles, object placement and fixed combinations",
       "bodyFa": "در «Put down the weapons you fight with» و «Put out the fire before igniting» دو فعلِ عبارتیِ جداشدنی داریم: put the weapons down و put the fire out هم درست‌اند. با مفعولِ ضمیری اما ضمیر باید وسط بیاید: put them down و put it out، نه put down them. در فارسی هر دو با «بذار زمین» و «خاموشش کن» می‌آیند و ضمیر هم به فعل می‌چسبد. این تفاوتِ ترتیب را با قاعدهٔ انگلیسی قاطی نکن.",
-      "bodyEn": "In «Put down the weapons you fight with» and «Put out the fire before igniting», two separable phrasal verbs: put the weapons down and put the fire out are also correct. With a pronoun object the pronoun must go between: put them down, put it out — never put down them. Persian attaches the pronoun to the verb («خاموشش کن»), so do not copy the English order into it.",
+      "bodyEn": "In “Put down the weapons you fight with” and “Put out the fire before igniting”, two separable phrasal verbs: put the weapons down and put the fire out are also correct. With a pronoun object the pronoun must go between: put them down, put it out — never put down them. Persian attaches the pronoun to the verb (“خاموشش کن”), so do not copy the English order into it.",
       "example": {
         "text": "The candle is still burning; please put it out.",
-        "translationFa": "شمع هنوز روشن است؛ لطفاً خاموشش کن.",
+        "translationFa": "شمع هنوز روشن است، لطفاً خاموشش کن.",
         "translationEn": "The candle is still alight; please extinguish it."
       },
       "lineIds": [
@@ -5637,7 +5637,7 @@
       "check": {
         "promptFa": "کدام درست است: put it out یا put out it؟",
         "promptEn": "Which is correct: put it out or put out it?",
-        "answerFa": "put it out؛ ضمیر بین فعل و جزء می‌آید.",
+        "answerFa": "put it out، ضمیر بین فعل و جزء می‌آید.",
         "answerEn": "put it out; the pronoun goes between verb and particle."
       },
       "tables": [
@@ -5687,7 +5687,7 @@
       "translationEn": "Disarm their hostility by being kind",
       "lineId": "line-5",
       "contextFa": "در «Kill 'em with kindness» عبارت یک اصطلاح است: آن‌قدر مهربان باش که خصومتِ طرف بی‌اثر شود. kill کشتنِ واقعی نیست و 'em همان them است.",
-      "contextEn": "In «Kill 'em with kindness», the phrase is an idiom: be so kind that the hostility dies. Kill is not literal and 'em is them."
+      "contextEn": "In “Kill 'em with kindness”, the phrase is an idiom: be so kind that the hostility dies. Kill is not literal and 'em is them."
     },
     {
       "id": "fall-from-grace",
@@ -5695,8 +5695,8 @@
       "translationFa": "از چشم افتادن و آبرو از دست دادن",
       "translationEn": "lose favor or standing; here, lose one’s integrity",
       "lineId": "line-3",
-      "contextFa": "در «We don't have to fall from grace» عبارت fall from grace یعنی از چشم افتادن و آبرو از دست دادن. grace اینجا موقعیتِ محترم است، نه لطفِ الهی.",
-      "contextEn": "In «We don't have to fall from grace», fall from grace means losing standing and respect. Grace here is standing, not divine favour."
+      "contextFa": "در «We don’t have to fall from grace» عبارت fall from grace یعنی از چشم افتادن و آبرو از دست دادن. grace اینجا موقعیتِ محترم است، نه لطفِ الهی.",
+      "contextEn": "In “We don’t have to fall from grace”, fall from grace means losing standing and respect. Grace here is standing, not divine favour."
     },
     {
       "id": "put-down-weapons",
@@ -5705,7 +5705,7 @@
       "translationEn": "lay aside weapons; here, stop hostile behavior",
       "lineId": "line-4",
       "contextFa": "در «Put down the weapons you fight with» فعلِ عبارتیِ put down یعنی زمین گذاشتن. weapons در این آهنگ استعارهٔ تندی و دعواست، نه سلاحِ واقعی.",
-      "contextEn": "In «Put down the weapons you fight with», put down means to set something down. Weapons here stand for sharp words and fighting, not real arms."
+      "contextEn": "In “Put down the weapons you fight with”, put down means to set something down. Weapons here stand for sharp words and fighting, not real arms."
     },
     {
       "id": "go-ahead",
@@ -5714,7 +5714,7 @@
       "translationEn": "go on; proceed",
       "lineId": "line-10",
       "contextFa": "در «Go ahead, go ahead, go ahead now» عبارت go ahead یعنی برو جلو و انجامش بده، با لحنِ تشویق. تکرارش تأکید می‌آورد، نه سه فرمانِ جدا.",
-      "contextEn": "In «Go ahead, go ahead, go ahead now», go ahead means go on and do it, as encouragement. Repeating it is emphasis, not three separate orders."
+      "contextEn": "In “Go ahead, go ahead, go ahead now”, go ahead means go on and do it, as encouragement. Repeating it is emphasis, not three separate orders."
     },
     {
       "id": "run-out-of-time",
@@ -5722,8 +5722,8 @@
       "translationFa": "وقت کم آوردن، فرصت رو به تموم شدن",
       "translationEn": "having less and less time left",
       "lineId": "line-11",
-      "contextFa": "در «We're running out of time» عبارت run out of یعنی ته کشیدنِ چیزی. حالِ استمراری می‌گوید فرصت همین حالا دارد تمام می‌شود، نه این‌که تمام شده.",
-      "contextEn": "In «We're running out of time», run out of is to exhaust a supply. The continuous says the time is draining right now, not that it is gone."
+      "contextFa": "در «We’re running out of time» عبارت run out of یعنی ته کشیدنِ چیزی. حالِ استمراری می‌گوید فرصت همین حالا دارد تمام می‌شود، نه این‌که تمام شده.",
+      "contextEn": "In “We’re running out of time”, run out of is to exhaust a supply. The continuous says the time is draining right now, not that it is gone."
     },
     {
       "id": "chase-lies",
@@ -5732,7 +5732,7 @@
       "translationEn": "continuing to pursue our own falsehoods",
       "lineId": "line-12",
       "contextFa": "در «Chasing our lies» فعلِ chase یعنی دنبال کردن و تصویرش دویدن پشتِ چیزی است. lies جمع است و به دروغ‌های خودمان برمی‌گردد: توجیه‌هایی که خودمان می‌سازیم.",
-      "contextEn": "In «Chasing our lies», chase is running after something. Lies is plural and points at our own excuses, the ones we make ourselves."
+      "contextEn": "In “Chasing our lies”, chase is running after something. Lies is plural and points at our own excuses, the ones we make ourselves."
     },
     {
       "id": "piece-dies",
@@ -5741,7 +5741,7 @@
       "translationEn": "a little of your inner self fades away",
       "lineId": "line-13",
       "contextFa": "در «Everyday a small piece of you dies» قطعهٔ کوچکی از تو هر روز می‌میرد: تصویرِ فرسایشِ تدریجی. a piece of you یعنی بخشی از وجودت، نه جسم.",
-      "contextEn": "In «Everyday a small piece of you dies», a small piece dies each day: gradual wearing away. A piece of you is part of who you are, not the body."
+      "contextEn": "In “Everyday a small piece of you dies”, a small piece dies each day: gradual wearing away. A piece of you is part of who you are, not the body."
     },
     {
       "id": "willing-to",
@@ -5749,8 +5749,8 @@
       "translationFa": "حاضر بودن به جنگیدن یا دعوا کردن",
       "translationEn": "prepared to fight or argue",
       "lineId": "line-15",
-      "contextFa": "در «You're willing to fight, to be right» عبارت be willing to یعنی حاضر بودن به کاری، با رضایتِ خودت. willing صفت است، نه فعلِ استمراری. to be right هدفِ دعوا را می‌گوید.",
-      "contextEn": "In «You're willing to fight, to be right», be willing to means being ready to do something of your own accord. Willing is an adjective, not a continuous verb, and to be right gives the aim."
+      "contextFa": "در «You’re willing to fight, to be right» عبارت be willing to یعنی حاضر بودن به کاری، با رضایتِ خودت. willing صفت است، نه فعلِ استمراری. to be right هدفِ دعوا را می‌گوید.",
+      "contextEn": "In “You’re willing to fight, to be right”, be willing to means being ready to do something of your own accord. Willing is an adjective, not a continuous verb, and to be right gives the aim."
     },
     {
       "id": "lies-bullets",
@@ -5759,7 +5759,7 @@
       "translationEn": "your lies hurt people like bullets",
       "lineId": "line-16",
       "contextFa": "در «Your lies are bullets» دروغ به گلوله تشبیه شده است: چیزی کوچک که زخم می‌زند. جمعِ bullets با جمعِ lies جفت شده و همین تقارن، ضربه را می‌سازد.",
-      "contextEn": "In «Your lies are bullets», lies are compared to bullets: small things that wound. The plural bullets answers the plural lies, and the pairing is the punch."
+      "contextEn": "In “Your lies are bullets”, lies are compared to bullets: small things that wound. The plural bullets answers the plural lies, and the pairing is the punch."
     },
     {
       "id": "mouth-gun",
@@ -5768,7 +5768,7 @@
       "translationEn": "your words act like a weapon",
       "lineId": "line-17",
       "contextFa": "در «Your mouth's a gun» دهان به تفنگ تشبیه شده است و ’s کوتاه‌شدهٔ is است، نه مالکیت. تصویر ادامهٔ گلوله‌ها است: هرچه می‌گویی شلیک است.",
-      "contextEn": "In «Your mouth's a gun», the mouth is compared to a gun and ’s is is, not possession. The image continues the bullets: whatever you say is a shot."
+      "contextEn": "In “Your mouth's a gun”, the mouth is compared to a gun and ’s is is, not possession. The image continues the bullets: whatever you say is a shot."
     },
     {
       "id": "in-anger",
@@ -5777,7 +5777,7 @@
       "translationEn": "out of anger; while angry",
       "lineId": "line-18",
       "contextFa": "در «And no war in anger» حرفِ اضافهٔ in حالت را می‌گوید: جنگی که از خشم بپا شده. anger اسم است و in anger یعنی در حالِ خشم، نه با خشم به‌عنوان ابزار.",
-      "contextEn": "In «And no war in anger», in marks the state: a war started out of anger. Anger is a noun, and in anger means while angry."
+      "contextEn": "In “And no war in anger”, in marks the state: a war started out of anger. Anger is a noun, and in anger means while angry."
     },
     {
       "id": "put-out-fire",
@@ -5786,7 +5786,7 @@
       "translationEn": "extinguish the fire; here, calm the conflict",
       "lineId": "line-20",
       "contextFa": "در «Put out the fire before igniting» فعلِ عبارتیِ put out یعنی خاموش کردنِ آتش. تصویر این است: پیش از آن‌که چیزی شعله بگیرد، خاموشش کن. یعنی دعوا را قبل از شروع بخوابان.",
-      "contextEn": "In «Put out the fire before igniting», put out means to extinguish. The picture: put it out before it catches, which means stopping the fight before it starts."
+      "contextEn": "In “Put out the fire before igniting”, put out means to extinguish. The picture: put it out before it catches, which means stopping the fight before it starts."
     }
   ],
   "sentences": [
@@ -5796,7 +5796,7 @@
       "translationFa": "خودت می‌دانی",
       "translationEn": "You are already aware of it.",
       "contextFa": "در «You know it, I know it, yeah» جمله به دانستهٔ مشترک اشاره می‌کند: هر دو می‌دانیم. it به همان واقعیتِ بیرونی برمی‌گردد و yeah تأییدِ گفتاری است.",
-      "contextEn": "In «You know it, I know it, yeah», the line points at something both already know. It refers to the shared fact, and yeah is spoken agreement.",
+      "contextEn": "In “You know it, I know it, yeah”, the line points at something both already know. It refers to the shared fact, and yeah is spoken agreement.",
       "lineId": "line-2"
     },
     {
@@ -5804,8 +5804,8 @@
       "text": "You’re willing to fight",
       "translationFa": "حاضری بجنگی یا دعوا کنی",
       "translationEn": "You are prepared to argue or fight.",
-      "contextFa": "در «You're willing to fight, to be right» الگوی be willing to + فعلِ پایه است: حاضر بودن به کاری. willing صفت است، پس با be می‌آید و با will قاطی نمی‌شود.",
-      "contextEn": "In «You're willing to fight, to be right», the pattern is be willing to + bare verb: being ready for something. Willing is an adjective and takes be; it is not the modal will.",
+      "contextFa": "در «You’re willing to fight, to be right» الگوی be willing to + فعلِ پایه است: حاضر بودن به کاری. willing صفت است، پس با be می‌آید و با will قاطی نمی‌شود.",
+      "contextEn": "In “You’re willing to fight, to be right”, the pattern is be willing to + bare verb: being ready for something. Willing is an adjective and takes be; it is not the modal will.",
       "lineId": "line-15"
     },
     {
@@ -5813,8 +5813,8 @@
       "text": "We’re running out of time",
       "translationFa": "وقتمان دارد تمام می‌شود",
       "translationEn": "We have very little time left.",
-      "contextFa": "در «We're running out of time» این جمله هشدارِ روزمره دربارهٔ مهلت است. running out تعبیرِ مجازی برای کم شدن است، نه دویدن. حالِ استمراری فوریت می‌دهد.",
-      "contextEn": "In «We're running out of time», the line is an everyday warning about a deadline. Running out is figurative for shrinking, not running. The continuous gives the urgency.",
+      "contextFa": "در «We’re running out of time» این جمله هشدارِ روزمره دربارهٔ مهلت است. running out تعبیرِ مجازی برای کم شدن است، نه دویدن. حالِ استمراری فوریت می‌دهد.",
+      "contextEn": "In “We’re running out of time”, the line is an everyday warning about a deadline. Running out is figurative for shrinking, not running. The continuous gives the urgency.",
       "lineId": "line-11"
     },
     {
@@ -5822,8 +5822,8 @@
       "text": "Next time you’re fighting",
       "translationFa": "دفعهٔ بعد که دعوا می‌کنی",
       "translationEn": "On the next occasion when you are arguing.",
-      "contextFa": "در «Next time you're fighting» عبارت next time یک قیدِ زمانی است و بندِ بعدش بدون when می‌آید. این بند به‌تنهایی کامل نیست و به توصیهٔ سطرِ قبل وصل می‌شود.",
-      "contextEn": "In «Next time you're fighting», next time is a time adverbial and the clause follows without when. It is not complete alone and hooks onto the advice in the line before.",
+      "contextFa": "در «Next time you’re fighting» عبارت next time یک قیدِ زمانی است و بندِ بعدش بدون when می‌آید. این بند به‌تنهایی کامل نیست و به توصیهٔ سطرِ قبل وصل می‌شود.",
+      "contextEn": "In “Next time you’re fighting”, next time is a time adverbial and the clause follows without when. It is not complete alone and hooks onto the advice in the line before.",
       "lineId": "line-21"
     }
   ],
@@ -6463,7 +6463,7 @@
           "across",
           "اِکراس",
           {
-            "fa": "آن‌سوی؛ عرضِ",
+            "fa": "آن‌سوی، عرضِ",
             "en": "across"
           },
           "—"
@@ -6505,7 +6505,7 @@
           "—"
         ]
       ],
-      "introFa": "ابتدا واژه‌های همین آهنگ، سپس واژه‌های تازهٔ مرتبط آمده‌اند. ستون معنی دوزبانه است. همهٔ مواردِ یک جدول هم‌معنی نیستند. این بخش ادامهٔ همان دسته است؛ واژه‌های تازهٔ مشترک برای مرور در همهٔ بخش‌های این دسته تکرار شده‌اند و در شمارشِ واژه‌های تازهٔ یکتا دوباره شمرده نمی‌شوند.",
+      "introFa": "ابتدا واژه‌های همین آهنگ، سپس واژه‌های تازهٔ مرتبط آمده‌اند. ستون معنی دوزبانه است. همهٔ مواردِ یک جدول هم‌معنی نیستند. این بخش ادامهٔ همان دسته است، واژه‌های تازهٔ مشترک برای مرور در همهٔ بخش‌های این دسته تکرار شده‌اند و در شمارشِ واژه‌های تازهٔ یکتا دوباره شمرده نمی‌شوند.",
       "introEn": "Song words come first, followed by new related words. Grouping shows a learning field, not synonymy. This continues the same category. Shared new words repeat across its parts for review and are not additional unique expansion words."
     },
     {
@@ -6633,7 +6633,7 @@
           "across",
           "اِکراس",
           {
-            "fa": "آن‌سوی؛ عرضِ",
+            "fa": "آن‌سوی، عرضِ",
             "en": "across"
           },
           "—"
@@ -6675,7 +6675,7 @@
           "—"
         ]
       ],
-      "introFa": "ابتدا واژه‌های همین آهنگ، سپس واژه‌های تازهٔ مرتبط آمده‌اند. ستون معنی دوزبانه است. همهٔ مواردِ یک جدول هم‌معنی نیستند. این بخش ادامهٔ همان دسته است؛ واژه‌های تازهٔ مشترک برای مرور در همهٔ بخش‌های این دسته تکرار شده‌اند و در شمارشِ واژه‌های تازهٔ یکتا دوباره شمرده نمی‌شوند.",
+      "introFa": "ابتدا واژه‌های همین آهنگ، سپس واژه‌های تازهٔ مرتبط آمده‌اند. ستون معنی دوزبانه است. همهٔ مواردِ یک جدول هم‌معنی نیستند. این بخش ادامهٔ همان دسته است، واژه‌های تازهٔ مشترک برای مرور در همهٔ بخش‌های این دسته تکرار شده‌اند و در شمارشِ واژه‌های تازهٔ یکتا دوباره شمرده نمی‌شوند.",
       "introEn": "Song words come first, followed by new related words. Grouping shows a learning field, not synonymy. This continues the same category. Shared new words repeat across its parts for review and are not additional unique expansion words."
     },
     {
@@ -6964,7 +6964,7 @@
           "whole",
           "هول",
           {
-            "fa": "کل؛ کامل",
+            "fa": "کل، کامل",
             "en": "whole"
           },
           "—"
@@ -6991,7 +6991,7 @@
           "portion",
           "پورشِن",
           {
-            "fa": "سهم؛ بخش",
+            "fa": "سهم، بخش",
             "en": "portion"
           },
           "—"
@@ -7282,7 +7282,7 @@
       "skillEn": "Idiom meaning",
       "promptFa": "در running out of time چه چیزی رو به اتمام است؟",
       "promptEn": "What is running out in running out of time?",
-      "explanationFa": "run out of یعنی ذخیرهٔ چیزی را تمام کردن؛ اینجا فرصت است.",
+      "explanationFa": "run out of یعنی ذخیرهٔ چیزی را تمام کردن، اینجا فرصت است.",
       "explanationEn": "Run out of means exhaust a supply, here time.",
       "options": [
         {
@@ -7315,7 +7315,7 @@
       "skillEn": "Modality",
       "promptFa": "don’t have to چه معنایی دارد؟",
       "promptEn": "What does don’t have to mean?",
-      "explanationFa": "منفی have to ضرورت را برمی‌دارد؛ mustn’t ممنوعیت می‌سازد.",
+      "explanationFa": "منفی have to ضرورت را برمی‌دارد، mustn’t ممنوعیت می‌سازد.",
       "explanationEn": "Negating have to removes obligation; mustn’t expresses prohibition.",
       "options": [
         {
@@ -7413,7 +7413,7 @@
       "skillEn": "Verb conjugation",
       "promptFa": "No war ___ ever won.",
       "promptEn": "Choose: No war ___ ever won.",
-      "explanationFa": "war مفرد است؛ گذشتهٔ مجهول با was + won ساخته می‌شود.",
+      "explanationFa": "war مفرد است، گذشتهٔ مجهول با was + won ساخته می‌شود.",
       "explanationEn": "War is singular; past passive is was + won.",
       "options": [
         {
@@ -7544,7 +7544,7 @@
       "skillEn": "Pronouns",
       "promptFa": "’em شکل کوتاه کدام است؟",
       "promptEn": "What is ’em a reduced form of?",
-      "explanationFa": "پس از kill مفعول لازم است؛ them ضمیر مفعولی است.",
+      "explanationFa": "پس از kill مفعول لازم است، them ضمیر مفعولی است.",
       "explanationEn": "Kill takes an object; them is the object pronoun.",
       "options": [
         {
@@ -7609,7 +7609,7 @@
       "skillEn": "Metaphor",
       "promptFa": "در استعارهٔ دهان و تفنگ، چه چیزی آسیب می‌زند؟",
       "promptEn": "What causes harm in the mouth/gun metaphor?",
-      "explanationFa": "سطر قبل دروغ‌ها را گلوله می‌نامد؛ تصویر مربوط به گفتار آسیب‌زننده است.",
+      "explanationFa": "سطر قبل دروغ‌ها را گلوله می‌نامد، تصویر مربوط به گفتار آسیب‌زننده است.",
       "explanationEn": "The previous line calls lies bullets, making the metaphor about hurtful speech.",
       "options": [
         {
@@ -7642,7 +7642,7 @@
       "skillEn": "Standard spelling",
       "promptFa": "برای «هر روز» در نثر معیار کدام درست است؟",
       "promptEn": "Which spelling means each day in standard prose?",
-      "explanationFa": "every day عبارت قیدی است؛ everyday صفتِ روزمره است. متن منبع بدون تغییر حفظ شده است.",
+      "explanationFa": "every day عبارت قیدی است، everyday صفتِ روزمره است. متن منبع بدون تغییر حفظ شده است.",
       "explanationEn": "Every day is adverbial; everyday is an adjective. The source wording is preserved.",
       "options": [
         {
@@ -7669,7 +7669,7 @@
       "skillEn": "Story comprehension",
       "promptFa": "چه چیزی پروژهٔ مینا و کریم را تهدید می‌کرد؟",
       "promptEn": "What threatened Mina and Karim’s project?",
-      "explanationFa": "پیامی ادعا می‌کرد کریم از گروه پول برداشته؛ همین شایعه دعوا را نزدیک کرد.",
+      "explanationFa": "پیامی ادعا می‌کرد کریم از گروه پول برداشته، همین شایعه دعوا را نزدیک کرد.",
       "explanationEn": "A message claimed Karim took team money, bringing the group close to a fight.",
       "options": [
         {
@@ -7725,7 +7725,7 @@
       "skillEn": "Story comprehension",
       "promptFa": "سارا چگونه به جبران اشتباهش کمک کرد؟",
       "promptEn": "How did Sara help repair her mistake?",
-      "explanationFa": "سارا حقیقت را می‌نویسد و سپس چراغ‌ها را بررسی می‌کند؛ مهربانی فرصت جبران می‌دهد.",
+      "explanationFa": "سارا حقیقت را می‌نویسد و سپس چراغ‌ها را بررسی می‌کند، مهربانی فرصت جبران می‌دهد.",
       "explanationEn": "Sara posts the truth and helps check the lights; kindness makes repair possible.",
       "options": [
         {
@@ -8002,7 +8002,7 @@
         }
       ],
       "correctId": "option-2",
-      "explanationFa": "chase = دنبال کردن؛ pursue = دنبال کردن. این دو معنای نزدیک دارند. رسمی‌تر است و در پیگیریِ غیرجسمی هم می‌آید.",
+      "explanationFa": "chase = دنبال کردن، pursue = دنبال کردن. این دو معنای نزدیک دارند. رسمی‌تر است و در پیگیریِ غیرجسمی هم می‌آید.",
       "explanationEn": "chase: chase; pursue: follow in an effort to reach. They have similar meanings here. More formal and can describe nonphysical pursuit.",
       "lineId": "line-12",
       "relatedLexemeIds": [
@@ -8034,7 +8034,7 @@
         }
       ],
       "correctId": "option-3",
-      "explanationFa": "nasty = ناخوشایند؛ pleasant = خوشایند. این دو در این بافت تقابل دارند.",
+      "explanationFa": "nasty = ناخوشایند، pleasant = خوشایند. این دو در این بافت تقابل دارند.",
       "explanationEn": "nasty: unpleasant; pleasant: agreeable. They contrast in this sense.",
       "lineId": "line-1",
       "relatedLexemeIds": [
@@ -8046,37 +8046,37 @@
     "vocabulary": [
       {
         "lexemeId": "en:kindness",
-        "reasonFa": "اصل ۲٫۱: اسمِ پرکاربردِ مهربانی؛ پایهٔ kind و kindly؛ در متن ۱۵ بار.",
+        "reasonFa": "اصل ۲٫۱: اسمِ پرکاربردِ مهربانی، پایهٔ kind و kindly، در متن ۱۵ بار.",
         "reasonEn": "§2.1: the frequent noun kindness, base of kind and kindly; heard 15 times."
       },
       {
         "lexemeId": "en:fight",
-        "reasonFa": "اصل ۲٫۱: فعلِ روزمرهٔ جنگیدن/دعوا کردن؛ در متن ۴ بار.",
+        "reasonFa": "اصل ۲٫۱: فعلِ روزمرهٔ جنگیدن/دعوا کردن، در متن ۴ بار.",
         "reasonEn": "§2.1: the everyday verb fight; heard 4 times."
       },
       {
         "lexemeId": "en:put",
-        "reasonFa": "اصل ۲٫۱: فعلِ پایه در put down / put out؛ چند ترکیبِ روزمره.",
+        "reasonFa": "اصل ۲٫۱: فعلِ پایه در put down / put out، چند ترکیبِ روزمره.",
         "reasonEn": "§2.1: the core verb of put down and put out — several everyday phrases."
       },
       {
         "lexemeId": "en:piece",
-        "reasonFa": "اصل ۲٫۱: اسمِ پرکاربرد در a piece of؛ شمارشِ روزمره.",
+        "reasonFa": "اصل ۲٫۱: اسمِ پرکاربرد در a piece of، شمارشِ روزمره.",
         "reasonEn": "§2.1: the frequent noun in a piece of — everyday counting."
       },
       {
         "lexemeId": "en:chase",
-        "reasonFa": "اصل ۲٫۱: فعلِ پرکاربردِ دنبال کردن؛ پایهٔ chase after.",
+        "reasonFa": "اصل ۲٫۱: فعلِ پرکاربردِ دنبال کردن، پایهٔ chase after.",
         "reasonEn": "§2.1: the common verb chase, base of chase after."
       },
       {
         "lexemeId": "en:win",
-        "reasonFa": "اصل ۲٫۱: فعلِ پایهٔ بردن؛ جفتِ پرکاربردِ win/lose.",
+        "reasonFa": "اصل ۲٫۱: فعلِ پایهٔ بردن، جفتِ پرکاربردِ win/lose.",
         "reasonEn": "§2.1: the core verb win — the everyday win/lose pair."
       },
       {
         "lexemeId": "en:war",
-        "reasonFa": "اصل ۲٫۱: اسمِ پرکاربرد در جنگ و استعارهٔ درگیری؛ در متن ۲ بار.",
+        "reasonFa": "اصل ۲٫۱: اسمِ پرکاربرد در جنگ و استعارهٔ درگیری، در متن ۲ بار.",
         "reasonEn": "§2.1: the frequent noun war, also a metaphor for conflict; heard twice."
       },
       {
@@ -8086,7 +8086,7 @@
       },
       {
         "lexemeId": "en:anger",
-        "reasonFa": "اصل ۲٫۱: اسمِ عاطفیِ پرکاربرد؛ پایهٔ angry.",
+        "reasonFa": "اصل ۲٫۱: اسمِ عاطفیِ پرکاربرد، پایهٔ angry.",
         "reasonEn": "§2.1: the frequent emotion noun anger, base of angry."
       },
       {
@@ -8098,17 +8098,17 @@
     "grammar": [
       {
         "grammarId": "no-obligation",
-        "reasonFa": "اصل ۳: تفاوتِ don't have to با mustn't؛ خطای رایجِ فارسی‌زبان‌ها.",
+        "reasonFa": "اصل ۳: تفاوتِ don't have to با mustn't، خطای رایجِ فارسی‌زبان‌ها.",
         "reasonEn": "§3: don't have to versus mustn't — a classic error for Persian speakers."
       },
       {
         "grammarId": "present-simple",
-        "reasonFa": "اصل ۳: حالِ ساده و مطابقتِ فاعل با فعل؛ پیش‌نیازِ هر جمله.",
+        "reasonFa": "اصل ۳: حالِ ساده و مطابقتِ فاعل با فعل، پیش‌نیازِ هر جمله.",
         "reasonEn": "§3: the present simple and subject-verb agreement — a prerequisite for any sentence."
       },
       {
         "grammarId": "relative-preposition",
-        "reasonFa": "اصل ۳: موصولِ حذف‌شده و حرف اضافهٔ پایانی؛ الگوی پرکاربردِ گفتار.",
+        "reasonFa": "اصل ۳: موصولِ حذف‌شده و حرف اضافهٔ پایانی، الگوی پرکاربردِ گفتار.",
         "reasonEn": "§3: the dropped relative and the final preposition — a very common spoken pattern."
       }
     ],
@@ -8172,7 +8172,7 @@
               },
               {
                 "surface": "a",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a (indefinite article)",
                 "lexemeId": "en:a"
               },
@@ -8214,7 +8214,7 @@
             "tokens": [
               {
                 "surface": "Her",
-                "translationFa": "او را؛ ـِ او",
+                "translationFa": "او را، ـِ او",
                 "translationEn": "her"
               },
               {
@@ -8246,12 +8246,12 @@
               },
               {
                 "surface": "open",
-                "translationFa": "باز کردن؛ افتتاح کردن",
+                "translationFa": "باز کردن، افتتاح کردن",
                 "translationEn": "open"
               },
               {
                 "surface": "a",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a (indefinite article)",
                 "lexemeId": "en:a"
               },
@@ -8286,7 +8286,7 @@
               },
               {
                 "surface": "tells",
-                "translationFa": "می‌گوید؛ روایت می‌کند",
+                "translationFa": "می‌گوید، روایت می‌کند",
                 "translationEn": "tells"
               },
               {
@@ -8339,7 +8339,7 @@
             "tokens": [
               {
                 "surface": "An",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "an"
               },
               {
@@ -8355,7 +8355,7 @@
               },
               {
                 "surface": "stands",
-                "translationFa": "قرار دارد؛ ایستاده است",
+                "translationFa": "قرار دارد، ایستاده است",
                 "translationEn": "stands"
               },
               {
@@ -8370,7 +8370,7 @@
               },
               {
                 "surface": "with",
-                "translationFa": "با؛ به‌وسیلهٔ",
+                "translationFa": "با، به‌وسیلهٔ",
                 "translationEn": "with; using",
                 "lexemeId": "en:with"
               },
@@ -8395,7 +8395,7 @@
             "tokens": [
               {
                 "surface": "A",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a (indefinite article)",
                 "lexemeId": "en:a"
               },
@@ -8411,12 +8411,12 @@
               },
               {
                 "surface": "that",
-                "translationFa": "که؛ آن",
+                "translationFa": "که، آن",
                 "translationEn": "that"
               },
               {
                 "surface": "words",
-                "translationFa": "کلمه‌ها؛ حرف‌ها",
+                "translationFa": "کلمه‌ها، حرف‌ها",
                 "translationEn": "words"
               },
               {
@@ -8433,13 +8433,13 @@
               },
               {
                 "surface": "weapons",
-                "translationFa": "سلاح‌ها؛ ابزارهای آسیب",
+                "translationFa": "سلاح‌ها، ابزارهای آسیب",
                 "translationEn": "weapons",
                 "lexemeId": "en:weapon"
               },
               {
                 "surface": "too.",
-                "translationFa": "هم؛ نیز",
+                "translationFa": "هم، نیز",
                 "translationEn": "too"
               }
             ]
@@ -8576,7 +8576,7 @@
               },
               {
                 "surface": "a",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a (indefinite article)",
                 "lexemeId": "en:a"
               },
@@ -8598,7 +8598,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "او را؛ ـِ او",
+                "translationFa": "او را، ـِ او",
                 "translationEn": "her"
               },
               {
@@ -8672,7 +8672,7 @@
             "tokens": [
               {
                 "surface": "Her",
-                "translationFa": "او را؛ ـِ او",
+                "translationFa": "او را، ـِ او",
                 "translationEn": "her"
               },
               {
@@ -8683,7 +8683,7 @@
               },
               {
                 "surface": "goes",
-                "translationFa": "می‌شود؛ می‌رود",
+                "translationFa": "می‌شود، می‌رود",
                 "translationEn": "goes",
                 "lexemeId": "en:go"
               },
@@ -8699,7 +8699,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "او را؛ ـِ او",
+                "translationFa": "او را، ـِ او",
                 "translationEn": "her"
               },
               {
@@ -8746,7 +8746,7 @@
               },
               {
                 "surface": "fight",
-                "translationFa": "بجنگی؛ دعوا کنی",
+                "translationFa": "بجنگی، دعوا کنی",
                 "translationEn": "fight; argue",
                 "lexemeId": "en:fight"
               },
@@ -8757,7 +8757,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "او را؛ ـِ او",
+                "translationFa": "او را، ـِ او",
                 "translationEn": "her"
               },
               {
@@ -8785,7 +8785,7 @@
               },
               {
                 "surface": "that",
-                "translationFa": "که؛ آن",
+                "translationFa": "که، آن",
                 "translationEn": "that"
               },
               {
@@ -8801,7 +8801,7 @@
               },
               {
                 "surface": "must",
-                "translationFa": "حتماً؛ باید",
+                "translationFa": "حتماً، باید",
                 "translationEn": "must"
               },
               {
@@ -8812,7 +8812,7 @@
               },
               {
                 "surface": "a",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a (indefinite article)",
                 "lexemeId": "en:a"
               },
@@ -8831,7 +8831,7 @@
             "tokens": [
               {
                 "surface": "Her",
-                "translationFa": "او را؛ ـِ او",
+                "translationFa": "او را، ـِ او",
                 "translationEn": "her"
               },
               {
@@ -8881,7 +8881,7 @@
             "tokens": [
               {
                 "surface": "Will",
-                "translationFa": "خواهد؛ نشانهٔ آینده",
+                "translationFa": "خواهد، نشانهٔ آینده",
                 "translationEn": "will"
               },
               {
@@ -8944,13 +8944,13 @@
               },
               {
                 "surface": "win",
-                "translationFa": "ببرد؛ پیروز شود",
+                "translationFa": "ببرد، پیروز شود",
                 "translationEn": "win",
                 "lexemeId": "en:win"
               },
               {
                 "surface": "an",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "an"
               },
               {
@@ -8971,7 +8971,7 @@
               },
               {
                 "surface": "a",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a (indefinite article)",
                 "lexemeId": "en:a"
               },
@@ -9001,7 +9001,7 @@
               },
               {
                 "surface": "will",
-                "translationFa": "خواهد؛ نشانهٔ آینده",
+                "translationFa": "خواهد، نشانهٔ آینده",
                 "translationEn": "will"
               },
               {
@@ -9023,7 +9023,7 @@
               },
               {
                 "surface": "fight,",
-                "translationFa": "دعوا؛ کشمکش",
+                "translationFa": "دعوا، کشمکش",
                 "translationEn": "fight (noun)",
                 "lexemeId": "en:fight"
               },
@@ -9058,19 +9058,19 @@
               },
               {
                 "surface": "are",
-                "translationFa": "داریم؛ کمکیِ استمراری",
+                "translationFa": "داریم، کمکیِ استمراری",
                 "translationEn": "are (continuous auxiliary)",
                 "lexemeId": "en:be"
               },
               {
                 "surface": "running",
-                "translationFa": "در حال دویدن؛ جزء اصطلاح",
+                "translationFa": "در حال دویدن، جزء اصطلاح",
                 "translationEn": "running",
                 "lexemeId": "en:run"
               },
               {
                 "surface": "out",
-                "translationFa": "بیرون؛ جزء فعل عبارتی",
+                "translationFa": "بیرون، جزء فعل عبارتی",
                 "translationEn": "out (phrasal-verb particle)",
                 "lexemeId": "en:out"
               },
@@ -9093,7 +9093,7 @@
               },
               {
                 "surface": "tells",
-                "translationFa": "می‌گوید؛ روایت می‌کند",
+                "translationFa": "می‌گوید، روایت می‌کند",
                 "translationEn": "tells"
               },
               {
@@ -9123,12 +9123,12 @@
               },
               {
                 "surface": "will",
-                "translationFa": "خواهد؛ نشانهٔ آینده",
+                "translationFa": "خواهد، نشانهٔ آینده",
                 "translationEn": "will"
               },
               {
                 "surface": "not",
-                "translationFa": "نه؛ منفی‌ساز",
+                "translationFa": "نه، منفی‌ساز",
                 "translationEn": "not"
               },
               {
@@ -9138,12 +9138,12 @@
               },
               {
                 "surface": "us",
-                "translationFa": "به ما؛ ما را",
+                "translationFa": "به ما، ما را",
                 "translationEn": "us"
               },
               {
                 "surface": "open",
-                "translationFa": "باز کردن؛ افتتاح کردن",
+                "translationFa": "باز کردن، افتتاح کردن",
                 "translationEn": "open"
               },
               {
@@ -9330,7 +9330,7 @@
             "tokens": [
               {
                 "surface": "Her",
-                "translationFa": "او را؛ ـِ او",
+                "translationFa": "او را، ـِ او",
                 "translationEn": "her"
               },
               {
@@ -9397,7 +9397,7 @@
               },
               {
                 "surface": "a",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a (indefinite article)",
                 "lexemeId": "en:a"
               },
@@ -9470,7 +9470,7 @@
               },
               {
                 "surface": "words,",
-                "translationFa": "کلمه‌ها؛ حرف‌ها",
+                "translationFa": "کلمه‌ها، حرف‌ها",
                 "translationEn": "words"
               },
               {
@@ -9514,7 +9514,7 @@
               },
               {
                 "surface": "an",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "an"
               },
               {
@@ -9534,7 +9534,7 @@
               },
               {
                 "surface": "kill",
-                "translationFa": "بکش؛ در اصطلاح معنای مجازی دارد",
+                "translationFa": "بکش، در اصطلاح معنای مجازی دارد",
                 "translationEn": "kill (figurative in this idiom)",
                 "lexemeId": "en:kill"
               },
@@ -9575,7 +9575,7 @@
               },
               {
                 "surface": "us",
-                "translationFa": "به ما؛ ما را",
+                "translationFa": "به ما، ما را",
                 "translationEn": "us"
               },
               {
@@ -9590,12 +9590,12 @@
               },
               {
                 "surface": "tells",
-                "translationFa": "می‌گوید؛ روایت می‌کند",
+                "translationFa": "می‌گوید، روایت می‌کند",
                 "translationEn": "tells"
               },
               {
                 "surface": "her.",
-                "translationFa": "او را؛ ـِ او",
+                "translationFa": "او را، ـِ او",
                 "translationEn": "her"
               }
             ]
@@ -9641,7 +9641,7 @@
               },
               {
                 "surface": "what",
-                "translationFa": "چه چیزی؛ آنچه",
+                "translationFa": "چه چیزی، آنچه",
                 "translationEn": "what"
               },
               {
@@ -9697,7 +9697,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "او را؛ ـِ او",
+                "translationFa": "او را، ـِ او",
                 "translationEn": "her"
               },
               {
@@ -9786,12 +9786,12 @@
               },
               {
                 "surface": "her",
-                "translationFa": "او را؛ ـِ او",
+                "translationFa": "او را، ـِ او",
                 "translationEn": "her"
               },
               {
                 "surface": "a",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a (indefinite article)",
                 "lexemeId": "en:a"
               },
@@ -9802,7 +9802,7 @@
               },
               {
                 "surface": "back",
-                "translationFa": "بازگشت؛ عقب",
+                "translationFa": "بازگشت، عقب",
                 "translationEn": "back"
               },
               {
@@ -9929,7 +9929,7 @@
               },
               {
                 "surface": "tells",
-                "translationFa": "می‌گوید؛ روایت می‌کند",
+                "translationFa": "می‌گوید، روایت می‌کند",
                 "translationEn": "tells"
               },
               {
@@ -9962,7 +9962,7 @@
               },
               {
                 "surface": "that",
-                "translationFa": "که؛ آن",
+                "translationFa": "که، آن",
                 "translationEn": "that"
               },
               {
@@ -10019,7 +10019,7 @@
               },
               {
                 "surface": "open,",
-                "translationFa": "باز کردن؛ افتتاح کردن",
+                "translationFa": "باز کردن، افتتاح کردن",
                 "translationEn": "open"
               },
               {
@@ -10065,7 +10065,7 @@
             "tokens": [
               {
                 "surface": "A",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a (indefinite article)",
                 "lexemeId": "en:a"
               },
@@ -10081,7 +10081,7 @@
               },
               {
                 "surface": "if",
-                "translationFa": "آیا؛ اگر",
+                "translationFa": "آیا، اگر",
                 "translationEn": "if"
               },
               {
@@ -10188,7 +10188,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "او را؛ ـِ او",
+                "translationFa": "او را، ـِ او",
                 "translationEn": "her"
               },
               {
@@ -10198,7 +10198,7 @@
               },
               {
                 "surface": "are",
-                "translationFa": "داریم؛ کمکیِ استمراری",
+                "translationFa": "داریم، کمکیِ استمراری",
                 "translationEn": "are (continuous auxiliary)",
                 "lexemeId": "en:be"
               },
@@ -10209,7 +10209,7 @@
               },
               {
                 "surface": "a",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a (indefinite article)",
                 "lexemeId": "en:a"
               },
@@ -10290,7 +10290,7 @@
               },
               {
                 "surface": "won",
-                "translationFa": "بردند؛ به دست آوردند",
+                "translationFa": "بردند، به دست آوردند",
                 "translationEn": "won",
                 "lexemeId": "en:win"
               },
@@ -10311,12 +10311,12 @@
               },
               {
                 "surface": "than",
-                "translationFa": "از؛ نسبت به",
+                "translationFa": "از، نسبت به",
                 "translationEn": "than"
               },
               {
                 "surface": "an",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "an"
               },
               {

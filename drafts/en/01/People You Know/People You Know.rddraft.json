@@ -8,7 +8,7 @@
   "level": "B2",
   "createdAt": "2026-11-27T21:04:31Z",
   "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
-  "notes": "تمام ۶۰ سطر غیرساختاری فایل خام با حفظ ترتیب و تکرارها آمده‌اند. پرانتزِ دور هم‌خوانی از نمایش حذف شده اما واژه‌های داخل آن، در جای خود حفظ شده‌اند. آواهای Dum/Da/Ooh lexemeId ندارند. هیچ سطر زبان دیگر وجود ندارد. how’s it feel با خوانش how does it feel آموزش داده شده، نه how is it feel. feeling’s یعنی feeling is. people جمعِ person و most شکل عالیِ much است. used to حالتِ گذشته را می‌رساند و با be used to یکی نیست. dry/on fire/ashes/taste استعاره‌های پیوسته‌اند. higher با احتیاط، اوجِ هیجان ترجمه شده؛ معنای احتمالیِ دیگرش در گرامر ذکر شده و به مصرفِ مادهٔ مشخصی نسبت داده نشده است. take it back مرجعِ بافتی دارد و به شیء مشخصی محدود نشده است. هیچ غلط تایپی بدون منبع رسمی اصلاح نشده و صوت شنیده نشده است. سطح داستان A2 ارزیابی تحریری است؛ تعداد محدودی صورتِ کامل یا شرطیِ رایج در روایت هست. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
+  "notes": "تمام ۶۰ سطر غیرساختاری فایل خام با حفظ ترتیب و تکرارها آمده‌اند. پرانتزِ دور هم‌خوانی از نمایش حذف شده اما واژه‌های داخل آن، در جای خود حفظ شده‌اند. آواهای Dum/Da/Ooh lexemeId ندارند. هیچ سطر زبان دیگر وجود ندارد. how’s it feel با خوانش how does it feel آموزش داده شده، نه how is it feel. feeling’s یعنی feeling is. people جمعِ person و most شکل عالیِ much است. used to حالتِ گذشته را می‌رساند و با be used to یکی نیست. dry/on fire/ashes/taste استعاره‌های پیوسته‌اند. higher با احتیاط، اوجِ هیجان ترجمه شده، معنای احتمالیِ دیگرش در گرامر ذکر شده و به مصرفِ مادهٔ مشخصی نسبت داده نشده است. take it back مرجعِ بافتی دارد و به شیء مشخصی محدود نشده است. هیچ غلط تایپی بدون منبع رسمی اصلاح نشده و صوت شنیده نشده است. سطح داستان A2 ارزیابی تحریری است، تعداد محدودی صورتِ کامل یا شرطیِ رایج در روایت هست. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/People You Know.txt",
@@ -34,31 +34,31 @@
       "tokens": [
         {
           "surface": "You",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "were",
-          "translationFa": "بودید؛ بودیم؛ کمکی گذشته",
+          "translationFa": "بودید، بودیم، کمکی گذشته",
           "translationEn": "were",
           "lexemeId": "en:be"
         },
         {
           "surface": "runnin'",
-          "translationFa": "در حال جاری شدن؛ running",
+          "translationFa": "در حال جاری شدن، running",
           "translationEn": "running (reduced -ing)",
           "lexemeId": "en:run"
         },
         {
           "surface": "through",
-          "translationFa": "در سراسر؛ از میان",
+          "translationFa": "در سراسر، از میان",
           "translationEn": "through",
           "lexemeId": "en:through"
         },
         {
           "surface": "me",
-          "translationFa": "مرا؛ من را",
+          "translationFa": "مرا، من را",
           "translationEn": "me",
           "lexemeId": "en:me"
         },
@@ -102,19 +102,19 @@
         },
         {
           "surface": "feeling's",
-          "translationFa": "احساس دارد؛ feeling is",
+          "translationFa": "احساس دارد، feeling is",
           "translationEn": "feeling is",
           "lexemeId": "en:feeling"
         },
         {
           "surface": "leavin'",
-          "translationFa": "باقی می‌گذارد؛ leaving",
+          "translationFa": "باقی می‌گذارد، leaving",
           "translationEn": "leaving (reduced -ing)",
           "lexemeId": "en:leave"
         },
         {
           "surface": "me",
-          "translationFa": "مرا؛ من را",
+          "translationFa": "مرا، من را",
           "translationEn": "me",
           "lexemeId": "en:me"
         },
@@ -157,13 +157,13 @@
         },
         {
           "surface": "couldn't",
-          "translationFa": "نمی‌توانستیم؛ could not",
+          "translationFa": "نمی‌توانستیم، could not",
           "translationEn": "could not",
           "lexemeId": "en:can"
         },
         {
           "surface": "be",
-          "translationFa": "بودن؛ باشیم",
+          "translationFa": "بودن، باشیم",
           "translationEn": "be",
           "lexemeId": "en:be"
         },
@@ -189,43 +189,43 @@
       "tokens": [
         {
           "surface": "So",
-          "translationFa": "خیلی؛ خب",
+          "translationFa": "خیلی، خب",
           "translationEn": "so",
           "lexemeId": "en:so"
         },
         {
           "surface": "how’s",
-          "translationFa": "چه حسی؛ how does",
+          "translationFa": "چه حسی، how does",
           "translationEn": "how does (informal)",
           "lexemeId": "en:how"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "feel",
-          "translationFa": "حس دارد؛ احساس کردن",
+          "translationFa": "حس دارد، احساس کردن",
           "translationEn": "feel",
           "lexemeId": "en:feel"
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "be",
-          "translationFa": "بودن؛ باشیم",
+          "translationFa": "بودن، باشیم",
           "translationEn": "be",
           "lexemeId": "en:be"
         },
         {
           "surface": "on",
-          "translationFa": "در حالتِ؛ روی",
+          "translationFa": "در حالتِ، روی",
           "translationEn": "on",
           "lexemeId": "en:on"
         },
@@ -237,7 +237,7 @@
         },
         {
           "surface": "other",
-          "translationFa": "دیگر؛ مقابل",
+          "translationFa": "دیگر، مقابل",
           "translationEn": "other",
           "lexemeId": "en:other"
         },
@@ -262,7 +262,7 @@
       "tokens": [
         {
           "surface": "So",
-          "translationFa": "خیلی؛ خب",
+          "translationFa": "خیلی، خب",
           "translationEn": "so",
           "lexemeId": "en:so"
         },
@@ -318,13 +318,13 @@
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "You",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         }
@@ -361,25 +361,25 @@
         },
         {
           "surface": "taste",
-          "translationFa": "زنده حس کنم؛ لفظی: بچشم",
+          "translationFa": "زنده حس کنم، لفظی: بچشم",
           "translationEn": "taste",
           "lexemeId": "en:taste"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "Taste",
-          "translationFa": "زنده حس کنم؛ لفظی: بچشم",
+          "translationFa": "زنده حس کنم، لفظی: بچشم",
           "translationEn": "taste",
           "lexemeId": "en:taste"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         }
@@ -411,13 +411,13 @@
         },
         {
           "surface": "it,",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "wish",
-          "translationFa": "کاش؛ آرزو می‌کنم",
+          "translationFa": "کاش، آرزو می‌کنم",
           "translationEn": "wish",
           "lexemeId": "en:wish"
         },
@@ -429,19 +429,19 @@
         },
         {
           "surface": "could",
-          "translationFa": "می‌توانستم؛ حالت فرضی",
+          "translationFa": "می‌توانستم، حالت فرضی",
           "translationEn": "could",
           "lexemeId": "en:can"
         },
         {
           "surface": "take",
-          "translationFa": "بازپس بگیرم؛ در take back",
+          "translationFa": "بازپس بگیرم، در take back",
           "translationEn": "take",
           "lexemeId": "en:take"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
@@ -453,7 +453,7 @@
         },
         {
           "surface": "'cause",
-          "translationFa": "چون؛ کوتاه‌شدهٔ because",
+          "translationFa": "چون، کوتاه‌شدهٔ because",
           "translationEn": "because (reduced)",
           "lexemeId": "en:because"
         }
@@ -478,19 +478,19 @@
         },
         {
           "surface": "used",
-          "translationFa": "قبلاً؛ در used to",
+          "translationFa": "قبلاً، در used to",
           "translationEn": "used (in used to)",
           "lexemeId": "en:use"
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "be",
-          "translationFa": "بودن؛ باشیم",
+          "translationFa": "بودن، باشیم",
           "translationEn": "be",
           "lexemeId": "en:be"
         },
@@ -508,19 +508,19 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "can",
-          "translationFa": "می‌توانند؛ امکان دارد",
+          "translationFa": "می‌توانند، امکان دارد",
           "translationEn": "can",
           "lexemeId": "en:can"
         },
         {
           "surface": "go",
-          "translationFa": "تبدیل شوند؛ در go from … to …",
+          "translationFa": "تبدیل شوند، در go from … to …",
           "translationEn": "go",
           "lexemeId": "en:go"
         }
@@ -545,43 +545,43 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "know",
-          "translationFa": "می‌شناسی؛ می‌دانم",
+          "translationFa": "می‌شناسی، می‌دانم",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "don't",
-          "translationFa": "نمیـ؛ do not",
+          "translationFa": "نمیـ، do not",
           "translationEn": "do not",
           "lexemeId": "en:do-auxiliary"
         }
@@ -613,7 +613,7 @@
         },
         {
           "surface": "hurts",
-          "translationFa": "درد دارد؛ رنج می‌دهد",
+          "translationFa": "درد دارد، رنج می‌دهد",
           "translationEn": "hurts",
           "lexemeId": "en:hurt"
         },
@@ -637,19 +637,19 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "can",
-          "translationFa": "می‌توانند؛ امکان دارد",
+          "translationFa": "می‌توانند، امکان دارد",
           "translationEn": "can",
           "lexemeId": "en:can"
         },
         {
           "surface": "go",
-          "translationFa": "تبدیل شوند؛ در go from … to …",
+          "translationFa": "تبدیل شوند، در go from … to …",
           "translationEn": "go",
           "lexemeId": "en:go"
         }
@@ -674,43 +674,43 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "know",
-          "translationFa": "می‌شناسی؛ می‌دانم",
+          "translationFa": "می‌شناسی، می‌دانم",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "don't",
-          "translationFa": "نمیـ؛ do not",
+          "translationFa": "نمیـ، do not",
           "translationEn": "do not",
           "lexemeId": "en:do-auxiliary"
         }
@@ -735,19 +735,19 @@
         },
         {
           "surface": "used",
-          "translationFa": "قبلاً؛ در used to",
+          "translationFa": "قبلاً، در used to",
           "translationEn": "used (in used to)",
           "lexemeId": "en:use"
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "be",
-          "translationFa": "بودن؛ باشیم",
+          "translationFa": "بودن، باشیم",
           "translationEn": "be",
           "lexemeId": "en:be"
         },
@@ -765,19 +765,19 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "can",
-          "translationFa": "می‌توانند؛ امکان دارد",
+          "translationFa": "می‌توانند، امکان دارد",
           "translationEn": "can",
           "lexemeId": "en:can"
         },
         {
           "surface": "go",
-          "translationFa": "تبدیل شوند؛ در go from … to …",
+          "translationFa": "تبدیل شوند، در go from … to …",
           "translationEn": "go",
           "lexemeId": "en:go"
         }
@@ -803,43 +803,43 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "know",
-          "translationFa": "می‌شناسی؛ می‌دانم",
+          "translationFa": "می‌شناسی، می‌دانم",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "don't",
-          "translationFa": "نمیـ؛ do not",
+          "translationFa": "نمیـ، do not",
           "translationEn": "do not",
           "lexemeId": "en:do-auxiliary"
         }
@@ -870,7 +870,7 @@
         },
         {
           "surface": "hurts",
-          "translationFa": "درد دارد؛ رنج می‌دهد",
+          "translationFa": "درد دارد، رنج می‌دهد",
           "translationEn": "hurts",
           "lexemeId": "en:hurt"
         },
@@ -894,19 +894,19 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "can",
-          "translationFa": "می‌توانند؛ امکان دارد",
+          "translationFa": "می‌توانند، امکان دارد",
           "translationEn": "can",
           "lexemeId": "en:can"
         },
         {
           "surface": "go",
-          "translationFa": "تبدیل شوند؛ در go from … to …",
+          "translationFa": "تبدیل شوند، در go from … to …",
           "translationEn": "go",
           "lexemeId": "en:go"
         }
@@ -931,43 +931,43 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "know",
-          "translationFa": "می‌شناسی؛ می‌دانم",
+          "translationFa": "می‌شناسی، می‌دانم",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "don't",
-          "translationFa": "نمیـ؛ do not",
+          "translationFa": "نمیـ، do not",
           "translationEn": "do not",
           "lexemeId": "en:do-auxiliary"
         }
@@ -993,7 +993,7 @@
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
@@ -1017,13 +1017,13 @@
         },
         {
           "surface": "were",
-          "translationFa": "بودید؛ بودیم؛ کمکی گذشته",
+          "translationFa": "بودید، بودیم، کمکی گذشته",
           "translationEn": "were",
           "lexemeId": "en:be"
         },
         {
           "surface": "on",
-          "translationFa": "در حالتِ؛ روی",
+          "translationFa": "در حالتِ، روی",
           "translationEn": "on",
           "lexemeId": "en:on"
         },
@@ -1054,13 +1054,13 @@
         },
         {
           "surface": "I'm",
-          "translationFa": "من دارم؛ I am",
+          "translationFa": "من دارم، I am",
           "translationEn": "I am",
           "lexemeId": "en:be"
         },
         {
           "surface": "breathin'",
-          "translationFa": "دارم نفس می‌کشم؛ breathing",
+          "translationFa": "دارم نفس می‌کشم، breathing",
           "translationEn": "breathing (reduced -ing)",
           "lexemeId": "en:breathe"
         },
@@ -1110,19 +1110,19 @@
         },
         {
           "surface": "wanna",
-          "translationFa": "می‌خواهم؛ want to",
+          "translationFa": "می‌خواهم، want to",
           "translationEn": "want to (informal reduction)",
           "lexemeId": "en:want"
         },
         {
           "surface": "get",
-          "translationFa": "برسم؛ شوم",
+          "translationFa": "برسم، شوم",
           "translationEn": "get",
           "lexemeId": "en:get"
         },
         {
           "surface": "higher",
-          "translationFa": "بالاتر؛ پرهیجان‌تر",
+          "translationFa": "بالاتر، پرهیجان‌تر",
           "translationEn": "higher",
           "lexemeId": "en:high"
         }
@@ -1153,7 +1153,7 @@
         },
         {
           "surface": "know",
-          "translationFa": "می‌فهمم؛ می‌دانم",
+          "translationFa": "می‌فهمم، می‌دانم",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
@@ -1165,7 +1165,7 @@
         },
         {
           "surface": "enough",
-          "translationFa": "کافی؛ دیگر بس",
+          "translationFa": "کافی، دیگر بس",
           "translationEn": "enough",
           "lexemeId": "en:enough"
         },
@@ -1177,7 +1177,7 @@
         },
         {
           "surface": "enough",
-          "translationFa": "کافی؛ دیگر بس",
+          "translationFa": "کافی، دیگر بس",
           "translationEn": "enough",
           "lexemeId": "en:enough"
         }
@@ -1196,7 +1196,7 @@
       "tokens": [
         {
           "surface": "So",
-          "translationFa": "خیلی؛ خب",
+          "translationFa": "خیلی، خب",
           "translationEn": "so",
           "lexemeId": "en:so"
         },
@@ -1258,13 +1258,13 @@
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "You",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         }
@@ -1296,25 +1296,25 @@
         },
         {
           "surface": "taste",
-          "translationFa": "زنده حس کنم؛ لفظی: بچشم",
+          "translationFa": "زنده حس کنم، لفظی: بچشم",
           "translationEn": "taste",
           "lexemeId": "en:taste"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "Taste",
-          "translationFa": "زنده حس کنم؛ لفظی: بچشم",
+          "translationFa": "زنده حس کنم، لفظی: بچشم",
           "translationEn": "taste",
           "lexemeId": "en:taste"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         }
@@ -1345,13 +1345,13 @@
         },
         {
           "surface": "it,",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "wish",
-          "translationFa": "کاش؛ آرزو می‌کنم",
+          "translationFa": "کاش، آرزو می‌کنم",
           "translationEn": "wish",
           "lexemeId": "en:wish"
         },
@@ -1363,19 +1363,19 @@
         },
         {
           "surface": "could",
-          "translationFa": "می‌توانستم؛ حالت فرضی",
+          "translationFa": "می‌توانستم، حالت فرضی",
           "translationEn": "could",
           "lexemeId": "en:can"
         },
         {
           "surface": "take",
-          "translationFa": "بازپس بگیرم؛ در take back",
+          "translationFa": "بازپس بگیرم، در take back",
           "translationEn": "take",
           "lexemeId": "en:take"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
@@ -1387,7 +1387,7 @@
         },
         {
           "surface": "'cause",
-          "translationFa": "چون؛ کوتاه‌شدهٔ because",
+          "translationFa": "چون، کوتاه‌شدهٔ because",
           "translationEn": "because (reduced)",
           "lexemeId": "en:because"
         }
@@ -1412,19 +1412,19 @@
         },
         {
           "surface": "used",
-          "translationFa": "قبلاً؛ در used to",
+          "translationFa": "قبلاً، در used to",
           "translationEn": "used (in used to)",
           "lexemeId": "en:use"
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "be",
-          "translationFa": "بودن؛ باشیم",
+          "translationFa": "بودن، باشیم",
           "translationEn": "be",
           "lexemeId": "en:be"
         },
@@ -1442,19 +1442,19 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "can",
-          "translationFa": "می‌توانند؛ امکان دارد",
+          "translationFa": "می‌توانند، امکان دارد",
           "translationEn": "can",
           "lexemeId": "en:can"
         },
         {
           "surface": "go",
-          "translationFa": "تبدیل شوند؛ در go from … to …",
+          "translationFa": "تبدیل شوند، در go from … to …",
           "translationEn": "go",
           "lexemeId": "en:go"
         }
@@ -1479,43 +1479,43 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "know",
-          "translationFa": "می‌شناسی؛ می‌دانم",
+          "translationFa": "می‌شناسی، می‌دانم",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "don't",
-          "translationFa": "نمیـ؛ do not",
+          "translationFa": "نمیـ، do not",
           "translationEn": "do not",
           "lexemeId": "en:do-auxiliary"
         }
@@ -1547,7 +1547,7 @@
         },
         {
           "surface": "hurts",
-          "translationFa": "درد دارد؛ رنج می‌دهد",
+          "translationFa": "درد دارد، رنج می‌دهد",
           "translationEn": "hurts",
           "lexemeId": "en:hurt"
         },
@@ -1571,19 +1571,19 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "can",
-          "translationFa": "می‌توانند؛ امکان دارد",
+          "translationFa": "می‌توانند، امکان دارد",
           "translationEn": "can",
           "lexemeId": "en:can"
         },
         {
           "surface": "go",
-          "translationFa": "تبدیل شوند؛ در go from … to …",
+          "translationFa": "تبدیل شوند، در go from … to …",
           "translationEn": "go",
           "lexemeId": "en:go"
         }
@@ -1608,43 +1608,43 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "know",
-          "translationFa": "می‌شناسی؛ می‌دانم",
+          "translationFa": "می‌شناسی، می‌دانم",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "don't",
-          "translationFa": "نمیـ؛ do not",
+          "translationFa": "نمیـ، do not",
           "translationEn": "do not",
           "lexemeId": "en:do-auxiliary"
         }
@@ -1669,19 +1669,19 @@
         },
         {
           "surface": "used",
-          "translationFa": "قبلاً؛ در used to",
+          "translationFa": "قبلاً، در used to",
           "translationEn": "used (in used to)",
           "lexemeId": "en:use"
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "be",
-          "translationFa": "بودن؛ باشیم",
+          "translationFa": "بودن، باشیم",
           "translationEn": "be",
           "lexemeId": "en:be"
         },
@@ -1699,19 +1699,19 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "can",
-          "translationFa": "می‌توانند؛ امکان دارد",
+          "translationFa": "می‌توانند، امکان دارد",
           "translationEn": "can",
           "lexemeId": "en:can"
         },
         {
           "surface": "go",
-          "translationFa": "تبدیل شوند؛ در go from … to …",
+          "translationFa": "تبدیل شوند، در go from … to …",
           "translationEn": "go",
           "lexemeId": "en:go"
         }
@@ -1737,43 +1737,43 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "know",
-          "translationFa": "می‌شناسی؛ می‌دانم",
+          "translationFa": "می‌شناسی، می‌دانم",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "don't",
-          "translationFa": "نمیـ؛ do not",
+          "translationFa": "نمیـ، do not",
           "translationEn": "do not",
           "lexemeId": "en:do-auxiliary"
         }
@@ -1805,7 +1805,7 @@
         },
         {
           "surface": "hurts",
-          "translationFa": "درد دارد؛ رنج می‌دهد",
+          "translationFa": "درد دارد، رنج می‌دهد",
           "translationEn": "hurts",
           "lexemeId": "en:hurt"
         },
@@ -1829,19 +1829,19 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "can",
-          "translationFa": "می‌توانند؛ امکان دارد",
+          "translationFa": "می‌توانند، امکان دارد",
           "translationEn": "can",
           "lexemeId": "en:can"
         },
         {
           "surface": "go",
-          "translationFa": "تبدیل شوند؛ در go from … to …",
+          "translationFa": "تبدیل شوند، در go from … to …",
           "translationEn": "go",
           "lexemeId": "en:go"
         }
@@ -1866,43 +1866,43 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "know",
-          "translationFa": "می‌شناسی؛ می‌دانم",
+          "translationFa": "می‌شناسی، می‌دانم",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "don't",
-          "translationFa": "نمیـ؛ do not",
+          "translationFa": "نمیـ، do not",
           "translationEn": "do not",
           "lexemeId": "en:do-auxiliary"
         }
@@ -1958,19 +1958,19 @@
       "tokens": [
         {
           "surface": "People",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "don't",
-          "translationFa": "نمیـ؛ do not",
+          "translationFa": "نمیـ، do not",
           "translationEn": "do not",
           "lexemeId": "en:do-auxiliary"
         }
@@ -2026,19 +2026,19 @@
       "tokens": [
         {
           "surface": "People",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "don't",
-          "translationFa": "نمیـ؛ do not",
+          "translationFa": "نمیـ، do not",
           "translationEn": "do not",
           "lexemeId": "en:do-auxiliary"
         },
@@ -2068,43 +2068,43 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "know",
-          "translationFa": "می‌شناسی؛ می‌دانم",
+          "translationFa": "می‌شناسی، می‌دانم",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "don't",
-          "translationFa": "نمیـ؛ do not",
+          "translationFa": "نمیـ، do not",
           "translationEn": "do not",
           "lexemeId": "en:do-auxiliary"
         },
@@ -2135,43 +2135,43 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "know",
-          "translationFa": "می‌شناسی؛ می‌دانم",
+          "translationFa": "می‌شناسی، می‌دانم",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "don't",
-          "translationFa": "نمیـ؛ do not",
+          "translationFa": "نمیـ، do not",
           "translationEn": "do not",
           "lexemeId": "en:do-auxiliary"
         }
@@ -2196,19 +2196,19 @@
         },
         {
           "surface": "used",
-          "translationFa": "قبلاً؛ در used to",
+          "translationFa": "قبلاً، در used to",
           "translationEn": "used (in used to)",
           "lexemeId": "en:use"
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "be",
-          "translationFa": "بودن؛ باشیم",
+          "translationFa": "بودن، باشیم",
           "translationEn": "be",
           "lexemeId": "en:be"
         },
@@ -2226,19 +2226,19 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "can",
-          "translationFa": "می‌توانند؛ امکان دارد",
+          "translationFa": "می‌توانند، امکان دارد",
           "translationEn": "can",
           "lexemeId": "en:can"
         },
         {
           "surface": "go",
-          "translationFa": "تبدیل شوند؛ در go from … to …",
+          "translationFa": "تبدیل شوند، در go from … to …",
           "translationEn": "go",
           "lexemeId": "en:go"
         }
@@ -2264,43 +2264,43 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "know",
-          "translationFa": "می‌شناسی؛ می‌دانم",
+          "translationFa": "می‌شناسی، می‌دانم",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "don't",
-          "translationFa": "نمیـ؛ do not",
+          "translationFa": "نمیـ، do not",
           "translationEn": "do not",
           "lexemeId": "en:do-auxiliary"
         }
@@ -2332,7 +2332,7 @@
         },
         {
           "surface": "hurts",
-          "translationFa": "درد دارد؛ رنج می‌دهد",
+          "translationFa": "درد دارد، رنج می‌دهد",
           "translationEn": "hurts",
           "lexemeId": "en:hurt"
         },
@@ -2356,19 +2356,19 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "can",
-          "translationFa": "می‌توانند؛ امکان دارد",
+          "translationFa": "می‌توانند، امکان دارد",
           "translationEn": "can",
           "lexemeId": "en:can"
         },
         {
           "surface": "go",
-          "translationFa": "تبدیل شوند؛ در go from … to …",
+          "translationFa": "تبدیل شوند، در go from … to …",
           "translationEn": "go",
           "lexemeId": "en:go"
         }
@@ -2394,43 +2394,43 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "know",
-          "translationFa": "می‌شناسی؛ می‌دانم",
+          "translationFa": "می‌شناسی، می‌دانم",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "don't",
-          "translationFa": "نمیـ؛ do not",
+          "translationFa": "نمیـ، do not",
           "translationEn": "do not",
           "lexemeId": "en:do-auxiliary"
         }
@@ -2455,19 +2455,19 @@
         },
         {
           "surface": "used",
-          "translationFa": "قبلاً؛ در used to",
+          "translationFa": "قبلاً، در used to",
           "translationEn": "used (in used to)",
           "lexemeId": "en:use"
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "be",
-          "translationFa": "بودن؛ باشیم",
+          "translationFa": "بودن، باشیم",
           "translationEn": "be",
           "lexemeId": "en:be"
         },
@@ -2485,19 +2485,19 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "can",
-          "translationFa": "می‌توانند؛ امکان دارد",
+          "translationFa": "می‌توانند، امکان دارد",
           "translationEn": "can",
           "lexemeId": "en:can"
         },
         {
           "surface": "go",
-          "translationFa": "تبدیل شوند؛ در go from … to …",
+          "translationFa": "تبدیل شوند، در go from … to …",
           "translationEn": "go",
           "lexemeId": "en:go"
         }
@@ -2522,43 +2522,43 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "know",
-          "translationFa": "می‌شناسی؛ می‌دانم",
+          "translationFa": "می‌شناسی، می‌دانم",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "don't",
-          "translationFa": "نمیـ؛ do not",
+          "translationFa": "نمیـ، do not",
           "translationEn": "do not",
           "lexemeId": "en:do-auxiliary"
         }
@@ -2589,7 +2589,7 @@
         },
         {
           "surface": "hurts",
-          "translationFa": "درد دارد؛ رنج می‌دهد",
+          "translationFa": "درد دارد، رنج می‌دهد",
           "translationEn": "hurts",
           "lexemeId": "en:hurt"
         },
@@ -2613,19 +2613,19 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "can",
-          "translationFa": "می‌توانند؛ امکان دارد",
+          "translationFa": "می‌توانند، امکان دارد",
           "translationEn": "can",
           "lexemeId": "en:can"
         },
         {
           "surface": "go",
-          "translationFa": "تبدیل شوند؛ در go from … to …",
+          "translationFa": "تبدیل شوند، در go from … to …",
           "translationEn": "go",
           "lexemeId": "en:go"
         }
@@ -2650,43 +2650,43 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "know",
-          "translationFa": "می‌شناسی؛ می‌دانم",
+          "translationFa": "می‌شناسی، می‌دانم",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "don't",
-          "translationFa": "نمیـ؛ do not",
+          "translationFa": "نمیـ، do not",
           "translationEn": "do not",
           "lexemeId": "en:do-auxiliary"
         }
@@ -2752,43 +2752,43 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "know",
-          "translationFa": "می‌شناسی؛ می‌دانم",
+          "translationFa": "می‌شناسی، می‌دانم",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "don't",
-          "translationFa": "نمیـ؛ do not",
+          "translationFa": "نمیـ، do not",
           "translationEn": "do not",
           "lexemeId": "en:do-auxiliary"
         }
@@ -2855,43 +2855,43 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "know",
-          "translationFa": "می‌شناسی؛ می‌دانم",
+          "translationFa": "می‌شناسی، می‌دانم",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "don't",
-          "translationFa": "نمیـ؛ do not",
+          "translationFa": "نمیـ، do not",
           "translationEn": "do not",
           "lexemeId": "en:do-auxiliary"
         }
@@ -2957,43 +2957,43 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "know",
-          "translationFa": "می‌شناسی؛ می‌دانم",
+          "translationFa": "می‌شناسی، می‌دانم",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "don't",
-          "translationFa": "نمیـ؛ do not",
+          "translationFa": "نمیـ، do not",
           "translationEn": "do not",
           "lexemeId": "en:do-auxiliary"
         }
@@ -3059,43 +3059,43 @@
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "know",
-          "translationFa": "می‌شناسی؛ می‌دانم",
+          "translationFa": "می‌شناسی، می‌دانم",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "people",
-          "translationFa": "آدم‌ها؛ جمع person",
+          "translationFa": "آدم‌ها، جمع person",
           "translationEn": "people (plural of person)",
           "lexemeId": "en:person"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "don't",
-          "translationFa": "نمیـ؛ do not",
+          "translationFa": "نمیـ، do not",
           "translationEn": "do not",
           "lexemeId": "en:do-auxiliary"
         }
@@ -3113,7 +3113,7 @@
       "lexemeId": "en:always",
       "lemma": "always",
       "normalizedKey": "always",
-      "translationFa": "همیشه؛ پیوسته",
+      "translationFa": "همیشه، پیوسته",
       "translationEn": "always; every time",
       "ipa": "/ˈɔlweɪz/",
       "faReading": "آلوِیز",
@@ -3156,7 +3156,7 @@
       "lexemeId": "en:back",
       "lemma": "back",
       "normalizedKey": "back",
-      "translationFa": "باز؛ به عقب",
+      "translationFa": "باز، به عقب",
       "translationEn": "back; returning",
       "ipa": "/bæk/",
       "faReading": "بَک",
@@ -3173,7 +3173,7 @@
       "lexemeId": "en:be",
       "lemma": "be",
       "normalizedKey": "be",
-      "translationFa": "بودن؛ است؛ سازندهٔ استمراری و مجهول",
+      "translationFa": "بودن، است، سازندهٔ استمراری و مجهول",
       "translationEn": "be; exist; form continuous and passive constructions",
       "ipa": "/biː/",
       "faReading": "بی",
@@ -3190,7 +3190,7 @@
       "lexemeId": "en:but",
       "lemma": "but",
       "normalizedKey": "but",
-      "translationFa": "اما؛ ولی",
+      "translationFa": "اما، ولی",
       "translationEn": "but; contrasts two ideas",
       "ipa": "/bʌt/",
       "faReading": "بات",
@@ -3207,7 +3207,7 @@
       "lexemeId": "en:can",
       "lemma": "can",
       "normalizedKey": "can",
-      "translationFa": "توانستن؛ امکان داشتن؛ با could بیان حالت فرضی",
+      "translationFa": "توانستن، امکان داشتن، با could بیان حالت فرضی",
       "translationEn": "can; be able to; be possible; could for a hypothetical ability",
       "ipa": "/kæn/",
       "faReading": "کَن",
@@ -3270,7 +3270,7 @@
       "lexemeId": "en:dry",
       "lemma": "dry",
       "normalizedKey": "dry",
-      "translationFa": "در این بافت: خالی و فرسوده؛ خشک",
+      "translationFa": "در این بافت: خالی و فرسوده، خشک",
       "translationEn": "here: emotionally depleted; dry",
       "ipa": "/draɪ/",
       "faReading": "درای",
@@ -3285,10 +3285,10 @@
       "synonyms": [
         {
           "text": "drained",
-          "translationFa": "فرسوده؛ تهی‌شده",
+          "translationFa": "فرسوده، تهی‌شده",
           "translationEn": "emotionally depleted",
           "faReading": "درِیند",
-          "noteFa": "برای leaving me dry؛ استعارهٔ بی‌آبی به فرسودگی بازگویی شده است.",
+          "noteFa": "برای leaving me dry، استعارهٔ بی‌آبی به فرسودگی بازگویی شده است.",
           "noteEn": "For leaving me dry as emotional depletion."
         }
       ],
@@ -3307,7 +3307,7 @@
       "lexemeId": "en:feel",
       "lemma": "feel",
       "normalizedKey": "feel",
-      "translationFa": "احساس کردن؛ حس کردن",
+      "translationFa": "احساس کردن، حس کردن",
       "translationEn": "feel; experience an emotion or sensation",
       "ipa": "/fiːl/",
       "faReading": "فیل",
@@ -3398,7 +3398,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-4، how’s it feel را how does it feel می‌خوانیم؛ does زمان و مطابقت را می‌گیرد، پس feel ثابت است.",
+          "introFa": "در line-4، how’s it feel را how does it feel می‌خوانیم، does زمان و مطابقت را می‌گیرد، پس feel ثابت است.",
           "introEn": "Read how’s it feel in line-4 as how does it feel; does carries agreement and feel stays base form.",
           "footerFa": "feel – felt – felt.",
           "footerEn": "Principal parts: feel – felt – felt."
@@ -3410,7 +3410,7 @@
           "translationFa": "حس کردن",
           "translationEn": "perceive or experience",
           "faReading": "سِنس",
-          "noteFa": "برای ادراکِ احساس؛ feel good / feel like ساختِ یکسانی با sense ندارد.",
+          "noteFa": "برای ادراکِ احساس، feel good / feel like ساختِ یکسانی با sense ندارد.",
           "noteEn": "For perceiving a feeling; feel good/feel like use different syntax."
         }
       ]
@@ -3419,7 +3419,7 @@
       "lexemeId": "en:fire",
       "lemma": "fire",
       "normalizedKey": "fire",
-      "translationFa": "آتش؛ استعاره از درگیری و خشم",
+      "translationFa": "آتش، استعاره از درگیری و خشم",
       "translationEn": "fire; burning; here a growing conflict",
       "ipa": "/faɪr/",
       "faReading": "فایِر",
@@ -3437,7 +3437,7 @@
       "lexemeId": "en:from",
       "lemma": "from",
       "normalizedKey": "from",
-      "translationFa": "از؛ از مبدأِ",
+      "translationFa": "از، از مبدأِ",
       "translationEn": "from; starting at or leaving",
       "ipa": "/frəm/",
       "faReading": "فرِم",
@@ -3454,7 +3454,7 @@
       "lexemeId": "en:get",
       "lemma": "get",
       "normalizedKey": "get",
-      "translationFa": "رسیدن؛ شدن؛ گرفتن",
+      "translationFa": "رسیدن، شدن، گرفتن",
       "translationEn": "get; reach a state; become; obtain",
       "ipa": "/ɡɛt/",
       "faReading": "گِت",
@@ -3545,7 +3545,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-19، wanna get = want to get است. get مصدر است و زمان یا شخص مستقل ندارد؛ want مطابقت می‌گیرد.",
+          "introFa": "در line-19، wanna get = want to get است. get مصدر است و زمان یا شخص مستقل ندارد، want مطابقت می‌گیرد.",
           "introEn": "Wanna get in line-19 expands to want to get. Get is non-finite; want carries present agreement.",
           "footerFa": "get – got – gotten (US) / got (UK).",
           "footerEn": "Principal parts: get – got – gotten (US) / got (UK)."
@@ -3557,7 +3557,7 @@
           "translationFa": "شدن",
           "translationEn": "come to be",
           "faReading": "بیکام",
-          "noteFa": "برای get higher؛ صفتِ مقایسه‌ای پس از become می‌ماند.",
+          "noteFa": "برای get higher، صفتِ مقایسه‌ای پس از become می‌ماند.",
           "noteEn": "For get higher; retain the comparative adjective after become."
         }
       ]
@@ -3566,7 +3566,7 @@
       "lexemeId": "en:go",
       "lemma": "go",
       "normalizedKey": "go",
-      "translationFa": "در go from … to …: از وضعی به وضع دیگر تبدیل شدن؛ رفتن",
+      "translationFa": "در go from … to …: از وضعی به وضع دیگر تبدیل شدن، رفتن",
       "translationEn": "in go from … to …: change from one state to another; go",
       "ipa": "/ɡoʊ/",
       "faReading": "گو",
@@ -3657,7 +3657,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-9 فعل پس از can به شکل پایه آمده است. معنیِ اصطلاحیِ take back و go from … to … در بخش اصطلاحات جدا توضیح داده شده؛ معنیِ جدول شکلِ عمومی فعل است.",
+          "introFa": "در line-9 فعل پس از can به شکل پایه آمده است. معنیِ اصطلاحیِ take back و go from … to … در بخش اصطلاحات جدا توضیح داده شده، معنیِ جدول شکلِ عمومی فعل است.",
           "introEn": "At line-9 the verb follows can and remains base form. The contextual senses of take back and go from … to … are explained on phrase cards; this table shows the general construction.",
           "footerFa": "go – went – gone",
           "footerEn": "Principal parts: go – went – gone"
@@ -3669,7 +3669,7 @@
           "translationFa": "تغییر کردن",
           "translationEn": "become different",
           "faReading": "چِینج",
-          "noteFa": "برای go from people you know to people you don’t؛ تقابلِ from/to در بازگویی می‌ماند.",
+          "noteFa": "برای go from people you know to people you don’t، تقابلِ from/to در بازگویی می‌ماند.",
           "noteEn": "For changing from familiar to unfamiliar people; retain the from/to contrast."
         }
       ]
@@ -3678,7 +3678,7 @@
       "lexemeId": "en:how",
       "lemma": "how",
       "normalizedKey": "how",
-      "translationFa": "چگونه؛ شیوه‌ای که",
+      "translationFa": "چگونه، شیوه‌ای که",
       "translationEn": "how; the way in which",
       "ipa": "/haʊ/",
       "faReading": "هاو",
@@ -3712,7 +3712,7 @@
       "lexemeId": "en:it",
       "lemma": "it",
       "normalizedKey": "it",
-      "translationFa": "آن؛ این موضوع",
+      "translationFa": "آن، این موضوع",
       "translationEn": "it; the thing or situation already mentioned",
       "ipa": "/ɪt/",
       "faReading": "ایت",
@@ -3729,7 +3729,7 @@
       "lexemeId": "en:know",
       "lemma": "know",
       "normalizedKey": "know",
-      "translationFa": "دانستن؛ شناختن",
+      "translationFa": "دانستن، شناختن",
       "translationEn": "know; be aware of; be acquainted with",
       "ipa": "/noʊ/",
       "faReading": "نو",
@@ -3832,7 +3832,7 @@
           "translationFa": "فهمیدن",
           "translationEn": "grasp or be aware of",
           "faReading": "آندِرستَند",
-          "noteFa": "understand بر درک تأکید دارد؛ know می‌تواند آشناییِ شخصی هم باشد.",
+          "noteFa": "understand بر درک تأکید دارد، know می‌تواند آشناییِ شخصی هم باشد.",
           "noteEn": "Understand stresses comprehension; know may also mean personal acquaintance."
         }
       ]
@@ -3841,7 +3841,7 @@
       "lexemeId": "en:like",
       "lemma": "like",
       "normalizedKey": "like",
-      "translationFa": "مثل؛ گویی",
+      "translationFa": "مثل، گویی",
       "translationEn": "like; similar to; as if",
       "ipa": "/laɪk/",
       "faReading": "لایک",
@@ -3858,7 +3858,7 @@
       "lexemeId": "en:me",
       "lemma": "me",
       "normalizedKey": "me",
-      "translationFa": "من را؛ به من؛ برای من",
+      "translationFa": "من را، به من، برای من",
       "translationEn": "me; first-person singular object",
       "ipa": "/miː/",
       "faReading": "می",
@@ -3875,7 +3875,7 @@
       "lexemeId": "en:much",
       "lemma": "much",
       "normalizedKey": "much",
-      "translationFa": "زیاد؛ در the most: بیش از همه",
+      "translationFa": "زیاد، در the most: بیش از همه",
       "translationEn": "much; a large degree; as the most: more than anything else",
       "ipa": "/mʌtʃ/",
       "faReading": "ماچ",
@@ -3928,7 +3928,7 @@
           "translationFa": "کم",
           "translationEn": "a small amount",
           "faReading": "لیتِل",
-          "noteFa": "تقابلِ کمیت/درجه است؛ the most شکلِ عالی است.",
+          "noteFa": "تقابلِ کمیت/درجه است، the most شکلِ عالی است.",
           "noteEn": "A quantity/degree contrast; the most is superlative."
         }
       ]
@@ -3937,7 +3937,7 @@
       "lexemeId": "en:now",
       "lemma": "now",
       "normalizedKey": "now",
-      "translationFa": "حالا؛ اکنون",
+      "translationFa": "حالا، اکنون",
       "translationEn": "now; at the present time",
       "ipa": "/naʊ/",
       "faReading": "ناو",
@@ -3955,7 +3955,7 @@
           "translationFa": "در حال حاضر",
           "translationEn": "at the present time",
           "faReading": "کِرِنتلی",
-          "noteFa": "رسمی‌تر؛ now همچنین گذار/تأکیدِ گفتاری دارد.",
+          "noteFa": "رسمی‌تر، now همچنین گذار/تأکیدِ گفتاری دارد.",
           "noteEn": "More formal; now can also mark a discourse shift."
         }
       ]
@@ -3964,7 +3964,7 @@
       "lexemeId": "en:run",
       "lemma": "run",
       "normalizedKey": "run",
-      "translationFa": "جاری شدن؛ دویدن",
+      "translationFa": "جاری شدن، دویدن",
       "translationEn": "flow; run; move quickly",
       "ipa": "/rʌn/",
       "faReading": "ران",
@@ -4055,7 +4055,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-1، were runnin’ گذشتهٔ استمراری است؛ معنیِ running در بافتِ آب «جریان داشتن» است. در line-2 و line-18 به‌ترتیب leaving و breathing حال استمراری‌اند؛ جدول صرفِ عمومی را نشان می‌دهد.",
+          "introFa": "در line-1، were runnin’ گذشتهٔ استمراری است، معنیِ running در بافتِ آب «جریان داشتن» است. در line-2 و line-18 به‌ترتیب leaving و breathing حال استمراری‌اند، جدول صرفِ عمومی را نشان می‌دهد.",
           "introEn": "Were runnin’ in line-1 is past continuous; running has the contextual sense flowing. Leaving in line-2 and breathing in line-18 are present continuous. The table shows the general person paradigm.",
           "footerFa": "run – ran – run",
           "footerEn": "Principal parts: run – ran – run"
@@ -4067,7 +4067,7 @@
           "translationFa": "جاری شدن",
           "translationEn": "move like a liquid",
           "faReading": "فلو",
-          "noteFa": "برای running through me like water؛ run dry/out نیاز به عبارتِ کامل دارد.",
+          "noteFa": "برای running through me like water، run dry/out نیاز به عبارتِ کامل دارد.",
           "noteEn": "For running through me like water; run dry/out need full constructions."
         }
       ]
@@ -4076,7 +4076,7 @@
       "lexemeId": "en:side",
       "lemma": "side",
       "normalizedKey": "side",
-      "translationFa": "سمت؛ طرف؛ کنار",
+      "translationFa": "سمت، طرف، کنار",
       "translationEn": "side; position; a place beside",
       "ipa": "/saɪd/",
       "faReading": "ساید",
@@ -4094,7 +4094,7 @@
       "lexemeId": "en:so",
       "lemma": "so",
       "normalizedKey": "so",
-      "translationFa": "این‌قدر؛ چنین",
+      "translationFa": "این‌قدر، چنین",
       "translationEn": "so; to such a degree",
       "ipa": "/soʊ/",
       "faReading": "سو",
@@ -4121,7 +4121,7 @@
       "lexemeId": "en:take",
       "lemma": "take",
       "normalizedKey": "take",
-      "translationFa": "گرفتن؛ بردن",
+      "translationFa": "گرفتن، بردن",
       "translationEn": "take; remove; carry",
       "ipa": "/teɪk/",
       "faReading": "تِیک",
@@ -4212,7 +4212,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-8 فعل پس از could به شکل پایه آمده است. معنیِ اصطلاحیِ take back و go from … to … در بخش اصطلاحات جدا توضیح داده شده؛ معنیِ جدول شکلِ عمومی فعل است.",
+          "introFa": "در line-8 فعل پس از could به شکل پایه آمده است. معنیِ اصطلاحیِ take back و go from … to … در بخش اصطلاحات جدا توضیح داده شده، معنیِ جدول شکلِ عمومی فعل است.",
           "introEn": "At line-8 the verb follows could and remains base form. The contextual senses of take back and go from … to … are explained on phrase cards; this table shows the general construction.",
           "footerFa": "take – took – taken",
           "footerEn": "Principal parts: take – took – taken"
@@ -4221,10 +4221,10 @@
       "synonyms": [
         {
           "text": "undo",
-          "translationFa": "برگرداندن؛ خنثی کردن",
+          "translationFa": "برگرداندن، خنثی کردن",
           "translationEn": "reverse a past action or its effect",
           "faReading": "آندو",
-          "noteFa": "برای take it back؛ در بازگویی back تکرار نمی‌شود.",
+          "noteFa": "برای take it back، در بازگویی back تکرار نمی‌شود.",
           "noteEn": "For take it back; do not repeat back."
         }
       ]
@@ -4233,7 +4233,7 @@
       "lexemeId": "en:the",
       "lemma": "the",
       "normalizedKey": "the",
-      "translationFa": "حرف تعریف معین؛ آنِ مشخص",
+      "translationFa": "حرف تعریف معین، آنِ مشخص",
       "translationEn": "the specific or already known",
       "ipa": "/ðə/",
       "faReading": "ذِ",
@@ -4250,7 +4250,7 @@
       "lexemeId": "en:to",
       "lemma": "to",
       "normalizedKey": "to",
-      "translationFa": "نشانهٔ مصدر؛ به",
+      "translationFa": "نشانهٔ مصدر، به",
       "translationEn": "infinitive marker; to",
       "ipa": "/tə/",
       "faReading": "تِ",
@@ -4284,7 +4284,7 @@
       "lexemeId": "en:what",
       "lemma": "what",
       "normalizedKey": "what",
-      "translationFa": "آنچه؛ چه چیزی",
+      "translationFa": "آنچه، چه چیزی",
       "translationEn": "what; the thing that; which thing",
       "ipa": "/wʌt/",
       "faReading": "وات",
@@ -4301,7 +4301,7 @@
       "lexemeId": "en:when",
       "lemma": "when",
       "normalizedKey": "when",
-      "translationFa": "وقتی که؛ هنگامی که",
+      "translationFa": "وقتی که، هنگامی که",
       "translationEn": "when; at the time that",
       "ipa": "/wɛn/",
       "faReading": "وِن",
@@ -4318,7 +4318,7 @@
       "lexemeId": "en:with",
       "lemma": "with",
       "normalizedKey": "with",
-      "translationFa": "با؛ به‌وسیلهٔ",
+      "translationFa": "با، به‌وسیلهٔ",
       "translationEn": "with; together with; using",
       "ipa": "/wɪð/",
       "faReading": "ویذ",
@@ -4335,7 +4335,7 @@
       "lexemeId": "en:you",
       "lemma": "you",
       "normalizedKey": "you",
-      "translationFa": "تو؛ شما؛ تو را؛ شما را",
+      "translationFa": "تو، شما، تو را، شما را",
       "translationEn": "you; singular or plural, subject or object",
       "ipa": "/juː/",
       "faReading": "یو",
@@ -4352,7 +4352,7 @@
       "lexemeId": "en:feeling",
       "lemma": "feeling",
       "normalizedKey": "feeling",
-      "translationFa": "احساس؛ حس عاطفی",
+      "translationFa": "احساس، حس عاطفی",
       "translationEn": "feeling; an emotional state",
       "ipa": "/ˈfiːlɪŋ/",
       "faReading": "فیلینگ",
@@ -4380,7 +4380,7 @@
       "lexemeId": "en:leave",
       "lemma": "leave",
       "normalizedKey": "leave",
-      "translationFa": "ترک کردن؛ باقی گذاشتن",
+      "translationFa": "ترک کردن، باقی گذاشتن",
       "translationEn": "leave; depart; leave someone in a state",
       "ipa": "/liːv/",
       "faReading": "لیو",
@@ -4471,7 +4471,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-1، were runnin’ گذشتهٔ استمراری است؛ معنیِ running در بافتِ آب «جریان داشتن» است. در line-2 و line-18 به‌ترتیب leaving و breathing حال استمراری‌اند؛ جدول صرفِ عمومی را نشان می‌دهد.",
+          "introFa": "در line-1، were runnin’ گذشتهٔ استمراری است، معنیِ running در بافتِ آب «جریان داشتن» است. در line-2 و line-18 به‌ترتیب leaving و breathing حال استمراری‌اند، جدول صرفِ عمومی را نشان می‌دهد.",
           "introEn": "Were runnin’ in line-1 is past continuous; running has the contextual sense flowing. Leaving in line-2 and breathing in line-18 are present continuous. The table shows the general person paradigm.",
           "footerFa": "leave – left – left",
           "footerEn": "Principal parts: leave – left – left"
@@ -4483,7 +4483,7 @@
           "translationFa": "به حالتی درآوردن",
           "translationEn": "cause to be in a condition",
           "faReading": "رِندِر",
-          "noteFa": "برای leaving me dry = rendering me drained؛ رسمی‌تر و نیازمندِ مفعول و صفت است.",
+          "noteFa": "برای leaving me dry = rendering me drained، رسمی‌تر و نیازمندِ مفعول و صفت است.",
           "noteEn": "For leaving me dry as rendering me drained; formal object + adjective construction."
         }
       ]
@@ -4492,7 +4492,7 @@
       "lexemeId": "en:these",
       "lemma": "these",
       "normalizedKey": "these",
-      "translationFa": "این‌ها؛ این ...ها",
+      "translationFa": "این‌ها، این ...ها",
       "translationEn": "these; plural of this",
       "ipa": "/ðiːz/",
       "faReading": "ذیز",
@@ -4509,7 +4509,7 @@
       "lexemeId": "en:far",
       "lemma": "far",
       "normalizedKey": "far",
-      "translationFa": "دور؛ در farther: دورتر",
+      "translationFa": "دور، در farther: دورتر",
       "translationEn": "far; at a great distance",
       "ipa": "/fɑr/",
       "faReading": "فار",
@@ -4571,7 +4571,7 @@
       "lexemeId": "en:on",
       "lemma": "on",
       "normalizedKey": "on",
-      "translationFa": "روی؛ در وضعیتِ",
+      "translationFa": "روی، در وضعیتِ",
       "translationEn": "on; on a surface; in a state",
       "ipa": "/ɑn/",
       "faReading": "آن",
@@ -4588,7 +4588,7 @@
       "lexemeId": "en:other",
       "lemma": "other",
       "normalizedKey": "other",
-      "translationFa": "دیگر؛ طرفِ مقابل",
+      "translationFa": "دیگر، طرفِ مقابل",
       "translationEn": "other; different; opposite",
       "ipa": "/ˈʌðər/",
       "faReading": "آذِر",
@@ -4603,10 +4603,10 @@
       "synonyms": [
         {
           "text": "different",
-          "translationFa": "دیگر؛ متفاوت",
+          "translationFa": "دیگر، متفاوت",
           "translationEn": "not the same",
           "faReading": "دیفِرِنت",
-          "noteFa": "در other side؛ در each other بخشی از ضمیرِ دوطرفه است.",
+          "noteFa": "در other side، در each other بخشی از ضمیرِ دوطرفه است.",
           "noteEn": "For other side; in each other it belongs to a reciprocal pronoun."
         }
       ]
@@ -4615,7 +4615,7 @@
       "lexemeId": "en:many",
       "lemma": "many",
       "normalizedKey": "many",
-      "translationFa": "بسیار؛ تعداد زیاد",
+      "translationFa": "بسیار، تعداد زیاد",
       "translationEn": "many; a large number",
       "ipa": "/ˈmɛni/",
       "faReading": "مِنی",
@@ -4632,7 +4632,7 @@
       "lexemeId": "en:wasted",
       "lemma": "wasted",
       "normalizedKey": "wasted",
-      "translationFa": "هدررفته؛ تلف‌شده",
+      "translationFa": "هدررفته، تلف‌شده",
       "translationEn": "wasted; used without worthwhile result",
       "ipa": "/ˈweɪstɪd/",
       "faReading": "وِیستید",
@@ -4686,7 +4686,7 @@
       "lexemeId": "en:still",
       "lemma": "still",
       "normalizedKey": "still",
-      "translationFa": "هنوز؛ همچنان",
+      "translationFa": "هنوز، همچنان",
       "translationEn": "still; continuing up to this point",
       "ipa": "/stɪl/",
       "faReading": "استیل",
@@ -4704,7 +4704,7 @@
           "translationFa": "هنوز",
           "translationEn": "up to the relevant time",
           "faReading": "یِت",
-          "noteFa": "در استمرارِ وضعیت نزدیک است؛ جایگاه و مثبت/منفی بودن فرق می‌کند.",
+          "noteFa": "در استمرارِ وضعیت نزدیک است، جایگاه و مثبت/منفی بودن فرق می‌کند.",
           "noteEn": "Related continuation sense; position and polarity differ."
         }
       ]
@@ -4713,7 +4713,7 @@
       "lexemeId": "en:taste",
       "lemma": "taste",
       "normalizedKey": "taste",
-      "translationFa": "چشیدن؛ مزه را حس کردن؛ بافتی: زنده حس کردن خاطره",
+      "translationFa": "چشیدن، مزه را حس کردن، بافتی: زنده حس کردن خاطره",
       "translationEn": "taste; perceive flavor; here vividly remember",
       "ipa": "/teɪst/",
       "faReading": "تِیست",
@@ -4804,7 +4804,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-7 فعل پس از can به شکل پایه آمده است. معنیِ اصطلاحیِ take back و go from … to … در بخش اصطلاحات جدا توضیح داده شده؛ معنیِ جدول شکلِ عمومی فعل است.",
+          "introFa": "در line-7 فعل پس از can به شکل پایه آمده است. معنیِ اصطلاحیِ take back و go from … to … در بخش اصطلاحات جدا توضیح داده شده، معنیِ جدول شکلِ عمومی فعل است.",
           "introEn": "At line-7 the verb follows can and remains base form. The contextual senses of take back and go from … to … are explained on phrase cards; this table shows the general construction.",
           "footerFa": "taste – tasted – tasted",
           "footerEn": "Principal parts: taste – tasted – tasted"
@@ -4816,7 +4816,7 @@
           "translationFa": "مزه را حس و تجربه کردن",
           "translationEn": "experience a taste lingeringly",
           "faReading": "سِیوِر",
-          "noteFa": "savor معمولاً لذت می‌رساند؛ اینجا زنده حس کردنِ خاطره است، نه الزاماً لذت.",
+          "noteFa": "savor معمولاً لذت می‌رساند، اینجا زنده حس کردنِ خاطره است، نه الزاماً لذت.",
           "noteEn": "Savor often implies pleasure; the lyric means a vivid memory, not necessarily enjoyment."
         }
       ]
@@ -4825,7 +4825,7 @@
       "lexemeId": "en:hate",
       "lemma": "hate",
       "normalizedKey": "hate",
-      "translationFa": "بیزار بودن؛ متنفر بودن",
+      "translationFa": "بیزار بودن، متنفر بودن",
       "translationEn": "hate; strongly dislike",
       "ipa": "/heɪt/",
       "faReading": "هِیت",
@@ -4938,7 +4938,7 @@
           "translationFa": "دوست داشتن",
           "translationEn": "feel deep affection for",
           "faReading": "لاو",
-          "noteFa": "تقابلِ فعلِ عاطفی است؛ اگر کارتِ love اسم باشد پیوندِ فعل به اسم درست نیست.",
+          "noteFa": "تقابلِ فعلِ عاطفی است، اگر کارتِ love اسم باشد پیوندِ فعل به اسم درست نیست.",
           "noteEn": "A verb contrast; a noun card for love is not the same grammatical use."
         }
       ]
@@ -4947,7 +4947,7 @@
       "lexemeId": "en:wish",
       "lemma": "wish",
       "normalizedKey": "wish",
-      "translationFa": "آرزو داشتن؛ کاش خواستن",
+      "translationFa": "آرزو داشتن، کاش خواستن",
       "translationEn": "wish; desire a different situation",
       "ipa": "/wɪʃ/",
       "faReading": "ویش",
@@ -5047,10 +5047,10 @@
       "synonyms": [
         {
           "text": "long",
-          "translationFa": "آرزو داشتن؛ مشتاق بودن",
+          "translationFa": "آرزو داشتن، مشتاق بودن",
           "translationEn": "desire strongly",
           "faReading": "لانگ",
-          "noteFa": "long for با اسم/long to با مصدر؛ wish I could با بند می‌آید.",
+          "noteFa": "long for با اسم/long to با مصدر، wish I could با بند می‌آید.",
           "noteEn": "Use long for/to, unlike wish I could with a clause."
         }
       ]
@@ -5059,10 +5059,10 @@
       "lexemeId": "en:use",
       "lemma": "use",
       "normalizedKey": "use",
-      "translationFa": "در used to: قبلاً چنین بودن؛ استفاده کردن",
+      "translationFa": "در used to: قبلاً چنین بودن، استفاده کردن",
       "translationEn": "in used to: a former state or habit; use",
       "ipa": "/juːz/",
-      "faReading": "یوز؛ در used to: یوست تِ",
+      "faReading": "یوز، در used to: یوست تِ",
       "partEn": "semi-modal auxiliary verb",
       "partFa": "فعل کمکی نیمه‌وجهی",
       "tone": "apricot",
@@ -5076,7 +5076,7 @@
       "lexemeId": "en:person",
       "lemma": "person",
       "normalizedKey": "person",
-      "translationFa": "شخص؛ آدم",
+      "translationFa": "شخص، آدم",
       "translationEn": "person; a human being",
       "ipa": "/ˈpɝsən/",
       "faReading": "پِرسِن",
@@ -5104,7 +5104,7 @@
       "lexemeId": "en:good",
       "lemma": "good",
       "normalizedKey": "good",
-      "translationFa": "خوب؛ خوشایند",
+      "translationFa": "خوب، خوشایند",
       "translationEn": "good; pleasant; of high quality",
       "ipa": "/ɡʊd/",
       "faReading": "گود",
@@ -5157,7 +5157,7 @@
           "translationFa": "خوشایند",
           "translationEn": "giving a pleasing feeling",
           "faReading": "پلِزِنت",
-          "noteFa": "برای حس/تجربهٔ خوب؛ نه قضاوتِ اخلاقی.",
+          "noteFa": "برای حس/تجربهٔ خوب، نه قضاوتِ اخلاقی.",
           "noteEn": "For a good feeling/experience, not moral goodness."
         }
       ],
@@ -5192,7 +5192,7 @@
       "lexemeId": "en:dust",
       "lemma": "dust",
       "normalizedKey": "dust",
-      "translationFa": "گردوغبار؛ خاک نرم",
+      "translationFa": "گردوغبار، خاک نرم",
       "translationEn": "dust; fine dry particles",
       "ipa": "/dʌst/",
       "faReading": "داست",
@@ -5210,7 +5210,7 @@
       "lexemeId": "en:never",
       "lemma": "never",
       "normalizedKey": "never",
-      "translationFa": "هرگز؛ هیچ‌وقت",
+      "translationFa": "هرگز، هیچ‌وقت",
       "translationEn": "never; at no time",
       "ipa": "/ˈnɛvər/",
       "faReading": "نِوِر",
@@ -5348,7 +5348,7 @@
       "lexemeId": "en:high",
       "lemma": "high",
       "normalizedKey": "high",
-      "translationFa": "بالا؛ در بافت: اوجِ بیشترِ هیجان",
+      "translationFa": "بالا، در بافت: اوجِ بیشترِ هیجان",
       "translationEn": "high; at a raised level; here more intense excitement",
       "ipa": "/haɪ/",
       "faReading": "های",
@@ -5401,7 +5401,7 @@
           "translationFa": "پایین",
           "translationEn": "at a lesser level",
           "faReading": "لو",
-          "noteFa": "برای اوجِ هیجان/بلندپروازی؛ ترکیب high-maintenance جداست.",
+          "noteFa": "برای اوجِ هیجان/بلندپروازی، ترکیب high-maintenance جداست.",
           "noteEn": "For heightened excitement/ambition; high-maintenance needs separate treatment."
         }
       ]
@@ -5410,7 +5410,7 @@
       "lexemeId": "en:enough",
       "lemma": "enough",
       "normalizedKey": "enough",
-      "translationFa": "کافی؛ به قدر کافی",
+      "translationFa": "کافی، به قدر کافی",
       "translationEn": "enough; sufficient; as much as needed",
       "ipa": "/ɪˈnʌf/",
       "faReading": "اینَف",
@@ -5428,7 +5428,7 @@
           "translationFa": "کافی",
           "translationEn": "as much as needed",
           "faReading": "سِفیشِنت",
-          "noteFa": "صفت است؛ enough قیدی در good enough با sufficiently بازگویی می‌شود.",
+          "noteFa": "صفت است، enough قیدی در good enough با sufficiently بازگویی می‌شود.",
           "noteEn": "Adjectival; adverbial good enough is paraphrased with sufficiently."
         }
       ]
@@ -5455,7 +5455,7 @@
       "lexemeId": "en:through",
       "lemma": "through",
       "normalizedKey": "through",
-      "translationFa": "از میان؛ در سراسر",
+      "translationFa": "از میان، در سراسر",
       "translationEn": "through; from one side or part to another",
       "ipa": "/θruː/",
       "faReading": "ثرو",
@@ -5472,7 +5472,7 @@
       "lexemeId": "en:because",
       "lemma": "because",
       "normalizedKey": "because",
-      "translationFa": "چون؛ زیرا",
+      "translationFa": "چون، زیرا",
       "translationEn": "because; for the reason that",
       "ipa": "/bɪˈkʌz/",
       "faReading": "بیکاز",
@@ -5580,7 +5580,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-1، were runnin’ گذشتهٔ استمراری است؛ معنیِ running در بافتِ آب «جریان داشتن» است. در line-2 و line-18 به‌ترتیب leaving و breathing حال استمراری‌اند؛ جدول صرفِ عمومی را نشان می‌دهد.",
+          "introFa": "در line-1، were runnin’ گذشتهٔ استمراری است، معنیِ running در بافتِ آب «جریان داشتن» است. در line-2 و line-18 به‌ترتیب leaving و breathing حال استمراری‌اند، جدول صرفِ عمومی را نشان می‌دهد.",
           "introEn": "Were runnin’ in line-1 is past continuous; running has the contextual sense flowing. Leaving in line-2 and breathing in line-18 are present continuous. The table shows the general person paradigm.",
           "footerFa": "breathe – breathed – breathed",
           "footerEn": "Principal parts: breathe – breathed – breathed"
@@ -5601,7 +5601,7 @@
       "lexemeId": "en:close",
       "lemma": "close",
       "normalizedKey": "close",
-      "translationFa": "صمیمی؛ نزدیک",
+      "translationFa": "صمیمی، نزدیک",
       "translationEn": "close; emotionally connected; nearby",
       "ipa": "/kloʊs/",
       "faReading": "کلوس",
@@ -5616,10 +5616,10 @@
       "antonyms": [
         {
           "text": "distant",
-          "translationFa": "دور؛ فاصله‌گرفته",
+          "translationFa": "دور، فاصله‌گرفته",
           "translationEn": "far away or emotionally remote",
           "faReading": "دیستِنت",
-          "noteFa": "برای نزدیکیِ مکانی یا عاطفی؛ نه فعلِ بستن.",
+          "noteFa": "برای نزدیکیِ مکانی یا عاطفی، نه فعلِ بستن.",
           "noteEn": "For spatial or emotional closeness, not the verb shut."
         }
       ]
@@ -5628,7 +5628,7 @@
       "lexemeId": "en:hurt",
       "lemma": "hurt",
       "normalizedKey": "hurt",
-      "translationFa": "درد داشتن؛ رنجاندن",
+      "translationFa": "درد داشتن، رنجاندن",
       "translationEn": "hurt; cause pain or distress",
       "ipa": "/hɝt/",
       "faReading": "هِرت",
@@ -5731,7 +5731,7 @@
           "translationFa": "درد رساندن",
           "translationEn": "produce emotional distress",
           "faReading": "کاز پِین",
-          "noteFa": "برای what hurts the most؛ در بازگویی most مقدارِ pain را توصیف می‌کند.",
+          "noteFa": "برای what hurts the most، در بازگویی most مقدارِ pain را توصیف می‌کند.",
           "noteEn": "For what hurts the most; most modifies pain in the paraphrase."
         }
       ]
@@ -5746,7 +5746,7 @@
       "titleFa": "«runnin' through me» و «people you don't»",
       "titleEn": "Personal, possessive and indefinite pronouns",
       "bodyFa": "در «You were runnin' through me like water» ضمیرِ you فاعل و me مفعولِ حرفِ اضافهٔ through است. در «Now the feeling's leavin' me dry» هم me مفعولِ leave است. در «From people you know to people you don't» ضمیرِ you فاعلِ بندِ موصولی است و نسبتی با راوی ندارد. about خودِ شنونده حرف می‌زند. what در «what hurts the most» ضمیرِ نسبی و فاعلِ hurts است، پس s می‌گیرد. جدولِ پایین همهٔ شخص‌ها را کنار هم می‌گذارد.",
-      "bodyEn": "In «You were runnin' through me like water», you is the subject and me is the object of through. In «Now the feeling's leavin' me dry», me is the object of leave. In «From people you know to people you don't», you is the subject of the relative clause: it is about the listener, not the narrator. What in «what hurts the most» is the relative pronoun and the subject of hurts, which is why it takes -s. The table below sets out every person form.",
+      "bodyEn": "In “You were runnin' through me like water”, you is the subject and me is the object of through. In “Now the feeling's leavin' me dry”, me is the object of leave. In “From people you know to people you don't”, you is the subject of the relative clause: it is about the listener, not the narrator. What in “what hurts the most” is the relative pronoun and the subject of hurts, which is why it takes -s. The table below sets out every person form.",
       "example": {
         "text": "They gave us their new address.",
         "translationFa": "آن‌ها نشانی جدیدشان را به ما دادند.",
@@ -5924,13 +5924,13 @@
               "theirs",
               "themselves",
               {
-                "fa": "آن‌ها؛ نیز they مفرد برای شخص با جنسیت نامشخص",
+                "fa": "آن‌ها، نیز they مفرد برای شخص با جنسیت نامشخص",
                 "en": "they; also singular gender-neutral they"
               }
             ]
           ],
           "rowHeader": true,
-          "footerFa": "صفت ملکی قبل از اسم می‌آید؛ ضمیر ملکی مستقل است. برای it ضمیر ملکی مستقل معمولاً به کار نمی‌رود. yourself با you مفرد و yourselves با you جمع است. ضمیر انعکاسی می‌تواند تأکیدی هم باشد: You did it yourself. I’m / you’re / it’s ترکیب ضمیر و فعل‌اند، نه ضمیر تازه.",
+          "footerFa": "صفت ملکی قبل از اسم می‌آید، ضمیر ملکی مستقل است. برای it ضمیر ملکی مستقل معمولاً به کار نمی‌رود. yourself با you مفرد و yourselves با you جمع است. ضمیر انعکاسی می‌تواند تأکیدی هم باشد: You did it yourself. I’m / you’re / it’s ترکیب ضمیر و فعل‌اند، نه ضمیر تازه.",
           "footerEn": "Possessive determiners precede nouns; possessive pronouns stand alone. Independent possessive its is normally avoided. Yourself is singular and yourselves plural. A reflexive can also be intensive: You did it yourself. I’m / you’re / it’s combine pronoun and verb."
         }
       ]
@@ -5943,7 +5943,7 @@
       "titleFa": "«You were runnin' through me»",
       "titleEn": "Were running: an ongoing past image",
       "bodyFa": "در «You were runnin' through me like water» ساخت was/were + ing یک حالتِ در جریان در گذشته را تصویر می‌کند. you با were می‌آید. فرقش با گذشتهٔ ساده این است که اینجا خودِ جریان مهم است، نه یک لحظهٔ تمام‌شده. در فارسی «رد می‌شدی» همین استمرار را می‌رساند و news نیست. برای I/he/she/it همین ساخت با was می‌آید.",
-      "bodyEn": "In «You were runnin' through me like water», was/were + -ing pictures a state in progress back then; you takes were. Unlike the simple past, the flow itself is the point, not a finished moment. Persian «رد می‌شدی» carries that ongoing feel. With I/he/she/it the same frame uses was.",
+      "bodyEn": "In “You were runnin' through me like water”, was/were + -ing pictures a state in progress back then; you takes were. Unlike the simple past, the flow itself is the point, not a finished moment. Persian “رد می‌شدی” carries that ongoing feel. With I/he/she/it the same frame uses was.",
       "example": {
         "text": "We were walking home when the rain started.",
         "translationFa": "وقتی باران شروع شد داشتیم به خانه می‌رفتیم.",
@@ -6050,7 +6050,7 @@
       "titleFa": "«the feeling's leavin' me dry» و «I'm breathin' ashes»",
       "titleEn": "Is leaving and am breathing",
       "bodyFa": "در «Now the feeling's leavin' me dry» کلمهٔ feeling’s یعنی feeling is، پس leaving حال استمراری است و فاعلش feelingِ مفرد. در «Now I'm breathin' ashes and dust» هم I’m breathin’ = I am breathing. هر دو جمله با now شروع می‌شوند و همین نشان می‌دهد که حالِ در جریان را می‌گویند، نه یک واقعیتِ کلی. در فارسی «داره خشکم می‌کنه» و «دارم خاکستر نفس می‌کشم» همان جریان را دارند.",
-      "bodyEn": "In «Now the feeling's leavin' me dry», feeling’s is feeling is, so leaving is continuous with a singular subject. «Now I'm breathin' ashes and dust» is I am breathing. Both start with now, which marks something happening rather than a general truth. Persian «داره خشکم می‌کنه» and «دارم خاکستر نفس می‌کشم» show the same thing in progress.",
+      "bodyEn": "In “Now the feeling's leavin' me dry”, feeling’s is feeling is, so leaving is continuous with a singular subject. “Now I'm breathin' ashes and dust” is I am breathing. Both start with now, which marks something happening rather than a general truth. Persian “داره خشکم می‌کنه” and “دارم خاکستر نفس می‌کشم” show the same thing in progress.",
       "example": {
         "text": "She is leaving the office, and we are waiting outside.",
         "translationFa": "او دارد از اداره می‌رود و ما بیرون منتظریم.",
@@ -6158,7 +6158,7 @@
       "titleFa": "«I hate it» و «what hurts the most»",
       "titleEn": "Hate, know and hurts: facts and reactions",
       "bodyFa": "در «I hate it, wish I could take it back» فعل hate حالِ ساده است، چون واکنشِ همیشگی را می‌گوید نه یک لحظه. در «what hurts the most» فاعل بندِ what است و مفرد، پس hurts با s می‌آید. انتظارِ hurt اشتباه است. wants در «Only if she wants it» هم همین s را برای سوم‌شخص دارد. در فارسی s نداریم و «بدم می‌آد» و «این درد داره» خودشان کار را می‌کنند.",
-      "bodyEn": "In «I hate it, wish I could take it back», hate is simple present because it names a standing reaction, not a moment. In «what hurts the most», the subject is the clause what and it is singular, so hurts takes -s; hurt would be wrong there. Wants in a line like «only if she wants it» shows the same third-person -s. Persian has no -s and lets «بدم می‌آد» carry it.",
+      "bodyEn": "In “I hate it, wish I could take it back”, hate is simple present because it names a standing reaction, not a moment. In “what hurts the most”, the subject is the clause what and it is singular, so hurts takes -s; hurt would be wrong there. Wants in a line like “only if she wants it” shows the same third-person -s. Persian has no -s and lets “بدم می‌آد” carry it.",
       "example": {
         "text": "What matters most is your health.",
         "translationFa": "آنچه بیش از همه اهمیت دارد سلامتی توست.",
@@ -6200,7 +6200,7 @@
       "titleFa": "«couldn't be farther» و «could take it back»",
       "titleEn": "Can, could and hypothetical distance",
       "bodyFa": "در «These days, we couldn't be farther» فعل couldn't یعنی امکانِ بیشتر از این دور بودن وجود ندارد. این نفیِ تواناییِ وضعیت است، نه گذشتهٔ ساده. در «wish I could take it back» هم could بعد از wish آرزوی چیزی می‌آورد که نشدنی است. در «I still can taste it» فعل can توانِ حس کردنِ خاطره را می‌گوید. فارسی این‌ها را با «نمی‌شه» و «کاش می‌تونستم» می‌آورد، بدون ترجمهٔ خشکِ «قادر نبودیم».",
-      "bodyEn": "In «These days, we couldn't be farther», couldn't means no greater distance is possible — a negated ability, not a plain past. In «wish I could take it back», could after wish frames something that cannot actually happen. «I still can taste it» uses can for the ability to taste the memory. Persian renders these as «نمی‌شه» and «کاش می‌تونستم», never as a stiff «قادر نبودیم».",
+      "bodyEn": "In “These days, we couldn't be farther”, couldn't means no greater distance is possible — a negated ability, not a plain past. In “wish I could take it back”, could after wish frames something that cannot actually happen. “I still can taste it” uses can for the ability to taste the memory. Persian renders these as “نمی‌شه” and “کاش می‌تونستم”, never as a stiff “قادر نبودیم”.",
       "example": {
         "text": "I wish I could stay longer, but I cannot.",
         "translationFa": "کاش می‌توانستم بیشتر بمانم، اما نمی‌توانم.",
@@ -6261,7 +6261,7 @@
               "can / could",
               "کَن / کود",
               {
-                "fa": "توان / امکانِ واقعی یا فرضی؛ من",
+                "fa": "توان / امکانِ واقعی یا فرضی، من",
                 "en": "ability/possibility, actual or hypothetical"
               }
             ],
@@ -6270,7 +6270,7 @@
               "can / could",
               "کَن / کود",
               {
-                "fa": "توان / امکانِ واقعی یا فرضی؛ تو",
+                "fa": "توان / امکانِ واقعی یا فرضی، تو",
                 "en": "ability/possibility, actual or hypothetical"
               }
             ],
@@ -6279,7 +6279,7 @@
               "can / could",
               "کَن / کود",
               {
-                "fa": "توان / امکانِ واقعی یا فرضی؛ او",
+                "fa": "توان / امکانِ واقعی یا فرضی، او",
                 "en": "ability/possibility, actual or hypothetical"
               }
             ],
@@ -6288,7 +6288,7 @@
               "can / could",
               "کَن / کود",
               {
-                "fa": "توان / امکانِ واقعی یا فرضی؛ ما",
+                "fa": "توان / امکانِ واقعی یا فرضی، ما",
                 "en": "ability/possibility, actual or hypothetical"
               }
             ],
@@ -6297,7 +6297,7 @@
               "can / could",
               "کَن / کود",
               {
-                "fa": "توان / امکانِ واقعی یا فرضی؛ شما",
+                "fa": "توان / امکانِ واقعی یا فرضی، شما",
                 "en": "ability/possibility, actual or hypothetical"
               }
             ],
@@ -6306,7 +6306,7 @@
               "can / could",
               "کَن / کود",
               {
-                "fa": "توان / امکانِ واقعی یا فرضی؛ آن‌ها",
+                "fa": "توان / امکانِ واقعی یا فرضی، آن‌ها",
                 "en": "ability/possibility, actual or hypothetical"
               }
             ]
@@ -6323,7 +6323,7 @@
       "titleFa": "«We used to be close»",
       "titleEn": "Used to be: a former closeness",
       "bodyFa": "در «We used to be close, but people can go» عبارت used to یعنی «قبلاً بودیم و دیگر نیست». پس خودش خبر از پایان می‌دهد و but ادامهٔ طبیعی‌اش است. used to برای همهٔ شخص‌ها یک شکل است و در پرسش و نفی did می‌گیرد. در فارسی «قبلاً نزدیک بودیم» همان را می‌گوید و به «عادت داشتیم» ترجمه نمی‌شود، چون اینجا عادت نیست، حالتِ گذشته است.",
-      "bodyEn": "In «We used to be close, but people can go», used to means «we were, and no longer are», so it already announces the end and but follows naturally. Used to keeps one form for every person and takes did in questions and negatives. Persian «قبلاً نزدیک بودیم» is the match, not «عادت داشتیم», because this is a past state, not a habit.",
+      "bodyEn": "In “We used to be close, but people can go”, used to means “we were, and no longer are”, so it already announces the end and but follows naturally. Used to keeps one form for every person and takes did in questions and negatives. Persian “قبلاً نزدیک بودیم” is the match, not “عادت داشتیم”, because this is a past state, not a habit.",
       "example": {
         "text": "She used to live near the station.",
         "translationFa": "او قبلاً نزدیک ایستگاه زندگی می‌کرد.",
@@ -6435,7 +6435,7 @@
       "titleFa": "«wish I could take it back»",
       "titleEn": "Wish + could: a desired but unreal ability",
       "bodyFa": "در «I hate it, wish I could take it back 'cause» فعل wish با گذشتهٔ could می‌آید تا آرزویی را بگوید که در واقعیت ممکن نیست. wish + past یعنی «کاش». take it back یعنی حرف یا تجربه‌ای را پس گرفتن. ’cause صورتِ گفتاریِ because است و جمله را به سطرِ بعد وصل می‌کند. در فارسی «بدم می‌آد، کاش می‌تونستم پسش بگیرم، چون» هر سه تکه را نگه می‌دارد.",
-      "bodyEn": "In «I hate it, wish I could take it back 'cause», wish with could frames a wish that cannot come true; wish + past means «if only». Take it back is to take back a word or an experience. ’cause is spoken because, and it hands the sentence to the next line. Persian «بدم می‌آد، کاش می‌تونستم پسش بگیرم، چون» keeps all three pieces.",
+      "bodyEn": "In “I hate it, wish I could take it back 'cause”, wish with could frames a wish that cannot come true; wish + past means “if only”. Take it back is to take back a word or an experience. ’cause is spoken because, and it hands the sentence to the next line. Persian “بدم می‌آد، کاش می‌تونستم پسش بگیرم، چون” keeps all three pieces.",
       "example": {
         "text": "He wishes he could change his answer.",
         "translationFa": "او آرزو می‌کند می‌توانست پاسخش را عوض کند.",
@@ -6459,10 +6459,10 @@
       "conceptId": "en:questions-how",
       "tagFa": "ساخت پرسشی",
       "tagEn": "Question form",
-      "titleFa": "«how's it feel to be on the other side?»",
+      "titleFa": "«how’s it feel to be on the other side?»",
       "titleEn": "How’s it feel: how does it feel",
-      "bodyFa": "در «So how's it feel to be on the other side?» گوینده how does it feel را در هم می‌فشارد و how’s می‌شنویم. feel بی‌صرف می‌ماند و does کارِ پرسش را می‌کند. to be on the other side یعنی در آن سوی این رابطه ایستادن. در فارسی «اون طرفِ ماجرا بودن چه حسی داره؟» طبیعی است و لازم نیست ساختِ پرسشی را کلمه‌به‌کلمه تقلید کنیم. the other side را با «طرفِ دیگر» خشک نکن. همین «اون طرف» لحن را نگه می‌دارد.",
-      "bodyEn": "In «So how's it feel to be on the other side?», the singer squeezes how does it feel into how’s; feel stays bare and does carries the question. To be on the other side is to stand across from this relationship. Persian «اون طرفِ ماجرا بودن چه حسی داره؟» is natural and does not need to copy the English question frame word by word.",
+      "bodyFa": "در «So how’s it feel to be on the other side?» گوینده how does it feel را در هم می‌فشارد و how’s می‌شنویم. feel بی‌صرف می‌ماند و does کارِ پرسش را می‌کند. to be on the other side یعنی در آن سوی این رابطه ایستادن. در فارسی «اون طرفِ ماجرا بودن چه حسی داره؟» طبیعی است و لازم نیست ساختِ پرسشی را کلمه‌به‌کلمه تقلید کنیم. the other side را با «طرفِ دیگر» خشک نکن. همین «اون طرف» لحن را نگه می‌دارد.",
+      "bodyEn": "In “So how’s it feel to be on the other side?”, the singer squeezes how does it feel into how’s; feel stays bare and does carries the question. To be on the other side is to stand across from this relationship. Persian “اون طرفِ ماجرا بودن چه حسی داره؟” is natural and does not need to copy the English question frame word by word.",
       "example": {
         "text": "How does it feel to finish a difficult project?",
         "translationFa": "تمام کردن پروژه‌ای دشوار چه حسی دارد؟",
@@ -6507,7 +6507,7 @@
               "do",
               "دو",
               {
-                "fa": "کمکی پرسش/نفی؛ من",
+                "fa": "کمکی پرسش/نفی، من",
                 "en": "question/negative auxiliary"
               }
             ],
@@ -6516,7 +6516,7 @@
               "do",
               "دو",
               {
-                "fa": "کمکی پرسش/نفی؛ تو",
+                "fa": "کمکی پرسش/نفی، تو",
                 "en": "question/negative auxiliary"
               }
             ],
@@ -6525,7 +6525,7 @@
               "does",
               "داز",
               {
-                "fa": "کمکی پرسش/نفی؛ او",
+                "fa": "کمکی پرسش/نفی، او",
                 "en": "question/negative auxiliary"
               }
             ],
@@ -6534,7 +6534,7 @@
               "do",
               "دو",
               {
-                "fa": "کمکی پرسش/نفی؛ ما",
+                "fa": "کمکی پرسش/نفی، ما",
                 "en": "question/negative auxiliary"
               }
             ],
@@ -6543,7 +6543,7 @@
               "do",
               "دو",
               {
-                "fa": "کمکی پرسش/نفی؛ شما",
+                "fa": "کمکی پرسش/نفی، شما",
                 "en": "question/negative auxiliary"
               }
             ],
@@ -6552,7 +6552,7 @@
               "do",
               "دو",
               {
-                "fa": "کمکی پرسش/نفی؛ آن‌ها",
+                "fa": "کمکی پرسش/نفی، آن‌ها",
                 "en": "question/negative auxiliary"
               }
             ]
@@ -6569,7 +6569,7 @@
       "titleFa": "«people you know» و «people you don't»",
       "titleEn": "People you don’t: omitted repeated know",
       "bodyFa": "در «From people you know to people you don't» شکلِ کامل people whom you know است و ضمیرِ موصولیِ مفعولی حذف شده. در people you don’t هم فعلِ know تکرار نمی‌شود و از تکهٔ اول فهمیده می‌شود. همین حذف باعث می‌شود سطر کوتاه و ضربه‌ای باشد. در فارسی «از آدم‌هایی که می‌شناسی به آدم‌هایی که دیگه نمی‌شناسی» هم تکرارِ «می‌شناسی» را می‌آورد، چون بدون آن جمله گنگ می‌شود.",
-      "bodyEn": "In «From people you know to people you don't», the full form is people whom you know, with the object relative pronoun dropped; in people you don't, know is not repeated and is understood from the first half. That ellipsis is what makes the line short and hard-hitting. Persian repeats «می‌شناسی» because without it the phrase goes vague.",
+      "bodyEn": "In “From people you know to people you don't”, the full form is people whom you know, with the object relative pronoun dropped; in people you don't, know is not repeated and is understood from the first half. That ellipsis is what makes the line short and hard-hitting. Persian repeats “می‌شناسی” because without it the phrase goes vague.",
       "example": {
         "text": "I remember people she does not.",
         "translationFa": "آدم‌هایی را به یاد دارم که او به یاد ندارد.",
@@ -6620,7 +6620,7 @@
       "titleFa": "«what hurts the most is people can go»",
       "titleEn": "What hurts the most is …",
       "bodyFa": "در «And what hurts the most is people can go» ساخت what-cleft است: آنچه بیشتر از همه درد دارد این است که ... . بندِ what فاعل است و hurts مفرد می‌گیرد. بعد از is بندِ کامل می‌آید. the most تفضیلیِ درجهٔ عالی است و با مصدرِ دردناک، بدترین بخش را جدا می‌کند. در فارسی «و بیشتر از همه این درد داره که ...» همین تأکید را می‌سازد، بدون اینکه ساختِ what-cleft را تقلید کنیم.",
-      "bodyEn": "In «And what hurts the most is people can go», the what-cleft puts the worst part in focus: the thing that hurts most is that people can change. The what clause is the subject and takes a singular hurts; a full clause follows is. The most picks out the worst element. Persian «و بیشتر از همه این درد داره که...» gives the same focus without imitating the cleft.",
+      "bodyEn": "In “And what hurts the most is people can go”, the what-cleft puts the worst part in focus: the thing that hurts most is that people can change. The what clause is the subject and takes a singular hurts; a full clause follows is. The most picks out the worst element. Persian “و بیشتر از همه این درد داره که...” gives the same focus without imitating the cleft.",
       "example": {
         "text": "What helps the most is that everyone listens.",
         "translationFa": "آنچه بیش از همه کمک می‌کند این است که همه گوش می‌دهند.",
@@ -6639,7 +6639,7 @@
       "check": {
         "promptFa": "در What hurts …، فاعلِ hurts چیست؟",
         "promptEn": "What is the subject of hurts in What hurts …?",
-        "answerFa": "what؛ آنچه.",
+        "answerFa": "what، آنچه.",
         "answerEn": "what, meaning the thing that."
       }
     },
@@ -6650,8 +6650,8 @@
       "tagEn": "Object complement",
       "titleFa": "«leavin' me dry»",
       "titleEn": "Leave me dry: a resulting state",
-      "bodyFa": "در «Now the feeling's leavin' me dry» ساخت leave + مفعول + صفت است: مرا در حالتِ خشک رها می‌کند. dry صفتِ me است، نه قیدِ چگونگیِ leaving. همین الگو در «Made her more of a woman» از Look At Her Now دیده می‌شود، آنجا با make. اگر dry را قید کنیم معنا عوض می‌شود. در فارسی «خشکم می‌کنه» همان نتیجه را طبیعی می‌رساند.",
-      "bodyEn": "In «Now the feeling's leavin' me dry», the frame is leave + object + adjective: it leaves me in a dry state. Dry describes me, not how the leaving happens. Compare «Made her more of a woman» in Look At Her Now, which uses make the same way. Turning dry into an adverb would flip the meaning. Persian «خشکم می‌کنه» carries the result naturally.",
+      "bodyFa": "در «Now the feeling's leavin' me dry» ساخت leave + مفعول + صفت است: مرا در حالتِ خشک رها می‌کند. dry صفتِ me است، نه قیدِ چگونگیِ leaving. اگر dry را قید کنیم معنا عوض می‌شود. همین خشکی در «Now I'm breathin' ashes and dust» به تصویرِ خاکستر می‌رسد و رابطه را از آتش به خاکستر می‌برد. در فارسی «خشکم می‌کنه» همان نتیجه را طبیعی می‌رساند.",
+      "bodyEn": "In “Now the feeling's leavin' me dry”, the frame is leave + object + adjective: it leaves me in a dry state. Dry describes me, not how the leaving happens. Turning dry into an adverb would flip the meaning. The same dryness lands on “Now I'm breathin' ashes and dust”, which moves the relationship from fire to ash. Persian “خشکم می‌کنه” carries the result naturally.",
       "example": {
         "text": "The long journey left us tired.",
         "translationFa": "سفر طولانی ما را خسته کرد.",
@@ -6677,7 +6677,7 @@
       "titleFa": "«farther» و «higher» و «the most»",
       "titleEn": "Farther, higher and the most",
       "bodyFa": "در «we couldn't be farther» کلمهٔ farther تفضیلیِ far است و فاصلهٔ عاطفی را می‌گوید. further هم در این معنی رایج است. در «I always wanna get higher» هم higher تفضیلیِ high است و اوجِ بیشتر را می‌خواهد. در «what hurts the most» the most درجهٔ عالی است. در فارسی «از این دورتر نمی‌شه»، «بالاتر برم» و «بیشتر از همه» همین سه درجه را نگه می‌دارند، بدون «تر» و «ترین»ِ کتابی.",
-      "bodyEn": "In «we couldn't be farther», farther is the comparative of far and speaks of emotional distance; further is common in that sense too. In «I always wanna get higher», higher is the comparative of high and asks for a bigger peak. The most in «what hurts the most» is superlative. Persian «از این دورتر نمی‌شه», «بالاتر برم» and «بیشتر از همه» keep the three degrees in spoken shape.",
+      "bodyEn": "In “we couldn't be farther”, farther is the comparative of far and speaks of emotional distance; further is common in that sense too. In “I always wanna get higher”, higher is the comparative of high and asks for a bigger peak. The most in “what hurts the most” is superlative. Persian “از این دورتر نمی‌شه”, “بالاتر برم” and “بیشتر از همه” keep the three degrees in spoken shape.",
       "example": {
         "text": "This route is shorter, but that one is the safest.",
         "translationFa": "این مسیر کوتاه‌تر است، اما آن یکی امن‌ترین است.",
@@ -6710,7 +6710,7 @@
       "titleFa": "«So many wasted nights» و «enough is enough»",
       "titleEn": "So many nights and enough is enough",
       "bodyFa": "در «So many wasted / Nights with you» عبارت many با اسمِ جمعِ قابل‌شمارش nights می‌آید و so شدت را زیاد می‌کند. به‌همین دلیل many درست است و much غلط. در «I never know when enough is enough» تکرارِ enough اصطلاح است: بس است، دیگر کافی است. never با حالِ ساده می‌آید و «تا حالا» را هم پوشش می‌دهد. در فارسی «این‌همه شبِ هدررفته» و «کِی دیگه بسه» همین دو نکته را دارند.",
-      "bodyEn": "In «So many wasted / Nights with you», many goes with the countable plural nights and so raises the amount, so many is right and much would be wrong. In «I never know when enough is enough», the repeated enough is the idiomatic «this is the limit». Never with the simple present also covers «up to now». Persian «این‌همه شبِ هدررفته» and «کِی دیگه بسه» carry both points.",
+      "bodyEn": "In “So many wasted / Nights with you”, many goes with the countable plural nights and so raises the amount, so many is right and much would be wrong. In “I never know when enough is enough”, the repeated enough is the idiomatic “this is the limit”. Never with the simple present also covers “up to now”. Persian “این‌همه شبِ هدررفته” and “کِی دیگه بسه” carry both points.",
       "example": {
         "text": "We have many ideas, but not enough time.",
         "translationFa": "ایده‌های زیادی داریم، اما وقت کافی نداریم.",
@@ -6740,7 +6740,7 @@
       "titleFa": "«through me» و «from … to …»",
       "titleEn": "From … to … and through",
       "bodyFa": "در «You were runnin' through me like water» حرفِ اضافهٔ through حرکت در سراسرِ چیزی را تصویر می‌کند، نه فقط درون. در «people can go / From people you know to people you don't» ساختِ from … to … گذار از یک حالت به حالتِ دیگر است. on در «we were on fire» حالت است و در «on the other side» جای مکانی. هر کدام از این حروف، بخشی از معناست و در ترجمه باید پیدا شود.",
-      "bodyEn": "In «You were runnin' through me like water», through pictures movement across the whole of something, not just inside it. In «people can go / From people you know to people you don't», from … to … marks a passage from one state to another. On in «we were on fire» is a state, while in «on the other side» it is place. Each preposition carries part of the meaning and must show up in translation.",
+      "bodyEn": "In “You were runnin' through me like water”, through pictures movement across the whole of something, not just inside it. In “people can go / From people you know to people you don't”, from … to … marks a passage from one state to another. On in “we were on fire” is a state, while in “on the other side” it is place. Each preposition carries part of the meaning and must show up in translation.",
       "example": {
         "text": "The room went from quiet to noisy in a minute.",
         "translationFa": "اتاق در یک دقیقه از سکوت به سروصدا رسید.",
@@ -6800,7 +6800,7 @@
       "titleFa": "«people» و «ashes» و «water»",
       "titleEn": "People, ashes, dust and feeling",
       "bodyFa": "در «people can go» کلمهٔ people جمعِ رایجِ person است، پس can go می‌گیرد و peoples فقط برای «ملت‌ها» به کار می‌رود. در «I'm breathin' ashes and dust» ashes جمع است و dust غیرقابل‌شمارش، پس a dust غلط است. water در «like water» غیرقابل‌شمارش است و a نمی‌گیرد. در فارسی این تفاوت‌ها با جمعِ طبیعیِ «آدم‌ها» و «خاکستر» و «آب» حل می‌شود.",
-      "bodyEn": "In «people can go», people is the usual plural of person, which is why it takes can go; peoples is only for nations. In «I'm breathin' ashes and dust», ashes is plural and dust uncountable, so a dust is wrong. Water in «like water» is uncountable and takes no a. Persian sorts this out with «آدم‌ها», «خاکستر» and «آب».",
+      "bodyEn": "In “people can go”, people is the usual plural of person, which is why it takes can go; peoples is only for nations. In “I'm breathin' ashes and dust”, ashes is plural and dust uncountable, so a dust is wrong. Water in “like water” is uncountable and takes no a. Persian sorts this out with “آدم‌ها”, “خاکستر” and “آب”.",
       "example": {
         "text": "Several people had dust on their shoes.",
         "translationFa": "چند نفر روی کفش‌هایشان گردوغبار داشتند.",
@@ -6841,8 +6841,8 @@
       "tagEn": "Infinitive and informal form",
       "titleFa": "«wanna get higher» و «to be on the other side»",
       "titleEn": "Wanna get and to be",
-      "bodyFa": "در «I always wanna get higher» کلمهٔ wanna صورتِ گفتاریِ want to است، ولی فقط در نوشتارِ غیررسمی. در متنِ رسمی want to می‌نویسیم. get پس از to پایه می‌آید. در «how's it feel to be on the other side?» هم to be مصدر است و فاعلش از بافت فهمیده می‌شود. در «could take it back» فعلی که بعد از could می‌آید هم پایه است. فارسی همهٔ این‌ها را با «می‌خوام بالاتر برم» و «اون طرف بودن» می‌آورد.",
-      "bodyEn": "In «I always wanna get higher», wanna is spoken want to, fine in informal writing but written out as want to in formal text. Get after to stays bare. In «how's it feel to be on the other side?», to be is an infinitive whose subject comes from context. The verb after could in «could take it back» is bare too. Persian handles all of them with «می‌خوام بالاتر برم» and «اون طرف بودن».",
+      "bodyFa": "در «I always wanna get higher» کلمهٔ wanna صورتِ گفتاریِ want to است، ولی فقط در نوشتارِ غیررسمی. در متنِ رسمی want to می‌نویسیم. get پس از to پایه می‌آید. در «how’s it feel to be on the other side?» هم to be مصدر است و فاعلش از بافت فهمیده می‌شود. در «could take it back» فعلی که بعد از could می‌آید هم پایه است. فارسی همهٔ این‌ها را با «می‌خوام بالاتر برم» و «اون طرف بودن» می‌آورد.",
+      "bodyEn": "In “I always wanna get higher”, wanna is spoken want to, fine in informal writing but written out as want to in formal text. Get after to stays bare. In “how’s it feel to be on the other side?”, to be is an infinitive whose subject comes from context. The verb after could in “could take it back” is bare too. Persian handles all of them with “می‌خوام بالاتر برم” and “اون طرف بودن”.",
       "example": {
         "text": "She wants to get home early.",
         "translationFa": "او می‌خواهد زود به خانه برسد.",
@@ -6875,7 +6875,7 @@
       "check": {
         "promptFa": "در to people، to نشانهٔ مصدر است؟",
         "promptEn": "In to people, is to an infinitive marker?",
-        "answerFa": "نه؛ حرف اضافه است.",
+        "answerFa": "نه، حرف اضافه است.",
         "answerEn": "No; it is a preposition."
       }
     },
@@ -6887,7 +6887,7 @@
       "titleFa": "«still» و «now» و «'cause»",
       "titleEn": "Still, never, now, these days and ’cause",
       "bodyFa": "در «I still can taste it» کلمهٔ still یعنی هنوز، با این بار که انتظار می‌رفت تمام شده باشد. now در «Now the feeling's leavin' me dry» و «Now I'm breathin' ashes and dust» دو بار تغییرِ وضع را علامت می‌دهد و ترجیع‌بند را به هم می‌بندد. always در «I always wanna get higher» تکرار را می‌گوید و never در «I never know» همیشه‌نبودن را. ’cause هم به‌جای because است و جمله را به سطرِ بعد می‌سپارد.",
-      "bodyEn": "In «I still can taste it», still means «even now», with the sense that it should have faded. Now in «Now the feeling's leavin' me dry» and «Now I'm breathin' ashes and dust» marks the change twice and ties the chorus together. Always in «I always wanna get higher» marks repetition, and never in «I never know» marks the absence. ’cause stands in for because and hands the sentence to the next line.",
+      "bodyEn": "In “I still can taste it”, still means “even now”, with the sense that it should have faded. Now in “Now the feeling's leavin' me dry” and “Now I'm breathin' ashes and dust” marks the change twice and ties the chorus together. Always in “I always wanna get higher” marks repetition, and never in “I never know” marks the absence. ’cause stands in for because and hands the sentence to the next line.",
       "example": {
         "text": "These days I still walk to work, but I never take that road.",
         "translationFa": "این روزها هنوز پیاده سر کار می‌روم، اما هیچ‌وقت از آن جاده نمی‌روم.",
@@ -6922,7 +6922,7 @@
       "titleFa": "«runnin'» و «leavin'» و «breathin'»",
       "titleEn": "Runnin’, leavin’ and breathin’",
       "bodyFa": "در «You were runnin' through me like water»، «the feeling's leavin' me dry» و «I'm breathin' ashes and dust» پایان ing به شکلِ گفتاری runnin'، leavin' و breathin' نوشته شده. این تغییر تلفظ را نشان می‌دهد، نه زمان یا معنیِ فعل. همه‌شان همان ing هستند. در نوشتارِ رسمی با g کامل می‌نویسیم. در فارسی هم برای همین لحنِ گفتاری از «رد می‌شدی» و «نفس می‌کشم» استفاده می‌کنیم، نه از فعلِ کتابیِ کامل.",
-      "bodyEn": "In «You were runnin' through me like water», «the feeling's leavin' me dry» and «I'm breathin' ashes and dust», the -ing endings are written runnin', leavin' and breathin'. The spelling shows pronunciation, not tense or meaning; all three are still -ing forms. Formal writing restores the g. Persian matches the tone with «رد می‌شدی» and «نفس می‌کشم».",
+      "bodyEn": "In “You were runnin' through me like water”, “the feeling's leavin' me dry” and “I'm breathin' ashes and dust”, the -ing endings are written runnin', leavin' and breathin'. The spelling shows pronunciation, not tense or meaning; all three are still -ing forms. Formal writing restores the g. Persian matches the tone with “رد می‌شدی” and “نفس می‌کشم”.",
       "example": {
         "text": "The feeling is fading while I am waiting.",
         "translationFa": "در حالی که منتظرم آن احساس دارد کم‌رنگ می‌شود.",
@@ -6947,10 +6947,10 @@
       "conceptId": "en:how-contraction",
       "tagFa": "نکتهٔ شعری",
       "tagEn": "Poetic license",
-      "titleFa": "«So how's it feel to be on the other side?»",
+      "titleFa": "«So how’s it feel to be on the other side?»",
       "titleEn": "Lyric and standard prose: how contraction",
-      "bodyFa": "در آهنگ: «So how's it feel to be on the other side?». در نثر معیار: So how does it feel to be on the other side? در آهنگ how does در how’s فشرده شده و feel پایه مانده. این فشردگی در گفتارِ تند عادی است. همین فشردگی در گفتارِ روزمره هم عادی است و شنونده هیچ چیزی از دست نمی‌دهد. در فارسی «خب، اون طرفِ ماجرا بودن چه حسی داره؟» پرسش را کامل و طبیعی می‌آورد. متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: «So how's it feel to be on the other side?». Standard prose: So how does it feel to be on the other side? The lyric squeezes how does into how’s and leaves feel bare — normal in fast speech. Persian brings the question over whole: «خب، اون طرفِ ماجرا بودن چه حسی داره؟». The performed text is left untouched.",
+      "bodyFa": "در آهنگ: «So how’s it feel to be on the other side?». در نثر معیار: So how does it feel to be on the other side? در آهنگ how does در how’s فشرده شده و feel پایه مانده. این فشردگی در گفتارِ تند عادی است. همین فشردگی در گفتارِ روزمره هم عادی است و شنونده هیچ چیزی از دست نمی‌دهد. در فارسی «خب، اون طرفِ ماجرا بودن چه حسی داره؟» پرسش را کامل و طبیعی می‌آورد. متنِ اجرا دست نمی‌خورد.",
+      "bodyEn": "In the song: “So how’s it feel to be on the other side?”. Standard prose: So how does it feel to be on the other side? The lyric squeezes how does into how’s and leaves feel bare — normal in fast speech. Persian brings the question over whole: “خب، اون طرفِ ماجرا بودن چه حسی داره؟”. The performed text is left untouched.",
       "example": {
         "text": "So how does it feel to be on the other side?",
         "translationFa": "خب، آن سوی این رابطه بودن چه حسی دارد؟",
@@ -6964,7 +6964,7 @@
       "check": {
         "promptFa": "در بازسازی چه چیزی روشن شده است؟",
         "promptEn": "What is made explicit in the reconstruction?",
-        "answerFa": "how does به how’s فشرده شده است؛ این شکل گفتاری در ترانه حفظ می‌شود، اما در نثر رسمی does را کامل بنویس.",
+        "answerFa": "how does به how’s فشرده شده است، این شکل گفتاری در ترانه حفظ می‌شود، اما در نثر رسمی does را کامل بنویس.",
         "answerEn": "how does is compressed to how’s; retain the sung form but write does out in formal prose."
       },
       "tables": [
@@ -6990,7 +6990,7 @@
               "So how’s it feel to be on the other side?",
               "So how does it feel to be on the other side?",
               {
-                "fa": "how does به how’s فشرده شده است؛ این شکل گفتاری در ترانه حفظ می‌شود، اما در نثر رسمی does را کامل بنویس.",
+                "fa": "how does به how’s فشرده شده است، این شکل گفتاری در ترانه حفظ می‌شود، اما در نثر رسمی does را کامل بنویس.",
                 "en": "how does is compressed to how’s; retain the sung form but write does out in formal prose."
               }
             ]
@@ -7006,7 +7006,7 @@
       "titleFa": "«So many wasted / Nights with you»",
       "titleEn": "Lyric and standard prose: wasted fragment",
       "bodyFa": "در آهنگ: «So many wasted / Nights with you». در نثر معیار: I spent so many wasted nights with you. در آهنگ فعل حذف شده و nights با فاصلهٔ سطر از صفتش جدا افتاده تا با ملودی بنشیند. خودِ همین شکاف، تأخیرِ حسِ افسوس را می‌سازد. در فارسی «این‌همه شبِ هدررفته / شب‌هایی با تو» همان شکاف را نگه می‌دارد. متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: «So many wasted / Nights with you». Standard prose: I spent so many wasted nights with you. The verb is dropped and the adjective is torn away from its noun across the line break so the melody can land — the gap itself carries the regret. Persian keeps it with «این‌همه شبِ هدررفته / شب‌هایی با تو». The performed text is left untouched.",
+      "bodyEn": "In the song: “So many wasted / Nights with you”. Standard prose: I spent so many wasted nights with you. The verb is dropped and the adjective is torn away from its noun across the line break so the melody can land — the gap itself carries the regret. Persian keeps it with “این‌همه شبِ هدررفته / شب‌هایی با تو”. The performed text is left untouched.",
       "example": {
         "text": "I spent so many wasted nights with you.",
         "translationFa": "شب‌های بسیار زیادی را با تو به هدر دادم.",
@@ -7065,7 +7065,7 @@
       "titleFa": "«I hate it, wish I could take it back»",
       "titleEn": "Lyric and standard prose: wish subject",
       "bodyFa": "در آهنگ: «I hate it, wish I could take it back 'cause». در نثر معیار: I hate it, and I wish I could take it back, because... . در آهنگ فاعلِ I پیش از wish حذف شده و and هم نیامده تا جمله یک‌نفس بماند. این حذف در گفتارِ هیجانی رایج است. در فارسی «بدم می‌آد، کاش می‌تونستم پسش بگیرم، چون» همان یک‌نفسی را نگه می‌دارد. متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: «I hate it, wish I could take it back 'cause». Standard prose: I hate it, and I wish I could take it back, because... . The lyric drops the second I and the and so the sentence runs in one breath, which is normal in emotional speech. Persian keeps the run with «بدم می‌آد، کاش می‌تونستم پسش بگیرم، چون». The performed text is left untouched.",
+      "bodyEn": "In the song: “I hate it, wish I could take it back 'cause”. Standard prose: I hate it, and I wish I could take it back, because... . The lyric drops the second I and the and so the sentence runs in one breath, which is normal in emotional speech. Persian keeps the run with “بدم می‌آد، کاش می‌تونستم پسش بگیرم، چون”. The performed text is left untouched.",
       "example": {
         "text": "I hate it, and I wish I could take it back, because people can change.",
         "translationFa": "از آن بیزارم و کاش می‌توانستم برش گردانم، چون آدم‌ها می‌توانند عوض شوند.",
@@ -7080,7 +7080,7 @@
       "check": {
         "promptFa": "در بازسازی چه چیزی روشن شده است؟",
         "promptEn": "What is made explicit in the reconstruction?",
-        "answerFa": "فاعل I پیش از wish بیان نشده و because در پایان سطر معلق مانده است؛ دلیل از سطر بعد فهمیده می‌شود. عبارت people can change خلاصهٔ آموزشیِ ادامه است.",
+        "answerFa": "فاعل I پیش از wish بیان نشده و because در پایان سطر معلق مانده است، دلیل از سطر بعد فهمیده می‌شود. عبارت people can change خلاصهٔ آموزشیِ ادامه است.",
         "answerEn": "subject I before wish is unspoken and because leads into the next line. People can change is a teaching summary of the following reason."
       },
       "tables": [
@@ -7106,7 +7106,7 @@
               "I hate it, wish I could take it back 'cause",
               "I hate it, and I wish I could take it back, because people can change.",
               {
-                "fa": "فاعل I پیش از wish بیان نشده و because در پایان سطر معلق مانده است؛ دلیل از سطر بعد فهمیده می‌شود. عبارت people can change خلاصهٔ آموزشیِ ادامه است.",
+                "fa": "فاعل I پیش از wish بیان نشده و because در پایان سطر معلق مانده است، دلیل از سطر بعد فهمیده می‌شود. عبارت people can change خلاصهٔ آموزشیِ ادامه است.",
                 "en": "subject I before wish is unspoken and because leads into the next line. People can change is a teaching summary of the following reason."
               }
             ]
@@ -7122,7 +7122,7 @@
       "titleFa": "آب، خشکی، آتش و خاکستر",
       "titleEn": "Water, dryness, fire and a relationship’s ashes",
       "bodyFa": "در «You were runnin' through me like water» آب تصویرِ حضورِ همه‌جای طرف مقابل است. در «the feeling's leavin' me dry» همان آب می‌رود و خشکی می‌ماند، پس خشکی یعنی تهی شدن، نه تشنگی. در «we were on fire» آتش اوجِ رابطه است و در «I'm breathin' ashes and dust» همان آتش خاکستر شده. این زنجیرهٔ آب و آتش کلِ قوسِ آهنگ است و در ترجمه هم باید بماند: «مثل آب»، «خشکم می‌کنه»، «آتیش بودیم»، «خاکستر و خاک».",
-      "bodyEn": "In «You were runnin' through me like water», water is the other person filling everything; in «the feeling's leavin' me dry», the water drains and dry is left, so dry means emptied, not thirsty. In «we were on fire» fire is the relationship at its peak, and in «I'm breathin' ashes and dust» that fire is ash. The water-and-fire chain is the arc of the whole song and must survive translation.",
+      "bodyEn": "In “You were runnin' through me like water”, water is the other person filling everything; in “the feeling's leavin' me dry”, the water drains and dry is left, so dry means emptied, not thirsty. In “we were on fire” fire is the relationship at its peak, and in “I'm breathin' ashes and dust” that fire is ash. The water-and-fire chain is the arc of the whole song and must survive translation.",
       "example": {
         "text": "The silence after the argument felt heavier than the words.",
         "translationFa": "سکوت پس از بحث سنگین‌تر از خودِ حرف‌ها به نظر می‌رسید.",
@@ -7139,7 +7139,7 @@
       "check": {
         "promptFa": "on fire اینجا گزارش آتش‌سوزی است؟",
         "promptEn": "Is on fire here a report of a literal fire?",
-        "answerFa": "نه؛ شدتِ شورِ رابطه را می‌رساند.",
+        "answerFa": "نه، شدتِ شورِ رابطه را می‌رساند.",
         "answerEn": "No; it expresses the connection’s intensity."
       }
     },
@@ -7151,7 +7151,7 @@
       "titleFa": "«I always wanna get higher»",
       "titleEn": "Higher and recognizing a limit",
       "bodyFa": "در «I always wanna get higher» فعلِ get higher اوجِ بیشترِ هیجان را می‌خواهد و سطرِ بعد «I never know when enough is enough» نشان می‌دهد همین خواستن حد ندارد و به همین دلیل رابطه سوخت. در زبانِ محاورهٔ انگلیسی این عبارت گاهی کنایهٔ مواد هم هست، ولی این سطر به‌تنهایی آن را ثابت نمی‌کند، پس در ترجمه همان «بالاتر رفتن» را می‌آوریم و به خواننده چیزی را تحمیل نمی‌کنیم.",
-      "bodyEn": "In «I always wanna get higher», get higher asks for a bigger peak of feeling, and the next line, «I never know when enough is enough», shows that the wanting has no limit — which is why the relationship burned out. In casual English the phrase can carry a drug connotation, but this line alone does not prove it, so the translation says «بالاتر رفتن» and forces nothing on the reader.",
+      "bodyEn": "In “I always wanna get higher”, get higher asks for a bigger peak of feeling, and the next line, “I never know when enough is enough”, shows that the wanting has no limit — which is why the relationship burned out. In casual English the phrase can carry a drug connotation, but this line alone does not prove it, so the translation says “بالاتر رفتن” and forces nothing on the reader.",
       "example": {
         "text": "She kept seeking more success and forgot to rest.",
         "translationFa": "او مدام موفقیت بیشتری می‌خواست و استراحت را فراموش کرد.",
@@ -7168,7 +7168,7 @@
       "check": {
         "promptFa": "آیا higher در این سطر حتماً ارتفاع مکانی است؟",
         "promptEn": "Must higher here mean physical altitude?",
-        "answerFa": "نه؛ می‌تواند شدتِ بیشترِ هیجان باشد.",
+        "answerFa": "نه، می‌تواند شدتِ بیشترِ هیجان باشد.",
         "answerEn": "No; it can mean greater emotional intensity."
       }
     }
@@ -7180,7 +7180,7 @@
       "translationFa": "حضور تو در تمام وجود و زندگی‌ام جریان داشت",
       "translationEn": "your presence filled my whole life like a flowing current",
       "contextFa": "در «You were runnin' through me like water» تصویر این است که حضورِ طرف مقابل مثل آب از سراسرِ وجودِ راوی می‌گذشت: همه‌جا بود. فعل run through یعنی جاری شدن از میان چیزی، نه دویدنِ فیزیکی. فارسی «مثل آب از توی من رد می‌شدی» همان تصویر است و «می‌دویدی» را کنار می‌گذارد که خشک و گنگ می‌شد. با سطرِ بعد، «خشکم می‌کنه»، آب و خشکی جفت می‌شوند.",
-      "contextEn": "In «You were runnin' through me like water», the picture is that the other person moved through the whole of the narrator like water: everywhere at once. Run through means to flow across something, not to jog. Persian «مثل آب از توی من رد می‌شدی» keeps the picture, and the next line, «خشکم می‌کنه», pairs water with dry.",
+      "contextEn": "In “You were runnin' through me like water”, the picture is that the other person moved through the whole of the narrator like water: everywhere at once. Run through means to flow across something, not to jog. Persian “مثل آب از توی من رد می‌شدی” keeps the picture, and the next line, “خشکم می‌کنه”, pairs water with dry.",
       "lineId": "line-1"
     },
     {
@@ -7189,7 +7189,7 @@
       "translationFa": "آن احساس مرا خالی و فرسوده می‌کند",
       "translationEn": "the feeling leaves me emotionally depleted",
       "contextFa": "در «Now the feeling's leavin' me dry» نتیجه این است که آن حس، راوی را خالی و خشک رها می‌کند: مثل زمینی که آبش رفته. dry اینجا صفتِ حالِ راوی است، نه خشکیِ جسمی. و همین خشکی جفتِ آبِ سطرِ اول است. فارسی «داره خشکم می‌کنه» هم نتیجه را می‌رساند و هم با «مثل آب» جفت می‌شود. «مرا خشک رها می‌کند» ترجمهٔ درست ولی کتابی است و لحنِ آهنگ را می‌کشد.",
-      "contextEn": "In «Now the feeling's leavin' me dry», that feeling leaves the narrator empty and dry, like ground whose water is gone. Dry is the narrator's state, not physical dryness, and it answers the water of the first line. Persian «داره خشکم می‌کنه» keeps the result and pairs with «مثل آب».",
+      "contextEn": "In “Now the feeling's leavin' me dry”, that feeling leaves the narrator empty and dry, like ground whose water is gone. Dry is the narrator's state, not physical dryness, and it answers the water of the first line. Persian “داره خشکم می‌کنه” keeps the result and pairs with “مثل آب”.",
       "lineId": "line-2"
     },
     {
@@ -7198,7 +7198,7 @@
       "translationFa": "از این دورتر نمی‌شه، فاصله‌مون به آخر خط رسیده",
       "translationEn": "we feel as far apart as possible",
       "contextFa": "در «These days, we couldn't be farther» معنا این است که فاصله از این بیشتر نمی‌شود: به آخر خط رسیده. couldn't اینجا نفیِ امکان است، نه گذشتهٔ ساده، پس «نمی‌توانستیم دورتر باشیم» را باید «از این دورتر نمی‌شه» خواند. farther فاصلهٔ عاطفی را می‌گوید، نه متری. فارسی «این روزها از این دورتر نمی‌شه» همین انتها را با لحنِ گفتاری می‌رساند.",
-      "contextEn": "In «These days, we couldn't be farther», the meaning is that the distance cannot grow: it is at its limit. Couldn't negates possibility here, not a plain past, so it reads as «we can't be any farther apart». Farther measures emotional distance, not metres. Persian «این روزها از این دورتر نمی‌شه» lands the same end point.",
+      "contextEn": "In “These days, we couldn't be farther”, the meaning is that the distance cannot grow: it is at its limit. Couldn't negates possibility here, not a plain past, so it reads as “we can't be any farther apart”. Farther measures emotional distance, not metres. Persian “این روزها از این دورتر نمی‌شه” lands the same end point.",
       "lineId": "line-3"
     },
     {
@@ -7206,8 +7206,8 @@
       "text": "on the other side",
       "translationFa": "در جایگاه یا سمتِ مقابلِ این رابطه",
       "translationEn": "in the other person’s position in this relationship",
-      "contextFa": "در «So how's it feel to be on the other side?» عبارت on the other side یعنی آن سوی این جدایی ایستادن. راوی حالا آن‌جاست و از طرفِ مقابل می‌پرسد چه حسی دارد. side استعارهٔ دو سوی یک شکاف است، نه سمتِ جغرافیایی. فارسی «اون طرفِ ماجرا بودن چه حسی داره؟» همین جایگاه را می‌رساند و از «طرفِ دیگرِ رابطه» خشک‌تر و طبیعی‌تر است.",
-      "contextEn": "In «So how's it feel to be on the other side?», on the other side means standing across the break-up: the narrator is there now and asks the other person how it feels. Side pictures two banks of one gap, not a compass direction. Persian «اون طرفِ ماجرا بودن چه حسی داره؟» puts the speaker in that position.",
+      "contextFa": "در «So how’s it feel to be on the other side?» عبارت on the other side یعنی آن سوی این جدایی ایستادن. راوی حالا آن‌جاست و از طرفِ مقابل می‌پرسد چه حسی دارد. side استعارهٔ دو سوی یک شکاف است، نه سمتِ جغرافیایی. فارسی «اون طرفِ ماجرا بودن چه حسی داره؟» همین جایگاه را می‌رساند و از «طرفِ دیگرِ رابطه» خشک‌تر و طبیعی‌تر است.",
+      "contextEn": "In “So how’s it feel to be on the other side?”, on the other side means standing across the break-up: the narrator is there now and asks the other person how it feels. Side pictures two banks of one gap, not a compass direction. Persian “اون طرفِ ماجرا بودن چه حسی داره؟” puts the speaker in that position.",
       "lineId": "line-4"
     },
     {
@@ -7216,7 +7216,7 @@
       "translationFa": "هنوز خاطره‌اش را زنده حس می‌کنم",
       "translationEn": "I still vividly remember the experience",
       "contextFa": "در «I still can taste it» فعل taste از حسِ چشایی به یادآوریِ زنده رسیده: خاطره هنوز مزه دارد. it به همان شب‌های هدررفته برمی‌گردد. still هم می‌گوید با این‌که باید فراموش شده باشد، هنوز هست. فارسی «هنوز مزه‌ش زیر زبونمه» همین را با تصویرِ خودمونی می‌گوید و از «هنوز می‌توانم مزه‌اش را بچشم» زنده‌تر است.",
-      "contextEn": "In «I still can taste it», taste has moved from the tongue to vivid memory: the memory still has flavour. It points back at the wasted nights. Still adds «even now, when it should have faded». Persian «هنوز مزه‌ش زیر زبونمه» is the lived version of «هنوز می‌توانم مزه‌اش را بچشم».",
+      "contextEn": "In “I still can taste it”, taste has moved from the tongue to vivid memory: the memory still has flavour. It points back at the wasted nights. Still adds “even now, when it should have faded”. Persian “هنوز مزه‌ش زیر زبونمه” is the lived version of “هنوز می‌توانم مزه‌اش را بچشم”.",
       "lineId": "line-7"
     },
     {
@@ -7225,7 +7225,7 @@
       "translationFa": "پس گرفتن، کاش می‌شد جبرانش کرد",
       "translationEn": "undo or reclaim the past experience or time",
       "contextFa": "در «I hate it, wish I could take it back» عبارت take it back یعنی حرفی را پس گرفتن یا کاری را نشده کردن. اینجا آرزوی برگرداندنِ همان شب‌هاست. با wish + could، گوینده می‌داند که ممکن نیست و همین بی‌فایده بودن، حسرت را می‌سازد. فارسی «کاش می‌تونستم پسش بگیرم» همین بار را دارد. «کاش جبرانش کنم» معنا را به ترمیمِ آینده می‌برد که در آهنگ نیست.",
-      "contextEn": "In «I hate it, wish I could take it back», take it back means to unsay a word or undo a deed; here the wish is to take back those nights. With wish + could the singer knows it cannot happen, and that futility is the ache. Persian «کاش می‌تونستم پسش بگیرم» keeps the weight; «جبران کردن» would shift it to future repair, which the song does not say.",
+      "contextEn": "In “I hate it, wish I could take it back”, take it back means to unsay a word or undo a deed; here the wish is to take back those nights. With wish + could the singer knows it cannot happen, and that futility is the ache. Persian “کاش می‌تونستم پسش بگیرم” keeps the weight; “جبران کردن” would shift it to future repair, which the song does not say.",
       "lineId": "line-8"
     },
     {
@@ -7234,7 +7234,7 @@
       "translationFa": "آدم‌ها می‌توانند از وضعی به وضع دیگر تغییر کنند",
       "translationEn": "people can change from one state to another",
       "contextFa": "در «people can go / From people you know to people you don't» فعل go با from … to … تغییرِ وضعیت را می‌گوید، نه رفتنِ فیزیکی: آدم‌ها می‌توانند از آشنا به غریبه تبدیل شوند. can هم امکانِ همیشگیِ این تغییر را می‌رساند. در فارسی «آدم‌ها عوض می‌شن» همین را با کلمهٔ روشن‌تر می‌گوید و از «آدم‌ها می‌توانند بروند» که در فارسی گنگ است پرهیز می‌کند.",
-      "contextEn": "In «people can go / From people you know to people you don't», go with from … to … marks a change of state, not physical travel: people can turn from someone you know into a stranger. Can adds that this can always happen. Persian «آدم‌ها عوض می‌شن» says it with a clearer verb and avoids the vague «آدم‌ها می‌توانند بروند».",
+      "contextEn": "In “people can go / From people you know to people you don't”, go with from … to … marks a change of state, not physical travel: people can turn from someone you know into a stranger. Can adds that this can always happen. Persian “آدم‌ها عوض می‌شن” says it with a clearer verb and avoids the vague “آدم‌ها می‌توانند بروند”.",
       "lineId": "line-9"
     },
     {
@@ -7243,7 +7243,7 @@
       "translationFa": "از آشنا به غریبه تبدیل شدن",
       "translationEn": "from familiar people to people you no longer really know",
       "contextFa": "در «From people you know to people you don't» دو سرِ یک طیف آمده: آشنایی که به غریبگی می‌رسد. فعلِ دوم (know) حذف شده و از تکهٔ اول فهمیده می‌شود. این سطر نامِ آهنگ هم هست و ضربه‌اش از تکرارِ همین ساخت می‌آید. فارسی «از آدم‌هایی که می‌شناسی به آدم‌هایی که دیگه نمی‌شناسی» ساخت را نگه می‌دارد و با «دیگه» خبر از دست رفتن می‌دهد، همان چیزی که don’t در انگلیسی ضمنی دارد.",
-      "contextEn": "In «From people you know to people you don't», the two ends of one scale: acquaintance sliding into estrangement. The second know is dropped and understood from the first half. This line names the song, and its punch comes from the repeated frame. Persian keeps it and adds «دیگه» to carry the loss that don't implies.",
+      "contextEn": "In “From people you know to people you don't”, the two ends of one scale: acquaintance sliding into estrangement. The second know is dropped and understood from the first half. This line names the song, and its punch comes from the repeated frame. Persian keeps it and adds “دیگه” to carry the loss that don't implies.",
       "lineId": "line-10"
     },
     {
@@ -7252,7 +7252,7 @@
       "translationFa": "رابطه‌مان پرشور و سرزنده بود",
       "translationEn": "our connection was intense and full of energy",
       "contextFa": "در «When it was good, we were on fire» عبارت on fire یعنی رابطه داغ و پرشور بود، نه آتش‌سوزیِ واقعی. همین تصویر در سطرِ بعد ادامه پیدا می‌کند: «Now I'm breathin' ashes and dust» باقی‌ماندهٔ همان آتش است. پس on fire و ashes یک جفت‌اند و ترجمه هم باید هر دو را نگه دارد: «آتیش بودیم» و «خاکستر و خاک نفس می‌کشم».",
-      "contextEn": "In «When it was good, we were on fire», on fire means the relationship burned bright, not an actual fire. The image continues in the next line: «Now I'm breathin' ashes and dust» is what is left of that fire. On fire and ashes are a pair, and the translation must keep both.",
+      "contextEn": "In “When it was good, we were on fire”, on fire means the relationship burned bright, not an actual fire. The image continues in the next line: “Now I'm breathin' ashes and dust” is what is left of that fire. On fire and ashes are a pair, and the translation must keep both.",
       "lineId": "line-17"
     },
     {
@@ -7261,7 +7261,7 @@
       "translationFa": "در تلخیِ ویرانه‌های آن رابطه مانده‌ام",
       "translationEn": "I am left with the painful ruins of the connection",
       "contextFa": "در «Now I'm breathin' ashes and dust» نفس کشیدن در خاکستر و خاک تصویرِ ماندن در ویرانه است: چیزی از رابطه نمانده و راوی هنوز همان‌جاست. ashes و dust تقریباً یک چیز را دو بار می‌گویند و همین تکرار، سنگینیِ هوا را می‌رساند. فارسی «دارم خاکستر و خاک نفس می‌کشم» هم تصویر را نگه می‌دارد و هم مثل انگلیسی ساده و مستقیم است.",
-      "contextEn": "In «Now I'm breathin' ashes and dust», breathing ash and dust pictures staying in the ruins: nothing is left of the relationship and the narrator is still there. Ashes and dust say nearly the same thing twice, and the repetition is the heavy air. Persian «دارم خاکستر و خاک نفس می‌کشم» keeps the image and stays as plain as the English.",
+      "contextEn": "In “Now I'm breathin' ashes and dust”, breathing ash and dust pictures staying in the ruins: nothing is left of the relationship and the narrator is still there. Ashes and dust say nearly the same thing twice, and the repetition is the heavy air. Persian “دارم خاکستر و خاک نفس می‌کشم” keeps the image and stays as plain as the English.",
       "lineId": "line-18"
     },
     {
@@ -7270,7 +7270,7 @@
       "translationFa": "به اوجِ بیشتری از شور و هیجان رسیدن",
       "translationEn": "seek an even stronger emotional high",
       "contextFa": "در «I always wanna get higher» عبارت get higher یعنی به اوجِ بیشتری از شور و هیجان رسیدن. always می‌گوید این خواستن همیشگی است و سطرِ بعد نشان می‌دهد بی‌حد است: «I never know when enough is enough». همین بی‌حدی است که رابطه را سوزاند. فارسی «همیشه می‌خوام بالاتر برم» همین را می‌گوید و از «به اوج بیشتری برسم» طبیعی‌تر است.",
-      "contextEn": "In «I always wanna get higher», get higher means reaching a bigger peak of intensity. Always marks the appetite as constant, and the next line shows it has no limit — «I never know when enough is enough» — which is what burned the relationship out. Persian «همیشه می‌خوام بالاتر برم» is the spoken match.",
+      "contextEn": "In “I always wanna get higher”, get higher means reaching a bigger peak of intensity. Always marks the appetite as constant, and the next line shows it has no limit — “I never know when enough is enough” — which is what burned the relationship out. Persian “همیشه می‌خوام بالاتر برم” is the spoken match.",
       "lineId": "line-19"
     },
     {
@@ -7279,7 +7279,7 @@
       "translationFa": "دیگه بسه، باید یه حدی گذاشت",
       "translationEn": "the limit has been reached; it is time to stop",
       "contextFa": "در «I never know when enough is enough» تکرارِ enough اصطلاح است: جایی که باید بگویی بس است. never با حالِ ساده آمده و هم اکنون را می‌گوید و هم گذشته را. when هم بندِ زمانی می‌سازد و after یا that لازم ندارد. فارسی «هیچ‌وقت نمی‌فهمم کِی دیگه بسه» همین اصطلاح را با لحنِ خودمونی می‌آورد. «کافی، کافی است» ترجمهٔ درست ولی خشک است.",
-      "contextEn": "In «I never know when enough is enough», the repeated enough is the idiom for the moment you must say stop. Never with the simple present covers now and the past. When builds the time clause with no after or that needed. Persian «هیچ‌وقت نمی‌فهمم کِی دیگه بسه» is the spoken version.",
+      "contextEn": "In “I never know when enough is enough”, the repeated enough is the idiom for the moment you must say stop. Never with the simple present covers now and the past. When builds the time clause with no after or that needed. Persian “هیچ‌وقت نمی‌فهمم کِی دیگه بسه” is the spoken version.",
       "lineId": "line-20"
     },
     {
@@ -7288,7 +7288,7 @@
       "translationFa": "قبلاً صمیمی بودیم و حالا نیستیم",
       "translationEn": "we were close before, but no longer are",
       "contextFa": "در «We used to be close, but people can go» عبارت used to be close یعنی قبلاً صمیمی بودیم. خودِ used to پایان را در خود دارد، پس but طبیعی است. close اینجا صفتِ رابطه است: نزدیک و صمیمی، نه بسته. فارسی «قبلاً نزدیک بودیم» هم صمیمیت را می‌رساند و هم از دست رفتنش را، چون «قبلاً» زمان را می‌بندد.",
-      "contextEn": "In «We used to be close, but people can go», used to be close means we were close once; used to already contains the ending, so but follows naturally. Close here describes the relationship: near and intimate, not shut. Persian «قبلاً نزدیک بودیم» carries both the closeness and its loss, because «قبلاً» closes the time.",
+      "contextEn": "In “We used to be close, but people can go”, used to be close means we were close once; used to already contains the ending, so but follows naturally. Close here describes the relationship: near and intimate, not shut. Persian “قبلاً نزدیک بودیم” carries both the closeness and its loss, because “قبلاً” closes the time.",
       "lineId": "line-9"
     }
   ],
@@ -7298,8 +7298,8 @@
       "text": "how’s it feel to be on the other side?",
       "translationFa": "آن طرف بودن چه حسی دارد؟",
       "translationEn": "how does it feel to be on the other side?",
-      "contextFa": "در «So how's it feel to be on the other side?» الگوی پرسشی how does it feel to … است و to be on the other side جایگاه را می‌گوید. «So» شروعِ گفتاری است و لحن را نرم می‌کند، نه «بنابراین». پرسش رو به طرفِ مقابل است و ته‌مایهٔ سرزنش دارد. فارسی «خب، اون طرفِ ماجرا بودن چه حسی داره؟» همان پرسش و همان لحن را نگه می‌دارد.",
-      "contextEn": "In «So how's it feel to be on the other side?», the pattern is how does it feel to …, and to be on the other side names the position. So is a spoken opener that softens the tone, not «therefore». The question faces the other person and carries a trace of reproach. Persian «خب، اون طرفِ ماجرا بودن چه حسی داره؟» keeps both.",
+      "contextFa": "در «So how’s it feel to be on the other side?» الگوی پرسشی how does it feel to … است و to be on the other side جایگاه را می‌گوید. «So» شروعِ گفتاری است و لحن را نرم می‌کند، نه «بنابراین». پرسش رو به طرفِ مقابل است و ته‌مایهٔ سرزنش دارد. فارسی «خب، اون طرفِ ماجرا بودن چه حسی داره؟» همان پرسش و همان لحن را نگه می‌دارد.",
+      "contextEn": "In “So how’s it feel to be on the other side?”, the pattern is how does it feel to …, and to be on the other side names the position. So is a spoken opener that softens the tone, not “therefore”. The question faces the other person and carries a trace of reproach. Persian “خب، اون طرفِ ماجرا بودن چه حسی داره؟” keeps both.",
       "lineId": "line-4"
     },
     {
@@ -7308,7 +7308,7 @@
       "translationFa": "کاش می‌توانستم پسش بگیرم",
       "translationEn": "I wish I could undo or reclaim it",
       "contextFa": "در «wish I could take it back» الگوی wish + فاعل + could چیزی را می‌خواهد که در واقعیت ممکن نیست. نه آرزوی سادهٔ آینده. take it back یعنی پس گرفتنِ حرف یا تجربه. در فارسی «کاش می‌تونستم پسش بگیرم» همان ناتوانی را دارد. «امیدوارم بتوانم پس بگیرم» معنا را عوض می‌کند، چون امید به آینده می‌دهد که در آهنگ نیست.",
-      "contextEn": "In «wish I could take it back», the wish + could frame asks for something that cannot happen, not a simple future hope. Take it back means unsaying or undoing. Persian «کاش می‌تونستم پسش بگیرم» keeps the impossibility; «امیدوارم بتوانم» would shift it to a future hope the song does not have.",
+      "contextEn": "In “wish I could take it back”, the wish + could frame asks for something that cannot happen, not a simple future hope. Take it back means unsaying or undoing. Persian “کاش می‌تونستم پسش بگیرم” keeps the impossibility; “امیدوارم بتوانم” would shift it to a future hope the song does not have.",
       "lineId": "line-8"
     },
     {
@@ -7317,7 +7317,7 @@
       "translationFa": "هیچ‌وقت نمی‌فهمم کی باید بگویم کافی است",
       "translationEn": "I never recognize when to stop",
       "contextFa": "در «I never know when enough is enough» گوینده اعتراف می‌کند که حد را نمی‌شناسد. never با know یعنی تا حالا هم نفهمیده. enough is enough اصطلاح است، نه جملهٔ ریاضی. فارسی «هیچ‌وقت نمی‌فهمم کِی دیگه بسه» اعتراف را نگه می‌دارد و «دیگه» همان پیامِ «باید تمام شود» را می‌رساند. ترجمهٔ «نمی‌دانم کی کافی کافی است» درست ولی بی‌جان است.",
-      "contextEn": "In «I never know when enough is enough», the narrator admits not recognising the limit; never with know says it has not happened yet. Enough is enough is an idiom, not arithmetic. Persian «هیچ‌وقت نمی‌فهمم کِی دیگه بسه» keeps the admission, and «دیگه» carries the «it has to stop».",
+      "contextEn": "In “I never know when enough is enough”, the narrator admits not recognising the limit; never with know says it has not happened yet. Enough is enough is an idiom, not arithmetic. Persian “هیچ‌وقت نمی‌فهمم کِی دیگه بسه” keeps the admission, and “دیگه” carries the “it has to stop”.",
       "lineId": "line-20"
     }
   ],
@@ -8038,7 +8038,7 @@
           "—"
         ]
       ],
-      "introFa": "این بخش ادامهٔ همان دسته است؛ واژه‌های تازهٔ مشترک برای مرور در همهٔ بخش‌های این دسته تکرار شده‌اند و در شمارشِ واژه‌های تازهٔ یکتا دوباره شمرده نمی‌شوند.",
+      "introFa": "این بخش ادامهٔ همان دسته است، واژه‌های تازهٔ مشترک برای مرور در همهٔ بخش‌های این دسته تکرار شده‌اند و در شمارشِ واژه‌های تازهٔ یکتا دوباره شمرده نمی‌شوند.",
       "introEn": "This continues the same category. Shared new words repeat across its parts for review and are not additional unique expansion words."
     },
     {
@@ -8217,7 +8217,7 @@
           "—"
         ]
       ],
-      "introFa": "این بخش ادامهٔ همان دسته است؛ واژه‌های تازهٔ مشترک برای مرور در همهٔ بخش‌های این دسته تکرار شده‌اند و در شمارشِ واژه‌های تازهٔ یکتا دوباره شمرده نمی‌شوند.",
+      "introFa": "این بخش ادامهٔ همان دسته است، واژه‌های تازهٔ مشترک برای مرور در همهٔ بخش‌های این دسته تکرار شده‌اند و در شمارشِ واژه‌های تازهٔ یکتا دوباره شمرده نمی‌شوند.",
       "introEn": "This continues the same category. Shared new words repeat across its parts for review and are not additional unique expansion words."
     },
     {
@@ -8405,7 +8405,7 @@
           "—"
         ]
       ],
-      "introFa": "این بخش ادامهٔ همان دسته است؛ واژه‌های تازهٔ مشترک برای مرور در همهٔ بخش‌های این دسته تکرار شده‌اند و در شمارشِ واژه‌های تازهٔ یکتا دوباره شمرده نمی‌شوند.",
+      "introFa": "این بخش ادامهٔ همان دسته است، واژه‌های تازهٔ مشترک برای مرور در همهٔ بخش‌های این دسته تکرار شده‌اند و در شمارشِ واژه‌های تازهٔ یکتا دوباره شمرده نمی‌شوند.",
       "introEn": "This continues the same category. Shared new words repeat across its parts for review and are not additional unique expansion words."
     },
     {
@@ -8486,7 +8486,7 @@
         ],
         [
           "use",
-          "یوز؛ در used to: یوست تِ",
+          "یوز، در used to: یوست تِ",
           {
             "fa": "در used to: قبلاً چنین بودن",
             "en": "in used to: a former state or habit"
@@ -8593,7 +8593,7 @@
           "—"
         ]
       ],
-      "introFa": "این بخش ادامهٔ همان دسته است؛ واژه‌های تازهٔ مشترک برای مرور در همهٔ بخش‌های این دسته تکرار شده‌اند و در شمارشِ واژه‌های تازهٔ یکتا دوباره شمرده نمی‌شوند.",
+      "introFa": "این بخش ادامهٔ همان دسته است، واژه‌های تازهٔ مشترک برای مرور در همهٔ بخش‌های این دسته تکرار شده‌اند و در شمارشِ واژه‌های تازهٔ یکتا دوباره شمرده نمی‌شوند.",
       "introEn": "This continues the same category. Shared new words repeat across its parts for review and are not additional unique expansion words."
     }
   ],
@@ -8785,7 +8785,7 @@
         }
       ],
       "correctId": "o-3",
-      "explanationFa": "what در این بند فاعل مفرد است؛ hurts می‌آید.",
+      "explanationFa": "what در این بند فاعل مفرد است، hurts می‌آید.",
       "explanationEn": "What is singular subject here and takes hurts.",
       "lineId": "line-11",
       "relatedLexemeIds": [
@@ -8850,7 +8850,7 @@
         }
       ],
       "correctId": "o-1",
-      "explanationFa": "فاعل سوم‌شخص در حال ساده wants می‌گیرد؛ get بعد از to ثابت است.",
+      "explanationFa": "فاعل سوم‌شخص در حال ساده wants می‌گیرد، get بعد از to ثابت است.",
       "explanationEn": "Third-person present takes wants; get stays base form after to.",
       "lineId": "line-19",
       "relatedLexemeIds": [
@@ -8915,7 +8915,7 @@
         }
       ],
       "correctId": "o-2",
-      "explanationFa": "فعل پایهٔ feel پس از does می‌آید؛ is/has در این ساخت درست نیست.",
+      "explanationFa": "فعل پایهٔ feel پس از does می‌آید، is/has در این ساخت درست نیست.",
       "explanationEn": "Base feel follows does; is/has does not fit this structure.",
       "lineId": "line-4",
       "relatedLexemeIds": [
@@ -9009,7 +9009,7 @@
         }
       ],
       "correctId": "o-1",
-      "explanationFa": "صفت close با /s/ است؛ فعلِ بستن با /z/ تلفظ می‌شود.",
+      "explanationFa": "صفت close با /s/ است، فعلِ بستن با /z/ تلفظ می‌شود.",
       "explanationEn": "Adjective close ends /s/; the verb shut ends /z/.",
       "lineId": "line-9",
       "relatedLexemeIds": [
@@ -9107,7 +9107,7 @@
       "skillEn": "Word matching",
       "promptFa": "هر واژه را به معنی‌اش وصل کن.",
       "promptEn": "Match each word to its meaning.",
-      "explanationFa": "معنی‌های درست: feeling = احساس؛ close = صمیمی؛ hate = بیزار بودن؛ wish = آرزو داشتن",
+      "explanationFa": "معنی‌های درست: feeling = احساس، close = صمیمی، hate = بیزار بودن، wish = آرزو داشتن",
       "explanationEn": "Correct meanings: feeling = feeling; close = close; hate = hate; wish = wish",
       "lineId": "line-8",
       "pairs": [
@@ -9154,7 +9154,7 @@
       "skillEn": "Word matching",
       "promptFa": "هر واژه را به معنی‌اش وصل کن.",
       "promptEn": "Match each word to its meaning.",
-      "explanationFa": "معنی‌های درست: water = آب؛ fire = آتش؛ ash = خاکستر؛ dust = گردوغبار",
+      "explanationFa": "معنی‌های درست: water = آب، fire = آتش، ash = خاکستر، dust = گردوغبار",
       "explanationEn": "Correct meanings: water = water; fire = fire; ash = ash; dust = dust",
       "lineId": "line-18",
       "pairs": [
@@ -9363,7 +9363,7 @@
         }
       ],
       "correctId": "option-3",
-      "explanationFa": "hate = بیزار بودن؛ detest = بسیار بیزار بودن. این دو معنای نزدیک دارند. شدیدتر از کاربردِ معمولِ hate است.",
+      "explanationFa": "hate = بیزار بودن، detest = بسیار بیزار بودن. این دو معنای نزدیک دارند. شدیدتر از کاربردِ معمولِ hate است.",
       "explanationEn": "hate: hate; detest: dislike intensely. They have similar meanings here. Stronger than everyday hate in some contexts.",
       "lineId": "line-8",
       "relatedLexemeIds": [
@@ -9395,7 +9395,7 @@
         }
       ],
       "correctId": "option-1",
-      "explanationFa": "far = دور؛ near = نزدیک. این دو در این بافت تقابل دارند. برای فاصلهٔ مکانی یا عاطفی.",
+      "explanationFa": "far = دور، near = نزدیک. این دو در این بافت تقابل دارند. برای فاصلهٔ مکانی یا عاطفی.",
       "explanationEn": "far: far; near: not distant. They contrast in this sense. For spatial or emotional distance.",
       "lineId": "line-3",
       "relatedLexemeIds": [
@@ -9407,27 +9407,27 @@
     "vocabulary": [
       {
         "lexemeId": "en:wish",
-        "reasonFa": "اصل ۲٫۱: فعلِ پرکاربردِ آرزو/کاش؛ در متن ۲ بار.",
+        "reasonFa": "اصل ۲٫۱: فعلِ پرکاربردِ آرزو/کاش، در متن ۲ بار.",
         "reasonEn": "§2.1: the frequent verb wish; heard twice."
       },
       {
         "lexemeId": "en:enough",
-        "reasonFa": "اصل ۲٫۱: واژهٔ کفایت در enough is enough؛ بسیار پرتکرار.",
+        "reasonFa": "اصل ۲٫۱: واژهٔ کفایت در enough is enough، بسیار پرتکرار.",
         "reasonEn": "§2.1: the word of sufficiency in enough is enough."
       },
       {
         "lexemeId": "en:close",
-        "reasonFa": "اصل ۲٫۱: صفتِ «صمیمی» در We used to be close؛ در متن ۶ بار.",
+        "reasonFa": "اصل ۲٫۱: صفتِ «صمیمی» در We used to be close، در متن ۶ بار.",
         "reasonEn": "§2.1: close meaning emotionally near — We used to be close; heard 6 times."
       },
       {
         "lexemeId": "en:hurt",
-        "reasonFa": "اصل ۲٫۱: فعلِ روزمرهٔ درد/رنجاندن؛ در متن ۶ بار.",
+        "reasonFa": "اصل ۲٫۱: فعلِ روزمرهٔ درد/رنجاندن، در متن ۶ بار.",
         "reasonEn": "§2.1: the everyday verb hurt; heard 6 times."
       },
       {
         "lexemeId": "en:water",
-        "reasonFa": "اصل ۲٫۱: اسمِ پایهٔ آب؛ در استعاره و گفتارِ روزمره.",
+        "reasonFa": "اصل ۲٫۱: اسمِ پایهٔ آب، در استعاره و گفتارِ روزمره.",
         "reasonEn": "§2.1: the core noun water, in both the metaphor and daily talk."
       },
       {
@@ -9437,7 +9437,7 @@
       },
       {
         "lexemeId": "en:leave",
-        "reasonFa": "اصل ۲٫۱: فعلِ روزمرهٔ ترک کردن؛ در the feeling's leaving me.",
+        "reasonFa": "اصل ۲٫۱: فعلِ روزمرهٔ ترک کردن، در the feeling's leaving me.",
         "reasonEn": "§2.1: the everyday verb leave — leaving me dry."
       },
       {
@@ -9447,7 +9447,7 @@
       },
       {
         "lexemeId": "en:still",
-        "reasonFa": "اصل ۲٫۱: قیدِ زمانیِ پرکاربرد (still / yet)؛ در متن ۲ بار.",
+        "reasonFa": "اصل ۲٫۱: قیدِ زمانیِ پرکاربرد (still / yet)، در متن ۲ بار.",
         "reasonEn": "§2.1: the frequent time adverb still; heard twice."
       },
       {
@@ -9459,12 +9459,12 @@
     "grammar": [
       {
         "grammarId": "used-to",
-        "reasonFa": "اصل ۳: used to + پایه برای عادتِ گذشته؛ در We used to be close.",
+        "reasonFa": "اصل ۳: used to + پایه برای عادتِ گذشته، در We used to be close.",
         "reasonEn": "§3: used to plus base for past states — We used to be close."
       },
       {
         "grammarId": "wish-could",
-        "reasonFa": "اصل ۳: wish + could برای آرزوی غیرواقعی؛ الگوی پرکاربرد.",
+        "reasonFa": "اصل ۳: wish + could برای آرزوی غیرواقعی، الگوی پرکاربرد.",
         "reasonEn": "§3: wish with could for unreal wishes — a common pattern."
       },
       {
@@ -9548,13 +9548,13 @@
               },
               {
                 "surface": "used",
-                "translationFa": "قبلاً؛ در used to",
+                "translationFa": "قبلاً، در used to",
                 "translationEn": "used",
                 "lexemeId": "en:use"
               },
               {
                 "surface": "to",
-                "translationFa": "به؛ نشانهٔ مصدر",
+                "translationFa": "به، نشانهٔ مصدر",
                 "translationEn": "to",
                 "lexemeId": "en:to"
               },
@@ -9656,12 +9656,12 @@
               },
               {
                 "surface": "have",
-                "translationFa": "دارند؛ کمکیِ کامل",
+                "translationFa": "دارند، کمکیِ کامل",
                 "translationEn": "have"
               },
               {
                 "surface": "not",
-                "translationFa": "نفی؛ نه",
+                "translationFa": "نفی، نه",
                 "translationEn": "not"
               },
               {
@@ -9671,7 +9671,7 @@
               },
               {
                 "surface": "for",
-                "translationFa": "به مدتِ؛ برای",
+                "translationFa": "به مدتِ، برای",
                 "translationEn": "for"
               },
               {
@@ -9689,7 +9689,7 @@
             "tokens": [
               {
                 "surface": "A",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a"
               },
               {
@@ -9721,13 +9721,13 @@
               },
               {
                 "surface": "back",
-                "translationFa": "دوباره؛ باز",
+                "translationFa": "دوباره، باز",
                 "translationEn": "back",
                 "lexemeId": "en:back"
               },
               {
                 "surface": "of",
-                "translationFa": "ـِ؛ از",
+                "translationFa": "ـِ، از",
                 "translationEn": "of"
               },
               {
@@ -9822,7 +9822,7 @@
               },
               {
                 "surface": "a",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a"
               },
               {
@@ -9900,12 +9900,12 @@
               },
               {
                 "surface": "place",
-                "translationFa": "جا؛ مکان",
+                "translationFa": "جا، مکان",
                 "translationEn": "place"
               },
               {
                 "surface": "by",
-                "translationFa": "کنارِ؛ به دستِ",
+                "translationFa": "کنارِ، به دستِ",
                 "translationEn": "by"
               },
               {
@@ -9980,12 +9980,12 @@
             "tokens": [
               {
                 "surface": "For",
-                "translationFa": "به مدتِ؛ برای",
+                "translationFa": "به مدتِ، برای",
                 "translationEn": "for"
               },
               {
                 "surface": "a",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a"
               },
               {
@@ -10006,7 +10006,7 @@
               },
               {
                 "surface": "not",
-                "translationFa": "نفی؛ نه",
+                "translationFa": "نفی، نه",
                 "translationEn": "not"
               },
               {
@@ -10023,7 +10023,7 @@
               },
               {
                 "surface": "to",
-                "translationFa": "به؛ نشانهٔ مصدر",
+                "translationFa": "به، نشانهٔ مصدر",
                 "translationEn": "to",
                 "lexemeId": "en:to"
               },
@@ -10053,13 +10053,13 @@
               },
               {
                 "surface": "takes",
-                "translationFa": "می‌کشد؛ می‌گیرد",
+                "translationFa": "می‌کشد، می‌گیرد",
                 "translationEn": "takes",
                 "lexemeId": "en:take"
               },
               {
                 "surface": "a",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a"
               },
               {
@@ -10109,12 +10109,12 @@
               },
               {
                 "surface": "at",
-                "translationFa": "به؛ در",
+                "translationFa": "به، در",
                 "translationEn": "at"
               },
               {
                 "surface": "him",
-                "translationFa": "او را؛ به او",
+                "translationFa": "او را، به او",
                 "translationEn": "him"
               },
               {
@@ -10175,7 +10175,7 @@
               },
               {
                 "surface": "to",
-                "translationFa": "به؛ نشانهٔ مصدر",
+                "translationFa": "به، نشانهٔ مصدر",
                 "translationEn": "to",
                 "lexemeId": "en:to"
               },
@@ -10187,7 +10187,7 @@
               },
               {
                 "surface": "back",
-                "translationFa": "دوباره؛ باز",
+                "translationFa": "دوباره، باز",
                 "translationEn": "back",
                 "lexemeId": "en:back"
               },
@@ -10249,7 +10249,7 @@
               },
               {
                 "surface": "to",
-                "translationFa": "به؛ نشانهٔ مصدر",
+                "translationFa": "به، نشانهٔ مصدر",
                 "translationEn": "to",
                 "lexemeId": "en:to"
               },
@@ -10295,7 +10295,7 @@
               },
               {
                 "surface": "like",
-                "translationFa": "مثلِ؛ در این وضع",
+                "translationFa": "مثلِ، در این وضع",
                 "translationEn": "like",
                 "lexemeId": "en:like"
               },
@@ -10334,7 +10334,7 @@
               },
               {
                 "surface": "him",
-                "translationFa": "او را؛ به او",
+                "translationFa": "او را، به او",
                 "translationEn": "him"
               },
               {
@@ -10360,7 +10360,7 @@
               },
               {
                 "surface": "to",
-                "translationFa": "به؛ نشانهٔ مصدر",
+                "translationFa": "به، نشانهٔ مصدر",
                 "translationEn": "to",
                 "lexemeId": "en:to"
               },
@@ -10384,7 +10384,7 @@
               },
               {
                 "surface": "moves",
-                "translationFa": "می‌برد؛ جابه‌جا می‌کند",
+                "translationFa": "می‌برد، جابه‌جا می‌کند",
                 "translationEn": "moves"
               },
               {
@@ -10406,18 +10406,18 @@
               },
               {
                 "surface": "to",
-                "translationFa": "به؛ نشانهٔ مصدر",
+                "translationFa": "به، نشانهٔ مصدر",
                 "translationEn": "to",
                 "lexemeId": "en:to"
               },
               {
                 "surface": "a",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a"
               },
               {
                 "surface": "higher",
-                "translationFa": "بالاتر؛ پرهیجان‌تر",
+                "translationFa": "بالاتر، پرهیجان‌تر",
                 "translationEn": "higher",
                 "lexemeId": "en:high"
               },
@@ -10573,7 +10573,7 @@
               },
               {
                 "surface": "people",
-                "translationFa": "نفر؛ جمع person",
+                "translationFa": "نفر، جمع person",
                 "translationEn": "people",
                 "lexemeId": "en:person"
               },
@@ -10608,7 +10608,7 @@
             "tokens": [
               {
                 "surface": "That",
-                "translationFa": "آن؛ که",
+                "translationFa": "آن، که",
                 "translationEn": "that"
               },
               {
@@ -10619,7 +10619,7 @@
               },
               {
                 "surface": "a",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a"
               },
               {
@@ -10675,19 +10675,19 @@
               },
               {
                 "surface": "could",
-                "translationFa": "می‌توانستم؛ حالت فرضی",
+                "translationFa": "می‌توانستم، حالت فرضی",
                 "translationEn": "could",
                 "lexemeId": "en:can"
               },
               {
                 "surface": "take",
-                "translationFa": "پس بگیرم؛ در take back",
+                "translationFa": "پس بگیرم، در take back",
                 "translationEn": "take",
                 "lexemeId": "en:take"
               },
               {
                 "surface": "back",
-                "translationFa": "دوباره؛ باز",
+                "translationFa": "دوباره، باز",
                 "translationEn": "back",
                 "lexemeId": "en:back"
               },
@@ -10738,13 +10738,13 @@
               },
               {
                 "surface": "to",
-                "translationFa": "به؛ نشانهٔ مصدر",
+                "translationFa": "به، نشانهٔ مصدر",
                 "translationEn": "to",
                 "lexemeId": "en:to"
               },
               {
                 "surface": "hurt",
-                "translationFa": "برنجانم؛ رنجاند",
+                "translationFa": "برنجانم، رنجاند",
                 "translationEn": "hurt",
                 "lexemeId": "en:hurt"
               },
@@ -10766,7 +10766,7 @@
               },
               {
                 "surface": "her.",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               }
             ]
@@ -10791,13 +10791,13 @@
               },
               {
                 "surface": "know",
-                "translationFa": "می‌دانم؛ می‌داند",
+                "translationFa": "می‌دانم، می‌داند",
                 "translationEn": "know",
                 "lexemeId": "en:know"
               },
               {
                 "surface": "that",
-                "translationFa": "آن؛ که",
+                "translationFa": "آن، که",
                 "translationEn": "that"
               },
               {
@@ -10870,7 +10870,7 @@
               },
               {
                 "surface": "that",
-                "translationFa": "آن؛ که",
+                "translationFa": "آن، که",
                 "translationEn": "that"
               },
               {
@@ -10894,7 +10894,7 @@
             "tokens": [
               {
                 "surface": "That",
-                "translationFa": "آن؛ که",
+                "translationFa": "آن، که",
                 "translationEn": "that"
               },
               {
@@ -10911,7 +10911,7 @@
               },
               {
                 "surface": "not",
-                "translationFa": "نفی؛ نه",
+                "translationFa": "نفی، نه",
                 "translationEn": "not"
               },
               {
@@ -10950,12 +10950,12 @@
               },
               {
                 "surface": "stop",
-                "translationFa": "متوقف می‌شوند؛ مکث می‌کنند",
+                "translationFa": "متوقف می‌شوند، مکث می‌کنند",
                 "translationEn": "stop"
               },
               {
                 "surface": "to",
-                "translationFa": "به؛ نشانهٔ مصدر",
+                "translationFa": "به، نشانهٔ مصدر",
                 "translationEn": "to",
                 "lexemeId": "en:to"
               },
@@ -11001,7 +11001,7 @@
             "tokens": [
               {
                 "surface": "A",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a"
               },
               {
@@ -11023,7 +11023,7 @@
               },
               {
                 "surface": "next",
-                "translationFa": "کناری؛ بعدی",
+                "translationFa": "کناری، بعدی",
                 "translationEn": "next"
               },
               {
@@ -11038,7 +11038,7 @@
               },
               {
                 "surface": "them",
-                "translationFa": "آن‌ها را؛ به آن‌ها",
+                "translationFa": "آن‌ها را، به آن‌ها",
                 "translationEn": "them"
               },
               {
@@ -11129,18 +11129,18 @@
               },
               {
                 "surface": "leaving",
-                "translationFa": "ترک کردن؛ رفتن",
+                "translationFa": "ترک کردن، رفتن",
                 "translationEn": "leaving",
                 "lexemeId": "en:leave"
               },
               {
                 "surface": "would",
-                "translationFa": "می‌کرد؛ وجه فرضی",
+                "translationFa": "می‌کرد، وجه فرضی",
                 "translationEn": "would"
               },
               {
                 "surface": "make",
-                "translationFa": "کردن؛ باعث شدن",
+                "translationFa": "کردن، باعث شدن",
                 "translationEn": "make"
               },
               {
@@ -11179,7 +11179,7 @@
               },
               {
                 "surface": "that",
-                "translationFa": "آن؛ که",
+                "translationFa": "آن، که",
                 "translationEn": "that"
               },
               {
@@ -11230,17 +11230,17 @@
               },
               {
                 "surface": "not",
-                "translationFa": "نفی؛ نه",
+                "translationFa": "نفی، نه",
                 "translationEn": "not"
               },
               {
                 "surface": "have",
-                "translationFa": "دارند؛ کمکیِ کامل",
+                "translationFa": "دارند، کمکیِ کامل",
                 "translationEn": "have"
               },
               {
                 "surface": "to",
-                "translationFa": "به؛ نشانهٔ مصدر",
+                "translationFa": "به، نشانهٔ مصدر",
                 "translationEn": "to",
                 "lexemeId": "en:to"
               },
@@ -11335,19 +11335,19 @@
               },
               {
                 "surface": "get",
-                "translationFa": "دوباره مشغول می‌شوند؛ در get back",
+                "translationFa": "دوباره مشغول می‌شوند، در get back",
                 "translationEn": "get",
                 "lexemeId": "en:get"
               },
               {
                 "surface": "back",
-                "translationFa": "دوباره؛ باز",
+                "translationFa": "دوباره، باز",
                 "translationEn": "back",
                 "lexemeId": "en:back"
               },
               {
                 "surface": "to",
-                "translationFa": "به؛ نشانهٔ مصدر",
+                "translationFa": "به، نشانهٔ مصدر",
                 "translationEn": "to",
                 "lexemeId": "en:to"
               },
@@ -11368,12 +11368,12 @@
               },
               {
                 "surface": "at",
-                "translationFa": "به؛ در",
+                "translationFa": "به، در",
                 "translationEn": "at"
               },
               {
                 "surface": "a",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a"
               },
               {
@@ -11459,7 +11459,7 @@
               },
               {
                 "surface": "for",
-                "translationFa": "به مدتِ؛ برای",
+                "translationFa": "به مدتِ، برای",
                 "translationEn": "for"
               },
               {
@@ -11479,7 +11479,7 @@
               },
               {
                 "surface": "him.",
-                "translationFa": "او را؛ به او",
+                "translationFa": "او را، به او",
                 "translationEn": "him"
               }
             ]
@@ -11497,7 +11497,7 @@
               },
               {
                 "surface": "have",
-                "translationFa": "دارند؛ کمکیِ کامل",
+                "translationFa": "دارند، کمکیِ کامل",
                 "translationEn": "have"
               },
               {
@@ -11514,13 +11514,13 @@
               },
               {
                 "surface": "to",
-                "translationFa": "به؛ نشانهٔ مصدر",
+                "translationFa": "به، نشانهٔ مصدر",
                 "translationEn": "to",
                 "lexemeId": "en:to"
               },
               {
                 "surface": "make",
-                "translationFa": "کردن؛ باعث شدن",
+                "translationFa": "کردن، باعث شدن",
                 "translationEn": "make"
               },
               {
@@ -11566,7 +11566,7 @@
               },
               {
                 "surface": "far",
-                "translationFa": "دور؛ در اینجا هنوز مانده تا",
+                "translationFa": "دور، در اینجا هنوز مانده تا",
                 "translationEn": "far",
                 "lexemeId": "en:far"
               },
@@ -11635,7 +11635,7 @@
               },
               {
                 "surface": "back",
-                "translationFa": "دوباره؛ باز",
+                "translationFa": "دوباره، باز",
                 "translationEn": "back",
                 "lexemeId": "en:back"
               },
@@ -11657,12 +11657,12 @@
               },
               {
                 "surface": "him",
-                "translationFa": "او را؛ به او",
+                "translationFa": "او را، به او",
                 "translationEn": "him"
               },
               {
                 "surface": "to.",
-                "translationFa": "به؛ نشانهٔ مصدر",
+                "translationFa": "به، نشانهٔ مصدر",
                 "translationEn": "to",
                 "lexemeId": "en:to"
               }
@@ -11687,12 +11687,12 @@
               },
               {
                 "surface": "a",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a"
               },
               {
                 "surface": "second",
-                "translationFa": "اضافه؛ دومین",
+                "translationFa": "اضافه، دومین",
                 "translationEn": "second"
               },
               {
@@ -11702,7 +11702,7 @@
               },
               {
                 "surface": "of",
-                "translationFa": "ـِ؛ از",
+                "translationFa": "ـِ، از",
                 "translationEn": "of"
               },
               {
@@ -11712,7 +11712,7 @@
               },
               {
                 "surface": "by",
-                "translationFa": "کنارِ؛ به دستِ",
+                "translationFa": "کنارِ، به دستِ",
                 "translationEn": "by"
               },
               {
@@ -11748,12 +11748,12 @@
               },
               {
                 "surface": "not",
-                "translationFa": "نفی؛ نه",
+                "translationFa": "نفی، نه",
                 "translationEn": "not"
               },
               {
                 "surface": "a",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a"
               },
               {
@@ -11781,7 +11781,7 @@
               },
               {
                 "surface": "a",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "a"
               },
               {

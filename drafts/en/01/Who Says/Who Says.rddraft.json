@@ -8,7 +8,7 @@
   "level": "B2",
   "createdAt": "2026-11-27T21:04:31Z",
   "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
-  "notes": "همهٔ ۵۸ سطرِ غیرساختاری با تکرار و هم‌خوانی حفظ شدند؛ هیچ سطر بیش از ۱۴ واژه یا سطرِ زبان دیگر وجود ندارد. واژه‌های حقیقی پیوند آموزشی دارند؛ Na-na-na-na و Na-na-na-na-na آوای بی‌پیوندند. ’em به کارتِ they و در توضیح به شکل مفعولی them متصل است. like در would like فعل و در It’s like حرف اضافه است و کارتِ جدا دارد. whitin’ دقیقاً املای فایل است و شکل کاملش whiting از white در white out، نه whiten، آموزش داده شده است. beautiful me و star potential بازگوییِ نثر معیار دارند؛ در سطر Keep you beneath … فاعل و پیوند از بافت بازسازی شده و قطعی بودنِ واژه‌های حذف‌شده ادعا نشده است. perfect و price of beauty در بافتِ حمایتی و فشارِ قضاوت زیبایی توضیح داده شده‌اند؛ ارزش انسان به ظاهر محدود نشده و کمالِ واقعیِ بی‌نقص ادعا نشده است. اثر هنریِ ندیده‌شده، الماسِ تراش‌نخورده و آسمان استعاری ترجمه و با معنای لفظی مقایسه شده‌اند. داستانِ مستقل دربارهٔ تصویرگرِ بزرگسال و نمایشگاهِ کتابخانه است. CEFR تحریری است؛ صوت و لیریک رسمی تطبیق داده نشده و حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nMigration editorial correction: en:mean in Who Says now prioritizes intended meaning, with a new non-lyric example and a contextual table introduction; its ID and conjugation forms are unchanged.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
+  "notes": "همهٔ ۵۸ سطرِ غیرساختاری با تکرار و هم‌خوانی حفظ شدند، هیچ سطر بیش از ۱۴ واژه یا سطرِ زبان دیگر وجود ندارد. واژه‌های حقیقی پیوند آموزشی دارند، Na-na-na-na و Na-na-na-na-na آوای بی‌پیوندند. ’em به کارتِ they و در توضیح به شکل مفعولی them متصل است. like در would like فعل و در It’s like حرف اضافه است و کارتِ جدا دارد. whitin’ دقیقاً املای فایل است و شکل کاملش whiting از white در white out، نه whiten، آموزش داده شده است. beautiful me و star potential بازگوییِ نثر معیار دارند، در سطر Keep you beneath … فاعل و پیوند از بافت بازسازی شده و قطعی بودنِ واژه‌های حذف‌شده ادعا نشده است. perfect و price of beauty در بافتِ حمایتی و فشارِ قضاوت زیبایی توضیح داده شده‌اند، ارزش انسان به ظاهر محدود نشده و کمالِ واقعیِ بی‌نقص ادعا نشده است. اثر هنریِ ندیده‌شده، الماسِ تراش‌نخورده و آسمان استعاری ترجمه و با معنای لفظی مقایسه شده‌اند. داستانِ مستقل دربارهٔ تصویرگرِ بزرگسال و نمایشگاهِ کتابخانه است. CEFR تحریری است، صوت و لیریک رسمی تطبیق داده نشده و حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nMigration editorial correction: en:mean in Who Says now prioritizes intended meaning, with a new non-lyric example and a contextual table introduction; its ID and conjugation forms are unchanged.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/Who Says.txt",
@@ -40,13 +40,13 @@
         },
         {
           "surface": "wouldn't",
-          "translationFa": "نمی‌خواستم؛ would not",
+          "translationFa": "نمی‌خواستم، would not",
           "translationEn": "would not",
           "lexemeId": "en:would"
         },
         {
           "surface": "wanna",
-          "translationFa": "بخواهم؛ want to",
+          "translationFa": "بخواهم، want to",
           "translationEn": "want to",
           "lexemeId": "en:want"
         },
@@ -98,7 +98,7 @@
       "tokens": [
         {
           "surface": "You",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
@@ -110,7 +110,7 @@
         },
         {
           "surface": "me",
-          "translationFa": "من؛ مرا؛ به من",
+          "translationFa": "من، مرا، به من",
           "translationEn": "me; my self in beautiful me",
           "lexemeId": "en:me"
         },
@@ -128,7 +128,7 @@
         },
         {
           "surface": "me",
-          "translationFa": "من؛ مرا؛ به من",
+          "translationFa": "من، مرا، به من",
           "translationEn": "me; my self in beautiful me",
           "lexemeId": "en:me"
         },
@@ -140,7 +140,7 @@
         },
         {
           "surface": "wasn't",
-          "translationFa": "نبودم؛ was not",
+          "translationFa": "نبودم، was not",
           "translationEn": "was not",
           "lexemeId": "en:be"
         },
@@ -178,25 +178,25 @@
         },
         {
           "surface": "who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
         {
           "surface": "are",
-          "translationFa": "هستی؛ are",
+          "translationFa": "هستی، are",
           "translationEn": "are",
           "lexemeId": "en:be"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "to",
-          "translationFa": "نشانهٔ مصدر؛ به",
+          "translationFa": "نشانهٔ مصدر، به",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
@@ -214,7 +214,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -264,7 +264,7 @@
       "tokens": [
         {
           "surface": "I'm",
-          "translationFa": "من هستم؛ I am",
+          "translationFa": "من هستم، I am",
           "translationEn": "I am",
           "lexemeId": "en:be"
         },
@@ -276,13 +276,13 @@
         },
         {
           "surface": "you've",
-          "translationFa": "تو داری؛ you have",
+          "translationFa": "تو داری، you have",
           "translationEn": "you have",
           "lexemeId": "en:have-auxiliary"
         },
         {
           "surface": "got",
-          "translationFa": "داری؛ در have got",
+          "translationFa": "داری، در have got",
           "translationEn": "got; present possession in have got",
           "lexemeId": "en:get"
         },
@@ -300,7 +300,7 @@
         },
         {
           "surface": "you'd",
-          "translationFa": "تو می‌خواستی؛ you would",
+          "translationFa": "تو می‌خواستی، you would",
           "translationEn": "you would",
           "lexemeId": "en:would"
         },
@@ -312,7 +312,7 @@
         },
         {
           "surface": "to",
-          "translationFa": "نشانهٔ مصدر؛ به",
+          "translationFa": "نشانهٔ مصدر، به",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
@@ -362,25 +362,25 @@
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "comes",
-          "translationFa": "می‌رسد؛ در come to",
+          "translationFa": "می‌رسد، در come to",
           "translationEn": "comes; concerns",
           "lexemeId": "en:come"
         },
         {
           "surface": "to",
-          "translationFa": "نشانهٔ مصدر؛ به",
+          "translationFa": "نشانهٔ مصدر، به",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "me,",
-          "translationFa": "من؛ مرا؛ به من",
+          "translationFa": "من، مرا، به من",
           "translationEn": "me; my self in beautiful me",
           "lexemeId": "en:me"
         },
@@ -392,13 +392,13 @@
         },
         {
           "surface": "wouldn't",
-          "translationFa": "نمی‌خواستم؛ would not",
+          "translationFa": "نمی‌خواستم، would not",
           "translationEn": "would not",
           "lexemeId": "en:would"
         },
         {
           "surface": "wanna",
-          "translationFa": "بخواهم؛ want to",
+          "translationFa": "بخواهم، want to",
           "translationEn": "want to",
           "lexemeId": "en:want"
         },
@@ -494,7 +494,7 @@
       "tokens": [
         {
           "surface": "I'm",
-          "translationFa": "من هستم؛ I am",
+          "translationFa": "من هستم، I am",
           "translationEn": "I am",
           "lexemeId": "en:be"
         },
@@ -518,7 +518,7 @@
         },
         {
           "surface": "I'm",
-          "translationFa": "من هستم؛ I am",
+          "translationFa": "من هستم، I am",
           "translationEn": "I am",
           "lexemeId": "en:be"
         },
@@ -536,7 +536,7 @@
         },
         {
           "surface": "me",
-          "translationFa": "من؛ مرا؛ به من",
+          "translationFa": "من، مرا، به من",
           "translationEn": "me; my self in beautiful me",
           "lexemeId": "en:me"
         }
@@ -614,13 +614,13 @@
       "tokens": [
         {
           "surface": "You've",
-          "translationFa": "تو داری؛ you have",
+          "translationFa": "تو داری، you have",
           "translationEn": "you have",
           "lexemeId": "en:have-auxiliary"
         },
         {
           "surface": "got",
-          "translationFa": "داری؛ در have got",
+          "translationFa": "داری، در have got",
           "translationEn": "got; present possession in have got",
           "lexemeId": "en:get"
         },
@@ -638,7 +638,7 @@
         },
         {
           "surface": "to",
-          "translationFa": "نشانهٔ مصدر؛ به",
+          "translationFa": "نشانهٔ مصدر، به",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
@@ -668,7 +668,7 @@
         },
         {
           "surface": "on",
-          "translationFa": "جزء come on؛ تشویق",
+          "translationFa": "جزء come on، تشویق",
           "translationEn": "particle in come on (encouragement)",
           "lexemeId": "en:on"
         }
@@ -688,7 +688,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -700,7 +700,7 @@
         },
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -712,7 +712,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -744,7 +744,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -756,7 +756,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -774,7 +774,7 @@
         },
         {
           "surface": "it?",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         }
@@ -794,7 +794,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -806,7 +806,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -830,13 +830,13 @@
         },
         {
           "surface": "that's",
-          "translationFa": "که … است؛ آن است؛ that is",
+          "translationFa": "که … است، آن است، that is",
           "translationEn": "that is",
           "lexemeId": "en:be"
         },
         {
           "surface": "hurtin'?",
-          "translationFa": "درد می‌کشد؛ hurting",
+          "translationFa": "درد می‌کشد، hurting",
           "translationEn": "hurting",
           "lexemeId": "en:hurt"
         }
@@ -862,13 +862,13 @@
         },
         {
           "surface": "me,",
-          "translationFa": "من؛ مرا؛ به من",
+          "translationFa": "من، مرا، به من",
           "translationEn": "me; my self in beautiful me",
           "lexemeId": "en:me"
         },
         {
           "surface": "that's",
-          "translationFa": "که … است؛ آن است؛ that is",
+          "translationFa": "که … است، آن است، that is",
           "translationEn": "that is",
           "lexemeId": "en:be"
         },
@@ -880,7 +880,7 @@
         },
         {
           "surface": "price",
-          "translationFa": "بها؛ رنجِ همراه با زیبایی در این بافت",
+          "translationFa": "بها، رنجِ همراه با زیبایی در این بافت",
           "translationEn": "price",
           "lexemeId": "en:price"
         },
@@ -912,7 +912,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -924,7 +924,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -956,7 +956,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -968,7 +968,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -986,7 +986,7 @@
         },
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -1012,7 +1012,7 @@
       "tokens": [
         {
           "surface": "It's",
-          "translationFa": "آن است؛ it is",
+          "translationFa": "آن است، it is",
           "translationEn": "it is",
           "lexemeId": "en:be"
         },
@@ -1048,7 +1048,7 @@
         },
         {
           "surface": "nothing's",
-          "translationFa": "هیچ‌چیز … نیست؛ nothing is",
+          "translationFa": "هیچ‌چیز … نیست، nothing is",
           "translationEn": "nothing is",
           "lexemeId": "en:nothing"
         },
@@ -1066,13 +1066,13 @@
         },
         {
           "surface": "it's",
-          "translationFa": "آن است؛ it is",
+          "translationFa": "آن است، it is",
           "translationEn": "it is",
           "lexemeId": "en:be"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         }
@@ -1092,7 +1092,7 @@
       "tokens": [
         {
           "surface": "You",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
@@ -1104,7 +1104,7 @@
         },
         {
           "surface": "'em",
-          "translationFa": "آن‌ها را؛ them",
+          "translationFa": "آن‌ها را، them",
           "translationEn": "them",
           "lexemeId": "en:they"
         },
@@ -1116,7 +1116,7 @@
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
@@ -1140,13 +1140,13 @@
         },
         {
           "surface": "keep",
-          "translationFa": "ادامه می‌دهند؛ نگه می‌دارند",
+          "translationFa": "ادامه می‌دهند، نگه می‌دارند",
           "translationEn": "keep",
           "lexemeId": "en:keep"
         },
         {
           "surface": "whitin'",
-          "translationFa": "محو کردن؛ whiting",
+          "translationFa": "محو کردن، whiting",
           "translationEn": "whiting (in white out)",
           "lexemeId": "en:white"
         },
@@ -1184,13 +1184,13 @@
       "tokens": [
         {
           "surface": "It's",
-          "translationFa": "آن است؛ it is",
+          "translationFa": "آن است، it is",
           "translationEn": "it is",
           "lexemeId": "en:be"
         },
         {
           "surface": "like",
-          "translationFa": "مثلِ؛ مانندِ",
+          "translationFa": "مثلِ، مانندِ",
           "translationEn": "like; similar to",
           "lexemeId": "en:like-preposition"
         },
@@ -1232,13 +1232,13 @@
         },
         {
           "surface": "gets",
-          "translationFa": "فرصت می‌یابد؛ در get to",
+          "translationFa": "فرصت می‌یابد، در get to",
           "translationEn": "gets; has the chance to",
           "lexemeId": "en:get"
         },
         {
           "surface": "to",
-          "translationFa": "نشانهٔ مصدر؛ به",
+          "translationFa": "نشانهٔ مصدر، به",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
@@ -1276,13 +1276,13 @@
       "tokens": [
         {
           "surface": "Keep",
-          "translationFa": "ادامه می‌دهند؛ نگه می‌دارند",
+          "translationFa": "ادامه می‌دهند، نگه می‌دارند",
           "translationEn": "keep",
           "lexemeId": "en:keep"
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
@@ -1306,7 +1306,7 @@
         },
         {
           "surface": "won't",
-          "translationFa": "نمی‌گذارد؛ will not",
+          "translationFa": "نمی‌گذارد، will not",
           "translationEn": "will not",
           "lexemeId": "en:will"
         },
@@ -1318,7 +1318,7 @@
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
@@ -1414,7 +1414,7 @@
       "tokens": [
         {
           "surface": "I'm",
-          "translationFa": "من هستم؛ I am",
+          "translationFa": "من هستم، I am",
           "translationEn": "I am",
           "lexemeId": "en:be"
         },
@@ -1438,7 +1438,7 @@
         },
         {
           "surface": "I'm",
-          "translationFa": "من هستم؛ I am",
+          "translationFa": "من هستم، I am",
           "translationEn": "I am",
           "lexemeId": "en:be"
         },
@@ -1456,7 +1456,7 @@
         },
         {
           "surface": "me",
-          "translationFa": "من؛ مرا؛ به من",
+          "translationFa": "من، مرا، به من",
           "translationEn": "me; my self in beautiful me",
           "lexemeId": "en:me"
         }
@@ -1534,13 +1534,13 @@
       "tokens": [
         {
           "surface": "You've",
-          "translationFa": "تو داری؛ you have",
+          "translationFa": "تو داری، you have",
           "translationEn": "you have",
           "lexemeId": "en:have-auxiliary"
         },
         {
           "surface": "got",
-          "translationFa": "داری؛ در have got",
+          "translationFa": "داری، در have got",
           "translationEn": "got; present possession in have got",
           "lexemeId": "en:get"
         },
@@ -1558,7 +1558,7 @@
         },
         {
           "surface": "to",
-          "translationFa": "نشانهٔ مصدر؛ به",
+          "translationFa": "نشانهٔ مصدر، به",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
@@ -1602,7 +1602,7 @@
         },
         {
           "surface": "on",
-          "translationFa": "جزء come on؛ تشویق",
+          "translationFa": "جزء come on، تشویق",
           "translationEn": "particle in come on (encouragement)",
           "lexemeId": "en:on"
         }
@@ -1621,7 +1621,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -1633,7 +1633,7 @@
         },
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -1645,7 +1645,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -1677,7 +1677,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -1689,7 +1689,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -1707,7 +1707,7 @@
         },
         {
           "surface": "it?",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         }
@@ -1727,7 +1727,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -1739,7 +1739,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -1763,13 +1763,13 @@
         },
         {
           "surface": "that's",
-          "translationFa": "که … است؛ آن است؛ that is",
+          "translationFa": "که … است، آن است، that is",
           "translationEn": "that is",
           "lexemeId": "en:be"
         },
         {
           "surface": "hurtin'?",
-          "translationFa": "درد می‌کشد؛ hurting",
+          "translationFa": "درد می‌کشد، hurting",
           "translationEn": "hurting",
           "lexemeId": "en:hurt"
         }
@@ -1795,13 +1795,13 @@
         },
         {
           "surface": "me,",
-          "translationFa": "من؛ مرا؛ به من",
+          "translationFa": "من، مرا، به من",
           "translationEn": "me; my self in beautiful me",
           "lexemeId": "en:me"
         },
         {
           "surface": "that's",
-          "translationFa": "که … است؛ آن است؛ that is",
+          "translationFa": "که … است، آن است، that is",
           "translationEn": "that is",
           "lexemeId": "en:be"
         },
@@ -1813,7 +1813,7 @@
         },
         {
           "surface": "price",
-          "translationFa": "بها؛ رنجِ همراه با زیبایی در این بافت",
+          "translationFa": "بها، رنجِ همراه با زیبایی در این بافت",
           "translationEn": "price",
           "lexemeId": "en:price"
         },
@@ -1845,7 +1845,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -1857,7 +1857,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -1889,7 +1889,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -1901,7 +1901,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -1919,7 +1919,7 @@
         },
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -1945,7 +1945,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -1957,7 +1957,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -1995,7 +1995,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -2007,7 +2007,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -2039,7 +2039,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -2051,13 +2051,13 @@
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "can't",
-          "translationFa": "نمی‌توانی؛ cannot",
+          "translationFa": "نمی‌توانی، cannot",
           "translationEn": "cannot",
           "lexemeId": "en:can"
         },
@@ -2101,13 +2101,13 @@
         },
         {
           "surface": "to",
-          "translationFa": "نشانهٔ مصدر؛ به",
+          "translationFa": "نشانهٔ مصدر، به",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "me,",
-          "translationFa": "من؛ مرا؛ به من",
+          "translationFa": "من، مرا، به من",
           "translationEn": "me; my self in beautiful me",
           "lexemeId": "en:me"
         },
@@ -2119,13 +2119,13 @@
         },
         {
           "surface": "to",
-          "translationFa": "نشانهٔ مصدر؛ به",
+          "translationFa": "نشانهٔ مصدر، به",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
         {
           "surface": "me",
-          "translationFa": "من؛ مرا؛ به من",
+          "translationFa": "من، مرا، به من",
           "translationEn": "me; my self in beautiful me",
           "lexemeId": "en:me"
         }
@@ -2145,7 +2145,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -2157,13 +2157,13 @@
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "don't",
-          "translationFa": "نمی‌؛ do not",
+          "translationFa": "نمی‌، do not",
           "translationEn": "do not",
           "lexemeId": "en:do"
         },
@@ -2201,7 +2201,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -2213,13 +2213,13 @@
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "can't",
-          "translationFa": "نمی‌توانی؛ cannot",
+          "translationFa": "نمی‌توانی، cannot",
           "translationEn": "cannot",
           "lexemeId": "en:can"
         },
@@ -2237,7 +2237,7 @@
         },
         {
           "surface": "best?",
-          "translationFa": "بهترین؛ عالیِ good",
+          "translationFa": "بهترین، عالیِ good",
           "translationEn": "best; superlative of good",
           "lexemeId": "en:good"
         }
@@ -2257,25 +2257,25 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
         {
           "surface": "said,",
-          "translationFa": "گفت؛ گفتی",
+          "translationFa": "گفت، گفتی",
           "translationEn": "said",
           "lexemeId": "en:say"
         },
         {
           "surface": "who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
         {
           "surface": "said?",
-          "translationFa": "گفت؛ گفتی",
+          "translationFa": "گفت، گفتی",
           "translationEn": "said",
           "lexemeId": "en:say"
         }
@@ -2301,7 +2301,7 @@
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
@@ -2313,19 +2313,19 @@
         },
         {
           "surface": "me",
-          "translationFa": "من؛ مرا؛ به من",
+          "translationFa": "من، مرا، به من",
           "translationEn": "me; my self in beautiful me",
           "lexemeId": "en:me"
         },
         {
           "surface": "who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
         {
           "surface": "said",
-          "translationFa": "گفت؛ گفتی",
+          "translationFa": "گفت، گفتی",
           "translationEn": "said",
           "lexemeId": "en:say"
         },
@@ -2351,13 +2351,13 @@
         },
         {
           "surface": "who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
         {
           "surface": "said?",
-          "translationFa": "گفت؛ گفتی",
+          "translationFa": "گفت، گفتی",
           "translationEn": "said",
           "lexemeId": "en:say"
         }
@@ -2377,7 +2377,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -2389,7 +2389,7 @@
         },
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -2401,7 +2401,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -2439,7 +2439,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -2451,7 +2451,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -2469,7 +2469,7 @@
         },
         {
           "surface": "it?",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
@@ -2501,7 +2501,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -2513,7 +2513,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -2537,13 +2537,13 @@
         },
         {
           "surface": "that's",
-          "translationFa": "که … است؛ آن است؛ that is",
+          "translationFa": "که … است، آن است، that is",
           "translationEn": "that is",
           "lexemeId": "en:be"
         },
         {
           "surface": "hurtin'?",
-          "translationFa": "درد می‌کشد؛ hurting",
+          "translationFa": "درد می‌کشد، hurting",
           "translationEn": "hurting",
           "lexemeId": "en:hurt"
         },
@@ -2575,13 +2575,13 @@
         },
         {
           "surface": "me,",
-          "translationFa": "من؛ مرا؛ به من",
+          "translationFa": "من، مرا، به من",
           "translationEn": "me; my self in beautiful me",
           "lexemeId": "en:me"
         },
         {
           "surface": "that's",
-          "translationFa": "که … است؛ آن است؛ that is",
+          "translationFa": "که … است، آن است، that is",
           "translationEn": "that is",
           "lexemeId": "en:be"
         },
@@ -2593,7 +2593,7 @@
         },
         {
           "surface": "price",
-          "translationFa": "بها؛ رنجِ همراه با زیبایی در این بافت",
+          "translationFa": "بها، رنجِ همراه با زیبایی در این بافت",
           "translationEn": "price",
           "lexemeId": "en:price"
         },
@@ -2643,7 +2643,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -2655,7 +2655,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -2673,13 +2673,13 @@
         },
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
         {
           "surface": "said?",
-          "translationFa": "گفت؛ گفتی",
+          "translationFa": "گفت، گفتی",
           "translationEn": "said",
           "lexemeId": "en:say"
         }
@@ -2699,7 +2699,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -2711,7 +2711,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -2729,7 +2729,7 @@
         },
         {
           "surface": "I'm",
-          "translationFa": "من هستم؛ I am",
+          "translationFa": "من هستم، I am",
           "translationEn": "I am",
           "lexemeId": "en:be"
         },
@@ -2747,7 +2747,7 @@
         },
         {
           "surface": "me",
-          "translationFa": "من؛ مرا؛ به من",
+          "translationFa": "من، مرا، به من",
           "translationEn": "me; my self in beautiful me",
           "lexemeId": "en:me"
         }
@@ -2766,7 +2766,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -2792,7 +2792,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -2804,7 +2804,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -2836,7 +2836,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -2848,7 +2848,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -2866,7 +2866,7 @@
         },
         {
           "surface": "it?",
-          "translationFa": "آن؛ این موضوع",
+          "translationFa": "آن، این موضوع",
           "translationEn": "it",
           "lexemeId": "en:it"
         }
@@ -2886,7 +2886,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -2898,7 +2898,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -2922,13 +2922,13 @@
         },
         {
           "surface": "that's",
-          "translationFa": "که … است؛ آن است؛ that is",
+          "translationFa": "که … است، آن است، that is",
           "translationEn": "that is",
           "lexemeId": "en:be"
         },
         {
           "surface": "hurtin'?",
-          "translationFa": "درد می‌کشد؛ hurting",
+          "translationFa": "درد می‌کشد، hurting",
           "translationEn": "hurting",
           "lexemeId": "en:hurt"
         }
@@ -2954,13 +2954,13 @@
         },
         {
           "surface": "me,",
-          "translationFa": "من؛ مرا؛ به من",
+          "translationFa": "من، مرا، به من",
           "translationEn": "me; my self in beautiful me",
           "lexemeId": "en:me"
         },
         {
           "surface": "that's",
-          "translationFa": "که … است؛ آن است؛ that is",
+          "translationFa": "که … است، آن است، that is",
           "translationEn": "that is",
           "lexemeId": "en:be"
         },
@@ -2972,7 +2972,7 @@
         },
         {
           "surface": "price",
-          "translationFa": "بها؛ رنجِ همراه با زیبایی در این بافت",
+          "translationFa": "بها، رنجِ همراه با زیبایی در این بافت",
           "translationEn": "price",
           "lexemeId": "en:price"
         },
@@ -3010,7 +3010,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -3022,7 +3022,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -3040,7 +3040,7 @@
         },
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -3052,7 +3052,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -3084,7 +3084,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -3096,7 +3096,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -3128,7 +3128,7 @@
       "tokens": [
         {
           "surface": "Who",
-          "translationFa": "چه کسی؛ چه کسی که",
+          "translationFa": "چه کسی، چه کسی که",
           "translationEn": "who",
           "lexemeId": "en:who"
         },
@@ -3152,7 +3152,7 @@
       "lexemeId": "en:a",
       "lemma": "a",
       "normalizedKey": "a",
-      "translationFa": "یک؛ حرف تعریف نکره",
+      "translationFa": "یک، حرف تعریف نکره",
       "translationEn": "a; an unspecified single thing",
       "ipa": "/ə/",
       "faReading": "اِ",
@@ -3169,7 +3169,7 @@
       "lexemeId": "en:about",
       "lemma": "about",
       "normalizedKey": "about",
-      "translationFa": "دربارهٔ؛ به",
+      "translationFa": "دربارهٔ، به",
       "translationEn": "about; concerning",
       "ipa": "/əˈbaʊt/",
       "faReading": "اِباوْت",
@@ -3186,7 +3186,7 @@
       "lexemeId": "en:be",
       "lemma": "be",
       "normalizedKey": "be",
-      "translationFa": "بودن؛ است؛ سازندهٔ استمراری و مجهول",
+      "translationFa": "بودن، است، سازندهٔ استمراری و مجهول",
       "translationEn": "be; exist; form continuous and passive constructions",
       "ipa": "/biː/",
       "faReading": "بی",
@@ -3203,7 +3203,7 @@
       "lexemeId": "en:but",
       "lemma": "but",
       "normalizedKey": "but",
-      "translationFa": "اما؛ ولی",
+      "translationFa": "اما، ولی",
       "translationEn": "but; contrasts two ideas",
       "ipa": "/bʌt/",
       "faReading": "بات",
@@ -3220,7 +3220,7 @@
       "lexemeId": "en:come",
       "lemma": "come",
       "normalizedKey": "come",
-      "translationFa": "آمدن؛ در come to: مربوط شدن",
+      "translationFa": "آمدن، در come to: مربوط شدن",
       "translationEn": "come; in when it comes to: concern",
       "ipa": "/kʌm/",
       "faReading": "کام",
@@ -3311,7 +3311,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "سطرِ متن از حال ساده استفاده می‌کند؛ comes در when it comes to در سوم‌شخص ثابتِ همان اصطلاح آمده است.",
+          "introFa": "سطرِ متن از حال ساده استفاده می‌کند، comes در when it comes to در سوم‌شخص ثابتِ همان اصطلاح آمده است.",
           "introEn": "The lyric uses present simple; comes in when it comes to is the idiom’s fixed third-person form.",
           "footerFa": "come – came – come.",
           "footerEn": "Principal parts: come – came – come."
@@ -3394,7 +3394,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "امر انگلیسی شش صرفِ مستقل ندارد؛ ردیف‌های غیرمخاطب فقط ساختِ let برای پیشنهاد یا اجازه‌اند.",
+          "introFa": "امر انگلیسی شش صرفِ مستقل ندارد، ردیف‌های غیرمخاطب فقط ساختِ let برای پیشنهاد یا اجازه‌اند.",
           "introEn": "English has no six-person imperative inflection; non-addressee rows use let for proposals or permission.",
           "footerFa": "come – came – come.",
           "footerEn": "Principal parts: come – came – come."
@@ -3406,7 +3406,7 @@
           "translationFa": "مربوط شدن به",
           "translationEn": "relate to someone or something",
           "faReading": "کِنسِرن",
-          "noteFa": "برای when it comes to me؛ come on در همین آهنگ تشویق است و معادلِ همین concern نیست.",
+          "noteFa": "برای when it comes to me، come on در همین آهنگ تشویق است و معادلِ همین concern نیست.",
           "noteEn": "For when it comes to me; come on is separate encouragement, not concern."
         }
       ]
@@ -3415,7 +3415,7 @@
       "lexemeId": "en:enough",
       "lemma": "enough",
       "normalizedKey": "enough",
-      "translationFa": "کافی؛ به قدر کافی",
+      "translationFa": "کافی، به قدر کافی",
       "translationEn": "enough; sufficient; as much as needed",
       "ipa": "/ɪˈnʌf/",
       "faReading": "اینَف",
@@ -3433,7 +3433,7 @@
           "translationFa": "کافی",
           "translationEn": "as much as needed",
           "faReading": "سِفیشِنت",
-          "noteFa": "صفت است؛ enough قیدی در good enough با sufficiently بازگویی می‌شود.",
+          "noteFa": "صفت است، enough قیدی در good enough با sufficiently بازگویی می‌شود.",
           "noteEn": "Adjectival; adverbial good enough is paraphrased with sufficiently."
         }
       ]
@@ -3442,7 +3442,7 @@
       "lexemeId": "en:every",
       "lemma": "every",
       "normalizedKey": "every",
-      "translationFa": "هر؛ تک‌تکِ",
+      "translationFa": "هر، تک‌تکِ",
       "translationEn": "every; each one of a group",
       "ipa": "/ˈɛvri/",
       "faReading": "اِوری",
@@ -3459,7 +3459,7 @@
       "lexemeId": "en:good",
       "lemma": "good",
       "normalizedKey": "good",
-      "translationFa": "خوب؛ خوشایند",
+      "translationFa": "خوب، خوشایند",
       "translationEn": "good; pleasant; of high quality",
       "ipa": "/ɡʊd/",
       "faReading": "گود",
@@ -3477,7 +3477,7 @@
           "translationFa": "بد",
           "translationEn": "not good or satisfactory",
           "faReading": "بَد",
-          "noteFa": "در ارزیابیِ good enough؛ این تقابلِ واژگانی ارزشِ ذاتیِ شخص را تعیین نمی‌کند.",
+          "noteFa": "در ارزیابیِ good enough، این تقابلِ واژگانی ارزشِ ذاتیِ شخص را تعیین نمی‌کند.",
           "noteEn": "For the good enough judgment; lexical contrast does not determine inherent personal worth."
         }
       ]
@@ -3503,7 +3503,7 @@
       "lexemeId": "en:in",
       "lemma": "in",
       "normalizedKey": "in",
-      "translationFa": "در؛ در حالتِ",
+      "translationFa": "در، در حالتِ",
       "translationEn": "in; inside; in a state of",
       "ipa": "/ɪn/",
       "faReading": "این",
@@ -3520,7 +3520,7 @@
       "lexemeId": "en:it",
       "lemma": "it",
       "normalizedKey": "it",
-      "translationFa": "آن؛ این موضوع",
+      "translationFa": "آن، این موضوع",
       "translationEn": "it; the thing or situation already mentioned",
       "ipa": "/ɪt/",
       "faReading": "ایت",
@@ -3537,7 +3537,7 @@
       "lexemeId": "en:just",
       "lemma": "just",
       "normalizedKey": "just",
-      "translationFa": "فقط؛ صرفاً",
+      "translationFa": "فقط، صرفاً",
       "translationEn": "just; simply; only",
       "ipa": "/dʒʌst/",
       "faReading": "جاست",
@@ -3564,7 +3564,7 @@
       "lexemeId": "en:let",
       "lemma": "let",
       "normalizedKey": "let",
-      "translationFa": "اجازه دادن؛ گذاشتن",
+      "translationFa": "اجازه دادن، گذاشتن",
       "translationEn": "let; allow",
       "ipa": "/lɛt/",
       "faReading": "لِت",
@@ -3655,7 +3655,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "پس از would/will فعل پایه می‌آید؛ ترجمهٔ would در این بافت لزوماً گزارشِ گذشته نیست.",
+          "introFa": "پس از would/will فعل پایه می‌آید، ترجمهٔ would در این بافت لزوماً گزارشِ گذشته نیست.",
           "introEn": "Would/will takes a base verb; would here does not necessarily report a past event.",
           "footerFa": "let – let – let.",
           "footerEn": "Principal parts: let – let – let."
@@ -3676,7 +3676,7 @@
       "lexemeId": "en:life",
       "lemma": "life",
       "normalizedKey": "life",
-      "translationFa": "زندگی؛ حیات",
+      "translationFa": "زندگی، حیات",
       "translationEn": "life; living; one’s existence",
       "ipa": "/laɪf/",
       "faReading": "لایف",
@@ -3695,7 +3695,7 @@
           "translationFa": "مرگ",
           "translationEn": "the end of life",
           "faReading": "دِث",
-          "noteFa": "تقابلِ زیستی؛ کاربردِ رابطه/دردسرِ مرگ‌آسا استعاری است.",
+          "noteFa": "تقابلِ زیستی، کاربردِ رابطه/دردسرِ مرگ‌آسا استعاری است.",
           "noteEn": "Biological contrast; relationship/death-of-me uses are figurative."
         }
       ]
@@ -3704,7 +3704,7 @@
       "lexemeId": "en:like",
       "lemma": "like",
       "normalizedKey": "like",
-      "translationFa": "در would like: میل داشتن؛ دوست داشتن",
+      "translationFa": "در would like: میل داشتن، دوست داشتن",
       "translationEn": "like; would like: wish or want politely",
       "ipa": "/laɪk/",
       "faReading": "لایک",
@@ -3795,7 +3795,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "پس از would/will فعل پایه می‌آید؛ ترجمهٔ would در این بافت لزوماً گزارشِ گذشته نیست.",
+          "introFa": "پس از would/will فعل پایه می‌آید، ترجمهٔ would در این بافت لزوماً گزارشِ گذشته نیست.",
           "introEn": "Would/will takes a base verb; would here does not necessarily report a past event.",
           "footerFa": "like – liked – liked.",
           "footerEn": "Principal parts: like – liked – liked."
@@ -3807,7 +3807,7 @@
           "translationFa": "خواستن",
           "translationEn": "have a desire to do something",
           "faReading": "وانت",
-          "noteFa": "برای کلِ would like؛ want مستقیم‌تر و کم‌تعارف‌تر است و معمولاً would در بازگویی حذف می‌شود.",
+          "noteFa": "برای کلِ would like، want مستقیم‌تر و کم‌تعارف‌تر است و معمولاً would در بازگویی حذف می‌شود.",
           "noteEn": "For the whole would like construction; want is more direct and usually replaces would like as a unit.",
           "lexemeId": "en:want"
         }
@@ -3817,7 +3817,7 @@
       "lexemeId": "en:me",
       "lemma": "me",
       "normalizedKey": "me",
-      "translationFa": "من را؛ به من؛ برای من",
+      "translationFa": "من را، به من، برای من",
       "translationEn": "me; first-person singular object",
       "ipa": "/miː/",
       "faReading": "می",
@@ -3834,7 +3834,7 @@
       "lexemeId": "en:mean",
       "lemma": "mean",
       "normalizedKey": "mean",
-      "translationFa": "منظور داشتن؛ قصد داشتن؛ معنی دادن",
+      "translationFa": "منظور داشتن، قصد داشتن، معنی دادن",
       "translationEn": "mean; intend to convey; signify",
       "ipa": "/miːn/",
       "faReading": "مین",
@@ -3925,7 +3925,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در You tell ’em what you mean، mean حالِ ساده و به معنیِ منظور داشتن است؛ سوم‌شخص مفرد means می‌گیرد.",
+          "introFa": "در You tell ’em what you mean، mean حالِ ساده و به معنیِ منظور داشتن است، سوم‌شخص مفرد means می‌گیرد.",
           "introEn": "In You tell ’em what you mean, mean is present simple meaning intend to convey; third-person singular takes means.",
           "footerFa": "mean – meant – meant.",
           "footerEn": "Principal parts: mean – meant – meant."
@@ -3937,7 +3937,7 @@
           "translationFa": "منظور داشتن",
           "translationEn": "have as an intention",
           "faReading": "اینتِند",
-          "noteFa": "برای what you mean: منظوری که در گفتار داری؛ نه be meant to be به معنیِ مقدر بودن.",
+          "noteFa": "برای what you mean: منظوری که در گفتار داری، نه be meant to be به معنیِ مقدر بودن.",
           "noteEn": "For what you mean: what you intend to convey, not be meant to be meaning destined."
         }
       ]
@@ -3946,7 +3946,7 @@
       "lexemeId": "en:never",
       "lemma": "never",
       "normalizedKey": "never",
-      "translationFa": "هرگز؛ هیچ‌وقت",
+      "translationFa": "هرگز، هیچ‌وقت",
       "translationEn": "never; at no time",
       "ipa": "/ˈnɛvər/",
       "faReading": "نِوِر",
@@ -3971,7 +3971,7 @@
       "lexemeId": "en:no",
       "lemma": "no",
       "normalizedKey": "no",
-      "translationFa": "هیچ؛ نه",
+      "translationFa": "هیچ، نه",
       "translationEn": "no; not any",
       "ipa": "/noʊ/",
       "faReading": "نو",
@@ -3988,7 +3988,7 @@
       "lexemeId": "en:not",
       "lemma": "not",
       "normalizedKey": "not",
-      "translationFa": "نه؛ منفی‌ساز",
+      "translationFa": "نه، منفی‌ساز",
       "translationEn": "not; negative marker",
       "ipa": "/nɑt/",
       "faReading": "نات",
@@ -4005,7 +4005,7 @@
       "lexemeId": "en:now",
       "lemma": "now",
       "normalizedKey": "now",
-      "translationFa": "حالا؛ اکنون",
+      "translationFa": "حالا، اکنون",
       "translationEn": "now; at the present time",
       "ipa": "/naʊ/",
       "faReading": "ناو",
@@ -4023,7 +4023,7 @@
           "translationFa": "در حال حاضر",
           "translationEn": "at the present time",
           "faReading": "کِرِنتلی",
-          "noteFa": "رسمی‌تر؛ now همچنین گذار/تأکیدِ گفتاری دارد.",
+          "noteFa": "رسمی‌تر، now همچنین گذار/تأکیدِ گفتاری دارد.",
           "noteEn": "More formal; now can also mark a discourse shift."
         }
       ]
@@ -4032,7 +4032,7 @@
       "lexemeId": "en:of",
       "lemma": "of",
       "normalizedKey": "of",
-      "translationFa": "از؛ ـِ؛ رابطهٔ جزء و کل",
+      "translationFa": "از، ـِ، رابطهٔ جزء و کل",
       "translationEn": "of; belonging to; part of",
       "ipa": "/əv/",
       "faReading": "اِو",
@@ -4049,7 +4049,7 @@
       "lexemeId": "en:on",
       "lemma": "on",
       "normalizedKey": "on",
-      "translationFa": "جزء come on: تشویق و ترغیب؛ روی",
+      "translationFa": "جزء come on: تشویق و ترغیب، روی",
       "translationEn": "on; particle in encouraging come on",
       "ipa": "/ɑn/",
       "faReading": "آن",
@@ -4066,7 +4066,7 @@
       "lexemeId": "en:one",
       "lemma": "one",
       "normalizedKey": "one",
-      "translationFa": "یک؛ جانشینِ اسم مفرد",
+      "translationFa": "یک، جانشینِ اسم مفرد",
       "translationEn": "one; one item or person",
       "ipa": "/wʌn/",
       "faReading": "وان",
@@ -4083,7 +4083,7 @@
       "lexemeId": "en:out",
       "lemma": "out",
       "normalizedKey": "out",
-      "translationFa": "جزء white out: محو کردن؛ بیرون",
+      "translationFa": "جزء white out: محو کردن، بیرون",
       "translationEn": "out; particle in white out: erase or cover",
       "ipa": "/aʊt/",
       "faReading": "آوْت",
@@ -4100,7 +4100,7 @@
       "lexemeId": "en:see",
       "lemma": "see",
       "normalizedKey": "see",
-      "translationFa": "دیدن؛ فهمیدن",
+      "translationFa": "دیدن، فهمیدن",
       "translationEn": "see; perceive with the eyes; understand",
       "ipa": "/siː/",
       "faReading": "سی",
@@ -4140,7 +4140,7 @@
               "to see",
               "تِ سی",
               {
-                "fa": "فاعلِ فهمیده‌شده: من؛ دیدن",
+                "fa": "فاعلِ فهمیده‌شده: من، دیدن",
                 "en": "I to see"
               }
             ],
@@ -4149,7 +4149,7 @@
               "to see",
               "تِ سی",
               {
-                "fa": "فاعلِ فهمیده‌شده: تو؛ دیدن",
+                "fa": "فاعلِ فهمیده‌شده: تو، دیدن",
                 "en": "you to see"
               }
             ],
@@ -4158,7 +4158,7 @@
               "to see",
               "تِ سی",
               {
-                "fa": "فاعلِ فهمیده‌شده: او؛ دیدن",
+                "fa": "فاعلِ فهمیده‌شده: او، دیدن",
                 "en": "he/she/it to see"
               }
             ],
@@ -4167,7 +4167,7 @@
               "to see",
               "تِ سی",
               {
-                "fa": "فاعلِ فهمیده‌شده: ما؛ دیدن",
+                "fa": "فاعلِ فهمیده‌شده: ما، دیدن",
                 "en": "we to see"
               }
             ],
@@ -4176,7 +4176,7 @@
               "to see",
               "تِ سی",
               {
-                "fa": "فاعلِ فهمیده‌شده: شما؛ دیدن",
+                "fa": "فاعلِ فهمیده‌شده: شما، دیدن",
                 "en": "you to see"
               }
             ],
@@ -4185,7 +4185,7 @@
               "to see",
               "تِ سی",
               {
-                "fa": "فاعلِ فهمیده‌شده: آن‌ها؛ دیدن",
+                "fa": "فاعلِ فهمیده‌شده: آن‌ها، دیدن",
                 "en": "they to see"
               }
             ]
@@ -4200,7 +4200,7 @@
       "synonyms": [
         {
           "text": "perceive",
-          "translationFa": "دیدن؛ درک کردن",
+          "translationFa": "دیدن، درک کردن",
           "translationEn": "become aware through sight or understanding",
           "faReading": "پِرسیو",
           "noteFa": "رسمی‌تر و گسترده‌تر از دیدنِ ساده است.",
@@ -4212,7 +4212,7 @@
       "lexemeId": "en:star",
       "lemma": "star",
       "normalizedKey": "star",
-      "translationFa": "ستاره؛ چهرهٔ مشهورِ هنر",
+      "translationFa": "ستاره، چهرهٔ مشهورِ هنر",
       "translationEn": "star; a celebrated performer; a celestial body",
       "ipa": "/stɑr/",
       "faReading": "استار",
@@ -4230,7 +4230,7 @@
       "lexemeId": "en:tell",
       "lemma": "tell",
       "normalizedKey": "tell",
-      "translationFa": "گفتن؛ بیان کردن به کسی",
+      "translationFa": "گفتن، بیان کردن به کسی",
       "translationEn": "tell; communicate something to someone",
       "ipa": "/tɛl/",
       "faReading": "تِل",
@@ -4321,7 +4321,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "سطرِ متن از حال ساده استفاده می‌کند؛ comes در when it comes to در سوم‌شخص ثابتِ همان اصطلاح آمده است.",
+          "introFa": "سطرِ متن از حال ساده استفاده می‌کند، comes در when it comes to در سوم‌شخص ثابتِ همان اصطلاح آمده است.",
           "introEn": "The lyric uses present simple; comes in when it comes to is the idiom’s fixed third-person form.",
           "footerFa": "tell – told – told.",
           "footerEn": "Principal parts: tell – told – told."
@@ -4404,7 +4404,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "این فعل در گذشتهٔ ساده در لیریک آمده؛ صورتِ مثبت برای همهٔ شخص‌ها یکسان است.",
+          "introFa": "این فعل در گذشتهٔ ساده در لیریک آمده، صورتِ مثبت برای همهٔ شخص‌ها یکسان است.",
           "introEn": "The lyric has this past simple form, identical across subjects in affirmative clauses.",
           "footerFa": "tell – told – told.",
           "footerEn": "Principal parts: tell – told – told."
@@ -4487,7 +4487,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "پس از would/will فعل پایه می‌آید؛ ترجمهٔ would در این بافت لزوماً گزارشِ گذشته نیست.",
+          "introFa": "پس از would/will فعل پایه می‌آید، ترجمهٔ would در این بافت لزوماً گزارشِ گذشته نیست.",
           "introEn": "Would/will takes a base verb; would here does not necessarily report a past event.",
           "footerFa": "tell – told – told.",
           "footerEn": "Principal parts: tell – told – told."
@@ -4499,7 +4499,7 @@
           "translationFa": "خبر دادن",
           "translationEn": "give someone information",
           "faReading": "اینفورم",
-          "noteFa": "برای tell someone؛ tell به معنیِ تشخیص دادن جداست.",
+          "noteFa": "برای tell someone، tell به معنیِ تشخیص دادن جداست.",
           "noteEn": "For telling someone, not tell meaning discern."
         }
       ]
@@ -4508,7 +4508,7 @@
       "lexemeId": "en:that",
       "lemma": "that",
       "normalizedKey": "that",
-      "translationFa": "آن؛ که",
+      "translationFa": "آن، که",
       "translationEn": "that; the thing indicated; relative linker",
       "ipa": "/ðæt/",
       "faReading": "ذَت",
@@ -4525,7 +4525,7 @@
       "lexemeId": "en:the",
       "lemma": "the",
       "normalizedKey": "the",
-      "translationFa": "حرف تعریف معین؛ آنِ مشخص",
+      "translationFa": "حرف تعریف معین، آنِ مشخص",
       "translationEn": "the specific or already known",
       "ipa": "/ðə/",
       "faReading": "ذِ",
@@ -4542,7 +4542,7 @@
       "lexemeId": "en:to",
       "lemma": "to",
       "normalizedKey": "to",
-      "translationFa": "نشانهٔ مصدر؛ به",
+      "translationFa": "نشانهٔ مصدر، به",
       "translationEn": "infinitive marker; to",
       "ipa": "/tə/",
       "faReading": "تِ",
@@ -4559,7 +4559,7 @@
       "lexemeId": "en:what",
       "lemma": "what",
       "normalizedKey": "what",
-      "translationFa": "آنچه؛ چه چیزی",
+      "translationFa": "آنچه، چه چیزی",
       "translationEn": "what; the thing that; which thing",
       "ipa": "/wʌt/",
       "faReading": "وات",
@@ -4576,7 +4576,7 @@
       "lexemeId": "en:when",
       "lemma": "when",
       "normalizedKey": "when",
-      "translationFa": "وقتی که؛ هنگامی که",
+      "translationFa": "وقتی که، هنگامی که",
       "translationEn": "when; at the time that",
       "ipa": "/wɛn/",
       "faReading": "وِن",
@@ -4593,7 +4593,7 @@
       "lexemeId": "en:who",
       "lemma": "who",
       "normalizedKey": "who",
-      "translationFa": "چه کسی؛ هویتِ کسی که",
+      "translationFa": "چه کسی، هویتِ کسی که",
       "translationEn": "who; which person",
       "ipa": "/huː/",
       "faReading": "هو",
@@ -4610,7 +4610,7 @@
       "lexemeId": "en:worth",
       "lemma": "worth",
       "normalizedKey": "worth",
-      "translationFa": "ارزندهٔ؛ ارزشِ چیزی را داشتن",
+      "translationFa": "ارزندهٔ، ارزشِ چیزی را داشتن",
       "translationEn": "worth; deserving the cost or effort",
       "ipa": "/wɝθ/",
       "faReading": "وِرث",
@@ -4628,7 +4628,7 @@
           "translationFa": "ارزشمند",
           "translationEn": "having value",
           "faReading": "وَلیوِبِل",
-          "noteFa": "worth it/a try با متمم می‌آید؛ valuable صفتِ مستقل است.",
+          "noteFa": "worth it/a try با متمم می‌آید، valuable صفتِ مستقل است.",
           "noteEn": "Worth takes a complement; valuable is a stand-alone adjective."
         }
       ]
@@ -4637,7 +4637,7 @@
       "lexemeId": "en:yeah",
       "lemma": "yeah",
       "normalizedKey": "yeah",
-      "translationFa": "آره؛ بلهٔ خودمانی",
+      "translationFa": "آره، بلهٔ خودمانی",
       "translationEn": "yeah; informal yes",
       "ipa": "/jæ/",
       "faReading": "یَـه",
@@ -4654,7 +4654,7 @@
       "lexemeId": "en:you",
       "lemma": "you",
       "normalizedKey": "you",
-      "translationFa": "تو؛ شما؛ تو را؛ شما را",
+      "translationFa": "تو، شما، تو را، شما را",
       "translationEn": "you; singular or plural, subject or object",
       "ipa": "/juː/",
       "faReading": "یو",
@@ -4671,7 +4671,7 @@
       "lexemeId": "en:yourself",
       "lemma": "yourself",
       "normalizedKey": "yourself",
-      "translationFa": "خودت؛ خودِ شما",
+      "translationFa": "خودت، خودِ شما",
       "translationEn": "yourself; the same person as you",
       "ipa": "/jʊrˈsɛlf/",
       "faReading": "یورسِلف",
@@ -4779,7 +4779,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "پس از would/will فعل پایه می‌آید؛ ترجمهٔ would در این بافت لزوماً گزارشِ گذشته نیست.",
+          "introFa": "پس از would/will فعل پایه می‌آید، ترجمهٔ would در این بافت لزوماً گزارشِ گذشته نیست.",
           "introEn": "Would/will takes a base verb; would here does not necessarily report a past event.",
           "footerFa": "want – wanted – wanted.",
           "footerEn": "Principal parts: want – wanted – wanted."
@@ -4800,7 +4800,7 @@
       "lexemeId": "en:can",
       "lemma": "can",
       "normalizedKey": "can",
-      "translationFa": "توانستن؛ امکان داشتن",
+      "translationFa": "توانستن، امکان داشتن",
       "translationEn": "can; ability or possibility",
       "ipa": "/kæn/",
       "faReading": "کَن",
@@ -4834,7 +4834,7 @@
       "lexemeId": "en:make",
       "lemma": "make",
       "normalizedKey": "make",
-      "translationFa": "باعث شدن؛ واداشتن؛ ساختن",
+      "translationFa": "باعث شدن، واداشتن، ساختن",
       "translationEn": "make; cause; create",
       "ipa": "/meɪk/",
       "faReading": "مِیک",
@@ -4925,7 +4925,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "این فعل در گذشتهٔ ساده در لیریک آمده؛ صورتِ مثبت برای همهٔ شخص‌ها یکسان است.",
+          "introFa": "این فعل در گذشتهٔ ساده در لیریک آمده، صورتِ مثبت برای همهٔ شخص‌ها یکسان است.",
           "introEn": "The lyric has this past simple form, identical across subjects in affirmative clauses.",
           "footerFa": "make – made – made.",
           "footerEn": "Principal parts: make – made – made."
@@ -4937,7 +4937,7 @@
           "translationFa": "باعث شدن",
           "translationEn": "bring about a result",
           "faReading": "کاز",
-          "noteFa": "در make someone feel و نتیجهٔ عاطفی؛ cause someone to feel ساخت متفاوتی دارد.",
+          "noteFa": "در make someone feel و نتیجهٔ عاطفی، cause someone to feel ساخت متفاوتی دارد.",
           "noteEn": "For causing a feeling/result; cause someone to feel changes the syntax."
         }
       ]
@@ -4946,7 +4946,7 @@
       "lexemeId": "en:get",
       "lemma": "get",
       "normalizedKey": "get",
-      "translationFa": "در get to: فرصت یافتن؛ در have got: داشتن",
+      "translationFa": "در get to: فرصت یافتن، در have got: داشتن",
       "translationEn": "get; get to: have an opportunity; have got: possess",
       "ipa": "/ɡɛt/",
       "faReading": "گِت",
@@ -5037,7 +5037,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "سطرِ متن از حال ساده استفاده می‌کند؛ comes در when it comes to در سوم‌شخص ثابتِ همان اصطلاح آمده است.",
+          "introFa": "سطرِ متن از حال ساده استفاده می‌کند، comes در when it comes to در سوم‌شخص ثابتِ همان اصطلاح آمده است.",
           "introEn": "The lyric uses present simple; comes in when it comes to is the idiom’s fixed third-person form.",
           "footerFa": "get – got – gotten (US) / got (UK).",
           "footerEn": "Principal parts: get – got – gotten (US) / got (UK)."
@@ -5049,7 +5049,7 @@
           "translationFa": "فرصت داشتن",
           "translationEn": "be able or allowed to do something",
           "faReading": "هَو ذِ چَنس",
-          "noteFa": "برای gets to see the light؛ to see در بازگویی می‌ماند و have صرف می‌شود.",
+          "noteFa": "برای gets to see the light، to see در بازگویی می‌ماند و have صرف می‌شود.",
           "noteEn": "For gets to see the light; retain to see and conjugate have."
         }
       ]
@@ -5075,7 +5075,7 @@
       "lexemeId": "en:anybody",
       "lemma": "anybody",
       "normalizedKey": "anybody",
-      "translationFa": "هر کسی؛ کسی",
+      "translationFa": "هر کسی، کسی",
       "translationEn": "anybody; anyone",
       "ipa": "/ˈɛniˌbɑdi/",
       "faReading": "اِنی‌بادی",
@@ -5092,7 +5092,7 @@
       "lexemeId": "en:else",
       "lemma": "else",
       "normalizedKey": "else",
-      "translationFa": "دیگر؛ دیگری",
+      "translationFa": "دیگر، دیگری",
       "translationEn": "else; other; different",
       "ipa": "/ɛls/",
       "faReading": "اِلس",
@@ -5109,7 +5109,7 @@
       "lexemeId": "en:hey",
       "lemma": "hey",
       "normalizedKey": "hey",
-      "translationFa": "هِی؛ جلب توجه",
+      "translationFa": "هِی، جلب توجه",
       "translationEn": "hey; an attention-getting call",
       "ipa": "/heɪ/",
       "faReading": "هِی",
@@ -5126,7 +5126,7 @@
       "lexemeId": "en:insecure",
       "lemma": "insecure",
       "normalizedKey": "insecure",
-      "translationFa": "نامطمئن به خود؛ کم‌اعتمادبه‌نفس",
+      "translationFa": "نامطمئن به خود، کم‌اعتمادبه‌نفس",
       "translationEn": "insecure; lacking confidence",
       "ipa": "/ˌɪnsɪˈkjʊr/",
       "faReading": "اینسِکیور",
@@ -5161,7 +5161,7 @@
       "lexemeId": "en:judge",
       "lemma": "judge",
       "normalizedKey": "judge",
-      "translationFa": "قضاوت کردن؛ داوری کردن",
+      "translationFa": "قضاوت کردن، داوری کردن",
       "translationEn": "judge; form an opinion about",
       "ipa": "/dʒʌdʒ/",
       "faReading": "جاج",
@@ -5201,7 +5201,7 @@
               "to judge",
               "تِ جاج",
               {
-                "fa": "فاعلِ فهمیده‌شده: من؛ قضاوت کردن",
+                "fa": "فاعلِ فهمیده‌شده: من، قضاوت کردن",
                 "en": "I to judge"
               }
             ],
@@ -5210,7 +5210,7 @@
               "to judge",
               "تِ جاج",
               {
-                "fa": "فاعلِ فهمیده‌شده: تو؛ قضاوت کردن",
+                "fa": "فاعلِ فهمیده‌شده: تو، قضاوت کردن",
                 "en": "you to judge"
               }
             ],
@@ -5219,7 +5219,7 @@
               "to judge",
               "تِ جاج",
               {
-                "fa": "فاعلِ فهمیده‌شده: او؛ قضاوت کردن",
+                "fa": "فاعلِ فهمیده‌شده: او، قضاوت کردن",
                 "en": "he/she/it to judge"
               }
             ],
@@ -5228,7 +5228,7 @@
               "to judge",
               "تِ جاج",
               {
-                "fa": "فاعلِ فهمیده‌شده: ما؛ قضاوت کردن",
+                "fa": "فاعلِ فهمیده‌شده: ما، قضاوت کردن",
                 "en": "we to judge"
               }
             ],
@@ -5237,7 +5237,7 @@
               "to judge",
               "تِ جاج",
               {
-                "fa": "فاعلِ فهمیده‌شده: شما؛ قضاوت کردن",
+                "fa": "فاعلِ فهمیده‌شده: شما، قضاوت کردن",
                 "en": "you to judge"
               }
             ],
@@ -5246,7 +5246,7 @@
               "to judge",
               "تِ جاج",
               {
-                "fa": "فاعلِ فهمیده‌شده: آن‌ها؛ قضاوت کردن",
+                "fa": "فاعلِ فهمیده‌شده: آن‌ها، قضاوت کردن",
                 "en": "they to judge"
               }
             ]
@@ -5291,7 +5291,7 @@
       "lexemeId": "en:rough",
       "lemma": "rough",
       "normalizedKey": "rough",
-      "translationFa": "در the rough: حالتِ تراش‌نخورده؛ خشن",
+      "translationFa": "در the rough: حالتِ تراش‌نخورده، خشن",
       "translationEn": "rough; an unfinished state in the rough",
       "ipa": "/rʌf/",
       "faReading": "راف",
@@ -5310,14 +5310,14 @@
           "translationFa": "صیقل‌نخورده",
           "translationEn": "not yet refined",
           "faReading": "آنپالیشت",
-          "noteFa": "برای diamond in the rough؛ دربارهٔ ظرفیتِ شکوفانشده هم استعاری است.",
+          "noteFa": "برای diamond in the rough، دربارهٔ ظرفیتِ شکوفانشده هم استعاری است.",
           "noteEn": "For diamond in the rough, also figurative unrealized potential."
         }
       ],
       "antonyms": [
         {
           "text": "polished",
-          "translationFa": "پرداخته؛ صیقل‌یافته",
+          "translationFa": "پرداخته، صیقل‌یافته",
           "translationEn": "refined or smoothed",
           "faReading": "پالیشت"
         }
@@ -5360,7 +5360,7 @@
       "lexemeId": "en:some",
       "lemma": "some",
       "normalizedKey": "some",
-      "translationFa": "چند؛ مقداری",
+      "translationFa": "چند، مقداری",
       "translationEn": "some; an unspecified number or amount",
       "ipa": "/sʌm/",
       "faReading": "سام",
@@ -5377,7 +5377,7 @@
       "lexemeId": "en:thing",
       "lemma": "thing",
       "normalizedKey": "thing",
-      "translationFa": "چیز؛ موضوع",
+      "translationFa": "چیز، موضوع",
       "translationEn": "thing; item or matter",
       "ipa": "/θɪŋ/",
       "faReading": "ثینگ",
@@ -5395,7 +5395,7 @@
       "lexemeId": "en:change",
       "lemma": "change",
       "normalizedKey": "change",
-      "translationFa": "تغییر دادن؛ عوض کردن",
+      "translationFa": "تغییر دادن، عوض کردن",
       "translationEn": "change; make different",
       "ipa": "/tʃeɪndʒ/",
       "faReading": "چِینج",
@@ -5435,7 +5435,7 @@
               "to change",
               "تِ چِینج",
               {
-                "fa": "فاعلِ فهمیده‌شده: من؛ تغییر دادن",
+                "fa": "فاعلِ فهمیده‌شده: من، تغییر دادن",
                 "en": "I to change"
               }
             ],
@@ -5444,7 +5444,7 @@
               "to change",
               "تِ چِینج",
               {
-                "fa": "فاعلِ فهمیده‌شده: تو؛ تغییر دادن",
+                "fa": "فاعلِ فهمیده‌شده: تو، تغییر دادن",
                 "en": "you to change"
               }
             ],
@@ -5453,7 +5453,7 @@
               "to change",
               "تِ چِینج",
               {
-                "fa": "فاعلِ فهمیده‌شده: او؛ تغییر دادن",
+                "fa": "فاعلِ فهمیده‌شده: او، تغییر دادن",
                 "en": "he/she/it to change"
               }
             ],
@@ -5462,7 +5462,7 @@
               "to change",
               "تِ چِینج",
               {
-                "fa": "فاعلِ فهمیده‌شده: ما؛ تغییر دادن",
+                "fa": "فاعلِ فهمیده‌شده: ما، تغییر دادن",
                 "en": "we to change"
               }
             ],
@@ -5471,7 +5471,7 @@
               "to change",
               "تِ چِینج",
               {
-                "fa": "فاعلِ فهمیده‌شده: شما؛ تغییر دادن",
+                "fa": "فاعلِ فهمیده‌شده: شما، تغییر دادن",
                 "en": "you to change"
               }
             ],
@@ -5480,7 +5480,7 @@
               "to change",
               "تِ چِینج",
               {
-                "fa": "فاعلِ فهمیده‌شده: آن‌ها؛ تغییر دادن",
+                "fa": "فاعلِ فهمیده‌شده: آن‌ها، تغییر دادن",
                 "en": "they to change"
               }
             ]
@@ -5498,7 +5498,7 @@
           "translationFa": "تغییر دادن",
           "translationEn": "make different",
           "faReading": "آلتِر",
-          "noteFa": "کمی رسمی‌تر؛ لزوماً تغییرِ کامل نیست.",
+          "noteFa": "کمی رسمی‌تر، لزوماً تغییرِ کامل نیست.",
           "noteEn": "Slightly more formal; need not mean a complete change."
         }
       ]
@@ -5523,7 +5523,7 @@
       "synonyms": [
         {
           "text": "loveliness",
-          "translationFa": "زیبایی؛ دل‌نشینی",
+          "translationFa": "زیبایی، دل‌نشینی",
           "translationEn": "the quality of being beautiful",
           "faReading": "لاولی‌نِس",
           "noteFa": "می‌تواند زیباییِ غیرظاهری را هم برساند.",
@@ -5535,7 +5535,7 @@
       "lexemeId": "en:queen",
       "lemma": "queen",
       "normalizedKey": "queen",
-      "translationFa": "ملکه؛ در beauty queen: برندهٔ مسابقهٔ زیبایی",
+      "translationFa": "ملکه، در beauty queen: برندهٔ مسابقهٔ زیبایی",
       "translationEn": "queen; female monarch; beauty contest winner",
       "ipa": "/kwiːn/",
       "faReading": "کویین",
@@ -5568,7 +5568,7 @@
       "synonyms": [
         {
           "text": "lovely",
-          "translationFa": "زیبا؛ دل‌نشین",
+          "translationFa": "زیبا، دل‌نشین",
           "translationEn": "beautiful or delightful",
           "faReading": "لاولی",
           "noteFa": "می‌تواند دل‌نشینیِ کلی، نه فقط ظاهر، را برساند.",
@@ -5578,7 +5578,7 @@
       "antonyms": [
         {
           "text": "unattractive",
-          "translationFa": "نازیبا؛ کم‌جذاب",
+          "translationFa": "نازیبا، کم‌جذاب",
           "translationEn": "not aesthetically appealing",
           "faReading": "آنِترَکتیو",
           "noteFa": "تقابلِ وصفی است، نه داوری دربارهٔ ارزش انسان.",
@@ -5590,7 +5590,7 @@
       "lexemeId": "en:right",
       "lemma": "right",
       "normalizedKey": "right",
-      "translationFa": "حق؛ استحقاق",
+      "translationFa": "حق، استحقاق",
       "translationEn": "right; an entitlement",
       "ipa": "/raɪt/",
       "faReading": "رایت",
@@ -5606,10 +5606,10 @@
       "synonyms": [
         {
           "text": "entitlement",
-          "translationFa": "حق؛ استحقاق",
+          "translationFa": "حق، استحقاق",
           "translationEn": "a legitimate claim to something",
           "faReading": "اینتایتِل‌مِنت",
-          "noteFa": "برای right to a beautiful life؛ نه right صفتِ درست.",
+          "noteFa": "برای right to a beautiful life، نه right صفتِ درست.",
           "noteEn": "For a right to a beautiful life, not correct."
         }
       ]
@@ -5709,7 +5709,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "سطرِ متن از حال ساده استفاده می‌کند؛ comes در when it comes to در سوم‌شخص ثابتِ همان اصطلاح آمده است.",
+          "introFa": "سطرِ متن از حال ساده استفاده می‌کند، comes در when it comes to در سوم‌شخص ثابتِ همان اصطلاح آمده است.",
           "introEn": "The lyric uses present simple; comes in when it comes to is the idiom’s fixed third-person form.",
           "footerFa": "say – said – said.",
           "footerEn": "Principal parts: say – said – said."
@@ -5792,7 +5792,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "این فعل در گذشتهٔ ساده در لیریک آمده؛ صورتِ مثبت برای همهٔ شخص‌ها یکسان است.",
+          "introFa": "این فعل در گذشتهٔ ساده در لیریک آمده، صورتِ مثبت برای همهٔ شخص‌ها یکسان است.",
           "introEn": "The lyric has this past simple form, identical across subjects in affirmative clauses.",
           "footerFa": "say – said – said.",
           "footerEn": "Principal parts: say – said – said."
@@ -5813,7 +5813,7 @@
       "lexemeId": "en:perfect",
       "lemma": "perfect",
       "normalizedKey": "perfect",
-      "translationFa": "بی‌نقص؛ عالی",
+      "translationFa": "بی‌نقص، عالی",
       "translationEn": "perfect; without flaws; excellent",
       "ipa": "/ˈpɝfɪkt/",
       "faReading": "پِرفیکت",
@@ -5846,7 +5846,7 @@
       "lexemeId": "en:only",
       "lemma": "only",
       "normalizedKey": "only",
-      "translationFa": "تنها؛ یگانه",
+      "translationFa": "تنها، یگانه",
       "translationEn": "only; sole",
       "ipa": "/ˈoʊnli/",
       "faReading": "اونلی",
@@ -5864,7 +5864,7 @@
           "translationFa": "یگانه",
           "translationEn": "the one and no other",
           "faReading": "سول",
-          "noteFa": "صفت است؛ only قیدی با solely بیان می‌شود.",
+          "noteFa": "صفت است، only قیدی با solely بیان می‌شود.",
           "noteEn": "Adjectival; adverbial only corresponds to solely."
         }
       ]
@@ -5873,7 +5873,7 @@
       "lexemeId": "en:hurt",
       "lemma": "hurt",
       "normalizedKey": "hurt",
-      "translationFa": "آزار دیدن؛ درد داشتن؛ آزردن",
+      "translationFa": "آزار دیدن، درد داشتن، آزردن",
       "translationEn": "hurt; suffer or cause pain",
       "ipa": "/hɝt/",
       "faReading": "هِرت",
@@ -5976,7 +5976,7 @@
           "translationFa": "رنج کشیدن",
           "translationEn": "experience pain or distress",
           "faReading": "سافِر",
-          "noteFa": "برای hurt ناگذرا؛ برای hurt someone از cause pain استفاده می‌شود.",
+          "noteFa": "برای hurt ناگذرا، برای hurt someone از cause pain استفاده می‌شود.",
           "noteEn": "For intransitive hurt; transitive hurt means cause pain."
         }
       ]
@@ -6076,7 +6076,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "امر انگلیسی شش صرفِ مستقل ندارد؛ ردیف‌های غیرمخاطب فقط ساختِ let برای پیشنهاد یا اجازه‌اند.",
+          "introFa": "امر انگلیسی شش صرفِ مستقل ندارد، ردیف‌های غیرمخاطب فقط ساختِ let برای پیشنهاد یا اجازه‌اند.",
           "introEn": "English has no six-person imperative inflection; non-addressee rows use let for proposals or permission.",
           "footerFa": "trust – trusted – trusted.",
           "footerEn": "Principal parts: trust – trusted – trusted."
@@ -6088,7 +6088,7 @@
           "translationFa": "باور داشتن",
           "translationEn": "accept someone as truthful or reliable",
           "faReading": "بیلیو",
-          "noteFa": "برای trust me؛ trust تکیه/اطمینانِ بیشتری به شخص می‌رساند.",
+          "noteFa": "برای trust me، trust تکیه/اطمینانِ بیشتری به شخص می‌رساند.",
           "noteEn": "For trust me; trust adds reliance on a person."
         }
       ]
@@ -6097,7 +6097,7 @@
       "lexemeId": "en:price",
       "lemma": "price",
       "normalizedKey": "price",
-      "translationFa": "بها؛ هزینه",
+      "translationFa": "بها، هزینه",
       "translationEn": "price; cost",
       "ipa": "/praɪs/",
       "faReading": "پرایس",
@@ -6113,7 +6113,7 @@
       "synonyms": [
         {
           "text": "cost",
-          "translationFa": "بها؛ هزینه",
+          "translationFa": "بها، هزینه",
           "translationEn": "what must be paid or endured",
           "faReading": "کاست",
           "noteFa": "برای price of beauty، هزینهٔ عاطفی/اجتماعی استعاری است.",
@@ -6125,7 +6125,7 @@
       "lexemeId": "en:pretty",
       "lemma": "pretty",
       "normalizedKey": "pretty",
-      "translationFa": "زیبا؛ خوش‌چهره",
+      "translationFa": "زیبا، خوش‌چهره",
       "translationEn": "pretty; attractive",
       "ipa": "/ˈprɪti/",
       "faReading": "پریتی",
@@ -6140,7 +6140,7 @@
       "synonyms": [
         {
           "text": "attractive",
-          "translationFa": "زیبا؛ جذاب",
+          "translationFa": "زیبا، جذاب",
           "translationEn": "pleasing to look at",
           "faReading": "اِترَکتیو",
           "noteFa": "attractive عمومی‌تر از زیباییِ ظریفِ pretty است.",
@@ -6162,7 +6162,7 @@
       "lexemeId": "en:such",
       "lemma": "such",
       "normalizedKey": "such",
-      "translationFa": "چنین؛ این‌چنین",
+      "translationFa": "چنین، این‌چنین",
       "translationEn": "such; of this kind or degree",
       "ipa": "/sʌtʃ/",
       "faReading": "ساچ",
@@ -6179,7 +6179,7 @@
       "lexemeId": "en:funny",
       "lemma": "funny",
       "normalizedKey": "funny",
-      "translationFa": "خنده‌دار؛ عجیب",
+      "translationFa": "خنده‌دار، عجیب",
       "translationEn": "funny; amusing or strange",
       "ipa": "/ˈfʌni/",
       "faReading": "فانی",
@@ -6197,7 +6197,7 @@
           "translationFa": "عجیب",
           "translationEn": "unusual or puzzling",
           "faReading": "اِسترِینج",
-          "noteFa": "برای funny thing؛ در nothing’s funny معنیِ خنده‌دار نیز هست.",
+          "noteFa": "برای funny thing، در nothing’s funny معنیِ خنده‌دار نیز هست.",
           "noteEn": "For funny thing; nothing’s funny also activates humorous."
         }
       ]
@@ -6240,7 +6240,7 @@
       "lexemeId": "en:keep",
       "lemma": "keep",
       "normalizedKey": "keep",
-      "translationFa": "ادامه دادن؛ نگه داشتن",
+      "translationFa": "ادامه دادن، نگه داشتن",
       "translationEn": "keep; continue; maintain",
       "ipa": "/kiːp/",
       "faReading": "کیپ",
@@ -6331,7 +6331,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "سطرِ متن از حال ساده استفاده می‌کند؛ comes در when it comes to در سوم‌شخص ثابتِ همان اصطلاح آمده است.",
+          "introFa": "سطرِ متن از حال ساده استفاده می‌کند، comes در when it comes to در سوم‌شخص ثابتِ همان اصطلاح آمده است.",
           "introEn": "The lyric uses present simple; comes in when it comes to is the idiom’s fixed third-person form.",
           "footerFa": "keep – kept – kept.",
           "footerEn": "Principal parts: keep – kept – kept."
@@ -6343,7 +6343,7 @@
           "translationFa": "ادامه دادن",
           "translationEn": "persist in an action",
           "faReading": "کِنتینیو",
-          "noteFa": "در keep whiting out و keep someone beneath؛ ساختِ دوم مفعول/حالت دارد.",
+          "noteFa": "در keep whiting out و keep someone beneath، ساختِ دوم مفعول/حالت دارد.",
           "noteEn": "For continuing an action; keep someone beneath has an object-state construction."
         }
       ]
@@ -6392,7 +6392,7 @@
               "whiting out",
               "وایتینگ آوت",
               {
-                "fa": "فاعلِ فهمیده‌شده: من؛ در white out: پاک یا محو کردن با پوشش سفید",
+                "fa": "فاعلِ فهمیده‌شده: من، در white out: پاک یا محو کردن با پوشش سفید",
                 "en": "I whiting out"
               }
             ],
@@ -6401,7 +6401,7 @@
               "whiting out",
               "وایتینگ آوت",
               {
-                "fa": "فاعلِ فهمیده‌شده: تو؛ در white out: پاک یا محو کردن با پوشش سفید",
+                "fa": "فاعلِ فهمیده‌شده: تو، در white out: پاک یا محو کردن با پوشش سفید",
                 "en": "you whiting out"
               }
             ],
@@ -6410,7 +6410,7 @@
               "whiting out",
               "وایتینگ آوت",
               {
-                "fa": "فاعلِ فهمیده‌شده: او؛ در white out: پاک یا محو کردن با پوشش سفید",
+                "fa": "فاعلِ فهمیده‌شده: او، در white out: پاک یا محو کردن با پوشش سفید",
                 "en": "he/she/it whiting out"
               }
             ],
@@ -6419,7 +6419,7 @@
               "whiting out",
               "وایتینگ آوت",
               {
-                "fa": "فاعلِ فهمیده‌شده: ما؛ در white out: پاک یا محو کردن با پوشش سفید",
+                "fa": "فاعلِ فهمیده‌شده: ما، در white out: پاک یا محو کردن با پوشش سفید",
                 "en": "we whiting out"
               }
             ],
@@ -6428,7 +6428,7 @@
               "whiting out",
               "وایتینگ آوت",
               {
-                "fa": "فاعلِ فهمیده‌شده: شما؛ در white out: پاک یا محو کردن با پوشش سفید",
+                "fa": "فاعلِ فهمیده‌شده: شما، در white out: پاک یا محو کردن با پوشش سفید",
                 "en": "you whiting out"
               }
             ],
@@ -6437,7 +6437,7 @@
               "whiting out",
               "وایتینگ آوت",
               {
-                "fa": "فاعلِ فهمیده‌شده: آن‌ها؛ در white out: پاک یا محو کردن با پوشش سفید",
+                "fa": "فاعلِ فهمیده‌شده: آن‌ها، در white out: پاک یا محو کردن با پوشش سفید",
                 "en": "they whiting out"
               }
             ]
@@ -6455,7 +6455,7 @@
           "translationFa": "محو کردن",
           "translationEn": "remove written or visible content",
           "faReading": "ایرِیس",
-          "noteFa": "برای white out the truth؛ erase پوششِ سفید را الزاماً نمی‌رساند.",
+          "noteFa": "برای white out the truth، erase پوششِ سفید را الزاماً نمی‌رساند.",
           "noteEn": "For white out the truth; erase need not use white covering."
         }
       ]
@@ -6464,7 +6464,7 @@
       "lexemeId": "en:truth",
       "lemma": "truth",
       "normalizedKey": "truth",
-      "translationFa": "حقیقت؛ راستی",
+      "translationFa": "حقیقت، راستی",
       "translationEn": "truth; what is true",
       "ipa": "/truːθ/",
       "faReading": "تروث",
@@ -6483,7 +6483,7 @@
           "translationFa": "واقعیت",
           "translationEn": "what is actually the case",
           "faReading": "ریَلِتی",
-          "noteFa": "truth راستیِ سخن هم هست؛ reality بیشتر وضعیتِ واقعی.",
+          "noteFa": "truth راستیِ سخن هم هست، reality بیشتر وضعیتِ واقعی.",
           "noteEn": "Truth includes truthfulness of statements; reality is the actual state."
         }
       ],
@@ -6500,7 +6500,7 @@
       "lexemeId": "en:like-preposition",
       "lemma": "like",
       "normalizedKey": "like",
-      "translationFa": "مثلِ؛ مانندِ",
+      "translationFa": "مثلِ، مانندِ",
       "translationEn": "like; similar to",
       "ipa": "/laɪk/",
       "faReading": "لایک",
@@ -6517,7 +6517,7 @@
       "lexemeId": "en:work",
       "lemma": "work",
       "normalizedKey": "work",
-      "translationFa": "اثر؛ کار",
+      "translationFa": "اثر، کار",
       "translationEn": "work; a creative product; labor",
       "ipa": "/wɝk/",
       "faReading": "وِرک",
@@ -6533,7 +6533,7 @@
       "synonyms": [
         {
           "text": "creation",
-          "translationFa": "اثر؛ آفریده",
+          "translationFa": "اثر، آفریده",
           "translationEn": "a product of creative effort",
           "faReading": "کریِیشِن",
           "noteFa": "برای work of art، نه کار/شغل.",
@@ -6563,7 +6563,7 @@
       "lexemeId": "en:light",
       "lemma": "light",
       "normalizedKey": "light",
-      "translationFa": "نور؛ روشنایی",
+      "translationFa": "نور، روشنایی",
       "translationEn": "light; illumination",
       "ipa": "/laɪt/",
       "faReading": "لایت",
@@ -6582,7 +6582,7 @@
           "translationFa": "روشنایی",
           "translationEn": "light that makes things visible",
           "faReading": "ایلومِنِیشِن",
-          "noteFa": "برای see the light؛ دیده شدن/عرضه شدن در متن استعاری است.",
+          "noteFa": "برای see the light، دیده شدن/عرضه شدن در متن استعاری است.",
           "noteEn": "For the light image; public visibility is metaphorical here."
         }
       ]
@@ -6591,7 +6591,7 @@
       "lexemeId": "en:beneath",
       "lemma": "beneath",
       "normalizedKey": "beneath",
-      "translationFa": "زیرِ؛ پایین‌تر از",
+      "translationFa": "زیرِ، پایین‌تر از",
       "translationEn": "beneath; below",
       "ipa": "/bɪˈniːθ/",
       "faReading": "بینیتْث",
@@ -6608,7 +6608,7 @@
       "lexemeId": "en:touch",
       "lemma": "touch",
       "normalizedKey": "touch",
-      "translationFa": "لمس کردن؛ دست یافتن به",
+      "translationFa": "لمس کردن، دست یافتن به",
       "translationEn": "touch; make contact with; reach figuratively",
       "ipa": "/tʌtʃ/",
       "faReading": "تاچ",
@@ -6648,7 +6648,7 @@
               "touch",
               "تاچ",
               {
-                "fa": "فاعلِ فهمیده‌شده: من؛ لمس کردن",
+                "fa": "فاعلِ فهمیده‌شده: من، لمس کردن",
                 "en": "I touch"
               }
             ],
@@ -6657,7 +6657,7 @@
               "touch",
               "تاچ",
               {
-                "fa": "فاعلِ فهمیده‌شده: تو؛ لمس کردن",
+                "fa": "فاعلِ فهمیده‌شده: تو، لمس کردن",
                 "en": "you touch"
               }
             ],
@@ -6666,7 +6666,7 @@
               "touch",
               "تاچ",
               {
-                "fa": "فاعلِ فهمیده‌شده: او؛ لمس کردن",
+                "fa": "فاعلِ فهمیده‌شده: او، لمس کردن",
                 "en": "he/she/it touch"
               }
             ],
@@ -6675,7 +6675,7 @@
               "touch",
               "تاچ",
               {
-                "fa": "فاعلِ فهمیده‌شده: ما؛ لمس کردن",
+                "fa": "فاعلِ فهمیده‌شده: ما، لمس کردن",
                 "en": "we touch"
               }
             ],
@@ -6684,7 +6684,7 @@
               "touch",
               "تاچ",
               {
-                "fa": "فاعلِ فهمیده‌شده: شما؛ لمس کردن",
+                "fa": "فاعلِ فهمیده‌شده: شما، لمس کردن",
                 "en": "you touch"
               }
             ],
@@ -6693,7 +6693,7 @@
               "touch",
               "تاچ",
               {
-                "fa": "فاعلِ فهمیده‌شده: آن‌ها؛ لمس کردن",
+                "fa": "فاعلِ فهمیده‌شده: آن‌ها، لمس کردن",
                 "en": "they touch"
               }
             ]
@@ -6739,7 +6739,7 @@
           "translationFa": "آسمان",
           "translationEn": "the sky above",
           "faReading": "هِوِنز",
-          "noteFa": "صورتِ ادبیِ جمع است؛ بهشتی بودنِ شخص/محل را ادعا نمی‌کند.",
+          "noteFa": "صورتِ ادبیِ جمع است، بهشتی بودنِ شخص/محل را ادعا نمی‌کند.",
           "noteEn": "Literary plural form; does not assert a religious afterlife context."
         }
       ]
@@ -6748,7 +6748,7 @@
       "lexemeId": "en:potential",
       "lemma": "potential",
       "normalizedKey": "potential",
-      "translationFa": "استعداد؛ ظرفیتِ رشد",
+      "translationFa": "استعداد، ظرفیتِ رشد",
       "translationEn": "potential; capacity to develop",
       "ipa": "/pəˈtɛnʃəl/",
       "faReading": "پوتِنشِل",
@@ -6910,7 +6910,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "امر انگلیسی شش صرفِ مستقل ندارد؛ ردیف‌های غیرمخاطب فقط ساختِ let برای پیشنهاد یا اجازه‌اند.",
+          "introFa": "امر انگلیسی شش صرفِ مستقل ندارد، ردیف‌های غیرمخاطب فقط ساختِ let برای پیشنهاد یا اجازه‌اند.",
           "introEn": "English has no six-person imperative inflection; non-addressee rows use let for proposals or permission.",
           "footerFa": "listen – listened – listened.",
           "footerEn": "Principal parts: listen – listened – listened."
@@ -6919,10 +6919,10 @@
       "synonyms": [
         {
           "text": "pay attention",
-          "translationFa": "توجه کردن؛ گوش دادن",
+          "translationFa": "توجه کردن، گوش دادن",
           "translationEn": "listen with attention",
           "faReading": "پِی اِتِنشِن",
-          "noteFa": "گروهِ فعلیِ عام‌تر؛ برای شنیدن به شخص، معمولاً to می‌گیرد.",
+          "noteFa": "گروهِ فعلیِ عام‌تر، برای شنیدن به شخص، معمولاً to می‌گیرد.",
           "noteEn": "Broader verb phrase; usually followed by to for listening to someone."
         }
       ]
@@ -6931,7 +6931,7 @@
       "lexemeId": "en:pass",
       "lemma": "pass",
       "normalizedKey": "pass",
-      "translationFa": "قبول شدن در آزمون؛ عبور کردن",
+      "translationFa": "قبول شدن در آزمون، عبور کردن",
       "translationEn": "pass; succeed in a test; go past",
       "ipa": "/pæs/",
       "faReading": "پَس",
@@ -7022,7 +7022,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "سطرِ متن از حال ساده استفاده می‌کند؛ comes در when it comes to در سوم‌شخص ثابتِ همان اصطلاح آمده است.",
+          "introFa": "سطرِ متن از حال ساده استفاده می‌کند، comes در when it comes to در سوم‌شخص ثابتِ همان اصطلاح آمده است.",
           "introEn": "The lyric uses present simple; comes in when it comes to is the idiom’s fixed third-person form.",
           "footerFa": "pass – passed – passed.",
           "footerEn": "Principal parts: pass – passed – passed."
@@ -7034,7 +7034,7 @@
           "translationFa": "موفق شدن",
           "translationEn": "achieve a satisfactory result",
           "faReading": "سِکسید",
-          "noteFa": "برای pass the test؛ معمولاً succeed in با ساختِ متفاوت.",
+          "noteFa": "برای pass the test، معمولاً succeed in با ساختِ متفاوت.",
           "noteEn": "For pass the test; often rephrase as succeed in."
         }
       ],
@@ -7053,7 +7053,7 @@
       "lexemeId": "en:test",
       "lemma": "test",
       "normalizedKey": "test",
-      "translationFa": "آزمون؛ امتحان",
+      "translationFa": "آزمون، امتحان",
       "translationEn": "test; an assessment",
       "ipa": "/tɛst/",
       "faReading": "تِست",
@@ -7081,7 +7081,7 @@
       "lexemeId": "en:will",
       "lemma": "will",
       "normalizedKey": "will",
-      "translationFa": "کمکیِ آینده؛ خواستن نیست",
+      "translationFa": "کمکیِ آینده، خواستن نیست",
       "translationEn": "will; future auxiliary",
       "ipa": "/wɪl/",
       "faReading": "ویل",
@@ -7118,10 +7118,10 @@
       "conceptId": "en:pronouns",
       "tagFa": "ضمایر",
       "tagEn": "Pronouns",
-      "titleFa": "«you» و «yourself» و «’em»",
+      "titleFa": "«you» و «yourself» و «'em»",
       "titleEn": "You, yourself and ’em: the complete paradigm",
       "bodyFa": "در «I wouldn't wanna be anybody else» هیچ ضمیرِ مفعولی نیست، ولی در «I'm sure you've got some things you'd like to change about yourself» عبارت about yourself به خودِ مخاطب برمی‌گردد. در «You tell 'em what you mean» کلمهٔ 'em صورتِ گفتاریِ them است، پس در ترجمه «اون‌ها» می‌شود، نه «آن». در «I'm just beautiful me» هم me بعد از صفت می‌آید و تأکیدِ خودی بودن را می‌رساند. جدول پایین همهٔ شخص‌ها را کنار هم می‌گذارد.",
-      "bodyEn": "«I wouldn't wanna be anybody else» has no object pronoun, but in «I'm sure you've got some things you'd like to change about yourself», about yourself points back at the listener. In «You tell 'em what you mean», 'em is the spoken form of them. In «I'm just beautiful me», me follows the adjective to insist on being yourself. The table below sets every person side by side.",
+      "bodyEn": "“I wouldn't wanna be anybody else” has no object pronoun, but in “I'm sure you've got some things you'd like to change about yourself”, about yourself points back at the listener. In “You tell 'em what you mean”, 'em is the spoken form of them. In “I'm just beautiful me”, me follows the adjective to insist on being yourself. The table below sets every person side by side.",
       "example": {
         "text": "They told me to choose something for myself.",
         "translationFa": "آن‌ها به من گفتند چیزی برای خودم انتخاب کنم.",
@@ -7180,7 +7180,7 @@
       "check": {
         "promptFa": "’em در tell ’em چیست؟",
         "promptEn": "What is ’em in tell ’em?",
-        "answerFa": "them؛ ضمیر مفعولی.",
+        "answerFa": "them، ضمیر مفعولی.",
         "answerEn": "Them; an object pronoun."
       },
       "tables": [
@@ -7298,13 +7298,13 @@
               "theirs",
               "themselves",
               {
-                "fa": "آن‌ها؛ نیز they مفرد برای شخص با جنسیت نامشخص",
+                "fa": "آن‌ها، نیز they مفرد برای شخص با جنسیت نامشخص",
                 "en": "they; also singular gender-neutral they"
               }
             ]
           ],
           "rowHeader": true,
-          "footerFa": "صفت ملکی قبل از اسم می‌آید؛ ضمیر ملکی مستقل است. برای it ضمیر ملکی مستقل معمولاً به کار نمی‌رود. yourself با you مفرد و yourselves با you جمع است. ضمیر انعکاسی می‌تواند تأکیدی هم باشد: You did it yourself. I’m / you’re / it’s ترکیب ضمیر و فعل‌اند، نه ضمیر تازه.",
+          "footerFa": "صفت ملکی قبل از اسم می‌آید، ضمیر ملکی مستقل است. برای it ضمیر ملکی مستقل معمولاً به کار نمی‌رود. yourself با you مفرد و yourselves با you جمع است. ضمیر انعکاسی می‌تواند تأکیدی هم باشد: You did it yourself. I’m / you’re / it’s ترکیب ضمیر و فعل‌اند، نه ضمیر تازه.",
           "footerEn": "Possessive determiners precede nouns; possessive pronouns stand alone. Independent possessive its is normally avoided. Yourself is singular and yourselves plural. A reflexive can also be intensive: You did it yourself. I’m / you’re / it’s combine pronoun and verb."
         }
       ]
@@ -7314,10 +7314,10 @@
       "conceptId": "en:be-forms",
       "tagFa": "فعل ربطی",
       "tagEn": "Linking verb",
-      "titleFa": "«you’re not perfect» و «I wasn't good enough»",
+      "titleFa": "«you're not perfect» و «I wasn't good enough»",
       "titleEn": "Present and past be with adjectives",
       "bodyFa": "در «Who says you're not perfect?» ساخت you're + صفت است و در «told me I wasn't good enough» فعلِ گذشته: wasn't = was not. با I در گذشته was می‌آید و با you همان were. به همین دلیل «you was» غلط است. در «It's such a funny thing» و «nothing's funny when it's you» هم این ’sها کوتاه‌شدهٔ is هستند، نه مالکیت. در «you're a diamond in the rough» هم are کامل شدهٔ you're است.",
-      "bodyEn": "«Who says you're not perfect?» uses you're + adjective, and «told me I wasn't good enough» is past: wasn't = was not. I takes was in the past and you takes were, so «you was» is wrong. In «It's such a funny thing» and «nothing's funny when it's you», the ’s is short for is, not possession. You're in «you're a diamond in the rough» is the full are.",
+      "bodyEn": "“Who says you're not perfect?” uses you're + adjective, and “told me I wasn't good enough” is past: wasn't = was not. I takes was in the past and you takes were, so “you was” is wrong. In “It's such a funny thing” and “nothing's funny when it's you”, the ’s is short for is, not possession. You're in “you're a diamond in the rough” is the full are.",
       "example": {
         "text": "I was unsure yesterday, but I am ready now.",
         "translationFa": "دیروز نامطمئن بودم، اما حالا آماده‌ام.",
@@ -7363,7 +7363,7 @@
       "check": {
         "promptFa": "I wasn’t = I were not؟",
         "promptEn": "Does I wasn’t mean I were not?",
-        "answerFa": "نه؛ I was not.",
+        "answerFa": "نه، I was not.",
         "answerEn": "No; I was not."
       },
       "tables": [
@@ -7458,7 +7458,7 @@
       "titleFa": "«Who says?» و «Who said?»",
       "titleEn": "Who says? and Who said?: subject questions",
       "bodyFa": "در «Who says?» و «Who said, who said?» کلمهٔ who خودش فاعل است، پس پرسش do نمی‌گیرد و ترتیب هم جابه‌جا نمی‌شود. نمی‌گوییم «Who does say?». says سوم‌شخصِ حال است و said گذشته. همین who در «Who says you're not worth it?» هم فاعل است و جملهٔ بعدی مفعولِ گفته را می‌آورد. این پرسشِ تکراری لحنِ به‌چالش‌کشیدنِ قضاوتِ دیگران را می‌سازد.",
-      "bodyEn": "In «Who says?» and «Who said, who said?», who is the subject itself, so the question takes no do and the order stays put — never «Who does say?». Says is third-person present and said is past. The same who is the subject in «Who says you're not worth it?», and the clause after it is what was said. The repetition is what turns the line into a challenge to other people's judgement.",
+      "bodyEn": "In “Who says?” and “Who said, who said?”, who is the subject itself, so the question takes no do and the order stays put — never “Who does say?”. Says is third-person present and said is past. The same who is the subject in “Who says you're not worth it?”, and the clause after it is what was said. The repetition is what turns the line into a challenge to other people's judgement.",
       "example": {
         "text": "Who says this rule cannot change?",
         "translationFa": "چه کسی می‌گوید این قانون نمی‌تواند عوض شود؟",
@@ -7513,7 +7513,7 @@
       "titleFa": "«I wouldn't wanna be anybody else»",
       "titleEn": "Wouldn’t wanna be anybody else",
       "bodyFa": "در «I wouldn't wanna be anybody else» کوتاه‌شده‌ها را باز کنیم: I would not want to be anybody else. wanna همان want to گفتاری است. would اینجا ترجیح را نرم می‌کند و گذشتهٔ خواستن نیست. anybody در جملهٔ منفی معنی «هیچ‌کس» می‌دهد و else بعد از ضمیر می‌آید: کسِ دیگری. همین سطر در «But when it comes to me, I wouldn't wanna be anybody else» تکرار می‌شود و آنجا تضادِ «من» با دیگران را می‌سازد.",
-      "bodyEn": "In «I wouldn't wanna be anybody else», unpack the short forms: I would not want to be anybody else. Wanna is spoken want to. Would softens a preference here; it is not past. Anybody in a negative sentence means «nobody / anyone», and else follows the pronoun. The line returns in «But when it comes to me, I wouldn't wanna be anybody else», where it sets me against everybody else.",
+      "bodyEn": "In “I wouldn't wanna be anybody else”, unpack the short forms: I would not want to be anybody else. Wanna is spoken want to. Would softens a preference here; it is not past. Anybody in a negative sentence means “nobody / anyone”, and else follows the pronoun. The line returns in “But when it comes to me, I wouldn't wanna be anybody else”, where it sets me against everybody else.",
       "example": {
         "text": "I would not want to live anywhere else.",
         "translationFa": "نمی‌خواهم در هیچ جای دیگری زندگی کنم.",
@@ -7528,7 +7528,7 @@
       "check": {
         "promptFa": "else anybody درست است؟",
         "promptEn": "Is else anybody correct?",
-        "answerFa": "نه؛ anybody else.",
+        "answerFa": "نه، anybody else.",
         "answerEn": "No; anybody else."
       }
     },
@@ -7540,7 +7540,7 @@
       "titleFa": "«you'd like to change»",
       "titleEn": "You’d like to change",
       "bodyFa": "در «I'm sure you've got some things you'd like to change about yourself» کلمهٔ you'd همان you would است، چون بعدش like پایه آمده. اگر had بود، بعدش اسم مفعول می‌آمد. would like to + فعلِ پایه یعنی «دلش می‌خواهد»، مؤدب‌تر از want. about yourself هم جنبه‌های خودِ شخص را مشخص می‌کند: چیزهایی در خودت.",
-      "bodyEn": "In «I'm sure you've got some things you'd like to change about yourself», you'd is you would, because a bare like follows; had would need a participle after it. Would like to + bare verb is a politer «want». About yourself narrows it to parts of the person.",
+      "bodyEn": "In “I'm sure you've got some things you'd like to change about yourself”, you'd is you would, because a bare like follows; had would need a participle after it. Would like to + bare verb is a politer “want”. About yourself narrows it to parts of the person.",
       "example": {
         "text": "I would like to change the meeting time.",
         "translationFa": "مایلم زمان جلسه را تغییر بدهم.",
@@ -7565,8 +7565,8 @@
       "tagEn": "Causative construction",
       "titleFa": "«You made me insecure»",
       "titleEn": "Made me insecure: object and adjective",
-      "bodyFa": "در «You made me insecure, told me I wasn't good enough» الگوی make + مفعول + صفت است: me مفعول است و insecure وصفِ نتیجه، نه فعل. این با make + مفعول + فعلِ پایه (مثل «Don't make me count up» در Rare) فرق دارد. آنجا بعد از مفعول فعل می‌آید. در فارسی هر دو با «کاری کردی که ...» یا «مجبورم نکن» می‌آید، ولی ساختِ انگلیسی را با هم قاطی نکن.",
-      "bodyEn": "«You made me insecure, told me I wasn't good enough» follows make + object + adjective: me is the object and insecure describes the result, not an action. That differs from make + object + bare verb, as in Rare's «Don't make me count up», where a verb follows the object. Persian renders both with «کاری کردی که...» or «مجبورم نکن», but do not merge the two English patterns.",
+      "bodyFa": "در «You made me insecure, told me I wasn't good enough» الگوی make + مفعول + صفت است: me مفعول است و insecure وصفِ نتیجه، نه فعل. در همین آهنگ make فقط با صفت آمده و نمونهٔ make + فعلِ پایه ندارد. در فارسی همین ساخت با «کاری کردی که ...» یا «منو ... کردی» می‌آید، ولی ساختِ انگلیسی را با فعل قاطی نکن.",
+      "bodyEn": "“You made me insecure, told me I wasn't good enough” follows make + object + adjective: me is the object and insecure describes the result, not an action. In this song make only ever takes an adjective; there is no make + bare verb. Persian renders it with “کاری کردی که...” or “منو ... کردی”, but do not swap an adjective for a verb.",
       "example": {
         "text": "The clear instructions made the task easier.",
         "translationFa": "دستورهای روشن کار را آسان‌تر کردند.",
@@ -7580,7 +7580,7 @@
       "check": {
         "promptFa": "insecure در made me insecure فعل است؟",
         "promptEn": "Is insecure a verb in made me insecure?",
-        "answerFa": "نه؛ صفت است.",
+        "answerFa": "نه، صفت است.",
         "answerEn": "No; it is an adjective."
       }
     },
@@ -7592,7 +7592,7 @@
       "titleFa": "«told me I wasn't good enough»",
       "titleEn": "Told me I wasn’t good enough",
       "bodyFa": "در «told me I wasn't good enough» فعل tell گیرندهٔ گفته را می‌گیرد: told me. Say این گیرنده را با to می‌آورد: said to me. بعد از tell یک that حذف شده است. جملهٔ نقل‌شده در گذشته است چون خودِ گفته هم در گذشته بود: wasn't good enough. enough بعد از صفت می‌آید، نه قبلش. «enough good» غلط است. درس این داوری را تأیید نمی‌کند، فقط نقلش می‌کند.",
-      "bodyEn": "In «told me I wasn't good enough», tell takes the listener directly: told me. Say would need to: said to me. A that after tell has been dropped. The reported clause is in the past because the original words were: wasn't good enough. Enough follows the adjective, never precedes it. The lesson reports the judgement, it does not endorse it.",
+      "bodyEn": "In “told me I wasn't good enough”, tell takes the listener directly: told me. Say would need to: said to me. A that after tell has been dropped. The reported clause is in the past because the original words were: wasn't good enough. Enough follows the adjective, never precedes it. The lesson reports the judgement, it does not endorse it.",
       "example": {
         "text": "He told me that the room was warm enough.",
         "translationFa": "او به من گفت اتاق به‌اندازهٔ کافی گرم است.",
@@ -7618,7 +7618,7 @@
       "titleFa": "«you've got some things» و «You've got every right»",
       "titleEn": "You’ve got: present possession",
       "bodyFa": "در «I'm sure you've got some things» و «You've got every right to a beautiful life» عبارت have got معنی «داشتن» در همین حال را می‌دهد، نه «گرفتن» و نه «قبلاً به دست آوردن». از نظر شکل شبیه حال کامل است، ولی کارش مالکیت است. در انگلیسیِ آمریکایی همان have ساده هم می‌آید: you have some things. در فارسی هر دو «داری» است و بهتر است «به دست آورده‌ای» ترجمه نشود.",
-      "bodyEn": "In «I'm sure you've got some things» and «You've got every right to a beautiful life», have got means «have, right now» — not «receive», not «have obtained». It looks like the present perfect, but its job is possession. American English often uses plain have. Persian is simply «داری», and «به دست آورده‌ای» would be wrong here.",
+      "bodyEn": "In “I'm sure you've got some things” and “You've got every right to a beautiful life”, have got means “have, right now” — not “receive”, not “have obtained”. It looks like the present perfect, but its job is possession. American English often uses plain have. Persian is simply “داری”, and “به دست آورده‌ای” would be wrong here.",
       "example": {
         "text": "She has got every right to ask a question.",
         "translationFa": "او کاملاً حق دارد سؤال بپرسد.",
@@ -7716,7 +7716,7 @@
             ]
           ],
           "rowHeader": true,
-          "footerFa": "have – had – had؛ get – got – gotten/got.",
+          "footerFa": "have – had – had، get – got – gotten/got.",
           "footerEn": "Principal parts: have – had – had; get – got – gotten/got."
         }
       ]
@@ -7729,7 +7729,7 @@
       "titleFa": "«when it comes to me»",
       "titleEn": "When it comes to me",
       "bodyFa": "در «But when it comes to me, I wouldn't wanna be anybody else» عبارت when it comes to یعنی «وقتی نوبت به ... می‌رسد» یا «در موردِ ...». کلمهٔ it فاعلِ صوری است و به چیزِ مشخصی اشاره نمی‌کند. همین it در «When it comes to me» با me کامل می‌شود. when اینجا زمانِ ساعت نیست، بلکه «در این موضوع» است.",
-      "bodyEn": "In «But when it comes to me, I wouldn't wanna be anybody else», when it comes to means «as for» or «when the topic is». The it is a dummy subject and points at nothing in particular; me completes the frame. When here is not clock time, it is «about this».",
+      "bodyEn": "In “But when it comes to me, I wouldn't wanna be anybody else”, when it comes to means “as for” or “when the topic is”. The it is a dummy subject and points at nothing in particular; me completes the frame. When here is not clock time, it is “about this”.",
       "example": {
         "text": "When it comes to repairs, she knows the building well.",
         "translationFa": "وقتی بحثِ تعمیرات باشد، او ساختمان را خوب می‌شناسد.",
@@ -7743,7 +7743,7 @@
       "check": {
         "promptFa": "to me اینجا to + فعل است؟",
         "promptEn": "Is to me an infinitive here?",
-        "answerFa": "نه؛ حرف اضافه و ضمیر است.",
+        "answerFa": "نه، حرف اضافه و ضمیر است.",
         "answerEn": "No; it is a preposition plus pronoun."
       }
     },
@@ -7755,7 +7755,7 @@
       "titleFa": "«who are you to judge»",
       "titleEn": "Who are you to judge?",
       "bodyFa": "در «But who are you to judge, when you're a diamond in the rough?» عبارت who are you to judge صلاحیتِ طرف را به چالش می‌کشد: «تو کی باشی که قضاوت کنی؟». برخلاف «Who says?»، اینجا you فاعل است و are پیش از آن آمده. to judge مصدر است و شخص نمی‌گیرد. جملهٔ when you're a diamond in the rough هم استدلال را می‌آورد: خودت هم تراش‌نخورده‌ای.",
-      "bodyEn": "In «But who are you to judge, when you're a diamond in the rough?», who are you to judge questions the other person's right to judge at all. Unlike «Who says?», you is the subject here and are comes before it. To judge is an infinitive and takes no person. The when clause supplies the argument: you are uncut yourself.",
+      "bodyEn": "In “But who are you to judge, when you're a diamond in the rough?”, who are you to judge questions the other person's right to judge at all. Unlike “Who says?”, you is the subject here and are comes before it. To judge is an infinitive and takes no person. The when clause supplies the argument: you are uncut yourself.",
       "example": {
         "text": "Who am I to judge a choice I do not understand?",
         "translationFa": "من کی هستم که انتخابی را که نمی‌فهمم قضاوت کنم؟",
@@ -7781,7 +7781,7 @@
       "titleFa": "«the only one that's hurtin'» و «who said that»",
       "titleEn": "The one that’s hurting; art that gets to see",
       "bodyFa": "در «Who says you're the only one that's hurtin'?» کلمهٔ that ضمیرِ موصولِ فاعلی است و ’s همان is: تنها کسی که درد می‌کشه. در «It's like a work of art that never gets to see the light» هم that فاعل است و gets به work مفرد برمی‌گردد. اما در «Would you tell me who said that?» کلمهٔ that ضمیرِ اشاره و مفعولِ said است، نه شروعِ موصول. همین شکل ظاهری را با موصول قاطی نکن.",
-      "bodyEn": "In «Who says you're the only one that's hurtin'?», that is a subject relative and ’s is is: the only one who is hurting. In «It's like a work of art that never gets to see the light», that is again the subject and gets agrees with the singular work. In «Would you tell me who said that?» the same-looking that is a demonstrative and the object of said, not a relative. Keep the two apart.",
+      "bodyEn": "In “Who says you're the only one that's hurtin'?”, that is a subject relative and ’s is is: the only one who is hurting. In “It's like a work of art that never gets to see the light”, that is again the subject and gets agrees with the singular work. In “Would you tell me who said that?” the same-looking that is a demonstrative and the object of said, not a relative. Keep the two apart.",
       "example": {
         "text": "This is the painting that gets the most attention.",
         "translationFa": "این نقاشی‌ای است که بیشترین توجه را می‌گیرد.",
@@ -7800,7 +7800,7 @@
       "check": {
         "promptFa": "that’s hurtin’ یعنی that has hurting؟",
         "promptEn": "Does that’s hurtin’ mean that has hurting?",
-        "answerFa": "نه؛ that is hurting.",
+        "answerFa": "نه، that is hurting.",
         "answerEn": "No; that is hurting."
       }
     },
@@ -7812,7 +7812,7 @@
       "titleFa": "«they keep whitin' out the truth»",
       "titleEn": "Keep whiting out the truth",
       "bodyFa": "در «You tell 'em what you mean, but they keep whitin' out the truth» ساخت keep + ing تکرار و ادامه را می‌رساند: مدام حقیقت را سفید می‌کنند. عبارت white out از پاک‌کردنِ نوشته با مایعِ سفید می‌آید و اینجا یعنی پنهان کردن یا تحریفِ حقیقت. در متنِ آهنگ به‌جای whiting، whitin آمده که غلطِ املاییِ رایج در لیریک است. فعلِ پایه white است، نه whiten. در ترجمه «سفید می‌کنن» هم همین تصویر را نگه می‌دارد.",
-      "bodyEn": "«You tell 'em what you mean, but they keep whitin' out the truth» uses keep + -ing for repetition: they keep white-outing the truth. White out comes from covering writing with correction fluid and here means hiding or bending the truth. The lyric spells it whitin instead of whiting, a common lyric typo; the base verb is white, not whiten. Persian «سفید می‌کنن» keeps the picture.",
+      "bodyEn": "“You tell 'em what you mean, but they keep whitin' out the truth” uses keep + -ing for repetition: they keep white-outing the truth. White out comes from covering writing with correction fluid and here means hiding or bending the truth. The lyric spells it whitin instead of whiting, a common lyric typo; the base verb is white, not whiten. Persian “سفید می‌کنن” keeps the picture.",
       "example": {
         "text": "They keep whiting out the dates instead of correcting them clearly.",
         "translationFa": "آن‌ها به‌جای اصلاح روشن تاریخ‌ها مدام رویشان لاک می‌زنند.",
@@ -7838,7 +7838,7 @@
       "titleFa": "«never gets to see the light»",
       "titleEn": "Never gets to see the light",
       "bodyFa": "در «It's like a work of art that never gets to see the light» عبارت get to + فعل یعنی فرصت یا اجازهٔ انجام کاری را داشتن. see the light در این تشبیه یعنی دیده شدن و به نمایش درآمدن. اثرِ هنری چشم ندارد، پس ترجمهٔ لفظی «نور را ببیند» خشک می‌شود. never خودش نفی می‌سازد و doesn't اضافه لازم ندارد. در فارسی «هیچ‌وقت نورِ روز رو نمی‌بینه» هم تصویر را نگه می‌دارد و هم طبیعی است.",
-      "bodyEn": "In «It's like a work of art that never gets to see the light», get to + verb means to have the chance or permission. See the light in this simile means to be shown and seen; a painting has no eyes, so a literal «see the light» in Persian goes stiff. Never already negates, so no doesn't is needed. «هیچ‌وقت نورِ روز رو نمی‌بینه» keeps the picture and stays spoken.",
+      "bodyEn": "In “It's like a work of art that never gets to see the light”, get to + verb means to have the chance or permission. See the light in this simile means to be shown and seen; a painting has no eyes, so a literal “see the light” in Persian goes stiff. Never already negates, so no doesn't is needed. “هیچ‌وقت نورِ روز رو نمی‌بینه” keeps the picture and stays spoken.",
       "example": {
         "text": "The public never gets to see the sketches in storage.",
         "translationFa": "مردم هرگز فرصت دیدن طرح‌های داخل انبار را پیدا نمی‌کنند.",
@@ -7864,7 +7864,7 @@
       "titleFa": "«won't let you touch the sky»",
       "titleEn": "Won’t let you touch",
       "bodyFa": "در «Keep you beneath the stars won't let you touch the sky» فعل won't کوتاه‌شدهٔ will not است و بعدش let پایه می‌آید. الگوی let + مفعول + فعلِ پایه است: let you touch، بدون to. در فارسی «نمی‌ذارن به آسمون دست بزنی» همان ساخت را دارد. stars و sky اینجا استعارهٔ آرزو و رشدند، نه آسمانِ واقعی.",
-      "bodyEn": "In «Keep you beneath the stars won't let you touch the sky», won't is will not and let stays bare after it. The pattern is let + object + bare verb: let you touch, with no to. Persian «نمی‌ذارن به آسمون دست بزنی» mirrors it. Stars and sky here are ambition and growth, not the sky overhead.",
+      "bodyEn": "In “Keep you beneath the stars won't let you touch the sky”, won't is will not and let stays bare after it. The pattern is let + object + bare verb: let you touch, with no to. Persian “نمی‌ذارن به آسمون دست بزنی” mirrors it. Stars and sky here are ambition and growth, not the sky overhead.",
       "example": {
         "text": "The guard will not let visitors touch the glass.",
         "translationFa": "نگهبان نمی‌گذارد بازدیدکنندگان شیشه را لمس کنند.",
@@ -7890,7 +7890,7 @@
       "titleFa": "«you can't be in movies» و «Would you tell me…?»",
       "titleEn": "Can’t be and Would you tell me?",
       "bodyFa": "در «Who says you can't be in movies?» فعل can't منفیِ can است و بعدش be پایه می‌آید: نمی‌تونی توی فیلم‌ها باشی. در «Would you tell me who said that?» هم would جمله را مؤدبانه می‌کند و درخواست می‌سازد، نه گذشته. can و would برای همهٔ شخص‌ها یک شکل دارند و به پرسششان do اضافه نمی‌شود. «Do you can» و «Do you would» غلط‌اند.",
-      "bodyEn": "In «Who says you can't be in movies?», can't is the negative of can and be stays bare: you can't be in movies. In «Would you tell me who said that?», would makes a polite request, not a past. Can and would have one form for every person and never take do in questions; «Do you can» and «Do you would» are wrong.",
+      "bodyEn": "In “Who says you can't be in movies?”, can't is the negative of can and be stays bare: you can't be in movies. In “Would you tell me who said that?”, would makes a polite request, not a past. Can and would have one form for every person and never take do in questions; “Do you can” and “Do you would” are wrong.",
       "example": {
         "text": "Would you tell me where I can leave this box?",
         "translationFa": "می‌شود بگویی این جعبه را کجا می‌توانم بگذارم؟",
@@ -7908,7 +7908,7 @@
       "check": {
         "promptFa": "She can’t is درست است؟",
         "promptEn": "Is She can’t is correct?",
-        "answerFa": "نه؛ She can’t be.",
+        "answerFa": "نه، She can’t be.",
         "answerEn": "No; She can’t be."
       },
       "tables": [
@@ -7939,7 +7939,7 @@
               "cannot be / would tell",
               "کَنات بی / وود تِل",
               {
-                "fa": "امکان نداشتن / درخواست یا فرض؛ من",
+                "fa": "امکان نداشتن / درخواست یا فرض، من",
                 "en": "inability / polite or hypothetical would"
               }
             ],
@@ -7948,7 +7948,7 @@
               "cannot be / would tell",
               "کَنات بی / وود تِل",
               {
-                "fa": "امکان نداشتن / درخواست یا فرض؛ تو",
+                "fa": "امکان نداشتن / درخواست یا فرض، تو",
                 "en": "inability / polite or hypothetical would"
               }
             ],
@@ -7957,7 +7957,7 @@
               "cannot be / would tell",
               "کَنات بی / وود تِل",
               {
-                "fa": "امکان نداشتن / درخواست یا فرض؛ او",
+                "fa": "امکان نداشتن / درخواست یا فرض، او",
                 "en": "inability / polite or hypothetical would"
               }
             ],
@@ -7966,7 +7966,7 @@
               "cannot be / would tell",
               "کَنات بی / وود تِل",
               {
-                "fa": "امکان نداشتن / درخواست یا فرض؛ ما",
+                "fa": "امکان نداشتن / درخواست یا فرض، ما",
                 "en": "inability / polite or hypothetical would"
               }
             ],
@@ -7975,7 +7975,7 @@
               "cannot be / would tell",
               "کَنات بی / وود تِل",
               {
-                "fa": "امکان نداشتن / درخواست یا فرض؛ شما",
+                "fa": "امکان نداشتن / درخواست یا فرض، شما",
                 "en": "inability / polite or hypothetical would"
               }
             ],
@@ -7984,7 +7984,7 @@
               "cannot be / would tell",
               "کَنات بی / وود تِل",
               {
-                "fa": "امکان نداشتن / درخواست یا فرض؛ آن‌ها",
+                "fa": "امکان نداشتن / درخواست یا فرض، آن‌ها",
                 "en": "inability / polite or hypothetical would"
               }
             ]
@@ -8001,7 +8001,7 @@
       "titleFa": "«you don't pass the test»",
       "titleEn": "Don’t pass the test",
       "bodyFa": "در «Who says you don't pass the test?» فعل don't کوتاه‌شدهٔ do not است و pass پایه می‌ماند. با he/she/it همین ساخت doesn't pass می‌شود و pass هرگز s نمی‌گیرد. کلِ جملهٔ بیرونی مثبت است (who says...) و نفی فقط در نقلِ گفته است: کسی می‌گوید که تو قبول نمی‌شی؟ همین نفیِ نقل‌شده در «Who says you can't be the best?» هم دیده می‌شود.",
-      "bodyEn": "In «Who says you don't pass the test?», don't is do not and pass stays bare. With he/she/it the frame becomes doesn't pass, and pass never takes -s. The outer question is positive (who says…), and the negative lives only inside the reported claim. The same reported negative shows up in «Who says you can't be the best?».",
+      "bodyEn": "In “Who says you don't pass the test?”, don't is do not and pass stays bare. With he/she/it the frame becomes doesn't pass, and pass never takes -s. The outer question is positive (who says…), and the negative lives only inside the reported claim. The same reported negative shows up in “Who says you can't be the best?”.",
       "example": {
         "text": "She does not pass the test without completing both tasks.",
         "translationFa": "او بدون تکمیل هر دو کار در آزمون قبول نمی‌شود.",
@@ -8015,7 +8015,7 @@
       "check": {
         "promptFa": "he doesn’t passes درست است؟",
         "promptEn": "Is he doesn’t passes correct?",
-        "answerFa": "نه؛ he doesn’t pass.",
+        "answerFa": "نه، he doesn’t pass.",
         "answerEn": "No; he doesn’t pass."
       },
       "tables": [
@@ -8046,7 +8046,7 @@
               "do not pass",
               "دو نات پَس",
               {
-                "fa": "قبول نمی‌شود؛ شخص: من",
+                "fa": "قبول نمی‌شود، شخص: من",
                 "en": "I do not pass"
               }
             ],
@@ -8055,7 +8055,7 @@
               "do not pass",
               "دو نات پَس",
               {
-                "fa": "قبول نمی‌شود؛ شخص: تو",
+                "fa": "قبول نمی‌شود، شخص: تو",
                 "en": "you do not pass"
               }
             ],
@@ -8064,7 +8064,7 @@
               "does not pass",
               "داز نات پَس",
               {
-                "fa": "قبول نمی‌شود؛ شخص: او",
+                "fa": "قبول نمی‌شود، شخص: او",
                 "en": "he/she/it does not pass"
               }
             ],
@@ -8073,7 +8073,7 @@
               "do not pass",
               "دو نات پَس",
               {
-                "fa": "قبول نمی‌شود؛ شخص: ما",
+                "fa": "قبول نمی‌شود، شخص: ما",
                 "en": "we do not pass"
               }
             ],
@@ -8082,7 +8082,7 @@
               "do not pass",
               "دو نات پَس",
               {
-                "fa": "قبول نمی‌شود؛ شخص: شما",
+                "fa": "قبول نمی‌شود، شخص: شما",
                 "en": "you do not pass"
               }
             ],
@@ -8091,7 +8091,7 @@
               "do not pass",
               "دو نات پَس",
               {
-                "fa": "قبول نمی‌شود؛ شخص: آن‌ها",
+                "fa": "قبول نمی‌شود، شخص: آن‌ها",
                 "en": "they do not pass"
               }
             ]
@@ -8108,7 +8108,7 @@
       "titleFa": "«such a funny thing» و «I'm no beauty queen»",
       "titleEn": "Such a funny thing; no beauty queen; the only one",
       "bodyFa": "در «It's such a funny thing» الگوی such + a + صفت + اسمِ مفرد است. در «I'm no beauty queen» کلمهٔ no اسم را نفی می‌کند و یعنی «اصلاً ملکهٔ زیبایی نیستم»، شدیدتر از not a. در «Who says you're the only one that's hurtin'?» عبارت the only one فقط یک نفر را جدا می‌کند، و در «You've got every right» کلمهٔ every تمامِ حق را می‌رساند. در فارسی «فقط توئی که» و «حق داری» همان بار را دارند.",
-      "bodyEn": "«It's such a funny thing» follows such + a + adjective + singular noun. In «I'm no beauty queen», no negates the noun outright — stronger than not a. In «Who says you're the only one that's hurtin'?», the only one singles out one person, and every in «You've got every right» grants the whole of it. Persian carries this with «فقط توئی که» and «حق داری».",
+      "bodyEn": "“It's such a funny thing” follows such + a + adjective + singular noun. In “I'm no beauty queen”, no negates the noun outright — stronger than not a. In “Who says you're the only one that's hurtin'?”, the only one singles out one person, and every in “You've got every right” grants the whole of it. Persian carries this with “فقط توئی که” and “حق داری”.",
       "example": {
         "text": "It was such a small room, but every chair fitted.",
         "translationFa": "اتاق خیلی کوچکی بود، اما همهٔ صندلی‌ها جا شدند.",
@@ -8128,7 +8128,7 @@
       "check": {
         "promptFa": "a such funny thing درست است؟",
         "promptEn": "Is a such funny thing correct?",
-        "answerFa": "نه؛ such a funny thing.",
+        "answerFa": "نه، such a funny thing.",
         "answerEn": "No; such a funny thing."
       }
     },
@@ -8140,7 +8140,7 @@
       "titleFa": "«funny» یعنی عجیب یا خنده‌دار؟",
       "titleEn": "Funny: strange or amusing?",
       "bodyFa": "در «It's such a funny thing, now nothing's funny when it's you» کلمهٔ funny دو بار می‌آید و هر بار معنی‌اش کمی می‌چرخد: اول «عجیب و طعنه‌آمیز»، بعد «خنده‌دار». وقتی خودت هدفِ قضاوت باشی، دیگر چیزی خنده‌دار نیست. در ترجمه هم باید همین چرخش بماند: «چه چیزِ خنده‌داریه، ولی وقتی نوبتِ خودت باشه هیچی خنده‌دار نیست». it's you یعنی «وقتی خودتی»، نه «این تو هستی».",
-      "bodyEn": "In «It's such a funny thing, now nothing's funny when it's you», funny comes twice and shifts each time: first «odd, ironic», then «amusing». Once you are the target of the judgement, nothing is amusing. Persian keeps the turn. It's you means «when it is you», not «this is you».",
+      "bodyEn": "In “It's such a funny thing, now nothing's funny when it's you”, funny comes twice and shifts each time: first “odd, ironic”, then “amusing”. Once you are the target of the judgement, nothing is amusing. Persian keeps the turn. It's you means “when it is you”, not “this is you”.",
       "example": {
         "text": "It sounds funny until you are the person waiting outside.",
         "translationFa": "خنده‌دار به نظر می‌رسد تا وقتی خودت آن کسی باشی که بیرون منتظر است.",
@@ -8166,7 +8166,7 @@
       "titleFa": "«worth it» و «the price of beauty»",
       "titleEn": "Worth it, price of beauty and perfect",
       "bodyFa": "در «Who says you're not worth it?» عبارت worth it ارزش و لیاقتِ خودِ شخص را می‌سنجد، نه قیمتِ مالی. در «Trust me, that's the price of beauty» هم price استعارهٔ هزینه و فشارِ قضاوتِ زیبایی است. perfect در «Who says you're not perfect?» اغراقِ حمایتی است. درس ادعا نمی‌کند آدم‌ها بی‌نقص‌اند یا ارزششان فقط به ظاهر است. در فارسی «ارزششو نداری» و «بهای قشنگی» همان لحن را دارند.",
-      "bodyEn": "In «Who says you're not worth it?», worth it measures the person's value, not a price tag. In «Trust me, that's the price of beauty», price is the metaphor for what beauty judgement costs. Perfect in «Who says you're not perfect?» is supportive exaggeration; the lesson does not claim anyone is flawless or that looks are all a person is worth. «ارزششو نداری» and «بهای قشنگی» carry the tone.",
+      "bodyEn": "In “Who says you're not worth it?”, worth it measures the person's value, not a price tag. In “Trust me, that's the price of beauty”, price is the metaphor for what beauty judgement costs. Perfect in “Who says you're not perfect?” is supportive exaggeration; the lesson does not claim anyone is flawless or that looks are all a person is worth. “ارزششو نداری” and “بهای قشنگی” carry the tone.",
       "example": {
         "text": "Your worth does not depend on a perfect photograph.",
         "translationFa": "ارزش تو به عکسِ بی‌نقص وابسته نیست.",
@@ -8204,7 +8204,7 @@
       "check": {
         "promptFa": "price اینجا فقط برچسب قیمتِ خرید است؟",
         "promptEn": "Is price merely a purchase label here?",
-        "answerFa": "نه؛ استعارهٔ هزینهٔ عاطفی است.",
+        "answerFa": "نه، استعارهٔ هزینهٔ عاطفی است.",
         "answerEn": "No; it is a figurative emotional cost."
       }
     },
@@ -8216,7 +8216,7 @@
       "titleFa": "«the best» و «movies» و «a work of art»",
       "titleEn": "Best, movies and work of art",
       "bodyFa": "در «Who says you can't be the best?» کلمهٔ best صفتِ عالیِ بی‌قاعدهٔ good است: good – better – best، و معمولاً با the می‌آید. movie → movies، star → stars و thing → things با s جمع می‌شوند. work of art قابل‌شمارش است و a می‌گیرد، ولی art به معنیِ حوزهٔ هنر و beauty به معنیِ کیفیت غیرقابل‌شمارشاند و s نمی‌گیرند. beauty در «that's the price of beauty» همین اسمِ غیرقابل‌شمارش است.",
-      "bodyEn": "In «Who says you can't be the best?», best is the irregular superlative of good — good, better, best — and normally takes the. Movie, star and thing take a plural -s. Work of art is countable and takes a, while art as a field and beauty as a quality are uncountable and take no -s. Beauty in «that's the price of beauty» is that same uncountable noun.",
+      "bodyEn": "In “Who says you can't be the best?”, best is the irregular superlative of good — good, better, best — and normally takes the. Movie, star and thing take a plural -s. Work of art is countable and takes a, while art as a field and beauty as a quality are uncountable and take no -s. Beauty in “that's the price of beauty” is that same uncountable noun.",
       "example": {
         "text": "This is the best work of art in the small collection.",
         "translationFa": "این بهترین اثر هنری در مجموعهٔ کوچک است.",
@@ -8245,10 +8245,10 @@
       "titleFa": "«I'm just beautiful me»",
       "titleEn": "Lyric and standard prose: beautiful me",
       "bodyFa": "در آهنگ: «I'm no beauty queen, I'm just beautiful me». در نثر معیار همین معنا این‌طور می‌آید: I'm not a beauty queen, I'm just my own kind of beautiful. در آهنگ صفت جلو آمده و me نقشِ اسم را گرفته تا هویتِ خودی را برجسته کند. این صورتِ شعری است، نه الگوی جمله‌سازی. در فارسی هم «من فقط خودِ خوشگلِ خودمم» همین تأکید را نگه می‌دارد، بدون اینکه توضیحِ دستوری وسط ترجمه بیاید.",
-      "bodyEn": "In the song: «I'm no beauty queen, I'm just beautiful me». Standard prose: I'm not a beauty queen, I'm just my own kind of beautiful. The song pushes the adjective forward and lets me do the work of a noun to insist on being yourself; it is a lyric shape, not a sentence pattern to copy. Persian «من فقط خودِ خوشگلِ خودمم» keeps that emphasis without a grammar note in the middle.",
+      "bodyEn": "In the song: “I'm no beauty queen, I'm just beautiful me”. Standard prose: I'm not a beauty queen, I'm just my own kind of beautiful. The song pushes the adjective forward and lets me do the work of a noun to insist on being yourself; it is a lyric shape, not a sentence pattern to copy. Persian “من فقط خودِ خوشگلِ خودمم” keeps that emphasis without a grammar note in the middle.",
       "example": {
         "text": "I am not a beauty queen; I am simply my own beautiful self.",
-        "translationFa": "ملکهٔ زیبایی نیستم؛ صرفاً خودِ زیبایم هستم.",
+        "translationFa": "ملکهٔ زیبایی نیستم، صرفاً خودِ زیبایم هستم.",
         "translationEn": "I am not a beauty queen; I am simply my own beautiful self."
       },
       "lineIds": [
@@ -8260,7 +8260,7 @@
       "check": {
         "promptFa": "در بازسازی چه چیزی روشن شده است؟",
         "promptEn": "What is made explicit in the reconstruction?",
-        "answerFa": "beautiful me هویتِ خودِ گوینده را برجسته می‌کند؛ my own beautiful self بازگوییِ طبیعیِ نثری است، نه ادعای واژهٔ حذف‌شدهٔ قطعی.",
+        "answerFa": "beautiful me هویتِ خودِ گوینده را برجسته می‌کند، my own beautiful self بازگوییِ طبیعیِ نثری است، نه ادعای واژهٔ حذف‌شدهٔ قطعی.",
         "answerEn": "beautiful me foregrounds the speaker’s identity; my own beautiful self is a prose paraphrase, not a claim that those exact words were deleted."
       },
       "tables": [
@@ -8286,7 +8286,7 @@
               "I'm no beauty queen, I'm just beautiful me",
               "I am not a beauty queen; I am simply my own beautiful self.",
               {
-                "fa": "beautiful me هویتِ خودِ گوینده را برجسته می‌کند؛ my own beautiful self بازگوییِ طبیعیِ نثری است، نه ادعای واژهٔ حذف‌شدهٔ قطعی.",
+                "fa": "beautiful me هویتِ خودِ گوینده را برجسته می‌کند، my own beautiful self بازگوییِ طبیعیِ نثری است، نه ادعای واژهٔ حذف‌شدهٔ قطعی.",
                 "en": "beautiful me foregrounds the speaker’s identity; my own beautiful self is a prose paraphrase, not a claim that those exact words were deleted."
               }
             ]
@@ -8302,7 +8302,7 @@
       "titleFa": "«Keep you beneath the stars won't let you touch the sky»",
       "titleEn": "Lyric and standard prose: keep subject",
       "bodyFa": "در آهنگ: «Keep you beneath the stars won't let you touch the sky». در نثر معیار: They keep you down and won't let you reach your ambitions. در آهنگ فاعلِ they و پیوندِ and از بافتِ سطرِ قبل می‌آیند و حذف شده‌اند. stars و sky استعارهٔ رشد و آرزواند. در فارسی محاوره «نگهت می‌دارن زیرِ ستاره‌ها، نمی‌ذارن به آسمون دست بزنی» فاعل را می‌آورد و تصویر را نگه می‌دارد.",
-      "bodyEn": "In the song: «Keep you beneath the stars won't let you touch the sky». Standard prose: They keep you down and won't let you reach your ambitions. The they and the and are dropped from the line before. Stars and sky are growth and ambition. Spoken Persian restores the subject — «نگهت می‌دارن زیرِ ستاره‌ها» — and keeps the picture.",
+      "bodyEn": "In the song: “Keep you beneath the stars won't let you touch the sky”. Standard prose: They keep you down and won't let you reach your ambitions. The they and the and are dropped from the line before. Stars and sky are growth and ambition. Spoken Persian restores the subject — “نگهت می‌دارن زیرِ ستاره‌ها” — and keeps the picture.",
       "example": {
         "text": "They keep you down and will not let you reach your ambitions.",
         "translationFa": "تو را پایین نگه می‌دارند و نمی‌گذارند به آرزوهایت برسی.",
@@ -8316,7 +8316,7 @@
       "check": {
         "promptFa": "در بازسازی چه چیزی روشن شده است؟",
         "promptEn": "What is made explicit in the reconstruction?",
-        "answerFa": "فاعلِ they و پیوند and از بافتِ they در سطر پیش بازسازی شده‌اند؛ stars/sky استعارهٔ رشد و آرزو هستند.",
+        "answerFa": "فاعلِ they و پیوند and از بافتِ they در سطر پیش بازسازی شده‌اند، stars/sky استعارهٔ رشد و آرزو هستند.",
         "answerEn": "subject they and coordination and are reconstructed from the preceding they; stars/sky figuratively express aspiration."
       },
       "tables": [
@@ -8342,7 +8342,7 @@
               "Keep you beneath the stars won't let you touch the sky",
               "They keep you down and will not let you reach your ambitions.",
               {
-                "fa": "فاعلِ they و پیوند and از بافتِ they در سطر پیش بازسازی شده‌اند؛ stars/sky استعارهٔ رشد و آرزو هستند.",
+                "fa": "فاعلِ they و پیوند and از بافتِ they در سطر پیش بازسازی شده‌اند، stars/sky استعارهٔ رشد و آرزو هستند.",
                 "en": "subject they and coordination and are reconstructed from the preceding they; stars/sky figuratively express aspiration."
               }
             ]
@@ -8358,7 +8358,7 @@
       "titleFa": "«you're not star potential»",
       "titleEn": "Lyric and standard prose: star potential",
       "bodyFa": "در آهنگ: «Who says you're not star potential?». در نثر معیار: Who says you don't have what it takes to be a star? در آهنگ عبارتِ اسمیِ star potential به‌جای صفت نشسته است. این جابه‌جایی در تیترها و تبلیغات هم رایج است و در گفتار طبیعی به گوش می‌آید. در فارسی «استعدادِ ستاره شدن نداری» همان معنا را با ساختِ طبیعی می‌دهد و لازم نیست «پتانسیلِ ستاره نیستی» بنویسیم.",
-      "bodyEn": "In the song: «Who says you're not star potential?». Standard prose: Who says you don't have what it takes to be a star? The noun phrase star potential stands where an adjective would; headlines and ads do this too, and it sounds natural in speech. Persian «استعدادِ ستاره شدن نداری» says it with a natural frame instead of a literal «پتانسیلِ ستاره نیستی».",
+      "bodyEn": "In the song: “Who says you're not star potential?”. Standard prose: Who says you don't have what it takes to be a star? The noun phrase star potential stands where an adjective would; headlines and ads do this too, and it sounds natural in speech. Persian “استعدادِ ستاره شدن نداری” says it with a natural frame instead of a literal “پتانسیلِ ستاره نیستی”.",
       "example": {
         "text": "Who says you do not have the potential to become a star?",
         "translationFa": "چه کسی می‌گوید استعدادِ ستاره شدن نداری؟",
@@ -8372,7 +8372,7 @@
       "check": {
         "promptFa": "در بازسازی چه چیزی روشن شده است؟",
         "promptEn": "What is made explicit in the reconstruction?",
-        "answerFa": "گروه اسمیِ star potential به صورت خبرِ شاعرانه آمده؛ در نثر، have the potential to become a star روشن‌تر است.",
+        "answerFa": "گروه اسمیِ star potential به صورت خبرِ شاعرانه آمده، در نثر، have the potential to become a star روشن‌تر است.",
         "answerEn": "the noun phrase star potential serves as a compressed predicative; prose more naturally uses have the potential to become a star."
       },
       "tables": [
@@ -8398,7 +8398,7 @@
               "Who says you're not star potential?",
               "Who says you do not have the potential to become a star?",
               {
-                "fa": "گروه اسمیِ star potential به صورت خبرِ شاعرانه آمده؛ در نثر، have the potential to become a star روشن‌تر است.",
+                "fa": "گروه اسمیِ star potential به صورت خبرِ شاعرانه آمده، در نثر، have the potential to become a star روشن‌تر است.",
                 "en": "the noun phrase star potential serves as a compressed predicative; prose more naturally uses have the potential to become a star."
               }
             ]
@@ -8414,7 +8414,7 @@
       "titleFa": "«Come on» و «Listen to me» و «Trust me»",
       "titleEn": "Come on, listen and trust: imperatives and encouragement",
       "bodyFa": "در «You've got every right to a beautiful life, come on» عبارت come on تشویق است، نه فرمانِ حرکت. در فارسی «بیا دیگه» همان لحن را دارد. در «Listen to me, listen to me» و «Trust me, that's the price of beauty» هر دو امرند با فاعلِ حذف‌شدهٔ you. listen متممِ to می‌گیرد (listen to me) ولی trust مفعولِ مستقیم (trust me). همین تفاوت را در ترجمه هم نگه دار: «گوش کن» و «باور کن».",
-      "bodyEn": "In «You've got every right to a beautiful life, come on», come on is encouragement, not an order to move; «بیا دیگه» is the spoken Persian. «Listen to me, listen to me» and «Trust me, that's the price of beauty» are both imperatives with you dropped. Listen takes to (listen to me) while trust takes a direct object (trust me); Persian keeps the difference: «گوش کن» and «باور کن».",
+      "bodyEn": "In “You've got every right to a beautiful life, come on”, come on is encouragement, not an order to move; “بیا دیگه” is the spoken Persian. “Listen to me, listen to me” and “Trust me, that's the price of beauty” are both imperatives with you dropped. Listen takes to (listen to me) while trust takes a direct object (trust me); Persian keeps the difference: “گوش کن” and “باور کن”.",
       "lineIds": [
         "line-12",
         "line-16",
@@ -8434,7 +8434,7 @@
       "check": {
         "promptFa": "در این کاربرد چه تفاوتی مهم است؟",
         "promptEn": "What distinction matters in this use?",
-        "answerFa": "listen to someone؛ اما trust someone بدون to.",
+        "answerFa": "listen to someone، اما trust someone بدون to.",
         "answerEn": "Listen to someone, but trust someone without to."
       }
     }
@@ -8446,7 +8446,7 @@
       "translationFa": "فردی ارزشمند با استعدادِ هنوز پرورش‌نیافته",
       "translationEn": "a valuable person with unpolished potential",
       "contextFa": "در «when you're a diamond in the rough?» عبارت diamond in the rough یعنی الماسِ تراش‌نخورده: چیزی ارزشمند که هنوز صیقل نخورده. در فارسی هم «الماسِ تراش‌نخورده» شناخته‌شده است و بارِ مثبتش را نگه می‌دارد.",
-      "contextEn": "In «when you're a diamond in the rough?», a diamond in the rough is something precious not yet cut and polished. Persian «الماسِ تراش‌نخورده» is familiar and keeps the praise.",
+      "contextEn": "In “when you're a diamond in the rough?”, a diamond in the rough is something precious not yet cut and polished. Persian “الماسِ تراش‌نخورده” is familiar and keeps the praise.",
       "lineId": "line-4"
     },
     {
@@ -8455,7 +8455,7 @@
       "translationFa": "وقتی بحثِ من پیش میاد",
       "translationEn": "as for me; regarding me",
       "contextFa": "در «But when it comes to me» عبارت when it comes to یعنی وقتی نوبت به چیزی می‌رسد و بحثش پیش می‌آید. هیچ حرکتی در کار نیست. me پس از to آمده و موضوع را می‌گوید.",
-      "contextEn": "In «But when it comes to me», when it comes to means when the topic turns to something. There is no movement. Me after to names the subject.",
+      "contextEn": "In “But when it comes to me”, when it comes to means when the topic turns to something. There is no movement. Me after to names the subject.",
       "lineId": "line-6"
     },
     {
@@ -8464,7 +8464,7 @@
       "translationFa": "برندهٔ مسابقهٔ زیبایی",
       "translationEn": "a beauty contest winner",
       "contextFa": "در «I'm no beauty queen» عبارت beauty queen یعنی برندهٔ مسابقهٔ زیبایی، و no یعنی اصلاً نیستم. همین «no» لحنِ فروتن و کمی شیطنت‌آمیز می‌سازد، چون سطرِ بعد خودش را زیبا می‌داند.",
-      "contextEn": "In «I'm no beauty queen», a beauty queen is a pageant winner, and no means not at all. That no gives a modest, slightly cheeky tone, since the next clause calls her beautiful anyway.",
+      "contextEn": "In “I'm no beauty queen”, a beauty queen is a pageant winner, and no means not at all. That no gives a modest, slightly cheeky tone, since the next clause calls her beautiful anyway.",
       "lineId": "line-9"
     },
     {
@@ -8473,7 +8473,7 @@
       "translationFa": "کاملاً حقِ چیزی را داشتن",
       "translationEn": "be fully entitled to",
       "contextFa": "در «You've got every right to a beautiful life, come on» عبارت have every right to یعنی کاملاً حقِ داشتنِ چیزی را داشتن. every تأکیدِ تمامیت است و to هم حرفِ اضافهٔ حق است.",
-      "contextEn": "In «You've got every right to a beautiful life, come on», have every right to means being fully entitled. Every stresses the whole of it, and to belongs to the right.",
+      "contextEn": "In “You've got every right to a beautiful life, come on”, have every right to means being fully entitled. Every stresses the whole of it, and to belongs to the right.",
       "lineId": "line-12"
     },
     {
@@ -8482,7 +8482,7 @@
       "translationFa": "بیا دیگه، باور کن",
       "translationEn": "come on; encouragement to believe or act",
       "contextFa": "در «come on» این عبارت تشویق است: بیا، ادامه بده، باور کن. هیچ حرکتی در آن نیست و به خطابِ سطرِ قبل وصل می‌شود.",
-      "contextEn": "In «come on», the phrase is encouragement: go on, believe it. There is no movement in it, and it hooks onto the address in the line before.",
+      "contextEn": "In “come on”, the phrase is encouragement: go on, believe it. There is no movement in it, and it hooks onto the address in the line before.",
       "lineId": "line-12"
     },
     {
@@ -8491,7 +8491,7 @@
       "translationFa": "ارزشش رو داشتن، لایقش بودن",
       "translationEn": "be worthy; deserve it",
       "contextFa": "در «Who says you're not worth it?» عبارت be worth it یعنی ارزشِ آن را داشتن. it در این بافت به همان زندگیِ خوب و زیبایی اشاره دارد، نه به یک کالا.",
-      "contextEn": "In «Who says you're not worth it?», be worth it means deserving it. It points at that good, beautiful life, not a product.",
+      "contextEn": "In “Who says you're not worth it?”, be worth it means deserving it. It points at that good, beautiful life, not a product.",
       "lineId": "line-14"
     },
     {
@@ -8500,7 +8500,7 @@
       "translationFa": "تنها کسی که درد می‌کشد",
       "translationEn": "the sole person who is hurting",
       "contextFa": "در «Who says you're the only one that's hurtin'?» عبارت the only one that's hurting یعنی تنها کسی که درد می‌کشد. hurts صفتِ فاعلیِ حال است و جمله این تنهایی را رد می‌کند.",
-      "contextEn": "In «Who says you're the only one that's hurtin'?», the only one that's hurting is the lone sufferer. Hurting describes the person, and the line denies that loneliness.",
+      "contextEn": "In “Who says you're the only one that's hurtin'?”, the only one that's hurting is the lone sufferer. Hurting describes the person, and the line denies that loneliness.",
       "lineId": "line-15"
     },
     {
@@ -8509,7 +8509,7 @@
       "translationFa": "باورم کن، به حرفم اعتماد کن",
       "translationEn": "believe me",
       "contextFa": "در «Trust me, that's the price of beauty» عبارت trust me اطمینان‌بخشیِ گفتاری است: باورم کن. جمله بعد توضیح می‌دهد چرا.",
-      "contextEn": "In «Trust me, that's the price of beauty», trust me is spoken reassurance: believe me. The next clause explains why.",
+      "contextEn": "In “Trust me, that's the price of beauty”, trust me is spoken reassurance: believe me. The next clause explains why.",
       "lineId": "line-16"
     },
     {
@@ -8518,7 +8518,7 @@
       "translationFa": "بها یا فشارِ همراه با زیبایی و داوریِ آن",
       "translationEn": "the cost or pressure associated with beauty judgments",
       "contextFa": "در «that's the price of beauty» عبارت the price of beauty یعنی بهایی که برای زیبایی پرداخت می‌شود. در بافت، فشارِ داوریِ دیگران. price هزینهٔ عاطفی است، نه پول.",
-      "contextEn": "In «that's the price of beauty», the price of beauty is what beauty costs; in this context, the pressure of other people's judgement. Price is emotional cost, not money.",
+      "contextEn": "In “that's the price of beauty”, the price of beauty is what beauty costs; in this context, the pressure of other people's judgement. Price is emotional cost, not money.",
       "lineId": "line-16"
     },
     {
@@ -8527,7 +8527,7 @@
       "translationFa": "حقیقت را محو یا پنهان کردن",
       "translationEn": "erase or conceal the truth",
       "contextFa": "در «but they keep whitin' out the truth» (صورتِ گفتاریِ whiting out) عبارت white out از لاکِ سفیدِ روی کاغذ آمده: محو کردنِ نوشته. اینجا یعنی حقیقت را پاک کردن، همان‌طور که روی کاغذ را پاک می‌کنند.",
-      "contextEn": "In «but they keep whitin' out the truth» (spoken for whiting out), white out comes from correction fluid: erasing what is written. Here it means erasing the truth.",
+      "contextEn": "In “but they keep whitin' out the truth” (spoken for whiting out), white out comes from correction fluid: erasing what is written. Here it means erasing the truth.",
       "lineId": "line-20"
     },
     {
@@ -8536,7 +8536,7 @@
       "translationFa": "یک اثر هنری",
       "translationEn": "a creative work",
       "contextFa": "در «It's like a work of art that never gets to see the light» عبارت a work of art یعنی اثرِ هنری. a می‌آید چون اثر یکی از چند چیز است، برخلافِ art که غیرقابل‌شمارش است.",
-      "contextEn": "In «It's like a work of art that never gets to see the light», a work of art is a piece of art. A appears because a work is one item, unlike art, which is uncountable.",
+      "contextEn": "In “It's like a work of art that never gets to see the light”, a work of art is a piece of art. A appears because a work is one item, unlike art, which is uncountable.",
       "lineId": "line-21"
     },
     {
@@ -8545,7 +8545,7 @@
       "translationFa": "آشکار و دیده شدن",
       "translationEn": "become visible or publicly known",
       "contextFa": "در «a work of art that never gets to see the light» عبارت see the light برای اثرِ هنری یعنی به نمایش درآمدن و دیده شدن. معنای دیگرش «فهمیدنِ حقیقت» اینجا مقصود نیست.",
-      "contextEn": "In «a work of art that never gets to see the light», see the light for an artwork means being shown and seen. The other sense, understanding the truth, is not meant here.",
+      "contextEn": "In “a work of art that never gets to see the light”, see the light for an artwork means being shown and seen. The other sense, understanding the truth, is not meant here.",
       "lineId": "line-21"
     },
     {
@@ -8554,7 +8554,7 @@
       "translationFa": "به اوج آرزو و امکان رسیدن",
       "translationEn": "reach high ambitions",
       "contextFa": "در «Keep you beneath the stars won't let you touch the sky» عبارت touch the sky یعنی به اوجِ آرزو رسیدن. beneath the stars هم تصویرِ کسی است که زیرِ ستاره‌ها نگه داشته می‌شود. sky نمادِ سقفِ ممکن‌هاست.",
-      "contextEn": "In «Keep you beneath the stars won't let you touch the sky», touch the sky means reaching the height of what you want. Beneath the stars pictures someone held down under the sky.",
+      "contextEn": "In “Keep you beneath the stars won't let you touch the sky”, touch the sky means reaching the height of what you want. Beneath the stars pictures someone held down under the sky.",
       "lineId": "line-22"
     },
     {
@@ -8563,7 +8563,7 @@
       "translationFa": "استعدادِ ستاره شدن",
       "translationEn": "potential to become a star",
       "contextFa": "در «Who says you're not star potential?» عبارت star potential یعنی استعدادِ ستاره شدن. star در بافتِ هنر و سینما یعنی چهرهٔ مشهور. ساختِ اسم + اسم است، نه جمله.",
-      "contextEn": "In «Who says you're not star potential?», star potential means the makings of a star, and star in film and music means a famous face. The frame is noun + noun, not a sentence.",
+      "contextEn": "In “Who says you're not star potential?”, star potential means the makings of a star, and star in film and music means a famous face. The frame is noun + noun, not a sentence.",
       "lineId": "line-36"
     },
     {
@@ -8572,7 +8572,7 @@
       "translationFa": "از پسِ آزمون براومدن، قبول شدن",
       "translationEn": "succeed in a test or assessment",
       "contextFa": "در «Who says you don't pass the test?» عبارت pass the test یعنی در آزمون قبول شدن و از پسِ ارزیابی برآمدن. pass اینجا رد نشدن از کنارِ چیزی نیست.",
-      "contextEn": "In «Who says you don't pass the test?», pass the test means succeeding in an assessment. Pass is not walking by something.",
+      "contextEn": "In “Who says you don't pass the test?”, pass the test means succeeding in an assessment. Pass is not walking by something.",
       "lineId": "line-40"
     }
   ],
@@ -8583,7 +8583,7 @@
       "translationFa": "نمی‌خواهم هیچ کس دیگری باشم",
       "translationEn": "I would not want to be anyone else.",
       "contextFa": "در «I wouldn't wanna be anybody else» ساختِ would + wanna یعنی «حتی اگر می‌شد هم نمی‌خواستم». نفیِ ترجیح، پذیرشِ خود را می‌رساند: هیچ‌کسِ دیگری را به‌جای خودم نمی‌خواهم.",
-      "contextEn": "In «I wouldn't wanna be anybody else», would + wanna gives «even if I could, I wouldn't». Rejecting the swap is accepting herself.",
+      "contextEn": "In “I wouldn't wanna be anybody else”, would + wanna gives “even if I could, I wouldn't”. Rejecting the swap is accepting herself.",
       "lineId": "line-1"
     },
     {
@@ -8592,7 +8592,7 @@
       "translationFa": "عجیبه، وقتی پای خودت وسط بیاد دیگه خنده‌دار نیست",
       "translationEn": "It is strange: it stops being funny when you are the one affected.",
       "contextFa": "در «It's such a funny thing, now nothing's funny when it's you» کلمهٔ funny دو معنی دارد: عجیب و خنده‌دار. جمله همین دو را بازی می‌کند: عجیب است که وقتی پای خودت وسط است، دیگر خنده‌دار نیست.",
-      "contextEn": "In «It's such a funny thing, now nothing's funny when it's you», funny means both strange and amusing, and the line plays on both: strange how it stops being funny when it is you.",
+      "contextEn": "In “It's such a funny thing, now nothing's funny when it's you”, funny means both strange and amusing, and the line plays on both: strange how it stops being funny when it is you.",
       "lineId": "line-19"
     },
     {
@@ -8601,7 +8601,7 @@
       "translationFa": "می‌شود بگویی چه کسی آن را گفت؟",
       "translationEn": "Please tell me who said that.",
       "contextFa": "در «Would you tell me who said that?» فعلِ would درخواست را مؤدب می‌کند و جمله پرسشِ توکار است: چه کسی این را گفت؟ who فاعلِ said است، پس ترتیب عوض نمی‌شود.",
-      "contextEn": "In «Would you tell me who said that?», would makes the request polite, and the embedded question keeps statement order: who is the subject of said.",
+      "contextEn": "In “Would you tell me who said that?”, would makes the request polite, and the embedded question keeps statement order: who is the subject of said.",
       "lineId": "line-43"
     }
   ],
@@ -9540,7 +9540,7 @@
       "type": "choice",
       "skillFa": "صرف فعل",
       "skillEn": "Verb conjugation",
-      "promptFa": "I ___ good enough؛ با نفیِ گذشتهٔ متن.",
+      "promptFa": "I ___ good enough، با نفیِ گذشتهٔ متن.",
       "promptEn": "I ___ good enough; use the lyric’s past negative.",
       "options": [
         {
@@ -9592,7 +9592,7 @@
         }
       ],
       "correctId": "o-2",
-      "explanationFa": "keep + ing؛ e پایانی white حذف می‌شود.",
+      "explanationFa": "keep + ing، e پایانی white حذف می‌شود.",
       "explanationEn": "Keep takes -ing; white drops its final e.",
       "lineId": "line-20",
       "relatedLexemeIds": [
@@ -9691,7 +9691,7 @@
         }
       ],
       "correctId": "o-2",
-      "explanationFa": "price مجازی است؛ از شخص کالای مالی نمی‌سازد.",
+      "explanationFa": "price مجازی است، از شخص کالای مالی نمی‌سازد.",
       "explanationEn": "Price is figurative and does not commodify a person.",
       "lineId": "line-16",
       "relatedLexemeIds": [
@@ -9987,7 +9987,7 @@
       "skillEn": "Word matching",
       "promptFa": "هر واژه را به معنی‌اش وصل کن.",
       "promptEn": "Match each word to its meaning.",
-      "explanationFa": "معنی‌های درست: art = هنر؛ work = اثر؛ movie = فیلم سینمایی؛ potential = استعداد",
+      "explanationFa": "معنی‌های درست: art = هنر، work = اثر، movie = فیلم سینمایی، potential = استعداد",
       "explanationEn": "Correct meanings: art = art; work = work; movie = movie; potential = potential",
       "lineId": "line-21",
       "pairs": [
@@ -10034,7 +10034,7 @@
       "skillEn": "Word matching",
       "promptFa": "هر واژه را به معنی‌اش وصل کن.",
       "promptEn": "Match each word to its meaning.",
-      "explanationFa": "معنی‌های درست: insecure = نامطمئن به خود؛ sure = مطمئن؛ beautiful = زیبا؛ perfect = بی‌نقص",
+      "explanationFa": "معنی‌های درست: insecure = نامطمئن به خود، sure = مطمئن، beautiful = زیبا، perfect = بی‌نقص",
       "explanationEn": "Correct meanings: insecure = insecure; sure = sure; beautiful = beautiful; perfect = perfect",
       "lineId": "line-3",
       "pairs": [
@@ -10243,7 +10243,7 @@
         }
       ],
       "correctId": "option-2",
-      "explanationFa": "change = تغییر دادن؛ alter = تغییر دادن. این دو معنای نزدیک دارند. کمی رسمی‌تر؛ لزوماً تغییرِ کامل نیست.",
+      "explanationFa": "change = تغییر دادن، alter = تغییر دادن. این دو معنای نزدیک دارند. کمی رسمی‌تر، لزوماً تغییرِ کامل نیست.",
       "explanationEn": "change: change; alter: make different. They have similar meanings here. Slightly more formal; need not mean a complete change.",
       "lineId": "line-5",
       "relatedLexemeIds": [
@@ -10275,7 +10275,7 @@
         }
       ],
       "correctId": "option-3",
-      "explanationFa": "sure = مطمئن؛ unsure = نامطمئن. این دو در این بافت تقابل دارند.",
+      "explanationFa": "sure = مطمئن، unsure = نامطمئن. این دو در این بافت تقابل دارند.",
       "explanationEn": "sure: sure; unsure: not certain. They contrast in this sense.",
       "lineId": "line-5",
       "relatedLexemeIds": [
@@ -10287,59 +10287,59 @@
     "vocabulary": [
       {
         "lexemeId": "en:worth",
-        "reasonFa": "اصل ۲٫۱: صفتِ مسندیِ پرکاربرد در be worth it؛ در متن ۴ بار.",
+        "reasonFa": "اصل ۲٫۱: صفتِ مسندیِ پرکاربرد در be worth it، در متن ۴ بار.",
         "reasonEn": "§2.1: the frequent predicative adjective worth — be worth it; heard 4 times."
       },
       {
         "lexemeId": "en:beauty",
-        "reasonFa": "اصل ۲٫۱: اسمِ پرکاربردِ زیبایی؛ در متن ۷ بار.",
+        "reasonFa": "اصل ۲٫۱: اسمِ پرکاربردِ زیبایی، در متن ۷ بار.",
         "reasonEn": "§2.1: the frequent noun beauty; heard 7 times."
       },
       {
         "lexemeId": "en:beautiful",
-        "reasonFa": "اصل ۲٫۱: صفتِ روزمرهٔ زیبا؛ در متن ۱۱ بار.",
+        "reasonFa": "اصل ۲٫۱: صفتِ روزمرهٔ زیبا، در متن ۱۱ بار.",
         "reasonEn": "§2.1: the everyday adjective beautiful; heard 11 times."
       },
       {
         "lexemeId": "en:trust",
-        "reasonFa": "اصل ۲٫۱: فعل/اسمِ پرکاربردِ اعتماد؛ در متن ۴ بار.",
+        "reasonFa": "اصل ۲٫۱: فعل/اسمِ پرکاربردِ اعتماد، در متن ۴ بار.",
         "reasonEn": "§2.1: the frequent verb and noun trust; heard 4 times."
       },
       {
         "lexemeId": "en:judge",
-        "reasonFa": "اصل ۲٫۱: فعلِ پرکاربردِ قضاوت؛ در هر گفت‌وگوی اجتماعی.",
+        "reasonFa": "اصل ۲٫۱: فعلِ پرکاربردِ قضاوت، در هر گفت‌وگوی اجتماعی.",
         "reasonEn": "§2.1: the frequent verb judge, used in social talk."
       },
       {
         "lexemeId": "en:price",
-        "reasonFa": "اصل ۲٫۱: اسمِ روزمرهٔ بها؛ در the price of beauty؛ در متن ۴ بار.",
+        "reasonFa": "اصل ۲٫۱: اسمِ روزمرهٔ بها، در the price of beauty، در متن ۴ بار.",
         "reasonEn": "§2.1: the everyday noun price — the price of beauty; heard 4 times."
       },
       {
         "lexemeId": "en:truth",
-        "reasonFa": "اصل ۲٫۱: اسمِ پرکاربردِ حقیقت؛ در white out the truth.",
+        "reasonFa": "اصل ۲٫۱: اسمِ پرکاربردِ حقیقت، در white out the truth.",
         "reasonEn": "§2.1: the frequent noun truth — white out the truth."
       },
       {
         "lexemeId": "en:test",
-        "reasonFa": "اصل ۲٫۱: اسمِ روزمرهٔ آزمون؛ در pass the test.",
+        "reasonFa": "اصل ۲٫۱: اسمِ روزمرهٔ آزمون، در pass the test.",
         "reasonEn": "§2.1: the everyday noun test — pass the test."
       },
       {
         "lexemeId": "en:enough",
-        "reasonFa": "اصل ۲٫۱: واژهٔ کفایت در good enough؛ پرتکرار.",
+        "reasonFa": "اصل ۲٫۱: واژهٔ کفایت در good enough، پرتکرار.",
         "reasonEn": "§2.1: the word of sufficiency in good enough."
       },
       {
         "lexemeId": "en:pretty",
-        "reasonFa": "اصل ۲٫۱: صفتِ روزمرهٔ زیبا؛ در متن ۴ بار.",
+        "reasonFa": "اصل ۲٫۱: صفتِ روزمرهٔ زیبا، در متن ۴ بار.",
         "reasonEn": "§2.1: the everyday adjective pretty; heard 4 times."
       }
     ],
     "grammar": [
       {
         "grammarId": "subject-questions",
-        "reasonFa": "اصل ۳: Who says? پرسشِ فاعلی بدون does؛ خطای رایج.",
+        "reasonFa": "اصل ۳: Who says? پرسشِ فاعلی بدون does، خطای رایج.",
         "reasonEn": "§3: Who says? — a subject question without does; a classic error."
       },
       {
@@ -10361,7 +10361,7 @@
       },
       {
         "idiomId": "come-on",
-        "reasonFa": "اصل ۴٫۱: come on در گفتار برای تشویق و باور؛ رایج.",
+        "reasonFa": "اصل ۴٫۱: come on در گفتار برای تشویق و باور، رایج.",
         "reasonEn": "§4.1: come on — the common spoken word for urging and disbelief."
       },
       {
@@ -10481,17 +10481,17 @@
               },
               {
                 "surface": "show",
-                "translationFa": "نشان دادن؛ نمایشگاه",
+                "translationFa": "نشان دادن، نمایشگاه",
                 "translationEn": "show"
               },
               {
                 "surface": "her",
-                "translationFa": "او را؛ به او؛ ـِ او",
+                "translationFa": "او را، به او، ـِ او",
                 "translationEn": "her"
               },
               {
                 "surface": "work",
-                "translationFa": "کار؛ اثر",
+                "translationFa": "کار، اثر",
                 "translationEn": "work",
                 "lexemeId": "en:work"
               },
@@ -10566,7 +10566,7 @@
               },
               {
                 "surface": "makes.",
-                "translationFa": "می‌سازد؛ می‌کشد",
+                "translationFa": "می‌سازد، می‌کشد",
                 "translationEn": "makes",
                 "lexemeId": "en:make"
               }
@@ -10580,7 +10580,7 @@
             "tokens": [
               {
                 "surface": "An",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "an"
               },
               {
@@ -10606,7 +10606,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "او را؛ به او؛ ـِ او",
+                "translationFa": "او را، به او، ـِ او",
                 "translationEn": "her"
               },
               {
@@ -10623,7 +10623,7 @@
               },
               {
                 "surface": "not",
-                "translationFa": "نه؛ منفی‌ساز",
+                "translationFa": "نه، منفی‌ساز",
                 "translationEn": "not",
                 "lexemeId": "en:not"
               },
@@ -10707,7 +10707,7 @@
             "tokens": [
               {
                 "surface": "Her",
-                "translationFa": "او را؛ به او؛ ـِ او",
+                "translationFa": "او را، به او، ـِ او",
                 "translationEn": "her"
               },
               {
@@ -10722,7 +10722,7 @@
               },
               {
                 "surface": "comes",
-                "translationFa": "می‌رسد؛ در come to",
+                "translationFa": "می‌رسد، در come to",
                 "translationEn": "comes; concerns",
                 "lexemeId": "en:come"
               },
@@ -10860,7 +10860,7 @@
               },
               {
                 "surface": "touches",
-                "translationFa": "می‌رسد؛ لمس می‌کند",
+                "translationFa": "می‌رسد، لمس می‌کند",
                 "translationEn": "touches",
                 "lexemeId": "en:touch"
               },
@@ -11011,12 +11011,12 @@
               },
               {
                 "surface": "asks",
-                "translationFa": "می‌پرسد؛ درخواست می‌کند",
+                "translationFa": "می‌پرسد، درخواست می‌کند",
                 "translationEn": "asks"
               },
               {
                 "surface": "her",
-                "translationFa": "او را؛ به او؛ ـِ او",
+                "translationFa": "او را، به او، ـِ او",
                 "translationEn": "her"
               },
               {
@@ -11156,7 +11156,7 @@
               },
               {
                 "surface": "there",
-                "translationFa": "آنجا؛ در ساخت وجودی",
+                "translationFa": "آنجا، در ساخت وجودی",
                 "translationEn": "there"
               },
               {
@@ -11218,7 +11218,7 @@
               },
               {
                 "surface": "will",
-                "translationFa": "خواهند؛ کمکی آینده",
+                "translationFa": "خواهند، کمکی آینده",
                 "translationEn": "will",
                 "lexemeId": "en:will"
               },
@@ -11230,12 +11230,12 @@
               },
               {
                 "surface": "her",
-                "translationFa": "او را؛ به او؛ ـِ او",
+                "translationFa": "او را، به او، ـِ او",
                 "translationEn": "her"
               },
               {
                 "surface": "work.",
-                "translationFa": "کار؛ اثر",
+                "translationFa": "کار، اثر",
                 "translationEn": "work",
                 "lexemeId": "en:work"
               }
@@ -11276,7 +11276,7 @@
               },
               {
                 "surface": "not",
-                "translationFa": "نه؛ منفی‌ساز",
+                "translationFa": "نه، منفی‌ساز",
                 "translationEn": "not",
                 "lexemeId": "en:not"
               },
@@ -11324,7 +11324,7 @@
               },
               {
                 "surface": "show",
-                "translationFa": "نشان دادن؛ نمایشگاه",
+                "translationFa": "نشان دادن، نمایشگاه",
                 "translationEn": "show"
               },
               {
@@ -11335,7 +11335,7 @@
               },
               {
                 "surface": "not",
-                "translationFa": "نه؛ منفی‌ساز",
+                "translationFa": "نه، منفی‌ساز",
                 "translationEn": "not",
                 "lexemeId": "en:not"
               },
@@ -11409,7 +11409,7 @@
               },
               {
                 "surface": "be",
-                "translationFa": "بودن؛ کمکی مجهول",
+                "translationFa": "بودن، کمکی مجهول",
                 "translationEn": "be",
                 "lexemeId": "en:be"
               },
@@ -11451,7 +11451,7 @@
               },
               {
                 "surface": "views",
-                "translationFa": "نگاه‌ها؛ دیدگاه‌ها",
+                "translationFa": "نگاه‌ها، دیدگاه‌ها",
                 "translationEn": "views"
               },
               {
@@ -11544,7 +11544,7 @@
               },
               {
                 "surface": "made",
-                "translationFa": "ساخت؛ کشید",
+                "translationFa": "ساخت، کشید",
                 "translationEn": "made",
                 "lexemeId": "en:make"
               },
@@ -11611,7 +11611,7 @@
               },
               {
                 "surface": "rough,",
-                "translationFa": "زبر؛ در الماس تراش‌نخورده",
+                "translationFa": "زبر، در الماس تراش‌نخورده",
                 "translationEn": "rough",
                 "lexemeId": "en:rough"
               },
@@ -11680,7 +11680,7 @@
               },
               {
                 "surface": "instead",
-                "translationFa": "به‌جای؛ در instead of",
+                "translationFa": "به‌جای، در instead of",
                 "translationEn": "instead"
               },
               {
@@ -11774,7 +11774,7 @@
             "tokens": [
               {
                 "surface": "There",
-                "translationFa": "آنجا؛ در ساخت وجودی",
+                "translationFa": "آنجا، در ساخت وجودی",
                 "translationEn": "there"
               },
               {
@@ -11903,13 +11903,13 @@
               },
               {
                 "surface": "does",
-                "translationFa": "کمکیِ حال؛ انجام می‌دهد",
+                "translationFa": "کمکیِ حال، انجام می‌دهد",
                 "translationEn": "does",
                 "lexemeId": "en:do"
               },
               {
                 "surface": "that",
-                "translationFa": "آن؛ حرفِ متمم",
+                "translationFa": "آن، حرفِ متمم",
                 "translationEn": "that",
                 "lexemeId": "en:that"
               },
@@ -11955,13 +11955,13 @@
             "tokens": [
               {
                 "surface": "Do",
-                "translationFa": "کمکی نهی؛ انجام بده",
+                "translationFa": "کمکی نهی، انجام بده",
                 "translationEn": "do",
                 "lexemeId": "en:do"
               },
               {
                 "surface": "not",
-                "translationFa": "نه؛ منفی‌ساز",
+                "translationFa": "نه، منفی‌ساز",
                 "translationEn": "not",
                 "lexemeId": "en:not"
               },
@@ -11995,7 +11995,7 @@
               },
               {
                 "surface": "him.",
-                "translationFa": "به او؛ او را",
+                "translationFa": "به او، او را",
                 "translationEn": "him"
               }
             ]
@@ -12008,7 +12008,7 @@
             "tokens": [
               {
                 "surface": "Her",
-                "translationFa": "او را؛ به او؛ ـِ او",
+                "translationFa": "او را، به او، ـِ او",
                 "translationEn": "her"
               },
               {
@@ -12096,7 +12096,7 @@
               },
               {
                 "surface": "asks",
-                "translationFa": "می‌پرسد؛ درخواست می‌کند",
+                "translationFa": "می‌پرسد، درخواست می‌کند",
                 "translationEn": "asks"
               },
               {
@@ -12118,7 +12118,7 @@
               },
               {
                 "surface": "means.",
-                "translationFa": "معنا دارد؛ منظورش است",
+                "translationFa": "معنا دارد، منظورش است",
                 "translationEn": "means",
                 "lexemeId": "en:mean"
               }
@@ -12268,7 +12268,7 @@
               },
               {
                 "surface": "work",
-                "translationFa": "کار؛ اثر",
+                "translationFa": "کار، اثر",
                 "translationEn": "work",
                 "lexemeId": "en:work"
               },
@@ -12331,7 +12331,7 @@
               },
               {
                 "surface": "that",
-                "translationFa": "آن؛ حرفِ متمم",
+                "translationFa": "آن، حرفِ متمم",
                 "translationEn": "that",
                 "lexemeId": "en:that"
               },
@@ -12379,12 +12379,12 @@
               },
               {
                 "surface": "asks",
-                "translationFa": "می‌پرسد؛ درخواست می‌کند",
+                "translationFa": "می‌پرسد، درخواست می‌کند",
                 "translationEn": "asks"
               },
               {
                 "surface": "if",
-                "translationFa": "آیا؛ اگر",
+                "translationFa": "آیا، اگر",
                 "translationEn": "if"
               },
               {
@@ -12450,12 +12450,12 @@
               },
               {
                 "surface": "asks",
-                "translationFa": "می‌پرسد؛ درخواست می‌کند",
+                "translationFa": "می‌پرسد، درخواست می‌کند",
                 "translationEn": "asks"
               },
               {
                 "surface": "if",
-                "translationFa": "آیا؛ اگر",
+                "translationFa": "آیا، اگر",
                 "translationEn": "if"
               },
               {
@@ -12477,7 +12477,7 @@
               },
               {
                 "surface": "not",
-                "translationFa": "نه؛ منفی‌ساز",
+                "translationFa": "نه، منفی‌ساز",
                 "translationEn": "not",
                 "lexemeId": "en:not"
               },
@@ -12509,7 +12509,7 @@
               },
               {
                 "surface": "not",
-                "translationFa": "نه؛ منفی‌ساز",
+                "translationFa": "نه، منفی‌ساز",
                 "translationEn": "not",
                 "lexemeId": "en:not"
               },
@@ -12538,7 +12538,7 @@
               },
               {
                 "surface": "her.",
-                "translationFa": "او را؛ به او؛ ـِ او",
+                "translationFa": "او را، به او، ـِ او",
                 "translationEn": "her"
               }
             ]
@@ -12579,7 +12579,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "او را؛ به او؛ ـِ او",
+                "translationFa": "او را، به او، ـِ او",
                 "translationEn": "her"
               },
               {
@@ -12630,18 +12630,18 @@
               },
               {
                 "surface": "show",
-                "translationFa": "نشان دادن؛ نمایشگاه",
+                "translationFa": "نشان دادن، نمایشگاه",
                 "translationEn": "show"
               },
               {
                 "surface": "does",
-                "translationFa": "کمکیِ حال؛ انجام می‌دهد",
+                "translationFa": "کمکیِ حال، انجام می‌دهد",
                 "translationEn": "does",
                 "lexemeId": "en:do"
               },
               {
                 "surface": "not",
-                "translationFa": "نه؛ منفی‌ساز",
+                "translationFa": "نه، منفی‌ساز",
                 "translationEn": "not",
                 "lexemeId": "en:not"
               },
@@ -12800,7 +12800,7 @@
               },
               {
                 "surface": "time,",
-                "translationFa": "بار؛ نوبت",
+                "translationFa": "بار، نوبت",
                 "translationEn": "time"
               },
               {
@@ -12828,12 +12828,12 @@
               },
               {
                 "surface": "her",
-                "translationFa": "او را؛ به او؛ ـِ او",
+                "translationFa": "او را، به او، ـِ او",
                 "translationEn": "her"
               },
               {
                 "surface": "work",
-                "translationFa": "کار؛ اثر",
+                "translationFa": "کار، اثر",
                 "translationEn": "work",
                 "lexemeId": "en:work"
               },
@@ -12896,7 +12896,7 @@
               },
               {
                 "surface": "used",
-                "translationFa": "قبلاً؛ در used to",
+                "translationFa": "قبلاً، در used to",
                 "translationEn": "used"
               },
               {
@@ -12930,7 +12930,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "او را؛ به او؛ ـِ او",
+                "translationFa": "او را، به او، ـِ او",
                 "translationEn": "her"
               },
               {
@@ -12964,7 +12964,7 @@
               },
               {
                 "surface": "rough.",
-                "translationFa": "زبر؛ در الماس تراش‌نخورده",
+                "translationFa": "زبر، در الماس تراش‌نخورده",
                 "translationEn": "rough",
                 "lexemeId": "en:rough"
               }
@@ -12983,7 +12983,7 @@
               },
               {
                 "surface": "means",
-                "translationFa": "معنا دارد؛ منظورش است",
+                "translationFa": "معنا دارد، منظورش است",
                 "translationEn": "means",
                 "lexemeId": "en:mean"
               },
@@ -13006,7 +13006,7 @@
               },
               {
                 "surface": "not",
-                "translationFa": "نه؛ منفی‌ساز",
+                "translationFa": "نه، منفی‌ساز",
                 "translationEn": "not",
                 "lexemeId": "en:not"
               },
@@ -13047,7 +13047,7 @@
               },
               {
                 "surface": "not",
-                "translationFa": "نه؛ منفی‌ساز",
+                "translationFa": "نه، منفی‌ساز",
                 "translationEn": "not",
                 "lexemeId": "en:not"
               },
@@ -13080,7 +13080,7 @@
               },
               {
                 "surface": "show.",
-                "translationFa": "نشان دادن؛ نمایشگاه",
+                "translationFa": "نشان دادن، نمایشگاه",
                 "translationEn": "show"
               }
             ]
@@ -13109,7 +13109,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "او را؛ به او؛ ـِ او",
+                "translationFa": "او را، به او، ـِ او",
                 "translationEn": "her"
               },
               {
@@ -13179,7 +13179,7 @@
               },
               {
                 "surface": "them",
-                "translationFa": "آن‌ها را؛ به آن‌ها",
+                "translationFa": "آن‌ها را، به آن‌ها",
                 "translationEn": "them",
                 "lexemeId": "en:they"
               },
@@ -13219,7 +13219,7 @@
               },
               {
                 "surface": "them",
-                "translationFa": "آن‌ها را؛ به آن‌ها",
+                "translationFa": "آن‌ها را، به آن‌ها",
                 "translationEn": "them",
                 "lexemeId": "en:they"
               },
@@ -13240,7 +13240,7 @@
               },
               {
                 "surface": "that",
-                "translationFa": "آن؛ حرفِ متمم",
+                "translationFa": "آن، حرفِ متمم",
                 "translationEn": "that",
                 "lexemeId": "en:that"
               },

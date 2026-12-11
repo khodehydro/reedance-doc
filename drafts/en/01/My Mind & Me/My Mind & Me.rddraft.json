@@ -8,7 +8,7 @@
   "level": "B2",
   "createdAt": "2026-11-27T21:04:31Z",
   "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
-  "notes": "کلِ ۳۲ سطر غیرساختاری با تکرارها و هم‌خوانی حفظ شد؛ هیچ سطر بیشتر از ۱۴ واژه یا زبان دیگر ندارد. Ah آوای بی‌پیوند است و باقی واژه‌های آموزشی پیوند دارند. part to my story و sweep under the table عینِ منبع حفظ شده‌اند؛ نثرِ معمول‌تر part of و اصطلاحِ مرسوم‌تر under the rug/carpet جدا آموزش داده شده‌اند، نه اینکه خام اصلاح شود. Never check جملهٔ امری علیهِ مراقبت نیست؛ فاعل از people/they فهمیده می‌شود. My mind and me گروه مستقلِ عنوانی و شخصیت‌پردازی است؛ قاعدهٔ فاعلِ رسمی My mind and I توضیح داده شده و تشخیصِ بالینی یا هویتِ چندگانه ادعا نشده است. get along، feel heard، crash and burn و pull back the curtain با معنای بافتی و لفظی توضیح دارند. somebody با they مفرد و مطابقتِ sees در شرط آموزش داده شده است. heard اسم مفعول در متمم feel و lost صفت است؛ show و mind در این متن اسم‌اند. اشارهٔ دشواریِ نفس کشیدن به علتِ پزشکیِ قطعی تعبیر نشده؛ متن دربارهٔ تجربهٔ راوی است، نه راهنمای درمان. داستان مستقل دربارهٔ مجریِ سابقِ رادیو و انتخابِ داوطلبانهٔ بخش کوتاهی از روایتش برای گروه نوشتن است؛ حریم خصوصی و حقِ نخواندن رعایت می‌شود و جلسه درمان یا تضمینِ بهبود معرفی نشده است. CEFR تحریری است؛ صوت و لیریک رسمی تطبیق داده نشده و حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
+  "notes": "کلِ ۳۲ سطر غیرساختاری با تکرارها و هم‌خوانی حفظ شد، هیچ سطر بیشتر از ۱۴ واژه یا زبان دیگر ندارد. Ah آوای بی‌پیوند است و باقی واژه‌های آموزشی پیوند دارند. part to my story و sweep under the table عینِ منبع حفظ شده‌اند، نثرِ معمول‌تر part of و اصطلاحِ مرسوم‌تر under the rug/carpet جدا آموزش داده شده‌اند، نه اینکه خام اصلاح شود. Never check جملهٔ امری علیهِ مراقبت نیست، فاعل از people/they فهمیده می‌شود. My mind and me گروه مستقلِ عنوانی و شخصیت‌پردازی است، قاعدهٔ فاعلِ رسمی My mind and I توضیح داده شده و تشخیصِ بالینی یا هویتِ چندگانه ادعا نشده است. get along، feel heard، crash and burn و pull back the curtain با معنای بافتی و لفظی توضیح دارند. somebody با they مفرد و مطابقتِ sees در شرط آموزش داده شده است. heard اسم مفعول در متمم feel و lost صفت است، show و mind در این متن اسم‌اند. اشارهٔ دشواریِ نفس کشیدن به علتِ پزشکیِ قطعی تعبیر نشده، متن دربارهٔ تجربهٔ راوی است، نه راهنمای درمان. داستان مستقل دربارهٔ مجریِ سابقِ رادیو و انتخابِ داوطلبانهٔ بخش کوتاهی از روایتش برای گروه نوشتن است، حریم خصوصی و حقِ نخواندن رعایت می‌شود و جلسه درمان یا تضمینِ بهبود معرفی نشده است. CEFR تحریری است، صوت و لیریک رسمی تطبیق داده نشده و حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/My Mind & Me.txt",
@@ -34,13 +34,13 @@
       "tokens": [
         {
           "surface": "Wanna",
-          "translationFa": "می‌خواهی؛ want to",
+          "translationFa": "می‌خواهی، want to",
           "translationEn": "want to",
           "lexemeId": "en:want"
         },
         {
           "surface": "hear",
-          "translationFa": "بشنوی؛ بشنویم",
+          "translationFa": "بشنوی، بشنویم",
           "translationEn": "hear",
           "lexemeId": "en:hear"
         },
@@ -58,7 +58,7 @@
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر؛ در part to: وابستگی",
+          "translationFa": "به، نشانهٔ مصدر، در part to: وابستگی",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
@@ -88,7 +88,7 @@
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر؛ در part to: وابستگی",
+          "translationFa": "به، نشانهٔ مصدر، در part to: وابستگی",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
@@ -100,7 +100,7 @@
         },
         {
           "surface": "in",
-          "translationFa": "در؛ پشتِ شکوه در بافت",
+          "translationFa": "در، پشتِ شکوه در بافت",
           "translationEn": "in",
           "lexemeId": "en:in"
         },
@@ -112,7 +112,7 @@
         },
         {
           "surface": "glory",
-          "translationFa": "شکوه؛ شهرت",
+          "translationFa": "شکوه، شهرت",
           "translationEn": "glory",
           "lexemeId": "en:glory"
         }
@@ -137,13 +137,13 @@
         },
         {
           "surface": "sweep",
-          "translationFa": "پنهان کنم؛ در sweep under the table",
+          "translationFa": "پنهان کنم، در sweep under the table",
           "translationEn": "sweep",
           "lexemeId": "en:sweep"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ مشکل یا رنجِ فهمیده‌شده",
+          "translationFa": "آن، مشکل یا رنجِ فهمیده‌شده",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
@@ -167,7 +167,7 @@
         },
         {
           "surface": "so",
-          "translationFa": "تا؛ بنابراین",
+          "translationFa": "تا، بنابراین",
           "translationEn": "so",
           "lexemeId": "en:so"
         },
@@ -191,7 +191,7 @@
         },
         {
           "surface": "know",
-          "translationFa": "بفهمی؛ می‌دانم",
+          "translationFa": "بفهمی، می‌دانم",
           "translationEn": "know",
           "lexemeId": "en:know"
         }
@@ -217,19 +217,19 @@
         },
         {
           "surface": "feel",
-          "translationFa": "احساس می‌کنم؛ احساس کنند",
+          "translationFa": "احساس می‌کنم، احساس کنند",
           "translationEn": "feel",
           "lexemeId": "en:feel"
         },
         {
           "surface": "like",
-          "translationFa": "مثلِ؛ انگار",
+          "translationFa": "مثلِ، انگار",
           "translationEn": "like",
           "lexemeId": "en:like"
         },
         {
           "surface": "an",
-          "translationFa": "یک؛ حرف تعریف نکره",
+          "translationFa": "یک، حرف تعریف نکره",
           "translationEn": "an",
           "lexemeId": "en:a"
         },
@@ -241,7 +241,7 @@
         },
         {
           "surface": "people",
-          "translationFa": "مردم؛ جمعِ person",
+          "translationFa": "مردم، جمعِ person",
           "translationEn": "people",
           "lexemeId": "en:person"
         },
@@ -259,19 +259,19 @@
         },
         {
           "surface": "they're",
-          "translationFa": "آن‌ها دارند؛ they are",
+          "translationFa": "آن‌ها دارند، they are",
           "translationEn": "they are",
           "lexemeId": "en:be"
         },
         {
           "surface": "passin'",
-          "translationFa": "رد می‌شوند؛ passing",
+          "translationFa": "رد می‌شوند، passing",
           "translationEn": "passing",
           "lexemeId": "en:pass"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ مشکل یا رنجِ فهمیده‌شده",
+          "translationFa": "آن، مشکل یا رنجِ فهمیده‌شده",
           "translationEn": "it",
           "lexemeId": "en:it"
         }
@@ -302,7 +302,7 @@
         },
         {
           "surface": "on",
-          "translationFa": "جزء check on؛ جویای حالِ",
+          "translationFa": "جزء check on، جویای حالِ",
           "translationEn": "on",
           "lexemeId": "en:on"
         },
@@ -320,7 +320,7 @@
         },
         {
           "surface": "they",
-          "translationFa": "آن‌ها؛ در بافت فردِ نامعین: او",
+          "translationFa": "آن‌ها، در بافت فردِ نامعین: او",
           "translationEn": "they",
           "lexemeId": "en:they"
         },
@@ -332,7 +332,7 @@
         },
         {
           "surface": "want",
-          "translationFa": "می‌خواهند؛ می‌خواهم",
+          "translationFa": "می‌خواهند، می‌خواهم",
           "translationEn": "want",
           "lexemeId": "en:want"
         },
@@ -350,7 +350,7 @@
         },
         {
           "surface": "show",
-          "translationFa": "نمایش؛ تماشا",
+          "translationFa": "نمایش، تماشا",
           "translationEn": "show",
           "lexemeId": "en:show"
         }
@@ -370,7 +370,7 @@
         },
         {
           "surface": "I'm",
-          "translationFa": "من هستم؛ I am",
+          "translationFa": "من هستم، I am",
           "translationEn": "I am",
           "lexemeId": "en:be"
         },
@@ -395,19 +395,19 @@
       "tokens": [
         {
           "surface": "Tryna",
-          "translationFa": "دارم سعی می‌کنم؛ trying to",
+          "translationFa": "دارم سعی می‌کنم، trying to",
           "translationEn": "trying to",
           "lexemeId": "en:try"
         },
         {
           "surface": "fight",
-          "translationFa": "بجنگم؛ مقابله کنم",
+          "translationFa": "بجنگم، مقابله کنم",
           "translationEn": "fight",
           "lexemeId": "en:fight"
         },
         {
           "surface": "somethin'",
-          "translationFa": "چیزی؛ something",
+          "translationFa": "چیزی، something",
           "translationEn": "something",
           "lexemeId": "en:something"
         },
@@ -431,7 +431,7 @@
         },
         {
           "surface": "can't",
-          "translationFa": "نمی‌توانند؛ cannot",
+          "translationFa": "نمی‌توانند، cannot",
           "translationEn": "cannot",
           "lexemeId": "en:can"
         },
@@ -499,19 +499,19 @@
         },
         {
           "surface": "don't",
-          "translationFa": "نمی‌؛ do not",
+          "translationFa": "نمی‌، do not",
           "translationEn": "do not",
           "lexemeId": "en:do"
         },
         {
           "surface": "get",
-          "translationFa": "کنار بیاییم؛ در get along",
+          "translationFa": "کنار بیاییم، در get along",
           "translationEn": "get",
           "lexemeId": "en:get"
         },
         {
           "surface": "along",
-          "translationFa": "سازگار؛ جزء get along",
+          "translationFa": "سازگار، جزء get along",
           "translationEn": "along",
           "lexemeId": "en:along"
         },
@@ -542,13 +542,13 @@
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ مشکل یا رنجِ فهمیده‌شده",
+          "translationFa": "آن، مشکل یا رنجِ فهمیده‌شده",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "gets",
-          "translationFa": "می‌شود؛ gets",
+          "translationFa": "می‌شود، gets",
           "translationEn": "gets",
           "lexemeId": "en:get"
         },
@@ -560,7 +560,7 @@
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر؛ در part to: وابستگی",
+          "translationFa": "به، نشانهٔ مصدر، در part to: وابستگی",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
@@ -592,7 +592,7 @@
         },
         {
           "surface": "wouldn't",
-          "translationFa": "نمی‌خواستم؛ would not",
+          "translationFa": "نمی‌خواستم، would not",
           "translationEn": "would not",
           "lexemeId": "en:would"
         },
@@ -635,7 +635,7 @@
         },
         {
           "surface": "all",
-          "translationFa": "همه؛ تمام",
+          "translationFa": "همه، تمام",
           "translationEn": "all",
           "lexemeId": "en:all"
         },
@@ -653,7 +653,7 @@
         },
         {
           "surface": "crashin'",
-          "translationFa": "از هم پاشیدن؛ crashing",
+          "translationFa": "از هم پاشیدن، crashing",
           "translationEn": "crashing",
           "lexemeId": "en:crash"
         },
@@ -665,7 +665,7 @@
         },
         {
           "surface": "burnin'",
-          "translationFa": "سوختن؛ burning",
+          "translationFa": "سوختن، burning",
           "translationEn": "burning",
           "lexemeId": "en:burn"
         },
@@ -677,7 +677,7 @@
         },
         {
           "surface": "breakin',",
-          "translationFa": "شکستن؛ breaking",
+          "translationFa": "شکستن، breaking",
           "translationEn": "breaking",
           "lexemeId": "en:break"
         },
@@ -689,7 +689,7 @@
         },
         {
           "surface": "know",
-          "translationFa": "بفهمی؛ می‌دانم",
+          "translationFa": "بفهمی، می‌دانم",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
@@ -738,13 +738,13 @@
         },
         {
           "surface": "like",
-          "translationFa": "مثلِ؛ انگار",
+          "translationFa": "مثلِ، انگار",
           "translationEn": "like",
           "lexemeId": "en:like"
         },
         {
           "surface": "this,",
-          "translationFa": "این‌طور؛ این",
+          "translationFa": "این‌طور، این",
           "translationEn": "this",
           "lexemeId": "en:this"
         },
@@ -756,19 +756,19 @@
         },
         {
           "surface": "they",
-          "translationFa": "آن‌ها؛ در بافت فردِ نامعین: او",
+          "translationFa": "آن‌ها، در بافت فردِ نامعین: او",
           "translationEn": "they",
           "lexemeId": "en:they"
         },
         {
           "surface": "won't",
-          "translationFa": "نخواهد؛ will not",
+          "translationFa": "نخواهد، will not",
           "translationEn": "will not",
           "lexemeId": "en:will"
         },
         {
           "surface": "feel",
-          "translationFa": "احساس می‌کنم؛ احساس کنند",
+          "translationFa": "احساس می‌کنم، احساس کنند",
           "translationEn": "feel",
           "lexemeId": "en:feel"
         },
@@ -836,7 +836,7 @@
       "tokens": [
         {
           "surface": "It's",
-          "translationFa": "آن است؛ it is",
+          "translationFa": "آن است، it is",
           "translationEn": "it is",
           "lexemeId": "en:be"
         },
@@ -848,7 +848,7 @@
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر؛ در part to: وابستگی",
+          "translationFa": "به، نشانهٔ مصدر، در part to: وابستگی",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
@@ -866,13 +866,13 @@
         },
         {
           "surface": "feel",
-          "translationFa": "احساس می‌کنم؛ احساس کنند",
+          "translationFa": "احساس می‌کنم، احساس کنند",
           "translationEn": "feel",
           "lexemeId": "en:feel"
         },
         {
           "surface": "heard",
-          "translationFa": "شنیده‌شده؛ در feel heard",
+          "translationFa": "شنیده‌شده، در feel heard",
           "translationEn": "heard (past participle)",
           "lexemeId": "en:hear"
         },
@@ -896,13 +896,13 @@
         },
         {
           "surface": "feel",
-          "translationFa": "احساس می‌کنم؛ احساس کنند",
+          "translationFa": "احساس می‌کنم، احساس کنند",
           "translationEn": "feel",
           "lexemeId": "en:feel"
         },
         {
           "surface": "like",
-          "translationFa": "مثلِ؛ انگار",
+          "translationFa": "مثلِ، انگار",
           "translationEn": "like",
           "lexemeId": "en:like"
         },
@@ -933,13 +933,13 @@
       "tokens": [
         {
           "surface": "Don't",
-          "translationFa": "نمی‌؛ do not",
+          "translationFa": "نمی‌، do not",
           "translationEn": "do not",
           "lexemeId": "en:do"
         },
         {
           "surface": "wanna",
-          "translationFa": "می‌خواهی؛ want to",
+          "translationFa": "می‌خواهی، want to",
           "translationEn": "want to",
           "lexemeId": "en:want"
         },
@@ -951,7 +951,7 @@
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر؛ در part to: وابستگی",
+          "translationFa": "به، نشانهٔ مصدر، در part to: وابستگی",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
@@ -969,13 +969,13 @@
         },
         {
           "surface": "know",
-          "translationFa": "بفهمی؛ می‌دانم",
+          "translationFa": "بفهمی، می‌دانم",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "they",
-          "translationFa": "آن‌ها؛ در بافت فردِ نامعین: او",
+          "translationFa": "آن‌ها، در بافت فردِ نامعین: او",
           "translationEn": "they",
           "lexemeId": "en:they"
         },
@@ -987,7 +987,7 @@
         },
         {
           "surface": "got",
-          "translationFa": "دارند؛ در have got",
+          "translationFa": "دارند، در have got",
           "translationEn": "got; informal have",
           "lexemeId": "en:get"
         }
@@ -1025,13 +1025,13 @@
         },
         {
           "surface": "pull",
-          "translationFa": "کنار بزنم؛ در pull back",
+          "translationFa": "کنار بزنم، در pull back",
           "translationEn": "pull",
           "lexemeId": "en:pull"
         },
         {
           "surface": "back",
-          "translationFa": "کنار؛ عقب",
+          "translationFa": "کنار، عقب",
           "translationEn": "back",
           "lexemeId": "en:back"
         },
@@ -1067,13 +1067,13 @@
         },
         {
           "surface": "who's",
-          "translationFa": "که … است؛ who is",
+          "translationFa": "که … است، who is",
           "translationEn": "who is",
           "lexemeId": "en:be"
         },
         {
           "surface": "hurtin'",
-          "translationFa": "رنج می‌کشد؛ hurting",
+          "translationFa": "رنج می‌کشد، hurting",
           "translationEn": "hurting",
           "lexemeId": "en:hurt"
         }
@@ -1128,7 +1128,7 @@
         },
         {
           "surface": "they're",
-          "translationFa": "آن‌ها دارند؛ they are",
+          "translationFa": "آن‌ها دارند، they are",
           "translationEn": "they are",
           "lexemeId": "en:be"
         },
@@ -1152,7 +1152,7 @@
         },
         {
           "surface": "one",
-          "translationFa": "یک نفر؛ کسی",
+          "translationFa": "یک نفر، کسی",
           "translationEn": "one",
           "lexemeId": "en:one"
         },
@@ -1178,7 +1178,7 @@
         },
         {
           "surface": "I'm",
-          "translationFa": "من هستم؛ I am",
+          "translationFa": "من هستم، I am",
           "translationEn": "I am",
           "lexemeId": "en:be"
         },
@@ -1203,19 +1203,19 @@
       "tokens": [
         {
           "surface": "Tryna",
-          "translationFa": "دارم سعی می‌کنم؛ trying to",
+          "translationFa": "دارم سعی می‌کنم، trying to",
           "translationEn": "trying to",
           "lexemeId": "en:try"
         },
         {
           "surface": "fight",
-          "translationFa": "بجنگم؛ مقابله کنم",
+          "translationFa": "بجنگم، مقابله کنم",
           "translationEn": "fight",
           "lexemeId": "en:fight"
         },
         {
           "surface": "somethin'",
-          "translationFa": "چیزی؛ something",
+          "translationFa": "چیزی، something",
           "translationEn": "something",
           "lexemeId": "en:something"
         },
@@ -1239,7 +1239,7 @@
         },
         {
           "surface": "can't",
-          "translationFa": "نمی‌توانند؛ cannot",
+          "translationFa": "نمی‌توانند، cannot",
           "translationEn": "cannot",
           "lexemeId": "en:can"
         },
@@ -1307,19 +1307,19 @@
         },
         {
           "surface": "don't",
-          "translationFa": "نمی‌؛ do not",
+          "translationFa": "نمی‌، do not",
           "translationEn": "do not",
           "lexemeId": "en:do"
         },
         {
           "surface": "get",
-          "translationFa": "کنار بیاییم؛ در get along",
+          "translationFa": "کنار بیاییم، در get along",
           "translationEn": "get",
           "lexemeId": "en:get"
         },
         {
           "surface": "along",
-          "translationFa": "سازگار؛ جزء get along",
+          "translationFa": "سازگار، جزء get along",
           "translationEn": "along",
           "lexemeId": "en:along"
         },
@@ -1350,13 +1350,13 @@
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ مشکل یا رنجِ فهمیده‌شده",
+          "translationFa": "آن، مشکل یا رنجِ فهمیده‌شده",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "gets",
-          "translationFa": "می‌شود؛ gets",
+          "translationFa": "می‌شود، gets",
           "translationEn": "gets",
           "lexemeId": "en:get"
         },
@@ -1368,7 +1368,7 @@
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر؛ در part to: وابستگی",
+          "translationFa": "به، نشانهٔ مصدر، در part to: وابستگی",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
@@ -1400,7 +1400,7 @@
         },
         {
           "surface": "wouldn't",
-          "translationFa": "نمی‌خواستم؛ would not",
+          "translationFa": "نمی‌خواستم، would not",
           "translationEn": "would not",
           "lexemeId": "en:would"
         },
@@ -1443,7 +1443,7 @@
         },
         {
           "surface": "all",
-          "translationFa": "همه؛ تمام",
+          "translationFa": "همه، تمام",
           "translationEn": "all",
           "lexemeId": "en:all"
         },
@@ -1461,7 +1461,7 @@
         },
         {
           "surface": "crashin'",
-          "translationFa": "از هم پاشیدن؛ crashing",
+          "translationFa": "از هم پاشیدن، crashing",
           "translationEn": "crashing",
           "lexemeId": "en:crash"
         },
@@ -1473,7 +1473,7 @@
         },
         {
           "surface": "burnin'",
-          "translationFa": "سوختن؛ burning",
+          "translationFa": "سوختن، burning",
           "translationEn": "burning",
           "lexemeId": "en:burn"
         },
@@ -1485,7 +1485,7 @@
         },
         {
           "surface": "breakin',",
-          "translationFa": "شکستن؛ breaking",
+          "translationFa": "شکستن، breaking",
           "translationEn": "breaking",
           "lexemeId": "en:break"
         },
@@ -1497,7 +1497,7 @@
         },
         {
           "surface": "know",
-          "translationFa": "بفهمی؛ می‌دانم",
+          "translationFa": "بفهمی، می‌دانم",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
@@ -1541,13 +1541,13 @@
         },
         {
           "surface": "like",
-          "translationFa": "مثلِ؛ انگار",
+          "translationFa": "مثلِ، انگار",
           "translationEn": "like",
           "lexemeId": "en:like"
         },
         {
           "surface": "this,",
-          "translationFa": "این‌طور؛ این",
+          "translationFa": "این‌طور، این",
           "translationEn": "this",
           "lexemeId": "en:this"
         },
@@ -1559,19 +1559,19 @@
         },
         {
           "surface": "they",
-          "translationFa": "آن‌ها؛ در بافت فردِ نامعین: او",
+          "translationFa": "آن‌ها، در بافت فردِ نامعین: او",
           "translationEn": "they",
           "lexemeId": "en:they"
         },
         {
           "surface": "won't",
-          "translationFa": "نخواهد؛ will not",
+          "translationFa": "نخواهد، will not",
           "translationEn": "will not",
           "lexemeId": "en:will"
         },
         {
           "surface": "feel",
-          "translationFa": "احساس می‌کنم؛ احساس کنند",
+          "translationFa": "احساس می‌کنم، احساس کنند",
           "translationEn": "feel",
           "lexemeId": "en:feel"
         },
@@ -1854,7 +1854,7 @@
         },
         {
           "surface": "it's",
-          "translationFa": "آن است؛ it is",
+          "translationFa": "آن است، it is",
           "translationEn": "it is",
           "lexemeId": "en:be"
         },
@@ -1938,7 +1938,7 @@
       "lexemeId": "en:a",
       "lemma": "a",
       "normalizedKey": "a",
-      "translationFa": "یک؛ حرف تعریف نکره",
+      "translationFa": "یک، حرف تعریف نکره",
       "translationEn": "a; an unspecified single thing",
       "ipa": "/ə/",
       "faReading": "اِ",
@@ -1955,7 +1955,7 @@
       "lexemeId": "en:all",
       "lemma": "all",
       "normalizedKey": "all",
-      "translationFa": "همه؛ تمامِ آن",
+      "translationFa": "همه، تمامِ آن",
       "translationEn": "all; the whole amount",
       "ipa": "/ɔl/",
       "faReading": "آل",
@@ -1972,7 +1972,7 @@
       "lexemeId": "en:always",
       "lemma": "always",
       "normalizedKey": "always",
-      "translationFa": "همیشه؛ پیوسته",
+      "translationFa": "همیشه، پیوسته",
       "translationEn": "always; every time",
       "ipa": "/ˈɔlweɪz/",
       "faReading": "آلوِیز",
@@ -2015,7 +2015,7 @@
       "lexemeId": "en:back",
       "lemma": "back",
       "normalizedKey": "back",
-      "translationFa": "باز؛ به عقب",
+      "translationFa": "باز، به عقب",
       "translationEn": "back; returning",
       "ipa": "/bæk/",
       "faReading": "بَک",
@@ -2033,7 +2033,7 @@
           "translationFa": "به عقب",
           "translationEn": "toward a former position",
           "faReading": "بَکوِرد",
-          "noteFa": "در pull back جهتِ عقب؛ در get/bring back بازگشت به وضعیتِ پیشین است.",
+          "noteFa": "در pull back جهتِ عقب، در get/bring back بازگشت به وضعیتِ پیشین است.",
           "noteEn": "Backward for pull back; get/bring back instead restores a previous state."
         }
       ]
@@ -2042,7 +2042,7 @@
       "lexemeId": "en:be",
       "lemma": "be",
       "normalizedKey": "be",
-      "translationFa": "بودن؛ است؛ سازندهٔ استمراری و مجهول",
+      "translationFa": "بودن، است، سازندهٔ استمراری و مجهول",
       "translationEn": "be; exist; form continuous and passive constructions",
       "ipa": "/biː/",
       "faReading": "بی",
@@ -2099,7 +2099,7 @@
               "to breathe",
               "تِ بریذ",
               {
-                "fa": "فاعلِ فهمیده‌شده: من؛ نفس کشیدن",
+                "fa": "فاعلِ فهمیده‌شده: من، نفس کشیدن",
                 "en": "I to breathe"
               }
             ],
@@ -2108,7 +2108,7 @@
               "to breathe",
               "تِ بریذ",
               {
-                "fa": "فاعلِ فهمیده‌شده: تو؛ نفس کشیدن",
+                "fa": "فاعلِ فهمیده‌شده: تو، نفس کشیدن",
                 "en": "you to breathe"
               }
             ],
@@ -2117,7 +2117,7 @@
               "to breathe",
               "تِ بریذ",
               {
-                "fa": "فاعلِ فهمیده‌شده: او؛ نفس کشیدن",
+                "fa": "فاعلِ فهمیده‌شده: او، نفس کشیدن",
                 "en": "he/she/it to breathe"
               }
             ],
@@ -2126,7 +2126,7 @@
               "to breathe",
               "تِ بریذ",
               {
-                "fa": "فاعلِ فهمیده‌شده: ما؛ نفس کشیدن",
+                "fa": "فاعلِ فهمیده‌شده: ما، نفس کشیدن",
                 "en": "we to breathe"
               }
             ],
@@ -2135,7 +2135,7 @@
               "to breathe",
               "تِ بریذ",
               {
-                "fa": "فاعلِ فهمیده‌شده: شما؛ نفس کشیدن",
+                "fa": "فاعلِ فهمیده‌شده: شما، نفس کشیدن",
                 "en": "you to breathe"
               }
             ],
@@ -2144,13 +2144,13 @@
               "to breathe",
               "تِ بریذ",
               {
-                "fa": "فاعلِ فهمیده‌شده: آن‌ها؛ نفس کشیدن",
+                "fa": "فاعلِ فهمیده‌شده: آن‌ها، نفس کشیدن",
                 "en": "they to breathe"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "این شاهد، شخص/زمان مستقل ندارد. sweep با hide در دامنهٔ tried to هم‌پایه است؛ crash/burn/break با ing فعالیت‌های اسم‌شده‌اند. جدول فقط فاعلِ ممکن را مقایسه می‌کند، نه صرفِ زمانیِ ساختگی.",
+          "introFa": "این شاهد، شخص/زمان مستقل ندارد. sweep با hide در دامنهٔ tried to هم‌پایه است، crash/burn/break با ing فعالیت‌های اسم‌شده‌اند. جدول فقط فاعلِ ممکن را مقایسه می‌کند، نه صرفِ زمانیِ ساختگی.",
           "introEn": "These occurrences have no independent person/tense. Sweep coordinates with hide under tried to; crash/burn/break are nominalized -ing activities. Rows compare possible understood subjects, not invented finite conjugations.",
           "footerFa": "breathe – breathed – breathed.",
           "footerEn": "Principal parts: breathe – breathed – breathed."
@@ -2171,7 +2171,7 @@
       "lexemeId": "en:but",
       "lemma": "but",
       "normalizedKey": "but",
-      "translationFa": "اما؛ ولی",
+      "translationFa": "اما، ولی",
       "translationEn": "but; contrasts two ideas",
       "ipa": "/bʌt/",
       "faReading": "بات",
@@ -2188,7 +2188,7 @@
       "lexemeId": "en:change",
       "lemma": "change",
       "normalizedKey": "change",
-      "translationFa": "تغییر دادن؛ عوض کردن",
+      "translationFa": "تغییر دادن، عوض کردن",
       "translationEn": "change; make different",
       "ipa": "/tʃeɪndʒ/",
       "faReading": "چِینج",
@@ -2279,7 +2279,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "پس از would/will/can فعل پایه می‌آید و s شخص سوم ندارد؛ معنیِ وجهی را از بافت بگیر، نه فقط گذشته بودن.",
+          "introFa": "پس از would/will/can فعل پایه می‌آید و s شخص سوم ندارد، معنیِ وجهی را از بافت بگیر، نه فقط گذشته بودن.",
           "introEn": "Would/will/can takes a base verb without third-person -s; infer modality from context rather than automatically reading past time.",
           "footerFa": "change – changed – changed.",
           "footerEn": "Principal parts: change – changed – changed."
@@ -2291,7 +2291,7 @@
           "translationFa": "تغییر دادن",
           "translationEn": "make different",
           "faReading": "آلتِر",
-          "noteFa": "کمی رسمی‌تر؛ لزوماً تغییرِ کامل نیست.",
+          "noteFa": "کمی رسمی‌تر، لزوماً تغییرِ کامل نیست.",
           "noteEn": "Slightly more formal; need not mean a complete change."
         }
       ]
@@ -2391,7 +2391,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در شرطِ if هم با ارجاع به آینده، حال ساده می‌آید؛ get با توجه به مکمل هم شدن و هم کنار آمدن معنا می‌دهد.",
+          "introFa": "در شرطِ if هم با ارجاع به آینده، حال ساده می‌آید، get با توجه به مکمل هم شدن و هم کنار آمدن معنا می‌دهد.",
           "introEn": "Future-referring if-clauses also use present simple; get means become or get along depending on its complement.",
           "footerFa": "feel – felt – felt.",
           "footerEn": "Principal parts: feel – felt – felt."
@@ -2474,7 +2474,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "پس از would/will/can فعل پایه می‌آید و s شخص سوم ندارد؛ معنیِ وجهی را از بافت بگیر، نه فقط گذشته بودن.",
+          "introFa": "پس از would/will/can فعل پایه می‌آید و s شخص سوم ندارد، معنیِ وجهی را از بافت بگیر، نه فقط گذشته بودن.",
           "introEn": "Would/will/can takes a base verb without third-person -s; infer modality from context rather than automatically reading past time.",
           "footerFa": "feel – felt – felt.",
           "footerEn": "Principal parts: feel – felt – felt."
@@ -2506,7 +2506,7 @@
               "to feel heard",
               "تِ فیل هِرد",
               {
-                "fa": "فاعلِ فهمیده‌شده: من؛ احساس کردن",
+                "fa": "فاعلِ فهمیده‌شده: من، احساس کردن",
                 "en": "I to feel heard"
               }
             ],
@@ -2515,7 +2515,7 @@
               "to feel heard",
               "تِ فیل هِرد",
               {
-                "fa": "فاعلِ فهمیده‌شده: تو؛ احساس کردن",
+                "fa": "فاعلِ فهمیده‌شده: تو، احساس کردن",
                 "en": "you to feel heard"
               }
             ],
@@ -2524,7 +2524,7 @@
               "to feel heard",
               "تِ فیل هِرد",
               {
-                "fa": "فاعلِ فهمیده‌شده: او؛ احساس کردن",
+                "fa": "فاعلِ فهمیده‌شده: او، احساس کردن",
                 "en": "he/she/it to feel heard"
               }
             ],
@@ -2533,7 +2533,7 @@
               "to feel heard",
               "تِ فیل هِرد",
               {
-                "fa": "فاعلِ فهمیده‌شده: ما؛ احساس کردن",
+                "fa": "فاعلِ فهمیده‌شده: ما، احساس کردن",
                 "en": "we to feel heard"
               }
             ],
@@ -2542,7 +2542,7 @@
               "to feel heard",
               "تِ فیل هِرد",
               {
-                "fa": "فاعلِ فهمیده‌شده: شما؛ احساس کردن",
+                "fa": "فاعلِ فهمیده‌شده: شما، احساس کردن",
                 "en": "you to feel heard"
               }
             ],
@@ -2551,13 +2551,13 @@
               "to feel heard",
               "تِ فیل هِرد",
               {
-                "fa": "فاعلِ فهمیده‌شده: آن‌ها؛ احساس کردن",
+                "fa": "فاعلِ فهمیده‌شده: آن‌ها، احساس کردن",
                 "en": "they to feel heard"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "این شاهد، شخص/زمان مستقل ندارد. sweep با hide در دامنهٔ tried to هم‌پایه است؛ crash/burn/break با ing فعالیت‌های اسم‌شده‌اند. جدول فقط فاعلِ ممکن را مقایسه می‌کند، نه صرفِ زمانیِ ساختگی.",
+          "introFa": "این شاهد، شخص/زمان مستقل ندارد. sweep با hide در دامنهٔ tried to هم‌پایه است، crash/burn/break با ing فعالیت‌های اسم‌شده‌اند. جدول فقط فاعلِ ممکن را مقایسه می‌کند، نه صرفِ زمانیِ ساختگی.",
           "introEn": "These occurrences have no independent person/tense. Sweep coordinates with hide under tried to; crash/burn/break are nominalized -ing activities. Rows compare possible understood subjects, not invented finite conjugations.",
           "footerFa": "feel – felt – felt.",
           "footerEn": "Principal parts: feel – felt – felt."
@@ -2569,7 +2569,7 @@
           "translationFa": "حس کردن",
           "translationEn": "perceive or experience",
           "faReading": "سِنس",
-          "noteFa": "برای ادراکِ احساس؛ feel good / feel like ساختِ یکسانی با sense ندارد.",
+          "noteFa": "برای ادراکِ احساس، feel good / feel like ساختِ یکسانی با sense ندارد.",
           "noteEn": "For perceiving a feeling; feel good/feel like use different syntax."
         }
       ]
@@ -2578,7 +2578,7 @@
       "lexemeId": "en:fight",
       "lemma": "fight",
       "normalizedKey": "fight",
-      "translationFa": "جنگیدن؛ دعوا کردن؛ مبارزه کردن",
+      "translationFa": "جنگیدن، دعوا کردن، مبارزه کردن",
       "translationEn": "fight; argue; struggle against",
       "ipa": "/faɪt/",
       "faReading": "فایت",
@@ -2618,7 +2618,7 @@
               "to fight",
               "تِ فایت",
               {
-                "fa": "فاعلِ فهمیده‌شده: من؛ جنگیدن",
+                "fa": "فاعلِ فهمیده‌شده: من، جنگیدن",
                 "en": "I to fight"
               }
             ],
@@ -2627,7 +2627,7 @@
               "to fight",
               "تِ فایت",
               {
-                "fa": "فاعلِ فهمیده‌شده: تو؛ جنگیدن",
+                "fa": "فاعلِ فهمیده‌شده: تو، جنگیدن",
                 "en": "you to fight"
               }
             ],
@@ -2636,7 +2636,7 @@
               "to fight",
               "تِ فایت",
               {
-                "fa": "فاعلِ فهمیده‌شده: او؛ جنگیدن",
+                "fa": "فاعلِ فهمیده‌شده: او، جنگیدن",
                 "en": "he/she/it to fight"
               }
             ],
@@ -2645,7 +2645,7 @@
               "to fight",
               "تِ فایت",
               {
-                "fa": "فاعلِ فهمیده‌شده: ما؛ جنگیدن",
+                "fa": "فاعلِ فهمیده‌شده: ما، جنگیدن",
                 "en": "we to fight"
               }
             ],
@@ -2654,7 +2654,7 @@
               "to fight",
               "تِ فایت",
               {
-                "fa": "فاعلِ فهمیده‌شده: شما؛ جنگیدن",
+                "fa": "فاعلِ فهمیده‌شده: شما، جنگیدن",
                 "en": "you to fight"
               }
             ],
@@ -2663,13 +2663,13 @@
               "to fight",
               "تِ فایت",
               {
-                "fa": "فاعلِ فهمیده‌شده: آن‌ها؛ جنگیدن",
+                "fa": "فاعلِ فهمیده‌شده: آن‌ها، جنگیدن",
                 "en": "they to fight"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "این شاهد، شخص/زمان مستقل ندارد. sweep با hide در دامنهٔ tried to هم‌پایه است؛ crash/burn/break با ing فعالیت‌های اسم‌شده‌اند. جدول فقط فاعلِ ممکن را مقایسه می‌کند، نه صرفِ زمانیِ ساختگی.",
+          "introFa": "این شاهد، شخص/زمان مستقل ندارد. sweep با hide در دامنهٔ tried to هم‌پایه است، crash/burn/break با ing فعالیت‌های اسم‌شده‌اند. جدول فقط فاعلِ ممکن را مقایسه می‌کند، نه صرفِ زمانیِ ساختگی.",
           "introEn": "These occurrences have no independent person/tense. Sweep coordinates with hide under tried to; crash/burn/break are nominalized -ing activities. Rows compare possible understood subjects, not invented finite conjugations.",
           "footerFa": "fight – fought – fought.",
           "footerEn": "Principal parts: fight – fought – fought."
@@ -2678,10 +2678,10 @@
       "synonyms": [
         {
           "text": "struggle",
-          "translationFa": "مبارزه کردن؛ تقلا کردن",
+          "translationFa": "مبارزه کردن، تقلا کردن",
           "translationEn": "make strenuous efforts against something",
           "faReading": "اِسترَگِل",
-          "noteFa": "در مبارزهٔ عاطفی مناسب است؛ لزوماً درگیریِ جسمی نیست.",
+          "noteFa": "در مبارزهٔ عاطفی مناسب است، لزوماً درگیریِ جسمی نیست.",
           "noteEn": "Fits emotional struggle without requiring physical combat."
         }
       ]
@@ -2690,7 +2690,7 @@
       "lexemeId": "en:get",
       "lemma": "get",
       "normalizedKey": "get",
-      "translationFa": "در get along: کنار آمدن؛ شدن؛ در got: داشتن",
+      "translationFa": "در get along: کنار آمدن، شدن، در got: داشتن",
       "translationEn": "get; get along: be in harmony; become; informal got: have",
       "ipa": "/ɡɛt/",
       "faReading": "گِت",
@@ -2781,7 +2781,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در شرطِ if هم با ارجاع به آینده، حال ساده می‌آید؛ get با توجه به مکمل هم شدن و هم کنار آمدن معنا می‌دهد.",
+          "introFa": "در شرطِ if هم با ارجاع به آینده، حال ساده می‌آید، get با توجه به مکمل هم شدن و هم کنار آمدن معنا می‌دهد.",
           "introEn": "Future-referring if-clauses also use present simple; get means become or get along depending on its complement.",
           "footerFa": "get – got – gotten (US) / got (UK).",
           "footerEn": "Principal parts: get – got – gotten (US) / got (UK)."
@@ -2793,15 +2793,15 @@
           "translationFa": "شدن",
           "translationEn": "come to be",
           "faReading": "بیکام",
-          "noteFa": "برای gets hard to breathe؛ hard در بازگویی می‌ماند.",
+          "noteFa": "برای gets hard to breathe، hard در بازگویی می‌ماند.",
           "noteEn": "For gets hard to breathe; retain hard."
         },
         {
           "text": "agree",
-          "translationFa": "کنار آمدن؛ توافق داشتن",
+          "translationFa": "کنار آمدن، توافق داشتن",
           "translationEn": "be in harmony",
           "faReading": "اِگری",
-          "noteFa": "برای get along در بافتِ ذهن و خود؛ agree تمامِ سازگاریِ رابطه را نمی‌رساند.",
+          "noteFa": "برای get along در بافتِ ذهن و خود، agree تمامِ سازگاریِ رابطه را نمی‌رساند.",
           "noteEn": "For get along; agree is narrower than sustained harmony."
         }
       ]
@@ -2810,7 +2810,7 @@
       "lexemeId": "en:hard",
       "lemma": "hard",
       "normalizedKey": "hard",
-      "translationFa": "دشوار؛ سخت",
+      "translationFa": "دشوار، سخت",
       "translationEn": "hard; difficult",
       "ipa": "/hɑrd/",
       "faReading": "هارد",
@@ -2828,7 +2828,7 @@
           "translationFa": "دشوار",
           "translationEn": "requiring effort",
           "faReading": "دیفیکِلت",
-          "noteFa": "برای hard to breathe/find؛ hard در falling hard قیدِ شدت است.",
+          "noteFa": "برای hard to breathe/find، hard در falling hard قیدِ شدت است.",
           "noteEn": "For hard to breathe/find; falling hard uses a degree adverb."
         }
       ],
@@ -2887,7 +2887,7 @@
               "to hear",
               "تِ هیر",
               {
-                "fa": "فاعلِ فهمیده‌شده: من؛ شنیدن",
+                "fa": "فاعلِ فهمیده‌شده: من، شنیدن",
                 "en": "I to hear"
               }
             ],
@@ -2896,7 +2896,7 @@
               "to hear",
               "تِ هیر",
               {
-                "fa": "فاعلِ فهمیده‌شده: تو؛ شنیدن",
+                "fa": "فاعلِ فهمیده‌شده: تو، شنیدن",
                 "en": "you to hear"
               }
             ],
@@ -2905,7 +2905,7 @@
               "to hear",
               "تِ هیر",
               {
-                "fa": "فاعلِ فهمیده‌شده: او؛ شنیدن",
+                "fa": "فاعلِ فهمیده‌شده: او، شنیدن",
                 "en": "he/she/it to hear"
               }
             ],
@@ -2914,7 +2914,7 @@
               "to hear",
               "تِ هیر",
               {
-                "fa": "فاعلِ فهمیده‌شده: ما؛ شنیدن",
+                "fa": "فاعلِ فهمیده‌شده: ما، شنیدن",
                 "en": "we to hear"
               }
             ],
@@ -2923,7 +2923,7 @@
               "to hear",
               "تِ هیر",
               {
-                "fa": "فاعلِ فهمیده‌شده: شما؛ شنیدن",
+                "fa": "فاعلِ فهمیده‌شده: شما، شنیدن",
                 "en": "you to hear"
               }
             ],
@@ -2932,13 +2932,13 @@
               "to hear",
               "تِ هیر",
               {
-                "fa": "فاعلِ فهمیده‌شده: آن‌ها؛ شنیدن",
+                "fa": "فاعلِ فهمیده‌شده: آن‌ها، شنیدن",
                 "en": "they to hear"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "این شاهد، شخص/زمان مستقل ندارد. sweep با hide در دامنهٔ tried to هم‌پایه است؛ crash/burn/break با ing فعالیت‌های اسم‌شده‌اند. جدول فقط فاعلِ ممکن را مقایسه می‌کند، نه صرفِ زمانیِ ساختگی.",
+          "introFa": "این شاهد، شخص/زمان مستقل ندارد. sweep با hide در دامنهٔ tried to هم‌پایه است، crash/burn/break با ing فعالیت‌های اسم‌شده‌اند. جدول فقط فاعلِ ممکن را مقایسه می‌کند، نه صرفِ زمانیِ ساختگی.",
           "introEn": "These occurrences have no independent person/tense. Sweep coordinates with hide under tried to; crash/burn/break are nominalized -ing activities. Rows compare possible understood subjects, not invented finite conjugations.",
           "footerFa": "hear – heard – heard.",
           "footerEn": "Principal parts: hear – heard – heard."
@@ -2970,7 +2970,7 @@
               "feel heard",
               "فیل هِرد",
               {
-                "fa": "فاعلِ فهمیده‌شده: من؛ احساسِ شنیده شدن",
+                "fa": "فاعلِ فهمیده‌شده: من، احساسِ شنیده شدن",
                 "en": "I feel heard"
               }
             ],
@@ -2979,7 +2979,7 @@
               "feel heard",
               "فیل هِرد",
               {
-                "fa": "فاعلِ فهمیده‌شده: تو؛ احساسِ شنیده شدن",
+                "fa": "فاعلِ فهمیده‌شده: تو، احساسِ شنیده شدن",
                 "en": "you feel heard"
               }
             ],
@@ -2988,7 +2988,7 @@
               "feel heard",
               "فیل هِرد",
               {
-                "fa": "فاعلِ فهمیده‌شده: او؛ احساسِ شنیده شدن",
+                "fa": "فاعلِ فهمیده‌شده: او، احساسِ شنیده شدن",
                 "en": "he/she/it feel heard"
               }
             ],
@@ -2997,7 +2997,7 @@
               "feel heard",
               "فیل هِرد",
               {
-                "fa": "فاعلِ فهمیده‌شده: ما؛ احساسِ شنیده شدن",
+                "fa": "فاعلِ فهمیده‌شده: ما، احساسِ شنیده شدن",
                 "en": "we feel heard"
               }
             ],
@@ -3006,7 +3006,7 @@
               "feel heard",
               "فیل هِرد",
               {
-                "fa": "فاعلِ فهمیده‌شده: شما؛ احساسِ شنیده شدن",
+                "fa": "فاعلِ فهمیده‌شده: شما، احساسِ شنیده شدن",
                 "en": "you feel heard"
               }
             ],
@@ -3015,13 +3015,13 @@
               "feel heard",
               "فیل هِرد",
               {
-                "fa": "فاعلِ فهمیده‌شده: آن‌ها؛ احساسِ شنیده شدن",
+                "fa": "فاعلِ فهمیده‌شده: آن‌ها، احساسِ شنیده شدن",
                 "en": "they feel heard"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "heard اسم مفعولِ hear در متممِ feel است؛ معنای مجهول/وصفی دارد و فعلِ گذشتهٔ مستقل نیست.",
+          "introFa": "heard اسم مفعولِ hear در متممِ feel است، معنای مجهول/وصفی دارد و فعلِ گذشتهٔ مستقل نیست.",
           "introEn": "Heard is the past participle of hear, a passive/adjectival complement of feel, not an independent past-tense verb.",
           "footerFa": "hear – heard – heard.",
           "footerEn": "Principal parts: hear – heard – heard."
@@ -3030,10 +3030,10 @@
       "synonyms": [
         {
           "text": "perceive",
-          "translationFa": "شنیدن؛ دریافت کردن",
+          "translationFa": "شنیدن، دریافت کردن",
           "translationEn": "be aware of sound",
           "faReading": "پِرسیو",
-          "noteFa": "رسمی‌تر و عام‌تر است؛ اینجا دریافتِ شنیداری، نه ناخواسته شنیدن.",
+          "noteFa": "رسمی‌تر و عام‌تر است، اینجا دریافتِ شنیداری، نه ناخواسته شنیدن.",
           "noteEn": "Formal and broader; auditory perception here, not necessarily overhearing."
         }
       ]
@@ -3042,7 +3042,7 @@
       "lexemeId": "en:hide",
       "lemma": "hide",
       "normalizedKey": "hide",
-      "translationFa": "پنهان کردن؛ پنهان شدن",
+      "translationFa": "پنهان کردن، پنهان شدن",
       "translationEn": "hide; keep out of view",
       "ipa": "/haɪd/",
       "faReading": "هاید",
@@ -3082,7 +3082,7 @@
               "to hide",
               "تِ هاید",
               {
-                "fa": "فاعلِ فهمیده‌شده: من؛ پنهان کردن",
+                "fa": "فاعلِ فهمیده‌شده: من، پنهان کردن",
                 "en": "I to hide"
               }
             ],
@@ -3091,7 +3091,7 @@
               "to hide",
               "تِ هاید",
               {
-                "fa": "فاعلِ فهمیده‌شده: تو؛ پنهان کردن",
+                "fa": "فاعلِ فهمیده‌شده: تو، پنهان کردن",
                 "en": "you to hide"
               }
             ],
@@ -3100,7 +3100,7 @@
               "to hide",
               "تِ هاید",
               {
-                "fa": "فاعلِ فهمیده‌شده: او؛ پنهان کردن",
+                "fa": "فاعلِ فهمیده‌شده: او، پنهان کردن",
                 "en": "he/she/it to hide"
               }
             ],
@@ -3109,7 +3109,7 @@
               "to hide",
               "تِ هاید",
               {
-                "fa": "فاعلِ فهمیده‌شده: ما؛ پنهان کردن",
+                "fa": "فاعلِ فهمیده‌شده: ما، پنهان کردن",
                 "en": "we to hide"
               }
             ],
@@ -3118,7 +3118,7 @@
               "to hide",
               "تِ هاید",
               {
-                "fa": "فاعلِ فهمیده‌شده: شما؛ پنهان کردن",
+                "fa": "فاعلِ فهمیده‌شده: شما، پنهان کردن",
                 "en": "you to hide"
               }
             ],
@@ -3127,13 +3127,13 @@
               "to hide",
               "تِ هاید",
               {
-                "fa": "فاعلِ فهمیده‌شده: آن‌ها؛ پنهان کردن",
+                "fa": "فاعلِ فهمیده‌شده: آن‌ها، پنهان کردن",
                 "en": "they to hide"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "این شاهد، شخص/زمان مستقل ندارد. sweep با hide در دامنهٔ tried to هم‌پایه است؛ crash/burn/break با ing فعالیت‌های اسم‌شده‌اند. جدول فقط فاعلِ ممکن را مقایسه می‌کند، نه صرفِ زمانیِ ساختگی.",
+          "introFa": "این شاهد، شخص/زمان مستقل ندارد. sweep با hide در دامنهٔ tried to هم‌پایه است، crash/burn/break با ing فعالیت‌های اسم‌شده‌اند. جدول فقط فاعلِ ممکن را مقایسه می‌کند، نه صرفِ زمانیِ ساختگی.",
           "introEn": "These occurrences have no independent person/tense. Sweep coordinates with hide under tried to; crash/burn/break are nominalized -ing activities. Rows compare possible understood subjects, not invented finite conjugations.",
           "footerFa": "hide – hid – hidden.",
           "footerEn": "Principal parts: hide – hid – hidden."
@@ -3179,7 +3179,7 @@
       "lexemeId": "en:if",
       "lemma": "if",
       "normalizedKey": "if",
-      "translationFa": "اگر؛ در پرسش غیرمستقیم: آیا",
+      "translationFa": "اگر، در پرسش غیرمستقیم: آیا",
       "translationEn": "if; on condition that; whether in an indirect question",
       "ipa": "/ɪf/",
       "faReading": "ایف",
@@ -3196,7 +3196,7 @@
       "lexemeId": "en:in",
       "lemma": "in",
       "normalizedKey": "in",
-      "translationFa": "در؛ در حالتِ",
+      "translationFa": "در، در حالتِ",
       "translationEn": "in; inside; in a state of",
       "ipa": "/ɪn/",
       "faReading": "این",
@@ -3213,7 +3213,7 @@
       "lexemeId": "en:it",
       "lemma": "it",
       "normalizedKey": "it",
-      "translationFa": "آن؛ این موضوع",
+      "translationFa": "آن، این موضوع",
       "translationEn": "it; the thing or situation already mentioned",
       "ipa": "/ɪt/",
       "faReading": "ایت",
@@ -3230,7 +3230,7 @@
       "lexemeId": "en:just",
       "lemma": "just",
       "normalizedKey": "just",
-      "translationFa": "فقط؛ صرفاً",
+      "translationFa": "فقط، صرفاً",
       "translationEn": "just; simply; only",
       "ipa": "/dʒʌst/",
       "faReading": "جاست",
@@ -3257,7 +3257,7 @@
       "lexemeId": "en:know",
       "lemma": "know",
       "normalizedKey": "know",
-      "translationFa": "دانستن؛ شناختن",
+      "translationFa": "دانستن، شناختن",
       "translationEn": "know; be aware of; be acquainted with",
       "ipa": "/noʊ/",
       "faReading": "نو",
@@ -3348,7 +3348,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در شرطِ if هم با ارجاع به آینده، حال ساده می‌آید؛ get با توجه به مکمل هم شدن و هم کنار آمدن معنا می‌دهد.",
+          "introFa": "در شرطِ if هم با ارجاع به آینده، حال ساده می‌آید، get با توجه به مکمل هم شدن و هم کنار آمدن معنا می‌دهد.",
           "introEn": "Future-referring if-clauses also use present simple; get means become or get along depending on its complement.",
           "footerFa": "know – knew – known.",
           "footerEn": "Principal parts: know – knew – known."
@@ -3431,7 +3431,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "پس از would/will/can فعل پایه می‌آید و s شخص سوم ندارد؛ معنیِ وجهی را از بافت بگیر، نه فقط گذشته بودن.",
+          "introFa": "پس از would/will/can فعل پایه می‌آید و s شخص سوم ندارد، معنیِ وجهی را از بافت بگیر، نه فقط گذشته بودن.",
           "introEn": "Would/will/can takes a base verb without third-person -s; infer modality from context rather than automatically reading past time.",
           "footerFa": "know – knew – known.",
           "footerEn": "Principal parts: know – knew – known."
@@ -3443,7 +3443,7 @@
           "translationFa": "فهمیدن",
           "translationEn": "grasp or be aware of",
           "faReading": "آندِرستَند",
-          "noteFa": "understand بر درک تأکید دارد؛ know می‌تواند آشناییِ شخصی هم باشد.",
+          "noteFa": "understand بر درک تأکید دارد، know می‌تواند آشناییِ شخصی هم باشد.",
           "noteEn": "Understand stresses comprehension; know may also mean personal acquaintance."
         }
       ]
@@ -3452,7 +3452,7 @@
       "lexemeId": "en:life",
       "lemma": "life",
       "normalizedKey": "life",
-      "translationFa": "زندگی؛ حیات",
+      "translationFa": "زندگی، حیات",
       "translationEn": "life; living; one’s existence",
       "ipa": "/laɪf/",
       "faReading": "لایف",
@@ -3471,7 +3471,7 @@
           "translationFa": "مرگ",
           "translationEn": "the end of life",
           "faReading": "دِث",
-          "noteFa": "تقابلِ زیستی؛ کاربردِ رابطه/دردسرِ مرگ‌آسا استعاری است.",
+          "noteFa": "تقابلِ زیستی، کاربردِ رابطه/دردسرِ مرگ‌آسا استعاری است.",
           "noteEn": "Biological contrast; relationship/death-of-me uses are figurative."
         }
       ]
@@ -3480,7 +3480,7 @@
       "lexemeId": "en:like",
       "lemma": "like",
       "normalizedKey": "like",
-      "translationFa": "مثلِ؛ انگار که",
+      "translationFa": "مثلِ، انگار که",
       "translationEn": "like; as if; similar to",
       "ipa": "/laɪk/",
       "faReading": "لایک",
@@ -3497,7 +3497,7 @@
       "lexemeId": "en:little",
       "lemma": "little",
       "normalizedKey": "little",
-      "translationFa": "کمی؛ کوچک",
+      "translationFa": "کمی، کوچک",
       "translationEn": "little; small in amount or size",
       "ipa": "/ˈlɪtəl/",
       "faReading": "لیتِل",
@@ -3515,7 +3515,7 @@
           "translationFa": "اندک",
           "translationEn": "small in degree",
           "faReading": "اسلایت",
-          "noteFa": "صفت است؛ a little در جایگاه قیدی با slightly بازگویی می‌شود.",
+          "noteFa": "صفت است، a little در جایگاه قیدی با slightly بازگویی می‌شود.",
           "noteEn": "Adjective; adverbial a little corresponds to slightly."
         }
       ]
@@ -3524,7 +3524,7 @@
       "lexemeId": "en:look",
       "lemma": "look",
       "normalizedKey": "look",
-      "translationFa": "نگاه کردن؛ به نظر رسیدن",
+      "translationFa": "نگاه کردن، به نظر رسیدن",
       "translationEn": "look; direct one’s eyes; seem",
       "ipa": "/lʊk/",
       "faReading": "لوک",
@@ -3615,7 +3615,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در شرطِ if هم با ارجاع به آینده، حال ساده می‌آید؛ get با توجه به مکمل هم شدن و هم کنار آمدن معنا می‌دهد.",
+          "introFa": "در شرطِ if هم با ارجاع به آینده، حال ساده می‌آید، get با توجه به مکمل هم شدن و هم کنار آمدن معنا می‌دهد.",
           "introEn": "Future-referring if-clauses also use present simple; get means become or get along depending on its complement.",
           "footerFa": "look – looked – looked.",
           "footerEn": "Principal parts: look – looked – looked."
@@ -3663,7 +3663,7 @@
       "lexemeId": "en:me",
       "lemma": "me",
       "normalizedKey": "me",
-      "translationFa": "من را؛ به من؛ برای من",
+      "translationFa": "من را، به من، برای من",
       "translationEn": "me; first-person singular object",
       "ipa": "/miː/",
       "faReading": "می",
@@ -3696,10 +3696,10 @@
       "synonyms": [
         {
           "text": "psyche",
-          "translationFa": "ذهن؛ روان",
+          "translationFa": "ذهن، روان",
           "translationEn": "a person’s mental life",
           "faReading": "سایکی",
-          "noteFa": "رسمی‌تر و گسترده‌تر است؛ تشخیصِ پزشکی نیست.",
+          "noteFa": "رسمی‌تر و گسترده‌تر است، تشخیصِ پزشکی نیست.",
           "noteEn": "More formal and broader; not a diagnosis."
         }
       ]
@@ -3708,7 +3708,7 @@
       "lexemeId": "en:more",
       "lemma": "more",
       "normalizedKey": "more",
-      "translationFa": "بیشتر؛ دیگر",
+      "translationFa": "بیشتر، دیگر",
       "translationEn": "more; an additional amount",
       "ipa": "/mɔr/",
       "faReading": "مور",
@@ -3733,7 +3733,7 @@
       "lexemeId": "en:my",
       "lemma": "my",
       "normalizedKey": "my",
-      "translationFa": "ـِ من؛ مال من",
+      "translationFa": "ـِ من، مال من",
       "translationEn": "my; belonging to me",
       "ipa": "/maɪ/",
       "faReading": "مای",
@@ -3750,7 +3750,7 @@
       "lexemeId": "en:never",
       "lemma": "never",
       "normalizedKey": "never",
-      "translationFa": "هرگز؛ هیچ‌وقت",
+      "translationFa": "هرگز، هیچ‌وقت",
       "translationEn": "never; at no time",
       "ipa": "/ˈnɛvər/",
       "faReading": "نِوِر",
@@ -3776,7 +3776,7 @@
       "lexemeId": "en:not",
       "lemma": "not",
       "normalizedKey": "not",
-      "translationFa": "نه؛ منفی‌ساز",
+      "translationFa": "نه، منفی‌ساز",
       "translationEn": "not; negative marker",
       "ipa": "/nɑt/",
       "faReading": "نات",
@@ -3793,7 +3793,7 @@
       "lexemeId": "en:now",
       "lemma": "now",
       "normalizedKey": "now",
-      "translationFa": "حالا؛ اکنون",
+      "translationFa": "حالا، اکنون",
       "translationEn": "now; at the present time",
       "ipa": "/naʊ/",
       "faReading": "ناو",
@@ -3811,7 +3811,7 @@
           "translationFa": "در حال حاضر",
           "translationEn": "at the present time",
           "faReading": "کِرِنتلی",
-          "noteFa": "رسمی‌تر؛ now همچنین گذار/تأکیدِ گفتاری دارد.",
+          "noteFa": "رسمی‌تر، now همچنین گذار/تأکیدِ گفتاری دارد.",
           "noteEn": "More formal; now can also mark a discourse shift."
         }
       ]
@@ -3820,7 +3820,7 @@
       "lexemeId": "en:of",
       "lemma": "of",
       "normalizedKey": "of",
-      "translationFa": "از؛ ـِ؛ رابطهٔ جزء و کل",
+      "translationFa": "از، ـِ، رابطهٔ جزء و کل",
       "translationEn": "of; belonging to; part of",
       "ipa": "/əv/",
       "faReading": "اِو",
@@ -3837,7 +3837,7 @@
       "lexemeId": "en:oh",
       "lemma": "oh",
       "normalizedKey": "oh",
-      "translationFa": "اوه؛ واکنشِ احساسی",
+      "translationFa": "اوه، واکنشِ احساسی",
       "translationEn": "oh; an emotional reaction",
       "ipa": "/oʊ/",
       "faReading": "او",
@@ -3854,7 +3854,7 @@
       "lexemeId": "en:on",
       "lemma": "on",
       "normalizedKey": "on",
-      "translationFa": "در check on: جویای حال شدن؛ روی",
+      "translationFa": "در check on: جویای حال شدن، روی",
       "translationEn": "on; particle/preposition in check on: see if someone is all right",
       "ipa": "/ɑn/",
       "faReading": "آن",
@@ -3871,7 +3871,7 @@
       "lexemeId": "en:one",
       "lemma": "one",
       "normalizedKey": "one",
-      "translationFa": "یک؛ جانشینِ اسم مفرد",
+      "translationFa": "یک، جانشینِ اسم مفرد",
       "translationEn": "one; one item or person",
       "ipa": "/wʌn/",
       "faReading": "وان",
@@ -3888,7 +3888,7 @@
       "lexemeId": "en:only",
       "lemma": "only",
       "normalizedKey": "only",
-      "translationFa": "تنها؛ یگانه",
+      "translationFa": "تنها، یگانه",
       "translationEn": "only; sole",
       "ipa": "/ˈoʊnli/",
       "faReading": "اونلی",
@@ -3903,10 +3903,10 @@
       "synonyms": [
         {
           "text": "merely",
-          "translationFa": "فقط؛ صرفاً",
+          "translationFa": "فقط، صرفاً",
           "translationEn": "only and nothing more",
           "faReading": "میرلی",
-          "noteFa": "در it’s only my mind and me؛ بارِ کم‌اهمیت‌کردنِ merely قطعی نیست.",
+          "noteFa": "در it’s only my mind and me، بارِ کم‌اهمیت‌کردنِ merely قطعی نیست.",
           "noteEn": "For it’s only my mind and me; merely can sound minimizing."
         }
       ]
@@ -4006,7 +4006,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در شرطِ if هم با ارجاع به آینده، حال ساده می‌آید؛ get با توجه به مکمل هم شدن و هم کنار آمدن معنا می‌دهد.",
+          "introFa": "در شرطِ if هم با ارجاع به آینده، حال ساده می‌آید، get با توجه به مکمل هم شدن و هم کنار آمدن معنا می‌دهد.",
           "introEn": "Future-referring if-clauses also use present simple; get means become or get along depending on its complement.",
           "footerFa": "pull – pulled – pulled.",
           "footerEn": "Principal parts: pull – pulled – pulled."
@@ -4018,7 +4018,7 @@
           "translationFa": "به سوی خود کشیدن",
           "translationEn": "move something toward oneself",
           "faReading": "درا",
-          "noteFa": "در pull close/back؛ draw نیز به ساختِ جهت نیاز دارد.",
+          "noteFa": "در pull close/back، draw نیز به ساختِ جهت نیاز دارد.",
           "noteEn": "For pull close/back; draw also needs directional context."
         }
       ],
@@ -4028,7 +4028,7 @@
           "translationFa": "هل دادن",
           "translationEn": "move away by pressure",
           "faReading": "پوش",
-          "noteFa": "در جهتِ حرکتِ جسم/احساس؛ استعاره بافت را حفظ می‌کند.",
+          "noteFa": "در جهتِ حرکتِ جسم/احساس، استعاره بافت را حفظ می‌کند.",
           "noteEn": "Directional contrast; the emotional metaphor remains contextual."
         }
       ]
@@ -4037,7 +4037,7 @@
       "lexemeId": "en:see",
       "lemma": "see",
       "normalizedKey": "see",
-      "translationFa": "دیدن؛ فهمیدن",
+      "translationFa": "دیدن، فهمیدن",
       "translationEn": "see; perceive with the eyes; understand",
       "ipa": "/siː/",
       "faReading": "سی",
@@ -4128,7 +4128,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در شرطِ if هم با ارجاع به آینده، حال ساده می‌آید؛ get با توجه به مکمل هم شدن و هم کنار آمدن معنا می‌دهد.",
+          "introFa": "در شرطِ if هم با ارجاع به آینده، حال ساده می‌آید، get با توجه به مکمل هم شدن و هم کنار آمدن معنا می‌دهد.",
           "introEn": "Future-referring if-clauses also use present simple; get means become or get along depending on its complement.",
           "footerFa": "see – saw – seen.",
           "footerEn": "Principal parts: see – saw – seen."
@@ -4211,7 +4211,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "پس از would/will/can فعل پایه می‌آید و s شخص سوم ندارد؛ معنیِ وجهی را از بافت بگیر، نه فقط گذشته بودن.",
+          "introFa": "پس از would/will/can فعل پایه می‌آید و s شخص سوم ندارد، معنیِ وجهی را از بافت بگیر، نه فقط گذشته بودن.",
           "introEn": "Would/will/can takes a base verb without third-person -s; infer modality from context rather than automatically reading past time.",
           "footerFa": "see – saw – seen.",
           "footerEn": "Principal parts: see – saw – seen."
@@ -4220,7 +4220,7 @@
       "synonyms": [
         {
           "text": "perceive",
-          "translationFa": "دیدن؛ درک کردن",
+          "translationFa": "دیدن، درک کردن",
           "translationEn": "become aware through sight or understanding",
           "faReading": "پِرسیو",
           "noteFa": "رسمی‌تر و گسترده‌تر از دیدنِ ساده است.",
@@ -4232,7 +4232,7 @@
       "lexemeId": "en:show",
       "lemma": "show",
       "normalizedKey": "show",
-      "translationFa": "نمایش؛ تماشا",
+      "translationFa": "نمایش، تماشا",
       "translationEn": "show; spectacle",
       "ipa": "/ʃoʊ/",
       "faReading": "شو",
@@ -4251,7 +4251,7 @@
           "translationFa": "نمایشِ تماشایی",
           "translationEn": "something presented for people to watch",
           "faReading": "اِسپِکتِکِل",
-          "noteFa": "برای free show؛ گاهی بارِ تماشای رنجِ شخص دارد.",
+          "noteFa": "برای free show، گاهی بارِ تماشای رنجِ شخص دارد.",
           "noteEn": "For free show; can suggest making a spectacle of someone’s pain."
         }
       ]
@@ -4260,7 +4260,7 @@
       "lexemeId": "en:so",
       "lemma": "so",
       "normalizedKey": "so",
-      "translationFa": "تا؛ بنابراین؛ آن‌قدر",
+      "translationFa": "تا، بنابراین، آن‌قدر",
       "translationEn": "so; so that; therefore; to that degree",
       "ipa": "/soʊ/",
       "faReading": "سو",
@@ -4277,7 +4277,7 @@
       "lexemeId": "en:somebody",
       "lemma": "somebody",
       "normalizedKey": "somebody",
-      "translationFa": "کسی؛ یک نفر",
+      "translationFa": "کسی، یک نفر",
       "translationEn": "somebody; someone",
       "ipa": "/ˈsʌmˌbɑdi/",
       "faReading": "سام‌بادی",
@@ -4294,7 +4294,7 @@
       "lexemeId": "en:that",
       "lemma": "that",
       "normalizedKey": "that",
-      "translationFa": "آن؛ که",
+      "translationFa": "آن، که",
       "translationEn": "that; the thing indicated; relative linker",
       "ipa": "/ðæt/",
       "faReading": "ذَت",
@@ -4311,7 +4311,7 @@
       "lexemeId": "en:the",
       "lemma": "the",
       "normalizedKey": "the",
-      "translationFa": "حرف تعریف معین؛ آنِ مشخص",
+      "translationFa": "حرف تعریف معین، آنِ مشخص",
       "translationEn": "the specific or already known",
       "ipa": "/ðə/",
       "faReading": "ذِ",
@@ -4328,7 +4328,7 @@
       "lexemeId": "en:then",
       "lemma": "then",
       "normalizedKey": "then",
-      "translationFa": "بعد؛ سپس",
+      "translationFa": "بعد، سپس",
       "translationEn": "then; next; at that time",
       "ipa": "/ðɛn/",
       "faReading": "ذِن",
@@ -4346,7 +4346,7 @@
           "translationFa": "پس از آن",
           "translationEn": "at a later time",
           "faReading": "اَفتِروِرد",
-          "noteFa": "در توالیِ رخدادها؛ then در نتیجهٔ شرط نیز می‌آید.",
+          "noteFa": "در توالیِ رخدادها، then در نتیجهٔ شرط نیز می‌آید.",
           "noteEn": "For event sequence; conditional then can mean in that case."
         }
       ]
@@ -4389,7 +4389,7 @@
       "lexemeId": "en:to",
       "lemma": "to",
       "normalizedKey": "to",
-      "translationFa": "نشانهٔ مصدر؛ به",
+      "translationFa": "نشانهٔ مصدر، به",
       "translationEn": "infinitive marker; to",
       "ipa": "/tə/",
       "faReading": "تِ",
@@ -4497,7 +4497,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در شرطِ if هم با ارجاع به آینده، حال ساده می‌آید؛ get با توجه به مکمل هم شدن و هم کنار آمدن معنا می‌دهد.",
+          "introFa": "در شرطِ if هم با ارجاع به آینده، حال ساده می‌آید، get با توجه به مکمل هم شدن و هم کنار آمدن معنا می‌دهد.",
           "introEn": "Future-referring if-clauses also use present simple; get means become or get along depending on its complement.",
           "footerFa": "want – wanted – wanted.",
           "footerEn": "Principal parts: want – wanted – wanted."
@@ -4535,7 +4535,7 @@
       "lexemeId": "en:when",
       "lemma": "when",
       "normalizedKey": "when",
-      "translationFa": "وقتی که؛ هنگامی که",
+      "translationFa": "وقتی که، هنگامی که",
       "translationEn": "when; at the time that",
       "ipa": "/wɛn/",
       "faReading": "وِن",
@@ -4552,7 +4552,7 @@
       "lexemeId": "en:will",
       "lemma": "will",
       "normalizedKey": "will",
-      "translationFa": "کمکیِ آینده؛ خواستن نیست",
+      "translationFa": "کمکیِ آینده، خواستن نیست",
       "translationEn": "will; future auxiliary",
       "ipa": "/wɪl/",
       "faReading": "ویل",
@@ -4586,7 +4586,7 @@
       "lexemeId": "en:yeah",
       "lemma": "yeah",
       "normalizedKey": "yeah",
-      "translationFa": "آره؛ بلهٔ خودمانی",
+      "translationFa": "آره، بلهٔ خودمانی",
       "translationEn": "yeah; informal yes",
       "ipa": "/jæ/",
       "faReading": "یَـه",
@@ -4603,7 +4603,7 @@
       "lexemeId": "en:you",
       "lemma": "you",
       "normalizedKey": "you",
-      "translationFa": "تو؛ شما؛ تو را؛ شما را",
+      "translationFa": "تو، شما، تو را، شما را",
       "translationEn": "you; singular or plural, subject or object",
       "ipa": "/juː/",
       "faReading": "یو",
@@ -4620,7 +4620,7 @@
       "lexemeId": "en:try",
       "lemma": "try",
       "normalizedKey": "try",
-      "translationFa": "سعی کردن؛ تلاش کردن",
+      "translationFa": "سعی کردن، تلاش کردن",
       "translationEn": "try; attempt",
       "ipa": "/traɪ/",
       "faReading": "ترای",
@@ -4711,7 +4711,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "tried در سطر اول گذشتهٔ try است؛ y پیش از ed به i تبدیل می‌شود.",
+          "introFa": "tried در سطر اول گذشتهٔ try است، y پیش از ed به i تبدیل می‌شود.",
           "introEn": "Tried in line-1 is past try; y changes to i before -ed.",
           "footerFa": "try – tried – tried.",
           "footerEn": "Principal parts: try – tried – tried."
@@ -4806,7 +4806,7 @@
           "translationFa": "تلاش کردن",
           "translationEn": "make an effort",
           "faReading": "اِتِمپت",
-          "noteFa": "برای تلاش؛ try on لباس، پوشیدنِ آزمایشی است و جدا توضیح دارد.",
+          "noteFa": "برای تلاش، try on لباس، پوشیدنِ آزمایشی است و جدا توضیح دارد.",
           "noteEn": "For trying as effort, not trying on clothes."
         }
       ]
@@ -4815,7 +4815,7 @@
       "lexemeId": "en:burn",
       "lemma": "burn",
       "normalizedKey": "burn",
-      "translationFa": "سوختن؛ در crash and burn: شکستِ شدید خوردن",
+      "translationFa": "سوختن، در crash and burn: شکستِ شدید خوردن",
       "translationEn": "burn; in crash and burn: fail spectacularly",
       "ipa": "/bɝn/",
       "faReading": "بِرن",
@@ -4855,7 +4855,7 @@
               "burning",
               "بِرنینگ",
               {
-                "fa": "فاعلِ فهمیده‌شده: من؛ سوختن",
+                "fa": "فاعلِ فهمیده‌شده: من، سوختن",
                 "en": "I burning"
               }
             ],
@@ -4864,7 +4864,7 @@
               "burning",
               "بِرنینگ",
               {
-                "fa": "فاعلِ فهمیده‌شده: تو؛ سوختن",
+                "fa": "فاعلِ فهمیده‌شده: تو، سوختن",
                 "en": "you burning"
               }
             ],
@@ -4873,7 +4873,7 @@
               "burning",
               "بِرنینگ",
               {
-                "fa": "فاعلِ فهمیده‌شده: او؛ سوختن",
+                "fa": "فاعلِ فهمیده‌شده: او، سوختن",
                 "en": "he/she/it burning"
               }
             ],
@@ -4882,7 +4882,7 @@
               "burning",
               "بِرنینگ",
               {
-                "fa": "فاعلِ فهمیده‌شده: ما؛ سوختن",
+                "fa": "فاعلِ فهمیده‌شده: ما، سوختن",
                 "en": "we burning"
               }
             ],
@@ -4891,7 +4891,7 @@
               "burning",
               "بِرنینگ",
               {
-                "fa": "فاعلِ فهمیده‌شده: شما؛ سوختن",
+                "fa": "فاعلِ فهمیده‌شده: شما، سوختن",
                 "en": "you burning"
               }
             ],
@@ -4900,13 +4900,13 @@
               "burning",
               "بِرنینگ",
               {
-                "fa": "فاعلِ فهمیده‌شده: آن‌ها؛ سوختن",
+                "fa": "فاعلِ فهمیده‌شده: آن‌ها، سوختن",
                 "en": "they burning"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "این شاهد، شخص/زمان مستقل ندارد. sweep با hide در دامنهٔ tried to هم‌پایه است؛ crash/burn/break با ing فعالیت‌های اسم‌شده‌اند. جدول فقط فاعلِ ممکن را مقایسه می‌کند، نه صرفِ زمانیِ ساختگی.",
+          "introFa": "این شاهد، شخص/زمان مستقل ندارد. sweep با hide در دامنهٔ tried to هم‌پایه است، crash/burn/break با ing فعالیت‌های اسم‌شده‌اند. جدول فقط فاعلِ ممکن را مقایسه می‌کند، نه صرفِ زمانیِ ساختگی.",
           "introEn": "These occurrences have no independent person/tense. Sweep coordinates with hide under tried to; crash/burn/break are nominalized -ing activities. Rows compare possible understood subjects, not invented finite conjugations.",
           "footerFa": "burn – burned/burnt – burned/burnt.",
           "footerEn": "Principal parts: burn – burned/burnt – burned/burnt."
@@ -4918,7 +4918,7 @@
           "translationFa": "شکست خوردن",
           "translationEn": "be unsuccessful",
           "faReading": "فِیل",
-          "noteFa": "در crash and burn تصویرِ شکستِ شدید است؛ نه فقط سوختنِ فیزیکی.",
+          "noteFa": "در crash and burn تصویرِ شکستِ شدید است، نه فقط سوختنِ فیزیکی.",
           "noteEn": "For crash and burn as major failure, not just combustion."
         }
       ]
@@ -4927,7 +4927,7 @@
       "lexemeId": "en:break",
       "lemma": "break",
       "normalizedKey": "break",
-      "translationFa": "شکستن؛ از هم پاشیدن",
+      "translationFa": "شکستن، از هم پاشیدن",
       "translationEn": "break; fall apart",
       "ipa": "/breɪk/",
       "faReading": "برِیک",
@@ -4967,7 +4967,7 @@
               "breaking",
               "برِیکینگ",
               {
-                "fa": "فاعلِ فهمیده‌شده: من؛ شکستن",
+                "fa": "فاعلِ فهمیده‌شده: من، شکستن",
                 "en": "I breaking"
               }
             ],
@@ -4976,7 +4976,7 @@
               "breaking",
               "برِیکینگ",
               {
-                "fa": "فاعلِ فهمیده‌شده: تو؛ شکستن",
+                "fa": "فاعلِ فهمیده‌شده: تو، شکستن",
                 "en": "you breaking"
               }
             ],
@@ -4985,7 +4985,7 @@
               "breaking",
               "برِیکینگ",
               {
-                "fa": "فاعلِ فهمیده‌شده: او؛ شکستن",
+                "fa": "فاعلِ فهمیده‌شده: او، شکستن",
                 "en": "he/she/it breaking"
               }
             ],
@@ -4994,7 +4994,7 @@
               "breaking",
               "برِیکینگ",
               {
-                "fa": "فاعلِ فهمیده‌شده: ما؛ شکستن",
+                "fa": "فاعلِ فهمیده‌شده: ما، شکستن",
                 "en": "we breaking"
               }
             ],
@@ -5003,7 +5003,7 @@
               "breaking",
               "برِیکینگ",
               {
-                "fa": "فاعلِ فهمیده‌شده: شما؛ شکستن",
+                "fa": "فاعلِ فهمیده‌شده: شما، شکستن",
                 "en": "you breaking"
               }
             ],
@@ -5012,13 +5012,13 @@
               "breaking",
               "برِیکینگ",
               {
-                "fa": "فاعلِ فهمیده‌شده: آن‌ها؛ شکستن",
+                "fa": "فاعلِ فهمیده‌شده: آن‌ها، شکستن",
                 "en": "they breaking"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "این شاهد، شخص/زمان مستقل ندارد. sweep با hide در دامنهٔ tried to هم‌پایه است؛ crash/burn/break با ing فعالیت‌های اسم‌شده‌اند. جدول فقط فاعلِ ممکن را مقایسه می‌کند، نه صرفِ زمانیِ ساختگی.",
+          "introFa": "این شاهد، شخص/زمان مستقل ندارد. sweep با hide در دامنهٔ tried to هم‌پایه است، crash/burn/break با ing فعالیت‌های اسم‌شده‌اند. جدول فقط فاعلِ ممکن را مقایسه می‌کند، نه صرفِ زمانیِ ساختگی.",
           "introEn": "These occurrences have no independent person/tense. Sweep coordinates with hide under tried to; crash/burn/break are nominalized -ing activities. Rows compare possible understood subjects, not invented finite conjugations.",
           "footerFa": "break – broke – broken.",
           "footerEn": "Principal parts: break – broke – broken."
@@ -5030,7 +5030,7 @@
           "translationFa": "از هم پاشیدن",
           "translationEn": "break down under pressure",
           "faReading": "کِلَپس",
-          "noteFa": "برای breaking اسم‌شده در شبکهٔ فشارِ عاطفی؛ فعلِ واژه‌نامه‌ای آمده است.",
+          "noteFa": "برای breaking اسم‌شده در شبکهٔ فشارِ عاطفی، فعلِ واژه‌نامه‌ای آمده است.",
           "noteEn": "For nominalized breaking in the emotional-pressure image; dictionary-form verb."
         }
       ]
@@ -5039,7 +5039,7 @@
       "lexemeId": "en:can",
       "lemma": "can",
       "normalizedKey": "can",
-      "translationFa": "توانستن؛ امکان داشتن",
+      "translationFa": "توانستن، امکان داشتن",
       "translationEn": "can; ability or possibility",
       "ipa": "/kæn/",
       "faReading": "کَن",
@@ -5073,7 +5073,7 @@
       "lexemeId": "en:part",
       "lemma": "part",
       "normalizedKey": "part",
-      "translationFa": "بخش؛ قسمت",
+      "translationFa": "بخش، قسمت",
       "translationEn": "part; section",
       "ipa": "/pɑrt/",
       "faReading": "پارت",
@@ -5099,7 +5099,7 @@
       "lexemeId": "en:story",
       "lemma": "story",
       "normalizedKey": "story",
-      "translationFa": "داستان؛ سرگذشت",
+      "translationFa": "داستان، سرگذشت",
       "translationEn": "story; account of events",
       "ipa": "/ˈstɔri/",
       "faReading": "اِستوری",
@@ -5115,10 +5115,10 @@
       "synonyms": [
         {
           "text": "account",
-          "translationFa": "روایت؛ شرح",
+          "translationFa": "روایت، شرح",
           "translationEn": "a description of events",
           "faReading": "اِکاونت",
-          "noteFa": "واقع‌گراتر از داستانِ تخیلی است؛ روایتِ شخصی را می‌رساند.",
+          "noteFa": "واقع‌گراتر از داستانِ تخیلی است، روایتِ شخصی را می‌رساند.",
           "noteEn": "Suggests an account of events rather than necessarily fiction."
         }
       ]
@@ -5127,7 +5127,7 @@
       "lexemeId": "en:glory",
       "lemma": "glory",
       "normalizedKey": "glory",
-      "translationFa": "شکوه؛ افتخار؛ در بافت شهرت",
+      "translationFa": "شکوه، افتخار، در بافت شهرت",
       "translationEn": "glory; honor; in context public acclaim",
       "ipa": "/ˈɡlɔri/",
       "faReading": "گلوری",
@@ -5146,7 +5146,7 @@
           "translationFa": "شهرت",
           "translationEn": "being widely known",
           "faReading": "فِیم",
-          "noteFa": "برای پنهان شدن پشتِ شهرت؛ glory می‌تواند شکوه/افتخار هم باشد.",
+          "noteFa": "برای پنهان شدن پشتِ شهرت، glory می‌تواند شکوه/افتخار هم باشد.",
           "noteEn": "For hiding behind fame; glory also includes splendor/honor."
         }
       ]
@@ -5155,7 +5155,7 @@
       "lexemeId": "en:sweep",
       "lemma": "sweep",
       "normalizedKey": "sweep",
-      "translationFa": "جارو کردن؛ کنار زدن",
+      "translationFa": "جارو کردن، کنار زدن",
       "translationEn": "sweep; clear with a brush; move aside",
       "ipa": "/swiːp/",
       "faReading": "اسویپ",
@@ -5195,7 +5195,7 @@
               "sweep",
               "اسویپ",
               {
-                "fa": "فاعلِ فهمیده‌شده: من؛ جارو کردن",
+                "fa": "فاعلِ فهمیده‌شده: من، جارو کردن",
                 "en": "I sweep"
               }
             ],
@@ -5204,7 +5204,7 @@
               "sweep",
               "اسویپ",
               {
-                "fa": "فاعلِ فهمیده‌شده: تو؛ جارو کردن",
+                "fa": "فاعلِ فهمیده‌شده: تو، جارو کردن",
                 "en": "you sweep"
               }
             ],
@@ -5213,7 +5213,7 @@
               "sweep",
               "اسویپ",
               {
-                "fa": "فاعلِ فهمیده‌شده: او؛ جارو کردن",
+                "fa": "فاعلِ فهمیده‌شده: او، جارو کردن",
                 "en": "he/she/it sweep"
               }
             ],
@@ -5222,7 +5222,7 @@
               "sweep",
               "اسویپ",
               {
-                "fa": "فاعلِ فهمیده‌شده: ما؛ جارو کردن",
+                "fa": "فاعلِ فهمیده‌شده: ما، جارو کردن",
                 "en": "we sweep"
               }
             ],
@@ -5231,7 +5231,7 @@
               "sweep",
               "اسویپ",
               {
-                "fa": "فاعلِ فهمیده‌شده: شما؛ جارو کردن",
+                "fa": "فاعلِ فهمیده‌شده: شما، جارو کردن",
                 "en": "you sweep"
               }
             ],
@@ -5240,13 +5240,13 @@
               "sweep",
               "اسویپ",
               {
-                "fa": "فاعلِ فهمیده‌شده: آن‌ها؛ جارو کردن",
+                "fa": "فاعلِ فهمیده‌شده: آن‌ها، جارو کردن",
                 "en": "they sweep"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "این شاهد، شخص/زمان مستقل ندارد. sweep با hide در دامنهٔ tried to هم‌پایه است؛ crash/burn/break با ing فعالیت‌های اسم‌شده‌اند. جدول فقط فاعلِ ممکن را مقایسه می‌کند، نه صرفِ زمانیِ ساختگی.",
+          "introFa": "این شاهد، شخص/زمان مستقل ندارد. sweep با hide در دامنهٔ tried to هم‌پایه است، crash/burn/break با ing فعالیت‌های اسم‌شده‌اند. جدول فقط فاعلِ ممکن را مقایسه می‌کند، نه صرفِ زمانیِ ساختگی.",
           "introEn": "These occurrences have no independent person/tense. Sweep coordinates with hide under tried to; crash/burn/break are nominalized -ing activities. Rows compare possible understood subjects, not invented finite conjugations.",
           "footerFa": "sweep – swept – swept.",
           "footerEn": "Principal parts: sweep – swept – swept."
@@ -5255,10 +5255,10 @@
       "synonyms": [
         {
           "text": "brush",
-          "translationFa": "کنار زدن؛ جارو کردن",
+          "translationFa": "کنار زدن، جارو کردن",
           "translationEn": "move aside with a sweeping motion",
           "faReading": "براش",
-          "noteFa": "برای استعارهٔ پنهان/کنار زدن؛ brush it aside با under the table یکسان نیست.",
+          "noteFa": "برای استعارهٔ پنهان/کنار زدن، brush it aside با under the table یکسان نیست.",
           "noteEn": "For brushing aside figuratively; syntax differs from under the table."
         }
       ]
@@ -5329,7 +5329,7 @@
       "lexemeId": "en:accident",
       "lemma": "accident",
       "normalizedKey": "accident",
-      "translationFa": "حادثه؛ در بافت اتفاقی ناخواسته",
+      "translationFa": "حادثه، در بافت اتفاقی ناخواسته",
       "translationEn": "accident; an unintended event",
       "ipa": "/ˈæksɪdənt/",
       "faReading": "اَکسیدِنت",
@@ -5347,7 +5347,7 @@
       "lexemeId": "en:person",
       "lemma": "person",
       "normalizedKey": "person",
-      "translationFa": "شخص؛ فرد",
+      "translationFa": "شخص، فرد",
       "translationEn": "person; a human being",
       "ipa": "/ˈpɝsən/",
       "faReading": "پِرسِن",
@@ -5478,7 +5478,7 @@
           "translationFa": "از کنار گذشتن",
           "translationEn": "move past something",
           "faReading": "گو پَست",
-          "noteFa": "برای passing an accident؛ نوعِ حرکت پیاده/سواره تعیین نشده است.",
+          "noteFa": "برای passing an accident، نوعِ حرکت پیاده/سواره تعیین نشده است.",
           "noteEn": "For passing an accident without specifying walking or driving."
         }
       ]
@@ -5487,7 +5487,7 @@
       "lexemeId": "en:check",
       "lemma": "check",
       "normalizedKey": "check",
-      "translationFa": "بررسی کردن؛ در check on: جویای حال شدن",
+      "translationFa": "بررسی کردن، در check on: جویای حال شدن",
       "translationEn": "check; inspect; check on: see if someone is all right",
       "ipa": "/tʃɛk/",
       "faReading": "چِک",
@@ -5578,7 +5578,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در شرطِ if هم با ارجاع به آینده، حال ساده می‌آید؛ get با توجه به مکمل هم شدن و هم کنار آمدن معنا می‌دهد.",
+          "introFa": "در شرطِ if هم با ارجاع به آینده، حال ساده می‌آید، get با توجه به مکمل هم شدن و هم کنار آمدن معنا می‌دهد.",
           "introEn": "Future-referring if-clauses also use present simple; get means become or get along depending on its complement.",
           "footerFa": "check – checked – checked.",
           "footerEn": "Principal parts: check – checked – checked."
@@ -5590,7 +5590,7 @@
           "translationFa": "جویا شدن",
           "translationEn": "ask to find out how someone is",
           "faReading": "اینکوایِر",
-          "noteFa": "در check on a person؛ inquire about someone ساختِ جایگزین است.",
+          "noteFa": "در check on a person، inquire about someone ساختِ جایگزین است.",
           "noteEn": "For check on a person; use inquire about someone."
         }
       ]
@@ -5617,7 +5617,7 @@
       "lexemeId": "en:free",
       "lemma": "free",
       "normalizedKey": "free",
-      "translationFa": "رایگان؛ بی‌هزینه",
+      "translationFa": "رایگان، بی‌هزینه",
       "translationEn": "free; without charge",
       "ipa": "/friː/",
       "faReading": "فری",
@@ -5635,14 +5635,14 @@
           "translationFa": "رایگان",
           "translationEn": "provided without payment",
           "faReading": "کامپلی‌مِنتِری",
-          "noteFa": "برای free show؛ رسمی‌تر و مربوط به هزینه است، نه آزادی.",
+          "noteFa": "برای free show، رسمی‌تر و مربوط به هزینه است، نه آزادی.",
           "noteEn": "For free show; formal and about cost, not liberty."
         }
       ],
       "antonyms": [
         {
           "text": "paid",
-          "translationFa": "پولی؛ نیازمند پرداخت",
+          "translationFa": "پولی، نیازمند پرداخت",
           "translationEn": "requiring payment",
           "faReading": "پِید",
           "noteFa": "در تقابلِ نمایشِ رایگان/پولی.",
@@ -5654,7 +5654,7 @@
       "lexemeId": "en:constantly",
       "lemma": "constantly",
       "normalizedKey": "constantly",
-      "translationFa": "مدام؛ پیوسته",
+      "translationFa": "مدام، پیوسته",
       "translationEn": "constantly; continually",
       "ipa": "/ˈkɑnstəntli/",
       "faReading": "کانستِنتلی",
@@ -5672,7 +5672,7 @@
           "translationFa": "مدام",
           "translationEn": "repeatedly or continuously",
           "faReading": "کِنتینیوِلی",
-          "noteFa": "ممکن است تکرار با وقفه داشته باشد؛ constantly پیوستگی را پررنگ می‌کند.",
+          "noteFa": "ممکن است تکرار با وقفه داشته باشد، constantly پیوستگی را پررنگ می‌کند.",
           "noteEn": "May allow interruptions; constantly stresses persistence."
         }
       ]
@@ -5733,7 +5733,7 @@
       "lexemeId": "en:crash",
       "lemma": "crash",
       "normalizedKey": "crash",
-      "translationFa": "از کار افتادن؛ سقوط یا برخورد شدید",
+      "translationFa": "از کار افتادن، سقوط یا برخورد شدید",
       "translationEn": "crash; fail suddenly; collide",
       "ipa": "/kræʃ/",
       "faReading": "کرَش",
@@ -5773,7 +5773,7 @@
               "crashing",
               "کرَشینگ",
               {
-                "fa": "فاعلِ فهمیده‌شده: من؛ از کار افتادن",
+                "fa": "فاعلِ فهمیده‌شده: من، از کار افتادن",
                 "en": "I crashing"
               }
             ],
@@ -5782,7 +5782,7 @@
               "crashing",
               "کرَشینگ",
               {
-                "fa": "فاعلِ فهمیده‌شده: تو؛ از کار افتادن",
+                "fa": "فاعلِ فهمیده‌شده: تو، از کار افتادن",
                 "en": "you crashing"
               }
             ],
@@ -5791,7 +5791,7 @@
               "crashing",
               "کرَشینگ",
               {
-                "fa": "فاعلِ فهمیده‌شده: او؛ از کار افتادن",
+                "fa": "فاعلِ فهمیده‌شده: او، از کار افتادن",
                 "en": "he/she/it crashing"
               }
             ],
@@ -5800,7 +5800,7 @@
               "crashing",
               "کرَشینگ",
               {
-                "fa": "فاعلِ فهمیده‌شده: ما؛ از کار افتادن",
+                "fa": "فاعلِ فهمیده‌شده: ما، از کار افتادن",
                 "en": "we crashing"
               }
             ],
@@ -5809,7 +5809,7 @@
               "crashing",
               "کرَشینگ",
               {
-                "fa": "فاعلِ فهمیده‌شده: شما؛ از کار افتادن",
+                "fa": "فاعلِ فهمیده‌شده: شما، از کار افتادن",
                 "en": "you crashing"
               }
             ],
@@ -5818,13 +5818,13 @@
               "crashing",
               "کرَشینگ",
               {
-                "fa": "فاعلِ فهمیده‌شده: آن‌ها؛ از کار افتادن",
+                "fa": "فاعلِ فهمیده‌شده: آن‌ها، از کار افتادن",
                 "en": "they crashing"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "این شاهد، شخص/زمان مستقل ندارد. sweep با hide در دامنهٔ tried to هم‌پایه است؛ crash/burn/break با ing فعالیت‌های اسم‌شده‌اند. جدول فقط فاعلِ ممکن را مقایسه می‌کند، نه صرفِ زمانیِ ساختگی.",
+          "introFa": "این شاهد، شخص/زمان مستقل ندارد. sweep با hide در دامنهٔ tried to هم‌پایه است، crash/burn/break با ing فعالیت‌های اسم‌شده‌اند. جدول فقط فاعلِ ممکن را مقایسه می‌کند، نه صرفِ زمانیِ ساختگی.",
           "introEn": "These occurrences have no independent person/tense. Sweep coordinates with hide under tried to; crash/burn/break are nominalized -ing activities. Rows compare possible understood subjects, not invented finite conjugations.",
           "footerFa": "crash – crashed – crashed.",
           "footerEn": "Principal parts: crash – crashed – crashed."
@@ -5836,7 +5836,7 @@
           "translationFa": "فروپاشیدن",
           "translationEn": "break down suddenly",
           "faReading": "کِلَپس",
-          "noteFa": "در تصویرِ شکست و فروپاشی؛ نه لزوماً برخوردِ خودرو.",
+          "noteFa": "در تصویرِ شکست و فروپاشی، نه لزوماً برخوردِ خودرو.",
           "noteEn": "For figurative breakdown, not necessarily a vehicle collision."
         }
       ]
@@ -5845,7 +5845,7 @@
       "lexemeId": "en:alone",
       "lemma": "alone",
       "normalizedKey": "alone",
-      "translationFa": "تنها؛ بی‌همراه",
+      "translationFa": "تنها، بی‌همراه",
       "translationEn": "alone; without others",
       "ipa": "/əˈloʊn/",
       "faReading": "اِلون",
@@ -5872,7 +5872,7 @@
       "lexemeId": "en:talk",
       "lemma": "talk",
       "normalizedKey": "talk",
-      "translationFa": "حرف زدن؛ صحبت کردن",
+      "translationFa": "حرف زدن، صحبت کردن",
       "translationEn": "talk; speak",
       "ipa": "/tɔk/",
       "faReading": "تاک",
@@ -5912,7 +5912,7 @@
               "to talk",
               "تِ تاک",
               {
-                "fa": "فاعلِ فهمیده‌شده: من؛ حرف زدن",
+                "fa": "فاعلِ فهمیده‌شده: من، حرف زدن",
                 "en": "I to talk"
               }
             ],
@@ -5921,7 +5921,7 @@
               "to talk",
               "تِ تاک",
               {
-                "fa": "فاعلِ فهمیده‌شده: تو؛ حرف زدن",
+                "fa": "فاعلِ فهمیده‌شده: تو، حرف زدن",
                 "en": "you to talk"
               }
             ],
@@ -5930,7 +5930,7 @@
               "to talk",
               "تِ تاک",
               {
-                "fa": "فاعلِ فهمیده‌شده: او؛ حرف زدن",
+                "fa": "فاعلِ فهمیده‌شده: او، حرف زدن",
                 "en": "he/she/it to talk"
               }
             ],
@@ -5939,7 +5939,7 @@
               "to talk",
               "تِ تاک",
               {
-                "fa": "فاعلِ فهمیده‌شده: ما؛ حرف زدن",
+                "fa": "فاعلِ فهمیده‌شده: ما، حرف زدن",
                 "en": "we to talk"
               }
             ],
@@ -5948,7 +5948,7 @@
               "to talk",
               "تِ تاک",
               {
-                "fa": "فاعلِ فهمیده‌شده: شما؛ حرف زدن",
+                "fa": "فاعلِ فهمیده‌شده: شما، حرف زدن",
                 "en": "you to talk"
               }
             ],
@@ -5957,13 +5957,13 @@
               "to talk",
               "تِ تاک",
               {
-                "fa": "فاعلِ فهمیده‌شده: آن‌ها؛ حرف زدن",
+                "fa": "فاعلِ فهمیده‌شده: آن‌ها، حرف زدن",
                 "en": "they to talk"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "این شاهد، شخص/زمان مستقل ندارد. sweep با hide در دامنهٔ tried to هم‌پایه است؛ crash/burn/break با ing فعالیت‌های اسم‌شده‌اند. جدول فقط فاعلِ ممکن را مقایسه می‌کند، نه صرفِ زمانیِ ساختگی.",
+          "introFa": "این شاهد، شخص/زمان مستقل ندارد. sweep با hide در دامنهٔ tried to هم‌پایه است، crash/burn/break با ing فعالیت‌های اسم‌شده‌اند. جدول فقط فاعلِ ممکن را مقایسه می‌کند، نه صرفِ زمانیِ ساختگی.",
           "introEn": "These occurrences have no independent person/tense. Sweep coordinates with hide under tried to; crash/burn/break are nominalized -ing activities. Rows compare possible understood subjects, not invented finite conjugations.",
           "footerFa": "talk – talked – talked.",
           "footerEn": "Principal parts: talk – talked – talked."
@@ -5975,7 +5975,7 @@
           "translationFa": "حرف زدن",
           "translationEn": "use words orally",
           "faReading": "اسپیک",
-          "noteFa": "speak کمی رسمی‌تر است؛ هر هم‌آیندِ talk را نمی‌گیرد.",
+          "noteFa": "speak کمی رسمی‌تر است، هر هم‌آیندِ talk را نمی‌گیرد.",
           "noteEn": "Slightly more formal and not interchangeable in every construction."
         }
       ]
@@ -5984,7 +5984,7 @@
       "lexemeId": "en:burden",
       "lemma": "burden",
       "normalizedKey": "burden",
-      "translationFa": "بار؛ مایهٔ زحمت و فشار",
+      "translationFa": "بار، مایهٔ زحمت و فشار",
       "translationEn": "burden; a heavy responsibility or strain",
       "ipa": "/ˈbɝdən/",
       "faReading": "بِردِن",
@@ -6000,10 +6000,10 @@
       "synonyms": [
         {
           "text": "load",
-          "translationFa": "بار؛ فشار",
+          "translationFa": "بار، فشار",
           "translationEn": "something difficult to carry or bear",
           "faReading": "لود",
-          "noteFa": "در حسِ فشار استعاری است؛ شخص واقعاً بارِ بی‌ارزش نیست.",
+          "noteFa": "در حسِ فشار استعاری است، شخص واقعاً بارِ بی‌ارزش نیست.",
           "noteEn": "Figurative pressure, not a judgment that a person is worthless."
         }
       ]
@@ -6012,7 +6012,7 @@
       "lexemeId": "en:add",
       "lemma": "add",
       "normalizedKey": "add",
-      "translationFa": "اضافه کردن؛ افزودن",
+      "translationFa": "اضافه کردن، افزودن",
       "translationEn": "add; increase by including more",
       "ipa": "/æd/",
       "faReading": "اَد",
@@ -6052,7 +6052,7 @@
               "to add",
               "تِ اَد",
               {
-                "fa": "فاعلِ فهمیده‌شده: من؛ اضافه کردن",
+                "fa": "فاعلِ فهمیده‌شده: من، اضافه کردن",
                 "en": "I to add"
               }
             ],
@@ -6061,7 +6061,7 @@
               "to add",
               "تِ اَد",
               {
-                "fa": "فاعلِ فهمیده‌شده: تو؛ اضافه کردن",
+                "fa": "فاعلِ فهمیده‌شده: تو، اضافه کردن",
                 "en": "you to add"
               }
             ],
@@ -6070,7 +6070,7 @@
               "to add",
               "تِ اَد",
               {
-                "fa": "فاعلِ فهمیده‌شده: او؛ اضافه کردن",
+                "fa": "فاعلِ فهمیده‌شده: او، اضافه کردن",
                 "en": "he/she/it to add"
               }
             ],
@@ -6079,7 +6079,7 @@
               "to add",
               "تِ اَد",
               {
-                "fa": "فاعلِ فهمیده‌شده: ما؛ اضافه کردن",
+                "fa": "فاعلِ فهمیده‌شده: ما، اضافه کردن",
                 "en": "we to add"
               }
             ],
@@ -6088,7 +6088,7 @@
               "to add",
               "تِ اَد",
               {
-                "fa": "فاعلِ فهمیده‌شده: شما؛ اضافه کردن",
+                "fa": "فاعلِ فهمیده‌شده: شما، اضافه کردن",
                 "en": "you to add"
               }
             ],
@@ -6097,13 +6097,13 @@
               "to add",
               "تِ اَد",
               {
-                "fa": "فاعلِ فهمیده‌شده: آن‌ها؛ اضافه کردن",
+                "fa": "فاعلِ فهمیده‌شده: آن‌ها، اضافه کردن",
                 "en": "they to add"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "این شاهد، شخص/زمان مستقل ندارد. sweep با hide در دامنهٔ tried to هم‌پایه است؛ crash/burn/break با ing فعالیت‌های اسم‌شده‌اند. جدول فقط فاعلِ ممکن را مقایسه می‌کند، نه صرفِ زمانیِ ساختگی.",
+          "introFa": "این شاهد، شخص/زمان مستقل ندارد. sweep با hide در دامنهٔ tried to هم‌پایه است، crash/burn/break با ing فعالیت‌های اسم‌شده‌اند. جدول فقط فاعلِ ممکن را مقایسه می‌کند، نه صرفِ زمانیِ ساختگی.",
           "introEn": "These occurrences have no independent person/tense. Sweep coordinates with hide under tried to; crash/burn/break are nominalized -ing activities. Rows compare possible understood subjects, not invented finite conjugations.",
           "footerFa": "add – added – added.",
           "footerEn": "Principal parts: add – added – added."
@@ -6115,7 +6115,7 @@
           "translationFa": "افزایش دادن",
           "translationEn": "make an amount greater",
           "faReading": "اینکریس",
-          "noteFa": "در add to concern افزایش نگرانی است؛ جایگزینی ساختاری می‌خواهد.",
+          "noteFa": "در add to concern افزایش نگرانی است، جایگزینی ساختاری می‌خواهد.",
           "noteEn": "For add to concern: increase concern; the construction changes."
         }
       ]
@@ -6124,7 +6124,7 @@
       "lexemeId": "en:concern",
       "lemma": "concern",
       "normalizedKey": "concern",
-      "translationFa": "نگرانی؛ دلواپسی",
+      "translationFa": "نگرانی، دلواپسی",
       "translationEn": "concern; worry",
       "ipa": "/kənˈsɝn/",
       "faReading": "کِنسِرن",
@@ -6143,7 +6143,7 @@
           "translationFa": "نگرانی",
           "translationEn": "an anxious feeling",
           "faReading": "وِری",
-          "noteFa": "کاربردِ اسمی؛ worry فعل در همین آهنگ کارت ندارد.",
+          "noteFa": "کاربردِ اسمی، worry فعل در همین آهنگ کارت ندارد.",
           "noteEn": "Noun use, not a verbal relation."
         }
       ]
@@ -6152,7 +6152,7 @@
       "lexemeId": "en:already",
       "lemma": "already",
       "normalizedKey": "already",
-      "translationFa": "از قبل؛ همین حالا",
+      "translationFa": "از قبل، همین حالا",
       "translationEn": "already; before now",
       "ipa": "/ɔlˈrɛdi/",
       "faReading": "آلرِدی",
@@ -6170,7 +6170,7 @@
           "translationFa": "تا همین حالا",
           "translationEn": "before or at the present time",
           "faReading": "بای ناو",
-          "noteFa": "گروهِ قیدی برای already got؛ گاهی جابه‌جاییِ جایگاه لازم است.",
+          "noteFa": "گروهِ قیدی برای already got، گاهی جابه‌جاییِ جایگاه لازم است.",
           "noteEn": "Adverbial phrase for already got; placement may change."
         }
       ]
@@ -6197,7 +6197,7 @@
       "lexemeId": "en:someone",
       "lemma": "someone",
       "normalizedKey": "someone",
-      "translationFa": "کسی؛ یک نفر",
+      "translationFa": "کسی، یک نفر",
       "translationEn": "someone; an unspecified person",
       "ipa": "/ˈsʌmˌwʌn/",
       "faReading": "سام‌وان",
@@ -6214,7 +6214,7 @@
       "lexemeId": "en:hurt",
       "lemma": "hurt",
       "normalizedKey": "hurt",
-      "translationFa": "درد کشیدن؛ آزرده بودن",
+      "translationFa": "درد کشیدن، آزرده بودن",
       "translationEn": "hurt; feel pain; be distressed",
       "ipa": "/hɝt/",
       "faReading": "هِرت",
@@ -6317,7 +6317,7 @@
           "translationFa": "رنج کشیدن",
           "translationEn": "experience pain or distress",
           "faReading": "سافِر",
-          "noteFa": "برای hurt ناگذرا؛ برای hurt someone از cause pain استفاده می‌شود.",
+          "noteFa": "برای hurt ناگذرا، برای hurt someone از cause pain استفاده می‌شود.",
           "noteEn": "For intransitive hurt; transitive hurt means cause pain."
         }
       ]
@@ -6326,7 +6326,7 @@
       "lexemeId": "en:certain",
       "lemma": "certain",
       "normalizedKey": "certain",
-      "translationFa": "مطمئن؛ یقین‌دار",
+      "translationFa": "مطمئن، یقین‌دار",
       "translationEn": "certain; sure",
       "ipa": "/ˈsɝtən/",
       "faReading": "سِرتِن",
@@ -6359,7 +6359,7 @@
       "lexemeId": "en:lost",
       "lemma": "lost",
       "normalizedKey": "lost",
-      "translationFa": "سرگشته؛ راه‌گم‌کرده",
+      "translationFa": "سرگشته، راه‌گم‌کرده",
       "translationEn": "lost; unable to find a way; figuratively confused",
       "ipa": "/lɔst/",
       "faReading": "لاست",
@@ -6392,7 +6392,7 @@
       "titleFa": "«my story» و «my mind and me»",
       "titleEn": "My, me and singular they: the complete paradigm",
       "bodyFa": "در «I tried to hide in the glory» و «a part to my story» کلمهٔ my مالکیت را نشان می‌دهد و در «My mind and me» هم پیش از mind آمده. در «Don't wanna add to concern I know they already got» ضمیرِ they به آدم‌های اطراف برمی‌گردد، نه به راوی. در «Never check on the passenger, they just want the free show» هم they همان تماشاگرهاست. جدولِ پایین همهٔ شخص‌ها را کنار هم می‌گذارد.",
-      "bodyEn": "In «I tried to hide in the glory» and «a part to my story», my marks possession, as it does before mind in «My mind and me». In «Don't wanna add to concern I know they already got», they points at the people around her, not at the singer. In «Never check on the passenger, they just want the free show», they are the onlookers. The table below lines the forms up.",
+      "bodyEn": "In “I tried to hide in the glory” and “a part to my story”, my marks possession, as it does before mind in “My mind and me”. In “Don't wanna add to concern I know they already got”, they points at the people around her, not at the singer. In “Never check on the passenger, they just want the free show”, they are the onlookers. The table below lines the forms up.",
       "example": {
         "text": "If someone calls, tell them I will listen.",
         "translationFa": "اگر کسی زنگ زد، به او بگو گوش خواهم داد.",
@@ -6435,7 +6435,7 @@
       "check": {
         "promptFa": "If somebody comes, they is … معیار است؟",
         "promptEn": "Is If somebody comes, they is … standard?",
-        "answerFa": "نه؛ they are.",
+        "answerFa": "نه، they are.",
         "answerEn": "No; they are."
       },
       "tables": [
@@ -6553,13 +6553,13 @@
               "theirs",
               "themselves",
               {
-                "fa": "آن‌ها؛ نیز they مفرد برای شخص با جنسیت نامشخص",
+                "fa": "آن‌ها، نیز they مفرد برای شخص با جنسیت نامشخص",
                 "en": "they; also singular gender-neutral they"
               }
             ]
           ],
           "rowHeader": true,
-          "footerFa": "صفت ملکی قبل از اسم می‌آید؛ ضمیر ملکی مستقل است. برای it ضمیر ملکی مستقل معمولاً به کار نمی‌رود. yourself با you مفرد و yourselves با you جمع است. ضمیر انعکاسی می‌تواند تأکیدی هم باشد: You did it yourself. I’m / you’re / it’s ترکیب ضمیر و فعل‌اند، نه ضمیر تازه.",
+          "footerFa": "صفت ملکی قبل از اسم می‌آید، ضمیر ملکی مستقل است. برای it ضمیر ملکی مستقل معمولاً به کار نمی‌رود. yourself با you مفرد و yourselves با you جمع است. ضمیر انعکاسی می‌تواند تأکیدی هم باشد: You did it yourself. I’m / you’re / it’s ترکیب ضمیر و فعل‌اند، نه ضمیر تازه.",
           "footerEn": "Possessive determiners precede nouns; possessive pronouns stand alone. Independent possessive its is normally avoided. Yourself is singular and yourselves plural. A reflexive can also be intensive: You did it yourself. I’m / you’re / it’s combine pronoun and verb."
         }
       ]
@@ -6572,7 +6572,7 @@
       "titleFa": "«Wanna hear» و «Tryna fight»",
       "titleEn": "Wanna and tryna: want to versus trying to",
       "bodyFa": "در «Wanna hear a part to my story?» کلمهٔ wanna صورتِ گفتاریِ want to است و جمله از یک پرسشِ کامل شروع می‌شود: do you want to hear. در «Tryna fight somethin' that my eyes can't see» هم tryna همان trying to است و بعد از I'm، حال استمراری را کامل می‌کند. somethin’ هم something است. این کوتاه‌شدن‌ها لحنِ صمیمی می‌سازند و در نوشتارِ رسمی کامل نوشته می‌شوند.",
-      "bodyEn": "In «Wanna hear a part to my story?», wanna is spoken want to, and the question starts from a full frame: do you want to hear. In «Tryna fight somethin' that my eyes can't see», tryna is trying to, completing the continuous after I'm, and somethin' is something. These shortenings set the intimate tone; formal writing spells them out.",
+      "bodyEn": "In “Wanna hear a part to my story?”, wanna is spoken want to, and the question starts from a full frame: do you want to hear. In “Tryna fight somethin' that my eyes can't see”, tryna is trying to, completing the continuous after I'm, and somethin' is something. These shortenings set the intimate tone; formal writing spells them out.",
       "example": {
         "text": "I am trying to understand something I cannot see.",
         "translationFa": "دارم سعی می‌کنم چیزی را که نمی‌بینم بفهمم.",
@@ -6604,7 +6604,7 @@
       "titleFa": "«a part to my story»",
       "titleEn": "A part to my story: prose part of",
       "bodyFa": "در «Wanna hear a part to my story?» منبع a part to my story دارد. در نثرِ معیار معمول‌تر a part of my story است و to لحنِ گفتاری به جمله می‌دهد. part اینجا یعنی بخشی از یک روایت، نه نقشِ نمایشی. در فارسی «یه تیکه از قصهٔ من» همان را می‌گوید و به «یک بخش به داستانم» ترجمه نمی‌شود.",
-      "bodyEn": "In «Wanna hear a part to my story?», the source has a part to my story; standard prose prefers a part of my story, and the to adds a spoken feel. Part here means a piece of a narrative, not a stage role. Persian «یه تیکه از قصهٔ من» is the match.",
+      "bodyEn": "In “Wanna hear a part to my story?”, the source has a part to my story; standard prose prefers a part of my story, and the to adds a spoken feel. Part here means a piece of a narrative, not a stage role. Persian “یه تیکه از قصهٔ من” is the match.",
       "example": {
         "text": "Would you like to hear a part of my story?",
         "translationFa": "دوست داری بخشی از سرگذشتم را بشنوی؟",
@@ -6618,7 +6618,7 @@
       "check": {
         "promptFa": "to پیش از my story مصدر است؟",
         "promptEn": "Is to before my story an infinitive marker?",
-        "answerFa": "نه؛ حرف اضافهٔ متن است.",
+        "answerFa": "نه، حرف اضافهٔ متن است.",
         "answerEn": "No; it is the source’s preposition."
       }
     },
@@ -6630,7 +6630,7 @@
       "titleFa": "«I tried to hide» و «sweep it»",
       "titleEn": "Tried to hide and sweep",
       "bodyFa": "در «I tried to hide in the glory» فعل tried گذشتهٔ try است و بعدش مصدرِ to hide می‌آید. در «And sweep it under the table» فعلِ sweep بدون to آمده، چون با hide هم‌پایه است و هر دو زیرِ tried to قرار دارند. یعنی: tried to hide and tried to sweep. در فارسی «سعی کردم قایم شم و بفرستمش زیرِ فرش» همین هم‌پایگی را نگه می‌دارد.",
-      "bodyEn": "In «I tried to hide in the glory», tried is the past of try and takes the infinitive to hide. In «And sweep it under the table», sweep comes without to because it is parallel with hide under the same tried to: tried to hide and tried to sweep. Persian «سعی کردم قایم شم و بفرستمش» keeps the pairing.",
+      "bodyEn": "In “I tried to hide in the glory”, tried is the past of try and takes the infinitive to hide. In “And sweep it under the table”, sweep comes without to because it is parallel with hide under the same tried to: tried to hide and tried to sweep. Persian “سعی کردم قایم شم و بفرستمش” keeps the pairing.",
       "example": {
         "text": "She tried to hide the letter and leave quietly.",
         "translationFa": "سعی کرد نامه را پنهان کند و آرام برود.",
@@ -6645,7 +6645,7 @@
       "check": {
         "promptFa": "tried to hid معیار است؟",
         "promptEn": "Is tried to hid standard?",
-        "answerFa": "نه؛ tried to hide.",
+        "answerFa": "نه، tried to hide.",
         "answerEn": "No; tried to hide."
       }
     },
@@ -6657,7 +6657,7 @@
       "titleFa": "«sweep it under the table»",
       "titleEn": "Sweep it under the table",
       "bodyFa": "در «And sweep it under the table so you would never know» منبع under the table دارد. شکلِ رایج‌ترِ این اصطلاح sweep something under the rug است. هر دو یک معنی دارند: مشکل را پنهان و نادیده گرفتن. it به همان بخشِ دردناکِ قصه برمی‌گردد. در فارسی معادلِ طبیعی‌اش «فرستادن زیرِ فرش» است، نه «زیرِ میز جارو کردن».",
-      "bodyEn": "In «And sweep it under the table so you would never know», the source has under the table; the more common shape of the idiom is sweep something under the rug. Both mean hiding a problem and pretending it is not there. It points back at the painful part of the story. Persian's natural match is «فرستادن زیرِ فرش».",
+      "bodyEn": "In “And sweep it under the table so you would never know”, the source has under the table; the more common shape of the idiom is sweep something under the rug. Both mean hiding a problem and pretending it is not there. It points back at the painful part of the story. Persian's natural match is “فرستادن زیرِ فرش”.",
       "example": {
         "text": "They tried to sweep the mistake under the rug.",
         "translationFa": "سعی کردند اشتباه را پنهان کنند.",
@@ -6671,7 +6671,7 @@
       "check": {
         "promptFa": "آیا معنیِ این سطر الزاماً جارو کردنِ کف است؟",
         "promptEn": "Does this line necessarily describe cleaning a floor?",
-        "answerFa": "نه؛ پنهان کردنِ مشکل است.",
+        "answerFa": "نه، پنهان کردنِ مشکل است.",
         "answerEn": "No; it concerns concealing a problem."
       }
     },
@@ -6683,7 +6683,7 @@
       "titleFa": "«I feel like an accident»",
       "titleEn": "Feel like an accident: being treated as a spectacle",
       "bodyFa": "در «Sometimes I feel like an accident, people look when they're passin' it» راوی خودش را به تصادف تشبیه می‌کند: چیزی که رهگذرها فقط برای تماشا نگاهش می‌کنند. passenger در سطرِ بعد کسی است که داخلِ همان تصادف نشسته و حالش را کسی نمی‌پرسد. فارسی «حس می‌کنم یه تصادفم» و «مسافر» همین دو نقش را نگه می‌دارد.",
-      "bodyEn": "In «Sometimes I feel like an accident, people look when they're passin' it», she compares herself to a crash: something passers-by slow down to look at. Passenger in the next line is the person inside that crash, whose wellbeing nobody asks about. Persian «حس می‌کنم یه تصادفم» and «مسافر» keep both roles.",
+      "bodyEn": "In “Sometimes I feel like an accident, people look when they're passin' it”, she compares herself to a crash: something passers-by slow down to look at. Passenger in the next line is the person inside that crash, whose wellbeing nobody asks about. Persian “حس می‌کنم یه تصادفم” and “مسافر” keep both roles.",
       "example": {
         "text": "She felt like an exhibit rather than a person in the interview.",
         "translationFa": "در مصاحبه حس می‌کرد یک چیزِ نمایشی است نه یک انسان.",
@@ -6710,7 +6710,7 @@
       "titleFa": "«Never check on the passenger»",
       "titleEn": "Check on the passenger",
       "bodyFa": "در «Never check on the passenger, they just want the free show» فعلِ عبارتیِ check on یعنی حالِ کسی را پرسیدن و مطمئن شدن که خوب است. با check a ticket که «بررسی کردن» است فرق دارد. فاعلِ پنهانِ جمله they است: تماشاگرها. never هم جمله را با «هیچ‌وقت» منفی می‌کند. فارسی «حالِ مسافر رو نمی‌پرسن» همین را می‌گوید.",
-      "bodyEn": "In «Never check on the passenger, they just want the free show», the phrasal verb check on means asking after someone to see that they are all right; it differs from check a ticket. The hidden subject is they: the onlookers. Never negates the whole line. Persian «حالِ مسافر رو نمی‌پرسن» is the match.",
+      "bodyEn": "In “Never check on the passenger, they just want the free show”, the phrasal verb check on means asking after someone to see that they are all right; it differs from check a ticket. The hidden subject is they: the onlookers. Never negates the whole line. Persian “حالِ مسافر رو نمی‌پرسن” is the match.",
       "example": {
         "text": "Please check on your colleague after the difficult meeting.",
         "translationFa": "لطفاً پس از جلسهٔ دشوار جویای حال همکارت شو.",
@@ -6724,7 +6724,7 @@
       "check": {
         "promptFa": "show در free show فعل است؟",
         "promptEn": "Is show a verb in free show?",
-        "answerFa": "نه؛ اسم است.",
+        "answerFa": "نه، اسم است.",
         "answerEn": "No; it is a noun."
       }
     },
@@ -6736,7 +6736,7 @@
       "titleFa": "«We don't get along sometimes»",
       "titleEn": "My mind and me: get along",
       "bodyFa": "در «We don't get along sometimes» فعلِ عبارتیِ get along یعنی با هم کنار آمدن. ذهن و خودِ راوی مثل دو نفر شخصیت‌پردازی شده‌اند و همین، جمله را زنده می‌کند. sometimes هم می‌گوید همیشه این‌طور نیست. در فارسی «بعضی وقت‌ها با هم راه نمی‌آیم» طبیعی است. «با هم کنار نمی‌آییم» درست است ولی کتابی‌تر.",
-      "bodyEn": "In «We don't get along sometimes», get along means getting on with someone. Mind and self are personified as two people, which is what makes the line alive. Sometimes keeps it from being always. Persian «بعضی وقت‌ها با هم راه نمی‌آیم» is the spoken version.",
+      "bodyEn": "In “We don't get along sometimes”, get along means getting on with someone. Mind and self are personified as two people, which is what makes the line alive. Sometimes keeps it from being always. Persian “بعضی وقت‌ها با هم راه نمی‌آیم” is the spoken version.",
       "example": {
         "text": "My colleague and I get along even when we disagree.",
         "translationFa": "من و همکارم حتی وقتی مخالفیم با هم کنار می‌آییم.",
@@ -6773,7 +6773,7 @@
       "titleFa": "«it gets hard to breathe»",
       "titleEn": "It gets hard to breathe",
       "bodyFa": "در «And it gets hard to breathe» فعلِ get با صفت یعنی تغییرِ حالت: سخت می‌شود. it فاعلِ صوریِ ساختِ hard to breathe است و تنفس‌کننده از بافت معلوم است. همین ساخت در «It's hard to talk and feel heard» هم هست، آنجا با is. در فارسی هر دو با «سخت می‌شه» و «سخته» می‌آیند و فاعلِ صوری لازم نیست.",
-      "bodyEn": "In «And it gets hard to breathe», get with an adjective marks a change of state: it turns hard. It is the dummy subject of hard to breathe, and the breather comes from context. The same frame appears in «It's hard to talk and feel heard» with is. Persian uses «سخت می‌شه» and «سخته» with no dummy subject.",
+      "bodyEn": "In “And it gets hard to breathe”, get with an adjective marks a change of state: it turns hard. It is the dummy subject of hard to breathe, and the breather comes from context. The same frame appears in “It's hard to talk and feel heard” with is. Persian uses “سخت می‌شه” and “سخته” with no dummy subject.",
       "example": {
         "text": "It gets hard to read when the light fades.",
         "translationFa": "وقتی نور کم می‌شود خواندن سخت می‌شود.",
@@ -6788,7 +6788,7 @@
       "check": {
         "promptFa": "it gets hardly to breathe معیار است؟",
         "promptEn": "Is it gets hardly to breathe standard?",
-        "answerFa": "نه؛ it gets hard to breathe.",
+        "answerFa": "نه، it gets hard to breathe.",
         "answerEn": "No; it gets hard to breathe."
       }
     },
@@ -6800,7 +6800,7 @@
       "titleFa": "«would never know» و «I wouldn't change»",
       "titleEn": "Would never know; wouldn’t change",
       "bodyFa": "در «so you would never know» فعلِ would نتیجهٔ موردنظر از دیدِ تلاشِ گذشته را می‌رساند: پنهان می‌کردم تا نفهمی. در «But I wouldn't change my life» هم wouldn’t یک شرطِ خیالی را در خود دارد: اگر می‌توانستم عوضش کنم، نمی‌کردم. در فارسی همین دو با «که نفهمی» و «عوض نمی‌کردم» می‌آید. would را با will قاطی نکن.",
-      "bodyEn": "In «so you would never know», would carries the intended result seen from the past effort: I hid it so you would not find out. In «But I wouldn't change my life», wouldn't holds an imagined condition: if I could, I would not. Persian keeps both with «که نفهمی» and «عوض نمی‌کردم».",
+      "bodyEn": "In “so you would never know”, would carries the intended result seen from the past effort: I hid it so you would not find out. In “But I wouldn't change my life”, wouldn't holds an imagined condition: if I could, I would not. Persian keeps both with “که نفهمی” and “عوض نمی‌کردم”.",
       "example": {
         "text": "I would not change our friendship, but I would ask for more help.",
         "translationFa": "دوستی‌مان را عوض نمی‌کردم، اما کمک بیشتری می‌خواستم.",
@@ -6828,7 +6828,7 @@
       "titleFa": "«the crashin' and burnin' and breakin'»",
       "titleEn": "All of the crashing and burning and breaking",
       "bodyFa": "در «And all of the crashin' and burnin' and breakin', I know now» حرفِ تعریف the پیش از فهرستِ ing آن‌ها را اسم‌وار می‌کند: آن اتفاق‌ها. crash and burn اصطلاحِ شکستِ سخت است و breaking ازهم‌پاشیدن. سه ing پشتِ سرِ هم ریتمِ فروریختن را می‌سازد. در فارسی «داغون شدن‌ها و سوختن‌ها و شکستن‌ها» همان فهرست و همان ریتم را دارد.",
-      "bodyEn": "In «And all of the crashin' and burnin' and breakin', I know now», the before the list of -ing forms turns them into nouns: those events. Crash and burn is the idiom for a hard failure, and breaking is coming apart. The three in a row build the rhythm of collapse. Persian «داغون شدن‌ها و سوختن‌ها و شکستن‌ها» keeps the list and the rhythm.",
+      "bodyEn": "In “And all of the crashin' and burnin' and breakin', I know now”, the before the list of -ing forms turns them into nouns: those events. Crash and burn is the idiom for a hard failure, and breaking is coming apart. The three in a row build the rhythm of collapse. Persian “داغون شدن‌ها و سوختن‌ها و شکستن‌ها” keeps the list and the rhythm.",
       "example": {
         "text": "After all the planning and waiting, they finally opened the center.",
         "translationFa": "پس از آن همه برنامه‌ریزی و انتظار بالاخره مرکز را باز کردند.",
@@ -6855,7 +6855,7 @@
       "titleFa": "«If somebody sees me like this»",
       "titleEn": "If somebody sees … they won’t feel alone",
       "bodyFa": "در «If somebody sees me like this, then they won't feel alone now» شرط با حالِ ساده آمده (sees) و نتیجه با will. این الگوی شرطِ ممکن است، نه خیالِ محال. somebody مفرد است و sees می‌گیرد، ولی در بندِ نتیجه با they به همان شخص برمی‌گردد. like this یعنی در همین حالِ آشفته. فارسی «اگه یکی منو این‌طوری ببینه، دیگه خودشو تنها حس نمی‌کنه» همین ساخت را با لحنِ گفتاری دارد.",
-      "bodyEn": "In «If somebody sees me like this, then they won't feel alone now», the condition takes the simple present (sees) and the result takes will; this is the open, possible condition, not the unreal one. Somebody is singular and takes sees, but they refers back to that same person in the result. Like this means in this messy state. Persian «اگه یکی منو این‌طوری ببینه...» keeps the frame in spoken form.",
+      "bodyEn": "In “If somebody sees me like this, then they won't feel alone now”, the condition takes the simple present (sees) and the result takes will; this is the open, possible condition, not the unreal one. Somebody is singular and takes sees, but they refers back to that same person in the result. Like this means in this messy state. Persian “اگه یکی منو این‌طوری ببینه...” keeps the frame in spoken form.",
       "example": {
         "text": "If someone reads the note, they will know where to ask for help.",
         "translationFa": "اگر کسی یادداشت را بخواند می‌فهمد کجا کمک بخواهد.",
@@ -6870,7 +6870,7 @@
       "check": {
         "promptFa": "if somebody see معیار است؟",
         "promptEn": "Is if somebody see standard?",
-        "answerFa": "نه؛ if somebody sees.",
+        "answerFa": "نه، if somebody sees.",
         "answerEn": "No; if somebody sees."
       }
     },
@@ -6882,7 +6882,7 @@
       "titleFa": "«to talk and feel heard»",
       "titleEn": "Talk and feel heard",
       "bodyFa": "در «It's hard to talk and feel heard» کلمهٔ heard اسمِ مفعولِ hear است و متممِ feel را می‌سازد: حس کنی شنیده شده‌ای. feel heard با feel happy یک الگو دارد: feel + صفت. در فارسی «شنیده شدن» همین مجهول را می‌رساند و «حس کنی کسی حرفتو می‌فهمه» توضیحش است، نه ترجمهٔ دقیق‌تر.",
-      "bodyEn": "In «It's hard to talk and feel heard», heard is the participle of hear and completes feel: to feel that you have been listened to. Feel heard follows the same pattern as feel happy: feel + adjective. Persian «شنیده شدن» carries the passive, and «حس کنی کسی حرفتو می‌فهمه» is the gloss, not a closer translation.",
+      "bodyEn": "In “It's hard to talk and feel heard”, heard is the participle of hear and completes feel: to feel that you have been listened to. Feel heard follows the same pattern as feel happy: feel + adjective. Persian “شنیده شدن” carries the passive, and “حس کنی کسی حرفتو می‌فهمه” is the gloss, not a closer translation.",
       "example": {
         "text": "People need time to speak and feel heard.",
         "translationFa": "آدم‌ها برای حرف زدن و احساسِ شنیده شدن به زمان نیاز دارند.",
@@ -6896,7 +6896,7 @@
       "check": {
         "promptFa": "heard اینجا گذشتهٔ مستقل است؟",
         "promptEn": "Is heard an independent past-tense verb here?",
-        "answerFa": "نه؛ اسم مفعول در متمم است.",
+        "answerFa": "نه، اسم مفعول در متمم است.",
         "answerEn": "No; it is a participial complement."
       }
     },
@@ -6908,7 +6908,7 @@
       "titleFa": "«feel like a burden» و «add to concern»",
       "titleEn": "Feel like a burden; add to concern",
       "bodyFa": "در «when you always feel like a burden» کلمهٔ burden استعارهٔ بارِ سنگین است و حسِ خودِ راوی را می‌گوید، نه این‌که واقعاً سربارِ کسی باشد. در «Don't wanna add to concern I know they already got» عبارت add to concern یعنی نگرانی را بیشتر کردن. فارسی «حس می‌کنی سرباری» و «به نگرانی‌شون اضافه کنم» همین دو تصویر را با لحنِ گفتاری می‌آورند.",
-      "bodyEn": "In «when you always feel like a burden», burden is a weight metaphor for how she feels, not a claim that she actually is one. In «Don't wanna add to concern I know they already got», add to concern means making the worry bigger. Persian «حس می‌کنی سرباری» and «به نگرانی‌شون اضافه کنم» keep both images in spoken form.",
+      "bodyEn": "In “when you always feel like a burden”, burden is a weight metaphor for how she feels, not a claim that she actually is one. In “Don't wanna add to concern I know they already got”, add to concern means making the worry bigger. Persian “حس می‌کنی سرباری” and “به نگرانی‌شون اضافه کنم” keep both images in spoken form.",
       "example": {
         "text": "Asking a question does not make you a burden.",
         "translationFa": "سؤال پرسیدن تو را باری بر دوش دیگران نمی‌کند.",
@@ -6935,7 +6935,7 @@
       "titleFa": "«concern I know they already got»",
       "titleEn": "Concern I know they already got",
       "bodyFa": "در «Don't wanna add to concern I know they already got» ضمیرِ موصولیِ مفعولی حذف شده: concern that I know they already have. بندِ I know درج‌شده است و وسطِ جمله می‌نشیند تا لحنِ گفتاری بگیرد. got هم در این بافت صورتِ گفتاریِ have است. در فارسی «نگرانی‌ای که از قبل دارن» هم بندِ موصولی را روشن می‌کند و هم لحن را نگه می‌دارد.",
-      "bodyEn": "In «Don't wanna add to concern I know they already got», the object relative pronoun is dropped: concern that I know they already have. I know is a parenthetical clause tucked into the middle, which is what makes it sound spoken. Got is the spoken form of have. Persian «نگرانی‌ای که از قبل دارن» makes the clause clear and keeps the tone.",
+      "bodyEn": "In “Don't wanna add to concern I know they already got”, the object relative pronoun is dropped: concern that I know they already have. I know is a parenthetical clause tucked into the middle, which is what makes it sound spoken. Got is the spoken form of have. Persian “نگرانی‌ای که از قبل دارن” makes the clause clear and keeps the tone.",
       "example": {
         "text": "Do not add to the work that I know they already have.",
         "translationFa": "به کاری که می‌دانم از قبل دارند اضافه نکن.",
@@ -6961,7 +6961,7 @@
       "titleFa": "«if I pull back the curtain»",
       "titleEn": "Pull back the curtain",
       "bodyFa": "در «But if I pull back the curtain, then maybe someone who's hurtin'» عبارت pull back the curtain در اصل کنار زدنِ پردهٔ صحنه است و اینجا آشکار کردنِ تجربهٔ پنهان. با ضمیر، ترتیبِ طبیعی pull it back است، نه pull back it. the curtain مفرد و مشخص است. در فارسی «اگه پرده رو کنار بزنم» همان تصویرِ نمایش را نگه می‌دارد و با سطرِ «نمایشِ مجانی» جفت می‌شود.",
-      "bodyEn": "In «But if I pull back the curtain, then maybe someone who's hurtin'», pull back the curtain is literally opening a stage curtain and here revealing a hidden experience. With a pronoun the natural order is pull it back, never pull back it. The curtain is singular and definite. Persian «اگه پرده رو کنار بزنم» keeps the theatre image and pairs with the free show line.",
+      "bodyEn": "In “But if I pull back the curtain, then maybe someone who's hurtin'”, pull back the curtain is literally opening a stage curtain and here revealing a hidden experience. With a pronoun the natural order is pull it back, never pull back it. The curtain is singular and definite. Persian “اگه پرده رو کنار بزنم” keeps the theatre image and pairs with the free show line.",
       "example": {
         "text": "The article pulls back the curtain on the difficult work behind the event.",
         "translationFa": "مقاله از کارِ دشوارِ پشتِ برنامه پرده برمی‌دارد.",
@@ -6988,7 +6988,7 @@
       "titleFa": "«someone who's hurtin'» و «they're not the only one»",
       "titleEn": "Someone who’s hurting … they’re not …",
       "bodyFa": "در «maybe someone who's hurtin' / Will be a little more certain they're not the only one lost» کلمهٔ who’s یعنی who is و hurting حالِ استمراری است: کسی که همین حالا زخمی است. someone هستهٔ مفردِ will be است، ولی در بندِ بعد با they به همان شخص برمی‌گردد، رسمِ رایجِ انگلیسیِ امروز. در فارسی «یکی که خودش زخمیه» و بعد «فقط خودش گم نشده» همین کار را می‌کند.",
-      "bodyEn": "In «maybe someone who's hurtin' / Will be a little more certain they're not the only one lost», who's is who is and hurting is continuous: someone hurting right now. Someone is the singular head of will be, yet they refers back to that person in the next clause, which is ordinary modern English. Persian follows with «یکی که خودش زخمیه» and «فقط خودش گم نشده».",
+      "bodyEn": "In “maybe someone who's hurtin' / Will be a little more certain they're not the only one lost”, who's is who is and hurting is continuous: someone hurting right now. Someone is the singular head of will be, yet they refers back to that person in the next clause, which is ordinary modern English. Persian follows with “یکی که خودش زخمیه” and “فقط خودش گم نشده”.",
       "example": {
         "text": "Someone who is hurting may need a quiet place to talk.",
         "translationFa": "کسی که رنج می‌کشد شاید به جایی آرام برای حرف زدن نیاز داشته باشد.",
@@ -7003,7 +7003,7 @@
       "check": {
         "promptFa": "who’s hurting = who has hurting؟",
         "promptEn": "Does who’s hurting mean who has hurting?",
-        "answerFa": "نه؛ who is hurting.",
+        "answerFa": "نه، who is hurting.",
         "answerEn": "No; who is hurting."
       }
     },
@@ -7015,7 +7015,7 @@
       "titleFa": "«constantly» و «sometimes» و «a little more certain»",
       "titleEn": "Constantly, sometimes and a little more certain",
       "bodyFa": "در «Yeah, I'm constantly / Tryna fight» کلمهٔ constantly بسامدِ نزدیک به همیشه را می‌گوید و در «We don't get along sometimes» هم sometimes گاه‌به‌گاه. در «Will be a little more certain» عبارت a little more certain یعنی کمی مطمئن‌تر، با درجه‌ای محتاطانه. در فارسی «مدام» و «بعضی وقت‌ها» و «یه کم مطمئن‌تر» همین سه درجه را نگه می‌دارند، بدون «به‌طور مستمر».",
-      "bodyEn": "In «Yeah, I'm constantly / Tryna fight», constantly means near-continuous, and sometimes in «We don't get along sometimes» marks the gaps. In «Will be a little more certain», a little more certain is a cautious step up. Persian «مدام», «بعضی وقت‌ها» and «یه کم مطمئن‌تر» keep the three degrees without a bureaucratic «به‌طور مستمر».",
+      "bodyEn": "In “Yeah, I'm constantly / Tryna fight”, constantly means near-continuous, and sometimes in “We don't get along sometimes” marks the gaps. In “Will be a little more certain”, a little more certain is a cautious step up. Persian “مدام”, “بعضی وقت‌ها” and “یه کم مطمئن‌تر” keep the three degrees without a bureaucratic “به‌طور مستمر”.",
       "example": {
         "text": "I am a little more certain now, but I still ask questions sometimes.",
         "translationFa": "حالا کمی مطمئن‌ترم، اما هنوز گاهی سؤال می‌پرسم.",
@@ -7035,7 +7035,7 @@
       "check": {
         "promptFa": "constantly و sometimes هم‌معنی‌اند؟",
         "promptEn": "Are constantly and sometimes synonyms?",
-        "answerFa": "نه؛ مدام در برابر گاهی.",
+        "answerFa": "نه، مدام در برابر گاهی.",
         "answerEn": "No; continually versus occasionally."
       }
     },
@@ -7047,7 +7047,7 @@
       "titleFa": "«people» و «eyes» و «story»",
       "titleEn": "People, eyes and story",
       "bodyFa": "در «people look when they're passin' it» کلمهٔ people جمعِ رایجِ person است و با فعلِ جمع می‌آید. در «my eyes can't see» هم eyes جمع است و can برای همهٔ شخص‌ها یک شکل. story جمعش stories است و در «a part to my story» مفرد آمده، چون یک روایت است. در فارسی این جمع‌ها با «مردم»، «چشم‌هام» و «قصه» طبیعی می‌شوند.",
-      "bodyEn": "In «people look when they're passin' it», people is the usual plural of person and takes a plural verb. In «my eyes can't see», eyes is plural and can keeps one form for every person. Story becomes stories in the plural, and it is singular in «a part to my story» because there is one narrative. Persian handles this with «مردم», «چشم‌هام» and «قصه».",
+      "bodyEn": "In “people look when they're passin' it”, people is the usual plural of person and takes a plural verb. In “my eyes can't see”, eyes is plural and can keeps one form for every person. Story becomes stories in the plural, and it is singular in “a part to my story” because there is one narrative. Persian handles this with “مردم”, “چشم‌هام” and “قصه”.",
       "example": {
         "text": "Two people wrote stories about their lives.",
         "translationFa": "دو نفر دربارهٔ زندگی‌شان داستان‌هایی نوشتند.",
@@ -7085,7 +7085,7 @@
       "titleFa": "«I'm» و «can't» و «wouldn't»",
       "titleEn": "Be, do, can, will and would across persons",
       "bodyFa": "در «Yeah, I'm constantly» کلمهٔ I'm کوتاه‌شدهٔ I am است، در «my eyes can't see» هم can’t = cannot، در «Don't wanna add» don’t = do not و در «But I wouldn't change my life» wouldn’t = would not. هر چهار شکل در همهٔ شخص‌ها ثابت‌اند و فقط be صرف می‌شود. در فارسی همه با «نمی‌بینم»، «نمی‌خوام» و «نمی‌کردم» می‌آیند و مخفف لازم ندارند.",
-      "bodyEn": "In «Yeah, I'm constantly», I'm is I am; can't in «my eyes can't see» is cannot; don't in «Don't wanna add» is do not; wouldn't in «But I wouldn't change my life» is would not. All four keep one form for every person, and only be inflects. Persian uses «نمی‌بینم», «نمی‌خوام» and «نمی‌کردم» with no contraction.",
+      "bodyEn": "In “Yeah, I'm constantly”, I'm is I am; can't in “my eyes can't see” is cannot; don't in “Don't wanna add” is do not; wouldn't in “But I wouldn't change my life” is would not. All four keep one form for every person, and only be inflects. Persian uses “نمی‌بینم”, “نمی‌خوام” and “نمی‌کردم” with no contraction.",
       "example": {
         "text": "They are ready, but they do not know when they will begin.",
         "translationFa": "آماده‌اند، اما نمی‌دانند چه وقت شروع خواهند کرد.",
@@ -7113,7 +7113,7 @@
       "check": {
         "promptFa": "he don’t در نثر معیار؟",
         "promptEn": "Is he don’t standard prose?",
-        "answerFa": "نه؛ he does not.",
+        "answerFa": "نه، he does not.",
         "answerEn": "No; he does not."
       },
       "tables": [
@@ -7285,7 +7285,7 @@
       "titleFa": "«Wanna hear a part to my story?»",
       "titleEn": "Lyric and standard prose: opening question",
       "bodyFa": "در آهنگ: «Wanna hear a part to my story?». در نثر معیار: Do you want to hear a part of my story? در آهنگ do you و to حذف شده‌اند و wanna جایش نشسته تا جمله با مخاطب مستقیم شروع شود. همین شروعِ ناگهانی، حسِ اعتراف را می‌سازد. در فارسی «می‌خوای یه تیکه از قصهٔ منو بشنوی؟» همان صمیمیت را دارد. متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: «Wanna hear a part to my story?». Standard prose: Do you want to hear a part of my story? The lyric drops do you and to, puts wanna in their place, and starts straight at the listener — that abruptness is the confession. Persian «می‌خوای یه تیکه از قصهٔ منو بشنوی؟» keeps the closeness. The performed text is left untouched.",
+      "bodyEn": "In the song: “Wanna hear a part to my story?”. Standard prose: Do you want to hear a part of my story? The lyric drops do you and to, puts wanna in their place, and starts straight at the listener — that abruptness is the confession. Persian “می‌خوای یه تیکه از قصهٔ منو بشنوی؟” keeps the closeness. The performed text is left untouched.",
       "example": {
         "text": "Do you want to hear a part of my story?",
         "translationFa": "می‌خواهی بخشی از سرگذشتم را بشنوی؟",
@@ -7341,10 +7341,10 @@
       "titleFa": "«Never check on the passenger»",
       "titleEn": "Lyric and standard prose: never check subject",
       "bodyFa": "در آهنگ: «Never check on the passenger, they just want the free show». در نثر معیار: They never check on the passenger; they just want the free show. در آهنگ فاعلِ they از جملهٔ اول حذف شده و فقط در جملهٔ دوم می‌آید، پس ابتدا جمله ناقص به گوش می‌رسد و بعد کامل می‌شود. در فارسی «حالِ مسافر رو نمی‌پرسن، فقط نمایشِ مجانی رو می‌خوان» فاعل را در دلِ فعل نگه می‌دارد. متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: «Never check on the passenger, they just want the free show». Standard prose: They never check on the passenger; they just want the free show. The lyric drops they from the first clause and only supplies it in the second, so the line sounds unfinished and then completes itself. Persian keeps the subject inside the verb — «نمی‌پرسن» — and needs no pronoun. The performed text is left untouched.",
+      "bodyEn": "In the song: “Never check on the passenger, they just want the free show”. Standard prose: They never check on the passenger; they just want the free show. The lyric drops they from the first clause and only supplies it in the second, so the line sounds unfinished and then completes itself. Persian keeps the subject inside the verb — “نمی‌پرسن” — and needs no pronoun. The performed text is left untouched.",
       "example": {
         "text": "They never check on the passenger; they just want the free show.",
-        "translationFa": "آن‌ها هرگز جویای حال مسافر نمی‌شوند؛ فقط نمایشِ رایگان را می‌خواهند.",
+        "translationFa": "آن‌ها هرگز جویای حال مسافر نمی‌شوند، فقط نمایشِ رایگان را می‌خواهند.",
         "translationEn": "They never check on the passenger; they just want the free show."
       },
       "lineIds": [
@@ -7356,7 +7356,7 @@
       "check": {
         "promptFa": "در بازسازی چه چیزی روشن شده است؟",
         "promptEn": "What is made explicit in the reconstruction?",
-        "answerFa": "فاعلِ they از people در سطر پیش فهمیده می‌شود؛ جمله فرمانِ «هرگز بررسی نکن» نیست.",
+        "answerFa": "فاعلِ they از people در سطر پیش فهمیده می‌شود، جمله فرمانِ «هرگز بررسی نکن» نیست.",
         "answerEn": "subject they is supplied from people in the previous line; this is not an instruction never to check."
       },
       "tables": [
@@ -7382,7 +7382,7 @@
               "Never check on the passenger, they just want the free show",
               "They never check on the passenger; they just want the free show.",
               {
-                "fa": "فاعلِ they از people در سطر پیش فهمیده می‌شود؛ جمله فرمانِ «هرگز بررسی نکن» نیست.",
+                "fa": "فاعلِ they از people در سطر پیش فهمیده می‌شود، جمله فرمانِ «هرگز بررسی نکن» نیست.",
                 "en": "subject they is supplied from people in the previous line; this is not an instruction never to check."
               }
             ]
@@ -7398,7 +7398,7 @@
       "titleFa": "«I'm constantly / Tryna fight»",
       "titleEn": "Lyric and standard prose: constantly line break",
       "bodyFa": "در آهنگ: «Yeah, I'm constantly / Tryna fight somethin' that my eyes can't see». در نثر معیار: I am constantly trying to fight something that my eyes cannot see. در آهنگ قیدِ constantly در پایانِ سطر مانده و فعلِ ing به سطرِ بعد رفته. همین شکاف، تعلیقِ «مدام» را نگه می‌دارد. در فارسی «آره، من مدام / دارم با چیزی می‌جنگم که چشمم نمی‌بینمش» همان شکاف را دارد. متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: «Yeah, I'm constantly / Tryna fight somethin' that my eyes can't see». Standard prose: I am constantly trying to fight something that my eyes cannot see. The adverb is left hanging at the end of one line and the -ing verb starts the next, which is what makes «constantly» hang in the air. Persian keeps the break. The performed text is left untouched.",
+      "bodyEn": "In the song: “Yeah, I'm constantly / Tryna fight somethin' that my eyes can't see”. Standard prose: I am constantly trying to fight something that my eyes cannot see. The adverb is left hanging at the end of one line and the -ing verb starts the next, which is what makes “constantly” hang in the air. Persian keeps the break. The performed text is left untouched.",
       "example": {
         "text": "I am constantly trying to fight something that my eyes cannot see.",
         "translationFa": "مدام سعی می‌کنم با چیزی بجنگم که چشم‌هایم نمی‌توانند ببینند.",
@@ -7457,7 +7457,7 @@
       "titleFa": "«Don't wanna add to concern»",
       "titleEn": "Lyric and standard prose: dont subject",
       "bodyFa": "در آهنگ: «Don't wanna add to concern I know they already got». در نثر معیار: I do not want to add to the concern that I know they already have. در آهنگ فاعلِ I حذف شده و جمله با فعلِ منفی شروع می‌شود. در گفتار عادی است، چون گوینده از خودش حرف می‌زند. در فارسی «نمی‌خوام به نگرانی‌ای که از قبل دارن اضافه کنم» هم فاعل را در فعل پنهان می‌کند. متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: «Don't wanna add to concern I know they already got». Standard prose: I do not want to add to the concern that I know they already have. The lyric drops the subject I and opens on the negative verb, which is ordinary in speech because the speaker is obviously talking about herself. Persian «نمی‌خوام...» hides the subject in the verb the same way. The performed text is left untouched.",
+      "bodyEn": "In the song: “Don't wanna add to concern I know they already got”. Standard prose: I do not want to add to the concern that I know they already have. The lyric drops the subject I and opens on the negative verb, which is ordinary in speech because the speaker is obviously talking about herself. Persian “نمی‌خوام...” hides the subject in the verb the same way. The performed text is left untouched.",
       "example": {
         "text": "I do not want to add to the concern that I know they already have.",
         "translationFa": "نمی‌خواهم به نگرانی‌ای اضافه کنم که می‌دانم از قبل دارند.",
@@ -7471,7 +7471,7 @@
       "check": {
         "promptFa": "در بازسازی چه چیزی روشن شده است؟",
         "promptEn": "What is made explicit in the reconstruction?",
-        "answerFa": "I در آغاز و that موصولِ مفعولی فهمیده شده‌اند؛ got به داشتنِ اکنون بازگویی شده است.",
+        "answerFa": "I در آغاز و that موصولِ مفعولی فهمیده شده‌اند، got به داشتنِ اکنون بازگویی شده است.",
         "answerEn": "initial I and object-relative that are understood; got is paraphrased as current have."
       },
       "tables": [
@@ -7497,7 +7497,7 @@
               "Don’t wanna add to concern I know they already got",
               "I do not want to add to the concern that I know they already have.",
               {
-                "fa": "I در آغاز و that موصولِ مفعولی فهمیده شده‌اند؛ got به داشتنِ اکنون بازگویی شده است.",
+                "fa": "I در آغاز و that موصولِ مفعولی فهمیده شده‌اند، got به داشتنِ اکنون بازگویی شده است.",
                 "en": "initial I and object-relative that are understood; got is paraphrased as current have."
               }
             ]
@@ -7513,7 +7513,7 @@
       "titleFa": "«all of the crashin' and burnin' ... I know now»",
       "titleEn": "Lyric and standard prose: crashing frame",
       "bodyFa": "در آهنگ: «And all of the crashin' and burnin' and breakin', I know now / If somebody sees me like this, then they won't feel alone now». در نثر معیار: I know now, after all that crashing and burning and breaking, that if somebody sees me like this they will not feel alone. در آهنگ مفعولِ know (همان بندِ if) دو سطر بعد می‌آید و شنونده منتظر می‌ماند. در فارسی «و با همهٔ این داغون شدن‌ها...، حالا می‌دونم / اگه یکی منو این‌طوری ببینه...» همین تعلیق را دارد. متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: «And all of the crashin' and burnin' and breakin', I know now / If somebody sees me like this, then they won't feel alone now». Standard prose: I know now, after all that crashing and burning and breaking, that if somebody sees me like this they will not feel alone. The object of know — the if clause — arrives two lines later and the listener waits for it. Persian keeps that suspension. The performed text is left untouched.",
+      "bodyEn": "In the song: “And all of the crashin' and burnin' and breakin', I know now / If somebody sees me like this, then they won't feel alone now”. Standard prose: I know now, after all that crashing and burning and breaking, that if somebody sees me like this they will not feel alone. The object of know — the if clause — arrives two lines later and the listener waits for it. Persian keeps that suspension. The performed text is left untouched.",
       "example": {
         "text": "Through all of this crashing, burning and breaking, I now know that if someone sees me this way, they will not feel alone.",
         "translationFa": "در دلِ این همه ازهم‌پاشیدن، حالا می‌دانم اگر کسی مرا چنین ببیند احساس تنهایی نخواهد کرد.",
@@ -7530,7 +7530,7 @@
       "check": {
         "promptFa": "در بازسازی چه چیزی روشن شده است؟",
         "promptEn": "What is made explicit in the reconstruction?",
-        "answerFa": "فهرستِ آغازین به صورت چارچوبِ موضوعی/تجربه آمده؛ through و that بازگوییِ آموزشیِ رابطهٔ بندهاست، نه ادعای متنِ رسمیِ حذف‌شده.",
+        "answerFa": "فهرستِ آغازین به صورت چارچوبِ موضوعی/تجربه آمده، through و that بازگوییِ آموزشیِ رابطهٔ بندهاست، نه ادعای متنِ رسمیِ حذف‌شده.",
         "answerEn": "the initial list works as a topical/experiential frame; through and that clarify relations pedagogically, not as claims about omitted official words."
       },
       "tables": [
@@ -7556,7 +7556,7 @@
               "And all of the crashin’ and burnin’ and breakin’, I know now / If somebody sees me like this, then they won’t feel alone now",
               "Through all of this crashing, burning and breaking, I now know that if someone sees me this way, they will not feel alone.",
               {
-                "fa": "فهرستِ آغازین به صورت چارچوبِ موضوعی/تجربه آمده؛ through و that بازگوییِ آموزشیِ رابطهٔ بندهاست، نه ادعای متنِ رسمیِ حذف‌شده.",
+                "fa": "فهرستِ آغازین به صورت چارچوبِ موضوعی/تجربه آمده، through و that بازگوییِ آموزشیِ رابطهٔ بندهاست، نه ادعای متنِ رسمیِ حذف‌شده.",
                 "en": "the initial list works as a topical/experiential frame; through and that clarify relations pedagogically, not as claims about omitted official words."
               }
             ]
@@ -7572,7 +7572,7 @@
       "translationFa": "بخشی از سرگذشتم را شنیدن",
       "translationEn": "hear part of my story",
       "contextFa": "در «Wanna hear a part to my story?» راوی از مخاطب می‌خواهد بخشی از روایتش را بشنود: دعوت به دانستنِ چیزی که تا حالا پنهان بوده. hear اینجا شنیدنِ کامل و توجه‌کردن است، نه فقط صدا رسیدن. فارسی «می‌خوای یه تیکه از قصهٔ منو بشنوی؟» همین دعوت را با لحنِ گفتاری می‌رساند.",
-      "contextEn": "In «Wanna hear a part to my story?», she asks the listener to take in a piece of her own account: an invitation to know what stayed hidden. Hear here means listening properly, not just receiving sound. Persian «می‌خوای یه تیکه از قصهٔ منو بشنوی؟» is the spoken match.",
+      "contextEn": "In “Wanna hear a part to my story?”, she asks the listener to take in a piece of her own account: an invitation to know what stayed hidden. Hear here means listening properly, not just receiving sound. Persian “می‌خوای یه تیکه از قصهٔ منو بشنوی؟” is the spoken match.",
       "lineId": "line-1"
     },
     {
@@ -7581,7 +7581,7 @@
       "translationFa": "پشتِ شکوه و شهرت پنهان شدن",
       "translationEn": "hide behind public acclaim",
       "contextFa": "در «I tried to hide in the glory» glory یعنی شکوه و شهرتِ کارِ هنری، و hide in یعنی پشتِ آن پناه گرفتن: از چشمِ مردم قایم شدن در دلِ همان چیزی که دیده می‌شود. تناقضش را نگه دار. فارسی «سعی کردم پشتِ این شهرت قایم شم» همین تناقض را می‌رساند و «در شکوه پنهان شدم» خشک می‌شود.",
-      "contextEn": "In «I tried to hide in the glory», glory is the shine and fame of the work, and hide in means taking cover behind it: disappearing from view inside the very thing that is on display. Keep the contradiction. Persian «سعی کردم پشتِ این شهرت قایم شم» holds it.",
+      "contextEn": "In “I tried to hide in the glory”, glory is the shine and fame of the work, and hide in means taking cover behind it: disappearing from view inside the very thing that is on display. Keep the contradiction. Persian “سعی کردم پشتِ این شهرت قایم شم” holds it.",
       "lineId": "line-1"
     },
     {
@@ -7590,7 +7590,7 @@
       "translationFa": "مشکل را پنهان و نادیده گرفتن",
       "translationEn": "conceal the problem",
       "contextFa": "در «And sweep it under the table so you would never know» تصویر این است که مشکل را جارو می‌کنی زیرِ میز تا دیده نشود. معادلِ فارسی‌اش «زیرِ فرش کردن» است. it همان بخشِ دردناک است و so you would never know هدف را می‌گوید. فارسی «بفرستمش زیرِ فرش که هیچ‌وقت نفهمی» هم تصویر را دارد و هم هدف را، بدون ترجمهٔ تحت‌اللفظی.",
-      "contextEn": "In «And sweep it under the table so you would never know», the picture is sweeping the problem under the table so it is out of sight; Persian says «زیرِ فرش کردن». It is the painful part, and so you would never know gives the aim. Persian keeps both.",
+      "contextEn": "In “And sweep it under the table so you would never know”, the picture is sweeping the problem under the table so it is out of sight; Persian says “زیرِ فرش کردن”. It is the painful part, and so you would never know gives the aim. Persian keeps both.",
       "lineId": "line-2"
     },
     {
@@ -7599,7 +7599,7 @@
       "translationFa": "حسِ یک حادثهٔ تماشایی داشتن",
       "translationEn": "feel treated as a spectacle",
       "contextFa": "در «Sometimes I feel like an accident» تشبیه این است: چیزی که مردم فقط برای تماشا و کنجکاوی نگاهش می‌کنند، بدون این‌که حالِ کسی را بپرسند. accident سنگینیِ اتفاق را هم با خود دارد. فارسی «حس می‌کنم یه تصادفم» همین را می‌گوید. «مثلِ یک حادثه حس کردن» به فارسیِ ترجمه‌ای می‌افتد.",
-      "contextEn": "In «Sometimes I feel like an accident», the simile is something people slow down to stare at out of curiosity, with nobody asking how anyone is. Accident also brings the weight of the event. Persian «حس می‌کنم یه تصادفم» is the spoken match.",
+      "contextEn": "In “Sometimes I feel like an accident”, the simile is something people slow down to stare at out of curiosity, with nobody asking how anyone is. Accident also brings the weight of the event. Persian “حس می‌کنم یه تصادفم” is the spoken match.",
       "lineId": "line-3"
     },
     {
@@ -7608,7 +7608,7 @@
       "translationFa": "جویای حالِ مسافر شدن",
       "translationEn": "see whether the passenger is all right",
       "contextFa": "در «Never check on the passenger» عبارت check on کسی حالش را پرسیدن است. passenger کسی است که داخلِ همان تصادف نشسته. پس تصویر این است: تماشاگرها دورِ حادثه جمع می‌شوند و از حالِ زخمیِ داخلِ ماشین نمی‌پرسند. فارسی «حالِ مسافر رو نمی‌پرسن» همین دو نقش را نگه می‌دارد.",
-      "contextEn": "In «Never check on the passenger», check on is asking after someone's wellbeing; the passenger is the one inside that crash. So the picture is onlookers crowding the wreck and never asking about the injured person inside. Persian «حالِ مسافر رو نمی‌پرسن» keeps both roles.",
+      "contextEn": "In “Never check on the passenger”, check on is asking after someone's wellbeing; the passenger is the one inside that crash. So the picture is onlookers crowding the wreck and never asking about the injured person inside. Persian “حالِ مسافر رو نمی‌پرسن” keeps both roles.",
       "lineId": "line-4"
     },
     {
@@ -7617,7 +7617,7 @@
       "translationFa": "تماشای رایگانِ زندگیِ دیگری",
       "translationEn": "a free spectacle of another person’s life",
       "contextFa": "در «they just want the free show» عبارت the free show تماشای رایگانِ زندگیِ یک نفر است: سرگرمی بدون هزینه و بدون مسئولیت. just محدود می‌کند: فقط همین را می‌خواهند. فارسی «فقط نمایشِ مجانی رو می‌خوان» همان را می‌گوید و با «پرده» و «صحنه» در بقیهٔ آهنگ جفت می‌شود.",
-      "contextEn": "In «they just want the free show», the free show is watching someone's life for nothing, with no cost and no responsibility. Just narrows it: that is all they want. Persian «فقط نمایشِ مجانی رو می‌خوان» says it and pairs with the curtain image elsewhere.",
+      "contextEn": "In “they just want the free show”, the free show is watching someone's life for nothing, with no cost and no responsibility. Just narrows it: that is all they want. Persian “فقط نمایشِ مجانی رو می‌خوان” says it and pairs with the curtain image elsewhere.",
       "lineId": "line-4"
     },
     {
@@ -7626,7 +7626,7 @@
       "translationFa": "با رنجِ نادیدنی مقابله کردن",
       "translationEn": "struggle with an unseen difficulty",
       "contextFa": "در «Tryna fight somethin' that my eyes can't see» جنگ با چیزی است که دیده نمی‌شود: همان اضطرابِ درونی. somethin’ = something و بندِ that my eyes can’t see صفتِ آن است. تصویر مهم است: نبردی که هیچ تماشاگری نشانش را نمی‌بیند. فارسی «دارم با چیزی می‌جنگم که چشمم نمی‌بینمش» همین را با لحنِ خودمونی می‌گوید.",
-      "contextEn": "In «Tryna fight somethin' that my eyes can't see», the fight is with something invisible: the anxiety inside. Somethin' is something and the clause that my eyes can't see describes it. The picture matters: a battle with no visible opponent. Persian «دارم با چیزی می‌جنگم که چشمم نمی‌بینمش» keeps it.",
+      "contextEn": "In “Tryna fight somethin' that my eyes can't see”, the fight is with something invisible: the anxiety inside. Somethin' is something and the clause that my eyes can't see describes it. The picture matters: a battle with no visible opponent. Persian “دارم با چیزی می‌جنگم که چشمم نمی‌بینمش” keeps it.",
       "lineId": "line-6"
     },
     {
@@ -7635,7 +7635,7 @@
       "translationFa": "با هم کنار آمدن و ساختن",
       "translationEn": "be in harmony",
       "contextFa": "در «We don't get along sometimes» عبارت get along کنار آمدن و سازگار بودن است، و فاعلِ we همان «ذهن و من» است: دو نفر که گاهی با هم نمی‌سازند. همین شخصیت‌پردازی، جمله را از یک گزارشِ خشک جدا می‌کند. فارسی «بعضی وقت‌ها با هم راه نمی‌آیم» همان دو نفر را نگه می‌دارد.",
-      "contextEn": "In «We don't get along sometimes», get along is to get on with someone, and the subject we is mind and me: two parties that sometimes do not agree. That personification is what lifts the line above a dry report. Persian «بعضی وقت‌ها با هم راه نمی‌آیم» keeps both parties.",
+      "contextEn": "In “We don't get along sometimes”, get along is to get on with someone, and the subject we is mind and me: two parties that sometimes do not agree. That personification is what lifts the line above a dry report. Persian “بعضی وقت‌ها با هم راه نمی‌آیم” keeps both parties.",
       "lineId": "line-8"
     },
     {
@@ -7644,7 +7644,7 @@
       "translationFa": "دشوار بودنِ نفس کشیدن",
       "translationEn": "difficult to breathe",
       "contextFa": "در «And it gets hard to breathe» سخت شدنِ نفس کشیدن نتیجهٔ همان ناسازگاریِ ذهن و خود است. get + صفت تغییر را می‌رساند و hard یعنی دشوار. اینجا استعاره هیچ ادعای پزشکی ندارد. فارسی «نفس کشیدن سخت می‌شه» همان را می‌گوید و به «سخت برای نفس کشیدن» ترجمه نمی‌شود.",
-      "contextEn": "In «And it gets hard to breathe», breathing turning hard is the result of mind and self not getting along. Get + adjective marks the change and hard means difficult. There is no medical claim here. Persian «نفس کشیدن سخت می‌شه» is the match.",
+      "contextEn": "In “And it gets hard to breathe”, breathing turning hard is the result of mind and self not getting along. Get + adjective marks the change and hard means difficult. There is no medical claim here. Persian “نفس کشیدن سخت می‌شه” is the match.",
       "lineId": "line-9"
     },
     {
@@ -7653,7 +7653,7 @@
       "translationFa": "شکست‌ها و ازهم‌پاشیدن‌های پی‌درپی",
       "translationEn": "repeated failure and falling apart",
       "contextFa": "در «And all of the crashin' and burnin' and breakin'» سه کلمه پشتِ سرِ هم آمده‌اند و هر سه سقوط را از زاویه‌ای می‌گویند: به هم خوردن، سوختن، شکستن. سه‌تایی بودنشان عمدی است و ریتم را می‌سازد. در فارسی هم باید سه كلمه بماند: «داغون شدن‌ها و سوختن‌ها و شکستن‌ها»، نه یکی به‌جای همه.",
-      "contextEn": "In «And all of the crashin' and burnin' and breakin'», three words in a row give the fall from three sides: colliding, burning, breaking. The trio is deliberate and it is the rhythm. Persian keeps three words too: «داغون شدن‌ها و سوختن‌ها و شکستن‌ها», not one standing in for all.",
+      "contextEn": "In “And all of the crashin' and burnin' and breakin'”, three words in a row give the fall from three sides: colliding, burning, breaking. The trio is deliberate and it is the rhythm. Persian keeps three words too: “داغون شدن‌ها و سوختن‌ها و شکستن‌ها”, not one standing in for all.",
       "lineId": "line-11"
     },
     {
@@ -7662,7 +7662,7 @@
       "translationFa": "احساسِ تنهایی و بی‌همراهی کردن",
       "translationEn": "feel isolated",
       "contextFa": "در «then they won't feel alone now» منظور تنها نبودنِ جسمی نیست. حسِ این‌که کسِ دیگری هم همین حال را دارد. now هم یعنی همین حالا و همین‌جا، نه آیندهٔ دور. در فارسی «دیگه خودشو تنها حس نمی‌کنه» هر دو نکته را دارد و «تنها نخواهد بود» را که دربارهٔ تنهاییِ فیزیکی است کنار می‌گذارد.",
-      "contextEn": "In «then they won't feel alone now», alone is not physical solitude; it is the sense that somebody else feels this too. Now means here and now, not some distant future. Persian «دیگه خودشو تنها حس نمی‌کنه» keeps both and avoids «تنها نخواهد بود», which is about being physically by yourself.",
+      "contextEn": "In “then they won't feel alone now”, alone is not physical solitude; it is the sense that somebody else feels this too. Now means here and now, not some distant future. Persian “دیگه خودشو تنها حس نمی‌کنه” keeps both and avoids “تنها نخواهد بود”, which is about being physically by yourself.",
       "lineId": "line-12"
     },
     {
@@ -7671,7 +7671,7 @@
       "translationFa": "احساسِ شنیده و درک شدن",
       "translationEn": "feel listened to and acknowledged",
       "contextFa": "در «It's hard to talk and feel heard» عبارت feel heard یعنی حس کنی حرفت شنیده و جدی گرفته شده. نه این‌که فقط صدا به گوشِ کسی رسیده باشد. hear در انگلیسی شنیدنِ با توجه است و همین بار را به heard می‌دهد. فارسی «شنیده شدن» کوتاه و روشن است و در جمله «حرف زدن و شنیده شدن سخته» طبیعی می‌نشیند.",
-      "contextEn": "In «It's hard to talk and feel heard», feel heard is to feel that your words were taken in and taken seriously, not just that sound reached somebody. English hear implies attention, and that weight passes to heard. Persian «شنیده شدن» is short and sits naturally in «حرف زدن و شنیده شدن سخته».",
+      "contextEn": "In “It's hard to talk and feel heard”, feel heard is to feel that your words were taken in and taken seriously, not just that sound reached somebody. English hear implies attention, and that weight passes to heard. Persian “شنیده شدن” is short and sits naturally in “حرف زدن و شنیده شدن سخته”.",
       "lineId": "line-14"
     },
     {
@@ -7680,7 +7680,7 @@
       "translationFa": "حس کردن که باری بر دوشِ دیگرانی",
       "translationEn": "feel that one imposes on others",
       "contextFa": "در «when you always feel like a burden» استعارهٔ بارِ سنگین روی دوشِ دیگران است. راوی حسِ خودش را می‌گوید، نه واقعیتِ رابطه را. always هم می‌گوید این حس رها نمی‌کند. فارسی «وقتی همیشه حس می‌کنی سرباری» همان بار را با کلمهٔ روزمره می‌رساند. «بار بر دوشِ دیگران بودن» ترجمهٔ درست ولی کتابی است.",
-      "contextEn": "In «when you always feel like a burden», the metaphor is weight carried by other people; she reports her own sense, not the truth of the relationship. Always says the feeling will not let go. Persian «وقتی همیشه حس می‌کنی سرباری» keeps the weight in an everyday word.",
+      "contextEn": "In “when you always feel like a burden”, the metaphor is weight carried by other people; she reports her own sense, not the truth of the relationship. Always says the feeling will not let go. Persian “وقتی همیشه حس می‌کنی سرباری” keeps the weight in an everyday word.",
       "lineId": "line-14"
     },
     {
@@ -7689,7 +7689,7 @@
       "translationFa": "نگرانی را بیشتر کردن",
       "translationEn": "increase worry",
       "contextFa": "در «Don't wanna add to concern» فعلِ add to یعنی به چیزی اضافه کردن و concern نگرانیِ موجود است: نمی‌خواهم یک نگرانیِ دیگر روی نگرانی‌هایشان بگذارم. جمع نبودنِ concern اینجا مهم است، چون غیرقابل‌شمارش است. فارسی «به نگرانی‌ای که از قبل دارن یه دونه دیگه اضافه کنم» همان تصویرِ روی هم انبار شدن را می‌دهد.",
-      "contextEn": "In «Don't wanna add to concern», add to is putting more onto something and concern is the worry already there: she does not want to pile one more worry on. Concern has no plural here because it is uncountable. Persian «به نگرانی‌ای که از قبل دارن یه دونه دیگه اضافه کنم» keeps the piling up.",
+      "contextEn": "In “Don't wanna add to concern”, add to is putting more onto something and concern is the worry already there: she does not want to pile one more worry on. Concern has no plural here because it is uncountable. Persian “به نگرانی‌ای که از قبل دارن یه دونه دیگه اضافه کنم” keeps the piling up.",
       "lineId": "line-15"
     },
     {
@@ -7698,7 +7698,7 @@
       "translationFa": "پرده از تجربهٔ پنهان برداشتن",
       "translationEn": "reveal hidden experience",
       "contextFa": "در «But if I pull back the curtain, then maybe someone who's hurtin'» پرده استعارهٔ همان نمایشِ مجانی است که تماشاگرها می‌خواهند. این بار خودش پرده را کنار می‌زند تا کسی که زخمی است بداند تنها نیست. تصویرِ تئاتر در کلِ آهنگ تکرار می‌شود. فارسی «اگه پرده رو کنار بزنم» همان تصویر را نگه می‌دارد و از «پرده را عقب بکشم» طبیعی‌تر است.",
-      "contextEn": "In «But if I pull back the curtain, then maybe someone who's hurtin'», the curtain is the same show the onlookers wanted; this time she opens it herself so that somebody hurting knows they are not alone. The theatre image runs through the song. Persian «اگه پرده رو کنار بزنم» keeps it.",
+      "contextEn": "In “But if I pull back the curtain, then maybe someone who's hurtin'”, the curtain is the same show the onlookers wanted; this time she opens it herself so that somebody hurting knows they are not alone. The theatre image runs through the song. Persian “اگه پرده رو کنار بزنم” keeps it.",
       "lineId": "line-16"
     },
     {
@@ -7707,7 +7707,7 @@
       "translationFa": "تنها فردِ سرگشته نبودن",
       "translationEn": "not be the sole person feeling lost",
       "contextFa": "در «they're not the only one lost» کلمهٔ lost صفتِ حال است: گم‌شده و سرگشته. the only one lost یعنی تنها کسی که این‌طور گم شده، و جمله می‌گوید کسِ دیگری هم هست.",
-      "contextEn": "In «they're not the only one lost», lost is an adjective of state: adrift. The only one lost is the single person who ended up this way, and the line says somebody else is too.",
+      "contextEn": "In “they're not the only one lost”, lost is an adjective of state: adrift. The only one lost is the single person who ended up this way, and the line says somebody else is too.",
       "lineId": "line-17"
     }
   ],
@@ -7718,7 +7718,7 @@
       "translationFa": "ذهنم و من",
       "translationEn": "My mind and me.",
       "contextFa": "در «My mind and me» دو کلمه کنار هم یک گروه‌اند و me در گفتار کنارِ اسم می‌نشیند، هرچند نثرِ معیار I می‌خواهد. همین صورت است که عنوان می‌شود و ترجیع‌بند را می‌سازد. در فارسی «ذهنم و من» هم همان صمیمیت و همان کوتاهی را دارد، بدون اینکه به «ذهن و مرا» تبدیل شود.",
-      "contextEn": "In «My mind and me», the two words form one group, and me beside a noun is normal in speech although prose wants I. This is the form that becomes the title and the hook. Persian «ذهنم و من» keeps the same brevity and closeness.",
+      "contextEn": "In “My mind and me”, the two words form one group, and me beside a noun is normal in speech although prose wants I. This is the form that becomes the title and the hook. Persian “ذهنم و من” keeps the same brevity and closeness.",
       "lineId": "line-7"
     },
     {
@@ -7727,7 +7727,7 @@
       "translationFa": "وقتی حس می‌کنی بارِ دیگرانی، صحبت کردن و احساسِ شنیده شدن سخت است",
       "translationEn": "It is hard to speak and feel listened to when you feel like a burden.",
       "contextFa": "در «It's hard to talk and feel heard when you always feel like a burden» یک جملهٔ بلند با دو تکه است: دشواریِ حرف زدن، و شرطِ زمانیِ when. you اینجا کلی است و به خودِ راوی هم برمی‌گردد. فارسی «وقتی همیشه حس می‌کنی سرباری، حرف زدن و شنیده شدن سخته» ترتیب را برمی‌گرداند تا در فارسی طبیعی باشد، ولی هر دو تکه را نگه می‌دارد.",
-      "contextEn": "In «It's hard to talk and feel heard when you always feel like a burden», one long sentence has two parts: the difficulty of speaking, and the when clause that conditions it. You here is general and circles back to the singer. Persian turns the order around so it sounds natural and keeps both parts.",
+      "contextEn": "In “It's hard to talk and feel heard when you always feel like a burden”, one long sentence has two parts: the difficulty of speaking, and the when clause that conditions it. You here is general and circles back to the singer. Persian turns the order around so it sounds natural and keeps both parts.",
       "lineId": "line-14"
     },
     {
@@ -7736,7 +7736,7 @@
       "translationFa": "اگر کسی مرا چنین ببیند، احساسِ تنهایی نخواهد کرد",
       "translationEn": "If somebody sees me this way, they will not feel alone.",
       "contextFa": "در «If somebody sees me like this, then they won't feel alone now» این شرط، امیدِ آهنگ است: اگر کسی این آشفتگی را ببیند، حسِ تنهایی‌اش کم می‌شود. sees حالِ ساده است و won’t آیندهٔ نتیجه. همین جفت، شرطِ ممکن را می‌سازد. فارسی «اگه یکی منو این‌طوری ببینه، دیگه خودشو تنها حس نمی‌کنه» همان شرط و همان امید را با لحنِ گفتاری دارد.",
-      "contextEn": "In «If somebody sees me like this, then they won't feel alone now», the condition is the hope of the song: if someone sees this mess, their loneliness eases. Sees is simple present and won’t is the future result; that pair makes the open condition. Persian «اگه یکی منو این‌طوری ببینه...» keeps both.",
+      "contextEn": "In “If somebody sees me like this, then they won't feel alone now”, the condition is the hope of the song: if someone sees this mess, their loneliness eases. Sees is simple present and won’t is the future result; that pair makes the open condition. Persian “اگه یکی منو این‌طوری ببینه...” keeps both.",
       "lineId": "line-12"
     }
   ],
@@ -8640,7 +8640,7 @@
         }
       ],
       "correctId": "o-2",
-      "explanationFa": "tryna = trying to؛ am + ing.",
+      "explanationFa": "tryna = trying to، am + ing.",
       "explanationEn": "Tryna = trying to; am + -ing.",
       "lineId": "line-6",
       "relatedLexemeIds": [
@@ -8923,7 +8923,7 @@
         },
         {
           "id": "o-2",
-          "fa": "نه؛ فقط تجربهٔ احساسیِ راوی است",
+          "fa": "نه، فقط تجربهٔ احساسیِ راوی است",
           "en": "No; it reports the narrator’s feeling"
         },
         {
@@ -9021,7 +9021,7 @@
         },
         {
           "id": "o-3",
-          "fa": "هیچ؛ چون گروه او را بیرون کرد",
+          "fa": "هیچ، چون گروه او را بیرون کرد",
           "en": "None, because the group expelled her"
         }
       ],
@@ -9064,7 +9064,7 @@
       "skillEn": "Word matching",
       "promptFa": "هر واژه را به معنی‌اش وصل کن.",
       "promptEn": "Match each word to its meaning.",
-      "explanationFa": "معنی‌های درست: mind = ذهن؛ concern = نگرانی؛ burden = بار؛ certain = مطمئن",
+      "explanationFa": "معنی‌های درست: mind = ذهن، concern = نگرانی، burden = بار، certain = مطمئن",
       "explanationEn": "Correct meanings: mind = mind; concern = concern; burden = burden; certain = certain",
       "lineId": "line-14",
       "pairs": [
@@ -9111,7 +9111,7 @@
       "skillEn": "Word matching",
       "promptFa": "هر واژه را به معنی‌اش وصل کن.",
       "promptEn": "Match each word to its meaning.",
-      "explanationFa": "معنی‌های درست: sweep = جارو کردن؛ hide = پنهان کردن؛ fight = جنگیدن؛ breathe = نفس کشیدن",
+      "explanationFa": "معنی‌های درست: sweep = جارو کردن، hide = پنهان کردن، fight = جنگیدن، breathe = نفس کشیدن",
       "explanationEn": "Correct meanings: sweep = sweep; hide = hide; fight = fight; breathe = breathe",
       "lineId": "line-6",
       "pairs": [
@@ -9248,7 +9248,7 @@
       "skillEn": "Complete the word or form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the lyric.",
-      "explanationFa": "curtain پرده است؛ در بافت استعاری است.",
+      "explanationFa": "curtain پرده است، در بافت استعاری است.",
       "explanationEn": "Curtain is a hanging screen, used figuratively here.",
       "lineId": "line-16",
       "context": "But if I pull back the ____, then maybe someone who's hurtin'",
@@ -9339,7 +9339,7 @@
         }
       ],
       "correctId": "option-2",
-      "explanationFa": "hide = پنهان کردن؛ conceal = پنهان کردن. این دو معنای نزدیک دارند. رسمی‌تر است.",
+      "explanationFa": "hide = پنهان کردن، conceal = پنهان کردن. این دو معنای نزدیک دارند. رسمی‌تر است.",
       "explanationEn": "hide: hide; conceal: keep from being seen or known. They have similar meanings here. More formal.",
       "lineId": "line-1",
       "relatedLexemeIds": [
@@ -9371,7 +9371,7 @@
         }
       ],
       "correctId": "option-3",
-      "explanationFa": "certain = مطمئن؛ uncertain = نامطمئن. این دو در این بافت تقابل دارند.",
+      "explanationFa": "certain = مطمئن، uncertain = نامطمئن. این دو در این بافت تقابل دارند.",
       "explanationEn": "certain: certain; uncertain: not sure. They contrast in this sense.",
       "lineId": "line-17",
       "relatedLexemeIds": [
@@ -9383,42 +9383,42 @@
     "vocabulary": [
       {
         "lexemeId": "en:mind",
-        "reasonFa": "اصل ۲٫۳: واژهٔ پایه با معنای اصطلاحیِ my mind and me؛ در متن ۱۱ بار.",
+        "reasonFa": "اصل ۲٫۳: واژهٔ پایه با معنای اصطلاحیِ my mind and me، در متن ۱۱ بار.",
         "reasonEn": "§2.3: a basic word in the idiomatic my mind and me; heard 11 times."
       },
       {
         "lexemeId": "en:try",
-        "reasonFa": "اصل ۲٫۱: فعلِ تلاش با try to؛ در متن ۳ بار.",
+        "reasonFa": "اصل ۲٫۱: فعلِ تلاش با try to، در متن ۳ بار.",
         "reasonEn": "§2.1: the verb try with try to; heard 3 times."
       },
       {
         "lexemeId": "en:sometimes",
-        "reasonFa": "اصل ۲٫۱: قیدِ بسامدِ روزمره؛ در متن ۳ بار.",
+        "reasonFa": "اصل ۲٫۱: قیدِ بسامدِ روزمره، در متن ۳ بار.",
         "reasonEn": "§2.1: the everyday frequency adverb sometimes; heard 3 times."
       },
       {
         "lexemeId": "en:change",
-        "reasonFa": "اصل ۲٫۱: فعل/اسمِ پرکاربردِ تغییر؛ در متن ۲ بار.",
+        "reasonFa": "اصل ۲٫۱: فعل/اسمِ پرکاربردِ تغییر، در متن ۲ بار.",
         "reasonEn": "§2.1: the frequent verb and noun change; heard twice."
       },
       {
         "lexemeId": "en:break",
-        "reasonFa": "اصل ۲٫۱: فعلِ پرکاربرد در break down و breaking؛ در متن ۲ بار.",
+        "reasonFa": "اصل ۲٫۱: فعلِ پرکاربرد در break down و breaking، در متن ۲ بار.",
         "reasonEn": "§2.1: the frequent verb in break down and breaking; heard twice."
       },
       {
         "lexemeId": "en:talk",
-        "reasonFa": "اصل ۲٫۱: فعلِ روزمرهٔ حرف زدن؛ پایهٔ talk to / talk about.",
+        "reasonFa": "اصل ۲٫۱: فعلِ روزمرهٔ حرف زدن، پایهٔ talk to / talk about.",
         "reasonEn": "§2.1: the everyday verb talk, base of talk to and talk about."
       },
       {
         "lexemeId": "en:story",
-        "reasonFa": "اصل ۲٫۱: اسمِ پرکاربردِ داستان/سرگذشت؛ در a part to my story.",
+        "reasonFa": "اصل ۲٫۱: اسمِ پرکاربردِ داستان/سرگذشت، در a part to my story.",
         "reasonEn": "§2.1: the frequent noun story — a part to my story."
       },
       {
         "lexemeId": "en:person",
-        "reasonFa": "اصل ۲٫۱: اسمِ پایهٔ اشاره به افراد؛ در هر گفت‌وگو.",
+        "reasonFa": "اصل ۲٫۱: اسمِ پایهٔ اشاره به افراد، در هر گفت‌وگو.",
         "reasonEn": "§2.1: the core noun for referring to people."
       },
       {
@@ -9428,31 +9428,31 @@
       },
       {
         "lexemeId": "en:already",
-        "reasonFa": "اصل ۲٫۱: قیدِ زمانیِ پرکاربرد؛ در I already got.",
+        "reasonFa": "اصل ۲٫۱: قیدِ زمانیِ پرکاربرد، در I already got.",
         "reasonEn": "§2.1: the frequent time adverb already — I already got."
       }
     ],
     "grammar": [
       {
         "grammarId": "get-hard-infinitive",
-        "reasonFa": "اصل ۳: get + صفت + to + پایه در it gets hard to breathe؛ تغییرِ حالت.",
+        "reasonFa": "اصل ۳: get + صفت + to + پایه در it gets hard to breathe، تغییرِ حالت.",
         "reasonEn": "§3: get plus adjective plus to-infinitive — it gets hard to breathe."
       },
       {
         "grammarId": "nominal-ing",
-        "reasonFa": "اصل ۳: ing به‌عنوان اسم (all of the crashing and burning)؛ الگوی پرکاربرد.",
+        "reasonFa": "اصل ۳: ing به‌عنوان اسم (all of the crashing and burning)، الگوی پرکاربرد.",
         "reasonEn": "§3: -ing as a noun — all of the crashing and burning."
       },
       {
         "grammarId": "if-sharing",
-        "reasonFa": "اصل ۳: if + حال، نتیجه با will؛ الگوی شرطِ روزمره.",
+        "reasonFa": "اصل ۳: if + حال، نتیجه با will، الگوی شرطِ روزمره.",
         "reasonEn": "§3: if with the present and a will result — the everyday condition."
       }
     ],
     "idioms": [
       {
         "idiomId": "get-harmony",
-        "reasonFa": "اصل ۴٫۱: get along یعنی کنار آمدن؛ فعلِ عبارتیِ بسیار رایج.",
+        "reasonFa": "اصل ۴٫۱: get along یعنی کنار آمدن، فعلِ عبارتیِ بسیار رایج.",
         "reasonEn": "§4.1: get along — a very common phrasal verb for getting on with people."
       },
       {
@@ -9498,7 +9498,7 @@
               },
               {
                 "surface": "used",
-                "translationFa": "قبلاً؛ در used to",
+                "translationFa": "قبلاً، در used to",
                 "translationEn": "used"
               },
               {
@@ -9549,7 +9549,7 @@
             "tokens": [
               {
                 "surface": "People",
-                "translationFa": "مردم؛ جمعِ person",
+                "translationFa": "مردم، جمعِ person",
                 "translationEn": "people",
                 "lexemeId": "en:person"
               },
@@ -9561,7 +9561,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را؛ به او",
+                "translationFa": "ـِ او، او را، به او",
                 "translationEn": "her"
               },
               {
@@ -9593,7 +9593,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را؛ به او",
+                "translationFa": "ـِ او، او را، به او",
                 "translationEn": "her"
               },
               {
@@ -9674,7 +9674,7 @@
             "tokens": [
               {
                 "surface": "Her",
-                "translationFa": "ـِ او؛ او را؛ به او",
+                "translationFa": "ـِ او، او را، به او",
                 "translationEn": "her"
               },
               {
@@ -9710,7 +9710,7 @@
               },
               {
                 "surface": "crashed",
-                "translationFa": "شکست خورد؛ از کار افتاد",
+                "translationFa": "شکست خورد، از کار افتاد",
                 "translationEn": "crashed",
                 "lexemeId": "en:crash"
               },
@@ -9763,12 +9763,12 @@
               },
               {
                 "surface": "at",
-                "translationFa": "پشتِ؛ در",
+                "translationFa": "پشتِ، در",
                 "translationEn": "at"
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را؛ به او",
+                "translationFa": "ـِ او، او را، به او",
                 "translationEn": "her"
               },
               {
@@ -9960,13 +9960,13 @@
               },
               {
                 "surface": "hear",
-                "translationFa": "بشنوند؛ می‌شنوند",
+                "translationFa": "بشنوند، می‌شنوند",
                 "translationEn": "hear",
                 "lexemeId": "en:hear"
               },
               {
                 "surface": "them.",
-                "translationFa": "آن‌ها را؛ به آن‌ها",
+                "translationFa": "آن‌ها را، به آن‌ها",
                 "translationEn": "them"
               }
             ]
@@ -9984,7 +9984,7 @@
             "tokens": [
               {
                 "surface": "Her",
-                "translationFa": "ـِ او؛ او را؛ به او",
+                "translationFa": "ـِ او، او را، به او",
                 "translationEn": "her"
               },
               {
@@ -10044,7 +10044,7 @@
               },
               {
                 "surface": "asks",
-                "translationFa": "درخواست می‌کند؛ می‌پرسد",
+                "translationFa": "درخواست می‌کند، می‌پرسد",
                 "translationEn": "asks"
               },
               {
@@ -10107,7 +10107,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را؛ به او",
+                "translationFa": "ـِ او، او را، به او",
                 "translationEn": "her"
               },
               {
@@ -10189,7 +10189,7 @@
               },
               {
                 "surface": "on",
-                "translationFa": "روی؛ در روز",
+                "translationFa": "روی، در روز",
                 "translationEn": "on",
                 "lexemeId": "en:on"
               },
@@ -10229,7 +10229,7 @@
               },
               {
                 "surface": "has",
-                "translationFa": "دارد؛ کمکیِ کامل",
+                "translationFa": "دارد، کمکیِ کامل",
                 "translationEn": "has"
               },
               {
@@ -10367,7 +10367,7 @@
               },
               {
                 "surface": "no",
-                "translationFa": "هیچ؛ نه",
+                "translationFa": "هیچ، نه",
                 "translationEn": "no"
               },
               {
@@ -10396,7 +10396,7 @@
             "tokens": [
               {
                 "surface": "On",
-                "translationFa": "روی؛ در روز",
+                "translationFa": "روی، در روز",
                 "translationEn": "on",
                 "lexemeId": "en:on"
               },
@@ -10429,12 +10429,12 @@
               },
               {
                 "surface": "at",
-                "translationFa": "پشتِ؛ در",
+                "translationFa": "پشتِ، در",
                 "translationEn": "at"
               },
               {
                 "surface": "people",
-                "translationFa": "مردم؛ جمعِ person",
+                "translationFa": "مردم، جمعِ person",
                 "translationEn": "people",
                 "lexemeId": "en:person"
               },
@@ -10534,13 +10534,13 @@
               },
               {
                 "surface": "on",
-                "translationFa": "روی؛ در روز",
+                "translationFa": "روی، در روز",
                 "translationEn": "on",
                 "lexemeId": "en:on"
               },
               {
                 "surface": "him",
-                "translationFa": "او را؛ به او",
+                "translationFa": "او را، به او",
                 "translationEn": "him"
               },
               {
@@ -10589,7 +10589,7 @@
               },
               {
                 "surface": "it",
-                "translationFa": "آن؛ این امر",
+                "translationFa": "آن، این امر",
                 "translationEn": "it",
                 "lexemeId": "en:it"
               },
@@ -10601,7 +10601,7 @@
               },
               {
                 "surface": "an",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "an",
                 "lexemeId": "en:a"
               },
@@ -10624,7 +10624,7 @@
               },
               {
                 "surface": "her.",
-                "translationFa": "ـِ او؛ او را؛ به او",
+                "translationFa": "ـِ او، او را، به او",
                 "translationEn": "her"
               }
             ]
@@ -10699,7 +10699,7 @@
             "tokens": [
               {
                 "surface": "At",
-                "translationFa": "پشتِ؛ در",
+                "translationFa": "پشتِ، در",
                 "translationEn": "at"
               },
               {
@@ -10948,7 +10948,7 @@
               },
               {
                 "surface": "that",
-                "translationFa": "که؛ آن",
+                "translationFa": "که، آن",
                 "translationEn": "that",
                 "lexemeId": "en:that"
               },
@@ -11038,7 +11038,7 @@
               },
               {
                 "surface": "asking",
-                "translationFa": "اجازه گرفتن؛ پرسیدن",
+                "translationFa": "اجازه گرفتن، پرسیدن",
                 "translationEn": "asking"
               },
               {
@@ -11143,7 +11143,7 @@
               },
               {
                 "surface": "that",
-                "translationFa": "که؛ آن",
+                "translationFa": "که، آن",
                 "translationEn": "that",
                 "lexemeId": "en:that"
               },
@@ -11191,7 +11191,7 @@
               },
               {
                 "surface": "that",
-                "translationFa": "که؛ آن",
+                "translationFa": "که، آن",
                 "translationEn": "that",
                 "lexemeId": "en:that"
               },
@@ -11221,12 +11221,12 @@
               },
               {
                 "surface": "make",
-                "translationFa": "واقعی کردن؛ باعث شدن",
+                "translationFa": "واقعی کردن، باعث شدن",
                 "translationEn": "make"
               },
               {
                 "surface": "it",
-                "translationFa": "آن؛ این امر",
+                "translationFa": "آن، این امر",
                 "translationEn": "it",
                 "lexemeId": "en:it"
               },
@@ -11245,12 +11245,12 @@
             "tokens": [
               {
                 "surface": "Still,",
-                "translationFa": "بااین‌حال؛ هنوز",
+                "translationFa": "بااین‌حال، هنوز",
                 "translationEn": "still"
               },
               {
                 "surface": "it",
-                "translationFa": "آن؛ این امر",
+                "translationFa": "آن، این امر",
                 "translationEn": "it",
                 "lexemeId": "en:it"
               },
@@ -11290,7 +11290,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را؛ به او",
+                "translationFa": "ـِ او، او را، به او",
                 "translationEn": "her"
               },
               {
@@ -11313,7 +11313,7 @@
               },
               {
                 "surface": "asks",
-                "translationFa": "درخواست می‌کند؛ می‌پرسد",
+                "translationFa": "درخواست می‌کند، می‌پرسد",
                 "translationEn": "asks"
               },
               {
@@ -11335,7 +11335,7 @@
               },
               {
                 "surface": "like",
-                "translationFa": "مثلِ؛ در would like میل داشتن",
+                "translationFa": "مثلِ، در would like میل داشتن",
                 "translationEn": "like"
               },
               {
@@ -11441,7 +11441,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را؛ به او",
+                "translationFa": "ـِ او، او را، به او",
                 "translationEn": "her"
               },
               {
@@ -11554,7 +11554,7 @@
               },
               {
                 "surface": "hear",
-                "translationFa": "بشنوند؛ می‌شنوند",
+                "translationFa": "بشنوند، می‌شنوند",
                 "translationEn": "hear",
                 "lexemeId": "en:hear"
               },
@@ -11622,13 +11622,13 @@
               },
               {
                 "surface": "they",
-                "translationFa": "او؛ they مفرد",
+                "translationFa": "او، they مفرد",
                 "translationEn": "they",
                 "lexemeId": "en:they"
               },
               {
                 "surface": "have",
-                "translationFa": "دارد؛ کمکی کامل",
+                "translationFa": "دارد، کمکی کامل",
                 "translationEn": "have"
               },
               {
@@ -11767,7 +11767,7 @@
               },
               {
                 "surface": "away",
-                "translationFa": "کنار؛ در explain away: توجیه کردن",
+                "translationFa": "کنار، در explain away: توجیه کردن",
                 "translationEn": "away"
               },
               {
@@ -11807,7 +11807,7 @@
               },
               {
                 "surface": "heard,",
-                "translationFa": "شنیده‌شده؛ در feel heard",
+                "translationFa": "شنیده‌شده، در feel heard",
                 "translationEn": "heard",
                 "lexemeId": "en:hear"
               },
@@ -11863,7 +11863,7 @@
               },
               {
                 "surface": "that",
-                "translationFa": "که؛ آن",
+                "translationFa": "که، آن",
                 "translationEn": "that",
                 "lexemeId": "en:that"
               },
@@ -11941,7 +11941,7 @@
               },
               {
                 "surface": "asks",
-                "translationFa": "درخواست می‌کند؛ می‌پرسد",
+                "translationFa": "درخواست می‌کند، می‌پرسد",
                 "translationEn": "asks"
               },
               {
@@ -12008,7 +12008,7 @@
               },
               {
                 "surface": "it",
-                "translationFa": "آن؛ این امر",
+                "translationFa": "آن، این امر",
                 "translationEn": "it",
                 "lexemeId": "en:it"
               },
@@ -12076,7 +12076,7 @@
               },
               {
                 "surface": "an",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "an",
                 "lexemeId": "en:a"
               },
@@ -12307,7 +12307,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را؛ به او",
+                "translationFa": "ـِ او، او را، به او",
                 "translationEn": "her"
               },
               {
@@ -12357,7 +12357,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را؛ به او",
+                "translationFa": "ـِ او، او را، به او",
                 "translationEn": "her"
               },
               {
@@ -12373,7 +12373,7 @@
               },
               {
                 "surface": "still",
-                "translationFa": "بااین‌حال؛ هنوز",
+                "translationFa": "بااین‌حال، هنوز",
                 "translationEn": "still"
               },
               {
@@ -12384,7 +12384,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را؛ به او",
+                "translationFa": "ـِ او، او را، به او",
                 "translationEn": "her"
               },
               {

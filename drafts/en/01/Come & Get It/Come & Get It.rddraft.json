@@ -8,7 +8,7 @@
   "level": "B2",
   "createdAt": "2026-11-27T21:04:30Z",
   "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
-  "notes": "سه سطر آغازین فایل خام، اردو هستند و با language: ur حفظ شده‌اند؛ ترجمهٔ کامل دارند، هیچ توکنشان lexemeId ندارد و هیچ کارت/گرامر/اصطلاح/جمله/سؤال به آن‌ها ارجاع نمی‌دهد. املای میری محبوب بدون ادعای اصلاح رسمی نگه داشته شده؛ واژهٔ خطابِ محبوب در بافتِ شعر «محبوبم» ترجمه شده است. نشان جهت متن U+200E در آغاز سطر سومِ منبع برای تطابق متن حفظ شد. باقی سطرها انگلیسی‌اند؛ آواهای Na بدون lexemeId هستند. ترجمهٔ come and get it دعوت به پذیرفتن عشق در بافت همین متن است و شیء یا عملِ صریحِ بی‌شاهد نمی‌سازد. ain’t چند بازسازیِ معیارِ بافتی دارد؛ got در I got no regrets داشتنِ حال است؛ real patient و standby با توضیح نثر معیار آمده‌اند. love اسم و فعل کارت جدا دارند. addicted و the death of me اغراق عاطفی‌اند، نه تشخیص پزشکی یا اعلام قصدِ آسیب. هم‌خوانی‌ها و تمام تکرارها حفظ شدند؛ پرانتز فقط از نمایش حذف شد. صوت یا لیریک رسمی تطبیق داده نشده و اپراتور باید مکث و هم‌خوانی‌های هم‌زمان را بررسی کند. سطح داستان A2 ارزیابی تحریری است و چند صورت آیندهٔ استمراریِ آهنگ تمرین می‌شود. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
+  "notes": "سه سطر آغازین فایل خام، اردو هستند و با language: ur حفظ شده‌اند، ترجمهٔ کامل دارند، هیچ توکنشان lexemeId ندارد و هیچ کارت/گرامر/اصطلاح/جمله/سؤال به آن‌ها ارجاع نمی‌دهد. املای میری محبوب بدون ادعای اصلاح رسمی نگه داشته شده، واژهٔ خطابِ محبوب در بافتِ شعر «محبوبم» ترجمه شده است. نشان جهت متن U+200E در آغاز سطر سومِ منبع برای تطابق متن حفظ شد. باقی سطرها انگلیسی‌اند، آواهای Na بدون lexemeId هستند. ترجمهٔ come and get it دعوت به پذیرفتن عشق در بافت همین متن است و شیء یا عملِ صریحِ بی‌شاهد نمی‌سازد. ain’t چند بازسازیِ معیارِ بافتی دارد، got در I got no regrets داشتنِ حال است، real patient و standby با توضیح نثر معیار آمده‌اند. love اسم و فعل کارت جدا دارند. addicted و the death of me اغراق عاطفی‌اند، نه تشخیص پزشکی یا اعلام قصدِ آسیب. هم‌خوانی‌ها و تمام تکرارها حفظ شدند، پرانتز فقط از نمایش حذف شد. صوت یا لیریک رسمی تطبیق داده نشده و اپراتور باید مکث و هم‌خوانی‌های هم‌زمان را بررسی کند. سطح داستان A2 ارزیابی تحریری است و چند صورت آیندهٔ استمراریِ آهنگ تمرین می‌شود. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/Come & Get It.txt",
@@ -34,7 +34,7 @@
       "tokens": [
         {
           "surface": "محبوب",
-          "translationFa": "محبوبم؛ ای یار",
+          "translationFa": "محبوبم، ای یار",
           "translationEn": "beloved (vocative)"
         },
         {
@@ -68,12 +68,12 @@
       "tokens": [
         {
           "surface": "میری",
-          "translationFa": "ـِ من؛ مال من",
+          "translationFa": "ـِ من، مال من",
           "translationEn": "my"
         },
         {
           "surface": "محبوب",
-          "translationFa": "محبوبم؛ ای یار",
+          "translationFa": "محبوبم، ای یار",
           "translationEn": "beloved (vocative)"
         },
         {
@@ -136,13 +136,13 @@
       "tokens": [
         {
           "surface": "When",
-          "translationFa": "وقتی که؛ هر وقت",
+          "translationFa": "وقتی که، هر وقت",
           "translationEn": "when",
           "lexemeId": "en:when"
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -166,13 +166,13 @@
         },
         {
           "surface": "get",
-          "translationFa": "بگیر؛ دریافت کنم",
+          "translationFa": "بگیر، دریافت کنم",
           "translationEn": "get; receive",
           "lexemeId": "en:get"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این عشق یا احساس",
+          "translationFa": "آن، این عشق یا احساس",
           "translationEn": "it",
           "lexemeId": "en:it"
         }
@@ -220,13 +220,13 @@
       "tokens": [
         {
           "surface": "When",
-          "translationFa": "وقتی که؛ هر وقت",
+          "translationFa": "وقتی که، هر وقت",
           "translationEn": "when",
           "lexemeId": "en:when"
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -250,13 +250,13 @@
         },
         {
           "surface": "get",
-          "translationFa": "بگیر؛ دریافت کنم",
+          "translationFa": "بگیر، دریافت کنم",
           "translationEn": "get; receive",
           "lexemeId": "en:get"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این عشق یا احساس",
+          "translationFa": "آن، این عشق یا احساس",
           "translationEn": "it",
           "lexemeId": "en:it"
         }
@@ -303,13 +303,13 @@
       "tokens": [
         {
           "surface": "When",
-          "translationFa": "وقتی که؛ هر وقت",
+          "translationFa": "وقتی که، هر وقت",
           "translationEn": "when",
           "lexemeId": "en:when"
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -321,13 +321,13 @@
         },
         {
           "surface": "when",
-          "translationFa": "وقتی که؛ هر وقت",
+          "translationFa": "وقتی که، هر وقت",
           "translationEn": "when",
           "lexemeId": "en:when"
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -353,13 +353,13 @@
       "tokens": [
         {
           "surface": "When",
-          "translationFa": "وقتی که؛ هر وقت",
+          "translationFa": "وقتی که، هر وقت",
           "translationEn": "when",
           "lexemeId": "en:when"
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -383,13 +383,13 @@
         },
         {
           "surface": "get",
-          "translationFa": "بگیر؛ دریافت کنم",
+          "translationFa": "بگیر، دریافت کنم",
           "translationEn": "get; receive",
           "lexemeId": "en:get"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این عشق یا احساس",
+          "translationFa": "آن، این عشق یا احساس",
           "translationEn": "it",
           "lexemeId": "en:it"
         }
@@ -436,19 +436,19 @@
       "tokens": [
         {
           "surface": "You",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "ain't",
-          "translationFa": "نیست؛ صورت منفیِ غیررسمی",
+          "translationFa": "نیست، صورت منفیِ غیررسمی",
           "translationEn": "informal negative auxiliary",
           "lexemeId": "en:be"
         },
         {
           "surface": "gotta",
-          "translationFa": "لازم است؛ have got to",
+          "translationFa": "لازم است، have got to",
           "translationEn": "have got to (informal reduction)",
           "lexemeId": "en:have-auxiliary"
         },
@@ -460,13 +460,13 @@
         },
         {
           "surface": "it's",
-          "translationFa": "این است؛ it is",
+          "translationFa": "این است، it is",
           "translationEn": "it is",
           "lexemeId": "en:be"
         },
         {
           "surface": "an",
-          "translationFa": "یک؛ حرف تعریف نکره",
+          "translationFa": "یک، حرف تعریف نکره",
           "translationEn": "an (indefinite article)",
           "lexemeId": "en:a"
         },
@@ -497,25 +497,25 @@
       "tokens": [
         {
           "surface": "I'll",
-          "translationFa": "من خواهم؛ I will",
+          "translationFa": "من خواهم، I will",
           "translationEn": "I will",
           "lexemeId": "en:will"
         },
         {
           "surface": "be",
-          "translationFa": "بودن؛ کمکیِ استمراری",
+          "translationFa": "بودن، کمکیِ استمراری",
           "translationEn": "be",
           "lexemeId": "en:be"
         },
         {
           "surface": "sittin'",
-          "translationFa": "نشسته؛ sitting",
+          "translationFa": "نشسته، sitting",
           "translationEn": "sitting (reduced -ing)",
           "lexemeId": "en:sit"
         },
         {
           "surface": "right",
-          "translationFa": "دقیقاً؛ درست",
+          "translationFa": "دقیقاً، درست",
           "translationEn": "right",
           "lexemeId": "en:right"
         },
@@ -527,7 +527,7 @@
         },
         {
           "surface": "real",
-          "translationFa": "خیلی؛ غیررسمی",
+          "translationFa": "خیلی، غیررسمی",
           "translationEn": "real",
           "lexemeId": "en:real"
         },
@@ -576,19 +576,19 @@
         },
         {
           "surface": "I'll",
-          "translationFa": "من خواهم؛ I will",
+          "translationFa": "من خواهم، I will",
           "translationEn": "I will",
           "lexemeId": "en:will"
         },
         {
           "surface": "be",
-          "translationFa": "بودن؛ کمکیِ استمراری",
+          "translationFa": "بودن، کمکیِ استمراری",
           "translationEn": "be",
           "lexemeId": "en:be"
         },
         {
           "surface": "waitin'",
-          "translationFa": "منتظر؛ waiting",
+          "translationFa": "منتظر، waiting",
           "translationEn": "waiting (reduced -ing)",
           "lexemeId": "en:wait"
         },
@@ -613,7 +613,7 @@
       "tokens": [
         {
           "surface": "Can't",
-          "translationFa": "نمی‌توانم؛ cannot",
+          "translationFa": "نمی‌توانم، cannot",
           "translationEn": "cannot",
           "lexemeId": "en:can"
         },
@@ -643,7 +643,7 @@
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این عشق یا احساس",
+          "translationFa": "آن، این عشق یا احساس",
           "translationEn": "it",
           "lexemeId": "en:it"
         }
@@ -663,7 +663,7 @@
       "tokens": [
         {
           "surface": "Hate",
-          "translationFa": "بیزارم؛ حرصم می‌گیرد",
+          "translationFa": "بیزارم، حرصم می‌گیرد",
           "translationEn": "hate",
           "lexemeId": "en:hate"
         },
@@ -693,7 +693,7 @@
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         }
@@ -755,7 +755,7 @@
         },
         {
           "surface": "I'm",
-          "translationFa": "من هستم؛ I am",
+          "translationFa": "من هستم، I am",
           "translationEn": "I am",
           "lexemeId": "en:be"
         },
@@ -767,7 +767,7 @@
         },
         {
           "surface": "for",
-          "translationFa": "برای؛ به مدت",
+          "translationFa": "برای، به مدت",
           "translationEn": "for",
           "lexemeId": "en:for"
         },
@@ -779,7 +779,7 @@
         },
         {
           "surface": "no",
-          "translationFa": "هیچ؛ نفی",
+          "translationFa": "هیچ، نفی",
           "translationEn": "no",
           "lexemeId": "en:no"
         },
@@ -804,13 +804,13 @@
       "tokens": [
         {
           "surface": "I'm",
-          "translationFa": "من هستم؛ I am",
+          "translationFa": "من هستم، I am",
           "translationEn": "I am",
           "lexemeId": "en:be"
         },
         {
           "surface": "not",
-          "translationFa": "نه؛ منفی‌ساز",
+          "translationFa": "نه، منفی‌ساز",
           "translationEn": "not",
           "lexemeId": "en:not"
         },
@@ -852,7 +852,7 @@
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         }
@@ -878,13 +878,13 @@
         },
         {
           "surface": "got",
-          "translationFa": "دارم / داری؛ داشتن در گفتار",
+          "translationFa": "دارم / داری، داشتن در گفتار",
           "translationEn": "got; informal have",
           "lexemeId": "en:get"
         },
         {
           "surface": "no",
-          "translationFa": "هیچ؛ نفی",
+          "translationFa": "هیچ، نفی",
           "translationEn": "no",
           "lexemeId": "en:no"
         },
@@ -921,13 +921,13 @@
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "much",
-          "translationFa": "زیاد؛ بسیار",
+          "translationFa": "زیاد، بسیار",
           "translationEn": "much",
           "lexemeId": "en:much"
         },
@@ -939,7 +939,7 @@
         },
         {
           "surface": "much",
-          "translationFa": "زیاد؛ بسیار",
+          "translationFa": "زیاد، بسیار",
           "translationEn": "much",
           "lexemeId": "en:much"
         },
@@ -957,7 +957,7 @@
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         }
@@ -989,7 +989,7 @@
         },
         {
           "surface": "ain't",
-          "translationFa": "نیست؛ صورت منفیِ غیررسمی",
+          "translationFa": "نیست، صورت منفیِ غیررسمی",
           "translationEn": "informal negative auxiliary",
           "lexemeId": "en:be"
         },
@@ -1032,7 +1032,7 @@
         },
         {
           "surface": "ain't",
-          "translationFa": "نیست؛ صورت منفیِ غیررسمی",
+          "translationFa": "نیست، صورت منفیِ غیررسمی",
           "translationEn": "informal negative auxiliary",
           "lexemeId": "en:be"
         },
@@ -1063,7 +1063,7 @@
       "tokens": [
         {
           "surface": "So",
-          "translationFa": "پس؛ این‌قدر",
+          "translationFa": "پس، این‌قدر",
           "translationEn": "so",
           "lexemeId": "en:so"
         },
@@ -1081,7 +1081,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -1106,13 +1106,13 @@
       "tokens": [
         {
           "surface": "When",
-          "translationFa": "وقتی که؛ هر وقت",
+          "translationFa": "وقتی که، هر وقت",
           "translationEn": "when",
           "lexemeId": "en:when"
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -1136,13 +1136,13 @@
         },
         {
           "surface": "get",
-          "translationFa": "بگیر؛ دریافت کنم",
+          "translationFa": "بگیر، دریافت کنم",
           "translationEn": "get; receive",
           "lexemeId": "en:get"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این عشق یا احساس",
+          "translationFa": "آن، این عشق یا احساس",
           "translationEn": "it",
           "lexemeId": "en:it"
         }
@@ -1190,13 +1190,13 @@
       "tokens": [
         {
           "surface": "When",
-          "translationFa": "وقتی که؛ هر وقت",
+          "translationFa": "وقتی که، هر وقت",
           "translationEn": "when",
           "lexemeId": "en:when"
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -1220,13 +1220,13 @@
         },
         {
           "surface": "get",
-          "translationFa": "بگیر؛ دریافت کنم",
+          "translationFa": "بگیر، دریافت کنم",
           "translationEn": "get; receive",
           "lexemeId": "en:get"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این عشق یا احساس",
+          "translationFa": "آن، این عشق یا احساس",
           "translationEn": "it",
           "lexemeId": "en:it"
         }
@@ -1273,13 +1273,13 @@
       "tokens": [
         {
           "surface": "When",
-          "translationFa": "وقتی که؛ هر وقت",
+          "translationFa": "وقتی که، هر وقت",
           "translationEn": "when",
           "lexemeId": "en:when"
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -1291,13 +1291,13 @@
         },
         {
           "surface": "when",
-          "translationFa": "وقتی که؛ هر وقت",
+          "translationFa": "وقتی که، هر وقت",
           "translationEn": "when",
           "lexemeId": "en:when"
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -1323,13 +1323,13 @@
       "tokens": [
         {
           "surface": "When",
-          "translationFa": "وقتی که؛ هر وقت",
+          "translationFa": "وقتی که، هر وقت",
           "translationEn": "when",
           "lexemeId": "en:when"
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -1353,13 +1353,13 @@
         },
         {
           "surface": "get",
-          "translationFa": "بگیر؛ دریافت کنم",
+          "translationFa": "بگیر، دریافت کنم",
           "translationEn": "get; receive",
           "lexemeId": "en:get"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این عشق یا احساس",
+          "translationFa": "آن، این عشق یا احساس",
           "translationEn": "it",
           "lexemeId": "en:it"
         }
@@ -1406,13 +1406,13 @@
       "tokens": [
         {
           "surface": "You",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "got",
-          "translationFa": "دارم / داری؛ داشتن در گفتار",
+          "translationFa": "دارم / داری، داشتن در گفتار",
           "translationEn": "got; informal have",
           "lexemeId": "en:get"
         },
@@ -1430,7 +1430,7 @@
         },
         {
           "surface": "of",
-          "translationFa": "ـِ؛ از",
+          "translationFa": "ـِ، از",
           "translationEn": "of",
           "lexemeId": "en:of"
         },
@@ -1442,7 +1442,7 @@
         },
         {
           "surface": "that",
-          "translationFa": "آن؛ که",
+          "translationFa": "آن، که",
           "translationEn": "that",
           "lexemeId": "en:that"
         },
@@ -1466,19 +1466,19 @@
         },
         {
           "surface": "me",
-          "translationFa": "من را؛ به من",
+          "translationFa": "من را، به من",
           "translationEn": "me",
           "lexemeId": "en:me"
         },
         {
           "surface": "get",
-          "translationFa": "بگیر؛ دریافت کنم",
+          "translationFa": "بگیر، دریافت کنم",
           "translationEn": "get; receive",
           "lexemeId": "en:get"
         },
         {
           "surface": "that",
-          "translationFa": "آن؛ که",
+          "translationFa": "آن، که",
           "translationEn": "that",
           "lexemeId": "en:that"
         }
@@ -1503,19 +1503,19 @@
         },
         {
           "surface": "me",
-          "translationFa": "من را؛ به من",
+          "translationFa": "من را، به من",
           "translationEn": "me",
           "lexemeId": "en:me"
         },
         {
           "surface": "get",
-          "translationFa": "بگیر؛ دریافت کنم",
+          "translationFa": "بگیر، دریافت کنم",
           "translationEn": "get; receive",
           "lexemeId": "en:get"
         },
         {
           "surface": "that,",
-          "translationFa": "آن؛ که",
+          "translationFa": "آن، که",
           "translationEn": "that",
           "lexemeId": "en:that"
         },
@@ -1559,19 +1559,19 @@
         },
         {
           "surface": "get",
-          "translationFa": "بگیر؛ دریافت کنم",
+          "translationFa": "بگیر، دریافت کنم",
           "translationEn": "get; receive",
           "lexemeId": "en:get"
         },
         {
           "surface": "it,",
-          "translationFa": "آن؛ این عشق یا احساس",
+          "translationFa": "آن، این عشق یا احساس",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "I'm",
-          "translationFa": "من هستم؛ I am",
+          "translationFa": "من هستم، I am",
           "translationEn": "I am",
           "lexemeId": "en:be"
         },
@@ -1583,7 +1583,7 @@
         },
         {
           "surface": "no",
-          "translationFa": "هیچ؛ نفی",
+          "translationFa": "هیچ، نفی",
           "translationEn": "no",
           "lexemeId": "en:no"
         },
@@ -1609,7 +1609,7 @@
       "tokens": [
         {
           "surface": "Gon'",
-          "translationFa": "قرار است؛ going to",
+          "translationFa": "قرار است، going to",
           "translationEn": "going to (reduced)",
           "lexemeId": "en:go"
         },
@@ -1621,13 +1621,13 @@
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "for",
-          "translationFa": "برای؛ به مدت",
+          "translationFa": "برای، به مدت",
           "translationEn": "for",
           "lexemeId": "en:for"
         },
@@ -1645,13 +1645,13 @@
         },
         {
           "surface": "ain't",
-          "translationFa": "نیست؛ صورت منفیِ غیررسمی",
+          "translationFa": "نیست، صورت منفیِ غیررسمی",
           "translationEn": "informal negative auxiliary",
           "lexemeId": "en:be"
         },
         {
           "surface": "leavin'",
-          "translationFa": "در حال ترک کردن؛ leaving",
+          "translationFa": "در حال ترک کردن، leaving",
           "translationEn": "leaving (reduced -ing)",
           "lexemeId": "en:leave"
         },
@@ -1694,31 +1694,31 @@
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
         {
           "surface": "knock",
-          "translationFa": "بد بگویی؛ ایراد بگیری",
+          "translationFa": "بد بگویی، ایراد بگیری",
           "translationEn": "criticize",
           "lexemeId": "en:knock"
         },
         {
           "surface": "it,",
-          "translationFa": "آن؛ این عشق یا احساس",
+          "translationFa": "آن، این عشق یا احساس",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "ain't",
-          "translationFa": "نیست؛ صورت منفیِ غیررسمی",
+          "translationFa": "نیست، صورت منفیِ غیررسمی",
           "translationEn": "informal negative auxiliary",
           "lexemeId": "en:be"
         },
         {
           "surface": "no",
-          "translationFa": "هیچ؛ نفی",
+          "translationFa": "هیچ، نفی",
           "translationEn": "no",
           "lexemeId": "en:no"
         },
@@ -1742,7 +1742,7 @@
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این عشق یا احساس",
+          "translationFa": "آن، این عشق یا احساس",
           "translationEn": "it",
           "lexemeId": "en:it"
         }
@@ -1767,7 +1767,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -1798,7 +1798,7 @@
         },
         {
           "surface": "I'm",
-          "translationFa": "من هستم؛ I am",
+          "translationFa": "من هستم، I am",
           "translationEn": "I am",
           "lexemeId": "en:be"
         },
@@ -1810,7 +1810,7 @@
         },
         {
           "surface": "no",
-          "translationFa": "هیچ؛ نفی",
+          "translationFa": "هیچ، نفی",
           "translationEn": "no",
           "lexemeId": "en:no"
         },
@@ -1822,7 +1822,7 @@
         },
         {
           "surface": "no",
-          "translationFa": "هیچ؛ نفی",
+          "translationFa": "هیچ، نفی",
           "translationEn": "no",
           "lexemeId": "en:no"
         },
@@ -1848,13 +1848,13 @@
       "tokens": [
         {
           "surface": "I'm",
-          "translationFa": "من هستم؛ I am",
+          "translationFa": "من هستم، I am",
           "translationEn": "I am",
           "lexemeId": "en:be"
         },
         {
           "surface": "not",
-          "translationFa": "نه؛ منفی‌ساز",
+          "translationFa": "نه، منفی‌ساز",
           "translationEn": "not",
           "lexemeId": "en:not"
         },
@@ -1896,7 +1896,7 @@
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         }
@@ -1921,13 +1921,13 @@
         },
         {
           "surface": "got",
-          "translationFa": "دارم / داری؛ داشتن در گفتار",
+          "translationFa": "دارم / داری، داشتن در گفتار",
           "translationEn": "got; informal have",
           "lexemeId": "en:get"
         },
         {
           "surface": "no",
-          "translationFa": "هیچ؛ نفی",
+          "translationFa": "هیچ، نفی",
           "translationEn": "no",
           "lexemeId": "en:no"
         },
@@ -1952,7 +1952,7 @@
       "tokens": [
         {
           "surface": "So",
-          "translationFa": "پس؛ این‌قدر",
+          "translationFa": "پس، این‌قدر",
           "translationEn": "so",
           "lexemeId": "en:so"
         },
@@ -1970,7 +1970,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -1996,13 +1996,13 @@
       "tokens": [
         {
           "surface": "When",
-          "translationFa": "وقتی که؛ هر وقت",
+          "translationFa": "وقتی که، هر وقت",
           "translationEn": "when",
           "lexemeId": "en:when"
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -2026,13 +2026,13 @@
         },
         {
           "surface": "get",
-          "translationFa": "بگیر؛ دریافت کنم",
+          "translationFa": "بگیر، دریافت کنم",
           "translationEn": "get; receive",
           "lexemeId": "en:get"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این عشق یا احساس",
+          "translationFa": "آن، این عشق یا احساس",
           "translationEn": "it",
           "lexemeId": "en:it"
         }
@@ -2079,13 +2079,13 @@
       "tokens": [
         {
           "surface": "When",
-          "translationFa": "وقتی که؛ هر وقت",
+          "translationFa": "وقتی که، هر وقت",
           "translationEn": "when",
           "lexemeId": "en:when"
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -2109,13 +2109,13 @@
         },
         {
           "surface": "get",
-          "translationFa": "بگیر؛ دریافت کنم",
+          "translationFa": "بگیر، دریافت کنم",
           "translationEn": "get; receive",
           "lexemeId": "en:get"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این عشق یا احساس",
+          "translationFa": "آن، این عشق یا احساس",
           "translationEn": "it",
           "lexemeId": "en:it"
         }
@@ -2162,13 +2162,13 @@
       "tokens": [
         {
           "surface": "When",
-          "translationFa": "وقتی که؛ هر وقت",
+          "translationFa": "وقتی که، هر وقت",
           "translationEn": "when",
           "lexemeId": "en:when"
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -2180,13 +2180,13 @@
         },
         {
           "surface": "when",
-          "translationFa": "وقتی که؛ هر وقت",
+          "translationFa": "وقتی که، هر وقت",
           "translationEn": "when",
           "lexemeId": "en:when"
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -2212,13 +2212,13 @@
       "tokens": [
         {
           "surface": "When",
-          "translationFa": "وقتی که؛ هر وقت",
+          "translationFa": "وقتی که، هر وقت",
           "translationEn": "when",
           "lexemeId": "en:when"
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -2242,13 +2242,13 @@
         },
         {
           "surface": "get",
-          "translationFa": "بگیر؛ دریافت کنم",
+          "translationFa": "بگیر، دریافت کنم",
           "translationEn": "get; receive",
           "lexemeId": "en:get"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این عشق یا احساس",
+          "translationFa": "آن، این عشق یا احساس",
           "translationEn": "it",
           "lexemeId": "en:it"
         }
@@ -2314,7 +2314,7 @@
         },
         {
           "surface": "be",
-          "translationFa": "بودن؛ کمکیِ استمراری",
+          "translationFa": "بودن، کمکیِ استمراری",
           "translationEn": "be",
           "lexemeId": "en:be"
         },
@@ -2332,13 +2332,13 @@
         },
         {
           "surface": "of",
-          "translationFa": "ـِ؛ از",
+          "translationFa": "ـِ، از",
           "translationEn": "of",
           "lexemeId": "en:of"
         },
         {
           "surface": "me",
-          "translationFa": "من را؛ به من",
+          "translationFa": "من را، به من",
           "translationEn": "me",
           "lexemeId": "en:me"
         }
@@ -2369,19 +2369,19 @@
         },
         {
           "surface": "know",
-          "translationFa": "می‌دانم؛ خواهم دانست",
+          "translationFa": "می‌دانم، خواهم دانست",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "I'll",
-          "translationFa": "من خواهم؛ I will",
+          "translationFa": "من خواهم، I will",
           "translationEn": "I will",
           "lexemeId": "en:will"
         },
         {
           "surface": "die",
-          "translationFa": "خواهم مرد؛ مجازی",
+          "translationFa": "خواهم مرد، مجازی",
           "translationEn": "die",
           "lexemeId": "en:die"
         },
@@ -2406,37 +2406,37 @@
       "tokens": [
         {
           "surface": "I'll",
-          "translationFa": "من خواهم؛ I will",
+          "translationFa": "من خواهم، I will",
           "translationEn": "I will",
           "lexemeId": "en:will"
         },
         {
           "surface": "know,",
-          "translationFa": "می‌دانم؛ خواهم دانست",
+          "translationFa": "می‌دانم، خواهم دانست",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "I'll",
-          "translationFa": "من خواهم؛ I will",
+          "translationFa": "من خواهم، I will",
           "translationEn": "I will",
           "lexemeId": "en:will"
         },
         {
           "surface": "know,",
-          "translationFa": "می‌دانم؛ خواهم دانست",
+          "translationFa": "می‌دانم، خواهم دانست",
           "translationEn": "know",
           "lexemeId": "en:know"
         },
         {
           "surface": "I'll",
-          "translationFa": "من خواهم؛ I will",
+          "translationFa": "من خواهم، I will",
           "translationEn": "I will",
           "lexemeId": "en:will"
         },
         {
           "surface": "know",
-          "translationFa": "می‌دانم؛ خواهم دانست",
+          "translationFa": "می‌دانم، خواهم دانست",
           "translationEn": "know",
           "lexemeId": "en:know"
         }
@@ -2462,7 +2462,7 @@
         },
         {
           "surface": "you",
-          "translationFa": "تو؛ تو را",
+          "translationFa": "تو، تو را",
           "translationEn": "you",
           "lexemeId": "en:you"
         },
@@ -2474,13 +2474,13 @@
         },
         {
           "surface": "me",
-          "translationFa": "من را؛ به من",
+          "translationFa": "من را، به من",
           "translationEn": "me",
           "lexemeId": "en:me"
         },
         {
           "surface": "so",
-          "translationFa": "پس؛ این‌قدر",
+          "translationFa": "پس، این‌قدر",
           "translationEn": "so",
           "lexemeId": "en:so"
         }
@@ -2519,13 +2519,13 @@
       "tokens": [
         {
           "surface": "When",
-          "translationFa": "وقتی که؛ هر وقت",
+          "translationFa": "وقتی که، هر وقت",
           "translationEn": "when",
           "lexemeId": "en:when"
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -2549,13 +2549,13 @@
         },
         {
           "surface": "get",
-          "translationFa": "بگیر؛ دریافت کنم",
+          "translationFa": "بگیر، دریافت کنم",
           "translationEn": "get; receive",
           "lexemeId": "en:get"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این عشق یا احساس",
+          "translationFa": "آن، این عشق یا احساس",
           "translationEn": "it",
           "lexemeId": "en:it"
         }
@@ -2604,13 +2604,13 @@
       "tokens": [
         {
           "surface": "When",
-          "translationFa": "وقتی که؛ هر وقت",
+          "translationFa": "وقتی که، هر وقت",
           "translationEn": "when",
           "lexemeId": "en:when"
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -2634,13 +2634,13 @@
         },
         {
           "surface": "get",
-          "translationFa": "بگیر؛ دریافت کنم",
+          "translationFa": "بگیر، دریافت کنم",
           "translationEn": "get; receive",
           "lexemeId": "en:get"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این عشق یا احساس",
+          "translationFa": "آن، این عشق یا احساس",
           "translationEn": "it",
           "lexemeId": "en:it"
         }
@@ -2687,25 +2687,25 @@
       "tokens": [
         {
           "surface": "I'm",
-          "translationFa": "من هستم؛ I am",
+          "translationFa": "من هستم، I am",
           "translationEn": "I am",
           "lexemeId": "en:be"
         },
         {
           "surface": "gonna",
-          "translationFa": "قرار است؛ going to",
+          "translationFa": "قرار است، going to",
           "translationEn": "going to (reduced)",
           "lexemeId": "en:go"
         },
         {
           "surface": "get",
-          "translationFa": "بگیر؛ دریافت کنم",
+          "translationFa": "بگیر، دریافت کنم",
           "translationEn": "get; receive",
           "lexemeId": "en:get"
         },
         {
           "surface": "it,",
-          "translationFa": "آن؛ این عشق یا احساس",
+          "translationFa": "آن، این عشق یا احساس",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
@@ -2731,13 +2731,13 @@
       "tokens": [
         {
           "surface": "When",
-          "translationFa": "وقتی که؛ هر وقت",
+          "translationFa": "وقتی که، هر وقت",
           "translationEn": "when",
           "lexemeId": "en:when"
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -2749,13 +2749,13 @@
         },
         {
           "surface": "when",
-          "translationFa": "وقتی که؛ هر وقت",
+          "translationFa": "وقتی که، هر وقت",
           "translationEn": "when",
           "lexemeId": "en:when"
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -2780,13 +2780,13 @@
       "tokens": [
         {
           "surface": "When",
-          "translationFa": "وقتی که؛ هر وقت",
+          "translationFa": "وقتی که، هر وقت",
           "translationEn": "when",
           "lexemeId": "en:when"
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -2810,13 +2810,13 @@
         },
         {
           "surface": "get",
-          "translationFa": "بگیر؛ دریافت کنم",
+          "translationFa": "بگیر، دریافت کنم",
           "translationEn": "get; receive",
           "lexemeId": "en:get"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این عشق یا احساس",
+          "translationFa": "آن، این عشق یا احساس",
           "translationEn": "it",
           "lexemeId": "en:it"
         }
@@ -2835,13 +2835,13 @@
       "tokens": [
         {
           "surface": "When",
-          "translationFa": "وقتی که؛ هر وقت",
+          "translationFa": "وقتی که، هر وقت",
           "translationEn": "when",
           "lexemeId": "en:when"
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -2853,13 +2853,13 @@
         },
         {
           "surface": "when",
-          "translationFa": "وقتی که؛ هر وقت",
+          "translationFa": "وقتی که، هر وقت",
           "translationEn": "when",
           "lexemeId": "en:when"
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -2891,25 +2891,25 @@
         },
         {
           "surface": "get",
-          "translationFa": "بگیر؛ دریافت کنم",
+          "translationFa": "بگیر، دریافت کنم",
           "translationEn": "get; receive",
           "lexemeId": "en:get"
         },
         {
           "surface": "it,",
-          "translationFa": "آن؛ این عشق یا احساس",
+          "translationFa": "آن، این عشق یا احساس",
           "translationEn": "it",
           "lexemeId": "en:it"
         },
         {
           "surface": "get",
-          "translationFa": "بگیر؛ دریافت کنم",
+          "translationFa": "بگیر، دریافت کنم",
           "translationEn": "get; receive",
           "lexemeId": "en:get"
         },
         {
           "surface": "it",
-          "translationFa": "آن؛ این عشق یا احساس",
+          "translationFa": "آن، این عشق یا احساس",
           "translationEn": "it",
           "lexemeId": "en:it"
         }
@@ -2950,7 +2950,7 @@
       "lexemeId": "en:a",
       "lemma": "a",
       "normalizedKey": "a",
-      "translationFa": "یک؛ حرف تعریف نکره",
+      "translationFa": "یک، حرف تعریف نکره",
       "translationEn": "a; an unspecified single thing",
       "ipa": "/ə/",
       "faReading": "اِ",
@@ -2967,7 +2967,7 @@
       "lexemeId": "en:all",
       "lemma": "all",
       "normalizedKey": "all",
-      "translationFa": "همه؛ تمامِ آن",
+      "translationFa": "همه، تمامِ آن",
       "translationEn": "all; the whole amount",
       "ipa": "/ɔl/",
       "faReading": "آل",
@@ -3001,7 +3001,7 @@
       "lexemeId": "en:baby",
       "lemma": "baby",
       "normalizedKey": "baby",
-      "translationFa": "عزیزم؛ نوزاد",
+      "translationFa": "عزیزم، نوزاد",
       "translationEn": "baby; affectionate address to a loved one; infant",
       "ipa": "/ˈbeɪbi/",
       "faReading": "بِیبی",
@@ -3029,7 +3029,7 @@
       "lexemeId": "en:be",
       "lemma": "be",
       "normalizedKey": "be",
-      "translationFa": "بودن؛ است؛ سازندهٔ استمراری و مجهول",
+      "translationFa": "بودن، است، سازندهٔ استمراری و مجهول",
       "translationEn": "be; exist; form continuous and passive constructions",
       "ipa": "/biː/",
       "faReading": "بی",
@@ -3046,7 +3046,7 @@
       "lexemeId": "en:because",
       "lemma": "because",
       "normalizedKey": "because",
-      "translationFa": "چون؛ زیرا",
+      "translationFa": "چون، زیرا",
       "translationEn": "because; for the reason that",
       "ipa": "/bɪˈkʌz/",
       "faReading": "بیکاز",
@@ -3063,7 +3063,7 @@
       "lexemeId": "en:but",
       "lemma": "but",
       "normalizedKey": "but",
-      "translationFa": "اما؛ ولی",
+      "translationFa": "اما، ولی",
       "translationEn": "but; contrasts two ideas",
       "ipa": "/bʌt/",
       "faReading": "بات",
@@ -3080,7 +3080,7 @@
       "lexemeId": "en:can",
       "lemma": "can",
       "normalizedKey": "can",
-      "translationFa": "توانستن؛ امکان داشتن؛ با could بیان حالت فرضی",
+      "translationFa": "توانستن، امکان داشتن، با could بیان حالت فرضی",
       "translationEn": "can; be able to; be possible; could for a hypothetical ability",
       "ipa": "/kæn/",
       "faReading": "کَن",
@@ -3097,7 +3097,7 @@
       "lexemeId": "en:come",
       "lemma": "come",
       "normalizedKey": "come",
-      "translationFa": "آمدن؛ نزدیک شدن",
+      "translationFa": "آمدن، نزدیک شدن",
       "translationEn": "come; approach",
       "ipa": "/kʌm/",
       "faReading": "کام",
@@ -3137,7 +3137,7 @@
               "let me come",
               "لِت می کام",
               {
-                "fa": "پیشنهاد یا اجازه با let؛ نه صرف مستقل امر",
+                "fa": "پیشنهاد یا اجازه با let، نه صرف مستقل امر",
                 "en": "let construction; not an independent imperative inflection"
               }
             ],
@@ -3155,7 +3155,7 @@
               "let him/her/it come",
               "لِت هیم / هِر / ایت کام",
               {
-                "fa": "پیشنهاد یا اجازه با let؛ نه صرف مستقل امر",
+                "fa": "پیشنهاد یا اجازه با let، نه صرف مستقل امر",
                 "en": "let construction; not an independent imperative inflection"
               }
             ],
@@ -3164,7 +3164,7 @@
               "let’s come",
               "لِتس کام",
               {
-                "fa": "پیشنهاد یا اجازه با let؛ نه صرف مستقل امر",
+                "fa": "پیشنهاد یا اجازه با let، نه صرف مستقل امر",
                 "en": "let construction; not an independent imperative inflection"
               }
             ],
@@ -3182,13 +3182,13 @@
               "let them come",
               "لِت ذِم کام",
               {
-                "fa": "پیشنهاد یا اجازه با let؛ نه صرف مستقل امر",
+                "fa": "پیشنهاد یا اجازه با let، نه صرف مستقل امر",
                 "en": "let construction; not an independent imperative inflection"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-4 شکل پایهٔ فعل در فرمان آمده است. انگلیسی امر شش‌شخصی ندارد؛ ردیف‌های دیگر ساختِ let را مقایسه می‌کنند.",
+          "introFa": "در line-4 شکل پایهٔ فعل در فرمان آمده است. انگلیسی امر شش‌شخصی ندارد، ردیف‌های دیگر ساختِ let را مقایسه می‌کنند.",
           "introEn": "At line-4 the base verb occurs in an imperative. English has no six-person imperative inflection; other rows compare let constructions.",
           "footerFa": "come – came – come",
           "footerEn": "Principal parts: come – came – come"
@@ -3200,7 +3200,7 @@
           "translationFa": "رسیدن",
           "translationEn": "reach a place or point",
           "faReading": "اِرایو",
-          "noteFa": "برای حرکت/رسیدن؛ در come naturally یا come to me جایگزینِ مستقیم نیست.",
+          "noteFa": "برای حرکت/رسیدن، در come naturally یا come to me جایگزینِ مستقیم نیست.",
           "noteEn": "For arrival, not a direct replacement in come naturally or come to me."
         }
       ]
@@ -3238,7 +3238,7 @@
       "lexemeId": "en:die",
       "lemma": "die",
       "normalizedKey": "die",
-      "translationFa": "مردن؛ از بین رفتن؛ خاموش شدن احساس",
+      "translationFa": "مردن، از بین رفتن، خاموش شدن احساس",
       "translationEn": "die; stop living; fade away",
       "ipa": "/daɪ/",
       "faReading": "دای",
@@ -3341,7 +3341,7 @@
           "translationFa": "رو به زوال رفتن",
           "translationEn": "gradually lose strength",
           "faReading": "فِید",
-          "noteFa": "برای خاموش شدنِ احساس/بخشی از وجود؛ تدریجی است، نه مرگِ زیستی.",
+          "noteFa": "برای خاموش شدنِ احساس/بخشی از وجود، تدریجی است، نه مرگِ زیستی.",
           "noteEn": "For feelings or a part of oneself fading, not biological death."
         }
       ]
@@ -3350,7 +3350,7 @@
       "lexemeId": "en:for",
       "lemma": "for",
       "normalizedKey": "for",
-      "translationFa": "برای؛ به مدتِ",
+      "translationFa": "برای، به مدتِ",
       "translationEn": "for; during a period of",
       "ipa": "/fər/",
       "faReading": "فِر",
@@ -3367,7 +3367,7 @@
       "lexemeId": "en:get",
       "lemma": "get",
       "normalizedKey": "get",
-      "translationFa": "گرفتن؛ دریافت کردن؛ در got: داشتن",
+      "translationFa": "گرفتن، دریافت کردن، در got: داشتن",
       "translationEn": "get; receive; in informal got: have",
       "ipa": "/ɡɛt/",
       "faReading": "گِت",
@@ -3407,7 +3407,7 @@
               "let me get",
               "لِت می گِت",
               {
-                "fa": "پیشنهاد یا اجازه با let؛ نه صرف مستقل امر",
+                "fa": "پیشنهاد یا اجازه با let، نه صرف مستقل امر",
                 "en": "let construction; not an independent imperative inflection"
               }
             ],
@@ -3425,7 +3425,7 @@
               "let him/her/it get",
               "لِت هیم / هِر / ایت گِت",
               {
-                "fa": "پیشنهاد یا اجازه با let؛ نه صرف مستقل امر",
+                "fa": "پیشنهاد یا اجازه با let، نه صرف مستقل امر",
                 "en": "let construction; not an independent imperative inflection"
               }
             ],
@@ -3434,7 +3434,7 @@
               "let’s get",
               "لِتس گِت",
               {
-                "fa": "پیشنهاد یا اجازه با let؛ نه صرف مستقل امر",
+                "fa": "پیشنهاد یا اجازه با let، نه صرف مستقل امر",
                 "en": "let construction; not an independent imperative inflection"
               }
             ],
@@ -3452,13 +3452,13 @@
               "let them get",
               "لِت ذِم گِت",
               {
-                "fa": "پیشنهاد یا اجازه با let؛ نه صرف مستقل امر",
+                "fa": "پیشنهاد یا اجازه با let، نه صرف مستقل امر",
                 "en": "let construction; not an independent imperative inflection"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-4 شکل پایهٔ فعل در فرمان آمده است. انگلیسی امر شش‌شخصی ندارد؛ ردیف‌های دیگر ساختِ let را مقایسه می‌کنند.",
+          "introFa": "در line-4 شکل پایهٔ فعل در فرمان آمده است. انگلیسی امر شش‌شخصی ندارد، ردیف‌های دیگر ساختِ let را مقایسه می‌کنند.",
           "introEn": "At line-4 the base verb occurs in an imperative. English has no six-person imperative inflection; other rows compare let constructions.",
           "footerFa": "get – got – gotten (US) / got (UK)",
           "footerEn": "Principal parts: get – got – gotten (US) / got (UK)"
@@ -3541,7 +3541,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "I got no regrets و You got the kind … در line-19 و line-31 در این بافت داشتنِ اکنون را می‌رسانند. got بدون have/has در گفتار غیررسمی می‌آید؛ در نثر معیار I have / You have بنویس، نه اینکه هر got را الزاماً گذشته بگیری.",
+          "introFa": "I got no regrets و You got the kind … در line-19 و line-31 در این بافت داشتنِ اکنون را می‌رسانند. got بدون have/has در گفتار غیررسمی می‌آید، در نثر معیار I have / You have بنویس، نه اینکه هر got را الزاماً گذشته بگیری.",
           "introEn": "I got no regrets and You got the kind … in lines 19 and 31 express current possession. Got without have/has is informal; standard prose uses I have / You have. The table compares the invariant informal form, not a standard finite conjugation."
         },
         {
@@ -3705,7 +3705,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-57، gonna get همین ساختِ آینده است؛ ضمیر و be در اجرای کوتاه فهمیده می‌شوند.",
+          "introFa": "در line-57، gonna get همین ساختِ آینده است، ضمیر و be در اجرای کوتاه فهمیده می‌شوند.",
           "introEn": "Gonna get in line-57 uses this future construction, with subject and be understood.",
           "footerFa": "get – got – gotten (US) / got (UK).",
           "footerEn": "Principal parts: get – got – gotten (US) / got (UK)."
@@ -3717,7 +3717,7 @@
           "translationFa": "دریافت کردن",
           "translationEn": "be given or obtain",
           "faReading": "ریسیو",
-          "noteFa": "برای گرفتنِ عشق/پذیرفتنِ دعوت؛ got برای داشتن نیز آمده و آن کاربرد با have بازگویی می‌شود.",
+          "noteFa": "برای گرفتنِ عشق/پذیرفتنِ دعوت، got برای داشتن نیز آمده و آن کاربرد با have بازگویی می‌شود.",
           "noteEn": "For receiving love/accepting the invitation; possessive got separately means have."
         }
       ]
@@ -3726,7 +3726,7 @@
       "lexemeId": "en:go",
       "lemma": "go",
       "normalizedKey": "go",
-      "translationFa": "در be going to: قرار بودن؛ رفتن",
+      "translationFa": "در be going to: قرار بودن، رفتن",
       "translationEn": "be going to: prospective future; go",
       "ipa": "/ɡoʊ/",
       "faReading": "گو",
@@ -3817,7 +3817,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "Gon’ در line-34 و gonna در line-57 کوتاه‌شدهٔ going to در ساخت آینده‌اند؛ فعل کمکیِ be در ابتدای Gon’ love فهمیده می‌شود.",
+          "introFa": "Gon’ در line-34 و gonna در line-57 کوتاه‌شدهٔ going to در ساخت آینده‌اند، فعل کمکیِ be در ابتدای Gon’ love فهمیده می‌شود.",
           "introEn": "Gon’ in line-34 and gonna in line-57 reduce going to in a future construction; be is understood at the beginning of Gon’ love.",
           "footerFa": "go – went – gone.",
           "footerEn": "Principal parts: go – went – gone."
@@ -3828,7 +3828,7 @@
       "lexemeId": "en:hate",
       "lemma": "hate",
       "normalizedKey": "hate",
-      "translationFa": "بیزار بودن؛ متنفر بودن",
+      "translationFa": "بیزار بودن، متنفر بودن",
       "translationEn": "hate; strongly dislike",
       "ipa": "/heɪt/",
       "faReading": "هِیت",
@@ -3941,7 +3941,7 @@
           "translationFa": "دوست داشتن",
           "translationEn": "feel deep affection for",
           "faReading": "لاو",
-          "noteFa": "تقابلِ فعلِ عاطفی است؛ اگر کارتِ love اسم باشد پیوندِ فعل به اسم درست نیست.",
+          "noteFa": "تقابلِ فعلِ عاطفی است، اگر کارتِ love اسم باشد پیوندِ فعل به اسم درست نیست.",
           "noteEn": "A verb contrast; a noun card for love is not the same grammatical use.",
           "lexemeId": "en:love-verb"
         }
@@ -3995,7 +3995,7 @@
       "lexemeId": "en:the",
       "lemma": "the",
       "normalizedKey": "the",
-      "translationFa": "حرف تعریف معین؛ آنِ مشخص",
+      "translationFa": "حرف تعریف معین، آنِ مشخص",
       "translationEn": "the specific or already known",
       "ipa": "/ðə/",
       "faReading": "ذِ",
@@ -4029,7 +4029,7 @@
       "lexemeId": "en:if",
       "lemma": "if",
       "normalizedKey": "if",
-      "translationFa": "آیا؛ اگر",
+      "translationFa": "آیا، اگر",
       "translationEn": "if; whether; on condition that",
       "ipa": "/ɪf/",
       "faReading": "ایف",
@@ -4046,7 +4046,7 @@
       "lexemeId": "en:it",
       "lemma": "it",
       "normalizedKey": "it",
-      "translationFa": "آن؛ این موضوع",
+      "translationFa": "آن، این موضوع",
       "translationEn": "it; the thing or situation already mentioned",
       "ipa": "/ɪt/",
       "faReading": "ایت",
@@ -4063,7 +4063,7 @@
       "lexemeId": "en:know",
       "lemma": "know",
       "normalizedKey": "know",
-      "translationFa": "دانستن؛ شناختن",
+      "translationFa": "دانستن، شناختن",
       "translationEn": "know; be aware of; be acquainted with",
       "ipa": "/noʊ/",
       "faReading": "نو",
@@ -4249,7 +4249,7 @@
           "translationFa": "فهمیدن",
           "translationEn": "grasp or be aware of",
           "faReading": "آندِرستَند",
-          "noteFa": "understand بر درک تأکید دارد؛ know می‌تواند آشناییِ شخصی هم باشد.",
+          "noteFa": "understand بر درک تأکید دارد، know می‌تواند آشناییِ شخصی هم باشد.",
           "noteEn": "Understand stresses comprehension; know may also mean personal acquaintance."
         }
       ]
@@ -4258,7 +4258,7 @@
       "lexemeId": "en:leave",
       "lemma": "leave",
       "normalizedKey": "leave",
-      "translationFa": "ترک کردن؛ رفتن",
+      "translationFa": "ترک کردن، رفتن",
       "translationEn": "leave; depart",
       "ipa": "/liːv/",
       "faReading": "لیو",
@@ -4349,7 +4349,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-34، I ain’t leavin’ به I am not leaving باز می‌شود؛ این استمراری می‌تواند تصمیم و تعهدِ آیندهٔ نزدیک را هم نشان بدهد.",
+          "introFa": "در line-34، I ain’t leavin’ به I am not leaving باز می‌شود، این استمراری می‌تواند تصمیم و تعهدِ آیندهٔ نزدیک را هم نشان بدهد.",
           "introEn": "I ain’t leavin’ in line-34 expands to I am not leaving; the continuous can also express a commitment about the near future.",
           "footerFa": "leave – left – left.",
           "footerEn": "Principal parts: leave – left – left."
@@ -4358,10 +4358,10 @@
       "synonyms": [
         {
           "text": "depart",
-          "translationFa": "رفتن؛ ترک کردن",
+          "translationFa": "رفتن، ترک کردن",
           "translationEn": "go away",
           "faReading": "دیپارت",
-          "noteFa": "برای ترکِ مکان/رابطه؛ leave a note یا leave someone dry ساخت دیگری دارد.",
+          "noteFa": "برای ترکِ مکان/رابطه، leave a note یا leave someone dry ساخت دیگری دارد.",
           "noteEn": "For going away; leave a note or leave someone dry need different paraphrases."
         }
       ]
@@ -4370,7 +4370,7 @@
       "lexemeId": "en:let",
       "lemma": "let",
       "normalizedKey": "let",
-      "translationFa": "اجازه دادن؛ گذاشتن",
+      "translationFa": "اجازه دادن، گذاشتن",
       "translationEn": "let; allow",
       "ipa": "/lɛt/",
       "faReading": "لِت",
@@ -4410,7 +4410,7 @@
               "let me let",
               "لِت می لِت",
               {
-                "fa": "پیشنهاد یا اجازه با let؛ نه صرف مستقل امر",
+                "fa": "پیشنهاد یا اجازه با let، نه صرف مستقل امر",
                 "en": "let construction; not an independent imperative inflection"
               }
             ],
@@ -4428,7 +4428,7 @@
               "let him/her/it let",
               "لِت هیم / هِر / ایت لِت",
               {
-                "fa": "پیشنهاد یا اجازه با let؛ نه صرف مستقل امر",
+                "fa": "پیشنهاد یا اجازه با let، نه صرف مستقل امر",
                 "en": "let construction; not an independent imperative inflection"
               }
             ],
@@ -4437,7 +4437,7 @@
               "let’s let",
               "لِتس لِت",
               {
-                "fa": "پیشنهاد یا اجازه با let؛ نه صرف مستقل امر",
+                "fa": "پیشنهاد یا اجازه با let، نه صرف مستقل امر",
                 "en": "let construction; not an independent imperative inflection"
               }
             ],
@@ -4455,13 +4455,13 @@
               "let them let",
               "لِت ذِم لِت",
               {
-                "fa": "پیشنهاد یا اجازه با let؛ نه صرف مستقل امر",
+                "fa": "پیشنهاد یا اجازه با let، نه صرف مستقل امر",
                 "en": "let construction; not an independent imperative inflection"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-31 شکل پایهٔ فعل در فرمان آمده است. انگلیسی امر شش‌شخصی ندارد؛ ردیف‌های دیگر ساختِ let را مقایسه می‌کنند.",
+          "introFa": "در line-31 شکل پایهٔ فعل در فرمان آمده است. انگلیسی امر شش‌شخصی ندارد، ردیف‌های دیگر ساختِ let را مقایسه می‌کنند.",
           "introEn": "At line-31 the base verb occurs in an imperative. English has no six-person imperative inflection; other rows compare let constructions.",
           "footerFa": "let – let – let",
           "footerEn": "Principal parts: let – let – let"
@@ -4518,7 +4518,7 @@
       "lexemeId": "en:life",
       "lemma": "life",
       "normalizedKey": "life",
-      "translationFa": "زندگی؛ حیات",
+      "translationFa": "زندگی، حیات",
       "translationEn": "life; living; one’s existence",
       "ipa": "/laɪf/",
       "faReading": "لایف",
@@ -4537,7 +4537,7 @@
           "translationFa": "تمامِ عمر",
           "translationEn": "the duration of a person’s life",
           "faReading": "لایف‌تایم",
-          "noteFa": "برای for life؛ با a lifetime بازگویی می‌شود و death of me استعارهٔ جداست.",
+          "noteFa": "برای for life، با a lifetime بازگویی می‌شود و death of me استعارهٔ جداست.",
           "noteEn": "For for life, paraphrase with a lifetime; death of me is a separate metaphor."
         }
       ]
@@ -4546,7 +4546,7 @@
       "lexemeId": "en:love-noun",
       "lemma": "love",
       "normalizedKey": "love",
-      "translationFa": "عشق؛ محبت",
+      "translationFa": "عشق، محبت",
       "translationEn": "love; deep affection",
       "ipa": "/lʌv/",
       "faReading": "لاو",
@@ -4562,7 +4562,7 @@
       "synonyms": [
         {
           "text": "affection",
-          "translationFa": "محبت؛ مهر",
+          "translationFa": "محبت، مهر",
           "translationEn": "a feeling of fondness or love",
           "faReading": "اِفِکشِن",
           "noteFa": "معمولاً ملایم‌تر و لزوماً عاشقانه نیست.",
@@ -4575,7 +4575,7 @@
           "translationFa": "بیزاری",
           "translationEn": "a feeling of strong dislike",
           "faReading": "اِوِرژِن",
-          "noteFa": "اسم است؛ hate فعل به کارتِ اسمی پیوند نمی‌گیرد.",
+          "noteFa": "اسم است، hate فعل به کارتِ اسمی پیوند نمی‌گیرد.",
           "noteEn": "A noun; verbal hate is not linked to a noun card."
         }
       ]
@@ -4584,7 +4584,7 @@
       "lexemeId": "en:me",
       "lemma": "me",
       "normalizedKey": "me",
-      "translationFa": "من را؛ به من؛ برای من",
+      "translationFa": "من را، به من، برای من",
       "translationEn": "me; first-person singular object",
       "ipa": "/miː/",
       "faReading": "می",
@@ -4601,7 +4601,7 @@
       "lexemeId": "en:much",
       "lemma": "much",
       "normalizedKey": "much",
-      "translationFa": "زیاد؛ در the most: بیش از همه",
+      "translationFa": "زیاد، در the most: بیش از همه",
       "translationEn": "much; a large degree; as the most: more than anything else",
       "ipa": "/mʌtʃ/",
       "faReading": "ماچ",
@@ -4619,7 +4619,7 @@
           "translationFa": "کم",
           "translationEn": "a small amount",
           "faReading": "لیتِل",
-          "noteFa": "تقابلِ کمیت/درجه است؛ the most شکلِ عالی است.",
+          "noteFa": "تقابلِ کمیت/درجه است، the most شکلِ عالی است.",
           "noteEn": "A quantity/degree contrast; the most is superlative."
         }
       ]
@@ -4655,7 +4655,7 @@
       "lexemeId": "en:no",
       "lemma": "no",
       "normalizedKey": "no",
-      "translationFa": "هیچ؛ نه",
+      "translationFa": "هیچ، نه",
       "translationEn": "no; not any",
       "ipa": "/noʊ/",
       "faReading": "نو",
@@ -4672,7 +4672,7 @@
       "lexemeId": "en:of",
       "lemma": "of",
       "normalizedKey": "of",
-      "translationFa": "از؛ ـِ؛ رابطهٔ جزء و کل",
+      "translationFa": "از، ـِ، رابطهٔ جزء و کل",
       "translationEn": "of; belonging to; part of",
       "ipa": "/əv/",
       "faReading": "اِو",
@@ -4689,7 +4689,7 @@
       "lexemeId": "en:side",
       "lemma": "side",
       "normalizedKey": "side",
-      "translationFa": "سمت؛ طرف؛ کنار",
+      "translationFa": "سمت، طرف، کنار",
       "translationEn": "side; position; a place beside",
       "ipa": "/saɪd/",
       "faReading": "ساید",
@@ -4707,7 +4707,7 @@
       "lexemeId": "en:so",
       "lemma": "so",
       "normalizedKey": "so",
-      "translationFa": "این‌قدر؛ چنین",
+      "translationFa": "این‌قدر، چنین",
       "translationEn": "so; to such a degree",
       "ipa": "/soʊ/",
       "faReading": "سو",
@@ -4751,7 +4751,7 @@
       "lexemeId": "en:to",
       "lemma": "to",
       "normalizedKey": "to",
-      "translationFa": "نشانهٔ مصدر؛ به",
+      "translationFa": "نشانهٔ مصدر، به",
       "translationEn": "infinitive marker; to",
       "ipa": "/tə/",
       "faReading": "تِ",
@@ -4880,7 +4880,7 @@
       "lexemeId": "en:way",
       "lemma": "way",
       "normalizedKey": "way",
-      "translationFa": "شیوه؛ روش؛ راه",
+      "translationFa": "شیوه، روش، راه",
       "translationEn": "way; manner; method; path",
       "ipa": "/weɪ/",
       "faReading": "وِی",
@@ -4908,7 +4908,7 @@
       "lexemeId": "en:when",
       "lemma": "when",
       "normalizedKey": "when",
-      "translationFa": "وقتی که؛ هنگامی که",
+      "translationFa": "وقتی که، هنگامی که",
       "translationEn": "when; at the time that",
       "ipa": "/wɛn/",
       "faReading": "وِن",
@@ -4925,7 +4925,7 @@
       "lexemeId": "en:will",
       "lemma": "will",
       "normalizedKey": "will",
-      "translationFa": "خواهـ؛ کمکیِ آینده و درخواست",
+      "translationFa": "خواهـ، کمکیِ آینده و درخواست",
       "translationEn": "will; auxiliary for future or willingness",
       "ipa": "/wɪl/",
       "faReading": "ویل",
@@ -4942,7 +4942,7 @@
       "lexemeId": "en:yeah",
       "lemma": "yeah",
       "normalizedKey": "yeah",
-      "translationFa": "آره؛ بلهٔ خودمانی",
+      "translationFa": "آره، بلهٔ خودمانی",
       "translationEn": "yeah; informal yes",
       "ipa": "/jæ/",
       "faReading": "یَـه",
@@ -4959,7 +4959,7 @@
       "lexemeId": "en:you",
       "lemma": "you",
       "normalizedKey": "you",
-      "translationFa": "تو؛ شما؛ تو را؛ شما را",
+      "translationFa": "تو، شما، تو را، شما را",
       "translationEn": "you; singular or plural, subject or object",
       "ipa": "/juː/",
       "faReading": "یو",
@@ -4976,7 +4976,7 @@
       "lexemeId": "en:your",
       "lemma": "your",
       "normalizedKey": "your",
-      "translationFa": "مال تو؛ مال شما؛ ـِ تو",
+      "translationFa": "مال تو، مال شما، ـِ تو",
       "translationEn": "your; belonging to you",
       "ipa": "/jʊr/",
       "faReading": "یور",
@@ -4993,7 +4993,7 @@
       "lexemeId": "en:love-verb",
       "lemma": "love",
       "normalizedKey": "love",
-      "translationFa": "دوست داشتن؛ عاشق بودن",
+      "translationFa": "دوست داشتن، عاشق بودن",
       "translationEn": "love; feel deep affection; enjoy greatly",
       "ipa": "/lʌv/",
       "faReading": "لاو",
@@ -5167,7 +5167,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "Gon’ در line-34 و gonna در line-57 کوتاه‌شدهٔ going to در ساخت آینده‌اند؛ فعل کمکیِ be در ابتدای Gon’ love فهمیده می‌شود.",
+          "introFa": "Gon’ در line-34 و gonna در line-57 کوتاه‌شدهٔ going to در ساخت آینده‌اند، فعل کمکیِ be در ابتدای Gon’ love فهمیده می‌شود.",
           "introEn": "Gon’ in line-34 and gonna in line-57 reduce going to in a future construction; be is understood at the beginning of Gon’ love.",
           "footerFa": "love – loved – loved.",
           "footerEn": "Principal parts: love – loved – loved."
@@ -5189,7 +5189,7 @@
           "translationFa": "بیزار بودن",
           "translationEn": "feel strong dislike",
           "faReading": "هِیت",
-          "noteFa": "برای love فعل است؛ صورتِ اسمی جدا بررسی می‌شود.",
+          "noteFa": "برای love فعل است، صورتِ اسمی جدا بررسی می‌شود.",
           "noteEn": "For the verb love; noun relations are handled separately.",
           "lexemeId": "en:hate"
         }
@@ -5232,7 +5232,7 @@
       "lexemeId": "en:worry",
       "lemma": "worry",
       "normalizedKey": "worry",
-      "translationFa": "نگران بودن؛ نگران شدن",
+      "translationFa": "نگران بودن، نگران شدن",
       "translationEn": "worry; feel anxious",
       "ipa": "/ˈwɝi/",
       "faReading": "وِری",
@@ -5272,7 +5272,7 @@
               "have to worry",
               "هَو تِ وِری",
               {
-                "fa": "مصدرِ نگران بودن؛ شخصِ فهمیده‌شده: من",
+                "fa": "مصدرِ نگران بودن، شخصِ فهمیده‌شده: من",
                 "en": "non-finite worry; understood subject: I"
               }
             ],
@@ -5281,7 +5281,7 @@
               "have to worry",
               "هَو تِ وِری",
               {
-                "fa": "مصدرِ نگران بودن؛ شخصِ فهمیده‌شده: تو",
+                "fa": "مصدرِ نگران بودن، شخصِ فهمیده‌شده: تو",
                 "en": "non-finite worry; understood subject: you"
               }
             ],
@@ -5290,7 +5290,7 @@
               "has to worry",
               "هَز تِ وِری",
               {
-                "fa": "مصدرِ نگران بودن؛ شخصِ فهمیده‌شده: او",
+                "fa": "مصدرِ نگران بودن، شخصِ فهمیده‌شده: او",
                 "en": "non-finite worry; understood subject: he/she/it"
               }
             ],
@@ -5299,7 +5299,7 @@
               "have to worry",
               "هَو تِ وِری",
               {
-                "fa": "مصدرِ نگران بودن؛ شخصِ فهمیده‌شده: ما",
+                "fa": "مصدرِ نگران بودن، شخصِ فهمیده‌شده: ما",
                 "en": "non-finite worry; understood subject: we"
               }
             ],
@@ -5308,7 +5308,7 @@
               "have to worry",
               "هَو تِ وِری",
               {
-                "fa": "مصدرِ نگران بودن؛ شخصِ فهمیده‌شده: شما",
+                "fa": "مصدرِ نگران بودن، شخصِ فهمیده‌شده: شما",
                 "en": "non-finite worry; understood subject: you (plural)"
               }
             ],
@@ -5317,13 +5317,13 @@
               "have to worry",
               "هَو تِ وِری",
               {
-                "fa": "مصدرِ نگران بودن؛ شخصِ فهمیده‌شده: آن‌ها",
+                "fa": "مصدرِ نگران بودن، شخصِ فهمیده‌شده: آن‌ها",
                 "en": "non-finite worry; understood subject: they"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-11 خودِ worry مصدر است و شخص/زمان مستقل ندارد. worry در ساخت منفیِ ain’t gotta و show در not too shy to و hide در much too much to آمده است؛ جدول فقط الگوی مصدر و فاعلِ فهمیده‌شده را نشان می‌دهد.",
+          "introFa": "در line-11 خودِ worry مصدر است و شخص/زمان مستقل ندارد. worry در ساخت منفیِ ain’t gotta و show در not too shy to و hide در much too much to آمده است، جدول فقط الگوی مصدر و فاعلِ فهمیده‌شده را نشان می‌دهد.",
           "introEn": "At line-11, worry is non-finite with no independent person/tense. The rows compare the construction and possible understood subjects, not six invented infinitive inflections.",
           "footerFa": "worry – worried – worried",
           "footerEn": "Principal parts: worry – worried – worried"
@@ -5344,7 +5344,7 @@
       "lexemeId": "en:open",
       "lemma": "open",
       "normalizedKey": "open",
-      "translationFa": "باز؛ بدون محدودیتِ دعوت",
+      "translationFa": "باز، بدون محدودیتِ دعوت",
       "translationEn": "open; accessible; unrestricted",
       "ipa": "/ˈoʊpən/",
       "faReading": "اوپِن",
@@ -5359,10 +5359,10 @@
       "antonyms": [
         {
           "text": "closed",
-          "translationFa": "بسته؛ محدود",
+          "translationFa": "بسته، محدود",
           "translationEn": "not open",
           "faReading": "کلوزد",
-          "noteFa": "برای دعوتِ باز/محدود؛ نه قطعی دربارهٔ رابطه.",
+          "noteFa": "برای دعوتِ باز/محدود، نه قطعی دربارهٔ رابطه.",
           "noteEn": "For an open versus restricted invitation, not a definite relationship status."
         }
       ]
@@ -5371,7 +5371,7 @@
       "lexemeId": "en:invitation",
       "lemma": "invitation",
       "normalizedKey": "invitation",
-      "translationFa": "دعوت؛ دعوت‌نامه",
+      "translationFa": "دعوت، دعوت‌نامه",
       "translationEn": "invitation; an offer to attend or participate",
       "ipa": "/ˌɪnvɪˈteɪʃən/",
       "faReading": "اینوِتِیشِن",
@@ -5387,10 +5387,10 @@
       "synonyms": [
         {
           "text": "offer",
-          "translationFa": "پیشنهاد؛ دعوت",
+          "translationFa": "پیشنهاد، دعوت",
           "translationEn": "an opportunity extended to someone",
           "faReading": "آفِر",
-          "noteFa": "offer گسترده‌تر است؛ اینجا فرصتِ پذیرفتنِ عشق.",
+          "noteFa": "offer گسترده‌تر است، اینجا فرصتِ پذیرفتنِ عشق.",
           "noteEn": "Broader than invitation; here an offered opportunity to accept affection."
         }
       ]
@@ -5490,7 +5490,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-12، I’ll be + ing آمده است؛ کوتاه‌شدن ing تغییری در زمان نمی‌دهد.",
+          "introFa": "در line-12، I’ll be + ing آمده است، کوتاه‌شدن ing تغییری در زمان نمی‌دهد.",
           "introEn": "Line-12 has I’ll be + -ing; reducing -ing does not change the tense.",
           "footerFa": "sit – sat – sat",
           "footerEn": "Principal parts: sit – sat – sat"
@@ -5499,10 +5499,10 @@
       "synonyms": [
         {
           "text": "settle",
-          "translationFa": "جاگیر شدن؛ نشستن",
+          "translationFa": "جاگیر شدن، نشستن",
           "translationEn": "take a seated position",
           "faReading": "سِتِل",
-          "noteFa": "در settle into a seat؛ settle معانیِ دیگری هم دارد.",
+          "noteFa": "در settle into a seat، settle معانیِ دیگری هم دارد.",
           "noteEn": "Use settle into a seat; settle has other senses too."
         }
       ]
@@ -5511,7 +5511,7 @@
       "lexemeId": "en:right",
       "lemma": "right",
       "normalizedKey": "right",
-      "translationFa": "دقیقاً؛ درست در همین نقطه",
+      "translationFa": "دقیقاً، درست در همین نقطه",
       "translationEn": "right; exactly; directly",
       "ipa": "/raɪt/",
       "faReading": "رایت",
@@ -5538,7 +5538,7 @@
       "lexemeId": "en:real",
       "lemma": "real",
       "normalizedKey": "real",
-      "translationFa": "در اینجا: خیلی؛ واقعی",
+      "translationFa": "در اینجا: خیلی، واقعی",
       "translationEn": "here: very, informal; real",
       "ipa": "/riːl/",
       "faReading": "ریل",
@@ -5556,7 +5556,7 @@
           "translationFa": "خیلی",
           "translationEn": "to a high degree",
           "faReading": "وِری",
-          "noteFa": "در real patient، real قیدِ محاوره‌ای است؛ در نثر very patient.",
+          "noteFa": "در real patient، real قیدِ محاوره‌ای است، در نثر very patient.",
           "noteEn": "Real is informal degree marking in real patient; prose uses very patient."
         }
       ]
@@ -5565,7 +5565,7 @@
       "lexemeId": "en:patient",
       "lemma": "patient",
       "normalizedKey": "patient",
-      "translationFa": "صبور؛ شکیبا",
+      "translationFa": "صبور، شکیبا",
       "translationEn": "patient; able to wait calmly",
       "ipa": "/ˈpeɪʃənt/",
       "faReading": "پِیشِنت",
@@ -5691,7 +5691,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-13، I’ll be + ing آمده است؛ کوتاه‌شدن ing تغییری در زمان نمی‌دهد.",
+          "introFa": "در line-13، I’ll be + ing آمده است، کوتاه‌شدن ing تغییری در زمان نمی‌دهد.",
           "introEn": "Line-13 has I’ll be + -ing; reducing -ing does not change the tense.",
           "footerFa": "wait – waited – waited",
           "footerEn": "Principal parts: wait – waited – waited"
@@ -5703,7 +5703,7 @@
           "translationFa": "منتظر بودن",
           "translationEn": "wait for",
           "faReading": "اِوِیت",
-          "noteFa": "await گذرا و رسمی‌تر است؛ برخلاف wait for حرفِ for ندارد.",
+          "noteFa": "await گذرا و رسمی‌تر است، برخلاف wait for حرفِ for ندارد.",
           "noteEn": "Await is transitive and formal; unlike wait for, it takes no for."
         }
       ]
@@ -5712,7 +5712,7 @@
       "lexemeId": "en:standby",
       "lemma": "standby",
       "normalizedKey": "standby",
-      "translationFa": "آماده و در انتظار؛ حالت آماده‌باش",
+      "translationFa": "آماده و در انتظار، حالت آماده‌باش",
       "translationEn": "standby; ready and available to act",
       "ipa": "/ˈstændˌbaɪ/",
       "faReading": "استَندبای",
@@ -5730,7 +5730,7 @@
       "lexemeId": "en:stop",
       "lemma": "stop",
       "normalizedKey": "stop",
-      "translationFa": "متوقف شدن؛ متوقف کردن",
+      "translationFa": "متوقف شدن، متوقف کردن",
       "translationEn": "stop; cease; prevent from continuing",
       "ipa": "/stɑp/",
       "faReading": "استاپ",
@@ -5877,7 +5877,7 @@
       "lexemeId": "en:addicted",
       "lemma": "addicted",
       "normalizedKey": "addicted",
-      "translationFa": "دل‌بسته و وابستهٔ شدید؛ در اصل معتاد",
+      "translationFa": "دل‌بسته و وابستهٔ شدید، در اصل معتاد",
       "translationEn": "strongly attached or unable to stop; literally addicted",
       "ipa": "/əˈdɪktɪd/",
       "faReading": "اِدیکتید",
@@ -5904,7 +5904,7 @@
       "lexemeId": "en:not",
       "lemma": "not",
       "normalizedKey": "not",
-      "translationFa": "نه؛ منفی‌ساز",
+      "translationFa": "نه، منفی‌ساز",
       "translationEn": "not; negative marker",
       "ipa": "/nɑt/",
       "faReading": "نات",
@@ -5939,7 +5939,7 @@
           "translationFa": "بیش از حد",
           "translationEn": "to an excessive degree",
           "faReading": "ایکسِسِولی",
-          "noteFa": "برای too wild/shy/high؛ too افزایشی در His too یعنی also.",
+          "noteFa": "برای too wild/shy/high، too افزایشی در His too یعنی also.",
           "noteEn": "For excessive too; additive His too means also."
         }
       ]
@@ -5948,7 +5948,7 @@
       "lexemeId": "en:shy",
       "lemma": "shy",
       "normalizedKey": "shy",
-      "translationFa": "خجالتی؛ کم‌رو",
+      "translationFa": "خجالتی، کم‌رو",
       "translationEn": "shy; uncomfortable with attention",
       "ipa": "/ʃaɪ/",
       "faReading": "شای",
@@ -5966,7 +5966,7 @@
           "translationFa": "کم‌رو",
           "translationEn": "socially timid",
           "faReading": "بَشفُل",
-          "noteFa": "بیشتر در موقعیتِ اجتماعی؛ ممکن است ملایم‌تر باشد.",
+          "noteFa": "بیشتر در موقعیتِ اجتماعی، ممکن است ملایم‌تر باشد.",
           "noteEn": "Especially social timidity, sometimes milder."
         }
       ],
@@ -5976,7 +5976,7 @@
           "translationFa": "بااعتمادبه‌نفس",
           "translationEn": "self-assured",
           "faReading": "کانفیدِنت",
-          "noteFa": "تقابلِ رفتاری در ابراز احساس؛ صفات همیشه دوگانهٔ مطلق نیستند.",
+          "noteFa": "تقابلِ رفتاری در ابراز احساس، صفات همیشه دوگانهٔ مطلق نیستند.",
           "noteEn": "Contrast in expressing feelings, not an absolute personality binary."
         }
       ]
@@ -5985,7 +5985,7 @@
       "lexemeId": "en:show",
       "lemma": "show",
       "normalizedKey": "show",
-      "translationFa": "نشان دادن؛ آشکار کردن",
+      "translationFa": "نشان دادن، آشکار کردن",
       "translationEn": "show; make visible; demonstrate",
       "ipa": "/ʃoʊ/",
       "faReading": "شو",
@@ -6025,7 +6025,7 @@
               "too shy to show",
               "تو شای تِ شو",
               {
-                "fa": "مصدرِ نشان دادن؛ شخصِ فهمیده‌شده: من",
+                "fa": "مصدرِ نشان دادن، شخصِ فهمیده‌شده: من",
                 "en": "non-finite show; understood subject: I"
               }
             ],
@@ -6034,7 +6034,7 @@
               "too shy to show",
               "تو شای تِ شو",
               {
-                "fa": "مصدرِ نشان دادن؛ شخصِ فهمیده‌شده: تو",
+                "fa": "مصدرِ نشان دادن، شخصِ فهمیده‌شده: تو",
                 "en": "non-finite show; understood subject: you"
               }
             ],
@@ -6043,7 +6043,7 @@
               "too shy to show",
               "تو شای تِ شو",
               {
-                "fa": "مصدرِ نشان دادن؛ شخصِ فهمیده‌شده: او",
+                "fa": "مصدرِ نشان دادن، شخصِ فهمیده‌شده: او",
                 "en": "non-finite show; understood subject: he/she/it"
               }
             ],
@@ -6052,7 +6052,7 @@
               "too shy to show",
               "تو شای تِ شو",
               {
-                "fa": "مصدرِ نشان دادن؛ شخصِ فهمیده‌شده: ما",
+                "fa": "مصدرِ نشان دادن، شخصِ فهمیده‌شده: ما",
                 "en": "non-finite show; understood subject: we"
               }
             ],
@@ -6061,7 +6061,7 @@
               "too shy to show",
               "تو شای تِ شو",
               {
-                "fa": "مصدرِ نشان دادن؛ شخصِ فهمیده‌شده: شما",
+                "fa": "مصدرِ نشان دادن، شخصِ فهمیده‌شده: شما",
                 "en": "non-finite show; understood subject: you (plural)"
               }
             ],
@@ -6070,13 +6070,13 @@
               "too shy to show",
               "تو شای تِ شو",
               {
-                "fa": "مصدرِ نشان دادن؛ شخصِ فهمیده‌شده: آن‌ها",
+                "fa": "مصدرِ نشان دادن، شخصِ فهمیده‌شده: آن‌ها",
                 "en": "non-finite show; understood subject: they"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-18 خودِ show مصدر است و شخص/زمان مستقل ندارد. worry در ساخت منفیِ ain’t gotta و show در not too shy to و hide در much too much to آمده است؛ جدول فقط الگوی مصدر و فاعلِ فهمیده‌شده را نشان می‌دهد.",
+          "introFa": "در line-18 خودِ show مصدر است و شخص/زمان مستقل ندارد. worry در ساخت منفیِ ain’t gotta و show در not too shy to و hide در much too much to آمده است، جدول فقط الگوی مصدر و فاعلِ فهمیده‌شده را نشان می‌دهد.",
           "introEn": "At line-18, show is non-finite with no independent person/tense. The rows compare the construction and possible understood subjects, not six invented infinitive inflections.",
           "footerFa": "show – showed – shown",
           "footerEn": "Principal parts: show – showed – shown"
@@ -6088,7 +6088,7 @@
           "translationFa": "آشکار کردن",
           "translationEn": "make visible or known",
           "faReading": "ریویل",
-          "noteFa": "برای show گذرا؛ it’s showing به become apparent بازگویی می‌شود.",
+          "noteFa": "برای show گذرا، it’s showing به become apparent بازگویی می‌شود.",
           "noteEn": "For transitive show; it’s showing means become apparent."
         }
       ]
@@ -6097,7 +6097,7 @@
       "lexemeId": "en:regret",
       "lemma": "regret",
       "normalizedKey": "regret",
-      "translationFa": "پشیمانی؛ حسرت",
+      "translationFa": "پشیمانی، حسرت",
       "translationEn": "regret; sorrow about a past choice",
       "ipa": "/rɪˈɡrɛt/",
       "faReading": "ریگرِت",
@@ -6125,7 +6125,7 @@
       "lexemeId": "en:hide",
       "lemma": "hide",
       "normalizedKey": "hide",
-      "translationFa": "پنهان کردن؛ پنهان شدن",
+      "translationFa": "پنهان کردن، پنهان شدن",
       "translationEn": "hide; keep out of view",
       "ipa": "/haɪd/",
       "faReading": "هاید",
@@ -6165,7 +6165,7 @@
               "too much to hide",
               "تو ماچ تِ هاید",
               {
-                "fa": "مصدرِ پنهان کردن؛ شخصِ فهمیده‌شده: من",
+                "fa": "مصدرِ پنهان کردن، شخصِ فهمیده‌شده: من",
                 "en": "non-finite hide; understood subject: I"
               }
             ],
@@ -6174,7 +6174,7 @@
               "too much to hide",
               "تو ماچ تِ هاید",
               {
-                "fa": "مصدرِ پنهان کردن؛ شخصِ فهمیده‌شده: تو",
+                "fa": "مصدرِ پنهان کردن، شخصِ فهمیده‌شده: تو",
                 "en": "non-finite hide; understood subject: you"
               }
             ],
@@ -6183,7 +6183,7 @@
               "too much to hide",
               "تو ماچ تِ هاید",
               {
-                "fa": "مصدرِ پنهان کردن؛ شخصِ فهمیده‌شده: او",
+                "fa": "مصدرِ پنهان کردن، شخصِ فهمیده‌شده: او",
                 "en": "non-finite hide; understood subject: he/she/it"
               }
             ],
@@ -6192,7 +6192,7 @@
               "too much to hide",
               "تو ماچ تِ هاید",
               {
-                "fa": "مصدرِ پنهان کردن؛ شخصِ فهمیده‌شده: ما",
+                "fa": "مصدرِ پنهان کردن، شخصِ فهمیده‌شده: ما",
                 "en": "non-finite hide; understood subject: we"
               }
             ],
@@ -6201,7 +6201,7 @@
               "too much to hide",
               "تو ماچ تِ هاید",
               {
-                "fa": "مصدرِ پنهان کردن؛ شخصِ فهمیده‌شده: شما",
+                "fa": "مصدرِ پنهان کردن، شخصِ فهمیده‌شده: شما",
                 "en": "non-finite hide; understood subject: you (plural)"
               }
             ],
@@ -6210,13 +6210,13 @@
               "too much to hide",
               "تو ماچ تِ هاید",
               {
-                "fa": "مصدرِ پنهان کردن؛ شخصِ فهمیده‌شده: آن‌ها",
+                "fa": "مصدرِ پنهان کردن، شخصِ فهمیده‌شده: آن‌ها",
                 "en": "non-finite hide; understood subject: they"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-20 خودِ hide مصدر است و شخص/زمان مستقل ندارد. worry در ساخت منفیِ ain’t gotta و show در not too shy to و hide در much too much to آمده است؛ جدول فقط الگوی مصدر و فاعلِ فهمیده‌شده را نشان می‌دهد.",
+          "introFa": "در line-20 خودِ hide مصدر است و شخص/زمان مستقل ندارد. worry در ساخت منفیِ ain’t gotta و show در not too shy to و hide در much too much to آمده است، جدول فقط الگوی مصدر و فاعلِ فهمیده‌شده را نشان می‌دهد.",
           "introEn": "At line-20, hide is non-finite with no independent person/tense. The rows compare the construction and possible understood subjects, not six invented infinitive inflections.",
           "footerFa": "hide – hid – hidden",
           "footerEn": "Principal parts: hide – hid – hidden"
@@ -6245,7 +6245,7 @@
       "lexemeId": "en:finished",
       "lemma": "finished",
       "normalizedKey": "finished",
-      "translationFa": "تمام‌شده؛ پایان‌یافته",
+      "translationFa": "تمام‌شده، پایان‌یافته",
       "translationEn": "finished; over; completed",
       "ipa": "/ˈfɪnɪʃt/",
       "faReading": "فینیشت",
@@ -6263,7 +6263,7 @@
           "translationFa": "تمام‌شده",
           "translationEn": "ended",
           "faReading": "اووِر",
-          "noteFa": "برای love ain’t finished؛ over صفتِ خبری است.",
+          "noteFa": "برای love ain’t finished، over صفتِ خبری است.",
           "noteEn": "For love ain’t finished; over is predicative."
         }
       ],
@@ -6280,7 +6280,7 @@
       "lexemeId": "en:yet",
       "lemma": "yet",
       "normalizedKey": "yet",
-      "translationFa": "هنوز؛ تا این لحظه",
+      "translationFa": "هنوز، تا این لحظه",
       "translationEn": "yet; up to this time",
       "ipa": "/jɛt/",
       "faReading": "یِت",
@@ -6324,7 +6324,7 @@
       "lexemeId": "en:kind",
       "lemma": "kind",
       "normalizedKey": "kind",
-      "translationFa": "نوع؛ جور",
+      "translationFa": "نوع، جور",
       "translationEn": "kind; type; sort",
       "ipa": "/kaɪnd/",
       "faReading": "کایند",
@@ -6352,7 +6352,7 @@
       "lexemeId": "en:that",
       "lemma": "that",
       "normalizedKey": "that",
-      "translationFa": "آن؛ که",
+      "translationFa": "آن، که",
       "translationEn": "that; the thing indicated; relative linker",
       "ipa": "/ðæt/",
       "faReading": "ذَت",
@@ -6369,7 +6369,7 @@
       "lexemeId": "en:once",
       "lemma": "once",
       "normalizedKey": "once",
-      "translationFa": "همین که؛ یک‌بار",
+      "translationFa": "همین که، یک‌بار",
       "translationEn": "once; as soon as; one time",
       "ipa": "/wʌns/",
       "faReading": "وانس",
@@ -6386,7 +6386,7 @@
       "lexemeId": "en:yours",
       "lemma": "yours",
       "normalizedKey": "yours",
-      "translationFa": "مال تو؛ متعلق به شما؛ در اینجا دل‌سپردهٔ تو",
+      "translationFa": "مال تو، متعلق به شما، در اینجا دل‌سپردهٔ تو",
       "translationEn": "yours; belonging or devoted to you",
       "ipa": "/jʊrz/",
       "faReading": "یورز",
@@ -6438,7 +6438,7 @@
       "lexemeId": "en:knock",
       "lemma": "knock",
       "normalizedKey": "knock",
-      "translationFa": "در اینجا: بد گفتن و ایراد گرفتن؛ کوبیدن",
+      "translationFa": "در اینجا: بد گفتن و ایراد گرفتن، کوبیدن",
       "translationEn": "here: criticize; knock or strike",
       "ipa": "/nɑk/",
       "faReading": "ناک",
@@ -6541,7 +6541,7 @@
           "translationFa": "ایراد گرفتن از",
           "translationEn": "express disapproval of",
           "faReading": "کریتیسایز",
-          "noteFa": "برای knock it به معنیِ بد گفتن؛ محاوره‌ای‌تر از criticize است.",
+          "noteFa": "برای knock it به معنیِ بد گفتن، محاوره‌ای‌تر از criticize است.",
           "noteEn": "For colloquial knock it as criticize, not physical knocking."
         }
       ]
@@ -6577,7 +6577,7 @@
       "lexemeId": "en:mine",
       "lemma": "mine",
       "normalizedKey": "mine",
-      "translationFa": "مال من؛ در اینجا دل‌سپردهٔ من",
+      "translationFa": "مال من، در اینجا دل‌سپردهٔ من",
       "translationEn": "mine; belonging or devoted to me",
       "ipa": "/maɪn/",
       "faReading": "ماین",
@@ -6594,7 +6594,7 @@
       "lexemeId": "en:death",
       "lemma": "death",
       "normalizedKey": "death",
-      "translationFa": "مرگ؛ مجازی: فرسودگی و دردسرِ شدید",
+      "translationFa": "مرگ، مجازی: فرسودگی و دردسرِ شدید",
       "translationEn": "death; figuratively, severe exhaustion or distress",
       "ipa": "/dɛθ/",
       "faReading": "دِث",
@@ -6613,7 +6613,7 @@
           "translationFa": "مایهٔ فرسودگی/تباهی",
           "translationEn": "a cause of severe distress",
           "faReading": "روئِن",
-          "noteFa": "برای the death of me؛ اسمِ ruin بافت را بازگویی می‌کند و مرگِ واقعی ادعا نمی‌شود.",
+          "noteFa": "برای the death of me، اسمِ ruin بافت را بازگویی می‌کند و مرگِ واقعی ادعا نمی‌شود.",
           "noteEn": "For the death of me; nominal ruin paraphrases distress without asserting literal death."
         }
       ]
@@ -6622,7 +6622,7 @@
       "lexemeId": "en:happily",
       "lemma": "happily",
       "normalizedKey": "happily",
-      "translationFa": "با خوشحالی؛ خوشحالانه",
+      "translationFa": "با خوشحالی، خوشحالانه",
       "translationEn": "happily; in a happy way",
       "ipa": "/ˈhæpɪli/",
       "faReading": "هَپیلی",
@@ -6663,7 +6663,7 @@
       "titleFa": "«I'm yours» و «Forever, you're mine»",
       "titleEn": "Complete pronouns: your, yours and mine",
       "bodyFa": "در «once I get it, I'm yours, no take-backs» کلمهٔ yours ضمیرِ ملکیِ مستقل است و بعدش اسم نمی‌آید. یعنی «مالِ توام». همین شکل در «Forever, you're mine» با mine تکرار می‌شود. در «Gon' love you for life, I ain't leavin' your side» اما your صفتِ ملکی است و پیش از side می‌نشیند. در «Let me get that» هم me مفعول است و فاعلِ معناییِ get. در بافتِ عاشقانه، yours و mine مالکیتِ حقوقی نیست. دل‌سپردگی است.",
-      "bodyEn": "In «once I get it, I'm yours, no take-backs», yours is a possessive pronoun standing alone, with no noun after it. «Forever, you're mine» repeats the same shape with mine. In «Gon' love you for life, I ain't leavin' your side», your is a possessive adjective before side. In «Let me get that», me is the object and the understood subject of get. In a love song, yours and mine are devotion, not ownership.",
+      "bodyEn": "In “once I get it, I'm yours, no take-backs”, yours is a possessive pronoun standing alone, with no noun after it. “Forever, you're mine” repeats the same shape with mine. In “Gon' love you for life, I ain't leavin' your side”, your is a possessive adjective before side. In “Let me get that”, me is the object and the understood subject of get. In a love song, yours and mine are devotion, not ownership.",
       "example": {
         "text": "This notebook is yours, but that pen is mine.",
         "translationFa": "این دفتر مال توست، اما آن خودکار مال من است.",
@@ -6829,13 +6829,13 @@
               "theirs",
               "themselves",
               {
-                "fa": "آن‌ها؛ نیز they مفرد برای شخص با جنسیت نامشخص",
+                "fa": "آن‌ها، نیز they مفرد برای شخص با جنسیت نامشخص",
                 "en": "they; also singular gender-neutral they"
               }
             ]
           ],
           "rowHeader": true,
-          "footerFa": "صفت ملکی قبل از اسم می‌آید؛ ضمیر ملکی مستقل است. برای it ضمیر ملکی مستقل معمولاً به کار نمی‌رود. yourself با you مفرد و yourselves با you جمع است. ضمیر انعکاسی می‌تواند تأکیدی هم باشد: You did it yourself. I’m / you’re / it’s ترکیب ضمیر و فعل‌اند، نه ضمیر تازه.",
+          "footerFa": "صفت ملکی قبل از اسم می‌آید، ضمیر ملکی مستقل است. برای it ضمیر ملکی مستقل معمولاً به کار نمی‌رود. yourself با you مفرد و yourselves با you جمع است. ضمیر انعکاسی می‌تواند تأکیدی هم باشد: You did it yourself. I’m / you’re / it’s ترکیب ضمیر و فعل‌اند، نه ضمیر تازه.",
           "footerEn": "Possessive determiners precede nouns; possessive pronouns stand alone. Independent possessive its is normally avoided. Yourself is singular and yourselves plural. A reflexive can also be intensive: You did it yourself. I’m / you’re / it’s combine pronoun and verb."
         }
       ]
@@ -6848,7 +6848,7 @@
       "titleFa": "«I love it» و «I love you» و «I know»",
       "titleEn": "Love, hate, want and know",
       "bodyFa": "در «Can't stop, because I love it» و «Hate the way I love you» و «Because you love me so» فعل‌های love و hate حالِ اکنون و همیشگی را می‌گویند، نه کاری در حال انجام. در «But I know I'll die happily» هم know حال است و جملهٔ بعدش آینده. با he/she/it در حالِ مثبت s می‌آید (she loves) و در منفی و پرسشی همان do/does کار را می‌کند. در «You got the kind of love that I want» هم want همین حالِ ساده است.",
-      "bodyEn": "In «Can't stop, because I love it», «Hate the way I love you» and «Because you love me so», love and hate describe a present, ongoing state, not an action in progress. In «But I know I'll die happily», know is present while the next clause is future. With he/she/it the positive takes -s (she loves) and do/does carries negatives and questions. Want in «You got the kind of love that I want» is the same simple present.",
+      "bodyEn": "In “Can't stop, because I love it”, “Hate the way I love you” and “Because you love me so”, love and hate describe a present, ongoing state, not an action in progress. In “But I know I'll die happily”, know is present while the next clause is future. With he/she/it the positive takes -s (she loves) and do/does carries negatives and questions. Want in “You got the kind of love that I want” is the same simple present.",
       "example": {
         "text": "She loves painting but hates cleaning brushes.",
         "translationFa": "او نقاشی را دوست دارد، اما از شستن قلم‌موها بیزار است.",
@@ -6881,7 +6881,7 @@
       "titleFa": "«you're ready» و «I'll be sittin'»",
       "titleEn": "You’re ready, I’m addicted and be waiting",
       "bodyFa": "در «When you're ready, come and get it» کلمهٔ you're کوتاه‌شدهٔ you are است و ready صفت. در «Baby, I'm addicted, no lie» هم I'm = I am. در «I'll be sittin' right here real patient» اما be بعد از will کمکیِ استمراری است و در «This love ain't finished yet» هم ain't جایگزینِ گفتاریِ is not شده. این سه نقشِ be را با هم قاطی نکن: صفت گرفتن، استمراری ساختن، و مجهول/نفی ساختن.",
-      "bodyEn": "In «When you're ready, come and get it», you're is you are with the adjective ready. «Baby, I'm addicted, no lie» is I am. In «I'll be sittin' right here real patient», be after will is the continuous auxiliary, while in «This love ain't finished yet», ain't stands in for is not. Keep the three jobs of be apart: taking an adjective, building the continuous, and carrying the negative.",
+      "bodyEn": "In “When you're ready, come and get it”, you're is you are with the adjective ready. “Baby, I'm addicted, no lie” is I am. In “I'll be sittin' right here real patient”, be after will is the continuous auxiliary, while in “This love ain't finished yet”, ain't stands in for is not. Keep the three jobs of be apart: taking an adjective, building the continuous, and carrying the negative.",
       "example": {
         "text": "I am ready, and the room is open.",
         "translationFa": "من آماده‌ام و اتاق باز است.",
@@ -7019,7 +7019,7 @@
       "titleFa": "«come and get it»",
       "titleEn": "Come and get: linked imperatives",
       "bodyFa": "در «When you're ready, come and get it» دو فعلِ پایهٔ come و get امرند و فاعلِ you گفته نمی‌شود. and آن‌ها را به یک حرکتِ پیوسته وصل می‌کند، نه دو فرمانِ جدا. در «Come and get it, get it» تکرارِ get تأکید است. همین ساخت در «Let me get that» منفی/سببی می‌شود، ولی ساختار امریِ پایه‌اش یکی است: فعل بدون to و بدون فاعل.",
-      "bodyEn": "In «When you're ready, come and get it», the bare verbs come and get are both imperatives with you left unsaid. And joins them into one movement, not two separate orders. The repeat in «Come and get it, get it» is emphasis. «Let me get that» turns the same base into a causative, but the imperative core is identical: bare verb, no subject.",
+      "bodyEn": "In “When you're ready, come and get it”, the bare verbs come and get are both imperatives with you left unsaid. And joins them into one movement, not two separate orders. The repeat in “Come and get it, get it” is emphasis. “Let me get that” turns the same base into a causative, but the imperative core is identical: bare verb, no subject.",
       "example": {
         "text": "Come and see the new display when you are free.",
         "translationFa": "وقتی وقت داشتی بیا و نمایشگاه جدید را ببین.",
@@ -7057,7 +7057,7 @@
       "titleFa": "«I'll be sittin'» و «I'll be waitin'»",
       "titleEn": "Will be sitting / waiting",
       "bodyFa": "در «I'll be sittin' right here real patient» و «All day, all night, I'll be waitin' standby» ساخت will be + ing آیندهٔ استمراری می‌سازد: راوی خودش را در حالِ انتظار در آینده می‌بیند. will برای همهٔ شخص‌ها یک شکل دارد و be همیشه پایه می‌ماند. در نوشتن، sittin' به sitting با دو t و waitin' به waiting برمی‌گردد. در فارسی «می‌شینم و منتظر می‌مونم» همین تصویرِ ادامه‌دار را می‌دهد.",
-      "bodyEn": "In «I'll be sittin' right here real patient» and «All day, all night, I'll be waitin' standby», will be + -ing builds the future continuous: the narrator pictures herself waiting. Will is the same for every person and be stays bare. In writing, sittin' becomes sitting (double t) and waitin' becomes waiting. Persian «می‌شینم و منتظر می‌مونم» keeps the ongoing picture.",
+      "bodyEn": "In “I'll be sittin' right here real patient” and “All day, all night, I'll be waitin' standby”, will be + -ing builds the future continuous: the narrator pictures herself waiting. Will is the same for every person and be stays bare. In writing, sittin' becomes sitting (double t) and waitin' becomes waiting. Persian “می‌شینم و منتظر می‌مونم” keeps the ongoing picture.",
       "example": {
         "text": "We will be waiting outside after the meeting.",
         "translationFa": "پس از جلسه بیرون منتظر خواهیم بود.",
@@ -7084,7 +7084,7 @@
       "titleFa": "«This love will be the death of me»",
       "titleEn": "Will be, will die and I’ll know",
       "bodyFa": "در «This love will be the death of me» و «But I know I'll die happily» فعل will آینده را می‌سازد و بعدشbe و die پایه می‌آیند. die هرگز dies نمی‌شود. I'll همان I will است. این death و die اغراقِ عاشقانه‌اند، نه پیش‌بینیِ واقعی. در فارسی هم «آخرش منو از پا درمی‌آره» همین لحن را دارد و «خوشحال می‌میرم» هم اغراق را نگه می‌دارد.",
-      "bodyEn": "In «This love will be the death of me» and «But I know I'll die happily», will marks the future and be and die stay bare — never dies. I'll is I will. The death and die are romantic exaggeration, not a prediction; Persian keeps the tone with «آخرش منو از پا درمی‌آره» and «خوشحال می‌میرم».",
+      "bodyEn": "In “This love will be the death of me” and “But I know I'll die happily”, will marks the future and be and die stay bare — never dies. I'll is I will. The death and die are romantic exaggeration, not a prediction; Persian keeps the tone with “آخرش منو از پا درمی‌آره” and “خوشحال می‌میرم”.",
       "example": {
         "text": "They will know the result tomorrow.",
         "translationFa": "آن‌ها فردا نتیجه را خواهند دانست.",
@@ -7274,7 +7274,7 @@
       "titleFa": "«Gon' love you for life» و «I'm gonna get it»",
       "titleEn": "Gon’ / gonna and going to",
       "bodyFa": "در «Gon' love you for life, I ain't leavin' your side» و «I'm gonna get it, yeah, yeah» کوتاه‌شده‌های gon' و gonna همان going to هستند. اینجا going to رفتنِ مکانی نیست. آیندهٔ قصد را می‌سازد. شکلِ کامل: I am going to love you for life و I am going to get it. در نوشتارِ رسمی going to را کامل بنویس و در ترجمه هم «قرار است» خشک را با «یه عمر دوستت دارم» عوض کن.",
-      "bodyEn": "In «Gon' love you for life, I ain't leavin' your side» and «I'm gonna get it, yeah, yeah», gon' and gonna are going to. This is not movement; it is the future of intention. Full forms: I am going to love you for life, I am going to get it. Formal writing spells going to out, and Persian says «یه عمر دوستت دارم», not a stiff «قرار است».",
+      "bodyEn": "In “Gon' love you for life, I ain't leavin' your side” and “I'm gonna get it, yeah, yeah”, gon' and gonna are going to. This is not movement; it is the future of intention. Full forms: I am going to love you for life, I am going to get it. Formal writing spells going to out, and Persian says “یه عمر دوستت دارم”, not a stiff “قرار است”.",
       "example": {
         "text": "She is going to help with the event.",
         "translationFa": "او قرار است در برگزاری برنامه کمک کند.",
@@ -7301,7 +7301,7 @@
       "titleFa": "«You ain't gotta worry»",
       "titleEn": "Ain’t gotta worry: no need to worry",
       "bodyFa": "در «You ain't gotta worry, it's an open invitation» عبارت ain't gotta در گفتار یعنی don't have to: لازم نیست نگران باشی. gotta خودش کوتاه‌شدهٔ got to است و ain't در گونه‌های گفتاری چند نقشِ منفی دارد. اینجا جای don't نشسته. این را با «You are not to worry» (ممنوعیت) قاطی نکن. در فارسی «نگران نباش» همین پیام را می‌دهد، بدون اینکه لحن دستوری بگیرد.",
-      "bodyEn": "In «You ain't gotta worry, it's an open invitation», ain't gotta is spoken don't have to: there's no need to worry. Gotta is itself got to, and ain't carries several negative jobs in spoken varieties; here it stands in for don't. Do not read it as «you are not to worry», which is a prohibition. Persian «نگران نباش» keeps the message without turning it into an order.",
+      "bodyEn": "In “You ain't gotta worry, it's an open invitation”, ain't gotta is spoken don't have to: there's no need to worry. Gotta is itself got to, and ain't carries several negative jobs in spoken varieties; here it stands in for don't. Do not read it as “you are not to worry”, which is a prohibition. Persian “نگران نباش” keeps the message without turning it into an order.",
       "example": {
         "text": "You do not have to answer immediately.",
         "translationFa": "لازم نیست فوراً پاسخ بدهی.",
@@ -7319,7 +7319,7 @@
       "check": {
         "promptFa": "You don’t have to worry یعنی «نگران نباشی هم می‌شود» یا «نگران شدن ممنوع است»؟",
         "promptEn": "Does You don’t have to worry remove necessity or forbid worrying?",
-        "answerFa": "لازم نیست نگران باشی؛ نبودِ ضرورت.",
+        "answerFa": "لازم نیست نگران باشی، نبودِ ضرورت.",
         "answerEn": "It removes necessity."
       },
       "tables": [
@@ -7412,7 +7412,7 @@
       "titleFa": "«I got no regrets» و «You got the kind of love»",
       "titleEn": "I got no regrets and You got …",
       "bodyFa": "در «I got no regrets» و «You got the kind of love that I want» فعل got معنیِ داشتنِ همین حالا را می‌دهد، نه گرفتن در گذشته. صورتِ معیار: I have no regrets و You have the kind of love. با he/she/it می‌شود has. در فارسی هر دو «دارم/داری» است. «به دست آوردم» اینجا غلط است، حتی اگر got در جمله‌های دیگر واقعاً گذشتهٔ get باشد.",
-      "bodyEn": "In «I got no regrets» and «You got the kind of love that I want», got means «have, right now», not «received in the past». Standard forms: I have no regrets, you have the kind of love; with he/she/it it becomes has. Persian is simply «ندارم» and «داری» — «به دست آوردم» would be wrong here, even though got is a real past of get elsewhere.",
+      "bodyEn": "In “I got no regrets” and “You got the kind of love that I want”, got means “have, right now”, not “received in the past”. Standard forms: I have no regrets, you have the kind of love; with he/she/it it becomes has. Persian is simply “ندارم” and “داری” — “به دست آوردم” would be wrong here, even though got is a real past of get elsewhere.",
       "example": {
         "text": "He has no doubts about the plan.",
         "translationFa": "او دربارهٔ برنامه هیچ تردیدی ندارد.",
@@ -7440,7 +7440,7 @@
       "titleFa": "«not too shy to show» و «much too much to hide»",
       "titleEn": "Not too shy to show; much too much to hide",
       "bodyFa": "در «I'm not too shy to show I love you» ساخت too + صفت + to یعنی خجالت آن‌قدر نیست که مانع شود. نفیِ not این مانع را برمی‌دارد. در «I love you much too much to hide you» هم much پیش از too much شدت را دو برابر می‌کند: آن‌قدر زیاد که پنهان کردنت ممکن نیست. در فارسی «اون‌قدر ... که نمی‌تونم» همان قالب است. «خیلی خجالتی‌ام که نشان بدهم» معنا را برعکس می‌کند.",
-      "bodyEn": "In «I'm not too shy to show I love you», too + adjective + to sets a blocking threshold, and not removes the block. In «I love you much too much to hide you», much doubles the force of too much: so much that hiding you is impossible. Persian «اون‌قدر ... که نمی‌تونم» is the same frame; «خیلی خجالتی‌ام که نشان بدهم» flips the meaning.",
+      "bodyEn": "In “I'm not too shy to show I love you”, too + adjective + to sets a blocking threshold, and not removes the block. In “I love you much too much to hide you”, much doubles the force of too much: so much that hiding you is impossible. Persian “اون‌قدر ... که نمی‌تونم” is the same frame; “خیلی خجالتی‌ام که نشان بدهم” flips the meaning.",
       "example": {
         "text": "She is not too tired to join us.",
         "translationFa": "او آن‌قدر خسته نیست که نتواند به ما بپیوندد.",
@@ -7468,7 +7468,7 @@
       "titleFa": "«when you're ready» و «once I get it»",
       "titleEn": "When, whenever and once for future time",
       "bodyFa": "در «When you're ready, come and get it» و «So baby, whenever you're ready» بندِ زمانی شرطِ دعوت را می‌سازد. whenever دامنه را به «هر وقت» باز می‌کند، در حالی که when یک بارِ مشخص‌تر است. در «once I get it, I'm yours» کلمهٔ once یعنی «همین که»، نه «یک بار». هر سه بند برای آینده فعلِ حال می‌گیرند، نه will: when you're ready، نه when you will be ready.",
-      "bodyEn": "In «When you're ready, come and get it» and «So baby, whenever you're ready», the time clause sets the condition for the invitation. Whenever opens it to «any time», while when points at a more specific moment. In «once I get it, I'm yours», once means «as soon as», not «one time». All three take a present verb for the future: when you're ready, never when you will be ready.",
+      "bodyEn": "In “When you're ready, come and get it” and “So baby, whenever you're ready”, the time clause sets the condition for the invitation. Whenever opens it to “any time”, while when points at a more specific moment. In “once I get it, I'm yours”, once means “as soon as”, not “one time”. All three take a present verb for the future: when you're ready, never when you will be ready.",
       "example": {
         "text": "Whenever you are free, call me once you arrive.",
         "translationFa": "هر وقت آزاد بودی، همین که رسیدی به من زنگ بزن.",
@@ -7513,7 +7513,7 @@
       "titleFa": "«Even if you knock it»",
       "titleEn": "Even if you knock it",
       "bodyFa": "در «Even if you knock it, ain't no way to stop it» عبارت even if یعنی «حتی اگر» و فرضی می‌سازد که نتیجه را عوض نمی‌کند. knock it در این بافت «بدش را گفتن، ایراد گرفتن» است، نه کوبیدنِ فیزیکی. even if با even though فرق دارد: even though واقعیتی را می‌پذیرد، ولی even if فقط فرض می‌کند. در فارسی «حتی اگه بدش بگی» همین فرض را نگه می‌دارد.",
-      "bodyEn": "In «Even if you knock it, ain't no way to stop it», even if sets up a hypothesis that does not change the result. Knock it here means «criticize it, badmouth it», not literal knocking. Even if differs from even though: even though accepts a fact, even if only supposes one. Persian «حتی اگه بدش بگی» keeps it hypothetical.",
+      "bodyEn": "In “Even if you knock it, ain't no way to stop it”, even if sets up a hypothesis that does not change the result. Knock it here means “criticize it, badmouth it”, not literal knocking. Even if differs from even though: even though accepts a fact, even if only supposes one. Persian “حتی اگه بدش بگی” keeps it hypothetical.",
       "example": {
         "text": "Even if it rains, the library will stay open.",
         "translationFa": "حتی اگر باران ببارد، کتابخانه باز می‌ماند.",
@@ -7539,7 +7539,7 @@
       "titleFa": "«the kind of love that I want» و «show I love you»",
       "titleEn": "Kind of love that I want and show I love you",
       "bodyFa": "در «You got the kind of love that I want» کلمهٔ that موصولِ مفعولی است و می‌تواند حذف شود: the love I want. در «I'm not too shy to show I love you» اما بعد از show یک that حذف شده و جملهٔ کامل خبر می‌دهد: show (that) I love you. در «Hate the way I love you» هم way با یک بندِ موصولیِ بدون that توصیف می‌شود. این سه حذف شبیه‌اند، ولی نقشِ that در هر کدام فرق دارد.",
-      "bodyEn": "In «You got the kind of love that I want», that is an object relative and can be dropped: the love I want. In «I'm not too shy to show I love you», a that after show has been dropped and a full clause reports the content: show (that) I love you. In «Hate the way I love you», way is described by a relative clause with no that. The three omissions look alike, but that plays a different part in each.",
+      "bodyEn": "In “You got the kind of love that I want”, that is an object relative and can be dropped: the love I want. In “I'm not too shy to show I love you”, a that after show has been dropped and a full clause reports the content: show (that) I love you. In “Hate the way I love you”, way is described by a relative clause with no that. The three omissions look alike, but that plays a different part in each.",
       "example": {
         "text": "This is the kind of work that I enjoy.",
         "translationFa": "این همان نوع کاری است که از آن لذت می‌برم.",
@@ -7568,7 +7568,7 @@
       "titleFa": "«let me get that»",
       "titleEn": "Let me get: a bare infinitive",
       "bodyFa": "در «You got the kind of love that I want, let me get that» الگوی let + مفعول + فعلِ پایه است: هیچ to پیش از get نمی‌آید. کلمهٔ me هم مفعولِ let است و هم فاعلِ معناییِ get. در «ain't no way to stop it» اما to stop مصدر است و حذفش جایز نیست، چون متممِ way است. این دو to را با هم اشتباه نگیر: یکی ممنوع، یکی لازم.",
-      "bodyEn": "In «You got the kind of love that I want, let me get that», the frame is let + object + bare verb, with no to before get. Me is both the object of let and the understood subject of get. In «ain't no way to stop it», to stop is an infinitive that cannot be dropped because it completes way. Keep the two tos apart: one is forbidden, one is required.",
+      "bodyEn": "In “You got the kind of love that I want, let me get that”, the frame is let + object + bare verb, with no to before get. Me is both the object of let and the understood subject of get. In “ain't no way to stop it”, to stop is an infinitive that cannot be dropped because it completes way. Keep the two tos apart: one is forbidden, one is required.",
       "example": {
         "text": "Let me check the address before we leave.",
         "translationFa": "بگذار پیش از رفتن نشانی را بررسی کنم.",
@@ -7596,7 +7596,7 @@
       "titleFa": "«Can't stop»",
       "titleEn": "Can’t stop and the base verb",
       "bodyFa": "در «Can't stop, because I love it» فاعلِ I حذف شده و can't = cannot است. بعد از آن stop به شکلِ پایه می‌آید، نه stops و نه to stop. جملهٔ معیار: I cannot stop. because در ادامه علت را می‌آورد. همین can در «I'm not too shy to show I love you» منفی نیست، ولی ساختش یکی است: وجهی + فعلِ پایه. در فارسی «نمی‌تونم جلوی خودمو بگیرم» طبیعی است، نه «نمی‌توانم متوقف شوم».",
-      "bodyEn": "In «Can't stop, because I love it», the subject I is dropped and can't is cannot; stop stays bare, with no -s and no to. Standard sentence: I cannot stop. Because then gives the reason. Can is not negative in «I'm not too shy to show I love you», but the shape is the same: modal + bare verb. Persian «نمی‌تونم جلوی خودمو بگیرم» beats a stiff «نمی‌توانم متوقف شوم».",
+      "bodyEn": "In “Can't stop, because I love it”, the subject I is dropped and can't is cannot; stop stays bare, with no -s and no to. Standard sentence: I cannot stop. Because then gives the reason. Can is not negative in “I'm not too shy to show I love you”, but the shape is the same: modal + bare verb. Persian “نمی‌تونم جلوی خودمو بگیرم” beats a stiff “نمی‌توانم متوقف شوم”.",
       "example": {
         "text": "We cannot stop now because the bus is coming.",
         "translationFa": "نمی‌توانیم حالا بایستیم، چون اتوبوس دارد می‌آید.",
@@ -7610,7 +7610,7 @@
       "check": {
         "promptFa": "He can’t stops درست است؟",
         "promptEn": "Is He can’t stops correct?",
-        "answerFa": "نه؛ He can’t stop.",
+        "answerFa": "نه، He can’t stop.",
         "answerEn": "No; He can’t stop."
       },
       "tables": [
@@ -7641,7 +7641,7 @@
               "can / cannot",
               "کَن / کَنات",
               {
-                "fa": "توانستن / نتوانستن؛ من",
+                "fa": "توانستن / نتوانستن، من",
                 "en": "ability / inability"
               }
             ],
@@ -7650,7 +7650,7 @@
               "can / cannot",
               "کَن / کَنات",
               {
-                "fa": "توانستن / نتوانستن؛ تو",
+                "fa": "توانستن / نتوانستن، تو",
                 "en": "ability / inability"
               }
             ],
@@ -7659,7 +7659,7 @@
               "can / cannot",
               "کَن / کَنات",
               {
-                "fa": "توانستن / نتوانستن؛ او",
+                "fa": "توانستن / نتوانستن، او",
                 "en": "ability / inability"
               }
             ],
@@ -7668,7 +7668,7 @@
               "can / cannot",
               "کَن / کَنات",
               {
-                "fa": "توانستن / نتوانستن؛ ما",
+                "fa": "توانستن / نتوانستن، ما",
                 "en": "ability / inability"
               }
             ],
@@ -7677,7 +7677,7 @@
               "can / cannot",
               "کَن / کَنات",
               {
-                "fa": "توانستن / نتوانستن؛ شما",
+                "fa": "توانستن / نتوانستن، شما",
                 "en": "ability / inability"
               }
             ],
@@ -7686,7 +7686,7 @@
               "can / cannot",
               "کَن / کَنات",
               {
-                "fa": "توانستن / نتوانستن؛ آن‌ها",
+                "fa": "توانستن / نتوانستن، آن‌ها",
                 "en": "ability / inability"
               }
             ]
@@ -7703,7 +7703,7 @@
       "titleFa": "«an open invitation» و «no regrets»",
       "titleEn": "An open invitation, love and regrets",
       "bodyFa": "در «it's an open invitation» حرفِ تعریف an به‌خاطرِ صدای واکهٔ open آمده است. invitation و regret قابل‌شمارشاند. در «I got no regrets» جمع آمده و no خودش نفی می‌سازد. love در «This love ain't finished yet» اسمِ حالت است و در «I love you» فعل. kindness در «Kill 'em with kindness» غیرقابل‌شمارش است و a نمی‌گیرد. همین قاعده در «with an open invitation» هم باید رعایت شود.",
-      "bodyEn": "In «it's an open invitation», an is there for the vowel sound of open. Invitation and regret are countable; «I got no regrets» is plural and no carries the negative. Love in «This love ain't finished yet» is a state noun and a verb in «I love you». Kindness in «Kill 'em with kindness» is uncountable and takes no a.",
+      "bodyEn": "In “it's an open invitation”, an is there for the vowel sound of open. Invitation and regret are countable; “I got no regrets” is plural and no carries the negative. Love in “This love ain't finished yet” is a state noun and a verb in “I love you”. Kindness in “Kill 'em with kindness” is uncountable and takes no a.",
       "example": {
         "text": "An invitation can arrive without a printed card.",
         "translationFa": "دعوت می‌تواند بدون کارت چاپی هم برسد.",
@@ -7737,7 +7737,7 @@
       "titleFa": "«for life» و «leavin' your side»",
       "titleEn": "For life, leave your side and standby",
       "bodyFa": "در «Maybe I'm addicted for life» و «Gon' love you for life» عبارت for life یعنی تا آخرِ عمر، نه «برای زندگی» به معنیِ هدف. در «I ain't leavin' your side» حرف اضافه ندارد چون side مفعولِ leave است، ولی در فارسی «از کنارت نمی‌رم» طبیعی است. in در «sittin' right here» جایی نیست. right here خودش تأکیدِ مکان است. standby در «I'll be waitin' standby» یعنی آماده‌به‌خدمت، نه «کنارِ تخت».",
-      "bodyEn": "In «Maybe I'm addicted for life» and «Gon' love you for life», for life means for the rest of your life, not «for a living». «I ain't leavin' your side» has no preposition because side is the object of leave, while Persian says «از کنارت نمی‌رم». Right here is the emphasis on place, and standby in «I'll be waitin' standby» means ready and on call, not standing beside a bed.",
+      "bodyEn": "In “Maybe I'm addicted for life” and “Gon' love you for life”, for life means for the rest of your life, not “for a living”. “I ain't leavin' your side” has no preposition because side is the object of leave, while Persian says “از کنارت نمی‌رم”. Right here is the emphasis on place, and standby in “I'll be waitin' standby” means ready and on call, not standing beside a bed.",
       "example": {
         "text": "She stayed by the desk all morning, ready to help.",
         "translationFa": "تمام صبح کنار میز ماند و آمادهٔ کمک بود.",
@@ -7767,8 +7767,8 @@
       "tagEn": "Adverbs and linking",
       "titleFa": "«so» و «too much» و «yet»",
       "titleEn": "So, much too much, yet and forever",
-      "bodyFa": "در «So baby, whenever you're ready» کلمهٔ so پیوندِ نتیجه است، ولی در «Because you love me so» قیدِ شدت. در «I love you much too much to hide you» هم much پیش از too much شدت را بالا می‌برد. در «This love ain't finished yet» کلمهٔ yet می‌گوید تا همین حالا تمام نشده. in the pocket of his coat در Single Soon هم همین «هنوز» را نشان می‌دهد: چیزی که تمام نشده.",
-      "bodyEn": "In «So baby, whenever you're ready», so is a consequence linker, while in «Because you love me so» it is an intensifier. In «I love you much too much to hide you», much raises too much. In «This love ain't finished yet», yet says «not up to now». Single Soon's detail work does the same job: something not finished.",
+      "bodyFa": "در «So baby, whenever you're ready» کلمهٔ so پیوندِ نتیجه است، ولی در «Because you love me so» قیدِ شدت. در «I love you much too much to hide you» هم much پیش از too much شدت را بالا می‌برد. در «This love ain't finished yet» کلمهٔ yet می‌گوید تا همین حالا تمام نشده، و در «Gon' love you for life» برعکس، مهلتِ تمام‌شدن را کلاً برمی‌دارد.",
+      "bodyEn": "In “So baby, whenever you're ready”, so is a consequence linker, while in “Because you love me so” it is an intensifier. In “I love you much too much to hide you”, much pushes too much further. In “This love ain't finished yet”, yet says “not up to now”, while “Gon' love you for life” takes the deadline away altogether.",
       "example": {
         "text": "It is much too late, but the office is not closed yet.",
         "translationFa": "خیلی بیش از حد دیر شده، اما اداره هنوز بسته نیست.",
@@ -7791,7 +7791,7 @@
       "check": {
         "promptFa": "love me so: so یعنی «پس» است یا شدت؟",
         "promptEn": "In love me so, does so mean therefore or intensity?",
-        "answerFa": "شدت؛ این‌قدر.",
+        "answerFa": "شدت، این‌قدر.",
         "answerEn": "Intensity; so much."
       }
     },
@@ -7803,7 +7803,7 @@
       "titleFa": "«sittin'» و «waitin'» و «leavin'»",
       "titleEn": "Sittin’, waitin’ and leavin’",
       "bodyFa": "در «I'll be sittin' right here» و «I'll be waitin' standby» و «I ain't leavin' your side» صورتِ گفتاریِ ing با آپاستروف آمده و فقط تلفظ را عوض می‌کند، نه زمان یا لمای فعل. sit در نوشتار sitt ing می‌شود با دو t، wait می‌شود waiting و leave می‌شود leaving با افتادن e. در فارسی همین ingها با «می‌شینم»، «می‌مونم» و «نمی‌رم» می‌آیند و لازم نیست استمراریِ خشک بسازیم.",
-      "bodyEn": "In «I'll be sittin' right here», «I'll be waitin' standby» and «I ain't leavin' your side», the apostrophe -ing changes the sound only, not the tense or the lemma. In writing, sit becomes sitting with a double t, wait becomes waiting, and leave becomes leaving with the e dropped. Persian uses «می‌شینم», «می‌مونم», «نمی‌رم» without a stiff continuous.",
+      "bodyEn": "In “I'll be sittin' right here”, “I'll be waitin' standby” and “I ain't leavin' your side”, the apostrophe -ing changes the sound only, not the tense or the lemma. In writing, sit becomes sitting with a double t, wait becomes waiting, and leave becomes leaving with the e dropped. Persian uses “می‌شینم”, “می‌مونم”, “نمی‌رم” without a stiff continuous.",
       "example": {
         "text": "I will be sitting here while she is leaving.",
         "translationFa": "وقتی او دارد می‌رود من اینجا نشسته خواهم بود.",
@@ -7831,7 +7831,7 @@
       "titleFa": "«Can't stop» و «Hate the way I love you»",
       "titleEn": "Lyric and standard prose: omitted subjects",
       "bodyFa": "در آهنگ: «Can't stop / Hate the way I love you / Gon' love you for life». در هر سه فاعلِ I از آغاز حذف شده و از بافت می‌آید. در نثر معیار: I cannot stop. I hate the way I love you. I am going to love you for life. این حذف در گفتارِ روزمره عادی است، ولی در نوشتار فاعل را می‌نویسیم. در فارسی هم «نمی‌تونم» و «حرصم می‌گیره» فاعل را پنهان می‌کنند، پس ترجمه طبیعی می‌ماند و متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: «Can't stop / Hate the way I love you / Gon' love you for life». All three drop the subject I, which context supplies. Standard prose: I cannot stop. I hate the way I love you. I am going to love you for life. Dropping it is normal in speech, but writing keeps I. Persian hides the subject too («نمی‌تونم», «حرصم می‌گیره»), so the translation stays natural. The performed text is left untouched.",
+      "bodyEn": "In the song: “Can't stop / Hate the way I love you / Gon' love you for life”. All three drop the subject I, which context supplies. Standard prose: I cannot stop. I hate the way I love you. I am going to love you for life. Dropping it is normal in speech, but writing keeps I. Persian hides the subject too (“نمی‌تونم”, “حرصم می‌گیره”), so the translation stays natural. The performed text is left untouched.",
       "example": {
         "text": "I cannot stop. I hate the way I love you. I am going to love you for life.",
         "translationFa": "نمی‌توانم متوقف شوم. از شیوهٔ دوست داشتنم حرصم می‌گیرد. قرار است یک عمر دوستت داشته باشم.",
@@ -7847,7 +7847,7 @@
       "check": {
         "promptFa": "در بازسازی چه چیزی روشن شده است؟",
         "promptEn": "What is made explicit in the reconstruction?",
-        "answerFa": "فاعل I در دو جملهٔ اول و I am در آغازِ جملهٔ سوم فهمیده‌شده است؛ این حذف در ترانه و گفتار غیررسمی رخ می‌دهد، اما در نثر کامل آن‌ها را بیاور.",
+        "answerFa": "فاعل I در دو جملهٔ اول و I am در آغازِ جملهٔ سوم فهمیده‌شده است، این حذف در ترانه و گفتار غیررسمی رخ می‌دهد، اما در نثر کامل آن‌ها را بیاور.",
         "answerEn": "I is unspoken in the first two statements and I am in the third; restore them in complete prose."
       },
       "tables": [
@@ -7873,7 +7873,7 @@
               "Can't stop / Hate the way I love you / Gon' love you for life",
               "I cannot stop. I hate the way I love you. I am going to love you for life.",
               {
-                "fa": "فاعل I در دو جملهٔ اول و I am در آغازِ جملهٔ سوم فهمیده‌شده است؛ این حذف در ترانه و گفتار غیررسمی رخ می‌دهد، اما در نثر کامل آن‌ها را بیاور.",
+                "fa": "فاعل I در دو جملهٔ اول و I am در آغازِ جملهٔ سوم فهمیده‌شده است، این حذف در ترانه و گفتار غیررسمی رخ می‌دهد، اما در نثر کامل آن‌ها را بیاور.",
                 "en": "I is unspoken in the first two statements and I am in the third; restore them in complete prose."
               }
             ]
@@ -7889,7 +7889,7 @@
       "titleFa": "«right here real patient»",
       "titleEn": "Lyric and standard prose: patient and standby",
       "bodyFa": "در آهنگ: «I'll be sittin' right here real patient / I'll be waitin' standby». در نثر معیار: I will be sitting right here, very patiently. I will be waiting on standby. در آهنگ صفتِ patient جای قیدِ patiently نشسته و real جای very. این در انگلیسیِ گفتاریِ آمریکایی خیلی رایج است. standby هم اسمِ حالت است و on standby می‌شود. در فارسی «خیلی صبور می‌مونم» همان معنا را با ساختِ طبیعی می‌دهد و متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: «I'll be sittin' right here real patient / I'll be waitin' standby». Standard prose: I will be sitting right here, very patiently. I will be waiting on standby. The song puts the adjective patient where the adverb patiently belongs and real where very belongs — very common in spoken American English. Standby is a state noun and takes on in prose. Persian «خیلی صبور می‌مونم» says it naturally; the performed text is untouched.",
+      "bodyEn": "In the song: “I'll be sittin' right here real patient / I'll be waitin' standby”. Standard prose: I will be sitting right here, very patiently. I will be waiting on standby. The song puts the adjective patient where the adverb patiently belongs and real where very belongs — very common in spoken American English. Standby is a state noun and takes on in prose. Persian “خیلی صبور می‌مونم” says it naturally; the performed text is untouched.",
       "example": {
         "text": "I will be sitting right here very patiently. I will be waiting on standby.",
         "translationFa": "همین‌جا خیلی صبورانه نشسته خواهم بود. آماده و در انتظار خواهم ماند.",
@@ -7904,7 +7904,7 @@
       "check": {
         "promptFa": "در بازسازی چه چیزی روشن شده است؟",
         "promptEn": "What is made explicit in the reconstruction?",
-        "answerFa": "real به جای قیدِ معیار very/really و patient در جایگاهِ patient/ patiently گفتاری آمده؛ بازسازیِ شیوهٔ انتظار از patiently استفاده می‌کند. همچنین در نثر عادی on پیش از standby روشن‌تر است. sit patient در بعضی گفتارها می‌تواند وصفِ حالتِ فاعل هم باشد و نباید هر کاربرد صفتِ همراه فعل را خطا دانست.",
+        "answerFa": "real به جای قیدِ معیار very/really و patient در جایگاهِ patient/ patiently گفتاری آمده، بازسازیِ شیوهٔ انتظار از patiently استفاده می‌کند. همچنین در نثر عادی on پیش از standby روشن‌تر است. sit patient در بعضی گفتارها می‌تواند وصفِ حالتِ فاعل هم باشد و نباید هر کاربرد صفتِ همراه فعل را خطا دانست.",
         "answerEn": "real is an informal intensifier and patient can be read as a colloquial adjective of the subject’s state; the manner-focused prose version uses very patiently. Ordinary prose also makes on explicit before standby."
       },
       "tables": [
@@ -7930,7 +7930,7 @@
               "I'll be sittin' right here real patient / I'll be waitin' standby",
               "I will be sitting right here very patiently. I will be waiting on standby.",
               {
-                "fa": "real به جای قیدِ معیار very/really و patient در جایگاهِ patient/ patiently گفتاری آمده؛ بازسازیِ شیوهٔ انتظار از patiently استفاده می‌کند. همچنین در نثر عادی on پیش از standby روشن‌تر است. sit patient در بعضی گفتارها می‌تواند وصفِ حالتِ فاعل هم باشد و نباید هر کاربرد صفتِ همراه فعل را خطا دانست.",
+                "fa": "real به جای قیدِ معیار very/really و patient در جایگاهِ patient/ patiently گفتاری آمده، بازسازیِ شیوهٔ انتظار از patiently استفاده می‌کند. همچنین در نثر عادی on پیش از standby روشن‌تر است. sit patient در بعضی گفتارها می‌تواند وصفِ حالتِ فاعل هم باشد و نباید هر کاربرد صفتِ همراه فعل را خطا دانست.",
                 "en": "real is an informal intensifier and patient can be read as a colloquial adjective of the subject’s state; the manner-focused prose version uses very patiently. Ordinary prose also makes on explicit before standby."
               }
             ]
@@ -7946,7 +7946,7 @@
       "titleFa": "«ain't no way to stop it»",
       "titleEn": "Lyric and standard prose: negative concord",
       "bodyFa": "در آهنگ: «Even if you knock it, ain't no way to stop it». در نثر معیار: Even if you criticize it, there is no way to stop it. در آهنگ ain't و no با هم نفیِ مضاعفِ گفتاری می‌سازند و فاعلِ there حذف شده. این الگو در آهنگ‌ها و گویش‌های زیادی عادی است و نشانهٔ ضعفِ زبانی نیست. در نوشتارِ رسمی همان no کافی است. در فارسی «راهی برای متوقف کردنش نیست» یک نفیِ تمیز است، پس لازم نیست دوتا نفی بسازیم.",
-      "bodyEn": "In the song: «Even if you knock it, ain't no way to stop it». Standard prose: Even if you criticize it, there is no way to stop it. Ain't plus no makes a spoken double negative and the subject there is dropped. The pattern is normal in songs and many dialects and is not a sign of weak language; formal writing keeps just no. Persian uses one clean negative — «راهی برای متوقف کردنش نیست» — without copying the double.",
+      "bodyEn": "In the song: “Even if you knock it, ain't no way to stop it”. Standard prose: Even if you criticize it, there is no way to stop it. Ain't plus no makes a spoken double negative and the subject there is dropped. The pattern is normal in songs and many dialects and is not a sign of weak language; formal writing keeps just no. Persian uses one clean negative — “راهی برای متوقف کردنش نیست” — without copying the double.",
       "example": {
         "text": "Even if you criticize it, there is no way to stop it.",
         "translationFa": "حتی اگر از آن بد بگویی، راهی برای متوقف کردنش نیست.",
@@ -7960,7 +7960,7 @@
       "check": {
         "promptFa": "در بازسازی چه چیزی روشن شده است؟",
         "promptEn": "What is made explicit in the reconstruction?",
-        "answerFa": "there فهمیده‌شده و ain’t با no نفیِ هم‌آهنگِ گویشی ساخته است؛ در نثر معیار there is no way یا there isn’t any way به کار می‌رود.",
+        "answerFa": "there فهمیده‌شده و ain’t با no نفیِ هم‌آهنگِ گویشی ساخته است، در نثر معیار there is no way یا there isn’t any way به کار می‌رود.",
         "answerEn": "there is unspoken and ain’t plus no forms negative concord; standard prose uses there is no way or there isn’t any way."
       },
       "tables": [
@@ -7986,7 +7986,7 @@
               "Even if you knock it, ain't no way to stop it",
               "Even if you criticize it, there is no way to stop it.",
               {
-                "fa": "there فهمیده‌شده و ain’t با no نفیِ هم‌آهنگِ گویشی ساخته است؛ در نثر معیار there is no way یا there isn’t any way به کار می‌رود.",
+                "fa": "there فهمیده‌شده و ain’t با no نفیِ هم‌آهنگِ گویشی ساخته است، در نثر معیار there is no way یا there isn’t any way به کار می‌رود.",
                 "en": "there is unspoken and ain’t plus no forms negative concord; standard prose uses there is no way or there isn’t any way."
               }
             ]
@@ -8002,7 +8002,7 @@
       "titleFa": "«addicted» و «the death of me»",
       "titleEn": "Addicted and death of me: hyperbole, not diagnosis or threat",
       "bodyFa": "در «Maybe I'm addicted for life, no lie» و «Baby, I'm addicted, no lie, no lie» کلمهٔ addicted شدتِ دل‌بستگی را اغراق می‌کند و تشخیصِ پزشکی یا مصرفِ ماده نیست. در «This love will be the death of me» هم عبارت the death of me یعنی «منو از پا درمی‌آره»، نه تهدید. در فارسی «معتادش شدم» همان اغراقِ عامیانه است و «آخرش منو از پا درمی‌آره» هم همان بار را دارد، بدون اینکه معنیِ پزشکی بگیرد.",
-      "bodyEn": "In «Maybe I'm addicted for life, no lie» and «Baby, I'm addicted, no lie, no lie», addicted exaggerates attachment; it is not a medical diagnosis and not about substances. In «This love will be the death of me», the death of me means «it will be the end of me» — exhaustion, not a threat. Persian «معتادش شدم» is the same everyday exaggeration and «آخرش منو از پا درمی‌آره» keeps it.",
+      "bodyEn": "In “Maybe I'm addicted for life, no lie” and “Baby, I'm addicted, no lie, no lie”, addicted exaggerates attachment; it is not a medical diagnosis and not about substances. In “This love will be the death of me”, the death of me means “it will be the end of me” — exhaustion, not a threat. Persian “معتادش شدم” is the same everyday exaggeration and “آخرش منو از پا درمی‌آره” keeps it.",
       "example": {
         "text": "He says the paperwork will be the death of him.",
         "translationFa": "می‌گوید این کاغذبازی آخرش از پا درمی‌آوردش.",
@@ -8019,7 +8019,7 @@
       "check": {
         "promptFa": "death of me در این بافت الزاماً مرگِ واقعی است؟",
         "promptEn": "Must the death of me mean literal death here?",
-        "answerFa": "نه؛ از پا درآوردن و فرسودگیِ شدید.",
+        "answerFa": "نه، از پا درآوردن و فرسودگیِ شدید.",
         "answerEn": "No; it can mean overwhelming exhaustion or distress."
       }
     },
@@ -8031,7 +8031,7 @@
       "titleFa": "«come and get it» یعنی چه؟",
       "titleEn": "An invitation to love and the language of devotion",
       "bodyFa": "در «When you're ready, come and get it» کلمهٔ it به عشق یا فرصتی اشاره می‌کند که روی میز است، نه به یک شیءِ فیزیکی. «it's an open invitation» هم همین را می‌گوید: در باز است. در «You got the kind of love that I want, let me get that» هم get همان گرفتنِ عشق است. در فارسی «بیا بگیرش» و «درش همیشه بازه» همین تصویر را نگه می‌دارند و لازم نیست «این عشق را بپذیر» بنویسیم که خشک و توضیحی است.",
-      "bodyEn": "In «When you're ready, come and get it», it points at the love or the chance on the table, not at a physical object. «it's an open invitation» says the same: the door is open. In «You got the kind of love that I want, let me get that», get is taking that love. Persian «بیا بگیرش» and «درش همیشه بازه» keep the picture; «این عشق را بپذیر» is a stiff explanation.",
+      "bodyEn": "In “When you're ready, come and get it”, it points at the love or the chance on the table, not at a physical object. “it's an open invitation” says the same: the door is open. In “You got the kind of love that I want, let me get that”, get is taking that love. Persian “بیا بگیرش” and “درش همیشه بازه” keep the picture; “این عشق را بپذیر” is a stiff explanation.",
       "example": {
         "text": "The invitation stays open, and you can decide later.",
         "translationFa": "دعوت همچنان برقرار است و می‌توانی بعداً تصمیم بگیری.",
@@ -8072,7 +8072,7 @@
       "titleFa": "«Na-na-na-na» و «اِی، اِی، اِی، اِی»",
       "titleEn": "Sung vocalizations and syllabic repetition",
       "bodyFa": "در «Na-na-na-na, na-na-na-na, na-na-na-na» و «اِی، اِی، اِی، اِی» هیچ فاعل و فعلی حذف نشده. از اول جمله نبودند. در فارسی هم همان صدا می‌ماند («نا نا نا نا»، «اِی اِی اِی اِی»)، نه «آوای ریتمیک نا» که توضیحِ زبان‌شناسی است. در «Yeah» پایانِ جمله هم اگر ترجمه لازم داشت، «آره» کافی است. تعداد تکرار را از خودِ آهنگ بگیر.",
-      "bodyEn": "«Na-na-na-na, na-na-na-na, na-na-na-na» and «اِی، اِی، اِی، اِی» never had a subject or verb to drop — they were never sentences. Persian keeps the sound («نا نا نا نا», «اِی اِی اِی اِی»), not «آوای ریتمیک نا», which is a linguist's note. Yeah at the end of a line needs nothing more than «آره» if anything. Take the number of repeats from the song.",
+      "bodyEn": "“Na-na-na-na, na-na-na-na, na-na-na-na” and “اِی، اِی، اِی، اِی” never had a subject or verb to drop — they were never sentences. Persian keeps the sound (“نا نا نا نا”, “اِی اِی اِی اِی”), not “آوای ریتمیک نا”, which is a linguist's note. Yeah at the end of a line needs nothing more than “آره” if anything. Take the number of repeats from the song.",
       "lineIds": [
         "line-5",
         "line-7",
@@ -8110,7 +8110,7 @@
       "translationFa": "هر وقت آماده‌ای بیا و این عشق را بپذیر",
       "translationEn": "come and accept this love whenever you are ready",
       "contextFa": "در «When you're ready, come and get it» عبارت come and get it یعنی بیا و بردار، با لحنِ دعوت و بازی. اینجا it به عشق و خودِ او برمی‌گردد. come and get ساختِ گفتاریِ دو فعلِ پشتِ سرِ هم است، نه دو جملهٔ جدا.",
-      "contextEn": "In «When you're ready, come and get it», come and get it means come and take it, in a playful inviting tone. It points at her love, and at her. Come and get is a spoken pair of verbs, not two sentences.",
+      "contextEn": "In “When you're ready, come and get it”, come and get it means come and take it, in a playful inviting tone. It points at her love, and at her. Come and get is a spoken pair of verbs, not two sentences.",
       "lineId": "line-4"
     },
     {
@@ -8119,7 +8119,7 @@
       "translationFa": "دعوتی که همیشه بازه و قید و شرطی نداره",
       "translationEn": "an available, welcoming invitation",
       "contextFa": "در «You ain't gotta worry, it's an open invitation» عبارت open invitation یعنی دعوتی بی‌قید و بی‌مهلت که همیشه باز است. ain't gotta = don't have to. تصویرِ درِ باز در ادامهٔ «come and get it» می‌نشیند.",
-      "contextEn": "In «You ain't gotta worry, it's an open invitation», an open invitation is one with no deadline that stays open. Ain't gotta is don't have to. The open door answers the come and get it.",
+      "contextEn": "In “You ain't gotta worry, it's an open invitation”, an open invitation is one with no deadline that stays open. Ain't gotta is don't have to. The open door answers the come and get it.",
       "lineId": "line-11"
     },
     {
@@ -8128,7 +8128,7 @@
       "translationFa": "آماده و منتظرت می‌مانم",
       "translationEn": "I will be ready and waiting",
       "contextFa": "در «All day, all night, I'll be waitin' standby» عبارت on standby یعنی آماده و در دسترس، منتظرِ یک اشاره. waitin' standby یعنی همان‌جا آماده ماندن، نه ایستادن کنارِ تخت.",
-      "contextEn": "In «All day, all night, I'll be waitin' standby», on standby means ready and on call, waiting for a sign. It is staying ready, not standing beside a bed.",
+      "contextEn": "In “All day, all night, I'll be waitin' standby”, on standby means ready and on call, waiting for a sign. It is staying ready, not standing beside a bed.",
       "lineId": "line-13"
     },
     {
@@ -8137,7 +8137,7 @@
       "translationFa": "از شدت و شیوهٔ دل‌بستگی‌ام حرصم می‌گیرد",
       "translationEn": "I feel frustrated by how strongly I love you",
       "contextFa": "در «Hate the way I love you» حرفِ تعریفِ the way یعنی «این‌طور که»: از این‌که این‌طوری دوستت دارم بدم می‌آید. hate و love در یک سطر کنارِ هم آمده‌اند و همین تناقض، لحنِ آهنگ است.",
-      "contextEn": "In «Hate the way I love you», the way I love you means the manner of it: I hate that I love you like this. Hate and love in one line is the tension of the song.",
+      "contextEn": "In “Hate the way I love you”, the way I love you means the manner of it: I hate that I love you like this. Hate and love in one line is the tension of the song.",
       "lineId": "line-15"
     },
     {
@@ -8146,7 +8146,7 @@
       "translationFa": "سخت دل‌بسته و وابسته‌ام",
       "translationEn": "I am intensely attached",
       "contextFa": "در «Maybe I'm addicted for life, no lie» صفتِ addicted با to هم می‌آید ولی اینجا بی‌واسطه مانده: معتاد. استعارهٔ اعتیاد برای عشقی است که ترکش سخت است، نه ادعای پزشکی.",
-      "contextEn": "In «Maybe I'm addicted for life, no lie», addicted normally takes to, but here it stands alone: hooked. The addiction is a metaphor for a love that is hard to quit, not a medical claim.",
+      "contextEn": "In “Maybe I'm addicted for life, no lie”, addicted normally takes to, but here it stands alone: hooked. The addiction is a metaphor for a love that is hard to quit, not a medical claim.",
       "lineId": "line-17"
     },
     {
@@ -8155,7 +8155,7 @@
       "translationFa": "تا آخرِ عمر، مادام‌العمر",
       "translationEn": "for the rest of one’s life",
       "contextFa": "در «Maybe I'm addicted for life, no lie» عبارت for life یعنی تا آخرِ عمر، مادام‌العمر. با for a living اشتباه نشود که یعنی «برای گذرانِ زندگی».",
-      "contextEn": "In «Maybe I'm addicted for life, no lie», for life means for the rest of my life. It is not for a living, which means earning money.",
+      "contextEn": "In “Maybe I'm addicted for life, no lie”, for life means for the rest of my life. It is not for a living, which means earning money.",
       "lineId": "line-17"
     },
     {
@@ -8164,7 +8164,7 @@
       "translationFa": "راست می‌گم، شوخی ندارم",
       "translationEn": "it is true; I mean it",
       "contextFa": "در «Maybe I'm addicted for life, no lie» عبارت no lie یعنی بی‌شوخی و صادقانه. در گفتار برای تأکید می‌آید، نه برای منعِ دروغ گفتن.",
-      "contextEn": "In «Maybe I'm addicted for life, no lie», no lie means no kidding, honestly. It is emphasis in speech, not a ban on lying.",
+      "contextEn": "In “Maybe I'm addicted for life, no lie”, no lie means no kidding, honestly. It is emphasis in speech, not a ban on lying.",
       "lineId": "line-17"
     },
     {
@@ -8173,7 +8173,7 @@
       "translationFa": "هیچ پشیمانی ندارم",
       "translationEn": "I have no regrets",
       "contextFa": "در «I got no regrets» عبارت have no regrets یعنی از کاری پشیمان نبودن. در گفتار got جای have می‌نشیند. regrets جمع و قابل‌شمارش است، پس no regrets درست است.",
-      "contextEn": "In «I got no regrets», have no regrets means not being sorry for anything. In speech got stands in for have. Regrets is a countable plural, so no regrets works.",
+      "contextEn": "In “I got no regrets”, have no regrets means not being sorry for anything. In speech got stands in for have. Regrets is a countable plural, so no regrets works.",
       "lineId": "line-19"
     },
     {
@@ -8182,7 +8182,7 @@
       "translationFa": "آن‌قدر دوستت دارم که نمی‌توانم این عشق یا رابطه را پنهان کنم",
       "translationEn": "I love you too much to conceal you or the relationship",
       "contextFa": "در «I love you much too much to hide you» ساختِ too … to یعنی آن‌قدر زیاد که کاری نشدنی می‌شود: آن‌قدر دوستت دارم که نمی‌توانم پنهانت کنم. much پیش از too much درجه را بیشتر می‌کند.",
-      "contextEn": "In «I love you much too much to hide you», the too … to frame means so much that something becomes impossible: I love you too much to hide you. The first much pushes too much further.",
+      "contextEn": "In “I love you much too much to hide you”, the too … to frame means so much that something becomes impossible: I love you too much to hide you. The first much pushes too much further.",
       "lineId": "line-20"
     },
     {
@@ -8191,7 +8191,7 @@
       "translationFa": "دل‌سپرده و وفادار توام",
       "translationEn": "I am devoted to you",
       "contextFa": "در «And baby, once I get it, I'm yours, no take-backs» عبارت I'm yours یعنی از آنِ تو و متعلق به تو. اینجا با once I get it یک معاملهٔ بازیگوش ساخته می‌شود: بردار و مالِ توام.",
-      "contextEn": "In «And baby, once I get it, I'm yours, no take-backs», I'm yours means I belong to you. With once I get it, it becomes a playful bargain: take it and I am yours.",
+      "contextEn": "In “And baby, once I get it, I'm yours, no take-backs”, I'm yours means I belong to you. With once I get it, it becomes a playful bargain: take it and I am yours.",
       "lineId": "line-33"
     },
     {
@@ -8200,7 +8200,7 @@
       "translationFa": "قولم را پس نمی‌گیرم",
       "translationEn": "I will not retract this promise",
       "contextFa": "در «I'm yours, no take-backs» عبارت no take-backs از بازیِ کودکانه آمده: قانونی که برگشت ندارد. یعنی یک بار که مالِ من شدی، پس گرفتن ممنوع.",
-      "contextEn": "In «I'm yours, no take-backs», no take-backs comes from playground rules: once it is done, it cannot be undone. Once you are mine, no returns.",
+      "contextEn": "In “I'm yours, no take-backs”, no take-backs comes from playground rules: once it is done, it cannot be undone. Once you are mine, no returns.",
       "lineId": "line-33"
     },
     {
@@ -8209,7 +8209,7 @@
       "translationFa": "ایراد گرفتن ازش، بد گفتن ازش",
       "translationEn": "criticize it",
       "contextFa": "در «Even if you knock it, ain't no way to stop it» فعلِ knock it در گفتار یعنی ایراد گرفتن و رد کردن. ain't no way ساختِ دوگانهٔ منفیِ گفتاری است که همان «هیچ راهی نیست» را می‌رساند.",
-      "contextEn": "In «Even if you knock it, ain't no way to stop it», knock it in speech means to criticise or reject it. Ain't no way is the spoken double negative for «there is no way».",
+      "contextEn": "In “Even if you knock it, ain't no way to stop it”, knock it in speech means to criticise or reject it. Ain't no way is the spoken double negative for “there is no way”.",
       "lineId": "line-35"
     },
     {
@@ -8218,7 +8218,7 @@
       "translationFa": "از کنارت نمی‌روم",
       "translationEn": "I am not leaving you alone",
       "contextFa": "در «Gon' love you for life, I ain't leavin' your side» عبارت leave someone's side یعنی از کنارِ کسی رفتن. ain't = am not. side اینجا جسم نیست، همان همراهی است.",
-      "contextEn": "In «Gon' love you for life, I ain't leavin' your side», leave someone's side means walking away from them. Ain't is am not. Side is company, not a body part.",
+      "contextEn": "In “Gon' love you for life, I ain't leavin' your side”, leave someone's side means walking away from them. Ain't is am not. Side is company, not a body part.",
       "lineId": "line-34"
     },
     {
@@ -8227,7 +8227,7 @@
       "translationFa": "این عشق آخرش مرا از پا درمی‌آورد",
       "translationEn": "this love will overwhelm and exhaust me",
       "contextFa": "در «This love will be the death of me» عبارت be the death of me اصطلاح است: چیزی که مرا از پا درمی‌آورد، اغراقی دربارهٔ شدتِ عشق. مرگِ واقعی در کار نیست و سطرِ بعد هم با «happily» همین را نرم می‌کند.",
-      "contextEn": "In «This love will be the death of me», be the death of me is an idiom: the thing that will finish me, an exaggeration for how strong the love is. Nothing literal, and the next line softens it with happily.",
+      "contextEn": "In “This love will be the death of me”, be the death of me is an idiom: the thing that will finish me, an exaggeration for how strong the love is. Nothing literal, and the next line softens it with happily.",
       "lineId": "line-48"
     }
   ],
@@ -8238,7 +8238,7 @@
       "translationFa": "هر وقت آماده‌ای",
       "translationEn": "whenever you are ready",
       "contextFa": "در «So baby, whenever you're ready» عبارت whenever you're ready یعنی هر وقت که آماده شدی. whenever (نه when) هر زمانی را باز می‌گذارد و با in the pocket of his coat در آهنگِ دیگر جفت نمی‌شود، همین‌جا هم بی‌قید است.",
-      "contextEn": "In «So baby, whenever you're ready», whenever you're ready leaves the time wide open. Whenever, not when, keeps every moment available.",
+      "contextEn": "In “So baby, whenever you're ready”, whenever you're ready leaves the time wide open. Whenever, not when, keeps every moment available.",
       "lineId": "line-23"
     },
     {
@@ -8247,7 +8247,7 @@
       "translationFa": "آن‌قدر خجالتی نیستم که نتوانم عشقم را نشان بدهم",
       "translationEn": "I am not so shy that I cannot show my love",
       "contextFa": "در «I'm not too shy to show I love you» ساختِ not too + صفت + to یعنی به‌قدری خجالت‌زده نیستم که نشانش ندهم. show هم فعلِ پایه بعد از to است و I love you مفعولش.",
-      "contextEn": "In «I'm not too shy to show I love you», not too + adjective + to means I am not shy enough to keep it hidden. Show stays bare after to and I love you is its object.",
+      "contextEn": "In “I'm not too shy to show I love you”, not too + adjective + to means I am not shy enough to keep it hidden. Show stays bare after to and I love you is its object.",
       "lineId": "line-18"
     },
     {
@@ -8256,7 +8256,7 @@
       "translationFa": "بگذار آن را بگیرم",
       "translationEn": "let me receive that",
       "contextFa": "در «You got the kind of love that I want, let me get that» عبارت let me get that یعنی بگذار بردارمش. بعد از let مفعول و فعلِ پایه می‌آید، بدون to. لحنش بازیگوش و طلبکار است، نه مؤدبانه.",
-      "contextEn": "In «You got the kind of love that I want, let me get that», let me get that asks to take it. After let comes object plus bare verb, no to. The tone is playful and grabbing, not polite.",
+      "contextEn": "In “You got the kind of love that I want, let me get that”, let me get that asks to take it. After let comes object plus bare verb, no to. The tone is playful and grabbing, not polite.",
       "lineId": "line-31"
     }
   ],
@@ -9040,7 +9040,7 @@
           "—"
         ]
       ],
-      "introFa": "این بخش ادامهٔ همان دسته است؛ واژه‌های تازهٔ مشترک برای مرور در همهٔ بخش‌های این دسته تکرار شده‌اند و در شمارشِ واژه‌های تازهٔ یکتا دوباره شمرده نمی‌شوند.",
+      "introFa": "این بخش ادامهٔ همان دسته است، واژه‌های تازهٔ مشترک برای مرور در همهٔ بخش‌های این دسته تکرار شده‌اند و در شمارشِ واژه‌های تازهٔ یکتا دوباره شمرده نمی‌شوند.",
       "introEn": "This continues the same category. Shared new words repeat across its parts for review and are not additional unique expansion words."
     },
     {
@@ -9237,7 +9237,7 @@
           "—"
         ]
       ],
-      "introFa": "این بخش ادامهٔ همان دسته است؛ واژه‌های تازهٔ مشترک برای مرور در همهٔ بخش‌های این دسته تکرار شده‌اند و در شمارشِ واژه‌های تازهٔ یکتا دوباره شمرده نمی‌شوند.",
+      "introFa": "این بخش ادامهٔ همان دسته است، واژه‌های تازهٔ مشترک برای مرور در همهٔ بخش‌های این دسته تکرار شده‌اند و در شمارشِ واژه‌های تازهٔ یکتا دوباره شمرده نمی‌شوند.",
       "introEn": "This continues the same category. Shared new words repeat across its parts for review and are not additional unique expansion words."
     },
     {
@@ -9444,7 +9444,7 @@
         }
       ],
       "correctId": "o-1",
-      "explanationFa": "بافت پیرامون از love و دل‌سپردگی حرف می‌زند؛ شیء مشخص دیگری نام برده نشده است.",
+      "explanationFa": "بافت پیرامون از love و دل‌سپردگی حرف می‌زند، شیء مشخص دیگری نام برده نشده است.",
       "explanationEn": "The surrounding lines concern love and devotion; no other specific object is established.",
       "lineId": "line-4",
       "relatedLexemeIds": [
@@ -9731,7 +9731,7 @@
         }
       ],
       "correctId": "o-2",
-      "explanationFa": "yours ضمیر ملکیِ مستقل است؛ your باید پیش از اسم بیاید.",
+      "explanationFa": "yours ضمیر ملکیِ مستقل است، your باید پیش از اسم بیاید.",
       "explanationEn": "Yours is an independent possessive pronoun; your precedes a noun.",
       "lineId": "line-33",
       "relatedLexemeIds": [
@@ -9764,7 +9764,7 @@
         }
       ],
       "correctId": "o-1",
-      "explanationFa": "got اینجا داشتنِ حال را می‌رساند؛ هر got الزاماً گزارشِ گذشته نیست.",
+      "explanationFa": "got اینجا داشتنِ حال را می‌رساند، هر got الزاماً گزارشِ گذشته نیست.",
       "explanationEn": "Got expresses current possession here, not necessarily a past event.",
       "lineId": "line-19",
       "relatedLexemeIds": [
@@ -9927,7 +9927,7 @@
       "skillEn": "Word matching",
       "promptFa": "هر واژه را به معنی‌اش وصل کن.",
       "promptEn": "Match each word to its meaning.",
-      "explanationFa": "معنی‌های درست: ready = آماده؛ shy = خجالتی؛ patient = صبور؛ addicted = دل‌بسته و وابستهٔ شدید",
+      "explanationFa": "معنی‌های درست: ready = آماده، shy = خجالتی، patient = صبور، addicted = دل‌بسته و وابستهٔ شدید",
       "explanationEn": "Correct meanings: ready = ready; shy = shy; patient = patient; addicted = strongly attached or unable to stop",
       "lineId": "line-18",
       "pairs": [
@@ -9974,7 +9974,7 @@
       "skillEn": "Word matching",
       "promptFa": "هر واژه را به معنی‌اش وصل کن.",
       "promptEn": "Match each word to its meaning.",
-      "explanationFa": "معنی‌های درست: invitation = دعوت؛ regret = پشیمانی؛ kind = نوع؛ death = مرگ",
+      "explanationFa": "معنی‌های درست: invitation = دعوت، regret = پشیمانی، kind = نوع، death = مرگ",
       "explanationEn": "Correct meanings: invitation = invitation; regret = regret; kind = kind; death = death",
       "lineId": "line-48",
       "pairs": [
@@ -10183,7 +10183,7 @@
         }
       ],
       "correctId": "option-3",
-      "explanationFa": "show = نشان دادن؛ reveal = آشکار کردن. این دو معنای نزدیک دارند. برای show گذرا؛ it’s showing به become apparent بازگویی می‌شود.",
+      "explanationFa": "show = نشان دادن، reveal = آشکار کردن. این دو معنای نزدیک دارند. برای show گذرا، it’s showing به become apparent بازگویی می‌شود.",
       "explanationEn": "show: show; reveal: make visible or known. They have similar meanings here. For transitive show; it’s showing means become apparent.",
       "lineId": "line-18",
       "relatedLexemeIds": [
@@ -10215,7 +10215,7 @@
         }
       ],
       "correctId": "option-1",
-      "explanationFa": "patient = صبور؛ impatient = بی‌صبر. این دو در این بافت تقابل دارند.",
+      "explanationFa": "patient = صبور، impatient = بی‌صبر. این دو در این بافت تقابل دارند.",
       "explanationEn": "patient: patient; impatient: unable to wait calmly. They contrast in this sense.",
       "lineId": "line-12",
       "relatedLexemeIds": [
@@ -10227,12 +10227,12 @@
     "vocabulary": [
       {
         "lexemeId": "en:ready",
-        "reasonFa": "اصل ۲٫۱: صفتِ روزمرهٔ آماده؛ در متن ۲۴ بار و ساختِ be ready to.",
+        "reasonFa": "اصل ۲٫۱: صفتِ روزمرهٔ آماده، در متن ۲۴ بار و ساختِ be ready to.",
         "reasonEn": "§2.1: the everyday adjective ready — heard 24 times, base of be ready to."
       },
       {
         "lexemeId": "en:wait",
-        "reasonFa": "اصل ۲٫۱: فعلِ پایهٔ انتظار؛ در wait for / wait until هر روز لازم است.",
+        "reasonFa": "اصل ۲٫۱: فعلِ پایهٔ انتظار، در wait for / wait until هر روز لازم است.",
         "reasonEn": "§2.1: the core verb of waiting — daily in wait for and wait until."
       },
       {
@@ -10242,17 +10242,17 @@
       },
       {
         "lexemeId": "en:stop",
-        "reasonFa": "اصل ۲٫۱: فعلِ پرکاربردِ stop doing / stop someone؛ در متن ۲ بار.",
+        "reasonFa": "اصل ۲٫۱: فعلِ پرکاربردِ stop doing / stop someone، در متن ۲ بار.",
         "reasonEn": "§2.1: the common verb in stop doing and stop someone; heard twice."
       },
       {
         "lexemeId": "en:leave",
-        "reasonFa": "اصل ۲٫۱: فعلِ روزمرهٔ ترک کردن/گذاشتن؛ پایهٔ leave for و leave behind.",
+        "reasonFa": "اصل ۲٫۱: فعلِ روزمرهٔ ترک کردن/گذاشتن، پایهٔ leave for و leave behind.",
         "reasonEn": "§2.1: the everyday verb leave, base of leave for and leave behind."
       },
       {
         "lexemeId": "en:hate",
-        "reasonFa": "اصل ۲٫۱: فعلِ عاطفیِ متضادِ love؛ بخشی از جفتِ پرکاربردِ love/hate.",
+        "reasonFa": "اصل ۲٫۱: فعلِ عاطفیِ متضادِ love، بخشی از جفتِ پرکاربردِ love/hate.",
         "reasonEn": "§2.1: the emotional verb opposite love — the everyday love/hate pair."
       },
       {
@@ -10267,29 +10267,29 @@
       },
       {
         "lexemeId": "en:yet",
-        "reasonFa": "اصل ۲٫۱: قیدِ زمانیِ پرکاربرد (yet / not yet)؛ در متن ۲ بار.",
+        "reasonFa": "اصل ۲٫۱: قیدِ زمانیِ پرکاربرد (yet / not yet)، در متن ۲ بار.",
         "reasonEn": "§2.1: the frequent time adverb yet, as in not yet; heard twice."
       },
       {
         "lexemeId": "en:worry",
-        "reasonFa": "اصل ۲٫۱: فعلِ نگرانیِ روزمره؛ پایهٔ don't worry.",
+        "reasonFa": "اصل ۲٫۱: فعلِ نگرانیِ روزمره، پایهٔ don't worry.",
         "reasonEn": "§2.1: the everyday verb of worry, base of don't worry."
       }
     ],
     "grammar": [
       {
         "grammarId": "time-clauses",
-        "reasonFa": "اصل ۳: when/whenever + حالِ ساده برای آینده؛ در متن ۲۲ بار when.",
+        "reasonFa": "اصل ۳: when/whenever + حالِ ساده برای آینده، در متن ۲۲ بار when.",
         "reasonEn": "§3: when and whenever with the present for the future — when appears 22 times."
       },
       {
         "grammarId": "future-will",
-        "reasonFa": "اصل ۳: will + پایه در will be و I'll know؛ الگوی اصلیِ آینده.",
+        "reasonFa": "اصل ۳: will + پایه در will be و I'll know، الگوی اصلیِ آینده.",
         "reasonEn": "§3: will plus base in will be and I'll know — the main future pattern."
       },
       {
         "grammarId": "can-negation",
-        "reasonFa": "اصل ۳: can't + فعلِ پایه در can't stop؛ خطای رایجِ فارسی‌زبان‌ها.",
+        "reasonFa": "اصل ۳: can't + فعلِ پایه در can't stop، خطای رایجِ فارسی‌زبان‌ها.",
         "reasonEn": "§3: can't plus base in can't stop — a common error for Persian speakers."
       }
     ],
@@ -10409,7 +10409,7 @@
               },
               {
                 "surface": "to",
-                "translationFa": "نشانهٔ مصدر؛ به",
+                "translationFa": "نشانهٔ مصدر، به",
                 "translationEn": "to",
                 "lexemeId": "en:to"
               },
@@ -10420,13 +10420,13 @@
               },
               {
                 "surface": "an",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "an (indefinite article)",
                 "lexemeId": "en:a"
               },
               {
                 "surface": "evening",
-                "translationFa": "عصرانه؛ عصر",
+                "translationFa": "عصرانه، عصر",
                 "translationEn": "evening"
               },
               {
@@ -10444,7 +10444,7 @@
             "tokens": [
               {
                 "surface": "Her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -10459,7 +10459,7 @@
               },
               {
                 "surface": "is",
-                "translationFa": "است؛ کمکی حال",
+                "translationFa": "است، کمکی حال",
                 "translationEn": "is",
                 "lexemeId": "en:be"
               },
@@ -10471,7 +10471,7 @@
               },
               {
                 "surface": "to",
-                "translationFa": "نشانهٔ مصدر؛ به",
+                "translationFa": "نشانهٔ مصدر، به",
                 "translationEn": "to",
                 "lexemeId": "en:to"
               },
@@ -10527,7 +10527,7 @@
               },
               {
                 "surface": "is",
-                "translationFa": "است؛ کمکی حال",
+                "translationFa": "است، کمکی حال",
                 "translationEn": "is",
                 "lexemeId": "en:be"
               },
@@ -10539,7 +10539,7 @@
               },
               {
                 "surface": "about",
-                "translationFa": "دربارهٔ؛ از",
+                "translationFa": "دربارهٔ، از",
                 "translationEn": "about"
               },
               {
@@ -10574,12 +10574,12 @@
               },
               {
                 "surface": "him",
-                "translationFa": "او را؛ به او",
+                "translationFa": "او را، به او",
                 "translationEn": "him"
               },
               {
                 "surface": "an",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "an (indefinite article)",
                 "lexemeId": "en:a"
               },
@@ -10597,7 +10597,7 @@
               },
               {
                 "surface": "to",
-                "translationFa": "نشانهٔ مصدر؛ به",
+                "translationFa": "نشانهٔ مصدر، به",
                 "translationEn": "to",
                 "lexemeId": "en:to"
               },
@@ -10639,7 +10639,7 @@
               },
               {
                 "surface": "come",
-                "translationFa": "بیاید؛ بیا",
+                "translationFa": "بیاید، بیا",
                 "translationEn": "come",
                 "lexemeId": "en:come"
               },
@@ -10708,7 +10708,7 @@
               },
               {
                 "surface": "will",
-                "translationFa": "خواهد؛ کمکی آینده",
+                "translationFa": "خواهد، کمکی آینده",
                 "translationEn": "will",
                 "lexemeId": "en:will"
               },
@@ -10828,7 +10828,7 @@
               },
               {
                 "surface": "not",
-                "translationFa": "نه؛ منفی‌ساز",
+                "translationFa": "نه، منفی‌ساز",
                 "translationEn": "not",
                 "lexemeId": "en:not"
               },
@@ -10840,7 +10840,7 @@
               },
               {
                 "surface": "to",
-                "translationFa": "نشانهٔ مصدر؛ به",
+                "translationFa": "نشانهٔ مصدر، به",
                 "translationEn": "to",
                 "lexemeId": "en:to"
               },
@@ -10881,7 +10881,7 @@
               },
               {
                 "surface": "is",
-                "translationFa": "است؛ کمکی حال",
+                "translationFa": "است، کمکی حال",
                 "translationEn": "is",
                 "lexemeId": "en:be"
               },
@@ -10905,7 +10905,7 @@
               },
               {
                 "surface": "him",
-                "translationFa": "او را؛ به او",
+                "translationFa": "او را، به او",
                 "translationEn": "him"
               },
               {
@@ -10940,13 +10940,13 @@
               },
               {
                 "surface": "will",
-                "translationFa": "خواهد؛ کمکی آینده",
+                "translationFa": "خواهد، کمکی آینده",
                 "translationEn": "will",
                 "lexemeId": "en:will"
               },
               {
                 "surface": "be",
-                "translationFa": "بودن؛ کمکیِ استمراری",
+                "translationFa": "بودن، کمکیِ استمراری",
                 "translationEn": "be",
                 "lexemeId": "en:be"
               },
@@ -11012,7 +11012,7 @@
               },
               {
                 "surface": "not",
-                "translationFa": "نه؛ منفی‌ساز",
+                "translationFa": "نه، منفی‌ساز",
                 "translationEn": "not",
                 "lexemeId": "en:not"
               },
@@ -11024,7 +11024,7 @@
               },
               {
                 "surface": "to",
-                "translationFa": "نشانهٔ مصدر؛ به",
+                "translationFa": "نشانهٔ مصدر، به",
                 "translationEn": "to",
                 "lexemeId": "en:to"
               },
@@ -11036,7 +11036,7 @@
               },
               {
                 "surface": "about",
-                "translationFa": "دربارهٔ؛ از",
+                "translationFa": "دربارهٔ، از",
                 "translationEn": "about"
               },
               {
@@ -11065,7 +11065,7 @@
               },
               {
                 "surface": "gets",
-                "translationFa": "تهیه می‌کند؛ می‌گیرد",
+                "translationFa": "تهیه می‌کند، می‌گیرد",
                 "translationEn": "gets",
                 "lexemeId": "en:get"
               },
@@ -11097,7 +11097,7 @@
               },
               {
                 "surface": "to",
-                "translationFa": "نشانهٔ مصدر؛ به",
+                "translationFa": "نشانهٔ مصدر، به",
                 "translationEn": "to",
                 "lexemeId": "en:to"
               },
@@ -11138,7 +11138,7 @@
               },
               {
                 "surface": "is",
-                "translationFa": "است؛ کمکی حال",
+                "translationFa": "است، کمکی حال",
                 "translationEn": "is",
                 "lexemeId": "en:be"
               },
@@ -11160,7 +11160,7 @@
               },
               {
                 "surface": "him.",
-                "translationFa": "او را؛ به او",
+                "translationFa": "او را، به او",
                 "translationEn": "him"
               }
             ]
@@ -11211,7 +11211,7 @@
               },
               {
                 "surface": "is",
-                "translationFa": "است؛ کمکی حال",
+                "translationFa": "است، کمکی حال",
                 "translationEn": "is",
                 "lexemeId": "en:be"
               },
@@ -11263,12 +11263,12 @@
               },
               {
                 "surface": "every",
-                "translationFa": "هر؛ تک‌تکِ",
+                "translationFa": "هر، تک‌تکِ",
                 "translationEn": "every"
               },
               {
                 "surface": "picture.",
-                "translationFa": "نقاشی؛ عکس",
+                "translationFa": "نقاشی، عکس",
                 "translationEn": "picture"
               }
             ]
@@ -11291,13 +11291,13 @@
               },
               {
                 "surface": "will",
-                "translationFa": "خواهد؛ کمکی آینده",
+                "translationFa": "خواهد، کمکی آینده",
                 "translationEn": "will",
                 "lexemeId": "en:will"
               },
               {
                 "surface": "be",
-                "translationFa": "بودن؛ کمکیِ استمراری",
+                "translationFa": "بودن، کمکیِ استمراری",
                 "translationEn": "be",
                 "lexemeId": "en:be"
               },
@@ -11426,7 +11426,7 @@
               },
               {
                 "surface": "will",
-                "translationFa": "خواهد؛ کمکی آینده",
+                "translationFa": "خواهد، کمکی آینده",
                 "translationEn": "will",
                 "lexemeId": "en:will"
               },
@@ -11455,7 +11455,7 @@
               },
               {
                 "surface": "not",
-                "translationFa": "نه؛ منفی‌ساز",
+                "translationFa": "نه، منفی‌ساز",
                 "translationEn": "not",
                 "lexemeId": "en:not"
               },
@@ -11568,13 +11568,13 @@
               },
               {
                 "surface": "is",
-                "translationFa": "است؛ کمکی حال",
+                "translationFa": "است، کمکی حال",
                 "translationEn": "is",
                 "lexemeId": "en:be"
               },
               {
                 "surface": "not",
-                "translationFa": "نه؛ منفی‌ساز",
+                "translationFa": "نه، منفی‌ساز",
                 "translationEn": "not",
                 "lexemeId": "en:not"
               },
@@ -11592,7 +11592,7 @@
               },
               {
                 "surface": "to",
-                "translationFa": "نشانهٔ مصدر؛ به",
+                "translationFa": "نشانهٔ مصدر، به",
                 "translationEn": "to",
                 "lexemeId": "en:to"
               },
@@ -11667,7 +11667,7 @@
               },
               {
                 "surface": "to",
-                "translationFa": "نشانهٔ مصدر؛ به",
+                "translationFa": "نشانهٔ مصدر، به",
                 "translationEn": "to",
                 "lexemeId": "en:to"
               },
@@ -11692,19 +11692,19 @@
               },
               {
                 "surface": "will",
-                "translationFa": "خواهد؛ کمکی آینده",
+                "translationFa": "خواهد، کمکی آینده",
                 "translationEn": "will",
                 "lexemeId": "en:will"
               },
               {
                 "surface": "not",
-                "translationFa": "نه؛ منفی‌ساز",
+                "translationFa": "نه، منفی‌ساز",
                 "translationEn": "not",
                 "lexemeId": "en:not"
               },
               {
                 "surface": "let",
-                "translationFa": "اجازه بدهم؛ بگذار",
+                "translationFa": "اجازه بدهم، بگذار",
                 "translationEn": "let",
                 "lexemeId": "en:let"
               },
@@ -11771,7 +11771,7 @@
               },
               {
                 "surface": "is",
-                "translationFa": "است؛ کمکی حال",
+                "translationFa": "است، کمکی حال",
                 "translationEn": "is",
                 "lexemeId": "en:be"
               },
@@ -11783,7 +11783,7 @@
               },
               {
                 "surface": "to",
-                "translationFa": "نشانهٔ مصدر؛ به",
+                "translationFa": "نشانهٔ مصدر، به",
                 "translationEn": "to",
                 "lexemeId": "en:to"
               },
@@ -11840,7 +11840,7 @@
               },
               {
                 "surface": "get",
-                "translationFa": "آماده کنند؛ در get ready",
+                "translationFa": "آماده کنند، در get ready",
                 "translationEn": "get",
                 "lexemeId": "en:get"
               },
@@ -11923,13 +11923,13 @@
             "tokens": [
               {
                 "surface": "For",
-                "translationFa": "برای؛ در for once",
+                "translationFa": "برای، در for once",
                 "translationEn": "for",
                 "lexemeId": "en:for"
               },
               {
                 "surface": "once,",
-                "translationFa": "همین که؛ برای یک بار",
+                "translationFa": "همین که، برای یک بار",
                 "translationEn": "once",
                 "lexemeId": "en:once"
               },
@@ -11958,7 +11958,7 @@
               },
               {
                 "surface": "about",
-                "translationFa": "دربارهٔ؛ از",
+                "translationFa": "دربارهٔ، از",
                 "translationEn": "about"
               },
               {
@@ -11981,7 +11981,7 @@
             "tokens": [
               {
                 "surface": "Once",
-                "translationFa": "همین که؛ برای یک بار",
+                "translationFa": "همین که، برای یک بار",
                 "translationEn": "once",
                 "lexemeId": "en:once"
               },
@@ -12047,7 +12047,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -12058,7 +12058,7 @@
               },
               {
                 "surface": "picture",
-                "translationFa": "نقاشی؛ عکس",
+                "translationFa": "نقاشی، عکس",
                 "translationEn": "picture"
               },
               {
@@ -12109,7 +12109,7 @@
               },
               {
                 "surface": "him",
-                "translationFa": "او را؛ به او",
+                "translationFa": "او را، به او",
                 "translationEn": "him"
               },
               {
@@ -12120,12 +12120,12 @@
               },
               {
                 "surface": "story",
-                "translationFa": "خاطره؛ داستان",
+                "translationFa": "خاطره، داستان",
                 "translationEn": "story"
               },
               {
                 "surface": "about",
-                "translationFa": "دربارهٔ؛ از",
+                "translationFa": "دربارهٔ، از",
                 "translationEn": "about"
               },
               {
@@ -12159,7 +12159,7 @@
               },
               {
                 "surface": "are",
-                "translationFa": "هستند؛ دارند",
+                "translationFa": "هستند، دارند",
                 "translationEn": "are",
                 "lexemeId": "en:be"
               },
@@ -12170,7 +12170,7 @@
               },
               {
                 "surface": "about",
-                "translationFa": "دربارهٔ؛ از",
+                "translationFa": "دربارهٔ، از",
                 "translationEn": "about"
               },
               {
@@ -12215,7 +12215,7 @@
               },
               {
                 "surface": "evening",
-                "translationFa": "عصرانه؛ عصر",
+                "translationFa": "عصرانه، عصر",
                 "translationEn": "evening"
               },
               {
@@ -12225,13 +12225,13 @@
               },
               {
                 "surface": "is",
-                "translationFa": "است؛ کمکی حال",
+                "translationFa": "است، کمکی حال",
                 "translationEn": "is",
                 "lexemeId": "en:be"
               },
               {
                 "surface": "not",
-                "translationFa": "نه؛ منفی‌ساز",
+                "translationFa": "نه، منفی‌ساز",
                 "translationEn": "not",
                 "lexemeId": "en:not"
               },
@@ -12282,7 +12282,7 @@
               },
               {
                 "surface": "not",
-                "translationFa": "نه؛ منفی‌ساز",
+                "translationFa": "نه، منفی‌ساز",
                 "translationEn": "not",
                 "lexemeId": "en:not"
               },
@@ -12350,7 +12350,7 @@
               },
               {
                 "surface": "every",
-                "translationFa": "هر؛ تک‌تکِ",
+                "translationFa": "هر، تک‌تکِ",
                 "translationEn": "every"
               },
               {
@@ -12412,7 +12412,7 @@
               },
               {
                 "surface": "would",
-                "translationFa": "می‌زد؛ وجه فرضی",
+                "translationFa": "می‌زد، وجه فرضی",
                 "translationEn": "would"
               },
               {
@@ -12461,7 +12461,7 @@
               },
               {
                 "surface": "are",
-                "translationFa": "هستند؛ دارند",
+                "translationFa": "هستند، دارند",
                 "translationEn": "are",
                 "lexemeId": "en:be"
               },
@@ -12488,7 +12488,7 @@
               },
               {
                 "surface": "are",
-                "translationFa": "هستند؛ دارند",
+                "translationFa": "هستند، دارند",
                 "translationEn": "are",
                 "lexemeId": "en:be"
               },
@@ -12523,13 +12523,13 @@
               },
               {
                 "surface": "will",
-                "translationFa": "خواهد؛ کمکی آینده",
+                "translationFa": "خواهد، کمکی آینده",
                 "translationEn": "will",
                 "lexemeId": "en:will"
               },
               {
                 "surface": "come",
-                "translationFa": "بیاید؛ بیا",
+                "translationFa": "بیاید، بیا",
                 "translationEn": "come",
                 "lexemeId": "en:come"
               },
@@ -12564,7 +12564,7 @@
               },
               {
                 "surface": "is",
-                "translationFa": "است؛ کمکی حال",
+                "translationFa": "است، کمکی حال",
                 "translationEn": "is",
                 "lexemeId": "en:be"
               },
@@ -12643,7 +12643,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {

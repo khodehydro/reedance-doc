@@ -8,7 +8,7 @@
   "level": "B2",
   "createdAt": "2026-11-27T21:04:30Z",
   "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
-  "notes": "متن کامل دوباره بررسی شد؛ الکل/مستی صریح است ولی در فیلترِ این تسک ممنوعیتِ مستقلی برای اشارهٔ غیرتبلیغی به الکل وجود ندارد. هیچ عملِ جنسی یا ناسزا نام برده نشده است. high enough در بافت سرمستی و highest ارتفاع است؛ توضیحِ نوشیدنی توصیهٔ مصرف نیست. هفده‌سالگی فقط در خواب/خاطره آمده و مصرفِ الکل در آن سن از متن نتیجه نشده است. Bowery و The Libertines اسم خاص‌اند؛ سطر زبان دیگر نیست. Polaroids عکسِ فوری با کارتِ اسمی است. lines جمع حفظ و صورت رایج along the line جدا توضیح داده شده؛ ادعای اصلاح با صوت/منبع رسمی نیست. Where you been با have و وارونگی بازسازی شده؛ who’s در این بافت who is است. dark side/rock/walk through/eye to eye استعاری‌اند و ترجمهٔ واقعی و لفظی جدا دارند. داستانِ مستقل دربارهٔ مرزبندیِ خواهر و برادرِ بزرگسال، تاکسیِ مجوزدار و امتحان است؛ رانندگی در مستی تأیید نشده و بهبودِ رابطه تضمین نشده است. neat در داستان مرتب و در لیریک بی‌مخلوط است؛ این هم‌نویسهٔ نامرتبط در داستان پیوند ندارد. حقوق لیریک تأیید نشده و تطبیق شنیداری انجام نشده است. سطحِ داستان B1 (ساده‌تر از B2 آهنگ)؛ جدولِ غیرفعلی صرفِ مستقلِ ساختگی نیست.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
+  "notes": "متن کامل دوباره بررسی شد، الکل/مستی صریح است ولی در فیلترِ این تسک ممنوعیتِ مستقلی برای اشارهٔ غیرتبلیغی به الکل وجود ندارد. هیچ عملِ جنسی یا ناسزا نام برده نشده است. high enough در بافت سرمستی و highest ارتفاع است، توضیحِ نوشیدنی توصیهٔ مصرف نیست. هفده‌سالگی فقط در خواب/خاطره آمده و مصرفِ الکل در آن سن از متن نتیجه نشده است. Bowery و The Libertines اسم خاص‌اند، سطر زبان دیگر نیست. Polaroids عکسِ فوری با کارتِ اسمی است. lines جمع حفظ و صورت رایج along the line جدا توضیح داده شده، ادعای اصلاح با صوت/منبع رسمی نیست. Where you been با have و وارونگی بازسازی شده، who’s در این بافت who is است. dark side/rock/walk through/eye to eye استعاری‌اند و ترجمهٔ واقعی و لفظی جدا دارند. داستانِ مستقل دربارهٔ مرزبندیِ خواهر و برادرِ بزرگسال، تاکسیِ مجوزدار و امتحان است، رانندگی در مستی تأیید نشده و بهبودِ رابطه تضمین نشده است. neat در داستان مرتب و در لیریک بی‌مخلوط است، این هم‌نویسهٔ نامرتبط در داستان پیوند ندارد. حقوق لیریک تأیید نشده و تطبیق شنیداری انجام نشده است. سطحِ داستان B1 (ساده‌تر از B2 آهنگ)، جدولِ غیرفعلی صرفِ مستقلِ ساختگی نیست.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from khodehydro/reedance-doc / reedance/en/01/It Ain't Me (with Selena Gomez).txt",
@@ -40,7 +40,7 @@
         },
         {
           "surface": "had",
-          "translationFa": "داشتم؛ داشتیم",
+          "translationFa": "داشتم، داشتیم",
           "translationEn": "had",
           "lexemeId": "en:have"
         },
@@ -77,7 +77,7 @@
         },
         {
           "surface": "were",
-          "translationFa": "بودیم؛ بودی",
+          "translationFa": "بودیم، بودی",
           "translationEn": "were",
           "lexemeId": "en:be"
         },
@@ -127,7 +127,7 @@
         },
         {
           "surface": "Bowery",
-          "translationFa": "باوِری؛ نامِ مکان",
+          "translationFa": "باوِری، نامِ مکان",
           "translationEn": "Bowery; place name"
         }
       ],
@@ -189,7 +189,7 @@
         },
         {
           "surface": "along",
-          "translationFa": "در امتدادِ؛ در این روند",
+          "translationFa": "در امتدادِ، در این روند",
           "translationEn": "along; in the course",
           "lexemeId": "en:along"
         },
@@ -201,7 +201,7 @@
         },
         {
           "surface": "lines",
-          "translationFa": "مسیر؛ خطوط",
+          "translationFa": "مسیر، خطوط",
           "translationEn": "lines",
           "lexemeId": "en:line"
         }
@@ -226,13 +226,13 @@
         },
         {
           "surface": "stopped",
-          "translationFa": "دست کشیدیم؛ متوقف شدیم",
+          "translationFa": "دست کشیدیم، متوقف شدیم",
           "translationEn": "stopped",
           "lexemeId": "en:stop"
         },
         {
           "surface": "seeing",
-          "translationFa": "دیدن؛ در see eye to eye: توافق داشتن",
+          "translationFa": "دیدن، در see eye to eye: توافق داشتن",
           "translationEn": "seeing",
           "lexemeId": "en:see"
         },
@@ -244,7 +244,7 @@
         },
         {
           "surface": "to",
-          "translationFa": "به؛ جزءِ eye to eye",
+          "translationFa": "به، جزءِ eye to eye",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
@@ -270,7 +270,7 @@
         },
         {
           "surface": "were",
-          "translationFa": "بودیم؛ بودی",
+          "translationFa": "بودیم، بودی",
           "translationEn": "were",
           "lexemeId": "en:be"
         },
@@ -320,7 +320,7 @@
         },
         {
           "surface": "had",
-          "translationFa": "داشتم؛ داشتیم",
+          "translationFa": "داشتم، داشتیم",
           "translationEn": "had",
           "lexemeId": "en:have"
         },
@@ -345,7 +345,7 @@
       "tokens": [
         {
           "surface": "No,",
-          "translationFa": "نه؛ آوای رد",
+          "translationFa": "نه، آوای رد",
           "translationEn": "no; refusal",
           "lexemeId": "en:no"
         },
@@ -357,13 +357,13 @@
         },
         {
           "surface": "don't",
-          "translationFa": "نمی‌؛ do not",
+          "translationFa": "نمی‌، do not",
           "translationEn": "do not",
           "lexemeId": "en:do-aux"
         },
         {
           "surface": "wanna",
-          "translationFa": "بخواهم؛ want to",
+          "translationFa": "بخواهم، want to",
           "translationEn": "want to",
           "lexemeId": "en:want"
         },
@@ -418,13 +418,13 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
         {
           "surface": "goin'",
-          "translationFa": "می‌روی؛ going",
+          "translationFa": "می‌روی، going",
           "translationEn": "going",
           "lexemeId": "en:go"
         }
@@ -462,7 +462,7 @@
         },
         {
           "surface": "won't",
-          "translationFa": "نخواهم؛ will not",
+          "translationFa": "نخواهم، will not",
           "translationEn": "will not",
           "lexemeId": "en:will"
         },
@@ -499,7 +499,7 @@
         },
         {
           "surface": "you'll",
-          "translationFa": "تو خواهی؛ you will",
+          "translationFa": "تو خواهی، you will",
           "translationEn": "you will",
           "lexemeId": "en:will"
         },
@@ -511,7 +511,7 @@
         },
         {
           "surface": "on",
-          "translationFa": "روی؛ در ترکیبِ حالت/وابستگی",
+          "translationFa": "روی، در ترکیبِ حالت/وابستگی",
           "translationEn": "on; in a state or relation",
           "lexemeId": "en:on"
         },
@@ -537,13 +537,13 @@
       "tokens": [
         {
           "surface": "Who's",
-          "translationFa": "چه کسی قرار است؛ who is",
+          "translationFa": "چه کسی قرار است، who is",
           "translationEn": "who is",
           "lexemeId": "en:who"
         },
         {
           "surface": "gonna",
-          "translationFa": "قرار است؛ going to",
+          "translationFa": "قرار است، going to",
           "translationEn": "going to",
           "lexemeId": "en:go"
         },
@@ -616,13 +616,13 @@
       "tokens": [
         {
           "surface": "Who's",
-          "translationFa": "چه کسی قرار است؛ who is",
+          "translationFa": "چه کسی قرار است، who is",
           "translationEn": "who is",
           "lexemeId": "en:who"
         },
         {
           "surface": "gonna",
-          "translationFa": "قرار است؛ going to",
+          "translationFa": "قرار است، going to",
           "translationEn": "going to",
           "lexemeId": "en:go"
         },
@@ -658,7 +658,7 @@
         },
         {
           "surface": "won't",
-          "translationFa": "نخواهم؛ will not",
+          "translationFa": "نخواهم، will not",
           "translationEn": "will not",
           "lexemeId": "en:will"
         },
@@ -695,7 +695,7 @@
       "tokens": [
         {
           "surface": "Who's",
-          "translationFa": "چه کسی قرار است؛ who is",
+          "translationFa": "چه کسی قرار است، who is",
           "translationEn": "who is",
           "lexemeId": "en:who"
         },
@@ -713,7 +713,7 @@
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
@@ -751,7 +751,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -794,13 +794,13 @@
       "tokens": [
         {
           "surface": "Who's",
-          "translationFa": "چه کسی قرار است؛ who is",
+          "translationFa": "چه کسی قرار است، who is",
           "translationEn": "who is",
           "lexemeId": "en:who"
         },
         {
           "surface": "gonna",
-          "translationFa": "قرار است؛ going to",
+          "translationFa": "قرار است، going to",
           "translationEn": "going to",
           "lexemeId": "en:go"
         },
@@ -879,7 +879,7 @@
         },
         {
           "surface": "ain't",
-          "translationFa": "نیست؛ is not در اینجا",
+          "translationFa": "نیست، is not در اینجا",
           "translationEn": "is not",
           "lexemeId": "en:be"
         },
@@ -905,7 +905,7 @@
       "tokens": [
         {
           "surface": "Bowery,",
-          "translationFa": "باوِری؛ نامِ مکان",
+          "translationFa": "باوِری، نامِ مکان",
           "translationEn": "Bowery; place name"
         },
         {
@@ -936,7 +936,7 @@
         },
         {
           "surface": "ain't",
-          "translationFa": "نیست؛ is not در اینجا",
+          "translationFa": "نیست، is not در اینجا",
           "translationEn": "is not",
           "lexemeId": "en:be"
         },
@@ -962,7 +962,7 @@
       "tokens": [
         {
           "surface": "Bowery,",
-          "translationFa": "باوِری؛ نامِ مکان",
+          "translationFa": "باوِری، نامِ مکان",
           "translationEn": "Bowery; place name"
         },
         {
@@ -993,7 +993,7 @@
         },
         {
           "surface": "ain't",
-          "translationFa": "نیست؛ is not در اینجا",
+          "translationFa": "نیست، is not در اینجا",
           "translationEn": "is not",
           "lexemeId": "en:be"
         },
@@ -1019,7 +1019,7 @@
       "tokens": [
         {
           "surface": "Bowery,",
-          "translationFa": "باوِری؛ نامِ مکان",
+          "translationFa": "باوِری، نامِ مکان",
           "translationEn": "Bowery; place name"
         },
         {
@@ -1050,7 +1050,7 @@
         },
         {
           "surface": "ain't",
-          "translationFa": "نیست؛ is not در اینجا",
+          "translationFa": "نیست، is not در اینجا",
           "translationEn": "is not",
           "lexemeId": "en:be"
         },
@@ -1076,7 +1076,7 @@
       "tokens": [
         {
           "surface": "Bowery,",
-          "translationFa": "باوِری؛ نامِ مکان",
+          "translationFa": "باوِری، نامِ مکان",
           "translationEn": "Bowery; place name"
         },
         {
@@ -1107,7 +1107,7 @@
         },
         {
           "surface": "ain't",
-          "translationFa": "نیست؛ is not در اینجا",
+          "translationFa": "نیست، is not در اینجا",
           "translationEn": "is not",
           "lexemeId": "en:be"
         },
@@ -1138,7 +1138,7 @@
         },
         {
           "surface": "had",
-          "translationFa": "داشتم؛ داشتیم",
+          "translationFa": "داشتم، داشتیم",
           "translationEn": "had",
           "lexemeId": "en:have"
         },
@@ -1175,7 +1175,7 @@
         },
         {
           "surface": "were",
-          "translationFa": "بودیم؛ بودی",
+          "translationFa": "بودیم، بودی",
           "translationEn": "were",
           "lexemeId": "en:be"
         },
@@ -1187,7 +1187,7 @@
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
@@ -1231,7 +1231,7 @@
         },
         {
           "surface": "Libertines",
-          "translationFa": "لیبِرتینز؛ نامِ گروه",
+          "translationFa": "لیبِرتینز، نامِ گروه",
           "translationEn": "Libertines; band name"
         }
       ],
@@ -1275,7 +1275,7 @@
       "tokens": [
         {
           "surface": "I'll",
-          "translationFa": "من خواهم؛ I will",
+          "translationFa": "من خواهم، I will",
           "translationEn": "I will",
           "lexemeId": "en:will"
         },
@@ -1368,13 +1368,13 @@
         },
         {
           "surface": "I'm",
-          "translationFa": "من هستم؛ I am",
+          "translationFa": "من هستم، I am",
           "translationEn": "I am",
           "lexemeId": "en:be"
         },
         {
           "surface": "gonna",
-          "translationFa": "قرار است؛ going to",
+          "translationFa": "قرار است، going to",
           "translationEn": "going to",
           "lexemeId": "en:go"
         },
@@ -1423,7 +1423,7 @@
         },
         {
           "surface": "us",
-          "translationFa": "ما؛ در این عبارت جنبه‌های رابطهٔ ما",
+          "translationFa": "ما، در این عبارت جنبه‌های رابطهٔ ما",
           "translationEn": "us; here our shared relationship",
           "lexemeId": "en:us"
         }
@@ -1437,13 +1437,13 @@
       "tokens": [
         {
           "surface": "Who's",
-          "translationFa": "چه کسی قرار است؛ who is",
+          "translationFa": "چه کسی قرار است، who is",
           "translationEn": "who is",
           "lexemeId": "en:who"
         },
         {
           "surface": "gonna",
-          "translationFa": "قرار است؛ going to",
+          "translationFa": "قرار است، going to",
           "translationEn": "going to",
           "lexemeId": "en:go"
         },
@@ -1516,13 +1516,13 @@
       "tokens": [
         {
           "surface": "Who's",
-          "translationFa": "چه کسی قرار است؛ who is",
+          "translationFa": "چه کسی قرار است، who is",
           "translationEn": "who is",
           "lexemeId": "en:who"
         },
         {
           "surface": "gonna",
-          "translationFa": "قرار است؛ going to",
+          "translationFa": "قرار است، going to",
           "translationEn": "going to",
           "lexemeId": "en:go"
         },
@@ -1558,7 +1558,7 @@
         },
         {
           "surface": "won't",
-          "translationFa": "نخواهم؛ will not",
+          "translationFa": "نخواهم، will not",
           "translationEn": "will not",
           "lexemeId": "en:will"
         },
@@ -1595,7 +1595,7 @@
       "tokens": [
         {
           "surface": "Who's",
-          "translationFa": "چه کسی قرار است؛ who is",
+          "translationFa": "چه کسی قرار است، who is",
           "translationEn": "who is",
           "lexemeId": "en:who"
         },
@@ -1613,7 +1613,7 @@
         },
         {
           "surface": "to",
-          "translationFa": "به؛ نشانهٔ مصدر",
+          "translationFa": "به، نشانهٔ مصدر",
           "translationEn": "to",
           "lexemeId": "en:to"
         },
@@ -1651,7 +1651,7 @@
         },
         {
           "surface": "you're",
-          "translationFa": "تو هستی؛ you are",
+          "translationFa": "تو هستی، you are",
           "translationEn": "you are",
           "lexemeId": "en:be"
         },
@@ -1694,13 +1694,13 @@
       "tokens": [
         {
           "surface": "Who's",
-          "translationFa": "چه کسی قرار است؛ who is",
+          "translationFa": "چه کسی قرار است، who is",
           "translationEn": "who is",
           "lexemeId": "en:who"
         },
         {
           "surface": "gonna",
-          "translationFa": "قرار است؛ going to",
+          "translationFa": "قرار است، going to",
           "translationEn": "going to",
           "lexemeId": "en:go"
         },
@@ -1779,7 +1779,7 @@
         },
         {
           "surface": "ain't",
-          "translationFa": "نیست؛ is not در اینجا",
+          "translationFa": "نیست، is not در اینجا",
           "translationEn": "is not",
           "lexemeId": "en:be"
         },
@@ -1791,13 +1791,13 @@
         },
         {
           "surface": "no,",
-          "translationFa": "نه؛ آوای رد",
+          "translationFa": "نه، آوای رد",
           "translationEn": "no; refusal",
           "lexemeId": "en:no"
         },
         {
           "surface": "no",
-          "translationFa": "نه؛ آوای رد",
+          "translationFa": "نه، آوای رد",
           "translationEn": "no; refusal",
           "lexemeId": "en:no"
         }
@@ -1822,7 +1822,7 @@
         },
         {
           "surface": "ain't",
-          "translationFa": "نیست؛ is not در اینجا",
+          "translationFa": "نیست، is not در اینجا",
           "translationEn": "is not",
           "lexemeId": "en:be"
         },
@@ -1834,13 +1834,13 @@
         },
         {
           "surface": "no,",
-          "translationFa": "نه؛ آوای رد",
+          "translationFa": "نه، آوای رد",
           "translationEn": "no; refusal",
           "lexemeId": "en:no"
         },
         {
           "surface": "no",
-          "translationFa": "نه؛ آوای رد",
+          "translationFa": "نه، آوای رد",
           "translationEn": "no; refusal",
           "lexemeId": "en:no"
         }
@@ -1865,7 +1865,7 @@
         },
         {
           "surface": "ain't",
-          "translationFa": "نیست؛ is not در اینجا",
+          "translationFa": "نیست، is not در اینجا",
           "translationEn": "is not",
           "lexemeId": "en:be"
         },
@@ -1877,13 +1877,13 @@
         },
         {
           "surface": "no,",
-          "translationFa": "نه؛ آوای رد",
+          "translationFa": "نه، آوای رد",
           "translationEn": "no; refusal",
           "lexemeId": "en:no"
         },
         {
           "surface": "no",
-          "translationFa": "نه؛ آوای رد",
+          "translationFa": "نه، آوای رد",
           "translationEn": "no; refusal",
           "lexemeId": "en:no"
         }
@@ -1902,13 +1902,13 @@
       "tokens": [
         {
           "surface": "Who's",
-          "translationFa": "چه کسی قرار است؛ who is",
+          "translationFa": "چه کسی قرار است، who is",
           "translationEn": "who is",
           "lexemeId": "en:who"
         },
         {
           "surface": "gonna",
-          "translationFa": "قرار است؛ going to",
+          "translationFa": "قرار است، going to",
           "translationEn": "going to",
           "lexemeId": "en:go"
         },
@@ -1987,7 +1987,7 @@
         },
         {
           "surface": "ain't",
-          "translationFa": "نیست؛ is not در اینجا",
+          "translationFa": "نیست، is not در اینجا",
           "translationEn": "is not",
           "lexemeId": "en:be"
         },
@@ -2013,7 +2013,7 @@
       "tokens": [
         {
           "surface": "Bowery,",
-          "translationFa": "باوِری؛ نامِ مکان",
+          "translationFa": "باوِری، نامِ مکان",
           "translationEn": "Bowery; place name"
         },
         {
@@ -2044,7 +2044,7 @@
         },
         {
           "surface": "ain't",
-          "translationFa": "نیست؛ is not در اینجا",
+          "translationFa": "نیست، is not در اینجا",
           "translationEn": "is not",
           "lexemeId": "en:be"
         },
@@ -2069,7 +2069,7 @@
       "tokens": [
         {
           "surface": "Bowery",
-          "translationFa": "باوِری؛ نامِ مکان",
+          "translationFa": "باوِری، نامِ مکان",
           "translationEn": "Bowery; place name"
         }
       ]
@@ -2088,7 +2088,7 @@
         },
         {
           "surface": "ain't",
-          "translationFa": "نیست؛ is not در اینجا",
+          "translationFa": "نیست، is not در اینجا",
           "translationEn": "is not",
           "lexemeId": "en:be"
         },
@@ -2132,7 +2132,7 @@
       "tokens": [
         {
           "surface": "Bowery,",
-          "translationFa": "باوِری؛ نامِ مکان",
+          "translationFa": "باوِری، نامِ مکان",
           "translationEn": "Bowery; place name"
         },
         {
@@ -2168,7 +2168,7 @@
         },
         {
           "surface": "ain't",
-          "translationFa": "نیست؛ is not در اینجا",
+          "translationFa": "نیست، is not در اینجا",
           "translationEn": "is not",
           "lexemeId": "en:be"
         },
@@ -2199,7 +2199,7 @@
       "tokens": [
         {
           "surface": "Bowery,",
-          "translationFa": "باوِری؛ نامِ مکان",
+          "translationFa": "باوِری، نامِ مکان",
           "translationEn": "Bowery; place name"
         },
         {
@@ -2216,7 +2216,7 @@
         },
         {
           "surface": "Oh",
-          "translationFa": "اوه؛ آوای واکنش",
+          "translationFa": "اوه، آوای واکنش",
           "translationEn": "vocalization"
         }
       ]
@@ -2235,7 +2235,7 @@
         },
         {
           "surface": "ain't",
-          "translationFa": "نیست؛ is not در اینجا",
+          "translationFa": "نیست، is not در اینجا",
           "translationEn": "is not",
           "lexemeId": "en:be"
         },
@@ -2261,7 +2261,7 @@
       "tokens": [
         {
           "surface": "Bowery,",
-          "translationFa": "باوِری؛ نامِ مکان",
+          "translationFa": "باوِری، نامِ مکان",
           "translationEn": "Bowery; place name"
         },
         {
@@ -2292,7 +2292,7 @@
         },
         {
           "surface": "ain't",
-          "translationFa": "نیست؛ is not در اینجا",
+          "translationFa": "نیست، is not در اینجا",
           "translationEn": "is not",
           "lexemeId": "en:be"
         },
@@ -2318,37 +2318,37 @@
       "tokens": [
         {
           "surface": "No,",
-          "translationFa": "نه؛ آوای رد",
+          "translationFa": "نه، آوای رد",
           "translationEn": "no; refusal",
           "lexemeId": "en:no"
         },
         {
           "surface": "no,",
-          "translationFa": "نه؛ آوای رد",
+          "translationFa": "نه، آوای رد",
           "translationEn": "no; refusal",
           "lexemeId": "en:no"
         },
         {
           "surface": "no,",
-          "translationFa": "نه؛ آوای رد",
+          "translationFa": "نه، آوای رد",
           "translationEn": "no; refusal",
           "lexemeId": "en:no"
         },
         {
           "surface": "no,",
-          "translationFa": "نه؛ آوای رد",
+          "translationFa": "نه، آوای رد",
           "translationEn": "no; refusal",
           "lexemeId": "en:no"
         },
         {
           "surface": "no,",
-          "translationFa": "نه؛ آوای رد",
+          "translationFa": "نه، آوای رد",
           "translationEn": "no; refusal",
           "lexemeId": "en:no"
         },
         {
           "surface": "Bowery",
-          "translationFa": "باوِری؛ نامِ مکان",
+          "translationFa": "باوِری، نامِ مکان",
           "translationEn": "Bowery; place name"
         }
       ]
@@ -2361,31 +2361,31 @@
       "tokens": [
         {
           "surface": "No,",
-          "translationFa": "نه؛ آوای رد",
+          "translationFa": "نه، آوای رد",
           "translationEn": "no; refusal",
           "lexemeId": "en:no"
         },
         {
           "surface": "no,",
-          "translationFa": "نه؛ آوای رد",
+          "translationFa": "نه، آوای رد",
           "translationEn": "no; refusal",
           "lexemeId": "en:no"
         },
         {
           "surface": "no,",
-          "translationFa": "نه؛ آوای رد",
+          "translationFa": "نه، آوای رد",
           "translationEn": "no; refusal",
           "lexemeId": "en:no"
         },
         {
           "surface": "no,",
-          "translationFa": "نه؛ آوای رد",
+          "translationFa": "نه، آوای رد",
           "translationEn": "no; refusal",
           "lexemeId": "en:no"
         },
         {
           "surface": "no,",
-          "translationFa": "نه؛ آوای رد",
+          "translationFa": "نه، آوای رد",
           "translationEn": "no; refusal",
           "lexemeId": "en:no"
         },
@@ -2417,7 +2417,7 @@
         },
         {
           "surface": "ain't",
-          "translationFa": "نیست؛ is not در اینجا",
+          "translationFa": "نیست، is not در اینجا",
           "translationEn": "is not",
           "lexemeId": "en:be"
         },
@@ -2458,7 +2458,7 @@
       "lexemeId": "en:have",
       "lemma": "have",
       "normalizedKey": "have",
-      "translationFa": "داشتن؛ در had enough: به ستوه آمدن",
+      "translationFa": "داشتن، در had enough: به ستوه آمدن",
       "translationEn": "have; possess; have enough: reach one’s limit",
       "ipa": "/hæv/",
       "faReading": "هَو",
@@ -2549,7 +2549,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-1, line-8, line-27؛ مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
+          "introFa": "شاهد در line-1, line-8, line-27، مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
           "introEn": "Evidence: line-1, line-8, line-27. All-person comparison of the tense found in the text or its standard reconstruction explained in grammar.",
           "footerFa": "have – had – had.",
           "footerEn": "Principal parts: have – had – had."
@@ -2561,7 +2561,7 @@
           "translationFa": "تجربه کردن",
           "translationEn": "undergo",
           "faReading": "ایکسپیریِنس",
-          "noteFa": "برای have a dream؛ had enough معنای جداگانهٔ به حدِ تحمل رسیدن دارد.",
+          "noteFa": "برای have a dream، had enough معنای جداگانهٔ به حدِ تحمل رسیدن دارد.",
           "noteEn": "For have a dream; had enough separately means reach one’s limit."
         }
       ]
@@ -2570,7 +2570,7 @@
       "lexemeId": "en:a",
       "lemma": "a",
       "normalizedKey": "a",
-      "translationFa": "یک؛ حرف تعریف نکره",
+      "translationFa": "یک، حرف تعریف نکره",
       "translationEn": "a; an unspecified single thing",
       "ipa": "/ə/",
       "faReading": "اِ",
@@ -2604,7 +2604,7 @@
       "lexemeId": "en:be",
       "lemma": "be",
       "normalizedKey": "be",
-      "translationFa": "بودن؛ است؛ سازندهٔ استمراری و مجهول",
+      "translationFa": "بودن، است، سازندهٔ استمراری و مجهول",
       "translationEn": "be; exist; form continuous and passive constructions",
       "ipa": "/biː/",
       "faReading": "بی",
@@ -2638,7 +2638,7 @@
       "lexemeId": "en:high",
       "lemma": "high",
       "normalizedKey": "high",
-      "translationFa": "در high enough: به‌اندازهٔ کافی سرمست؛ در highest: بلند",
+      "translationFa": "در high enough: به‌اندازهٔ کافی سرمست، در highest: بلند",
       "translationEn": "high; intoxicated; highest: at the greatest elevation",
       "ipa": "/haɪ/",
       "faReading": "های",
@@ -2656,7 +2656,7 @@
           "translationFa": "سرمست",
           "translationEn": "affected by alcohol",
           "faReading": "اینتاکسیکِیتِد",
-          "noteFa": "برای high enough؛ highest floor به ارتفاع مربوط است.",
+          "noteFa": "برای high enough، highest floor به ارتفاع مربوط است.",
           "noteEn": "For high enough; highest floor concerns elevation."
         }
       ]
@@ -2665,7 +2665,7 @@
       "lexemeId": "en:enough",
       "lemma": "enough",
       "normalizedKey": "enough",
-      "translationFa": "کافی؛ به قدر کافی",
+      "translationFa": "کافی، به قدر کافی",
       "translationEn": "enough; sufficient; as much as needed",
       "ipa": "/ɪˈnʌf/",
       "faReading": "اینَف",
@@ -2683,7 +2683,7 @@
           "translationFa": "کافی",
           "translationEn": "as much as needed",
           "faReading": "سِفیشِنت",
-          "noteFa": "صفت است؛ enough قیدی در good enough با sufficiently بازگویی می‌شود.",
+          "noteFa": "صفت است، enough قیدی در good enough با sufficiently بازگویی می‌شود.",
           "noteEn": "Adjectival; adverbial good enough is paraphrased with sufficiently."
         }
       ]
@@ -2692,7 +2692,7 @@
       "lexemeId": "en:along",
       "lemma": "along",
       "normalizedKey": "along",
-      "translationFa": "در امتدادِ؛ در طولِ روند",
+      "translationFa": "در امتدادِ، در طولِ روند",
       "translationEn": "along; following a line or course",
       "ipa": "/əˈlɔŋ/",
       "faReading": "اِلانگ",
@@ -2709,7 +2709,7 @@
       "lexemeId": "en:the",
       "lemma": "the",
       "normalizedKey": "the",
-      "translationFa": "حرف تعریف معین؛ آنِ مشخص",
+      "translationFa": "حرف تعریف معین، آنِ مشخص",
       "translationEn": "the specific or already known",
       "ipa": "/ðə/",
       "faReading": "ذِ",
@@ -2726,7 +2726,7 @@
       "lexemeId": "en:stop",
       "lemma": "stop",
       "normalizedKey": "stop",
-      "translationFa": "متوقف شدن؛ متوقف کردن",
+      "translationFa": "متوقف شدن، متوقف کردن",
       "translationEn": "stop; cease; prevent from continuing",
       "ipa": "/stɑp/",
       "faReading": "استاپ",
@@ -2817,7 +2817,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-6؛ مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
+          "introFa": "شاهد در line-6، مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
           "introEn": "Evidence: line-6. All-person comparison of the tense found in the text or its standard reconstruction explained in grammar.",
           "footerFa": "stop – stopped – stopped.",
           "footerEn": "Principal parts: stop – stopped – stopped."
@@ -2846,7 +2846,7 @@
       "lexemeId": "en:see",
       "lemma": "see",
       "normalizedKey": "see",
-      "translationFa": "دیدن؛ فهمیدن",
+      "translationFa": "دیدن، فهمیدن",
       "translationEn": "see; perceive with the eyes; understand",
       "ipa": "/siː/",
       "faReading": "سی",
@@ -2886,7 +2886,7 @@
               "seeing",
               "سیینگ",
               {
-                "fa": "دیدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
+                "fa": "دیدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
                 "en": "Form: seeing; understood subject: I"
               }
             ],
@@ -2895,7 +2895,7 @@
               "seeing",
               "سیینگ",
               {
-                "fa": "دیدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
+                "fa": "دیدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
                 "en": "Form: seeing; understood subject: you"
               }
             ],
@@ -2904,7 +2904,7 @@
               "seeing",
               "سیینگ",
               {
-                "fa": "دیدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
+                "fa": "دیدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
                 "en": "Form: seeing; understood subject: he/she/it"
               }
             ],
@@ -2913,7 +2913,7 @@
               "seeing",
               "سیینگ",
               {
-                "fa": "دیدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
+                "fa": "دیدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
                 "en": "Form: seeing; understood subject: we"
               }
             ],
@@ -2922,7 +2922,7 @@
               "seeing",
               "سیینگ",
               {
-                "fa": "دیدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
+                "fa": "دیدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
                 "en": "Form: seeing; understood subject: you (plural)"
               }
             ],
@@ -2931,13 +2931,13 @@
               "seeing",
               "سیینگ",
               {
-                "fa": "دیدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
+                "fa": "دیدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
                 "en": "Form: seeing; understood subject: they"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-6؛ صورتِ غیرفعلی شخص/زمانِ مستقل ندارد؛ هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
+          "introFa": "شاهد در line-6، صورتِ غیرفعلی شخص/زمانِ مستقل ندارد، هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
           "introEn": "Evidence: line-6. This non-finite form has no independent person/tense; rows compare understood subjects only.",
           "footerFa": "see – saw – seen.",
           "footerEn": "Principal parts: see – saw – seen."
@@ -2976,7 +2976,7 @@
       "lexemeId": "en:to",
       "lemma": "to",
       "normalizedKey": "to",
-      "translationFa": "نشانهٔ مصدر؛ به",
+      "translationFa": "نشانهٔ مصدر، به",
       "translationEn": "infinitive marker; to",
       "ipa": "/tə/",
       "faReading": "تِ",
@@ -2993,7 +2993,7 @@
       "lexemeId": "en:you",
       "lemma": "you",
       "normalizedKey": "you",
-      "translationFa": "تو؛ شما؛ تو را؛ شما را",
+      "translationFa": "تو، شما، تو را، شما را",
       "translationEn": "you; singular or plural, subject or object",
       "ipa": "/juː/",
       "faReading": "یو",
@@ -3101,7 +3101,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-7؛ مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
+          "introFa": "شاهد در line-7، مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
           "introEn": "Evidence: line-7. All-person comparison of the tense found in the text or its standard reconstruction explained in grammar.",
           "footerFa": "stay – stayed – stayed.",
           "footerEn": "Principal parts: stay – stayed – stayed."
@@ -3120,7 +3120,7 @@
       "antonyms": [
         {
           "text": "leave",
-          "translationFa": "رفتن؛ ترک کردن",
+          "translationFa": "رفتن، ترک کردن",
           "translationEn": "go away",
           "faReading": "لیو",
           "lexemeId": "en:leave"
@@ -3131,7 +3131,7 @@
       "lexemeId": "en:out",
       "lemma": "out",
       "normalizedKey": "out",
-      "translationFa": "بیرون؛ در stay out: بیرون از خانه",
+      "translationFa": "بیرون، در stay out: بیرون از خانه",
       "translationEn": "out; away from home in stay out",
       "ipa": "/aʊt/",
       "faReading": "آوْت",
@@ -3148,7 +3148,7 @@
       "lexemeId": "en:all",
       "lemma": "all",
       "normalizedKey": "all",
-      "translationFa": "همه؛ تمامِ آن",
+      "translationFa": "همه، تمامِ آن",
       "translationEn": "all; the whole amount",
       "ipa": "/ɔl/",
       "faReading": "آل",
@@ -3191,7 +3191,7 @@
       "lexemeId": "en:no",
       "lemma": "no",
       "normalizedKey": "no",
-      "translationFa": "هیچ؛ نه",
+      "translationFa": "هیچ، نه",
       "translationEn": "no; not any",
       "ipa": "/noʊ/",
       "faReading": "نو",
@@ -3208,7 +3208,7 @@
       "lexemeId": "en:do-aux",
       "lemma": "do",
       "normalizedKey": "do",
-      "translationFa": "فعل کمکیِ نفی یا پرسش؛ انجام دادن در کاربردِ اصلی",
+      "translationFa": "فعل کمکیِ نفی یا پرسش، انجام دادن در کاربردِ اصلی",
       "translationEn": "auxiliary do; supports questions, negation and ellipsis",
       "ipa": "/duː/",
       "faReading": "دو",
@@ -3316,7 +3316,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-9؛ مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
+          "introFa": "شاهد در line-9، مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
           "introEn": "Evidence: line-9. All-person comparison of the tense found in the text or its standard reconstruction explained in grammar.",
           "footerFa": "want – wanted – wanted.",
           "footerEn": "Principal parts: want – wanted – wanted."
@@ -3337,7 +3337,7 @@
       "lexemeId": "en:know",
       "lemma": "know",
       "normalizedKey": "know",
-      "translationFa": "دانستن؛ شناختن",
+      "translationFa": "دانستن، شناختن",
       "translationEn": "know; be aware of; be acquainted with",
       "ipa": "/noʊ/",
       "faReading": "نو",
@@ -3428,7 +3428,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-9, line-11, line-33؛ مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
+          "introFa": "شاهد در line-9, line-11, line-33، مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
           "introEn": "Evidence: line-9, line-11, line-33. All-person comparison of the tense found in the text or its standard reconstruction explained in grammar.",
           "footerFa": "know – knew – known.",
           "footerEn": "Principal parts: know – knew – known."
@@ -3460,7 +3460,7 @@
               "know",
               "نو",
               {
-                "fa": "دانستن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
+                "fa": "دانستن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
                 "en": "Form: know; understood subject: I"
               }
             ],
@@ -3469,7 +3469,7 @@
               "know",
               "نو",
               {
-                "fa": "دانستن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
+                "fa": "دانستن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
                 "en": "Form: know; understood subject: you"
               }
             ],
@@ -3478,7 +3478,7 @@
               "know",
               "نو",
               {
-                "fa": "دانستن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
+                "fa": "دانستن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
                 "en": "Form: know; understood subject: he/she/it"
               }
             ],
@@ -3487,7 +3487,7 @@
               "know",
               "نو",
               {
-                "fa": "دانستن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
+                "fa": "دانستن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
                 "en": "Form: know; understood subject: we"
               }
             ],
@@ -3496,7 +3496,7 @@
               "know",
               "نو",
               {
-                "fa": "دانستن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
+                "fa": "دانستن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
                 "en": "Form: know; understood subject: you (plural)"
               }
             ],
@@ -3505,13 +3505,13 @@
               "know",
               "نو",
               {
-                "fa": "دانستن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
+                "fa": "دانستن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
                 "en": "Form: know; understood subject: they"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-9, line-11, line-33؛ صورتِ غیرفعلی شخص/زمانِ مستقل ندارد؛ هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
+          "introFa": "شاهد در line-9, line-11, line-33، صورتِ غیرفعلی شخص/زمانِ مستقل ندارد، هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
           "introEn": "Evidence: line-9, line-11, line-33. This non-finite form has no independent person/tense; rows compare understood subjects only.",
           "footerFa": "know – knew – known.",
           "footerEn": "Principal parts: know – knew – known."
@@ -3523,7 +3523,7 @@
           "translationFa": "فهمیدن",
           "translationEn": "grasp or be aware of",
           "faReading": "آندِرستَند",
-          "noteFa": "understand بر درک تأکید دارد؛ know می‌تواند آشناییِ شخصی هم باشد.",
+          "noteFa": "understand بر درک تأکید دارد، know می‌تواند آشناییِ شخصی هم باشد.",
           "noteEn": "Understand stresses comprehension; know may also mean personal acquaintance."
         }
       ]
@@ -3532,7 +3532,7 @@
       "lexemeId": "en:where",
       "lemma": "where",
       "normalizedKey": "where",
-      "translationFa": "کجا؛ جایی که",
+      "translationFa": "کجا، جایی که",
       "translationEn": "where; in or to which place",
       "ipa": "/wɛr/",
       "faReading": "وِر",
@@ -3549,7 +3549,7 @@
       "lexemeId": "en:go",
       "lemma": "go",
       "normalizedKey": "go",
-      "translationFa": "رفتن؛ در gonna: ساختِ آینده",
+      "translationFa": "رفتن، در gonna: ساختِ آینده",
       "translationEn": "go; move; going to: prospective future",
       "ipa": "/ɡoʊ/",
       "faReading": "گو",
@@ -3640,7 +3640,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-10, line-13, line-14, line-17, line-33, line-35, line-36, line-39, line-43؛ مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
+          "introFa": "شاهد در line-10, line-13, line-14, line-17, line-33, line-35, line-36, line-39, line-43، مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
           "introEn": "Evidence: line-10, line-13, line-14, line-17, line-33, line-35, line-36, line-39, line-43. All-person comparison of the tense found in the text or its standard reconstruction explained in grammar.",
           "footerFa": "go – went – gone.",
           "footerEn": "Principal parts: go – went – gone."
@@ -3649,10 +3649,10 @@
       "synonyms": [
         {
           "text": "travel",
-          "translationFa": "رفتن؛ سفر کردن",
+          "translationFa": "رفتن، سفر کردن",
           "translationEn": "go from one place to another",
           "faReading": "ترَوِل",
-          "noteFa": "برای where you’re going؛ travel بر جابه‌جایی/سفر تأکید دارد، نه gonna کمکی.",
+          "noteFa": "برای where you’re going، travel بر جابه‌جایی/سفر تأکید دارد، نه gonna کمکی.",
           "noteEn": "For where you’re going; travel emphasizes movement/journey, not auxiliary gonna."
         }
       ]
@@ -3661,7 +3661,7 @@
       "lexemeId": "en:but",
       "lemma": "but",
       "normalizedKey": "but",
-      "translationFa": "اما؛ ولی",
+      "translationFa": "اما، ولی",
       "translationEn": "but; contrasts two ideas",
       "ipa": "/bʌt/",
       "faReading": "بات",
@@ -3678,7 +3678,7 @@
       "lexemeId": "en:will",
       "lemma": "will",
       "normalizedKey": "will",
-      "translationFa": "کمکیِ آینده؛ خواستن نیست",
+      "translationFa": "کمکیِ آینده، خواستن نیست",
       "translationEn": "will; future auxiliary",
       "ipa": "/wɪl/",
       "faReading": "ویل",
@@ -3695,7 +3695,7 @@
       "lexemeId": "en:on",
       "lemma": "on",
       "normalizedKey": "on",
-      "translationFa": "روی؛ در ترکیبِ موقعیت یا وابستگی",
+      "translationFa": "روی، در ترکیبِ موقعیت یا وابستگی",
       "translationEn": "on; on a surface; in a state or relation",
       "ipa": "/ɑn/",
       "faReading": "آن",
@@ -3712,7 +3712,7 @@
       "lexemeId": "en:your",
       "lemma": "your",
       "normalizedKey": "your",
-      "translationFa": "مال تو؛ مال شما؛ ـِ تو",
+      "translationFa": "مال تو، مال شما، ـِ تو",
       "translationEn": "your; belonging to you",
       "ipa": "/jʊr/",
       "faReading": "یور",
@@ -3729,7 +3729,7 @@
       "lexemeId": "en:own",
       "lemma": "own",
       "normalizedKey": "own",
-      "translationFa": "خود؛ در on your own: تنها/مستقل",
+      "translationFa": "خود، در on your own: تنها/مستقل",
       "translationEn": "own; on your own: alone or independently",
       "ipa": "/oʊn/",
       "faReading": "اوْن",
@@ -3746,7 +3746,7 @@
       "lexemeId": "en:through",
       "lemma": "through",
       "normalizedKey": "through",
-      "translationFa": "از میان؛ در سراسر",
+      "translationFa": "از میان، در سراسر",
       "translationEn": "through; from one side or part to another",
       "ipa": "/θruː/",
       "faReading": "ثرو",
@@ -3763,7 +3763,7 @@
       "lexemeId": "en:side",
       "lemma": "side",
       "normalizedKey": "side",
-      "translationFa": "سمت؛ طرف؛ کنار",
+      "translationFa": "سمت، طرف، کنار",
       "translationEn": "side; position; a place beside",
       "ipa": "/saɪd/",
       "faReading": "ساید",
@@ -3781,7 +3781,7 @@
       "lexemeId": "en:of",
       "lemma": "of",
       "normalizedKey": "of",
-      "translationFa": "از؛ ـِ؛ رابطهٔ جزء و کل",
+      "translationFa": "از، ـِ، رابطهٔ جزء و کل",
       "translationEn": "of; belonging to; part of",
       "ipa": "/əv/",
       "faReading": "اِو",
@@ -3798,7 +3798,7 @@
       "lexemeId": "en:let",
       "lemma": "let",
       "normalizedKey": "let",
-      "translationFa": "اجازه دادن؛ گذاشتن",
+      "translationFa": "اجازه دادن، گذاشتن",
       "translationEn": "let; allow",
       "ipa": "/lɛt/",
       "faReading": "لِت",
@@ -3889,7 +3889,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-14, line-36؛ مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
+          "introFa": "شاهد در line-14, line-36، مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
           "introEn": "Evidence: line-14, line-36. All-person comparison of the tense found in the text or its standard reconstruction explained in grammar.",
           "footerFa": "let – let – let.",
           "footerEn": "Principal parts: let – let – let."
@@ -3910,7 +3910,7 @@
       "lexemeId": "en:take",
       "lemma": "take",
       "normalizedKey": "take",
-      "translationFa": "همراه بردن؛ گرفتن",
+      "translationFa": "همراه بردن، گرفتن",
       "translationEn": "take; carry with oneself",
       "ipa": "/teɪk/",
       "faReading": "تِیک",
@@ -4001,7 +4001,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-31؛ مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
+          "introFa": "شاهد در line-31، مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
           "introEn": "Evidence: line-31. All-person comparison of the tense found in the text or its standard reconstruction explained in grammar.",
           "footerFa": "take – took – taken.",
           "footerEn": "Principal parts: take – took – taken."
@@ -4010,7 +4010,7 @@
       "synonyms": [
         {
           "text": "carry",
-          "translationFa": "بردن؛ حمل کردن",
+          "translationFa": "بردن، حمل کردن",
           "translationEn": "move something while supporting it",
           "faReading": "کَری",
           "noteFa": "برای take it back استعاریِ پس گرفتن باید بافت جدا لحاظ شود.",
@@ -4050,7 +4050,7 @@
       "lexemeId": "en:never",
       "lemma": "never",
       "normalizedKey": "never",
-      "translationFa": "هرگز؛ هیچ‌وقت",
+      "translationFa": "هرگز، هیچ‌وقت",
       "translationEn": "never; at no time",
       "ipa": "/ˈnɛvər/",
       "faReading": "نِوِر",
@@ -4075,7 +4075,7 @@
       "lexemeId": "en:up",
       "lemma": "up",
       "normalizedKey": "up",
-      "translationFa": "بالا؛ جزءِ تکمیلیِ wake up و grow up",
+      "translationFa": "بالا، جزءِ تکمیلیِ wake up و grow up",
       "translationEn": "up; completing wake up and grow up",
       "ipa": "/ʌp/",
       "faReading": "اَپ",
@@ -4092,7 +4092,7 @@
       "lexemeId": "en:with",
       "lemma": "with",
       "normalizedKey": "with",
-      "translationFa": "با؛ به‌وسیلهٔ",
+      "translationFa": "با، به‌وسیلهٔ",
       "translationEn": "with; together with; using",
       "ipa": "/wɪð/",
       "faReading": "ویذ",
@@ -4109,7 +4109,7 @@
       "lexemeId": "en:me",
       "lemma": "me",
       "normalizedKey": "me",
-      "translationFa": "من را؛ به من؛ برای من",
+      "translationFa": "من را، به من، برای من",
       "translationEn": "me; first-person singular object",
       "ipa": "/miː/",
       "faReading": "می",
@@ -4126,7 +4126,7 @@
       "lexemeId": "en:leave",
       "lemma": "leave",
       "normalizedKey": "leave",
-      "translationFa": "گذاشتن و باقی گذاشتن؛ ترک کردن",
+      "translationFa": "گذاشتن و باقی گذاشتن، ترک کردن",
       "translationEn": "leave; place something for someone; depart",
       "ipa": "/liːv/",
       "faReading": "لیو",
@@ -4166,7 +4166,7 @@
               "leave",
               "لیو",
               {
-                "fa": "گذاشتن و باقی گذاشتن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
+                "fa": "گذاشتن و باقی گذاشتن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
                 "en": "Form: leave; understood subject: I"
               }
             ],
@@ -4175,7 +4175,7 @@
               "leave",
               "لیو",
               {
-                "fa": "گذاشتن و باقی گذاشتن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
+                "fa": "گذاشتن و باقی گذاشتن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
                 "en": "Form: leave; understood subject: you"
               }
             ],
@@ -4184,7 +4184,7 @@
               "leave",
               "لیو",
               {
-                "fa": "گذاشتن و باقی گذاشتن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
+                "fa": "گذاشتن و باقی گذاشتن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
                 "en": "Form: leave; understood subject: he/she/it"
               }
             ],
@@ -4193,7 +4193,7 @@
               "leave",
               "لیو",
               {
-                "fa": "گذاشتن و باقی گذاشتن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
+                "fa": "گذاشتن و باقی گذاشتن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
                 "en": "Form: leave; understood subject: we"
               }
             ],
@@ -4202,7 +4202,7 @@
               "leave",
               "لیو",
               {
-                "fa": "گذاشتن و باقی گذاشتن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
+                "fa": "گذاشتن و باقی گذاشتن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
                 "en": "Form: leave; understood subject: you (plural)"
               }
             ],
@@ -4211,13 +4211,13 @@
               "leave",
               "لیو",
               {
-                "fa": "گذاشتن و باقی گذاشتن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
+                "fa": "گذاشتن و باقی گذاشتن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
                 "en": "Form: leave; understood subject: they"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-33؛ صورتِ غیرفعلی شخص/زمانِ مستقل ندارد؛ هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
+          "introFa": "شاهد در line-33، صورتِ غیرفعلی شخص/زمانِ مستقل ندارد، هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
           "introEn": "Evidence: line-33. This non-finite form has no independent person/tense; rows compare understood subjects only.",
           "footerFa": "leave – left – left.",
           "footerEn": "Principal parts: leave – left – left."
@@ -4226,10 +4226,10 @@
       "synonyms": [
         {
           "text": "discard",
-          "translationFa": "رها کردن؛ کنار گذاشتن",
+          "translationFa": "رها کردن، کنار گذاشتن",
           "translationEn": "stop keeping",
           "faReading": "دیسکارْد",
-          "noteFa": "برای leave the worst behind؛ نه معنای ترکِ مکان.",
+          "noteFa": "برای leave the worst behind، نه معنای ترکِ مکان.",
           "noteEn": "For leave the worst behind, not departing a place."
         }
       ]
@@ -4238,7 +4238,7 @@
       "lexemeId": "en:us",
       "lemma": "us",
       "normalizedKey": "us",
-      "translationFa": "ما را؛ به ما",
+      "translationFa": "ما را، به ما",
       "translationEn": "us; objective form of we",
       "ipa": "/ʌs/",
       "faReading": "اَس",
@@ -4255,7 +4255,7 @@
       "lexemeId": "en:alone",
       "lemma": "alone",
       "normalizedKey": "alone",
-      "translationFa": "تنها؛ بی‌همراه",
+      "translationFa": "تنها، بی‌همراه",
       "translationEn": "alone; without others",
       "ipa": "/əˈloʊn/",
       "faReading": "اِلون",
@@ -4270,7 +4270,7 @@
       "synonyms": [
         {
           "text": "isolated",
-          "translationFa": "تنها؛ جداافتاده",
+          "translationFa": "تنها، جداافتاده",
           "translationEn": "without support or company",
           "faReading": "آیسِلِیتِد"
         }
@@ -4280,7 +4280,7 @@
       "lexemeId": "en:dream",
       "lemma": "dream",
       "normalizedKey": "dream",
-      "translationFa": "خواب؛ رؤیا",
+      "translationFa": "خواب، رؤیا",
       "translationEn": "dream; an experience during sleep",
       "ipa": "/driːm/",
       "faReading": "دریم",
@@ -4389,7 +4389,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-2؛ مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
+          "introFa": "شاهد در line-2، مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
           "introEn": "Evidence: line-2. All-person comparison of the tense found in the text or its standard reconstruction explained in grammar.",
           "footerFa": "sip – sipped – sipped.",
           "footerEn": "Principal parts: sip – sipped – sipped."
@@ -4410,7 +4410,7 @@
       "lexemeId": "en:whiskey",
       "lemma": "whiskey",
       "normalizedKey": "whiskey",
-      "translationFa": "ویسکی؛ نوشیدنیِ الکلی",
+      "translationFa": "ویسکی، نوشیدنیِ الکلی",
       "translationEn": "whiskey; a distilled alcoholic drink",
       "ipa": "/ˈwɪski/",
       "faReading": "ویسکی",
@@ -4453,7 +4453,7 @@
       "lexemeId": "en:floor",
       "lemma": "floor",
       "normalizedKey": "floor",
-      "translationFa": "طبقه؛ کفِ ساختمان",
+      "translationFa": "طبقه، کفِ ساختمان",
       "translationEn": "floor; a level in a building",
       "ipa": "/flɔr/",
       "faReading": "فلور",
@@ -4471,7 +4471,7 @@
       "lexemeId": "en:somewhere",
       "lemma": "somewhere",
       "normalizedKey": "somewhere",
-      "translationFa": "جایی؛ در مقطعی نامشخص",
+      "translationFa": "جایی، در مقطعی نامشخص",
       "translationEn": "somewhere; at an unspecified place or point",
       "ipa": "/ˈsʌmwɛr/",
       "faReading": "سام‌وِر",
@@ -4488,7 +4488,7 @@
       "lexemeId": "en:line",
       "lemma": "line",
       "normalizedKey": "line",
-      "translationFa": "خط؛ در along the lines: مسیر/روند",
+      "translationFa": "خط، در along the lines: مسیر/روند",
       "translationEn": "line; here the course of events",
       "ipa": "/laɪn/",
       "faReading": "لاین",
@@ -4506,7 +4506,7 @@
       "lexemeId": "en:home",
       "lemma": "home",
       "normalizedKey": "home",
-      "translationFa": "خانه؛ در/به خانه",
+      "translationFa": "خانه، در/به خانه",
       "translationEn": "home; one’s residence; at or to home",
       "ipa": "/hoʊm/",
       "faReading": "هوم",
@@ -4524,7 +4524,7 @@
       "lexemeId": "en:walk",
       "lemma": "walk",
       "normalizedKey": "walk",
-      "translationFa": "راه بردن؛ قدم زدن",
+      "translationFa": "راه بردن، قدم زدن",
       "translationEn": "walk; accompany on foot; guide figuratively",
       "ipa": "/wɔk/",
       "faReading": "واک",
@@ -4564,7 +4564,7 @@
               "walk",
               "واک",
               {
-                "fa": "راه بردن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
+                "fa": "راه بردن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
                 "en": "Form: walk; understood subject: I"
               }
             ],
@@ -4573,7 +4573,7 @@
               "walk",
               "واک",
               {
-                "fa": "راه بردن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
+                "fa": "راه بردن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
                 "en": "Form: walk; understood subject: you"
               }
             ],
@@ -4582,7 +4582,7 @@
               "walk",
               "واک",
               {
-                "fa": "راه بردن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
+                "fa": "راه بردن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
                 "en": "Form: walk; understood subject: he/she/it"
               }
             ],
@@ -4591,7 +4591,7 @@
               "walk",
               "واک",
               {
-                "fa": "راه بردن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
+                "fa": "راه بردن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
                 "en": "Form: walk; understood subject: we"
               }
             ],
@@ -4600,7 +4600,7 @@
               "walk",
               "واک",
               {
-                "fa": "راه بردن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
+                "fa": "راه بردن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
                 "en": "Form: walk; understood subject: you (plural)"
               }
             ],
@@ -4609,13 +4609,13 @@
               "walk",
               "واک",
               {
-                "fa": "راه بردن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
+                "fa": "راه بردن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
                 "en": "Form: walk; understood subject: they"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-13, line-17, line-35, line-39, line-43؛ صورتِ غیرفعلی شخص/زمانِ مستقل ندارد؛ هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
+          "introFa": "شاهد در line-13, line-17, line-35, line-39, line-43، صورتِ غیرفعلی شخص/زمانِ مستقل ندارد، هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
           "introEn": "Evidence: line-13, line-17, line-35, line-39, line-43. This non-finite form has no independent person/tense; rows compare understood subjects only.",
           "footerFa": "walk – walked – walked.",
           "footerEn": "Principal parts: walk – walked – walked."
@@ -4636,7 +4636,7 @@
       "lexemeId": "en:dark",
       "lemma": "dark",
       "normalizedKey": "dark",
-      "translationFa": "تاریک؛ مجازاً دشوار",
+      "translationFa": "تاریک، مجازاً دشوار",
       "translationEn": "dark; without light; difficult figuratively",
       "ipa": "/dɑrk/",
       "faReading": "دارک",
@@ -4654,7 +4654,7 @@
           "translationFa": "روشن",
           "translationEn": "full of light",
           "faReading": "برایت",
-          "noteFa": "تقابلِ تصویرِ نور؛ دشواریِ عاطفی استعاری است.",
+          "noteFa": "تقابلِ تصویرِ نور، دشواریِ عاطفی استعاری است.",
           "noteEn": "Light-image contrast; emotional difficulty is metaphorical."
         }
       ]
@@ -4681,7 +4681,7 @@
       "lexemeId": "en:rock",
       "lemma": "rock",
       "normalizedKey": "rock",
-      "translationFa": "آرام تاب دادن؛ تسکین دادن",
+      "translationFa": "آرام تاب دادن، تسکین دادن",
       "translationEn": "rock; move gently back and forth; soothe",
       "ipa": "/rɑk/",
       "faReading": "راک",
@@ -4721,7 +4721,7 @@
               "rock",
               "راک",
               {
-                "fa": "آرام تاب دادن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
+                "fa": "آرام تاب دادن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
                 "en": "Form: rock; understood subject: I"
               }
             ],
@@ -4730,7 +4730,7 @@
               "rock",
               "راک",
               {
-                "fa": "آرام تاب دادن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
+                "fa": "آرام تاب دادن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
                 "en": "Form: rock; understood subject: you"
               }
             ],
@@ -4739,7 +4739,7 @@
               "rock",
               "راک",
               {
-                "fa": "آرام تاب دادن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
+                "fa": "آرام تاب دادن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
                 "en": "Form: rock; understood subject: he/she/it"
               }
             ],
@@ -4748,7 +4748,7 @@
               "rock",
               "راک",
               {
-                "fa": "آرام تاب دادن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
+                "fa": "آرام تاب دادن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
                 "en": "Form: rock; understood subject: we"
               }
             ],
@@ -4757,7 +4757,7 @@
               "rock",
               "راک",
               {
-                "fa": "آرام تاب دادن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
+                "fa": "آرام تاب دادن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
                 "en": "Form: rock; understood subject: you (plural)"
               }
             ],
@@ -4766,13 +4766,13 @@
               "rock",
               "راک",
               {
-                "fa": "آرام تاب دادن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
+                "fa": "آرام تاب دادن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
                 "en": "Form: rock; understood subject: they"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-14, line-36؛ صورتِ غیرفعلی شخص/زمانِ مستقل ندارد؛ هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
+          "introFa": "شاهد در line-14, line-36، صورتِ غیرفعلی شخص/زمانِ مستقل ندارد، هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
           "introEn": "Evidence: line-14, line-36. This non-finite form has no independent person/tense; rows compare understood subjects only.",
           "footerFa": "rock – rocked – rocked.",
           "footerEn": "Principal parts: rock – rocked – rocked."
@@ -4851,7 +4851,7 @@
               "sleep",
               "اسلیپ",
               {
-                "fa": "خوابیدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
+                "fa": "خوابیدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
                 "en": "Form: sleep; understood subject: I"
               }
             ],
@@ -4860,7 +4860,7 @@
               "sleep",
               "اسلیپ",
               {
-                "fa": "خوابیدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
+                "fa": "خوابیدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
                 "en": "Form: sleep; understood subject: you"
               }
             ],
@@ -4869,7 +4869,7 @@
               "sleep",
               "اسلیپ",
               {
-                "fa": "خوابیدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
+                "fa": "خوابیدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
                 "en": "Form: sleep; understood subject: he/she/it"
               }
             ],
@@ -4878,7 +4878,7 @@
               "sleep",
               "اسلیپ",
               {
-                "fa": "خوابیدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
+                "fa": "خوابیدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
                 "en": "Form: sleep; understood subject: we"
               }
             ],
@@ -4887,7 +4887,7 @@
               "sleep",
               "اسلیپ",
               {
-                "fa": "خوابیدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
+                "fa": "خوابیدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
                 "en": "Form: sleep; understood subject: you (plural)"
               }
             ],
@@ -4896,13 +4896,13 @@
               "sleep",
               "اسلیپ",
               {
-                "fa": "خوابیدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
+                "fa": "خوابیدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
                 "en": "Form: sleep; understood subject: they"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-14, line-36؛ صورتِ غیرفعلی شخص/زمانِ مستقل ندارد؛ هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
+          "introFa": "شاهد در line-14, line-36، صورتِ غیرفعلی شخص/زمانِ مستقل ندارد، هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
           "introEn": "Evidence: line-14, line-36. This non-finite form has no independent person/tense; rows compare understood subjects only.",
           "footerFa": "sleep – slept – slept.",
           "footerEn": "Principal parts: sleep – slept – slept."
@@ -4923,7 +4923,7 @@
       "lexemeId": "en:wake",
       "lemma": "wake",
       "normalizedKey": "wake",
-      "translationFa": "بیدار شدن؛ بیدار کردن",
+      "translationFa": "بیدار شدن، بیدار کردن",
       "translationEn": "wake; stop sleeping",
       "ipa": "/weɪk/",
       "faReading": "وِیک",
@@ -5014,7 +5014,7 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-15, line-37؛ مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
+          "introFa": "شاهد در line-15, line-37، مقایسهٔ صرف در همهٔ شخص‌ها برای زمانِ آمده در متن یا بازسازیِ معیارِ توضیح‌داده‌شده در گرامر.",
           "introEn": "Evidence: line-15, line-37. All-person comparison of the tense found in the text or its standard reconstruction explained in grammar.",
           "footerFa": "wake – woke – woken.",
           "footerEn": "Principal parts: wake – woke – woken."
@@ -5034,7 +5034,7 @@
       "lexemeId": "en:drive",
       "lemma": "drive",
       "normalizedKey": "drive",
-      "translationFa": "رساندن با خودرو؛ رانندگی کردن",
+      "translationFa": "رساندن با خودرو، رانندگی کردن",
       "translationEn": "drive; transport by car; operate a vehicle",
       "ipa": "/draɪv/",
       "faReading": "درایو",
@@ -5074,7 +5074,7 @@
               "drive",
               "درایو",
               {
-                "fa": "رساندن با خودرو؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
+                "fa": "رساندن با خودرو، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
                 "en": "Form: drive; understood subject: I"
               }
             ],
@@ -5083,7 +5083,7 @@
               "drive",
               "درایو",
               {
-                "fa": "رساندن با خودرو؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
+                "fa": "رساندن با خودرو، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
                 "en": "Form: drive; understood subject: you"
               }
             ],
@@ -5092,7 +5092,7 @@
               "drive",
               "درایو",
               {
-                "fa": "رساندن با خودرو؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
+                "fa": "رساندن با خودرو، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
                 "en": "Form: drive; understood subject: he/she/it"
               }
             ],
@@ -5101,7 +5101,7 @@
               "drive",
               "درایو",
               {
-                "fa": "رساندن با خودرو؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
+                "fa": "رساندن با خودرو، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
                 "en": "Form: drive; understood subject: we"
               }
             ],
@@ -5110,7 +5110,7 @@
               "drive",
               "درایو",
               {
-                "fa": "رساندن با خودرو؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
+                "fa": "رساندن با خودرو، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
                 "en": "Form: drive; understood subject: you (plural)"
               }
             ],
@@ -5119,13 +5119,13 @@
               "drive",
               "درایو",
               {
-                "fa": "رساندن با خودرو؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
+                "fa": "رساندن با خودرو، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
                 "en": "Form: drive; understood subject: they"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-15, line-37؛ صورتِ غیرفعلی شخص/زمانِ مستقل ندارد؛ هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
+          "introFa": "شاهد در line-15, line-37، صورتِ غیرفعلی شخص/زمانِ مستقل ندارد، هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
           "introEn": "Evidence: line-15, line-37. This non-finite form has no independent person/tense; rows compare understood subjects only.",
           "footerFa": "drive – drove – driven.",
           "footerEn": "Principal parts: drive – drove – driven."
@@ -5134,7 +5134,7 @@
       "synonyms": [
         {
           "text": "transport",
-          "translationFa": "رساندن؛ جابه‌جا کردن",
+          "translationFa": "رساندن، جابه‌جا کردن",
           "translationEn": "carry by vehicle",
           "faReading": "ترَنسپورت",
           "noteFa": "عام‌تر و رسمی‌تر است.",
@@ -5161,7 +5161,7 @@
       "antonyms": [
         {
           "text": "sober",
-          "translationFa": "هوشیار؛ غیرمست",
+          "translationFa": "هوشیار، غیرمست",
           "translationEn": "not intoxicated",
           "faReading": "سوبِر"
         }
@@ -5188,7 +5188,7 @@
       "lexemeId": "en:grow",
       "lemma": "grow",
       "normalizedKey": "grow",
-      "translationFa": "بزرگ شدن؛ رشد کردن",
+      "translationFa": "بزرگ شدن، رشد کردن",
       "translationEn": "grow; develop; become an adult with up",
       "ipa": "/ɡroʊ/",
       "faReading": "گرو",
@@ -5228,7 +5228,7 @@
               "growing",
               "گروئینگ",
               {
-                "fa": "بزرگ شدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
+                "fa": "بزرگ شدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «من»",
                 "en": "Form: growing; understood subject: I"
               }
             ],
@@ -5237,7 +5237,7 @@
               "growing",
               "گروئینگ",
               {
-                "fa": "بزرگ شدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
+                "fa": "بزرگ شدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «تو»",
                 "en": "Form: growing; understood subject: you"
               }
             ],
@@ -5246,7 +5246,7 @@
               "growing",
               "گروئینگ",
               {
-                "fa": "بزرگ شدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
+                "fa": "بزرگ شدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «او»",
                 "en": "Form: growing; understood subject: he/she/it"
               }
             ],
@@ -5255,7 +5255,7 @@
               "growing",
               "گروئینگ",
               {
-                "fa": "بزرگ شدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
+                "fa": "بزرگ شدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «ما»",
                 "en": "Form: growing; understood subject: we"
               }
             ],
@@ -5264,7 +5264,7 @@
               "growing",
               "گروئینگ",
               {
-                "fa": "بزرگ شدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
+                "fa": "بزرگ شدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «شما»",
                 "en": "Form: growing; understood subject: you (plural)"
               }
             ],
@@ -5273,13 +5273,13 @@
               "growing",
               "گروئینگ",
               {
-                "fa": "بزرگ شدن؛ صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
+                "fa": "بزرگ شدن، صورتِ غیرفعلی با فاعلِ فهمیده‌شدهٔ «آن‌ها»",
                 "en": "Form: growing; understood subject: they"
               }
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد در line-30؛ صورتِ غیرفعلی شخص/زمانِ مستقل ندارد؛ هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
+          "introFa": "شاهد در line-30، صورتِ غیرفعلی شخص/زمانِ مستقل ندارد، هر ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کند.",
           "introEn": "Evidence: line-30. This non-finite form has no independent person/tense; rows compare understood subjects only.",
           "footerFa": "grow – grew – grown.",
           "footerEn": "Principal parts: grow – grew – grown."
@@ -5316,7 +5316,7 @@
       "lexemeId": "en:memory",
       "lemma": "memory",
       "normalizedKey": "memory",
-      "translationFa": "خاطره؛ حافظه",
+      "translationFa": "خاطره، حافظه",
       "translationEn": "memory; recollection",
       "ipa": "/ˈmɛməri/",
       "faReading": "مِمِری",
@@ -5334,7 +5334,7 @@
       "lexemeId": "en:behind",
       "lemma": "behind",
       "normalizedKey": "behind",
-      "translationFa": "پشت؛ در leave behind: پشتِ سر",
+      "translationFa": "پشت، در leave behind: پشتِ سر",
       "translationEn": "behind; at the back; left in the past",
       "ipa": "/bɪˈhaɪnd/",
       "faReading": "بیهایند",
@@ -5351,7 +5351,7 @@
       "lexemeId": "en:bad",
       "lemma": "bad",
       "normalizedKey": "bad",
-      "translationFa": "بد؛ worst بدترین",
+      "translationFa": "بد، worst بدترین",
       "translationEn": "bad; harmful; worst is the superlative",
       "ipa": "/bæd/",
       "faReading": "بَد",
@@ -5376,7 +5376,7 @@
       "lexemeId": "en:who",
       "lemma": "who",
       "normalizedKey": "who",
-      "translationFa": "چه کسی؛ هویتِ کسی که",
+      "translationFa": "چه کسی، هویتِ کسی که",
       "translationEn": "who; which person",
       "ipa": "/huː/",
       "faReading": "هو",
@@ -5410,7 +5410,7 @@
       "lexemeId": "en:when",
       "lemma": "when",
       "normalizedKey": "when",
-      "translationFa": "وقتی که؛ هنگامی که",
+      "translationFa": "وقتی که، هنگامی که",
       "translationEn": "when; at the time that",
       "ipa": "/wɛn/",
       "faReading": "وِن",
@@ -5427,7 +5427,7 @@
       "lexemeId": "en:it",
       "lemma": "it",
       "normalizedKey": "it",
-      "translationFa": "آن؛ این موضوع",
+      "translationFa": "آن، این موضوع",
       "translationEn": "it; the thing or situation already mentioned",
       "ipa": "/ɪt/",
       "faReading": "ایت",
@@ -5444,7 +5444,7 @@
       "lexemeId": "en:back",
       "lemma": "back",
       "normalizedKey": "back",
-      "translationFa": "باز؛ به عقب",
+      "translationFa": "باز، به عقب",
       "translationEn": "back; returning",
       "ipa": "/bæk/",
       "faReading": "بَک",
@@ -5467,7 +5467,7 @@
       "titleFa": "«you» و «me» در «It ain't me»",
       "titleEn": "Full pronoun paradigm and reference",
       "bodyFa": "در «Who's gonna walk you through the dark side of the morning?» ضمیرِ you مفعولِ walk through است و در «When you're drunk and all alone» فاعلِ بند. در «It ain't me» هم me بعد از ain’t می‌آید، چون در انگلیسیِ گفتاری پس از فعلِ ربطی صورتِ مفعولی طبیعی است. نثرِ رسمی it isn’t I هم می‌پذیرد، ولی امروز کسی این‌طور نمی‌گوید. در «I'll take with me» هم me مفعولِ حرفِ اضافه است. جدولِ پایین همه را کنار هم می‌گذارد.",
-      "bodyEn": "In «Who's gonna walk you through the dark side of the morning?», you is the object of walk through, and in «When you're drunk and all alone» it is the subject of the clause. In «It ain't me», me follows ain’t because spoken English uses the object form after a linking verb; formal prose also allows it isn't I, though nobody says that now. In «I'll take with me», me is the object of a preposition. The table below lines them up.",
+      "bodyEn": "In “Who's gonna walk you through the dark side of the morning?”, you is the object of walk through, and in “When you're drunk and all alone” it is the subject of the clause. In “It ain't me”, me follows ain’t because spoken English uses the object form after a linking verb; formal prose also allows it isn't I, though nobody says that now. In “I'll take with me”, me is the object of a preposition. The table below lines them up.",
       "example": {
         "text": "She brought her notes and kept them for herself.",
         "translationFa": "یادداشت‌هایش را آورد و آن‌ها را برای خودش نگه داشت.",
@@ -5596,13 +5596,13 @@
               "theirs",
               "themselves",
               {
-                "fa": "آن‌ها؛ نیز they مفرد برای شخص با جنسیت نامشخص",
+                "fa": "آن‌ها، نیز they مفرد برای شخص با جنسیت نامشخص",
                 "en": "they; also singular gender-neutral they"
               }
             ]
           ],
           "rowHeader": true,
-          "footerFa": "صفت ملکی قبل از اسم می‌آید؛ ضمیر ملکی مستقل است. برای it ضمیر ملکی مستقل معمولاً به کار نمی‌رود. yourself با you مفرد و yourselves با you جمع است. ضمیر انعکاسی می‌تواند تأکیدی هم باشد: You did it yourself. I’m / you’re / it’s ترکیب ضمیر و فعل‌اند، نه ضمیر تازه.",
+          "footerFa": "صفت ملکی قبل از اسم می‌آید، ضمیر ملکی مستقل است. برای it ضمیر ملکی مستقل معمولاً به کار نمی‌رود. yourself با you مفرد و yourselves با you جمع است. ضمیر انعکاسی می‌تواند تأکیدی هم باشد: You did it yourself. I’m / you’re / it’s ترکیب ضمیر و فعل‌اند، نه ضمیر تازه.",
           "footerEn": "Possessive determiners precede nouns; possessive pronouns stand alone. Independent possessive its is normally avoided. Yourself is singular and yourselves plural. A reflexive can also be intensive: You did it yourself. I’m / you’re / it’s combine pronoun and verb."
         }
       ],
@@ -5658,7 +5658,7 @@
       "titleFa": "«ain't» و «won't» و «who's gonna»",
       "titleEn": "Contractions and auxiliary agreement",
       "bodyFa": "در «It ain't me» کلمهٔ ain’t همان is not است. در «when the sun won't let you sleep» won’t = will not، در «Who's gonna walk you through» who’s = who is و gonna = going to. در «Where you been» هم have حذف شده است. ain’t در نوشتارِ رسمی جایی ندارد و در ترانه زنده است. در فارسی همه با «من نیستم»، «نمی‌ذاره» و «کی می‌خواد» می‌آیند و مخفف لازم ندارند.",
-      "bodyEn": "In «It ain't me», ain’t is is not. In «when the sun won't let you sleep», won’t is will not; in «Who's gonna walk you through», who’s is who is and gonna is going to. In «Where you been», have is dropped. Ain’t has no place in formal writing and lives in songs. Persian needs no contraction: «من نیستم», «نمی‌ذاره», «کی می‌خواد».",
+      "bodyEn": "In “It ain't me”, ain’t is is not. In “when the sun won't let you sleep”, won’t is will not; in “Who's gonna walk you through”, who’s is who is and gonna is going to. In “Where you been”, have is dropped. Ain’t has no place in formal writing and lives in songs. Persian needs no contraction: “من نیستم”, “نمی‌ذاره”, “کی می‌خواد”.",
       "example": {
         "text": "She has been busy, but she is free now.",
         "translationFa": "مشغول بوده، اما حالا وقتِ آزاد دارد.",
@@ -5707,7 +5707,7 @@
       "check": {
         "promptFa": "پس از will، فعل s می‌گیرد؟",
         "promptEn": "Does a verb take -s after will?",
-        "answerFa": "نه؛ شکلِ پایه.",
+        "answerFa": "نه، شکلِ پایه.",
         "answerEn": "No; base form."
       },
       "tables": [
@@ -5771,7 +5771,7 @@
             ]
           ],
           "rowHeader": true,
-          "footerFa": "be–was/were–been؛ have–had–had؛ do–did–done؛ will/should ثابت‌اند.",
+          "footerFa": "be–was/were–been، have–had–had، do–did–done، will/should ثابت‌اند.",
           "footerEn": "Be–was/were–been; have–had–had; do–did–done; will/should are invariant."
         }
       ]
@@ -5784,7 +5784,7 @@
       "titleFa": "«I'll take with me» و «leave behind»",
       "titleEn": "Past dream and background",
       "bodyFa": "در «I'll take with me / The Polaroids and the memories» و «I'm gonna leave / Behind the worst of us» افعال آینده‌اند و تصمیم را می‌گویند، نه گذشته. take with me و leave behind دو سوی یک انتخاب‌اند: چه چیزی با من می‌آید و چه چیزی می‌ماند. مفعولِ هر دو در سطرِ بعد می‌آید، چون وزنِ آهنگ همین را می‌خواهد. فارسی «با خودم می‌برم» و «جا می‌ذارم» همین دو را دارند.",
-      "bodyEn": "In «I'll take with me / The Polaroids and the memories» and «I'm gonna leave / Behind the worst of us», the verbs are future and state a decision, not the past. Take with me and leave behind are two sides of one choice: what travels with her and what stays. Both objects arrive in the next line because the rhythm wants it that way. Persian «با خودم می‌برم» and «جا می‌ذارم» match.",
+      "bodyEn": "In “I'll take with me / The Polaroids and the memories” and “I'm gonna leave / Behind the worst of us”, the verbs are future and state a decision, not the past. Take with me and leave behind are two sides of one choice: what travels with her and what stays. Both objects arrive in the next line because the rhythm wants it that way. Persian “با خودم می‌برم” and “جا می‌ذارم” match.",
       "example": {
         "text": "We were waiting when the bus arrived.",
         "translationFa": "وقتی اتوبوس رسید منتظر بودیم.",
@@ -5814,7 +5814,7 @@
       "titleFa": "«Highest floor» و «high enough»",
       "titleEn": "Highest, high and enough",
       "bodyFa": "در «Highest floor, The Bowery» کلمهٔ highest صفتِ عالیِ high برای طبقه است: بالاترین طبقه. در «And I was high enough» اما high اصلاً به ارتفاع ربطی ندارد. در بافتِ ویسکی یعنی سرمست. enough هم پس از صفت می‌آید و میزانِ دقیق را نمی‌گوید. یک صفت، دو دنیای متفاوت، و در فارسی هم دو کلمهٔ جدا: «طبقهٔ آخر» و «سرمست».",
-      "bodyEn": "In «Highest floor, The Bowery», highest is the superlative of high for a building: the top floor. In «And I was high enough», high has nothing to do with height; with whiskey it means intoxicated. Enough follows the adjective and does not fix the amount. One adjective, two worlds, and Persian has two words: «طبقهٔ آخر» and «سرمست».",
+      "bodyEn": "In “Highest floor, The Bowery”, highest is the superlative of high for a building: the top floor. In “And I was high enough”, high has nothing to do with height; with whiskey it means intoxicated. Enough follows the adjective and does not fix the amount. One adjective, two worlds, and Persian has two words: “طبقهٔ آخر” and “سرمست”.",
       "example": {
         "text": "The shelf is high enough for the box.",
         "translationFa": "قفسه برای جعبه به‌اندازهٔ کافی بلند است.",
@@ -5829,7 +5829,7 @@
       "check": {
         "promptFa": "این ساخت در این بافت چه می‌رساند؟",
         "promptEn": "What does this construction express here?",
-        "answerFa": "high enough؛ نه enough high.",
+        "answerFa": "high enough، نه enough high.",
         "answerEn": "High enough, not enough high."
       }
     },
@@ -5841,7 +5841,7 @@
       "titleFa": "«whiskey neat» و «The Bowery»",
       "titleEn": "Whiskey neat and names",
       "bodyFa": "در «We were sipping whiskey neat» کلمهٔ neat پس از نامِ نوشیدنی یعنی بی‌مخلوط و بدون یخ، نه «مرتب». sipping هم جرعه‌جرعه و آرام نوشیدن است. The Bowery نامِ خیابان و محله‌ای در نیویورک است و The Libertines نامِ یک گروهِ موسیقی. هیچ‌کدام ترجمه نمی‌شوند و فقط آوانگاری می‌شوند. در فارسی «ویسکیِ خالی» همان neat را می‌رساند.",
-      "bodyEn": "In «We were sipping whiskey neat», neat after a drink means without a mixer or ice, not tidy. Sipping is drinking slowly in small mouthfuls. The Bowery is a street and neighbourhood in New York, and The Libertines is a band; neither is translated, only transliterated. Persian «ویسکیِ خالی» is the neat here.",
+      "bodyEn": "In “We were sipping whiskey neat”, neat after a drink means without a mixer or ice, not tidy. Sipping is drinking slowly in small mouthfuls. The Bowery is a street and neighbourhood in New York, and The Libertines is a band; neither is translated, only transliterated. Persian “ویسکیِ خالی” is the neat here.",
       "example": {
         "text": "She asked what the menu meant by neat.",
         "translationFa": "پرسید neat در منو یعنی چه.",
@@ -5880,7 +5880,7 @@
       "titleFa": "«high enough» و «I had enough»",
       "titleEn": "Two uses of enough",
       "bodyFa": "در «And I was high enough» عبارت high enough درجه را می‌گوید: به‌قدرِ کافی سرمست. در «And I had enough» اما had enough اصطلاح است: به حدِ تحمل رسیدم، دیگر بس است. هیچ غذای کافی‌ای در کار نیست. یک ترکیب، دو معنی. در فارسی هم «به‌قدرِ کافی سرمست» و «طاقتم تموم شد» دو چیزِ جدا هستند و نباید یکی شوند.",
-      "bodyEn": "In «And I was high enough», high enough gives a degree: intoxicated to the point. In «And I had enough», had enough is the idiom for reaching the limit: I am done. No food is involved. One collocation, two meanings, and Persian keeps them apart with «به‌قدرِ کافی سرمست» and «طاقتم تموم شد».",
+      "bodyEn": "In “And I was high enough”, high enough gives a degree: intoxicated to the point. In “And I had enough”, had enough is the idiom for reaching the limit: I am done. No food is involved. One collocation, two meanings, and Persian keeps them apart with “به‌قدرِ کافی سرمست” and “طاقتم تموم شد”.",
       "example": {
         "text": "I have had enough of the noise.",
         "translationFa": "دیگر از این سروصدا به ستوه آمده‌ام.",
@@ -5907,7 +5907,7 @@
       "titleFa": "«We stopped seeing eye to eye»",
       "titleEn": "Along the lines; eye to eye",
       "bodyFa": "در «We stopped seeing eye to eye» عبارت see eye to eye یعنی هم‌نظر و هم‌دیدگاه بودن، نه نگاه کردن در چشمِ هم. stop + ing هم یعنی دست کشیدن از همان کار: دیگر هم‌نظر نیستیم. الگوی رایج‌تر somewhere along the line با line مفرد است، ولی متن جمعِ lines دارد و ما متن را عوض نمی‌کنیم. فارسی «دیگه یه‌جور فکر نمی‌کردیم» همین را می‌گوید.",
-      "bodyEn": "In «We stopped seeing eye to eye», see eye to eye means agreeing, not looking into each other's eyes. Stop + -ing means giving up the activity: we no longer agree. The more common shape is somewhere along the line with a singular line, but the text has lines and we leave it alone. Persian «دیگه یه‌جور فکر نمی‌کردیم» is the match.",
+      "bodyEn": "In “We stopped seeing eye to eye”, see eye to eye means agreeing, not looking into each other's eyes. Stop + -ing means giving up the activity: we no longer agree. The more common shape is somewhere along the line with a singular line, but the text has lines and we leave it alone. Persian “دیگه یه‌جور فکر نمی‌کردیم” is the match.",
       "example": {
         "text": "They stopped arguing when they finally agreed.",
         "translationFa": "وقتی سرانجام توافق کردند دست از بحث کشیدند.",
@@ -5934,7 +5934,7 @@
       "titleFa": "«Who's gonna» و «you'll be on your own»",
       "titleEn": "Future, questions and boundaries",
       "bodyFa": "در «Who's gonna walk you through the dark side of the morning?» عبارت who’s gonna = who is going to است و پرسشِ فاعلی است، پس do اضافه نمی‌گیرد. در «And you'll be on your own» هم you’ll = you will و on your own یعنی تنها و بی‌همراه. همین ساختِ آینده، سؤال را به پیش‌بینی تبدیل می‌کند: بعد از من چه می‌کنی؟ در فارسی «کی می‌خواد ببرتت» و «تو می‌مونی با خودت» همین دو را دارند.",
-      "bodyEn": "In «Who's gonna walk you through the dark side of the morning?», who’s gonna is who is going to, a subject question with no do. In «And you'll be on your own», you’ll is you will and on your own means alone. The future turns the question into a forecast: what will you do after me? Persian «کی می‌خواد ببرتت» and «تو می‌مونی با خودت» carry both.",
+      "bodyEn": "In “Who's gonna walk you through the dark side of the morning?”, who’s gonna is who is going to, a subject question with no do. In “And you'll be on your own”, you’ll is you will and on your own means alone. The future turns the question into a forecast: what will you do after me? Persian “کی می‌خواد ببرتت” and “تو می‌مونی با خودت” carry both.",
       "example": {
         "text": "Who will help you with the boxes?",
         "translationFa": "چه کسی برای جعبه‌ها کمکت می‌کند؟",
@@ -5970,7 +5970,7 @@
       "titleFa": "«walk you through the dark side of the morning»",
       "titleEn": "Walk through and dark side",
       "bodyFa": "در «Who's gonna walk you through the dark side of the morning?» فعلِ walk someone through یعنی قدم‌به‌قدم همراهی کردن و از دشواری گذراندن، مثلِ کسی که تو را از یک راهِ سخت می‌برد. dark side of the morning تصویرِ ساعاتِ بدِ بعد از شب است: صبحی که تیره است. rock در سطرِ بعد هم آرام تاب دادن و تسکین دادن است. فارسی «ببرتت از اون طرفِ تاریکِ صبح» هر دو تصویر را نگه می‌دارد.",
-      "bodyEn": "In «Who's gonna walk you through the dark side of the morning?», walk someone through means accompanying them step by step and getting them past a hard stretch. The dark side of the morning pictures the bad hours after a night: a morning that stays dark. Rock in the next line is to soothe. Persian «ببرتت از اون طرفِ تاریکِ صبح» keeps both.",
+      "bodyEn": "In “Who's gonna walk you through the dark side of the morning?”, walk someone through means accompanying them step by step and getting them past a hard stretch. The dark side of the morning pictures the bad hours after a night: a morning that stays dark. Rock in the next line is to soothe. Persian “ببرتت از اون طرفِ تاریکِ صبح” keeps both.",
       "example": {
         "text": "She walked him through a difficult decision.",
         "translationFa": "در تصمیمی دشوار راهنمایی‌اش کرد.",
@@ -6002,7 +6002,7 @@
       "titleFa": "«the sun won't let you sleep»",
       "titleEn": "Let and purpose to drive",
       "bodyFa": "در «when the sun won't let you sleep» ساختِ let + مفعول + فعلِ پایه است و sleep بدون to می‌آید: خورشید نمی‌گذارد بخوابی. در «waking up to drive you home» هم to هدف را می‌رساند: بیدار می‌شود تا تو را برساند. نکتهٔ ریز: drive you home بدونِ to می‌آید، چون home قیدِ مکان است. فارسی «نمی‌ذاره بخوابی» و «بیدار می‌شه که برسونتت خونه» همین دو نکته را دارند.",
-      "bodyEn": "In «when the sun won't let you sleep», the frame is let + object + bare verb: the sun will not allow sleep. In «waking up to drive you home», to marks purpose: getting up in order to drive you home. Note drive you home takes no to, because home is an adverbial of place. Persian «نمی‌ذاره بخوابی» and «بیدار می‌شه که برسونتت خونه» keep both.",
+      "bodyEn": "In “when the sun won't let you sleep”, the frame is let + object + bare verb: the sun will not allow sleep. In “waking up to drive you home”, to marks purpose: getting up in order to drive you home. Note drive you home takes no to, because home is an adverbial of place. Persian “نمی‌ذاره بخوابی” and “بیدار می‌شه که برسونتت خونه” keep both.",
       "example": {
         "text": "He woke up to drive his aunt home.",
         "translationFa": "بیدار شد تا عمه‌اش را با خودرو به خانه برساند.",
@@ -6019,7 +6019,7 @@
       "check": {
         "promptFa": "این ساخت در این بافت چه می‌رساند؟",
         "promptEn": "What does this construction express here?",
-        "answerFa": "let + مفعول + پایه؛ drive home بدون to.",
+        "answerFa": "let + مفعول + پایه، drive home بدون to.",
         "answerEn": "Let + object + base; drive home without to."
       }
     },
@@ -6031,7 +6031,7 @@
       "titleFa": "«when you're drunk and all alone»",
       "titleEn": "When and adjective combinations",
       "bodyFa": "در «When you're drunk and all alone?» بندِ when با حالِ ساده آمده، حتی وقتی به موقعیتِ آینده اشاره می‌کند. انگلیسی در بندِ زمانی will نمی‌آورد. drunk صفت است، نه فعلِ گذشتهٔ drink. all alone هم یعنی کاملاً تنها، شدیدتر از alone. در فارسی «وقتی مستی و یه‌دونه‌ای، تنها» همین حال و همین شدت را دارد.",
-      "bodyEn": "In «When you're drunk and all alone?», the when clause takes a present verb even though it points to a future situation; English does not put will in a time clause. Drunk is an adjective, not the past of drink. All alone means completely on your own, stronger than alone. Persian «وقتی مستی و یه‌دونه‌ای، تنها» keeps both.",
+      "bodyEn": "In “When you're drunk and all alone?”, the when clause takes a present verb even though it points to a future situation; English does not put will in a time clause. Drunk is an adjective, not the past of drink. All alone means completely on your own, stronger than alone. Persian “وقتی مستی و یه‌دونه‌ای، تنها” keeps both.",
       "example": {
         "text": "Call when you are home and safe.",
         "translationFa": "وقتی سالم به خانه رسیدی تماس بگیر.",
@@ -6060,7 +6060,7 @@
       "titleFa": "«back to seventeen» و «Never growing up»",
       "titleEn": "Seventeen again and grow up",
       "bodyFa": "در «We were back to seventeen» عبارت back to seventeen برگشتِ خیالی به هفده‌سالگی است، نه تغییرِ واقعیِ سن. در «Never growing up» هم grow up یعنی بزرگ شدن و never نفیِ همیشگی می‌سازد: هرگز بزرگ نمی‌شویم. حالِ استمراری با never، حالتِ ادامه‌دار را می‌رساند. در فارسی «برگشته بودیم به هفده‌سالگی» و «هیچ‌وقت بزرگ نمی‌شدیم» همین دو را دارند.",
-      "bodyEn": "In «We were back to seventeen», back to seventeen is an imagined return to being seventeen, not a change of age. In «Never growing up», grow up is to become an adult and never makes it permanent: we never grow up. The continuous with never holds the state. Persian «برگشته بودیم به هفده‌سالگی» and «هیچ‌وقت بزرگ نمی‌شدیم» keep both.",
+      "bodyEn": "In “We were back to seventeen”, back to seventeen is an imagined return to being seventeen, not a change of age. In “Never growing up”, grow up is to become an adult and never makes it permanent: we never grow up. The continuous with never holds the state. Persian “برگشته بودیم به هفده‌سالگی” and “هیچ‌وقت بزرگ نمی‌شدیم” keep both.",
       "example": {
         "text": "The old photo made us remember being seventeen.",
         "translationFa": "عکسِ قدیمی هفده‌سالگی را به یادمان آورد.",
@@ -6088,7 +6088,7 @@
       "titleFa": "«I'll take with me» و «leave behind»",
       "titleEn": "Take with me and leave behind",
       "bodyFa": "در «I'll take with me / The Polaroids and the memories» مفعول پس از عبارتِ take with me می‌آید و در سطرِ بعد کامل می‌شود. در «But you know I'm gonna leave / Behind the worst of us» هم همین اتفاق افتاده و leave behind جدا شده است. take و leave دو فعلِ متضادِ همین یک تصمیم‌اند: چه چیزی را با خودت می‌بری و چه چیزی را جا می‌گذاری. فارسی «با خودم می‌برم» و «جا می‌ذارم» همین تقابل را دارند.",
-      "bodyEn": "In «I'll take with me / The Polaroids and the memories», the object arrives after take with me and completes in the next line. In «But you know I'm gonna leave / Behind the worst of us», the same split happens to leave behind. Take and leave are the two opposite halves of one decision: what you carry out and what you leave. Persian «با خودم می‌برم» and «جا می‌ذارم» hold the contrast.",
+      "bodyEn": "In “I'll take with me / The Polaroids and the memories”, the object arrives after take with me and completes in the next line. In “But you know I'm gonna leave / Behind the worst of us”, the same split happens to leave behind. Take and leave are the two opposite halves of one decision: what you carry out and what you leave. Persian “با خودم می‌برم” and “جا می‌ذارم” hold the contrast.",
       "example": {
         "text": "She kept the photos but left the argument behind.",
         "translationFa": "عکس‌ها را نگه داشت، اما بحث را پشتِ سر گذاشت.",
@@ -6117,7 +6117,7 @@
       "titleFa": "«a dream» و «the sun» و «the dark side»",
       "titleEn": "A, the and noun phrases",
       "bodyFa": "در «I had a dream» کلمهٔ a یعنی یکی از خواب‌ها، نه خوابِ خاص. در «when the sun won't let you sleep» هم the برای خورشید است، چون در بافت یگانه است. در «the dark side of the morning» زنجیرهٔ of دو اسم را به هم می‌بندد و the طرفِ خاصی از صبح را نشان می‌دهد. morning به‌تنهایی هیچ بارِ اخلاقی ندارد. تیرگی از dark می‌آید. در فارسی «یه خوابی»، «خورشید» و «اون طرفِ تاریکِ صبح» همین نقش‌ها را دارند.",
-      "bodyEn": "In «I had a dream», a means one of several dreams, not a particular one. In «when the sun won't let you sleep», the marks the sun as unique in context. In «the dark side of the morning», the of chain links two nouns and the picks one side of the morning. Morning alone carries no moral weight; the darkness comes from dark. Persian «یه خوابی», «خورشید» and «اون طرفِ تاریکِ صبح» match.",
+      "bodyEn": "In “I had a dream”, a means one of several dreams, not a particular one. In “when the sun won't let you sleep”, the marks the sun as unique in context. In “the dark side of the morning”, the of chain links two nouns and the picks one side of the morning. Morning alone carries no moral weight; the darkness comes from dark. Persian “یه خوابی”, “خورشید” and “اون طرفِ تاریکِ صبح” match.",
       "example": {
         "text": "A visitor waited on the top floor.",
         "translationFa": "بازدیدکننده‌ای در طبقهٔ بالا منتظر ماند.",
@@ -6155,7 +6155,7 @@
       "check": {
         "promptFa": "این ساخت در این بافت چه می‌رساند؟",
         "promptEn": "What does this construction express here?",
-        "answerFa": "a برای معرفی؛ the برای مرجعِ مشخص.",
+        "answerFa": "a برای معرفی، the برای مرجعِ مشخص.",
         "answerEn": "A introduces; the identifies a known referent."
       }
     },
@@ -6167,7 +6167,7 @@
       "titleFa": "«Where you been or where you're goin'»",
       "titleEn": "Prose reconstruction: missing-have",
       "bodyFa": "در آهنگ: «Where you been or where you're goin'». در نثر معیار: Where have you been, or where are you going? در آهنگ have در تکهٔ اول و are در تکهٔ دوم حذف شده‌اند و هر دو تکه کوتاه شده‌اند. همین کوتاهی، لحنِ خسته و بی‌حوصله را می‌سازد. در فارسی «کجا بودی یا کجا می‌ری» هر دو را با هم و بدونِ کمکیِ اضافه می‌آورد. متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: «Where you been or where you're goin'». Standard prose: Where have you been, or where are you going? Have is dropped from the first half and are from the second, which is what makes the line sound tired. Persian «کجا بودی یا کجا می‌ری» covers both with no extra auxiliary. The performed text is left untouched.",
+      "bodyEn": "In the song: “Where you been or where you're goin'”. Standard prose: Where have you been, or where are you going? Have is dropped from the first half and are from the second, which is what makes the line sound tired. Persian “کجا بودی یا کجا می‌ری” covers both with no extra auxiliary. The performed text is left untouched.",
       "example": {
         "text": "Where have you been, or where are you going?",
         "translationFa": "کجا بوده‌ای یا کجا می‌روی؟",
@@ -6181,7 +6181,7 @@
       "check": {
         "promptFa": "چه تغییری در نثر روشن شده است؟",
         "promptEn": "What does the prose clarify?",
-        "answerFa": "have و وارونگیِ پرسش بازگشته‌اند؛ متن اجرا عوض نشده است.",
+        "answerFa": "have و وارونگیِ پرسش بازگشته‌اند، متن اجرا عوض نشده است.",
         "answerEn": "have and question inversion are restored without changing the source."
       },
       "tables": [
@@ -6207,7 +6207,7 @@
               "Where you been or where you're goin'",
               "Where have you been, or where are you going?",
               {
-                "fa": "have و وارونگیِ پرسش بازگشته‌اند؛ متن اجرا عوض نشده است.",
+                "fa": "have و وارونگیِ پرسش بازگشته‌اند، متن اجرا عوض نشده است.",
                 "en": "have and question inversion are restored without changing the source."
               }
             ]
@@ -6223,7 +6223,7 @@
       "titleFa": "«Highest floor, The Bowery»",
       "titleEn": "Prose reconstruction: floor-fragment",
       "bodyFa": "در آهنگ: «Highest floor, The Bowery». در نثر معیار: We were on the highest floor at the Bowery. در آهنگ فعل و حرفِ اضافه حذف شده‌اند و فقط دو گروهِ اسمی مانده: طبقه و نامِ محل. همین بریدگی، خواب را تکه‌تکه و خاطره‌وار می‌کند. در فارسی «طبقهٔ آخر، باوِری» همان بریدگی را نگه می‌دارد. متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: «Highest floor, The Bowery». Standard prose: We were on the highest floor at the Bowery. The verb and preposition are gone and only two noun groups remain: a floor and a place name. The break makes the dream feel piecemeal and remembered. Persian «طبقهٔ آخر، باوِری» keeps the break. The performed text is left untouched.",
+      "bodyEn": "In the song: “Highest floor, The Bowery”. Standard prose: We were on the highest floor at the Bowery. The verb and preposition are gone and only two noun groups remain: a floor and a place name. The break makes the dream feel piecemeal and remembered. Persian “طبقهٔ آخر، باوِری” keeps the break. The performed text is left untouched.",
       "example": {
         "text": "We were on the highest floor at the Bowery.",
         "translationFa": "در بالاترین طبقهٔ باوِری بودیم.",
@@ -6237,7 +6237,7 @@
       "check": {
         "promptFa": "چه تغییری در نثر روشن شده است؟",
         "promptEn": "What does the prose clarify?",
-        "answerFa": "جملهٔ آموزشیِ مکانی برای گروهِ اسمی آمده؛ حرف اضافهٔ دقیقِ حذف‌شده ادعا نشده است.",
+        "answerFa": "جملهٔ آموزشیِ مکانی برای گروهِ اسمی آمده، حرف اضافهٔ دقیقِ حذف‌شده ادعا نشده است.",
         "answerEn": "an illustrative locative sentence expands the fragment without claiming exact omitted words."
       },
       "tables": [
@@ -6263,7 +6263,7 @@
               "Highest floor, The Bowery",
               "We were on the highest floor at the Bowery.",
               {
-                "fa": "جملهٔ آموزشیِ مکانی برای گروهِ اسمی آمده؛ حرف اضافهٔ دقیقِ حذف‌شده ادعا نشده است.",
+                "fa": "جملهٔ آموزشیِ مکانی برای گروهِ اسمی آمده، حرف اضافهٔ دقیقِ حذف‌شده ادعا نشده است.",
                 "en": "an illustrative locative sentence expands the fragment without claiming exact omitted words."
               }
             ]
@@ -6279,10 +6279,10 @@
       "titleFa": "«Summer nights and The Libertines / Never growing up»",
       "titleEn": "Prose reconstruction: summer-fragment",
       "bodyFa": "در آهنگ: «Summer nights and The Libertines / Never growing up». در نثر معیار: I remember summer nights and The Libertines; we seemed never to grow up. در آهنگ فعلِ remember حذف شده و خاطره‌ها فقط فهرست شده‌اند. never growing up هم به‌شکلِ عبارتِ وصفی آمده. در فارسی «شب‌های تابستون و لیبِرتینز / هیچ‌وقت بزرگ نمی‌شدیم» همان فهرست و همان حسرت را دارد. متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: «Summer nights and The Libertines / Never growing up». Standard prose: I remember summer nights and The Libertines; we seemed never to grow up. Remember is dropped and the memories are simply listed, with never growing up as a phrase of description. Persian keeps the list and the ache. The performed text is left untouched.",
+      "bodyEn": "In the song: “Summer nights and The Libertines / Never growing up”. Standard prose: I remember summer nights and The Libertines; we seemed never to grow up. Remember is dropped and the memories are simply listed, with never growing up as a phrase of description. Persian keeps the list and the ache. The performed text is left untouched.",
       "example": {
         "text": "I remember summer nights and The Libertines; we seemed never to grow up.",
-        "translationFa": "شب‌های تابستان و گروه را به یاد می‌آورم؛ انگار بزرگ نمی‌شدیم.",
+        "translationFa": "شب‌های تابستان و گروه را به یاد می‌آورم، انگار بزرگ نمی‌شدیم.",
         "translationEn": "I remember summer nights and The Libertines; we seemed never to grow up."
       },
       "lineIds": [
@@ -6336,7 +6336,7 @@
       "titleFa": "«It ain't me»",
       "titleEn": "Prose reconstruction: aint-standard",
       "bodyFa": "در آهنگ: «It ain't me». در نثر معیار: It is not me. در آهنگ ain’t جای is not نشسته و me هم در گفتار پس از آن طبیعی است. نثرِ خیلی رسمی it isn’t I می‌نویسد که امروز کمتر دیده می‌شود. ain’t در نوشتارِ رسمی جایی ندارد ولی در ترانه و گفتار زنده است. در فارسی «من نیستم» کوتاه و دقیق است. متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: «It ain't me». Standard prose: It is not me. Ain’t stands in for is not and me after it is normal in speech; very formal prose would write it isn’t I, which is rare today. Ain’t has no place in formal writing but lives in songs and speech. Persian «من نیستم» is short and exact. The performed text is left untouched.",
+      "bodyEn": "In the song: “It ain't me”. Standard prose: It is not me. Ain’t stands in for is not and me after it is normal in speech; very formal prose would write it isn’t I, which is rare today. Ain’t has no place in formal writing but lives in songs and speech. Persian “من نیستم” is short and exact. The performed text is left untouched.",
       "example": {
         "text": "It is not me.",
         "translationFa": "من نیستم.",
@@ -6406,7 +6406,7 @@
       "titleFa": "«You were staying out all night»",
       "titleEn": "Prose reconstruction: staying-subject",
       "bodyFa": "در آهنگ: «You were staying out all night». شکلِ کاملِ همین جمله already در متن آمده و کمکی حذف نشده. نکته در staying out است: بیرون ماندن تا دیروقت، نه مسافرت. were + ing می‌گوید این کار عادتِ آن دوره بود و all night دامنه‌اش را می‌گوید. در فارسی «تو کلِ شب بیرون می‌موندی» هم عادت را دارد و هم مدت را. متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: «You were staying out all night». Nothing is dropped here; the point is stay out: remaining away until late, not travelling. Were + -ing says it was the habit of that period and all night gives its length. Persian «تو کلِ شب بیرون می‌موندی» keeps the habit and the span. The performed text is left untouched.",
+      "bodyEn": "In the song: “You were staying out all night”. Nothing is dropped here; the point is stay out: remaining away until late, not travelling. Were + -ing says it was the habit of that period and all night gives its length. Persian “تو کلِ شب بیرون می‌موندی” keeps the habit and the span. The performed text is left untouched.",
       "example": {
         "text": "You were staying out all night.",
         "translationFa": "تمامِ شب بیرون می‌ماندی.",
@@ -6462,7 +6462,7 @@
       "titleFa": "«Bowery, whiskey neat»",
       "titleEn": "Place name and recurring image",
       "bodyFa": "در آهنگ: «Bowery, whiskey neat» چند بار و به‌شکلِ هم‌خوانی تکرار می‌شود. Bowery نامِ مکان است و صرف نمی‌شود. whiskey neat هم گروهِ اسمی است با neat پس از اسم. تکرارِ همین دو کلمه، خواب را مثلِ یک تصویرِ گیرافتاده در ذهن نگه می‌دارد. در فارسی «باوِری، ویسکیِ خالی» همان تکرار را دارد و اسم را ترجمه نمی‌کند. متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: «Bowery, whiskey neat» repeats several times as a backing chant. Bowery is a place name and does not inflect; whiskey neat is a noun group with neat after the noun. The repetition keeps the dream stuck in the mind like one image. Persian «باوِری، ویسکیِ خالی» repeats the same way. The performed text is left untouched.",
+      "bodyEn": "In the song: “Bowery, whiskey neat” repeats several times as a backing chant. Bowery is a place name and does not inflect; whiskey neat is a noun group with neat after the noun. The repetition keeps the dream stuck in the mind like one image. Persian “باوِری، ویسکیِ خالی” repeats the same way. The performed text is left untouched.",
       "lineIds": [
         "line-2",
         "line-3",
@@ -6500,7 +6500,7 @@
       "translationFa": "هم‌نظر بودن",
       "translationEn": "agree",
       "contextFa": "در «We stopped seeing eye to eye» عبارت see eye to eye یعنی هم‌نظر بودن. تصویرِ چشم‌به‌چشم شدن، استعارهٔ هم‌دیدگاهی است، نه نگاهِ واقعی. stop + ing هم یعنی دست کشیدن از آن هم‌نظری: دیگر مثلِ هم فکر نمی‌کنیم. فارسی «دیگه یه‌جور فکر نمی‌کردیم» معنا را می‌رساند و «چشم‌به‌چشم نشدن» را که در فارسی گنگ است کنار می‌گذارد.",
-      "contextEn": "In «We stopped seeing eye to eye», see eye to eye means agreeing. The picture of eyes level with each other is a metaphor for shared view, not a real look. Stop + -ing is giving up that agreement: we no longer think alike. Persian «دیگه یه‌جور فکر نمی‌کردیم» lands the meaning.",
+      "contextEn": "In “We stopped seeing eye to eye”, see eye to eye means agreeing. The picture of eyes level with each other is a metaphor for shared view, not a real look. Stop + -ing is giving up that agreement: we no longer think alike. Persian “دیگه یه‌جور فکر نمی‌کردیم” lands the meaning.",
       "lineId": "line-6"
     },
     {
@@ -6509,7 +6509,7 @@
       "translationFa": "به ستوه آمدن",
       "translationEn": "reach one’s limit",
       "contextFa": "در «And I had enough» عبارت had enough یعنی به مرزِ تحمل رسیدن. دیگر نمی‌توانم. هیچ غذایی در کار نیست، چون enough اینجا با had ترکیبِ ثابتِ «بس است» می‌سازد. در بافتِ سطرِ قبل، «تو کلِ شب بیرون می‌موندی»، همین معنی روشن می‌شود. فارسی «طاقتم تموم شد» دقیقاً همین است.",
-      "contextEn": "In «And I had enough», had enough means reaching the limit of patience: I cannot take more. No food is involved, because had enough is a fixed phrase for «that is it». The previous line, «You were staying out all night», makes the sense plain. Persian «طاقتم تموم شد» is exact.",
+      "contextEn": "In “And I had enough”, had enough means reaching the limit of patience: I cannot take more. No food is involved, because had enough is a fixed phrase for “that is it”. The previous line, “You were staying out all night”, makes the sense plain. Persian “طاقتم تموم شد” is exact.",
       "lineId": "line-8"
     },
     {
@@ -6518,7 +6518,7 @@
       "translationFa": "تنها و متکی به خود",
       "translationEn": "alone; independently",
       "contextFa": "در «And you'll be on your own» عبارت on your own یعنی تنها و بی‌همراه، یا متکی به خود. اینجا با تهدیدِ ملایم آمده: بعد از من خودت می‌مانی. on your own با by yourself فرقِ ظریفی دارد. by yourself بیشتر «بدونِ کسی» است و on your own بیشتر «بدونِ کمک». فارسی «تو می‌مونی با خودت» هر دو را می‌رساند.",
-      "contextEn": "In «And you'll be on your own», on your own means alone with no one beside you, or relying on yourself. Here it carries a soft threat: after me you are left with yourself. It is slightly different from by yourself, which leans «with nobody there», while on your own leans «with no help». Persian «تو می‌مونی با خودت» covers both.",
+      "contextEn": "In “And you'll be on your own”, on your own means alone with no one beside you, or relying on yourself. Here it carries a soft threat: after me you are left with yourself. It is slightly different from by yourself, which leans “with nobody there”, while on your own leans “with no help”. Persian “تو می‌مونی با خودت” covers both.",
       "lineId": "line-12"
     },
     {
@@ -6527,7 +6527,7 @@
       "translationFa": "در دشواری همراهی کردن",
       "translationEn": "guide you through difficulty",
       "contextFa": "در «Who's gonna walk you through the dark side of the morning?» فعلِ walk someone through یعنی کسی را قدم‌به‌قدم از یک مسیرِ سخت گذراندن و تنها نگذاشتن. تصویرِ راه رفتن، استعارهٔ همراهی است، نه پیاده‌روی. در فارسی «ببرتت از...» همان همراهی را می‌رساند و «تو را قدم‌زنان عبور دادن» ترجمهٔ لفظی است که هیچ‌کس نمی‌گوید.",
-      "contextEn": "In «Who's gonna walk you through the dark side of the morning?», walk someone through means taking them step by step across a hard stretch so they are not alone. The walking is a metaphor for company, not exercise. Persian «ببرتت از...» carries it.",
+      "contextEn": "In “Who's gonna walk you through the dark side of the morning?”, walk someone through means taking them step by step across a hard stretch so they are not alone. The walking is a metaphor for company, not exercise. Persian “ببرتت از...” carries it.",
       "lineId": "line-13"
     },
     {
@@ -6536,7 +6536,7 @@
       "translationFa": "بخشِ تلخ و دشوارِ صبح",
       "translationEn": "the difficult aftereffects of the night",
       "contextFa": "در «the dark side of the morning» عبارت dark side یعنی بخشِ تلخ و دشوارِ صبح. ساعت‌هایی که بعد از یک شبِ بد باقی می‌مانند و هنوز روشن نشده‌اند. تیرگی اخلاقی در کار نیست و خورشید هم در سطرِ بعد می‌آید. فارسی «اون طرفِ تاریکِ صبح» تصویر را نگه می‌دارد و با «صبحِ تلخ» هم می‌شد، ولی تصویرِ آهنگ بهتر است بماند.",
-      "contextEn": "In «the dark side of the morning», dark side is the bitter, hard part of a morning: the hours left after a bad night, before the light comes. There is no moral darkness, and the sun arrives in the next line. Persian «اون طرفِ تاریکِ صبح» keeps the image.",
+      "contextEn": "In “the dark side of the morning”, dark side is the bitter, hard part of a morning: the hours left after a bad night, before the light comes. There is no moral darkness, and the sun arrives in the next line. Persian “اون طرفِ تاریکِ صبح” keeps the image.",
       "lineId": "line-13"
     },
     {
@@ -6545,7 +6545,7 @@
       "translationFa": "آرامت کردن",
       "translationEn": "soothe you",
       "contextFa": "در «Who's gonna rock you when the sun won't let you sleep?» فعلِ rock یعنی آرام تاب دادن و تسکین دادن، همان کاری که با بچه می‌کنند تا بخوابد. rock در بافتِ موسیقی هم می‌آید، ولی با مفعولِ you و در جمله‌ای دربارهٔ خواب، همان تسکین است. فارسی «آرومت کنه» همین را می‌گوید و «تو را تاب دادن» ترجمهٔ لفظی است.",
-      "contextEn": "In «Who's gonna rock you when the sun won't let you sleep?», rock means to sway someone gently and soothe them, the way you do with a child to get them to sleep. Rock also belongs to music, but with you as object in a line about sleep it is soothing. Persian «آرومت کنه» is the match.",
+      "contextEn": "In “Who's gonna rock you when the sun won't let you sleep?”, rock means to sway someone gently and soothe them, the way you do with a child to get them to sleep. Rock also belongs to music, but with you as object in a line about sleep it is soothing. Persian “آرومت کنه” is the match.",
       "lineId": "line-14"
     },
     {
@@ -6554,7 +6554,7 @@
       "translationFa": "بزرگ شدن و بالغ شدن",
       "translationEn": "mature",
       "contextFa": "در «Never growing up» عبارت grow up یعنی بزرگ شدن و بالغ شدن. never آن را همیشگی می‌کند: هیچ‌وقت بزرگ نمی‌شویم. حالِ استمراری حالتِ ادامه‌دارِ آن روزها را نگه می‌دارد و up فقط فعل را کامل می‌کند.",
-      "contextEn": "In «Never growing up», grow up means becoming adult. Never makes it permanent: we never grow up. The continuous holds the state of those days and up only completes the verb.",
+      "contextEn": "In “Never growing up”, grow up means becoming adult. Never makes it permanent: we never grow up. The continuous holds the state of those days and up only completes the verb.",
       "lineId": "line-30"
     },
     {
@@ -6563,7 +6563,7 @@
       "translationFa": "پشتِ سر گذاشتن",
       "translationEn": "leave in the past",
       "contextFa": "در «I'll take with me / The Polaroids and the memories» و «I'm gonna leave / Behind the worst of us» افعال آینده‌اند و تصمیم را می‌گویند، نه گذشته. take with me و leave behind دو سوی یک انتخاب‌اند: چه چیزی با من می‌آید و چه چیزی می‌ماند. مفعولِ هر دو در سطرِ بعد می‌آید، چون وزنِ آهنگ همین را می‌خواهد. فارسی «با خودم می‌برم» و «جا می‌ذارم» همین دو را دارند.",
-      "contextEn": "In «I'll take with me / The Polaroids and the memories» and «I'm gonna leave / Behind the worst of us», the verbs are future and state a decision, not the past. Take with me and leave behind are two sides of one choice: what travels with her and what stays. Both objects arrive in the next line because the rhythm wants it that way. Persian «با خودم می‌برم» and «جا می‌ذارم» match.",
+      "contextEn": "In “I'll take with me / The Polaroids and the memories” and “I'm gonna leave / Behind the worst of us”, the verbs are future and state a decision, not the past. Take with me and leave behind are two sides of one choice: what travels with her and what stays. Both objects arrive in the next line because the rhythm wants it that way. Persian “با خودم می‌برم” and “جا می‌ذارم” match.",
       "lineId": "line-33"
     },
     {
@@ -6572,7 +6572,7 @@
       "translationFa": "جایی در این روند",
       "translationEn": "at some point along the way",
       "contextFa": "در «Somewhere along the lines» عبارت somewhere along the line یعنی جایی در همین روند، بدونِ گفتنِ زمانِ دقیق. جمعِ lines در این متن آمده و نثرِ معیار مفرد را ترجیح می‌دهد. همین ابهام، تغییرِ تدریجیِ رابطه را می‌رساند: یک روزی، بی‌آنکه بفهمیم. فارسی «یه جایی توی همین مسیر» همان ابهام را دارد.",
-      "contextEn": "In «Somewhere along the lines», somewhere along the line means at some point in the process, with no exact date; this text uses the plural lines, while standard prose prefers the singular. The vagueness carries the gradual drift: one day, without noticing. Persian «یه جایی توی همین مسیر» keeps the vagueness.",
+      "contextEn": "In “Somewhere along the lines”, somewhere along the line means at some point in the process, with no exact date; this text uses the plural lines, while standard prose prefers the singular. The vagueness carries the gradual drift: one day, without noticing. Persian “یه جایی توی همین مسیر” keeps the vagueness.",
       "lineId": "line-5"
     }
   ],
@@ -6582,8 +6582,8 @@
       "text": "It ain't me",
       "translationFa": "من نیستم",
       "translationEn": "It is not me.",
-      "contextFa": "در «It ain’t me» جمله کوتاه است ولی مرز می‌گذارد: آن کسی که این کارها را برایت می‌کند، من نیستم. ain’t = is not و me در گفتار طبیعی است. همین سه کلمه، کلِ جوابِ پرسش‌های سطرهای قبل است. فارسی «من نیستم» همان کوتاهی و همان مرز را دارد.",
-      "contextEn": "In «It ain’t me», the sentence is short but it draws a line: the person who does all this for you is not me. Ain’t is is not and me is natural in speech. These three words answer every question in the lines before. Persian «من نیستم» keeps the brevity and the line.",
+      "contextFa": "در «It ain't me» جمله کوتاه است ولی مرز می‌گذارد: آن کسی که این کارها را برایت می‌کند، من نیستم. ain’t = is not و me در گفتار طبیعی است. همین سه کلمه، کلِ جوابِ پرسش‌های سطرهای قبل است. فارسی «من نیستم» همان کوتاهی و همان مرز را دارد.",
+      "contextEn": "In “It ain't me”, the sentence is short but it draws a line: the person who does all this for you is not me. Ain’t is is not and me is natural in speech. These three words answer every question in the lines before. Persian “من نیستم” keeps the brevity and the line.",
       "lineId": "line-18"
     },
     {
@@ -6592,7 +6592,7 @@
       "translationFa": "نه، نمی‌خواهم بدانم",
       "translationEn": "No, I do not want to know.",
       "contextFa": "در «No, I don't wanna know / Where you been or where you're goin'» جمله با no شروع می‌شود و بندِ بعدی محتوای همان نخواستن است. wanna = want to و don’t = do not. no اینجا فقط جواب نیست. بستنِ یک باب است. فارسی «نه، نمی‌خوام بدونم» همان قاطعیت و همان کوتاهی را دارد.",
-      "contextEn": "In «No, I don't wanna know / Where you been or where you're goin'», the line opens with no and the next clause fills in what she does not want to know. Wanna is want to and don’t is do not. No here is not just an answer; it shuts a door. Persian «نه، نمی‌خوام بدونم» keeps the firmness and the brevity.",
+      "contextEn": "In “No, I don't wanna know / Where you been or where you're goin'”, the line opens with no and the next clause fills in what she does not want to know. Wanna is want to and don’t is do not. No here is not just an answer; it shuts a door. Persian “نه، نمی‌خوام بدونم” keeps the firmness and the brevity.",
       "lineId": "line-9"
     },
     {
@@ -6601,7 +6601,7 @@
       "translationFa": "با خودم خواهم برد",
       "translationEn": "I will take with me.",
       "contextFa": "در «I'll take with me / The Polaroids and the memories» مفعول دو سطر بعد می‌آید و Polaroids عکس‌های فوریِ چاپ‌شده است، همان عکس‌های نسلِ قبل از گوشی. memories جمع و قابل‌شمارش است. راوی فقط چیزهای خوب را می‌برد و در سطرِ بعد بدترین بخش را جا می‌گذارد. فارسی «پولارویدها و خاطره‌ها رو» هم همین شیء و همین معنا را نگه می‌دارد.",
-      "contextEn": "In «I'll take with me / The Polaroids and the memories», the object lands two lines later, and Polaroids are instant printed photos, the kind from before phone cameras. Memories is a countable plural. She takes only the good and leaves the worst behind, as the next line says. Persian «پولارویدها و خاطره‌ها رو» keeps the object and the meaning.",
+      "contextEn": "In “I'll take with me / The Polaroids and the memories”, the object lands two lines later, and Polaroids are instant printed photos, the kind from before phone cameras. Memories is a countable plural. She takes only the good and leaves the worst behind, as the next line says. Persian “پولارویدها و خاطره‌ها رو” keeps the object and the meaning.",
       "lineId": "line-31"
     }
   ],
@@ -7658,7 +7658,7 @@
           "across",
           "اَکراس",
           {
-            "fa": "آن سوی؛ از عرضِ",
+            "fa": "آن سوی، از عرضِ",
             "en": "across"
           },
           "—"
@@ -9005,21 +9005,21 @@
       "skillEn": "Word matching",
       "promptFa": "هر واژه را به معنی وصل کن.",
       "promptEn": "Match each word to its meaning.",
-      "explanationFa": "معنی‌ها: dream = خواب؛ رؤیا؛ memory = خاطره؛ حافظه؛ morning = صبح؛ floor = طبقه؛ کفِ ساختمان",
+      "explanationFa": "معنی‌ها: dream = خواب، رؤیا، memory = خاطره، حافظه، morning = صبح، floor = طبقه، کفِ ساختمان",
       "explanationEn": "Meanings: dream = dream; an experience during sleep; memory = memory; recollection; morning = morning; the early part of a day; floor = floor; a level in a building",
       "lineId": "line-1",
       "pairs": [
         {
           "id": "dream",
           "text": "dream",
-          "fa": "خواب؛ رؤیا",
+          "fa": "خواب، رؤیا",
           "en": "dream; an experience during sleep",
           "lexemeId": "en:dream"
         },
         {
           "id": "memory",
           "text": "memory",
-          "fa": "خاطره؛ حافظه",
+          "fa": "خاطره، حافظه",
           "en": "memory; recollection",
           "lexemeId": "en:memory"
         },
@@ -9033,7 +9033,7 @@
         {
           "id": "floor",
           "text": "floor",
-          "fa": "طبقه؛ کفِ ساختمان",
+          "fa": "طبقه، کفِ ساختمان",
           "en": "floor; a level in a building",
           "lexemeId": "en:floor"
         }
@@ -9052,28 +9052,28 @@
       "skillEn": "Word matching",
       "promptFa": "هر واژه را به معنی وصل کن.",
       "promptEn": "Match each word to its meaning.",
-      "explanationFa": "معنی‌ها: walk = راه بردن؛ قدم زدن؛ drive = رساندن با خودرو؛ رانندگی کردن؛ rock = آرام تاب دادن؛ تسکین دادن؛ sleep = خوابیدن",
+      "explanationFa": "معنی‌ها: walk = راه بردن، قدم زدن، drive = رساندن با خودرو، رانندگی کردن، rock = آرام تاب دادن، تسکین دادن، sleep = خوابیدن",
       "explanationEn": "Meanings: walk = walk; accompany on foot; guide figuratively; drive = drive; transport by car; operate a vehicle; rock = rock; move gently back and forth; soothe; sleep = sleep; rest in sleep",
       "lineId": "line-13",
       "pairs": [
         {
           "id": "walk",
           "text": "walk",
-          "fa": "راه بردن؛ قدم زدن",
+          "fa": "راه بردن، قدم زدن",
           "en": "walk; accompany on foot; guide figuratively",
           "lexemeId": "en:walk"
         },
         {
           "id": "drive",
           "text": "drive",
-          "fa": "رساندن با خودرو؛ رانندگی کردن",
+          "fa": "رساندن با خودرو، رانندگی کردن",
           "en": "drive; transport by car; operate a vehicle",
           "lexemeId": "en:drive"
         },
         {
           "id": "rock",
           "text": "rock",
-          "fa": "آرام تاب دادن؛ تسکین دادن",
+          "fa": "آرام تاب دادن، تسکین دادن",
           "en": "rock; move gently back and forth; soothe",
           "lexemeId": "en:rock"
         },
@@ -9117,7 +9117,7 @@
         }
       ],
       "correctId": "o-2",
-      "explanationFa": "هوشیار؛ غیرمست؛ این دو در همین معنا رابطه دارند.",
+      "explanationFa": "هوشیار، غیرمست، این دو در همین معنا رابطه دارند.",
       "explanationEn": "not intoxicated. This relation applies to the contextual sense.",
       "lineId": "line-16",
       "relatedLexemeIds": [
@@ -9149,7 +9149,7 @@
         }
       ],
       "correctId": "o-3",
-      "explanationFa": "آرام کردن؛ معنای بافتیِ کلِ حرکتِ آرام‌بخش.",
+      "explanationFa": "آرام کردن، معنای بافتیِ کلِ حرکتِ آرام‌بخش.",
       "explanationEn": "comfort. Contextual soothing sense.",
       "lineId": "line-14",
       "relatedLexemeIds": [
@@ -9161,32 +9161,32 @@
     "vocabulary": [
       {
         "lexemeId": "en:enough",
-        "reasonFa": "اصل ۲٫۱: واژهٔ کفایت در had enough و good enough؛ بسیار پرتکرار.",
+        "reasonFa": "اصل ۲٫۱: واژهٔ کفایت در had enough و good enough، بسیار پرتکرار.",
         "reasonEn": "§2.1: the word of sufficiency in had enough and good enough — very frequent."
       },
       {
         "lexemeId": "en:stay",
-        "reasonFa": "اصل ۲٫۱: فعلِ روزمرهٔ ماندن؛ پایهٔ stay out و stay with.",
+        "reasonFa": "اصل ۲٫۱: فعلِ روزمرهٔ ماندن، پایهٔ stay out و stay with.",
         "reasonEn": "§2.1: the everyday verb stay, base of stay out and stay with."
       },
       {
         "lexemeId": "en:alone",
-        "reasonFa": "اصل ۲٫۱: صفت/قیدِ پرکاربردِ تنهایی؛ در متن ۲ بار.",
+        "reasonFa": "اصل ۲٫۱: صفت/قیدِ پرکاربردِ تنهایی، در متن ۲ بار.",
         "reasonEn": "§2.1: the frequent word for being alone; heard twice."
       },
       {
         "lexemeId": "en:drive",
-        "reasonFa": "اصل ۲٫۱: فعلِ روزمرهٔ رانندگی/رساندن؛ در drive home.",
+        "reasonFa": "اصل ۲٫۱: فعلِ روزمرهٔ رانندگی/رساندن، در drive home.",
         "reasonEn": "§2.1: the everyday verb drive — also in drive home."
       },
       {
         "lexemeId": "en:sleep",
-        "reasonFa": "اصل ۲٫۱: فعلِ پایهٔ خوابیدن؛ ساختِ go to sleep.",
+        "reasonFa": "اصل ۲٫۱: فعلِ پایهٔ خوابیدن، ساختِ go to sleep.",
         "reasonEn": "§2.1: the core verb sleep, as in go to sleep."
       },
       {
         "lexemeId": "en:wake",
-        "reasonFa": "اصل ۲٫۱: فعلِ روزمره در wake up؛ پایهٔ گفتارِ روزانه.",
+        "reasonFa": "اصل ۲٫۱: فعلِ روزمره در wake up، پایهٔ گفتارِ روزانه.",
         "reasonEn": "§2.1: the everyday verb in wake up — part of daily routines."
       },
       {
@@ -9196,12 +9196,12 @@
       },
       {
         "lexemeId": "en:morning",
-        "reasonFa": "اصل ۲٫۱: اسمِ پایهٔ زمان در هر گفت‌وگو؛ در متن ۵ بار.",
+        "reasonFa": "اصل ۲٫۱: اسمِ پایهٔ زمان در هر گفت‌وگو، در متن ۵ بار.",
         "reasonEn": "§2.1: a core time noun in any conversation; heard 5 times."
       },
       {
         "lexemeId": "en:memory",
-        "reasonFa": "اصل ۲٫۱: اسمِ پرکاربرد در یادآوری؛ پایهٔ memories و memorize.",
+        "reasonFa": "اصل ۲٫۱: اسمِ پرکاربرد در یادآوری، پایهٔ memories و memorize.",
         "reasonEn": "§2.1: a frequent noun of remembering, base of memories and memorize."
       },
       {
@@ -9213,17 +9213,17 @@
     "grammar": [
       {
         "grammarId": "future",
-        "reasonFa": "اصل ۳: الگوی آینده و مرزبندی با will؛ در I'll take with me.",
+        "reasonFa": "اصل ۳: الگوی آینده و مرزبندی با will، در I'll take with me.",
         "reasonEn": "§3: the future pattern with will — I'll take with me."
       },
       {
         "grammarId": "when",
-        "reasonFa": "اصل ۳: when + حالِ ساده برای موقعیتِ آینده؛ در متن ۴ بار.",
+        "reasonFa": "اصل ۳: when + حالِ ساده برای موقعیتِ آینده، در متن ۴ بار.",
         "reasonEn": "§3: when with the present for future situations; heard 4 times."
       },
       {
         "grammarId": "past",
-        "reasonFa": "اصل ۳: was/were + ing برای پس‌زمینهٔ گذشته؛ در روایتِ آهنگ تکرار می‌شود.",
+        "reasonFa": "اصل ۳: was/were + ing برای پس‌زمینهٔ گذشته، در روایتِ آهنگ تکرار می‌شود.",
         "reasonEn": "§3: was/were plus -ing for past background; repeated in the story."
       }
     ],
@@ -9282,7 +9282,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -9353,7 +9353,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -9394,7 +9394,7 @@
               },
               {
                 "surface": "had",
-                "translationFa": "داشتم؛ داشتیم",
+                "translationFa": "داشتم، داشتیم",
                 "translationEn": "had",
                 "lexemeId": "en:have"
               },
@@ -9451,7 +9451,7 @@
               },
               {
                 "surface": "had",
-                "translationFa": "داشتم؛ داشتیم",
+                "translationFa": "داشتم، داشتیم",
                 "translationEn": "had",
                 "lexemeId": "en:have"
               },
@@ -9480,7 +9480,7 @@
               },
               {
                 "surface": "not",
-                "translationFa": "نه؛ منفی‌ساز",
+                "translationFa": "نه، منفی‌ساز",
                 "translationEn": "not"
               },
               {
@@ -9535,7 +9535,7 @@
               },
               {
                 "surface": "an",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "an (indefinite article)",
                 "lexemeId": "en:a"
               },
@@ -9564,7 +9564,7 @@
               },
               {
                 "surface": "had",
-                "translationFa": "داشتم؛ داشتیم",
+                "translationFa": "داشتم، داشتیم",
                 "translationEn": "had",
                 "lexemeId": "en:have"
               },
@@ -9616,7 +9616,7 @@
             "tokens": [
               {
                 "surface": "Her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -9654,7 +9654,7 @@
               },
               {
                 "surface": "that",
-                "translationFa": "آن؛ که",
+                "translationFa": "آن، که",
                 "translationEn": "that"
               },
               {
@@ -9694,7 +9694,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -9710,7 +9710,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -9738,19 +9738,19 @@
               },
               {
                 "surface": "had",
-                "translationFa": "داشتم؛ داشتیم",
+                "translationFa": "داشتم، داشتیم",
                 "translationEn": "had",
                 "lexemeId": "en:have"
               },
               {
                 "surface": "stopped",
-                "translationFa": "دست کشیدیم؛ متوقف شدیم",
+                "translationFa": "دست کشیدیم، متوقف شدیم",
                 "translationEn": "stopped",
                 "lexemeId": "en:stop"
               },
               {
                 "surface": "seeing",
-                "translationFa": "دیدن؛ در see eye to eye: توافق داشتن",
+                "translationFa": "دیدن، در see eye to eye: توافق داشتن",
                 "translationEn": "seeing",
                 "lexemeId": "en:see"
               },
@@ -9779,7 +9779,7 @@
               },
               {
                 "surface": "these",
-                "translationFa": "این‌ها؛ این",
+                "translationFa": "این‌ها، این",
                 "translationEn": "these"
               },
               {
@@ -9824,7 +9824,7 @@
               },
               {
                 "surface": "taking",
-                "translationFa": "پذیرفتن؛ بر عهده گرفتن",
+                "translationFa": "پذیرفتن، بر عهده گرفتن",
                 "translationEn": "taking",
                 "lexemeId": "en:take"
               },
@@ -9873,12 +9873,12 @@
               },
               {
                 "surface": "would",
-                "translationFa": "می‌شد؛ وجه فرضی",
+                "translationFa": "می‌شد، وجه فرضی",
                 "translationEn": "would"
               },
               {
                 "surface": "not",
-                "translationFa": "نه؛ منفی‌ساز",
+                "translationFa": "نه، منفی‌ساز",
                 "translationEn": "not"
               },
               {
@@ -10023,7 +10023,7 @@
               },
               {
                 "surface": "would",
-                "translationFa": "می‌شد؛ وجه فرضی",
+                "translationFa": "می‌شد، وجه فرضی",
                 "translationEn": "would"
               },
               {
@@ -10150,7 +10150,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -10176,7 +10176,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -10210,7 +10210,7 @@
               },
               {
                 "surface": "not",
-                "translationFa": "نه؛ منفی‌ساز",
+                "translationFa": "نه، منفی‌ساز",
                 "translationEn": "not"
               },
               {
@@ -10236,7 +10236,7 @@
               },
               {
                 "surface": "leaving.",
-                "translationFa": "ترک کردن؛ رفتن",
+                "translationFa": "ترک کردن، رفتن",
                 "translationEn": "leaving",
                 "lexemeId": "en:leave"
               }
@@ -10279,7 +10279,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -10369,7 +10369,7 @@
               },
               {
                 "surface": "once,",
-                "translationFa": "همین که؛ برای یک بار",
+                "translationFa": "همین که، برای یک بار",
                 "translationEn": "once"
               },
               {
@@ -10379,7 +10379,7 @@
               },
               {
                 "surface": "had",
-                "translationFa": "داشتم؛ داشتیم",
+                "translationFa": "داشتم، داشتیم",
                 "translationEn": "had",
                 "lexemeId": "en:have"
               },
@@ -10424,7 +10424,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -10506,7 +10506,7 @@
               },
               {
                 "surface": "had",
-                "translationFa": "داشتم؛ داشتیم",
+                "translationFa": "داشتم، داشتیم",
                 "translationEn": "had",
                 "lexemeId": "en:have"
               },
@@ -10540,7 +10540,7 @@
               },
               {
                 "surface": "would",
-                "translationFa": "می‌شد؛ وجه فرضی",
+                "translationFa": "می‌شد، وجه فرضی",
                 "translationEn": "would"
               },
               {
@@ -10605,12 +10605,12 @@
               },
               {
                 "surface": "would",
-                "translationFa": "می‌شد؛ وجه فرضی",
+                "translationFa": "می‌شد، وجه فرضی",
                 "translationEn": "would"
               },
               {
                 "surface": "not",
-                "translationFa": "نه؛ منفی‌ساز",
+                "translationFa": "نه، منفی‌ساز",
                 "translationEn": "not"
               },
               {
@@ -10638,12 +10638,12 @@
             "tokens": [
               {
                 "surface": "That",
-                "translationFa": "آن؛ که",
+                "translationFa": "آن، که",
                 "translationEn": "that"
               },
               {
                 "surface": "evening,",
-                "translationFa": "عصرانه؛ عصر",
+                "translationFa": "عصرانه، عصر",
                 "translationEn": "evening"
               },
               {
@@ -10696,12 +10696,12 @@
               },
               {
                 "surface": "would",
-                "translationFa": "می‌شد؛ وجه فرضی",
+                "translationFa": "می‌شد، وجه فرضی",
                 "translationEn": "would"
               },
               {
                 "surface": "not",
-                "translationFa": "نه؛ منفی‌ساز",
+                "translationFa": "نه، منفی‌ساز",
                 "translationEn": "not"
               },
               {
@@ -10727,7 +10727,7 @@
               },
               {
                 "surface": "her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -10755,7 +10755,7 @@
               },
               {
                 "surface": "grew",
-                "translationFa": "شد؛ رشد کرد",
+                "translationFa": "شد، رشد کرد",
                 "translationEn": "grew",
                 "lexemeId": "en:grow"
               },
@@ -10806,7 +10806,7 @@
             "tokens": [
               {
                 "surface": "Her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -10831,7 +10831,7 @@
               },
               {
                 "surface": "had",
-                "translationFa": "داشتم؛ داشتیم",
+                "translationFa": "داشتم، داشتیم",
                 "translationEn": "had",
                 "lexemeId": "en:have"
               },
@@ -10940,7 +10940,7 @@
               },
               {
                 "surface": "them",
-                "translationFa": "آن‌ها را؛ به آن‌ها",
+                "translationFa": "آن‌ها را، به آن‌ها",
                 "translationEn": "them"
               },
               {
@@ -10984,7 +10984,7 @@
               },
               {
                 "surface": "had",
-                "translationFa": "داشتم؛ داشتیم",
+                "translationFa": "داشتم، داشتیم",
                 "translationEn": "had",
                 "lexemeId": "en:have"
               },
@@ -11166,12 +11166,12 @@
               },
               {
                 "surface": "meant",
-                "translationFa": "در نظر گرفته‌شده؛ قرار بوده",
+                "translationFa": "در نظر گرفته‌شده، قرار بوده",
                 "translationEn": "meant; intended"
               },
               {
                 "surface": "making",
-                "translationFa": "باعث شدن؛ موفق کردن",
+                "translationFa": "باعث شدن، موفق کردن",
                 "translationEn": "making"
               },
               {
@@ -11307,7 +11307,7 @@
               },
               {
                 "surface": "had",
-                "translationFa": "داشتم؛ داشتیم",
+                "translationFa": "داشتم، داشتیم",
                 "translationEn": "had",
                 "lexemeId": "en:have"
               },
@@ -11331,7 +11331,7 @@
               },
               {
                 "surface": "had",
-                "translationFa": "داشتم؛ داشتیم",
+                "translationFa": "داشتم، داشتیم",
                 "translationEn": "had",
                 "lexemeId": "en:have"
               },
@@ -11355,7 +11355,7 @@
               },
               {
                 "surface": "neat",
-                "translationFa": "مرتب؛ در داستان برخلاف نوشیدنیِ بی‌مخلوط",
+                "translationFa": "مرتب، در داستان برخلاف نوشیدنیِ بی‌مخلوط",
                 "translationEn": "tidy",
                 "lexemeId": "en:neat"
               },
@@ -11371,7 +11371,7 @@
               },
               {
                 "surface": "an",
-                "translationFa": "یک؛ حرف تعریف نکره",
+                "translationFa": "یک، حرف تعریف نکره",
                 "translationEn": "an (indefinite article)",
                 "lexemeId": "en:a"
               },
@@ -11395,7 +11395,7 @@
             "tokens": [
               {
                 "surface": "Her",
-                "translationFa": "ـِ او؛ او را",
+                "translationFa": "ـِ او، او را",
                 "translationEn": "her"
               },
               {
@@ -11485,12 +11485,12 @@
               },
               {
                 "surface": "over,",
-                "translationFa": "به اینجا؛ جزء came over",
+                "translationFa": "به اینجا، جزء came over",
                 "translationEn": "over"
               },
               {
                 "surface": "not",
-                "translationFa": "نه؛ منفی‌ساز",
+                "translationFa": "نه، منفی‌ساز",
                 "translationEn": "not"
               },
               {
@@ -11523,12 +11523,12 @@
               },
               {
                 "surface": "would",
-                "translationFa": "می‌شد؛ وجه فرضی",
+                "translationFa": "می‌شد، وجه فرضی",
                 "translationEn": "would"
               },
               {
                 "surface": "make",
-                "translationFa": "می‌سازند؛ باعث شوند",
+                "translationFa": "می‌سازند، باعث شوند",
                 "translationEn": "make"
               },
               {
