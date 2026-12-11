@@ -12,6 +12,11 @@ breaks them, the note is wrong even when it is grammatically correct.
 > cleaning, tokens, vocabulary, tables, grammar, questions, highlights, story,
 > sync, schema, validation and commit — read
 > `drafts/en/01/DRAFT_GENERATION_GUIDE_FA.md` first.
+>
+> Translation itself is a two-step job with its own prompts:
+> `docs/prompts/LYRIC_TRANSLATION_PROMPT_FA.md` (translate) then
+> `docs/prompts/LYRIC_TRANSLATION_REVIEW_PROMPT_FA.md` (audit and fix). Never
+> ship a line that skipped the review step.
 
 ## Rule 1 — the Persian is the way the song *feels*, not the way a machine parses it
 

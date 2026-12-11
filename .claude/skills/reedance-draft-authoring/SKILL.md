@@ -14,7 +14,10 @@ is only the entry point and the short list of things that bite.
 1. Read `drafts/en/01/REPORT.md` — the song may already be built or rejected.
 2. Run the content filter **for the whole song** (§۴). No per-line censoring.
 3. Clean + split lines, then tokenise. `text` is frozen from here on.
-4. Translations, vocabulary, conjugation tables, grammar/idioms/sentences.
+4. Translations — **two passes**: `docs/prompts/LYRIC_TRANSLATION_PROMPT_FA.md`
+   to translate, then `docs/prompts/LYRIC_TRANSLATION_REVIEW_PROMPT_FA.md` to
+   audit and fix. Apply line text with `scripts/apply-text-patch.py`, never by
+   rewriting the file. Then vocabulary, conjugation tables, grammar/idioms/sentences.
 5. Questions, highlights (by `HIGHLIGHT_PRINCIPLES_FA.md` only), story + `.story.txt`.
 6. `sync` last, and only from trustworthy timing data.
 7. Validate, then commit. Never commit a draft with a failing/broken file.
