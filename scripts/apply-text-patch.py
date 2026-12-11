@@ -34,6 +34,8 @@ LINE_FIELDS = ("translationFa", "translationEn")
 NOTE_FIELDS = ("titleFa", "titleEn", "bodyFa", "bodyEn", "takeawayFa", "takeawayEn",
                "contextFa", "contextEn", "tagFa", "tagEn")
 CHECK_FIELDS = ("promptFa", "promptEn", "answerFa", "answerEn")
+# idioms[] and sentences[] carry their own translationFa/translationEn instead of bodyFa/bodyEn
+TRANSLATION_FIELDS = ("translationFa", "translationEn")
 NOTE_SECTIONS = ("grammar", "idioms", "sentences")
 HIGHLIGHT_FIELDS = ("reasonFa", "reasonEn")
 HIGHLIGHT_GROUPS = ("vocabulary", "grammar", "idioms", "sentences")
@@ -101,7 +103,11 @@ def apply(root: Path, patch: dict, dry_run: bool) -> int:
                                     check[sub] = sub_value
                                     touched.append(f"{note_id}.check.{sub}")
                             continue
-                        if field not in NOTE_FIELDS:
+                        if field in TRANSLATION_FIELDS and section == "grammar":
+                            print(f"!! {title} {note_id}.{field}: grammar items have no translation", file=sys.stderr)
+                            problems += 1
+                            continue
+                        if field not in NOTE_FIELDS and field not in TRANSLATION_FIELDS:
                             print(f"!! {title} {note_id}: field {field} not allowed", file=sys.stderr)
                             problems += 1
                             continue
