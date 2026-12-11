@@ -33,6 +33,7 @@ from pathlib import Path
 LINE_FIELDS = ("translationFa", "translationEn")
 NOTE_FIELDS = ("titleFa", "titleEn", "bodyFa", "bodyEn", "takeawayFa", "takeawayEn",
                "contextFa", "contextEn", "tagFa", "tagEn")
+CHECK_FIELDS = ("promptFa", "promptEn", "answerFa", "answerEn")
 NOTE_SECTIONS = ("grammar", "idioms", "sentences")
 HIGHLIGHT_FIELDS = ("reasonFa", "reasonEn")
 HIGHLIGHT_GROUPS = ("vocabulary", "grammar", "idioms", "sentences")
@@ -85,6 +86,21 @@ def apply(root: Path, patch: dict, dry_run: bool) -> int:
                         continue
                     found = True
                     for field, value in fields.items():
+                        if field == "check":
+                            check = item.get("check")
+                            if not isinstance(check, dict):
+                                print(f"!! {title} {note_id}: no check block", file=sys.stderr)
+                                problems += 1
+                                continue
+                            for sub, sub_value in value.items():
+                                if sub not in CHECK_FIELDS:
+                                    print(f"!! {title} {note_id}.check: field {sub} not allowed", file=sys.stderr)
+                                    problems += 1
+                                    continue
+                                if check.get(sub) != sub_value:
+                                    check[sub] = sub_value
+                                    touched.append(f"{note_id}.check.{sub}")
+                            continue
                         if field not in NOTE_FIELDS:
                             print(f"!! {title} {note_id}: field {field} not allowed", file=sys.stderr)
                             problems += 1
@@ -134,6 +150,11 @@ def apply(root: Path, patch: dict, dry_run: bool) -> int:
                     key = f"{item.get('id')}.{field}"
                     if key in touched and REFERENCE.search(item.get(field, "")):
                         print(f"  ! line reference still in {title} {key}")
+                        problems += 1
+                check = item.get("check") or {}
+                for field in CHECK_FIELDS:
+                    if f"{item.get('id')}.check.{field}" in touched and REFERENCE.search(check.get(field, "")):
+                        print(f"  ! line reference still in {title} {item.get('id')}.check.{field}")
                         problems += 1
 
         if touched:
