@@ -77,6 +77,23 @@ Rules for quoting:
    and confirm `changedLines=0` (no lyric text changed) and that no note text
    still matches `line-\d+|خطِ?\s*\d+|سطرِ?\s*\d+`.
 
+## Idiom and sentence items have a narrower shape
+
+`idioms[]` and `sentences[]` allow only `id`, `text`, `translationFa`,
+`translationEn`, `contextFa`, `contextEn`, `lineId`. They do **not** take
+`titleFa`/`bodyFa`/`bodyEn` — those belong to `grammar[]`. Putting note prose on
+an idiom item fails the Studio schema validator while the text patch still
+"applies", so always run the validator after a batch.
+
+And never ship the old template:
+
+> ترجمهٔ کلمه‌به‌کلمه: «…»؛ اما در زبان محاوره به معنی «…» به کار می‌رود، چون …
+
+It is a gloss column, not a teacher. Write the same thing the way a person
+explains it, opening on the line itself:
+
+> در «I got no regrets» عبارت have no regrets یعنی از کاری پشیمان نبودن. در گفتار got جای have می‌نشیند.
+
 ## Sanity passes before shipping
 
 - Read every `translationFa` out loud. If a person would not say it to a friend,
