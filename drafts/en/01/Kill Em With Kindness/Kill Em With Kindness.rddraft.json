@@ -8,7 +8,7 @@
   "level": "B2",
   "createdAt": "2026-11-27T21:04:31Z",
   "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
-  "notes": "منبع: مخزن فعلی، پوشهٔ en/01، نام خواننده از دستور کار و پوشه استنباط شد. همهٔ ۴۴ سطر اجراشوندهٔ فایل، با حفظ ترتیب و تکرار، آمده‌اند. سطر زبان دیگر وجود ندارد. املای Everyday در سطر خام ۱۸ (line-13) بدون ادعای تطبیق با منبع رسمی حفظ شده، تفاوت every day/everyday در گرامر توضیح داده شده است. mouth's یعنی mouth is. line-14 تا line-15 یک ساخت ناقص شعری با there is فهمیده‌شده است. line-18 تا line-19 و line-32 تا line-33 دو بخش یک جمله‌اند. before igniting مفعولِ فهمیده‌شده دارد، بازسازی‌های معیار فقط آموزشی‌اند. fall from grace و chasing our lies خوانش بافتی دارند، تطبیق شنیداری و تأیید نهایی تکرارها به اپراتور استودیو واگذار می‌شود. سطح داستان A2 است، چند واژهٔ دشوار نمایشگاه عمداً از واژه‌های آهنگ‌اند. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
+  "notes": "منبع: مخزن فعلی، پوشهٔ en/01، نام خواننده از دستور کار و پوشه استنباط شد. همهٔ ۴۴ سطر اجراشوندهٔ فایل، با حفظ ترتیب و تکرار، آمده‌اند. سطر زبان دیگر وجود ندارد. املای Everyday در سطر خام بدون ادعای تطبیق با منبع رسمی حفظ شده، تفاوت every day/everyday در گرامر توضیح داده شده است. mouth's یعنی mouth is. دو سطرِ پیاپی یک ساخت ناقص شعری با there is فهمیده‌شده می‌سازند، و دو جفت سطرِ پیاپیِ دیگر هر کدام دو نیمهٔ یک جمله‌اند. before igniting مفعولِ فهمیده‌شده دارد، بازسازی‌های معیار فقط آموزشی‌اند. fall from grace و chasing our lies خوانش بافتی دارند، تطبیق شنیداری و تأیید نهایی تکرارها به اپراتور استودیو واگذار می‌شود. سطح داستان A2 است، چند واژهٔ دشوار نمایشگاه عمداً از واژه‌های آهنگ‌اند. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/Kill Em With Kindness.txt",
@@ -2228,8 +2228,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "know: line-2.",
-          "introEn": "know: line-2.",
+          "introFa": "«You know it, I know it, yeah» را ببین: «know» اینجا حالِ ساده است، چیزی که همیشه یا معمولاً همین‌طور است. جدول همین فعل را با ضمیرهای دیگر می‌آورد تا جای s سوم‌شخص روشن شود.",
+          "introEn": "“You know it, I know it, yeah”: know stays in the present simple, for what is always or usually true. The rows run the verb through the other persons so the third-person -s has a slot.",
           "footerFa": "شکل‌های اصلی: know – knew – known",
           "footerEn": "Principal parts: know – knew – known"
         }
@@ -2459,8 +2459,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-3 عبارت منفی don’t have to fall آمده است. خود fall بعد از to تغییر نمی‌کند، have صرف می‌شود.",
-          "introEn": "Line-3 has don’t have to fall. Fall stays in the base form after to; have carries person marking.",
+          "introFa": "«We don’t have to fall from grace» have را صرف می‌کند و fall را بعد از to دست‌نخورده می‌گذارد. با he/she/it فقط have به has می‌چرخد.",
+          "introEn": "“We don’t have to fall from grace” inflects have and leaves fall untouched after to. With he/she/it only have changes, into has.",
           "footerFa": "شکل‌های اصلی: fall – fell – fallen.",
           "footerEn": "Principal parts: fall – fell – fallen."
         }
@@ -2606,8 +2606,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-4 شکل پایهٔ put امر به مخاطب است. انگلیسی امرِ صرف‌شده برای شش شخص ندارد، ردیف‌های دیگر ساخت‌های let را نشان می‌دهند.",
-          "introEn": "At line-4, put is a second-person imperative. English has no six-person imperative conjugation; other persons use let constructions.",
+          "introFa": "«Put down the weapons you fight with» امر یا تشویق است و فاعلش you فهمیده می‌شود. جدول همین صورتِ پایه را کنار ساخت‌های let برای شخص‌های دیگر می‌گذارد.",
+          "introEn": "“Put down the weapons you fight with”: a command or a nudge, with you understood. The table sets that bare form beside let constructions for the other persons.",
           "footerFa": "شکل‌های اصلی: put – put – put",
           "footerEn": "Principal parts: put – put – put"
         }
@@ -2771,8 +2771,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "fight: line-4; fighting: line-21.",
-          "introEn": "fight: line-4; fighting: line-21.",
+          "introFa": "«Put down the weapons you fight with» فعلِ پایه را با I و you و جمع به کار برده؛ همین شکل است که با سوم‌شخص s می‌گیرد. جدول همین تفاوت را کنار هم می‌گذارد.",
+          "introEn": "“Put down the weapons you fight with”: the base form, the one that goes with I, you and plurals; the third person is what adds -s. The table sets both side by side.",
           "footerFa": "شکل‌های اصلی: fight – fought – fought",
           "footerEn": "Principal parts: fight – fought – fought"
         },
@@ -2854,8 +2854,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شکل fighting در line-21 آمده است، در chasing، فاعل و فعل کمکی از سطر قبلی فهمیده می‌شوند.",
-          "introEn": "fighting occurs at line-21; chasing shares its understood subject and auxiliary with the preceding line.",
+          "introFa": "«Next time you’re fighting» را ببین: «fighting» با am/is/are + ing ساخته شده، یعنی کاری در جریان. ing برای همهٔ شخص‌ها یکسان می‌ماند و فقط فعلِ کمکی عوض می‌شود.",
+          "introEn": "“Next time you’re fighting”: fighting is built with am/is/are + -ing, an action in progress. The -ing looks the same for every person; only the auxiliary changes.",
           "footerFa": "شکل‌های اصلی: fight – fought – fought",
           "footerEn": "Principal parts: fight – fought – fought"
         }
@@ -2983,8 +2983,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-5 شکل پایهٔ kill امر به مخاطب است. انگلیسی امرِ صرف‌شده برای شش شخص ندارد، ردیف‌های دیگر ساخت‌های let را نشان می‌دهند.",
-          "introEn": "At line-5, kill is a second-person imperative. English has no six-person imperative conjugation; other persons use let constructions.",
+          "introFa": "«Kill 'em with kindness» امر یا تشویق است و فاعلش you فهمیده می‌شود. جدول همین صورتِ پایه را کنار ساخت‌های let برای شخص‌های دیگر می‌گذارد.",
+          "introEn": "“Kill 'em with kindness”: a command or a nudge, with you understood. The table sets that bare form beside let constructions for the other persons.",
           "footerFa": "شکل‌های اصلی: kill – killed – killed (regular)",
           "footerEn": "Principal parts: kill – killed – killed (regular)"
         }
@@ -3148,8 +3148,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-10 شکل پایهٔ go امر به مخاطب است. انگلیسی امرِ صرف‌شده برای شش شخص ندارد، ردیف‌های دیگر ساخت‌های let را نشان می‌دهند.",
-          "introEn": "At line-10, go is a second-person imperative. English has no six-person imperative conjugation; other persons use let constructions.",
+          "introFa": "«Go ahead, go ahead, go ahead now» امر یا تشویق است و فاعلش you فهمیده می‌شود. جدول همین صورتِ پایه را کنار ساخت‌های let برای شخص‌های دیگر می‌گذارد.",
+          "introEn": "“Go ahead, go ahead, go ahead now”: a command or a nudge, with you understood. The table sets that bare form beside let constructions for the other persons.",
           "footerFa": "شکل‌های اصلی: go – went – gone",
           "footerEn": "Principal parts: go – went – gone"
         }
@@ -3314,8 +3314,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شکل running در line-11 آمده است، در chasing، فاعل و فعل کمکی از سطر قبلی فهمیده می‌شوند.",
-          "introEn": "running occurs at line-11; chasing shares its understood subject and auxiliary with the preceding line.",
+          "introFa": "«We’re running out of time» را ببین: «running» با am/is/are + ing ساخته شده، یعنی کاری در جریان. ing برای همهٔ شخص‌ها یکسان می‌ماند و فقط فعلِ کمکی عوض می‌شود.",
+          "introEn": "“We’re running out of time”: running is built with am/is/are + -ing, an action in progress. The -ing looks the same for every person; only the auxiliary changes.",
           "footerFa": "شکل‌های اصلی: run – ran – run",
           "footerEn": "Principal parts: run – ran – run"
         }
@@ -3478,8 +3478,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شکل chasing در line-12 آمده است، در chasing، فاعل و فعل کمکی از سطر قبلی فهمیده می‌شوند.",
-          "introEn": "chasing occurs at line-12; chasing shares its understood subject and auxiliary with the preceding line.",
+          "introFa": "در «Chasing our lies» همین فعل به کار رفته و جدول شکل‌هایش را برای شش شخص کنار هم می‌گذارد؛ می‌بینی کدام بخش عوض می‌شود و کدام دست نمی‌خورد.",
+          "introEn": "“Chasing our lies”: the verb is at work here, and the table lines its forms up for all six persons, so you can see which part moves and which stays put.",
           "footerFa": "شکل‌های اصلی: chase – chased – chased (regular)",
           "footerEn": "Principal parts: chase – chased – chased (regular)"
         }
@@ -3733,8 +3733,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "dies: line-13.",
-          "introEn": "dies: line-13.",
+          "introFa": "«Everyday a small piece of you dies» را ببین: «dies» اینجا حالِ ساده است، چیزی که همیشه یا معمولاً همین‌طور است. جدول همین فعل را با ضمیرهای دیگر می‌آورد تا جای s سوم‌شخص روشن شود.",
+          "introEn": "“Everyday a small piece of you dies”: dies stays in the present simple, for what is always or usually true. The rows run the verb through the other persons so the third-person -s has a slot.",
           "footerFa": "شکل‌های اصلی: die – died – died (regular); dying, not dieing",
           "footerEn": "Principal parts: die – died – died (regular); dying, not dieing"
         }
@@ -4172,8 +4172,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-19 و line-33، was won با فاعل war آمده است. ردیف‌های شخصی صرفاً الگو را نشان می‌دهند، برای شخص معمولاً win someone over به معنی جلب نظر به کار می‌رود، نه این مجهولِ بی‌متمم.",
-          "introEn": "Was won refers to war in lines 19 and 33. Personal subjects are a mechanical paradigm, not equally natural uses: for people, win someone over normally expresses persuasion.",
+          "introFa": "«And no war in anger / Was ever won» مجهولِ گذشته است: was + won. فاعل war است و جنگ برده می‌شود، نه اینکه خودش ببرد.",
+          "introEn": "“And no war in anger / Was ever won” is past passive: was + won. The subject is war, which gets won rather than winning.",
           "footerFa": "شکل‌های اصلی: win – won – won. won هم گذشته و هم اسم مفعول است.",
           "footerEn": "Principal parts: win – won – won. Won is both the past and the participle."
         }
@@ -4329,8 +4329,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-20، igniting پس از حرف اضافهٔ before آمده و زمان یا شخص مستقل ندارد. شش ردیف فقط فاعلِ فهمیده‌شده را مقایسه می‌کنند.",
-          "introEn": "In line-20, igniting follows the preposition before and has no independent tense or person. The six rows show possible understood subjects, not six distinct conjugations.",
+          "introFa": "«Put out the fire before igniting» igniting را بعد از حرف اضافهٔ before گذاشته، بی‌شخص و بی‌زمان. ردیف‌های جدول همین ing را با فاعل‌های فهمیده‌شده می‌سنجند.",
+          "introEn": "“Put out the fire before igniting” puts igniting after the preposition before, with no person or tense. The rows test that -ing against understood subjects.",
           "footerFa": "شکل‌های اصلی: ignite – ignited – ignited، ing: igniting، با حذف e پایانی.",
           "footerEn": "Principal parts: ignite – ignited – ignited; drop final e in igniting."
         }

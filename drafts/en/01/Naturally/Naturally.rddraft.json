@@ -8,7 +8,7 @@
   "level": "B2",
   "createdAt": "2026-11-27T21:04:31Z",
   "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
-  "notes": "همهٔ ۴۸ سطر غیرساختاری فایل خام به همان ترتیب حفظ شده‌اند. پرانتزهای هم‌خوانی فقط از ظاهر متن حذف شده و خودِ واژه‌های خوانده‌شده در همان جای سطر مانده‌اند، تکرارهای انتهایی Naturally نیز کامل‌اند. Mm/Mmm آوای زمزمه است و lexemeId ندارد، yeah و baby واژهٔ واقعی‌اند. Ba-ba-baby یک توکن با تکرار آوایی و متصل به baby است. سطر زبان دیگر وجود ندارد. mean در be meant to be بافتِ سازگاری/سرنوشت دارد. line-1 و line-2، line-8 و line-9 و line-19 بازسازیِ نثر معیار دارند، line-35 عمداً ناتمام است. collide و sparks fly در این بافت تصویرِ کشش متقابل‌اند. هیچ غلط تایپی بدون منبع رسمی اصلاح نشده و تطبیق شنیداری انجام نشده است. سطح داستان A2 است، چند واژهٔ دشوار از خود آهنگ گرفته شده‌اند. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
+  "notes": "همهٔ ۴۸ سطر غیرساختاری فایل خام به همان ترتیب حفظ شده‌اند. پرانتزهای هم‌خوانی فقط از ظاهر متن حذف شده و خودِ واژه‌های خوانده‌شده در همان جای سطر مانده‌اند، تکرارهای انتهایی Naturally نیز کامل‌اند. Mm/Mmm آوای زمزمه است و lexemeId ندارد، yeah و baby واژهٔ واقعی‌اند. Ba-ba-baby یک توکن با تکرار آوایی و متصل به baby است. سطر زبان دیگر وجود ندارد. mean در be meant to be بافتِ سازگاری/سرنوشت دارد. چند سطر بازسازیِ نثر معیار دارند و یک سطر عمداً ناتمام مانده است. collide و sparks fly در این بافت تصویرِ کشش متقابل‌اند. هیچ غلط تایپی بدون منبع رسمی اصلاح نشده و تطبیق شنیداری انجام نشده است. سطح داستان A2 است، چند واژهٔ دشوار از خود آهنگ گرفته شده‌اند. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/Naturally.txt",
@@ -3148,8 +3148,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-2، can tell آمده است، tell پس از فعل وجهی برای همهٔ شخص‌ها ثابت می‌ماند.",
-          "introEn": "Line-2 has can tell; tell remains base form after a modal for every person.",
+          "introFa": "«It's all your own and I can tell it comes naturally» بعد از can فعلِ پایه می‌آورد و tell برای همهٔ شخص‌ها یک شکل دارد. tell اینجا «تشخیص دادن» است، نه گفتن.",
+          "introEn": "“It's all your own and I can tell it comes naturally” keeps tell bare after can, the same shape for every person. Here tell means to recognise, not to say.",
           "footerFa": "شکل‌های اصلی: tell – told – told.",
           "footerEn": "Principal parts: tell – told – told."
         }
@@ -3692,8 +3692,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-5، try بعد از have to به شکل پایه است، زمان و شخص روی فعل کمکی می‌آید.",
-          "introEn": "In line-5 try follows have to in its base form; tense and person are carried by the auxiliary.",
+          "introFa": "«It's intuitive, you don't have to try» زمان و شخص را روی don't و have می‌گذارد و try را پایه نگه می‌دارد. این not نبودِ اجبار است، نه ممنوعیت.",
+          "introEn": "“It's intuitive, you don't have to try” puts person and tense on don't and have, leaving try bare. Here not removes an obligation; it does not forbid.",
           "footerFa": "try – tried – tried، حال سوم‌شخص tries است.",
           "footerEn": "Principal parts: try – tried – tried; third-person present: tries."
         }
@@ -4389,8 +4389,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-13، it’s meant to be آمده، meant اسم مفعول mean است. این تعبیر در این بافت از مناسب و مقدر بودن رابطه حرف می‌زند، نه دستور یا الزام.",
-          "introEn": "Line-13 has it’s meant to be. Meant is the participle of mean; the idiom here describes a relationship as fitting or destined, not an obligation.",
+          "introFa": "«When you know it's meant to be» با is + meant مجهولِ حال می‌سازد؛ meant اسم مفعولِ mean است. این تعبیر یعنی «قرار بوده این‌طور شود»، نه «معنی‌اش این است».",
+          "introEn": "“When you know it's meant to be” builds a present passive from is + meant, the past participle of mean. The idiom says this was fated, not that something signifies.",
           "footerFa": "mean – meant – meant، meant به صورت /mɛnt/، «مِنت» تلفظ می‌شود.",
           "footerEn": "Principal parts: mean – meant – meant; meant is pronounced /mɛnt/."
         }
@@ -4658,8 +4658,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-18، moving پس از of به شکل ing آمده، خودش زمان یا شخص ندارد. ردیف‌ها فاعل‌های فهمیده‌شده را نشان می‌دهند، نه شش صرف متفاوت.",
-          "introEn": "Moving in line-18 follows of and has no independent tense or person. These rows compare understood subjects rather than invent six different gerund inflections.",
+          "introFa": "«You have a way of moving me» را ببین: «moving» اینجا صورتِ ing دارد و در جمله نقشِ اسم یا متمم می‌گیرد، نه فعلِ صرف‌شده. جدول صرفِ کاملِ همین فعل را برای مقایسه می‌آورد.",
+          "introEn": "“You have a way of moving me”: moving stays in -ing, where it works as a noun or a complement rather than a finite verb. The table brings in the full conjugation for comparison.",
           "footerFa": "move – moved – moved، moving با حذف e پایانی ساخته می‌شود.",
           "footerEn": "Principal parts: move – moved – moved; drop final e before -ing."
         }

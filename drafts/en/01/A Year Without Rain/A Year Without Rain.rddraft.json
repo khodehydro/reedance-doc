@@ -8,7 +8,7 @@
   "level": "B2",
   "createdAt": "2026-11-27T21:04:30Z",
   "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
-  "notes": "تمام ۵۲ سطر غیرساختاری فایل خام با ترتیب و تکرارهای کامل حفظ شده‌اند، فقط برچسب بخش، پرانتزِ دور هم‌خوانی و فضای اضافه از نمایش حذف شده‌اند. هیچ سطر زبان دیگر وجود ندارد. آواهای oh/ooh/woah واژهٔ آموزشی نیستند و lexemeId ندارند، baby واژهٔ واقعی است. شکل‌های ing کوتاه، gonna و نفیِ don’t … no more بدون اصلاحِ متن اجرا حفظ و در گرامر بازسازی شده‌اند. flower در line-35 فعل است، love در in love اسم است. I در جمله‌های Don’t know/Can’t help it فهمیده‌شده است. شبکهٔ بیابان، خشکسالی، اقیانوس و باران موسمی بافتِ دلتنگی دارد و ترجمهٔ آن مجازی است. اصلاح تایپی یا تطبیق رسمی و شنیداری انجام نشده است. در Studio تکرارهای هم‌زمان و مکث واقعی باید بررسی شوند. سطح داستان A2 ارزیابی تحریری است، چند واژهٔ دشوارِ موضوعی از خود آهنگ‌اند. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
+  "notes": "تمام ۵۲ سطر غیرساختاری فایل خام با ترتیب و تکرارهای کامل حفظ شده‌اند، فقط برچسب بخش، پرانتزِ دور هم‌خوانی و فضای اضافه از نمایش حذف شده‌اند. هیچ سطر زبان دیگر وجود ندارد. آواهای oh/ooh/woah واژهٔ آموزشی نیستند و lexemeId ندارند، baby واژهٔ واقعی است. شکل‌های ing کوتاه، gonna و نفیِ don’t … no more بدون اصلاحِ متن اجرا حفظ و در گرامر بازسازی شده‌اند. flower در «And make this desert flower again» فعل است، نه اسمِ گل، و love در in love اسم است. I در جمله‌های Don’t know/Can’t help it فهمیده‌شده است. شبکهٔ بیابان، خشکسالی، اقیانوس و باران موسمی بافتِ دلتنگی دارد و ترجمهٔ آن مجازی است. اصلاح تایپی یا تطبیق رسمی و شنیداری انجام نشده است. در Studio تکرارهای هم‌زمان و مکث واقعی باید بررسی شوند. سطح داستان A2 ارزیابی تحریری است، چند واژهٔ دشوارِ موضوعی از خود آهنگ‌اند. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/A Year Without Rain.txt",
@@ -2877,8 +2877,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-34، let this drought come to an end آمده است، come پس از مفعول let شکل پایه و بدون to دارد.",
-          "introEn": "Line-34 has let this drought come to an end. After let + object use a base infinitive without to.",
+          "introFa": "«So let this drought come to an end» با let + مفعول + فعلِ پایه ساخته شده، پس come بدون to می‌آید. جدول همین let + فعلِ پایه را با ضمیرهای دیگر تکرار می‌کند.",
+          "introEn": "“So let this drought come to an end” is let + object + bare verb, so come arrives without to. The rows repeat let + bare verb through the other persons.",
           "footerFa": "come – came – come.",
           "footerEn": "Principal parts: come – came – come."
         }
@@ -3135,8 +3135,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد: line-21، در run dry معنیِ خشک شدن مطرح است، نه دویدن جسمی. فاعل‌های شخصی در جدول، الگوی صرف را نشان می‌دهند، برای crumble و burn فاعل غیرانسان هم بسیار رایج است.",
-          "introEn": "Evidence: line-21. Run dry is idiomatic becoming dry, not literal running. Personal subjects illustrate agreement; burn and crumble often have nonhuman subjects.",
+          "introFa": "در «Catch me, I'm fallin'» این ing حسِ همین لحظه را می‌آورد، نه عادت. جدول همین ing را با ضمیرهای مختلف می‌آورد تا جای am/is/are روشن شود.",
+          "introEn": "In “Catch me, I'm fallin'” the -ing brings the feel of this moment rather than a habit. The rows pair that -ing with different pronouns so the am/is/are slot stands out.",
           "footerFa": "شکل‌های اصلی: fall – fell – fallen",
           "footerEn": "Principal parts: fall – fell – fallen"
         }
@@ -3652,8 +3652,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد: line-20، در run dry معنیِ خشک شدن مطرح است، نه دویدن جسمی. فاعل‌های شخصی در جدول، الگوی صرف را نشان می‌دهند، برای crumble و burn فاعل غیرانسان هم بسیار رایج است.",
-          "introEn": "Evidence: line-20. Run dry is idiomatic becoming dry, not literal running. Personal subjects illustrate agreement; burn and crumble often have nonhuman subjects.",
+          "introFa": "در «My heart is yearning like the ocean that's runnin' dry» این ing حسِ همین لحظه را می‌آورد، نه عادت. جدول همین ing را با ضمیرهای مختلف می‌آورد تا جای am/is/are روشن شود.",
+          "introEn": "In “My heart is yearning like the ocean that's runnin' dry” the -ing brings the feel of this moment rather than a habit. The rows pair that -ing with different pronouns so the am/is/are slot stands out.",
           "footerFa": "شکل‌های اصلی: run – ran – run",
           "footerEn": "Principal parts: run – ran – run"
         }
@@ -4190,8 +4190,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد: line-17، در run dry معنیِ خشک شدن مطرح است، نه دویدن جسمی. فاعل‌های شخصی در جدول، الگوی صرف را نشان می‌دهند، برای crumble و burn فاعل غیرانسان هم بسیار رایج است.",
-          "introEn": "Evidence: line-17. Run dry is idiomatic becoming dry, not literal running. Personal subjects illustrate agreement; burn and crumble often have nonhuman subjects.",
+          "introFa": "در «The stars are burnin'» این ing حسِ همین لحظه را می‌آورد، نه عادت. جدول همین ing را با ضمیرهای مختلف می‌آورد تا جای am/is/are روشن شود.",
+          "introEn": "In “The stars are burnin'” the -ing brings the feel of this moment rather than a habit. The rows pair that -ing with different pronouns so the am/is/are slot stands out.",
           "footerFa": "شکل‌های اصلی: burn – burned/burnt – burned/burnt",
           "footerEn": "Principal parts: burn – burned/burnt – burned/burnt"
         }
@@ -4302,8 +4302,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد: line-19. صورت کوتاه‌شدهٔ ing در ترانه حفظ شده است. calling در line-19 متمم ادراکیِ hear است و خودش زمان مستقل ندارد، جدول، صورت استمراریِ کامل را برای مقایسه نشان می‌دهد.",
-          "introEn": "Evidence: line-19. Calling after hear is a non-finite perception complement; its full present-continuous paradigm is shown for comparison.",
+          "introFa": "در «Can't you hear me callin'?» این فعل آمده و جدول صرفِ کاملش را می‌آورد؛ ترانه از همان مجموعه فقط همین یک شکل را اجرا می‌کند.",
+          "introEn": "“Can't you hear me callin'?”: this is where the verb appears, and the table supplies its full conjugation; the lyric draws only this one form from that set.",
           "footerFa": "شکل‌های اصلی: call – called – called",
           "footerEn": "Principal parts: call – called – called"
         }
@@ -4414,8 +4414,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-21 فرمان با فعل پایه آمده است، انگلیسی امرِ شش‌شخصی ندارد. ردیف‌های غیرمخاطب فقط ساخت let را نشان می‌دهند. در waste صورت منفی don’t waste آمده است.",
-          "introEn": "At line-21 the command uses a base verb. English has no six-person imperative inflection; non-addressee rows show let constructions. Waste occurs as negative don’t waste.",
+          "introFa": "در «Catch me, I'm fallin'» «Catch» امر است و فاعلش از بافت پیدا است. جدول همین امر را با let برای شخص‌های دیگر کامل می‌کند.",
+          "introEn": "In “Catch me, I'm fallin'”, Catch is an imperative whose subject is clear from context. The table completes it with let for the other persons.",
           "footerFa": "شکل‌های اصلی: catch – caught – caught",
           "footerEn": "Principal parts: catch – caught – caught"
         }
@@ -4526,8 +4526,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد: line-22، در run dry معنیِ خشک شدن مطرح است، نه دویدن جسمی. فاعل‌های شخصی در جدول، الگوی صرف را نشان می‌دهند، برای crumble و burn فاعل غیرانسان هم بسیار رایج است.",
-          "introEn": "Evidence: line-22. Run dry is idiomatic becoming dry, not literal running. Personal subjects illustrate agreement; burn and crumble often have nonhuman subjects.",
+          "introFa": "در «It's like the ground is crumblin' underneath my feet» این ing حسِ همین لحظه را می‌آورد، نه عادت. جدول همین ing را با ضمیرهای مختلف می‌آورد تا جای am/is/are روشن شود.",
+          "introEn": "In “It's like the ground is crumblin' underneath my feet” the -ing brings the feel of this moment rather than a habit. The rows pair that -ing with different pronouns so the am/is/are slot stands out.",
           "footerFa": "شکل‌های اصلی: crumble – crumbled – crumbled",
           "footerEn": "Principal parts: crumble – crumbled – crumbled"
         }
@@ -4884,8 +4884,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-40 فعل پس از can یا will به شکل پایه آمده است. save در جملهٔ پرسشیِ Won’t you …? آمده، جدول عبارت خبریِ هم‌ساخت را نشان می‌دهد.",
-          "introEn": "At line-40, the verb follows can or will and stays base form. Save occurs in the request Won’t you …?; the table gives the corresponding modal phrase.",
+          "introFa": "«And I need you here, I can't explain» را ببین: فعل بعد از کمکی شکل خودش را عوض نمی‌کند و زمان و شخص روی همان کمکی می‌نشیند. جدول همین ساخت را با کمکی‌های دیگر می‌سنجد.",
+          "introEn": "“And I need you here, I can't explain”: the verb keeps its shape after the modal, with tense and person riding on the modal instead. The rows test that frame against other modals.",
           "footerFa": "شکل‌های اصلی: explain – explained – explained",
           "footerEn": "Principal parts: explain – explained – explained"
         }
@@ -5024,8 +5024,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-36، you found me به گذشته اشاره می‌کند.",
-          "introEn": "You found me in line-36 refers to the past.",
+          "introFa": "«I'm so glad you found me» فعل را به گذشته برده است. جدول همین صورت را با ضمیرهای دیگر تکرار می‌کند، بی‌آنکه شکلش عوض شود.",
+          "introEn": "“I'm so glad you found me”: the verb has moved into the past. The rows repeat that form for the other persons without it changing shape.",
           "footerFa": "find – found – found، found در اینجا گذشتهٔ find است، نه فعلِ تأسیس کردن.",
           "footerEn": "Principal parts: find – found – found. Here found is not the separate verb meaning establish."
         }
@@ -5136,8 +5136,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-35، flower فعل است و پس از make + مفعول به شکل پایه می‌آید، نه اسمِ «گل». در سوم‌شخصِ جملهٔ خبری make به makes تبدیل می‌شود و flower ثابت می‌ماند.",
-          "introEn": "In line-35 flower is a verb, a bare infinitive after make + object, not the noun flower. In a finite third-person causative clause make becomes makes but flower stays unchanged.",
+          "introFa": "در «And make this desert flower again» flower فعل است، نه اسمِ گل، و بعد از make + مفعول بدون to می‌آید. با فاعلِ سوم‌شخص make به makes می‌چرخد و flower دست نمی‌خورد.",
+          "introEn": "In “And make this desert flower again” flower is a verb, not the noun, and it comes bare after make + object. A third-person clause turns make into makes and leaves flower alone.",
           "footerFa": "flower – flowered – flowered.",
           "footerEn": "Principal parts: flower – flowered – flowered."
         }
@@ -5612,8 +5612,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-10 فعل پس از can یا will به شکل پایه آمده است. save در جملهٔ پرسشیِ Won’t you …? آمده، جدول عبارت خبریِ هم‌ساخت را نشان می‌دهد.",
-          "introEn": "At line-10, the verb follows can or will and stays base form. Save occurs in the request Won’t you …?; the table gives the corresponding modal phrase.",
+          "introFa": "در «Can't help it, I'm in love» «help» بعد از کمکی آمده و پایه مانده، پس نه s می‌گیرد نه to. ردیف‌های جدول همین الگو را با کمکی‌های دیگر تکرار می‌کنند.",
+          "introEn": "In “Can't help it, I'm in love”, help arrives bare after the modal, taking neither -s nor to. The rows repeat that pattern with other modals.",
           "footerFa": "شکل‌های اصلی: help – helped – helped",
           "footerEn": "Principal parts: help – helped – helped"
         }
@@ -5751,8 +5751,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-39 فرمان با فعل پایه آمده است، انگلیسی امرِ شش‌شخصی ندارد. ردیف‌های غیرمخاطب فقط ساخت let را نشان می‌دهند. در waste صورت منفی don’t waste آمده است.",
-          "introEn": "At line-39 the command uses a base verb. English has no six-person imperative inflection; non-addressee rows show let constructions. Waste occurs as negative don’t waste.",
+          "introFa": "در «So hurry, baby, don't waste no more time» «hurry» امر است و فاعلش از بافت پیدا است. جدول همین امر را با let برای شخص‌های دیگر کامل می‌کند.",
+          "introEn": "In “So hurry, baby, don't waste no more time”, hurry is an imperative whose subject is clear from context. The table completes it with let for the other persons.",
           "footerFa": "شکل‌های اصلی: hurry – hurried – hurried",
           "footerEn": "Principal parts: hurry – hurried – hurried"
         }
@@ -5880,8 +5880,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-34 فرمان با فعل پایه آمده است، انگلیسی امرِ شش‌شخصی ندارد. ردیف‌های غیرمخاطب فقط ساخت let را نشان می‌دهند. در waste صورت منفی don’t waste آمده است.",
-          "introEn": "At line-34 the command uses a base verb. English has no six-person imperative inflection; non-addressee rows show let constructions. Waste occurs as negative don’t waste.",
+          "introFa": "در «So let this drought come to an end» «let» امر است و فاعلش از بافت پیدا است. جدول همین امر را با let برای شخص‌های دیگر کامل می‌کند.",
+          "introEn": "In “So let this drought come to an end”, let is an imperative whose subject is clear from context. The table completes it with let for the other persons.",
           "footerFa": "شکل‌های اصلی: let – let – let",
           "footerEn": "Principal parts: let – let – let"
         }
@@ -6075,8 +6075,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-35 فرمان با فعل پایه آمده است، انگلیسی امرِ شش‌شخصی ندارد. ردیف‌های غیرمخاطب فقط ساخت let را نشان می‌دهند. در waste صورت منفی don’t waste آمده است.",
-          "introEn": "At line-35 the command uses a base verb. English has no six-person imperative inflection; non-addressee rows show let constructions. Waste occurs as negative don’t waste.",
+          "introFa": "«And make this desert flower again» با فعلِ پایه مخاطب را صدا می‌زند و you گفته نمی‌شود. انگلیسی برای امر شش شخص ندارد، برای همین ردیف‌های دیگر با let ساخته شده‌اند.",
+          "introEn": "“And make this desert flower again”: a bare verb addresses the listener and leaves you unsaid. English has no six-person imperative, so the other rows are built with let.",
           "footerFa": "شکل‌های اصلی: make – made – made",
           "footerEn": "Principal parts: make – made – made"
         }
@@ -6279,8 +6279,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد: line-9، در run dry معنیِ خشک شدن مطرح است، نه دویدن جسمی. فاعل‌های شخصی در جدول، الگوی صرف را نشان می‌دهند، برای crumble و burn فاعل غیرانسان هم بسیار رایج است.",
-          "introEn": "Evidence: line-9. Run dry is idiomatic becoming dry, not literal running. Personal subjects illustrate agreement; burn and crumble often have nonhuman subjects.",
+          "introFa": "در «I'm missin' you so much» این ing حسِ همین لحظه را می‌آورد، نه عادت. جدول همین ing را با ضمیرهای مختلف می‌آورد تا جای am/is/are روشن شود.",
+          "introEn": "In “I'm missin' you so much” the -ing brings the feel of this moment rather than a habit. The rows pair that -ing with different pronouns so the am/is/are slot stands out.",
           "footerFa": "شکل‌های اصلی: miss – missed – missed",
           "footerEn": "Principal parts: miss – missed – missed"
         }
@@ -6619,8 +6619,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-23 فعل پس از can یا will به شکل پایه آمده است. save در جملهٔ پرسشیِ Won’t you …? آمده، جدول عبارت خبریِ هم‌ساخت را نشان می‌دهد.",
-          "introEn": "At line-23, the verb follows can or will and stays base form. Save occurs in the request Won’t you …?; the table gives the corresponding modal phrase.",
+          "introFa": "در «Won't you save me?» «save» بعد از کمکی آمده و پایه مانده، پس نه s می‌گیرد نه to. ردیف‌های جدول همین الگو را با کمکی‌های دیگر تکرار می‌کنند.",
+          "introEn": "In “Won't you save me?”, save arrives bare after the modal, taking neither -s nor to. The rows repeat that pattern with other modals.",
           "footerFa": "شکل‌های اصلی: save – saved – saved",
           "footerEn": "Principal parts: save – saved – saved"
         }
@@ -6879,8 +6879,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-37 فرمان با فعل پایه آمده است، انگلیسی امرِ شش‌شخصی ندارد. ردیف‌های غیرمخاطب فقط ساخت let را نشان می‌دهند. در waste صورت منفی don’t waste آمده است.",
-          "introEn": "At line-37 the command uses a base verb. English has no six-person imperative inflection; non-addressee rows show let constructions. Waste occurs as negative don’t waste.",
+          "introFa": "«Stick around me, baby, baby, baby, ooh» با فعلِ پایه مخاطب را صدا می‌زند و you گفته نمی‌شود. انگلیسی برای امر شش شخص ندارد، برای همین ردیف‌های دیگر با let ساخته شده‌اند.",
+          "introEn": "“Stick around me, baby, baby, baby, ooh”: a bare verb addresses the listener and leaves you unsaid. English has no six-person imperative, so the other rows are built with let.",
           "footerFa": "شکل‌های اصلی: stick – stuck – stuck",
           "footerEn": "Principal parts: stick – stuck – stuck"
         }
@@ -6991,8 +6991,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-13 فعل پس از can یا will به شکل پایه آمده است. save در جملهٔ پرسشیِ Won’t you …? آمده، جدول عبارت خبریِ هم‌ساخت را نشان می‌دهد.",
-          "introEn": "At line-13, the verb follows can or will and stays base form. Save occurs in the request Won’t you …?; the table gives the corresponding modal phrase.",
+          "introFa": "در «Don't know how I'll survive» «survive» بعد از کمکی آمده و پایه مانده، پس نه s می‌گیرد نه to. ردیف‌های جدول همین الگو را با کمکی‌های دیگر تکرار می‌کنند.",
+          "introEn": "In “Don't know how I'll survive”, survive arrives bare after the modal, taking neither -s nor to. The rows repeat that pattern with other modals.",
           "footerFa": "شکل‌های اصلی: survive – survived – survived",
           "footerEn": "Principal parts: survive – survived – survived"
         }
@@ -7284,8 +7284,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-7، I’ve been wanderin’ مدتِ ادامه‌دار تا اکنون را تصویر می‌کند، کوتاه‌شدن -ing زمان را عوض نمی‌کند.",
-          "introEn": "I’ve been wanderin’ in line-7 evokes an action continuing over a period up to now. Reducing -ing does not change tense.",
+          "introFa": "«Like I've been wanderin' the desert for a thousand days Oh» با «wanderin'» مدت‌ها ادامه داشتن را می‌رساند: از جایی شروع شده و تا همین حالا ادامه دارد. جدول همین have been + ing را با ضمیرهای دیگر می‌آورد.",
+          "introEn": "“Like I've been wanderin' the desert for a thousand days Oh”: the duration sits in wanderin' — it began a while back and still runs now. The rows repeat have been + -ing for the other persons.",
           "footerFa": "wander – wandered – wandered.",
           "footerEn": "Principal parts: wander – wandered – wandered."
         }
@@ -7396,8 +7396,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-39 فرمان با فعل پایه آمده است، انگلیسی امرِ شش‌شخصی ندارد. ردیف‌های غیرمخاطب فقط ساخت let را نشان می‌دهند. در waste صورت منفی don’t waste آمده است.",
-          "introEn": "At line-39 the command uses a base verb. English has no six-person imperative inflection; non-addressee rows show let constructions. Waste occurs as negative don’t waste.",
+          "introFa": "«So hurry, baby, don't waste no more time» با فعلِ پایه مخاطب را صدا می‌زند و you گفته نمی‌شود. انگلیسی برای امر شش شخص ندارد، برای همین ردیف‌های دیگر با let ساخته شده‌اند.",
+          "introEn": "“So hurry, baby, don't waste no more time”: a bare verb addresses the listener and leaves you unsaid. English has no six-person imperative, so the other rows are built with let.",
           "footerFa": "شکل‌های اصلی: waste – wasted – wasted",
           "footerEn": "Principal parts: waste – wasted – wasted"
         }
@@ -7588,8 +7588,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "شاهد: line-20، در run dry معنیِ خشک شدن مطرح است، نه دویدن جسمی. فاعل‌های شخصی در جدول، الگوی صرف را نشان می‌دهند، برای crumble و burn فاعل غیرانسان هم بسیار رایج است.",
-          "introEn": "Evidence: line-20. Run dry is idiomatic becoming dry, not literal running. Personal subjects illustrate agreement; burn and crumble often have nonhuman subjects.",
+          "introFa": "در «My heart is yearning like the ocean that's runnin' dry» این ing حسِ همین لحظه را می‌آورد، نه عادت. جدول همین ing را با ضمیرهای مختلف می‌آورد تا جای am/is/are روشن شود.",
+          "introEn": "In “My heart is yearning like the ocean that's runnin' dry” the -ing brings the feel of this moment rather than a habit. The rows pair that -ing with different pronouns so the am/is/are slot stands out.",
           "footerFa": "شکل‌های اصلی: yearn – yearned – yearned",
           "footerEn": "Principal parts: yearn – yearned – yearned"
         }
@@ -7735,8 +7735,8 @@
             ]
           ],
           "rowHeader": true,
-          "introFa": "در line-24، gonna کوتاه‌شدهٔ going to در ساخت آینده است. در ساخت وجودیِ ترانه، There’s gonna be … داریم، نه حرکت فیزیکی به جایی.",
-          "introEn": "In line-24 gonna reduces going to in a future construction. The lyric uses existential There’s gonna be …, not physical motion.",
+          "introFa": "«There's gonna be a monsoon when you get back to me» آینده را با gonna می‌سازد، همان going to گفتاری. اینجا خبر از چیزی است که در راه است، نه رفتن به جایی.",
+          "introEn": "“There's gonna be a monsoon when you get back to me” builds the future on gonna, the spoken going to. It announces what is on its way, not motion toward a place.",
           "footerFa": "go – went – gone. gonna در نوشتار رسمی به going to باز می‌شود.",
           "footerEn": "Principal parts: go – went – gone. Expand gonna to going to in formal writing."
         }
