@@ -51,3 +51,9 @@ python3 scripts/lyricsync-align.py
 ## بازبینیِ استودیو ۱٫۰٫۴۱
 
 نتیجه: پیاده‌سازی درست، محافظه‌کارانه و سازگار با قرارداد. جزئیات + پنج پیشنهادِ بهبود در `STUDIO_LYRIC_SYNC_IMPORT_FA.md` §۶.
+
+---
+
+## به‌روزرسانی ۲۰۲۶-۱۲-۰۷
+
+شش آهنگ (A Year Without Rain، Come & Get It، It Ain't Me، Kill Em With Kindness، Let Me Get Me، Look At Her Now) را اپراتور در استودیو **دستی** سینک کرده است؛ `sync` از همهٔ سطرهای همان شش فایل حذف شد (۲۷۲ کلید، ۳۲۹ سطر). عددهای بالای این سند پس از این تاریخ معتبر نیستند؛ وضعیتِ جاری **۴۵۴ سطر سینک‌شده از ۸۳۷ (۵۴٪)** است. جزئیات در `STUDIO_LYRIC_SYNC_IMPORT_FA.md` §۷.

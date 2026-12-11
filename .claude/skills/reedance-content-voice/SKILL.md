@@ -94,6 +94,14 @@ Rules for quoting:
 an idiom item fails the Studio schema validator while the text patch still
 "applies", so always run the validator after a batch.
 
+## Vocalizations are written, not described
+
+`ooh`, `oh`, `ah`, `na`, `mm`, `woah`, `yeah`, `da-dum`, `ha`, `hey` stay sounds in
+Persian. Write «اووه»، «اوه»، «آه»، «نا-نا-نا-نا»، «مم»، «وای»، «آره» — with a hyphen
+between syllables, never a ZWNJ. Never «آوای کشیدهٔ اوه» or «آوای ریتمیک نا».
+`translationEn` follows: “Ooh.”, not “Ooh, a sung vocalization.” Full table in
+`drafts/en/01/DRAFT_GENERATION_GUIDE_FA.md` §۷-۱-الف.
+
 And never ship the old template:
 
 > ترجمهٔ کلمه‌به‌کلمه: «…»؛ اما در زبان محاوره به معنی «…» به کار می‌رود، چون …
