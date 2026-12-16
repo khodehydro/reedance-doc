@@ -9545,90 +9545,6 @@
       ]
     },
     {
-      "id": "story-invitation",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "چرا دنیل ابتدا مردد بود؟",
-      "promptEn": "Why was Daniel initially hesitant?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "نگران بود کسی از نقاشی‌هایش خوشش نیاید",
-          "en": "He worried nobody would like his art"
-        },
-        {
-          "id": "o-2",
-          "fa": "مغازه گم شده بود",
-          "en": "The shop was missing"
-        },
-        {
-          "id": "o-3",
-          "fa": "لیا دعوتش نکرده بود",
-          "en": "Leah had not invited him"
-        }
-      ],
-      "correctId": "o-1",
-      "explanationFa": "او کم‌رو بود و از واکنش مردم به هنر خود نگران بود.",
-      "explanationEn": "He was shy and worried about people’s response to his art."
-    },
-    {
-      "id": "story-patience",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "لیا زمانِ نمایش را چگونه تعیین کرد؟",
-      "promptEn": "How did Leah determine when the display would happen?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "او را مجبور کرد همان روز برگزار کند",
-          "en": "She forced him to do it that day"
-        },
-        {
-          "id": "o-2",
-          "fa": "به او اجازه داد تاریخ را انتخاب کند",
-          "en": "She let him choose the date"
-        },
-        {
-          "id": "o-3",
-          "fa": "آن را برای همیشه لغو کرد",
-          "en": "She canceled it forever"
-        }
-      ],
-      "correctId": "o-2",
-      "explanationFa": "لیا صبور است و در داستان می‌گذارد دنیل تاریخ را انتخاب کند.",
-      "explanationEn": "Leah is patient and lets Daniel choose the date."
-    },
-    {
-      "id": "story-ending",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "در پایان دنیل چه گفت؟",
-      "promptEn": "What did Daniel say at the end?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "دیگر هرگز نقاشی نمی‌کند",
-          "en": "He would never paint again"
-        },
-        {
-          "id": "o-2",
-          "fa": "می‌خواهد مغازه را ببندد",
-          "en": "He wanted to close the shop"
-        },
-        {
-          "id": "o-3",
-          "fa": "ماه بعد دوباره می‌آید",
-          "en": "He would return next month"
-        }
-      ],
-      "correctId": "o-3",
-      "explanationFa": "پس از کمک به جمع کردن صندلی‌ها قول می‌دهد ماه بعد برگردد.",
-      "explanationEn": "After helping put the chairs away, he says he will return next month."
-    },
-    {
       "id": "match-feelings",
       "type": "match",
       "skillFa": "تطبیق واژه",
@@ -9750,7 +9666,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "هر وقت آماده شدی، بیا بگیرش"
     },
     {
       "id": "order-waiting",
@@ -9780,7 +9697,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "کل روز، کل شب، آماده می‌مونم"
     },
     {
       "id": "order-yours",
@@ -9810,7 +9728,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "تا ابد مالِ منی"
     },
     {
       "id": "type-know",
@@ -9929,6 +9848,720 @@
       "relatedLexemeIds": [
         "en:patient"
       ]
+    },
+    {
+      "id": "listen-line-8",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-8",
+      "listen": {
+        "lineIds": [
+          "line-8"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:when",
+        "en:be",
+        "en:ready"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "هر وقت آماده شدی، هر وقت آماده شدی",
+      "explanationEn": "When you are ready, when you are ready.",
+      "translationFa": "هر وقت آماده شدی، هر وقت آماده شدی",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "When"
+        },
+        {
+          "id": "part-2",
+          "text": "you're"
+        },
+        {
+          "id": "part-3",
+          "text": "ready,"
+        },
+        {
+          "id": "part-4",
+          "text": "when"
+        },
+        {
+          "id": "part-5",
+          "text": "you're"
+        },
+        {
+          "id": "part-6",
+          "text": "ready"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "But I"
+        },
+        {
+          "id": "extra-2",
+          "text": "I got"
+        }
+      ]
+    },
+    {
+      "id": "say-line-11",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "You ain't gotta worry, it's an open invitation",
+      "minScore": 70,
+      "lineId": "line-11",
+      "relatedLexemeIds": [
+        "en:you",
+        "en:be",
+        "en:have-auxiliary",
+        "en:worry",
+        "en:a",
+        "en:open",
+        "en:invitation"
+      ],
+      "translationFa": "نگران نباش، درش همیشه بازه",
+      "explanationFa": "شکل مخفف «ain't» را سریع و پیوسته بگو؛ صدای حرف دوم کم شنیده می‌شود و تکیه روی واژهٔ مهم جمله است.",
+      "explanationEn": "Say the contraction “ain't” quickly and linked; the second sound is barely heard and the stress falls on the key word."
+    },
+    {
+      "id": "listen-fa-line-14",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-14",
+      "listen": {
+        "lineIds": [
+          "line-14"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:can",
+        "en:stop",
+        "en:because",
+        "en:i",
+        "en:love-verb",
+        "en:it"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Can't stop, because I love it» یعنی «نمی‌تونم جلوی خودمو بگیرم، چون عاشقشم»",
+      "explanationEn": "\"Can't stop, because I love it\" means \"I cannot stop, because I love this feeling.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "نمی‌تونم"
+        },
+        {
+          "id": "part-2",
+          "text": "جلوی"
+        },
+        {
+          "id": "part-3",
+          "text": "خودمو"
+        },
+        {
+          "id": "part-4",
+          "text": "بگیرم،"
+        },
+        {
+          "id": "part-5",
+          "text": "چون"
+        },
+        {
+          "id": "part-6",
+          "text": "عاشقشم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "از پا"
+        },
+        {
+          "id": "extra-2",
+          "text": "که من"
+        }
+      ]
+    },
+    {
+      "id": "word-hate",
+      "type": "choice",
+      "skillFa": "درک واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «hate» در این خط چیست؟",
+      "promptEn": "What does “hate” mean in this line?",
+      "context": "Hate the way I love you",
+      "lineId": "line-15",
+      "relatedLexemeIds": [
+        "en:hate"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "fa": "اما، ولی",
+          "en": "contrasts two ideas"
+        },
+        {
+          "id": "b",
+          "fa": "من",
+          "en": "first-person singular subject"
+        },
+        {
+          "id": "c",
+          "fa": "بیزار بودن، متنفر بودن",
+          "en": "strongly dislike"
+        },
+        {
+          "id": "d",
+          "fa": "در have (got) to: مجبور یا ملزم بودن",
+          "en": "have (got) to: be obliged or required to"
+        }
+      ],
+      "correctId": "c",
+      "explanationFa": "در این خط «hate» یعنی «بیزار بودن، متنفر بودن». «اما، ولی» معنی واژهٔ «but» است.",
+      "explanationEn": "In this line “hate” means “strongly dislike”. “contrasts two ideas” is the meaning of “but”."
+    },
+    {
+      "id": "say-line-17",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "Maybe I'm addicted for life, no lie",
+      "minScore": 70,
+      "lineId": "line-17",
+      "relatedLexemeIds": [
+        "en:maybe",
+        "en:be",
+        "en:addicted",
+        "en:for",
+        "en:life",
+        "en:no",
+        "en:lie"
+      ],
+      "translationFa": "شاید تا آخر عمر معتادش شدم، دروغ نمی‌گم",
+      "explanationFa": "شکل مخفف «I'm» را سریع و پیوسته بگو؛ صدای حرف دوم کم شنیده می‌شود و تکیه روی واژهٔ مهم جمله است.",
+      "explanationEn": "Say the contraction “I'm” quickly and linked; the second sound is barely heard and the stress falls on the key word."
+    },
+    {
+      "id": "dictation-line-19",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-19",
+      "listen": {
+        "lineIds": [
+          "line-19"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:i",
+        "en:get",
+        "en:no",
+        "en:regret"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "I got no regrets — هیچ پشیمونی‌ای ندارم",
+      "explanationEn": "I got no regrets — I have no regrets.",
+      "context": "I got no ____",
+      "translationFa": "هیچ پشیمونی‌ای ندارم",
+      "accepted": [
+        "regrets"
+      ]
+    },
+    {
+      "id": "say-line-21",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "This love ain't finished yet",
+      "minScore": 75,
+      "lineId": "line-21",
+      "relatedLexemeIds": [
+        "en:this",
+        "en:love-noun",
+        "en:be",
+        "en:finished",
+        "en:yet"
+      ],
+      "translationFa": "این عشق هنوز تموم نشده",
+      "explanationFa": "شکل مخفف «ain't» را سریع و پیوسته بگو؛ صدای حرف دوم کم شنیده می‌شود و تکیه روی واژهٔ مهم جمله است.",
+      "explanationEn": "Say the contraction “ain't” quickly and linked; the second sound is barely heard and the stress falls on the key word."
+    },
+    {
+      "id": "listen-line-24",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-24",
+      "listen": {
+        "lineIds": [
+          "line-24"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:when",
+        "en:be",
+        "en:ready",
+        "en:come",
+        "en:and",
+        "en:get",
+        "en:it"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "هر وقت آماده شدی، بیا بگیرش",
+      "explanationEn": "When you are ready, come and accept this love.",
+      "translationFa": "هر وقت آماده شدی، بیا بگیرش",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "When"
+        },
+        {
+          "id": "part-2",
+          "text": "you're"
+        },
+        {
+          "id": "part-3",
+          "text": "ready,"
+        },
+        {
+          "id": "part-4",
+          "text": "come"
+        },
+        {
+          "id": "part-5",
+          "text": "and"
+        },
+        {
+          "id": "part-6",
+          "text": "get"
+        },
+        {
+          "id": "part-7",
+          "text": "it"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "I got"
+        },
+        {
+          "id": "extra-2",
+          "text": "way I"
+        }
+      ]
+    },
+    {
+      "id": "word-want",
+      "type": "choice",
+      "skillFa": "درک واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «want» در این خط چیست؟",
+      "promptEn": "What does “want” mean in this line?",
+      "context": "You got the kind of love that I want, let me get that",
+      "lineId": "line-31",
+      "relatedLexemeIds": [
+        "en:want"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "fa": "خواستن",
+          "en": "desire"
+        },
+        {
+          "id": "b",
+          "fa": "آیا، اگر",
+          "en": "whether"
+        },
+        {
+          "id": "c",
+          "fa": "پشیمانی، حسرت",
+          "en": "sorrow about a past choice"
+        },
+        {
+          "id": "d",
+          "fa": "شب",
+          "en": "the dark part of a day"
+        }
+      ],
+      "correctId": "a",
+      "explanationFa": "در این خط «want» یعنی «خواستن». «آیا، اگر» معنی واژهٔ «if» است.",
+      "explanationEn": "In this line “want” means “desire”. “whether” is the meaning of “if”."
+    },
+    {
+      "id": "listen-fa-line-33",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-33",
+      "listen": {
+        "lineIds": [
+          "line-33"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:and",
+        "en:baby",
+        "en:once",
+        "en:i",
+        "en:get",
+        "en:it",
+        "en:be",
+        "en:yours",
+        "en:no",
+        "en:take-back"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«And baby, once I get it, I'm yours, no take-backs» یعنی «و عزیزم، همین که گرفتمش مالِ توام، دیگه پس گرفتن نداره»",
+      "explanationEn": "\"And baby, once I get it, I'm yours, no take-backs\" means \"And once I receive it, I am devoted to you, my dear; I will not take that promise back.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "و عزیزم،"
+        },
+        {
+          "id": "part-2",
+          "text": "همین که"
+        },
+        {
+          "id": "part-3",
+          "text": "گرفتمش مالِ"
+        },
+        {
+          "id": "part-4",
+          "text": "توام، دیگه"
+        },
+        {
+          "id": "part-5",
+          "text": "پس گرفتن"
+        },
+        {
+          "id": "part-6",
+          "text": "نداره"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "از کنارت"
+        },
+        {
+          "id": "extra-2",
+          "text": "نشون بدم"
+        }
+      ]
+    },
+    {
+      "id": "word-leave",
+      "type": "choice",
+      "skillFa": "درک واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «leave» در این خط چیست؟",
+      "promptEn": "What does “leave” mean in this line?",
+      "context": "Gon' love you for life, I ain't leavin' your side",
+      "lineId": "line-34",
+      "relatedLexemeIds": [
+        "en:leave"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "fa": "مرگ، مجازی: فرسودگی و دردسرِ شدید",
+          "en": "figuratively, severe exhaustion or distress"
+        },
+        {
+          "id": "b",
+          "fa": "ترک کردن، رفتن",
+          "en": "depart"
+        },
+        {
+          "id": "c",
+          "fa": "روز",
+          "en": "a period of twenty-four hours"
+        },
+        {
+          "id": "d",
+          "fa": "دل‌بسته و وابستهٔ شدید، در اصل معتاد",
+          "en": "strongly attached or unable to stop"
+        }
+      ],
+      "correctId": "b",
+      "explanationFa": "در این خط «leave» یعنی «ترک کردن، رفتن». «مرگ، مجازی: فرسودگی و دردسرِ شدید» معنی واژهٔ «death» است.",
+      "explanationEn": "In this line “leave” means “depart”. “figuratively, severe exhaustion or distress” is the meaning of “death”."
+    },
+    {
+      "id": "dictation-line-38",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-38",
+      "listen": {
+        "lineIds": [
+          "line-38"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:be",
+        "en:not",
+        "en:too",
+        "en:shy",
+        "en:to",
+        "en:show",
+        "en:i",
+        "en:love-verb",
+        "en:you"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "I'm not too shy to show I love you — اون‌قدر خجالتی نیستم که نتونم نشون بدم دوستت دارم",
+      "explanationEn": "I'm not too shy to show I love you — I am not too shy to show that I love you.",
+      "context": "I'm not too shy to ____ I love you",
+      "translationFa": "اون‌قدر خجالتی نیستم که نتونم نشون بدم دوستت دارم",
+      "accepted": [
+        "show"
+      ]
+    },
+    {
+      "id": "listen-line-45",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-45",
+      "listen": {
+        "lineIds": [
+          "line-45"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:when",
+        "en:be",
+        "en:ready"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "هر وقت آماده شدی، هر وقت آماده شدی",
+      "explanationEn": "When you are ready, when you are ready.",
+      "translationFa": "هر وقت آماده شدی، هر وقت آماده شدی",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "When"
+        },
+        {
+          "id": "part-2",
+          "text": "you're"
+        },
+        {
+          "id": "part-3",
+          "text": "ready,"
+        },
+        {
+          "id": "part-4",
+          "text": "when"
+        },
+        {
+          "id": "part-5",
+          "text": "you're"
+        },
+        {
+          "id": "part-6",
+          "text": "ready"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "I got"
+        },
+        {
+          "id": "extra-2",
+          "text": "I get"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-51",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-51",
+      "listen": {
+        "lineIds": [
+          "line-51"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:because",
+        "en:you",
+        "en:love-verb",
+        "en:me",
+        "en:so"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Because you love me so» یعنی «چون این‌قدر دوستم داری»",
+      "explanationEn": "\"Because you love me so\" means \"Because you love me so much.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "چون"
+        },
+        {
+          "id": "part-2",
+          "text": "این‌قدر"
+        },
+        {
+          "id": "part-3",
+          "text": "دوستم"
+        },
+        {
+          "id": "part-4",
+          "text": "داری"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "که من"
+        },
+        {
+          "id": "extra-2",
+          "text": "از پا"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-59",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-59",
+      "listen": {
+        "lineIds": [
+          "line-59"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:when",
+        "en:be",
+        "en:ready",
+        "en:come",
+        "en:and",
+        "en:get",
+        "en:it"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "When you're ready, come and get it — هر وقت آماده شدی، بیا بگیرش",
+      "explanationEn": "When you're ready, come and get it — When you are ready, come and accept this love.",
+      "context": "When you're ____, come and get it",
+      "translationFa": "هر وقت آماده شدی، بیا بگیرش",
+      "accepted": [
+        "ready"
+      ]
+    },
+    {
+      "id": "story-invitation",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "چرا دنیل ابتدا مردد بود؟",
+      "promptEn": "Why was Daniel initially hesitant?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "نگران بود کسی از نقاشی‌هایش خوشش نیاید",
+          "en": "He worried nobody would like his art"
+        },
+        {
+          "id": "o-2",
+          "fa": "مغازه گم شده بود",
+          "en": "The shop was missing"
+        },
+        {
+          "id": "o-3",
+          "fa": "لیا دعوتش نکرده بود",
+          "en": "Leah had not invited him"
+        }
+      ],
+      "correctId": "o-1",
+      "explanationFa": "او کم‌رو بود و از واکنش مردم به هنر خود نگران بود.",
+      "explanationEn": "He was shy and worried about people’s response to his art."
+    },
+    {
+      "id": "story-patience",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "لیا زمانِ نمایش را چگونه تعیین کرد؟",
+      "promptEn": "How did Leah determine when the display would happen?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "او را مجبور کرد همان روز برگزار کند",
+          "en": "She forced him to do it that day"
+        },
+        {
+          "id": "o-2",
+          "fa": "به او اجازه داد تاریخ را انتخاب کند",
+          "en": "She let him choose the date"
+        },
+        {
+          "id": "o-3",
+          "fa": "آن را برای همیشه لغو کرد",
+          "en": "She canceled it forever"
+        }
+      ],
+      "correctId": "o-2",
+      "explanationFa": "لیا صبور است و در داستان می‌گذارد دنیل تاریخ را انتخاب کند.",
+      "explanationEn": "Leah is patient and lets Daniel choose the date."
+    },
+    {
+      "id": "story-ending",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "در پایان دنیل چه گفت؟",
+      "promptEn": "What did Daniel say at the end?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "دیگر هرگز نقاشی نمی‌کند",
+          "en": "He would never paint again"
+        },
+        {
+          "id": "o-2",
+          "fa": "می‌خواهد مغازه را ببندد",
+          "en": "He wanted to close the shop"
+        },
+        {
+          "id": "o-3",
+          "fa": "ماه بعد دوباره می‌آید",
+          "en": "He would return next month"
+        }
+      ],
+      "correctId": "o-3",
+      "explanationFa": "پس از کمک به جمع کردن صندلی‌ها قول می‌دهد ماه بعد برگردد.",
+      "explanationEn": "After helping put the chairs away, he says he will return next month."
     }
   ],
   "highlights": {
@@ -12658,6 +13291,1493 @@
         ],
         "scriptFa": "دو خط رو با هم ببین. I'm not too shy to show I love you. و بعد: I love you much too much to hide you. هر دو یه ساختار دارن: too + صفت یا قید + to + فعل. و معنی این ساختار همیشه یه نتیجهٔ منفیه: آن‌قدر … که نمی‌شود. پس I'm too tired to cook یعنی آن‌قدر خسته‌ام که نمی‌تونم آشپزی کنم. و I'm not too shy to show یعنی آن‌قدر خجالتی نیستم که نتونم نشون بدم. دقت کن not کجا نشسته. not روی too اومده و کل ساختار رو مثبت می‌کنه. پس خواننده داره می‌گه من اون‌قدر خجالتی نیستم. خط دوم از این هم جالب‌تره: much too much to hide you. اینجا سه تا much داری. اولی too much رو شدید می‌کنه، دومی خودش much هست، سومی هم اسم. یعنی آن‌قدر زیاد که نمی‌تونم پنهانت کنم. مثال‌های تازه: She's not too proud to say sorry یعنی آن‌قدر مغرور نیست که عذرخواهی نکنه. یا He was too late to catch the bus یعنی آن‌قدر دیر رسید که به اتوبوس نرسید. اشتباه رایج فارسی‌زبان‌ها دو تاست. اول، به جای too از very استفاده می‌کنن. I'm very tired to cook غلطه، چون very نتیجه نمی‌سازه. باید بگی I'm too tired to cook. دوم، به جای to از for استفاده می‌کنن: too late for catch. درستش too late to catch است. یه نکتهٔ ظریف: اگه بعد از صفت اسم بیاد، دیگه to نمی‌آد. مثلاً It's too hot a day یعنی هوا آن‌قدر گرمه که… ولی این ساختار خیلی رسمیه و کمتر استفاده می‌شه. در گفت‌وگو همون too + صفت + to + فعل رو یاد بگیر. جمع‌بندی: too + صفت + to + فعل یعنی «آن‌قدر … که نمی‌شود»، و not این معنی را برمی‌گرداند."
       }
+    ]
+  },
+  "gapFill": {
+    "version": 1,
+    "levels": {
+      "easy": [
+        {
+          "lineId": "line-4",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "regret",
+            "death",
+            "standby"
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "regret",
+            "Maybe",
+            "gonna"
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "regret",
+            "Can't",
+            "leave"
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "regret",
+            "gotta",
+            "yours"
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "regret",
+            "you're",
+            "happily"
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "because",
+            "leavin'",
+            "regrets"
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "patient",
+            "happily",
+            "because"
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "gonna",
+            "worry",
+            "yours"
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "When",
+            "I'll",
+            "it's"
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "gonna",
+            "right",
+            "yours"
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "gonna",
+            "night",
+            "leave"
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            5
+          ],
+          "distractors": [
+            "Hate",
+            "Gon'",
+            "hide"
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "waitin'",
+            "happily",
+            "because"
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "show",
+            "stop",
+            "once"
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "All",
+            "way",
+            "not"
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "for",
+            "I'm",
+            "day"
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "Maybe",
+            "right",
+            "death"
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "regret",
+            "Maybe",
+            "gonna"
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "regret",
+            "death",
+            "patient"
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "regret",
+            "worry",
+            "happily"
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "regret",
+            "happily",
+            "sittin'"
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            3,
+            8
+          ],
+          "distractors": [
+            "open",
+            "baby",
+            "Even"
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "gotta",
+            "ready",
+            "yours"
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            7,
+            9
+          ],
+          "distractors": [
+            "regret",
+            "you're",
+            "ain't"
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            1,
+            7
+          ],
+          "distractors": [
+            "much",
+            "will",
+            "stop"
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            3,
+            9
+          ],
+          "distractors": [
+            "right",
+            "Can't",
+            "leave"
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "addicted",
+            "whenever",
+            "finished"
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "take-back",
+            "take-backs",
+            "whenever"
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            5
+          ],
+          "distractors": [
+            "open",
+            "hide",
+            "Gon'"
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "happily",
+            "standby",
+            "because"
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "night",
+            "leave",
+            "right"
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "regret",
+            "ain't",
+            "death"
+          ]
+        },
+        {
+          "lineId": "line-43",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "regret",
+            "knock",
+            "sittin'"
+          ]
+        },
+        {
+          "lineId": "line-45",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "regret",
+            "because",
+            "leavin'"
+          ]
+        },
+        {
+          "lineId": "line-46",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "regret",
+            "patient",
+            "ain't"
+          ]
+        },
+        {
+          "lineId": "line-48",
+          "tokens": [
+            5
+          ],
+          "distractors": [
+            "ready",
+            "ain't",
+            "right"
+          ]
+        },
+        {
+          "lineId": "line-49",
+          "tokens": [
+            5
+          ],
+          "distractors": [
+            "sittin'",
+            "leavin'",
+            "standby"
+          ]
+        },
+        {
+          "lineId": "line-50",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "Maybe",
+            "ready",
+            "leave"
+          ]
+        },
+        {
+          "lineId": "line-51",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "sittin'",
+            "regrets",
+            "standby"
+          ]
+        },
+        {
+          "lineId": "line-53",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "regret",
+            "knock",
+            "Can't"
+          ]
+        },
+        {
+          "lineId": "line-55",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "regret",
+            "ain't",
+            "Can't"
+          ]
+        },
+        {
+          "lineId": "line-57",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "worry",
+            "death",
+            "knock"
+          ]
+        },
+        {
+          "lineId": "line-58",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "regret",
+            "leave",
+            "Can't"
+          ]
+        },
+        {
+          "lineId": "line-59",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "regret",
+            "waitin'",
+            "death"
+          ]
+        },
+        {
+          "lineId": "line-60",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "regret",
+            "standby",
+            "death"
+          ]
+        },
+        {
+          "lineId": "line-61",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "wait",
+            "want",
+            "Gon'"
+          ]
+        }
+      ],
+      "medium": [
+        {
+          "lineId": "line-4",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "regret",
+            "night",
+            "sittin'"
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "regret",
+            "worry",
+            "regrets"
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            2,
+            5
+          ],
+          "distractors": [
+            "regret",
+            "patient",
+            "sittin'"
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "regret",
+            "sittin'",
+            "right"
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            3,
+            7
+          ],
+          "distractors": [
+            "regret",
+            "you're",
+            "because"
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            2,
+            6
+          ],
+          "distractors": [
+            "standby",
+            "regrets",
+            "waitin'"
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            6,
+            7
+          ],
+          "distractors": [
+            "because",
+            "leavin'",
+            "sittin'"
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "death",
+            "gotta",
+            "right"
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            0,
+            4
+          ],
+          "distractors": [
+            "stop",
+            "wait",
+            "want"
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "worry",
+            "gotta",
+            "ready"
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            0,
+            2
+          ],
+          "distractors": [
+            "ain't",
+            "worry",
+            "Can't"
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            1,
+            5,
+            7
+          ],
+          "distractors": [
+            "yet",
+            "get",
+            "let"
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "Forever",
+            "happily",
+            "patient"
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            1,
+            3,
+            5
+          ],
+          "distractors": [
+            "that",
+            "will",
+            "baby"
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            3,
+            4
+          ],
+          "distractors": [
+            "addicted",
+            "whenever",
+            "standby"
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            3,
+            4
+          ],
+          "distractors": [
+            "whenever",
+            "addicted",
+            "standby"
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "finished",
+            "addicted",
+            "because"
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "regret",
+            "gonna",
+            "worry"
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "regret",
+            "leavin'",
+            "because"
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            2,
+            5
+          ],
+          "distractors": [
+            "regret",
+            "gotta",
+            "night"
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "regret",
+            "worry",
+            "gonna"
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            3,
+            5,
+            6,
+            8
+          ],
+          "distractors": [
+            "much",
+            "will",
+            "stop"
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "gonna",
+            "yours",
+            "Can't"
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            1,
+            7,
+            9
+          ],
+          "distractors": [
+            "right",
+            "ready",
+            "gonna"
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            1,
+            4,
+            7
+          ],
+          "distractors": [
+            "stop",
+            "Hate",
+            "baby"
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            0,
+            3,
+            9
+          ],
+          "distractors": [
+            "that",
+            "mine",
+            "love"
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "finished",
+            "whenever",
+            "addicted"
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            0,
+            2
+          ],
+          "distractors": [
+            "gonna",
+            "Maybe",
+            "Can't"
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            1,
+            5,
+            7
+          ],
+          "distractors": [
+            "But",
+            "for",
+            "die"
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "Forever",
+            "because",
+            "happily"
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "addicted",
+            "finished",
+            "patient"
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "regret",
+            "Maybe",
+            "Can't"
+          ]
+        },
+        {
+          "lineId": "line-43",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "regret",
+            "leave",
+            "knock"
+          ]
+        },
+        {
+          "lineId": "line-45",
+          "tokens": [
+            2,
+            5
+          ],
+          "distractors": [
+            "regret",
+            "Forever",
+            "sittin'"
+          ]
+        },
+        {
+          "lineId": "line-46",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "regret",
+            "regrets",
+            "leave"
+          ]
+        },
+        {
+          "lineId": "line-48",
+          "tokens": [
+            0,
+            5
+          ],
+          "distractors": [
+            "your",
+            "want",
+            "it's"
+          ]
+        },
+        {
+          "lineId": "line-49",
+          "tokens": [
+            2,
+            5
+          ],
+          "distractors": [
+            "baby",
+            "have",
+            "Gon'"
+          ]
+        },
+        {
+          "lineId": "line-50",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "ready",
+            "knock",
+            "right"
+          ]
+        },
+        {
+          "lineId": "line-51",
+          "tokens": [
+            0,
+            2
+          ],
+          "distractors": [
+            "Forever",
+            "happily",
+            "standby"
+          ]
+        },
+        {
+          "lineId": "line-53",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "regret",
+            "Can't",
+            "knock"
+          ]
+        },
+        {
+          "lineId": "line-55",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "regret",
+            "happily",
+            "sittin'"
+          ]
+        },
+        {
+          "lineId": "line-57",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "night",
+            "leave",
+            "Can't"
+          ]
+        },
+        {
+          "lineId": "line-58",
+          "tokens": [
+            2,
+            5
+          ],
+          "distractors": [
+            "regret",
+            "leavin'",
+            "sittin'"
+          ]
+        },
+        {
+          "lineId": "line-59",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "regret",
+            "happily",
+            "patient"
+          ]
+        },
+        {
+          "lineId": "line-60",
+          "tokens": [
+            2,
+            5
+          ],
+          "distractors": [
+            "regret",
+            "regrets",
+            "gotta"
+          ]
+        },
+        {
+          "lineId": "line-61",
+          "tokens": [
+            0,
+            1
+          ],
+          "distractors": [
+            "side",
+            "stop",
+            "once"
+          ]
+        }
+      ],
+      "hard": [
+        {
+          "lineId": "line-4",
+          "tokens": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            1,
+            2,
+            3,
+            7
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            2,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            0,
+            3,
+            6,
+            7
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            0,
+            3
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            0,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            1,
+            2,
+            3,
+            5,
+            7
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            1,
+            3
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            1,
+            2,
+            3,
+            5,
+            7
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            0,
+            1,
+            3,
+            5,
+            6,
+            8,
+            12
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            0,
+            3
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            0,
+            1,
+            2,
+            7,
+            9
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            1,
+            4,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            0,
+            2,
+            3,
+            5,
+            7,
+            9
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            0,
+            1
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            0,
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            1,
+            2,
+            3,
+            5,
+            7
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            1,
+            3
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-43",
+          "tokens": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-45",
+          "tokens": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-46",
+          "tokens": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-48",
+          "tokens": [
+            0,
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-49",
+          "tokens": [
+            0,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-50",
+          "tokens": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-51",
+          "tokens": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-53",
+          "tokens": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-55",
+          "tokens": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-57",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-58",
+          "tokens": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-59",
+          "tokens": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-60",
+          "tokens": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-61",
+          "tokens": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    }
+  },
+  "echo": {
+    "version": 1,
+    "lineIds": [
+      "line-8",
+      "line-12",
+      "line-15",
+      "line-18",
+      "line-20",
+      "line-31",
+      "line-33",
+      "line-36",
+      "line-49",
+      "line-57"
     ]
   }
 }
