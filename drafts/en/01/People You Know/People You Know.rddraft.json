@@ -9017,90 +9017,6 @@
       ]
     },
     {
-      "id": "story-reason",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "چرا مغازه به کمک نیاز داشت؟",
-      "promptEn": "Why did the shop need help?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "آتش و نشتِ آب به آن آسیب زده بود",
-          "en": "Fire and leaking water had damaged it"
-        },
-        {
-          "id": "o-2",
-          "fa": "همهٔ مشتری‌ها گم شده بودند",
-          "en": "All customers were lost"
-        },
-        {
-          "id": "o-3",
-          "fa": "صاحبش سفر تفریحی رفته بود",
-          "en": "Its owner was on holiday"
-        }
-      ],
-      "correctId": "o-1",
-      "explanationFa": "آتشِ کوچک، خاکستر و آبِ لولهٔ شکسته وضعیت مغازه را ساخته‌اند.",
-      "explanationEn": "A small fire, ashes and water from a broken pipe explain the damage."
-    },
-    {
-      "id": "story-apology",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "عمر دربارهٔ حرف‌های قبلی‌اش چه گفت؟",
-      "promptEn": "What did Omar say about his earlier words?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "اصلاً حرفی نزده است",
-          "en": "He had said nothing"
-        },
-        {
-          "id": "o-2",
-          "fa": "می‌داند که حرف‌هایش رنجانده‌اند",
-          "en": "He knows his words caused hurt"
-        },
-        {
-          "id": "o-3",
-          "fa": "همه‌چیز تقصیر لیناست",
-          "en": "Everything is Lina’s fault"
-        }
-      ],
-      "correctId": "o-2",
-      "explanationFa": "او قصدِ آسیب را انکار می‌کند، اما اثرِ واقعیِ حرف‌هایش را می‌پذیرد.",
-      "explanationEn": "He denies intending harm but acknowledges the actual effect of his words."
-    },
-    {
-      "id": "story-gloves",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "دستکشِ اضافه کنار در در پایان چه فرصتی می‌دهد؟",
-      "promptEn": "What opportunity do the extra gloves at the end suggest?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "فروشِ فوریِ مغازه",
-          "en": "An immediate sale of the shop"
-        },
-        {
-          "id": "o-2",
-          "fa": "ممنوعیتِ برگشتن",
-          "en": "A ban on returning"
-        },
-        {
-          "id": "o-3",
-          "fa": "امکانِ برگشتن و ادامهٔ کمک، نه وعدهٔ حلِ همه‌چیز",
-          "en": "A chance to return and help, not a promise everything is solved"
-        }
-      ],
-      "correctId": "o-3",
-      "explanationFa": "لینا دستکش می‌گذارد و روایت می‌گوید این قول نیست، اما شروع است.",
-      "explanationEn": "Lina leaves gloves; the narration calls it a start, not a promise."
-    },
-    {
       "id": "match-feelings",
       "type": "match",
       "skillFa": "تطبیق واژه",
@@ -9222,7 +9138,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "قبلاً نزدیک بودیم، ولی آدم‌ها می‌تونن دور بشن"
     },
     {
       "id": "order-limit",
@@ -9252,7 +9169,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "هیچ‌وقت نمی‌فهمم کِی دیگه بسه"
     },
     {
       "id": "order-water",
@@ -9282,7 +9200,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "مثل آب از توی من رد می‌شدی"
     },
     {
       "id": "type-take",
@@ -9401,6 +9320,705 @@
       "relatedLexemeIds": [
         "en:far"
       ]
+    },
+    {
+      "id": "say-line-1",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "You were runnin' through me like water",
+      "minScore": 70,
+      "lineId": "line-1",
+      "relatedLexemeIds": [
+        "en:you",
+        "en:be",
+        "en:run",
+        "en:through",
+        "en:me",
+        "en:like",
+        "en:water"
+      ],
+      "translationFa": "مثل آب از توی من رد می‌شدی",
+      "explanationFa": "جمله را روان و پیوسته بگو؛ تکیه روی «runnin'» است و بقیهٔ واژه‌ها کوتاه و نرم می‌آیند.",
+      "explanationEn": "Say the line smoothly and linked; stress “runnin'” and keep the other words short and light."
+    },
+    {
+      "id": "listen-line-4",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-4",
+      "listen": {
+        "lineIds": [
+          "line-4"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:so",
+        "en:how",
+        "en:it",
+        "en:feel",
+        "en:to",
+        "en:be",
+        "en:on",
+        "en:the",
+        "en:other",
+        "en:side"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "خب، اون طرفِ ماجرا بودن چه حسی داره؟",
+      "explanationEn": "So how does it feel to be on the other side of this relationship?",
+      "translationFa": "خب، اون طرفِ ماجرا بودن چه حسی داره؟",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "So"
+        },
+        {
+          "id": "part-2",
+          "text": "how’s"
+        },
+        {
+          "id": "part-3",
+          "text": "it"
+        },
+        {
+          "id": "part-4",
+          "text": "feel"
+        },
+        {
+          "id": "part-5",
+          "text": "to"
+        },
+        {
+          "id": "part-6",
+          "text": "be"
+        },
+        {
+          "id": "part-7",
+          "text": "on"
+        },
+        {
+          "id": "part-8",
+          "text": "the"
+        },
+        {
+          "id": "part-9",
+          "text": "other"
+        },
+        {
+          "id": "part-10",
+          "text": "side?"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "to be"
+        },
+        {
+          "id": "extra-2",
+          "text": "can go"
+        }
+      ]
+    },
+    {
+      "id": "word-many",
+      "type": "choice",
+      "skillFa": "درک واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «many» در این خط چیست؟",
+      "promptEn": "What does “many” mean in this line?",
+      "context": "So many wasted Wasted",
+      "lineId": "line-5",
+      "relatedLexemeIds": [
+        "en:many"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "fa": "بسیار، تعداد زیاد",
+          "en": "a large number"
+        },
+        {
+          "id": "b",
+          "fa": "از، از مبدأِ",
+          "en": "starting at or leaving"
+        },
+        {
+          "id": "c",
+          "fa": "جاری شدن، دویدن",
+          "en": "flow"
+        },
+        {
+          "id": "d",
+          "fa": "شخص، آدم",
+          "en": "a human being"
+        }
+      ],
+      "correctId": "a",
+      "explanationFa": "در این خط «many» یعنی «بسیار، تعداد زیاد». «از، از مبدأِ» معنی واژهٔ «from» است.",
+      "explanationEn": "In this line “many” means “a large number”. “starting at or leaving” is the meaning of “from”."
+    },
+    {
+      "id": "say-line-7",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "I still can taste it Taste it",
+      "minScore": 70,
+      "lineId": "line-7",
+      "relatedLexemeIds": [
+        "en:i",
+        "en:still",
+        "en:can",
+        "en:taste",
+        "en:it"
+      ],
+      "translationFa": "هنوز مزه‌ش زیر زبونمه، مزه‌ش",
+      "explanationFa": "جمله را روان و پیوسته بگو؛ تکیه روی «still» است و بقیهٔ واژه‌ها کوتاه و نرم می‌آیند.",
+      "explanationEn": "Say the line smoothly and linked; stress “still” and keep the other words short and light."
+    },
+    {
+      "id": "listen-fa-line-11",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-11",
+      "listen": {
+        "lineIds": [
+          "line-11"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:and",
+        "en:what",
+        "en:hurt",
+        "en:the",
+        "en:much",
+        "en:be",
+        "en:person",
+        "en:can",
+        "en:go"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«And what hurts the most is people can go» یعنی «و بیشتر از همه این درد داره که آدم‌ها می‌تونن دور بشن»",
+      "explanationEn": "\"And what hurts the most is people can go\" means \"And the most painful thing is that people can change\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "و بیشتر"
+        },
+        {
+          "id": "part-2",
+          "text": "از همه"
+        },
+        {
+          "id": "part-3",
+          "text": "این درد"
+        },
+        {
+          "id": "part-4",
+          "text": "داره که"
+        },
+        {
+          "id": "part-5",
+          "text": "آدم‌ها می‌تونن"
+        },
+        {
+          "id": "part-6",
+          "text": "دور بشن"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "حالا اون"
+        },
+        {
+          "id": "extra-2",
+          "text": "اون طرفِ"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-17",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-17",
+      "listen": {
+        "lineIds": [
+          "line-17"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:when",
+        "en:it",
+        "en:be",
+        "en:good",
+        "en:we",
+        "en:on",
+        "en:fire"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "When it was good, we were on fire — وقتی خوب بود، آتیش بودیم",
+      "explanationEn": "When it was good, we were on fire — When things were good, our connection was full of passion and energy.",
+      "context": "When it was ____, we were on fire",
+      "translationFa": "وقتی خوب بود، آتیش بودیم",
+      "accepted": [
+        "good"
+      ]
+    },
+    {
+      "id": "say-line-20",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "I never know when enough is enough",
+      "minScore": 70,
+      "lineId": "line-20",
+      "relatedLexemeIds": [
+        "en:i",
+        "en:never",
+        "en:know",
+        "en:when",
+        "en:enough",
+        "en:be"
+      ],
+      "translationFa": "هیچ‌وقت نمی‌فهمم کِی دیگه بسه",
+      "explanationFa": "جمله را روان و پیوسته بگو؛ تکیه روی «enough» است و بقیهٔ واژه‌ها کوتاه و نرم می‌آیند.",
+      "explanationEn": "Say the line smoothly and linked; stress “enough” and keep the other words short and light."
+    },
+    {
+      "id": "listen-line-24",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-24",
+      "listen": {
+        "lineIds": [
+          "line-24"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:i",
+        "en:hate",
+        "en:it",
+        "en:wish",
+        "en:can",
+        "en:take",
+        "en:back",
+        "en:because"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "بدم می‌آد، کاش می‌تونستم پسش بگیرم، چون",
+      "explanationEn": "I hate this feeling and wish I could undo or reclaim that time, because…",
+      "translationFa": "بدم می‌آد، کاش می‌تونستم پسش بگیرم، چون",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "I"
+        },
+        {
+          "id": "part-2",
+          "text": "hate"
+        },
+        {
+          "id": "part-3",
+          "text": "it,"
+        },
+        {
+          "id": "part-4",
+          "text": "wish"
+        },
+        {
+          "id": "part-5",
+          "text": "I"
+        },
+        {
+          "id": "part-6",
+          "text": "could"
+        },
+        {
+          "id": "part-7",
+          "text": "take"
+        },
+        {
+          "id": "part-8",
+          "text": "it"
+        },
+        {
+          "id": "part-9",
+          "text": "back"
+        },
+        {
+          "id": "part-10",
+          "text": "'cause"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "be on"
+        },
+        {
+          "id": "extra-2",
+          "text": "to be"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-31",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-31",
+      "listen": {
+        "lineIds": [
+          "line-31"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:and",
+        "en:what",
+        "en:hurt",
+        "en:the",
+        "en:much",
+        "en:be",
+        "en:person",
+        "en:can",
+        "en:go"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«And what hurts the most is people can go» یعنی «و بیشتر از همه این درد داره که آدم‌ها می‌تونن دور بشن»",
+      "explanationEn": "\"And what hurts the most is people can go\" means \"And the most painful thing is that people can change\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "و بیشتر"
+        },
+        {
+          "id": "part-2",
+          "text": "از همه"
+        },
+        {
+          "id": "part-3",
+          "text": "این درد"
+        },
+        {
+          "id": "part-4",
+          "text": "داره که"
+        },
+        {
+          "id": "part-5",
+          "text": "آدم‌ها می‌تونن"
+        },
+        {
+          "id": "part-6",
+          "text": "دور بشن"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "داره منو"
+        },
+        {
+          "id": "extra-2",
+          "text": "درد داره"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-37",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-37",
+      "listen": {
+        "lineIds": [
+          "line-37"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Da-da-dum-dum, da-da-da-dum — دا-دا-دام-دام، دا-دا-دا-دام",
+      "explanationEn": "Da-da-dum-dum, da-da-da-dum — Da-da-dum-dum, da-da-da-dum.",
+      "context": "____, da-da-da-dum",
+      "translationFa": "دا-دا-دام-دام، دا-دا-دا-دام",
+      "accepted": [
+        "Da-da-dum-dum"
+      ]
+    },
+    {
+      "id": "listen-line-44",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-44",
+      "listen": {
+        "lineIds": [
+          "line-44"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:from",
+        "en:person",
+        "en:you",
+        "en:know",
+        "en:to",
+        "en:do-auxiliary"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "از آدم‌هایی که می‌شناسی به آدم‌هایی که دیگه نمی‌شناسی",
+      "explanationEn": "from someone familiar to someone you no longer know.",
+      "translationFa": "از آدم‌هایی که می‌شناسی به آدم‌هایی که دیگه نمی‌شناسی",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "From"
+        },
+        {
+          "id": "part-2",
+          "text": "people"
+        },
+        {
+          "id": "part-3",
+          "text": "you"
+        },
+        {
+          "id": "part-4",
+          "text": "know"
+        },
+        {
+          "id": "part-5",
+          "text": "to"
+        },
+        {
+          "id": "part-6",
+          "text": "people"
+        },
+        {
+          "id": "part-7",
+          "text": "you"
+        },
+        {
+          "id": "part-8",
+          "text": "don't"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "be on"
+        },
+        {
+          "id": "extra-2",
+          "text": "to be"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-51",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-51",
+      "listen": {
+        "lineIds": [
+          "line-51"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:from",
+        "en:person",
+        "en:you",
+        "en:know",
+        "en:to",
+        "en:do-auxiliary"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«From people you know to people you don't» یعنی «از آدم‌هایی که می‌شناسی به آدم‌هایی که دیگه نمی‌شناسی»",
+      "explanationEn": "\"From people you know to people you don't\" means \"From familiar people to strangers.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "از"
+        },
+        {
+          "id": "part-2",
+          "text": "آدم‌هایی"
+        },
+        {
+          "id": "part-3",
+          "text": "که"
+        },
+        {
+          "id": "part-4",
+          "text": "می‌شناسی"
+        },
+        {
+          "id": "part-5",
+          "text": "به"
+        },
+        {
+          "id": "part-6",
+          "text": "آدم‌هایی"
+        },
+        {
+          "id": "part-7",
+          "text": "که"
+        },
+        {
+          "id": "part-8",
+          "text": "دیگه"
+        },
+        {
+          "id": "part-9",
+          "text": "نمی‌شناسی"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "و خاک"
+        },
+        {
+          "id": "extra-2",
+          "text": "من رد"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-57",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-57",
+      "listen": {
+        "lineIds": [
+          "line-57"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:from",
+        "en:person",
+        "en:you",
+        "en:know",
+        "en:to",
+        "en:do-auxiliary"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "From people you know to people you don't — از آدم‌هایی که می‌شناسی به آدم‌هایی که دیگه نمی‌شناسی",
+      "explanationEn": "From people you know to people you don't — From familiar people to strangers.",
+      "context": "From ____ you know to people you don't",
+      "translationFa": "از آدم‌هایی که می‌شناسی به آدم‌هایی که دیگه نمی‌شناسی",
+      "accepted": [
+        "people"
+      ]
+    },
+    {
+      "id": "story-reason",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "چرا مغازه به کمک نیاز داشت؟",
+      "promptEn": "Why did the shop need help?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "آتش و نشتِ آب به آن آسیب زده بود",
+          "en": "Fire and leaking water had damaged it"
+        },
+        {
+          "id": "o-2",
+          "fa": "همهٔ مشتری‌ها گم شده بودند",
+          "en": "All customers were lost"
+        },
+        {
+          "id": "o-3",
+          "fa": "صاحبش سفر تفریحی رفته بود",
+          "en": "Its owner was on holiday"
+        }
+      ],
+      "correctId": "o-1",
+      "explanationFa": "آتشِ کوچک، خاکستر و آبِ لولهٔ شکسته وضعیت مغازه را ساخته‌اند.",
+      "explanationEn": "A small fire, ashes and water from a broken pipe explain the damage."
+    },
+    {
+      "id": "story-apology",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "عمر دربارهٔ حرف‌های قبلی‌اش چه گفت؟",
+      "promptEn": "What did Omar say about his earlier words?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "اصلاً حرفی نزده است",
+          "en": "He had said nothing"
+        },
+        {
+          "id": "o-2",
+          "fa": "می‌داند که حرف‌هایش رنجانده‌اند",
+          "en": "He knows his words caused hurt"
+        },
+        {
+          "id": "o-3",
+          "fa": "همه‌چیز تقصیر لیناست",
+          "en": "Everything is Lina’s fault"
+        }
+      ],
+      "correctId": "o-2",
+      "explanationFa": "او قصدِ آسیب را انکار می‌کند، اما اثرِ واقعیِ حرف‌هایش را می‌پذیرد.",
+      "explanationEn": "He denies intending harm but acknowledges the actual effect of his words."
+    },
+    {
+      "id": "story-gloves",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "دستکشِ اضافه کنار در در پایان چه فرصتی می‌دهد؟",
+      "promptEn": "What opportunity do the extra gloves at the end suggest?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "فروشِ فوریِ مغازه",
+          "en": "An immediate sale of the shop"
+        },
+        {
+          "id": "o-2",
+          "fa": "ممنوعیتِ برگشتن",
+          "en": "A ban on returning"
+        },
+        {
+          "id": "o-3",
+          "fa": "امکانِ برگشتن و ادامهٔ کمک، نه وعدهٔ حلِ همه‌چیز",
+          "en": "A chance to return and help, not a promise everything is solved"
+        }
+      ],
+      "correctId": "o-3",
+      "explanationFa": "لینا دستکش می‌گذارد و روایت می‌گوید این قول نیست، اما شروع است.",
+      "explanationEn": "Lina leaves gloves; the narration calls it a start, not a promise."
     }
   ],
   "highlights": {
@@ -12071,6 +12689,1919 @@
         ],
         "scriptFa": "خطِ And what hurts the most is people can go رو ببین. این جمله یه ساختارِ تأکیدی داره که خیلی به کار می‌آد. what اینجا یعنی «آن چیز که»، نه «چه چیزی». پس جمله دو نیمه داره: نیمهٔ اول می‌گه آن چیز که بیشتر از همه درد می‌ده، و نیمهٔ دوم می‌گه اون چیز چیه. و اون چیز اینه: people can go. پس معنی کل خط: آنچه بیشتر از همه درد می‌ده این است که آدم‌ها می‌تونن برن. دقت کن is بعد از the most می‌آد و جمله رو به هم وصل می‌کنه. مثال‌های تازه: What hurts the most is the silence یعنی آنچه بیشتر از همه درد می‌ده سکوته. یا What I love most is the ending یعنی چیزی که بیشتر از همه دوست دارم پایانشه. یا What matters most is your health یعنی چیزی که بیشتر از همه مهمه سلامتیته. ببین که در همه‌شون یه نکته رو از بقیه جدا می‌کنی و روش تأکید می‌کنی. این ساختار توی مکالمه خیلی مفیده، چون می‌تونی نظرت رو دقیق و محکم بگی. اشتباه رایج فارسی‌زبان‌ها اینه که what رو پرسشی می‌گیرن و جمله رو با علامت سؤال می‌خونن. ولی این یه جملهٔ خبریه. یه نکتهٔ ظریف: the most بالاترین درجهٔ مقایسه است. پس اینجا از بین همهٔ دردها، یکی رو انتخاب می‌کنه. و همین انتخاب، حسِ صراحت و صداقت رو می‌سازه. یه مثال سوم هم برای مکالمه: What I need most is a break یعنی چیزی که بیشتر از همه لازم دارم یه استراحته. پس این ساختار فقط مالِ آهنگ نیست؛ توی گفت‌وگوی روزمره هم دقیق و روشنه. جمع‌بندی: what در این ساختار یعنی «آن چیز که» و the most بالاترین درجهٔ مقایسه را می‌آورد."
       }
+    ]
+  },
+  "gapFill": {
+    "version": 1,
+    "levels": {
+      "easy": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "hurts",
+            "still",
+            "These"
+          ]
+        },
+        {
+          "lineId": "line-2",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "through",
+            "farther",
+            "because"
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "feeling's",
+            "feeling",
+            "runnin'"
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            8,
+            9
+          ],
+          "distractors": [
+            "never",
+            "hurts",
+            "don't"
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "dust",
+            "feel",
+            "were"
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "higher",
+            "people",
+            "'cause"
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "don't",
+            "hurts",
+            "water"
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            3,
+            5
+          ],
+          "distractors": [
+            "much",
+            "When",
+            "with"
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "always",
+            "'cause",
+            "Nights"
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "wasted",
+            "Nights",
+            "person"
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "other",
+            "could",
+            "still"
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "enough",
+            "person",
+            "'cause"
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "always",
+            "enough",
+            "higher"
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "always",
+            "enough",
+            "wasted"
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "leave",
+            "still",
+            "don't"
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "'cause",
+            "higher",
+            "wasted"
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "want",
+            "hate",
+            "take"
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "feeling's",
+            "da-da-dum",
+            "couldn't"
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "person",
+            "enough",
+            "wasted"
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "'cause",
+            "person",
+            "people"
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "with",
+            "days",
+            "take"
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "always",
+            "'cause",
+            "people"
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "night",
+            "close",
+            "ashes"
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            3,
+            5
+          ],
+          "distractors": [
+            "were",
+            "with",
+            "side"
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "Nights",
+            "always",
+            "higher"
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "enough",
+            "wasted",
+            "person"
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "ashes",
+            "don't",
+            "taste"
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "enough",
+            "wasted",
+            "higher"
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "wasted",
+            "Nights",
+            "always"
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "Nights",
+            "enough",
+            "wasted"
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "wanna",
+            "ashes",
+            "still"
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "Nights",
+            "always",
+            "'cause"
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "Da-da-dum-dum",
+            "da-da-da-dum",
+            "breathin'"
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "Dum-dum-dum",
+            "da-da-dum-dum-dum",
+            "feeling's"
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "Nights",
+            "enough",
+            "wasted"
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "Da-da-dum-dum",
+            "da-da-da-dum",
+            "breathin'"
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "da-da-dum-dum-dum",
+            "Dum-dum-dum",
+            "da-da-dum"
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "Nights",
+            "wasted",
+            "higher"
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "Nights",
+            "higher",
+            "enough"
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "person",
+            "'cause",
+            "Nights"
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "enough",
+            "person",
+            "'cause"
+          ]
+        },
+        {
+          "lineId": "line-42",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "enough",
+            "higher",
+            "Nights"
+          ]
+        },
+        {
+          "lineId": "line-43",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "close",
+            "still",
+            "other"
+          ]
+        },
+        {
+          "lineId": "line-44",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "person",
+            "enough",
+            "'cause"
+          ]
+        },
+        {
+          "lineId": "line-45",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "'cause",
+            "higher",
+            "always"
+          ]
+        },
+        {
+          "lineId": "line-46",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "Nights",
+            "'cause",
+            "person"
+          ]
+        },
+        {
+          "lineId": "line-47",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "These",
+            "close",
+            "still"
+          ]
+        },
+        {
+          "lineId": "line-48",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "always",
+            "person",
+            "wasted"
+          ]
+        },
+        {
+          "lineId": "line-49",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "Da-da-dum-dum",
+            "da-da-da-dum",
+            "da-da-dum"
+          ]
+        },
+        {
+          "lineId": "line-50",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "da-da-da-dum",
+            "da-da-dum-dum-dum",
+            "Dum-dum-dum"
+          ]
+        },
+        {
+          "lineId": "line-51",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "always",
+            "'cause",
+            "person"
+          ]
+        },
+        {
+          "lineId": "line-52",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "Da-da-dum-dum",
+            "da-da-da-dum",
+            "feeling's"
+          ]
+        },
+        {
+          "lineId": "line-53",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "da-da-da-dum",
+            "da-da-dum-dum-dum",
+            "Dum-dum-dum"
+          ]
+        },
+        {
+          "lineId": "line-54",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "wasted",
+            "Nights",
+            "'cause"
+          ]
+        },
+        {
+          "lineId": "line-55",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "Da-da-dum-dum",
+            "da-da-da-dum",
+            "breathin'"
+          ]
+        },
+        {
+          "lineId": "line-56",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "da-da-da-dum",
+            "da-da-dum-dum-dum",
+            "Dum-dum-dum"
+          ]
+        },
+        {
+          "lineId": "line-57",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "enough",
+            "'cause",
+            "Nights"
+          ]
+        },
+        {
+          "lineId": "line-58",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "Da-da-dum-dum",
+            "da-da-da-dum",
+            "da-da-dum"
+          ]
+        },
+        {
+          "lineId": "line-59",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "da-da-da-dum",
+            "Dum-dum-dum",
+            "da-da-dum-dum-dum"
+          ]
+        },
+        {
+          "lineId": "line-60",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "higher",
+            "wasted",
+            "person"
+          ]
+        }
+      ],
+      "medium": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            3,
+            6
+          ],
+          "distractors": [
+            "leavin'",
+            "breathe",
+            "because"
+          ]
+        },
+        {
+          "lineId": "line-2",
+          "tokens": [
+            2,
+            3
+          ],
+          "distractors": [
+            "da-da-dum",
+            "breathin'",
+            "couldn't"
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            3,
+            5
+          ],
+          "distractors": [
+            "feeling's",
+            "feeling",
+            "da-da-dum"
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            1,
+            8,
+            9
+          ],
+          "distractors": [
+            "night",
+            "close",
+            "ashes"
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "much",
+            "dust",
+            "days"
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            0,
+            2
+          ],
+          "distractors": [
+            "people",
+            "person",
+            "enough"
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "how’s",
+            "night",
+            "wanna"
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            3,
+            5,
+            9
+          ],
+          "distractors": [
+            "with",
+            "like",
+            "dust"
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            1,
+            4,
+            6
+          ],
+          "distractors": [
+            "were",
+            "When",
+            "know"
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "higher",
+            "Nights",
+            "person"
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            1,
+            2,
+            6
+          ],
+          "distractors": [
+            "many",
+            "high",
+            "days"
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "'cause",
+            "always",
+            "Nights"
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            1,
+            4,
+            6
+          ],
+          "distractors": [
+            "high",
+            "side",
+            "want"
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "higher",
+            "enough",
+            "Nights"
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            1,
+            2,
+            6
+          ],
+          "distractors": [
+            "back",
+            "want",
+            "side"
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "higher",
+            "enough",
+            "'cause"
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            0,
+            3
+          ],
+          "distractors": [
+            "like",
+            "feel",
+            "used"
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            2,
+            3
+          ],
+          "distractors": [
+            "da-da-dum",
+            "feeling's",
+            "couldn't"
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "'cause",
+            "wasted",
+            "people"
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            4,
+            6
+          ],
+          "distractors": [
+            "higher",
+            "wasted",
+            "'cause"
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "take",
+            "dust",
+            "back"
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            0,
+            2
+          ],
+          "distractors": [
+            "always",
+            "enough",
+            "wasted"
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "wanna",
+            "never",
+            "ashes"
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            3,
+            5,
+            9
+          ],
+          "distractors": [
+            "much",
+            "dust",
+            "good"
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            1,
+            4,
+            6
+          ],
+          "distractors": [
+            "want",
+            "side",
+            "high"
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "wasted",
+            "Nights",
+            "higher"
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            1,
+            2,
+            6
+          ],
+          "distractors": [
+            "good",
+            "hate",
+            "know"
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "higher",
+            "always",
+            "person"
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            1,
+            4,
+            6
+          ],
+          "distractors": [
+            "most",
+            "From",
+            "like"
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "enough",
+            "wasted",
+            "person"
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            1,
+            2,
+            6
+          ],
+          "distractors": [
+            "From",
+            "wish",
+            "much"
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "person",
+            "always",
+            "'cause"
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "Da-da-dum-dum",
+            "da-da-da-dum",
+            "breathin'"
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "Dum-dum-dum",
+            "da-da-dum-dum-dum",
+            "da-da-dum"
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "higher",
+            "Nights",
+            "enough"
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "Da-da-dum-dum",
+            "da-da-da-dum",
+            "breathin'"
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "da-da-dum-dum-dum",
+            "Dum-dum-dum",
+            "da-da-dum"
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "higher",
+            "Nights",
+            "always"
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "always",
+            "'cause",
+            "higher"
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "enough",
+            "'cause",
+            "higher"
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            1,
+            4,
+            6
+          ],
+          "distractors": [
+            "When",
+            "wish",
+            "From"
+          ]
+        },
+        {
+          "lineId": "line-42",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "higher",
+            "'cause",
+            "always"
+          ]
+        },
+        {
+          "lineId": "line-43",
+          "tokens": [
+            1,
+            2,
+            6
+          ],
+          "distractors": [
+            "wish",
+            "many",
+            "From"
+          ]
+        },
+        {
+          "lineId": "line-44",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "higher",
+            "wasted",
+            "Nights"
+          ]
+        },
+        {
+          "lineId": "line-45",
+          "tokens": [
+            1,
+            4,
+            6
+          ],
+          "distractors": [
+            "wish",
+            "know",
+            "back"
+          ]
+        },
+        {
+          "lineId": "line-46",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "'cause",
+            "person",
+            "enough"
+          ]
+        },
+        {
+          "lineId": "line-47",
+          "tokens": [
+            1,
+            2,
+            6
+          ],
+          "distractors": [
+            "When",
+            "side",
+            "fire"
+          ]
+        },
+        {
+          "lineId": "line-48",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "'cause",
+            "enough",
+            "wasted"
+          ]
+        },
+        {
+          "lineId": "line-49",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "Da-da-dum-dum",
+            "da-da-da-dum",
+            "breathin'"
+          ]
+        },
+        {
+          "lineId": "line-50",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "da-da-da-dum",
+            "Dum-dum-dum",
+            "da-da-dum-dum-dum"
+          ]
+        },
+        {
+          "lineId": "line-51",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "Nights",
+            "person",
+            "higher"
+          ]
+        },
+        {
+          "lineId": "line-52",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "Da-da-dum-dum",
+            "da-da-da-dum",
+            "breathin'"
+          ]
+        },
+        {
+          "lineId": "line-53",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "da-da-da-dum",
+            "Dum-dum-dum",
+            "da-da-dum-dum-dum"
+          ]
+        },
+        {
+          "lineId": "line-54",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "Nights",
+            "enough",
+            "always"
+          ]
+        },
+        {
+          "lineId": "line-55",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "Da-da-dum-dum",
+            "da-da-da-dum",
+            "feeling's"
+          ]
+        },
+        {
+          "lineId": "line-56",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "da-da-da-dum",
+            "Dum-dum-dum",
+            "da-da-dum-dum-dum"
+          ]
+        },
+        {
+          "lineId": "line-57",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "person",
+            "Nights",
+            "enough"
+          ]
+        },
+        {
+          "lineId": "line-58",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "Da-da-dum-dum",
+            "da-da-da-dum",
+            "breathin'"
+          ]
+        },
+        {
+          "lineId": "line-59",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "da-da-da-dum",
+            "da-da-dum-dum-dum",
+            "Dum-dum-dum"
+          ]
+        },
+        {
+          "lineId": "line-60",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "enough",
+            "person",
+            "Nights"
+          ]
+        }
+      ],
+      "hard": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            1,
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "lineId": "line-2",
+          "tokens": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            0,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            1,
+            3,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            1,
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            1,
+            3,
+            5,
+            6,
+            9
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            1,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            0,
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            0,
+            1,
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            0,
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            1,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            0,
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            0,
+            1,
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            0,
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            0,
+            3,
+            5,
+            7
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            1,
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            1,
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            1,
+            3,
+            5,
+            6,
+            9
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            1,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            0,
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            0,
+            1,
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            0,
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            1,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            0,
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            0,
+            1,
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            0,
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            1
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            0
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            1
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            0
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            0,
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            0,
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            1,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "lineId": "line-42",
+          "tokens": [
+            0,
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-43",
+          "tokens": [
+            0,
+            1,
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-44",
+          "tokens": [
+            0,
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-45",
+          "tokens": [
+            1,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "lineId": "line-46",
+          "tokens": [
+            0,
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-47",
+          "tokens": [
+            0,
+            1,
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-48",
+          "tokens": [
+            0,
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-49",
+          "tokens": [
+            1
+          ]
+        },
+        {
+          "lineId": "line-50",
+          "tokens": [
+            0
+          ]
+        },
+        {
+          "lineId": "line-51",
+          "tokens": [
+            0,
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-52",
+          "tokens": [
+            1
+          ]
+        },
+        {
+          "lineId": "line-53",
+          "tokens": [
+            0
+          ]
+        },
+        {
+          "lineId": "line-54",
+          "tokens": [
+            0,
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-55",
+          "tokens": [
+            1
+          ]
+        },
+        {
+          "lineId": "line-56",
+          "tokens": [
+            0
+          ]
+        },
+        {
+          "lineId": "line-57",
+          "tokens": [
+            0,
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-58",
+          "tokens": [
+            1
+          ]
+        },
+        {
+          "lineId": "line-59",
+          "tokens": [
+            0
+          ]
+        },
+        {
+          "lineId": "line-60",
+          "tokens": [
+            0,
+            1,
+            3,
+            5
+          ]
+        }
+      ]
+    }
+  },
+  "echo": {
+    "version": 1,
+    "lineIds": [
+      "line-1",
+      "line-3",
+      "line-5",
+      "line-6",
+      "line-8",
+      "line-9",
+      "line-11",
+      "line-18",
+      "line-19",
+      "line-35"
     ]
   }
 }
