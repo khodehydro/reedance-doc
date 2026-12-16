@@ -9294,105 +9294,6 @@
       ]
     },
     {
-      "id": "story-check-1",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "چرا لیلا به کلاس رفت؟",
-      "promptEn": "Why did Leila go to the class?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "برای فاصله گرفتن از فشارِ کار",
-          "en": "To step away from work pressure"
-        },
-        {
-          "id": "o-2",
-          "fa": "برای مسابقهٔ حرفه‌ای",
-          "en": "For a professional contest"
-        },
-        {
-          "id": "o-3",
-          "fa": "برای خریدِ لباس",
-          "en": "To buy clothes"
-        },
-        {
-          "id": "o-4",
-          "fa": "برای فیلم‌برداری",
-          "en": "To film a video"
-        }
-      ],
-      "correctId": "o-1",
-      "explanationFa": "پس از اضافه‌کاری به شبی متفاوت نیاز داشت.",
-      "explanationEn": "After overtime she needed a different evening."
-    },
-    {
-      "id": "story-check-2",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "چه چیزی کمک کرد بدونِ ترس شرکت کند؟",
-      "promptEn": "What helped her participate without fear?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "امتیازدهیِ دقیق",
-          "en": "Strict scoring"
-        },
-        {
-          "id": "o-2",
-          "fa": "نبودِ رقابت و دوربین",
-          "en": "No competition or cameras"
-        },
-        {
-          "id": "o-3",
-          "fa": "آزمونِ نهایی",
-          "en": "A final exam"
-        },
-        {
-          "id": "o-4",
-          "fa": "فشارِ مربی",
-          "en": "Pressure from the teacher"
-        }
-      ],
-      "correctId": "o-2",
-      "explanationFa": "کلاس اجرا و رقابت را اجباری نمی‌کرد.",
-      "explanationEn": "The class did not require performance or competition."
-    },
-    {
-      "id": "story-check-3",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "داستان دربارهٔ اثرِ کلاس چه می‌گوید؟",
-      "promptEn": "What does the story say about the class’s effect?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "همهٔ مشکل‌ها را درمان کرد",
-          "en": "It cured every problem"
-        },
-        {
-          "id": "o-2",
-          "fa": "جای درمانِ پزشکی را گرفت",
-          "en": "It replaced medical care"
-        },
-        {
-          "id": "o-3",
-          "fa": "آرامش‌بخش بود، نه درمانِ جادویی",
-          "en": "It was soothing, not a magic cure"
-        },
-        {
-          "id": "o-4",
-          "fa": "فشار را بیشتر کرد",
-          "en": "It increased pressure"
-        }
-      ],
-      "correctId": "o-3",
-      "explanationFa": "پایان صریحاً ترمیمِ جادویی را رد می‌کند.",
-      "explanationEn": "The ending explicitly rejects magical repair."
-    },
-    {
       "id": "gap-1",
       "type": "typing",
       "skillFa": "تکمیل واژه",
@@ -9474,7 +9375,8 @@
         "c-3",
         "c-1",
         "c-2"
-      ]
+      ],
+      "translationFa": "باید بذارم ذهنم آروم بگیره"
     },
     {
       "id": "order-2",
@@ -9504,7 +9406,8 @@
         "c-3",
         "c-1",
         "c-2"
-      ]
+      ],
+      "translationFa": "هر کلمه‌اش آرامشه"
     },
     {
       "id": "context-1",
@@ -9774,6 +9677,723 @@
       "relatedLexemeIds": [
         "en:reflect"
       ]
+    },
+    {
+      "id": "listen-line-2",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-2",
+      "listen": {
+        "lineIds": [
+          "line-2"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:every",
+        "en:word",
+        "en:be",
+        "en:relief"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "هر کلمه‌اش آرامشه",
+      "explanationEn": "Every word brings relief.",
+      "translationFa": "هر کلمه‌اش آرامشه",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Every"
+        },
+        {
+          "id": "part-2",
+          "text": "word"
+        },
+        {
+          "id": "part-3",
+          "text": "is"
+        },
+        {
+          "id": "part-4",
+          "text": "relief"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "up, I"
+        },
+        {
+          "id": "extra-2",
+          "text": "my, I"
+        }
+      ]
+    },
+    {
+      "id": "say-line-4",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "But tonight, it's for free",
+      "minScore": 75,
+      "lineId": "line-4",
+      "relatedLexemeIds": [
+        "en:but",
+        "en:tonight",
+        "en:it",
+        "en:for",
+        "en:free"
+      ],
+      "translationFa": "اما امشب مجانیه",
+      "explanationFa": "شکل مخفف «it's» را سریع و پیوسته بگو؛ صدای حرف دوم کم شنیده می‌شود و تکیه روی واژهٔ مهم جمله است.",
+      "explanationEn": "Say the contraction “it's” quickly and linked; the second sound is barely heard and the stress falls on the key word."
+    },
+    {
+      "id": "listen-fa-line-6",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-6",
+      "listen": {
+        "lineIds": [
+          "line-6"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:me",
+        "en:and",
+        "en:this",
+        "en:spiral",
+        "en:be",
+        "en:done"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Me and this spiral are done» یعنی «من و این چرخهٔ فکری دیگه کارمون تمومه»",
+      "explanationEn": "\"Me and this spiral are done\" means \"I am finished with this downward spiral.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "من"
+        },
+        {
+          "id": "part-2",
+          "text": "و"
+        },
+        {
+          "id": "part-3",
+          "text": "این"
+        },
+        {
+          "id": "part-4",
+          "text": "چرخهٔ"
+        },
+        {
+          "id": "part-5",
+          "text": "فکری"
+        },
+        {
+          "id": "part-6",
+          "text": "دیگه"
+        },
+        {
+          "id": "part-7",
+          "text": "کارمون"
+        },
+        {
+          "id": "part-8",
+          "text": "تمومه"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "من و"
+        },
+        {
+          "id": "extra-2",
+          "text": "هر جا"
+        }
+      ]
+    },
+    {
+      "id": "word-try",
+      "type": "choice",
+      "skillFa": "درک واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «try» در این خط چیست؟",
+      "promptEn": "What does “try” mean in this line?",
+      "context": "Tryna let a little happy in for once",
+      "lineId": "line-8",
+      "relatedLexemeIds": [
+        "en:try"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "fa": "بودن، است، سازندهٔ استمراری و مجهول",
+          "en": "exist"
+        },
+        {
+          "id": "b",
+          "fa": "امتحان کردن، در try on: پوشیدن برای امتحان",
+          "en": "in try on: put on to test the fit"
+        },
+        {
+          "id": "c",
+          "fa": "بازتاب دادن، نشان دادن",
+          "en": "express or show"
+        },
+        {
+          "id": "d",
+          "fa": "هیچ، نه",
+          "en": "not any"
+        }
+      ],
+      "correctId": "b",
+      "explanationFa": "در این خط «try» یعنی «امتحان کردن، در try on: پوشیدن برای امتحان». «بودن، است، سازندهٔ استمراری و مجهول» معنی واژهٔ «be» است.",
+      "explanationEn": "In this line “try” means “in try on: put on to test the fit”. “exist” is the meaning of “be”."
+    },
+    {
+      "id": "say-line-9",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "I need to let my mind rest",
+      "minScore": 70,
+      "lineId": "line-9",
+      "relatedLexemeIds": [
+        "en:i",
+        "en:need",
+        "en:to",
+        "en:let",
+        "en:my",
+        "en:mind",
+        "en:rest"
+      ],
+      "translationFa": "باید بذارم ذهنم آروم بگیره",
+      "explanationFa": "جمله را روان و پیوسته بگو؛ تکیه روی «need» است و بقیهٔ واژه‌ها کوتاه و نرم می‌آیند.",
+      "explanationEn": "Say the line smoothly and linked; stress “need” and keep the other words short and light."
+    },
+    {
+      "id": "dictation-line-10",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-10",
+      "listen": {
+        "lineIds": [
+          "line-10"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:while",
+        "en:my",
+        "en:body",
+        "en:reflect"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "While my body reflects Ooh — وقتی تنم داره نشونش می‌ده، اوه",
+      "explanationEn": "While my body reflects Ooh — While my body expresses how I feel.",
+      "context": "____ my body reflects Ooh",
+      "translationFa": "وقتی تنم داره نشونش می‌ده، اوه",
+      "accepted": [
+        "While"
+      ]
+    },
+    {
+      "id": "listen-line-13",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-13",
+      "listen": {
+        "lineIds": [
+          "line-13"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:i",
+        "en:good",
+        "en:right",
+        "en:now",
+        "en:will",
+        "en:let",
+        "en:me",
+        "en:get"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "الان حالم خوبه، نمی‌ذارم خودم باعث بشم خراب بشم",
+      "explanationEn": "I feel fine right now; I will not undermine myself.",
+      "translationFa": "الان حالم خوبه، نمی‌ذارم خودم باعث بشم خراب بشم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "I'm"
+        },
+        {
+          "id": "part-2",
+          "text": "good"
+        },
+        {
+          "id": "part-3",
+          "text": "right"
+        },
+        {
+          "id": "part-4",
+          "text": "now,"
+        },
+        {
+          "id": "part-5",
+          "text": "I"
+        },
+        {
+          "id": "part-6",
+          "text": "won't"
+        },
+        {
+          "id": "part-7",
+          "text": "let"
+        },
+        {
+          "id": "part-8",
+          "text": "me"
+        },
+        {
+          "id": "part-9",
+          "text": "get"
+        },
+        {
+          "id": "part-10",
+          "text": "me"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "to me"
+        },
+        {
+          "id": "extra-2",
+          "text": "up, I"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-17",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-17",
+      "listen": {
+        "lineIds": [
+          "line-17"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:in",
+        "en:the",
+        "en:dark",
+        "en:i",
+        "en:let",
+        "en:go",
+        "en:so",
+        "en:anonymously"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«In the dark, I'm letting go, so anonymously» یعنی «توی تاریکی ولش می‌کنم، بی‌اسم‌و‌نشون»",
+      "explanationEn": "\"In the dark, I'm letting go, so anonymously\" means \"In the dark, I release control without being identified.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "توی"
+        },
+        {
+          "id": "part-2",
+          "text": "تاریکی"
+        },
+        {
+          "id": "part-3",
+          "text": "ولش"
+        },
+        {
+          "id": "part-4",
+          "text": "می‌کنم،"
+        },
+        {
+          "id": "part-5",
+          "text": "بی‌اسم‌و‌نشون"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "راحت و"
+        },
+        {
+          "id": "extra-2",
+          "text": "یه بار"
+        }
+      ]
+    },
+    {
+      "id": "word-guess",
+      "type": "choice",
+      "skillFa": "درک واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «guess» در این خط چیست؟",
+      "promptEn": "What does “guess” mean in this line?",
+      "context": "I guess this is what it feels like to be free",
+      "lineId": "line-18",
+      "relatedLexemeIds": [
+        "en:guess"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "fa": "گمان کردن، حدس زدن",
+          "en": "suppose or estimate"
+        },
+        {
+          "id": "b",
+          "fa": "در get down: دلسرد کردن، get up: برخاستن",
+          "en": "get down: discourage"
+        },
+        {
+          "id": "c",
+          "fa": "رفتن، در go and ترغیبِ عمل، در let go رها کردن",
+          "en": "urge action with go and"
+        },
+        {
+          "id": "d",
+          "fa": "در، در حالتِ",
+          "en": "inside"
+        }
+      ],
+      "correctId": "a",
+      "explanationFa": "در این خط «guess» یعنی «گمان کردن، حدس زدن». «در get down: دلسرد کردن، get up: برخاستن» معنی واژهٔ «get» است.",
+      "explanationEn": "In this line “guess” means “suppose or estimate”. “get down: discourage” is the meaning of “get”."
+    },
+    {
+      "id": "dictation-line-21",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-21",
+      "listen": {
+        "lineIds": [
+          "line-21"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:do-aux",
+        "en:get",
+        "en:me",
+        "en:down",
+        "en:i",
+        "en:will",
+        "en:let"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Don't get me down, I won't let me get me Ooh — دلسردم نکن، نمی‌ذارم خودم باعث بشم خراب بشم، اوه",
+      "explanationEn": "Don't get me down, I won't let me get me Ooh — Do not discourage me; I will not undermine myself.",
+      "context": "____ get me down, I won't let me get me Ooh",
+      "translationFa": "دلسردم نکن، نمی‌ذارم خودم باعث بشم خراب بشم، اوه",
+      "accepted": [
+        "Don't"
+      ]
+    },
+    {
+      "id": "listen-line-24",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-24",
+      "listen": {
+        "lineIds": [
+          "line-24"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:take",
+        "en:that",
+        "en:tired",
+        "en:heart",
+        "en:and",
+        "en:go",
+        "en:turn",
+        "en:it",
+        "en:inside-out"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "اون دلِ خسته رو بگیر و برو، از تو خالیش کن",
+      "explanationEn": "Take that weary heart and transform it completely.",
+      "translationFa": "اون دلِ خسته رو بگیر و برو، از تو خالیش کن",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Take"
+        },
+        {
+          "id": "part-2",
+          "text": "that"
+        },
+        {
+          "id": "part-3",
+          "text": "tired"
+        },
+        {
+          "id": "part-4",
+          "text": "heart"
+        },
+        {
+          "id": "part-5",
+          "text": "and"
+        },
+        {
+          "id": "part-6",
+          "text": "go"
+        },
+        {
+          "id": "part-7",
+          "text": "and"
+        },
+        {
+          "id": "part-8",
+          "text": "turn"
+        },
+        {
+          "id": "part-9",
+          "text": "it"
+        },
+        {
+          "id": "part-10",
+          "text": "inside-out"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "up, I"
+        },
+        {
+          "id": "extra-2",
+          "text": "let a"
+        }
+      ]
+    },
+    {
+      "id": "say-line-32",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "Get down Don't get me, oh Down, oh",
+      "minScore": 70,
+      "lineId": "line-32",
+      "relatedLexemeIds": [
+        "en:get",
+        "en:down",
+        "en:do-aux",
+        "en:me"
+      ],
+      "translationFa": "برقص، دلسردم نکن، اوه، برقص، اوه",
+      "explanationFa": "شکل مخفف «Don't» را سریع و پیوسته بگو؛ صدای حرف دوم کم شنیده می‌شود و تکیه روی واژهٔ مهم جمله است.",
+      "explanationEn": "Say the contraction “Don't” quickly and linked; the second sound is barely heard and the stress falls on the key word."
+    },
+    {
+      "id": "listen-fa-line-33",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-33",
+      "listen": {
+        "lineIds": [
+          "line-33"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:get",
+        "en:down",
+        "en:do-aux",
+        "en:me"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Get down Don't get me Ooh» یعنی «برقص، دلسردم نکن، اوه»",
+      "explanationEn": "\"Get down Don't get me Ooh\" means \"Get down; do not bring me down.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "برقص،"
+        },
+        {
+          "id": "part-2",
+          "text": "دلسردم"
+        },
+        {
+          "id": "part-3",
+          "text": "نکن،"
+        },
+        {
+          "id": "part-4",
+          "text": "اوه"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "و این"
+        },
+        {
+          "id": "extra-2",
+          "text": "هر جا"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-38",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-38",
+      "listen": {
+        "lineIds": [
+          "line-38"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:i",
+        "en:good",
+        "en:right",
+        "en:now",
+        "en:get",
+        "en:up",
+        "en:will",
+        "en:let",
+        "en:me"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "I'm good right now Get up, I won't let me get me — الان حالم خوبه، پاشو، نمی‌ذارم خودم باعث بشم خراب بشم",
+      "explanationEn": "I'm good right now Get up, I won't let me get me — I feel fine right now; get up; I will not undermine myself.",
+      "context": "I'm good ____ now Get up, I won't let me get me",
+      "translationFa": "الان حالم خوبه، پاشو، نمی‌ذارم خودم باعث بشم خراب بشم",
+      "accepted": [
+        "right"
+      ]
+    },
+    {
+      "id": "story-check-1",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "چرا لیلا به کلاس رفت؟",
+      "promptEn": "Why did Leila go to the class?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "برای فاصله گرفتن از فشارِ کار",
+          "en": "To step away from work pressure"
+        },
+        {
+          "id": "o-2",
+          "fa": "برای مسابقهٔ حرفه‌ای",
+          "en": "For a professional contest"
+        },
+        {
+          "id": "o-3",
+          "fa": "برای خریدِ لباس",
+          "en": "To buy clothes"
+        },
+        {
+          "id": "o-4",
+          "fa": "برای فیلم‌برداری",
+          "en": "To film a video"
+        }
+      ],
+      "correctId": "o-1",
+      "explanationFa": "پس از اضافه‌کاری به شبی متفاوت نیاز داشت.",
+      "explanationEn": "After overtime she needed a different evening."
+    },
+    {
+      "id": "story-check-2",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "چه چیزی کمک کرد بدونِ ترس شرکت کند؟",
+      "promptEn": "What helped her participate without fear?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "امتیازدهیِ دقیق",
+          "en": "Strict scoring"
+        },
+        {
+          "id": "o-2",
+          "fa": "نبودِ رقابت و دوربین",
+          "en": "No competition or cameras"
+        },
+        {
+          "id": "o-3",
+          "fa": "آزمونِ نهایی",
+          "en": "A final exam"
+        },
+        {
+          "id": "o-4",
+          "fa": "فشارِ مربی",
+          "en": "Pressure from the teacher"
+        }
+      ],
+      "correctId": "o-2",
+      "explanationFa": "کلاس اجرا و رقابت را اجباری نمی‌کرد.",
+      "explanationEn": "The class did not require performance or competition."
+    },
+    {
+      "id": "story-check-3",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "داستان دربارهٔ اثرِ کلاس چه می‌گوید؟",
+      "promptEn": "What does the story say about the class’s effect?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "همهٔ مشکل‌ها را درمان کرد",
+          "en": "It cured every problem"
+        },
+        {
+          "id": "o-2",
+          "fa": "جای درمانِ پزشکی را گرفت",
+          "en": "It replaced medical care"
+        },
+        {
+          "id": "o-3",
+          "fa": "آرامش‌بخش بود، نه درمانِ جادویی",
+          "en": "It was soothing, not a magic cure"
+        },
+        {
+          "id": "o-4",
+          "fa": "فشار را بیشتر کرد",
+          "en": "It increased pressure"
+        }
+      ],
+      "correctId": "o-3",
+      "explanationFa": "پایان صریحاً ترمیمِ جادویی را رد می‌کند.",
+      "explanationEn": "The ending explicitly rejects magical repair."
     }
   ],
   "highlights": {
@@ -12659,6 +13279,1317 @@
         ],
         "scriptFa": "خطِ Take that tired heart and go and turn it inside-out رو ببین. inside-out یعنی چیزی که درونش بیرون آمده. برای لباس، معنی‌اش خیلی مشخصه: پشت‌ورو. پس Turn the sweater inside-out before washing یعنی قبل از شستن، پلیور رو پشت‌ورو کن. ولی اینجا دربارهٔ قلب و احساسه. پس معنی تحت‌اللفظی جواب نمی‌ده. turn your heart inside-out یعنی قلبت رو از درون دگرگون کن؛ چیزی رو که توی خودت پنهان کردی بیرون بریز. اینجا قلبِ خسته رو باید از بنیاد تازه کرد، نه فقط ظاهرش رو. مثال‌های تازه: That trip turned my life inside-out یعنی اون سفر زندگی‌ام رو از بنیاد دگرگون کرد. یا The news turned our plans inside-out یعنی اون خبر همهٔ برنامه‌هامون رو به هم ریخت. ببین که در هر دو مثال، معنی از «پشت‌ورو» به «دگرگونیِ کامل» رفته. این یکی از رایج‌ترین راه‌های استعاره در انگلیسیه: از یه تصویرِ فیزیکی شروع می‌کنه و بعد به احساس می‌رسه. دقت کن این عبارت با inside out و خط تیره هم نوشته می‌شه. وقتی صفته، خط تیره می‌گیره: inside-out sweater. وقتی قیده، معمولاً با فاصله: turn it inside out. اشتباه رایج فارسی‌زبان‌ها اینه که فکر می‌کنن inside-out یعنی «بیرون از خانه» یا «بیرون رفتن». نه، اون میشه out یا outside. inside-out کاملاً برعکسِ معموله: درون بیرون آمده. یه نکتهٔ ظریف: توی این آهنگ، turn it inside-out یه دستوره، مثل یه تمرین. قلبِ خسته رو بردار و از درون بازسازی کن. پس این خط رو این‌طور بخون: اون قلبِ خسته رو بردار و از بنیاد دگرگونش کن. جمع‌بندی: inside-out یعنی درون‌بیرون‌شده، و برای قلب یعنی دگرگونیِ کامل از درون."
       }
+    ]
+  },
+  "gapFill": {
+    "version": 1,
+    "levels": {
+      "easy": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "ferociously",
+            "self-sabotage",
+            "anonymously"
+          ]
+        },
+        {
+          "lineId": "line-2",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "Diving",
+            "months",
+            "spiral"
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            4,
+            7
+          ],
+          "distractors": [
+            "surround",
+            "thoughts",
+            "reflects"
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "surround",
+            "thoughts",
+            "reflects"
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "effortlessly",
+            "anonymously",
+            "ferociously"
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "months",
+            "prayer",
+            "movin'"
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "intimately",
+            "inside-out",
+            "surroundin'"
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "Don't",
+            "won't",
+            "feels"
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            5
+          ],
+          "distractors": [
+            "that",
+            "baby",
+            "this"
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "Don't",
+            "floor",
+            "won't"
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            0,
+            3
+          ],
+          "distractors": [
+            "happy",
+            "tired",
+            "dance"
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            0,
+            3
+          ],
+          "distractors": [
+            "heart",
+            "guess",
+            "feels"
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "Burn",
+            "move",
+            "need"
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            2,
+            3
+          ],
+          "distractors": [
+            "happy",
+            "guess",
+            "Tryna"
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "effortlessly",
+            "surroundin'",
+            "self-sabotage"
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "surround",
+            "thoughts",
+            "intimately"
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            7
+          ],
+          "distractors": [
+            "surroundin'",
+            "ferociously",
+            "intimately"
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            1,
+            6
+          ],
+          "distractors": [
+            "Every",
+            "Don't",
+            "tired"
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            5,
+            6
+          ],
+          "distractors": [
+            "I've",
+            "dive",
+            "it's"
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "won't",
+            "Don't",
+            "guess"
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            0,
+            3
+          ],
+          "distractors": [
+            "Tryna",
+            "feels",
+            "guess"
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            0,
+            3
+          ],
+          "distractors": [
+            "right",
+            "Every",
+            "tired"
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "free",
+            "need",
+            "body"
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            2,
+            3
+          ],
+          "distractors": [
+            "Tryna",
+            "Every",
+            "happy"
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            0,
+            3
+          ],
+          "distractors": [
+            "tired",
+            "month",
+            "happy"
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            0,
+            3
+          ],
+          "distractors": [
+            "right",
+            "floor",
+            "dance"
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "dive",
+            "rest",
+            "been"
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            2,
+            3
+          ],
+          "distractors": [
+            "happy",
+            "right",
+            "Don't"
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            3,
+            8
+          ],
+          "distractors": [
+            "tired",
+            "While",
+            "heart"
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            3,
+            8
+          ],
+          "distractors": [
+            "Tryna",
+            "floor",
+            "dance"
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "once",
+            "what",
+            "Take"
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "done",
+            "turn",
+            "been"
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            4,
+            5
+          ],
+          "distractors": [
+            "won't",
+            "month",
+            "Don't"
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            0,
+            3
+          ],
+          "distractors": [
+            "right",
+            "tired",
+            "feels"
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "heart",
+            "Every",
+            "tired"
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            0,
+            3
+          ],
+          "distractors": [
+            "dance",
+            "While",
+            "month"
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "need",
+            "dive",
+            "I've"
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            2,
+            3
+          ],
+          "distractors": [
+            "floor",
+            "month",
+            "Don't"
+          ]
+        }
+      ],
+      "medium": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            3,
+            6
+          ],
+          "distractors": [
+            "ferociously",
+            "anonymously",
+            "intimately"
+          ]
+        },
+        {
+          "lineId": "line-2",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "little",
+            "movin'",
+            "Diving"
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            2,
+            4,
+            7
+          ],
+          "distractors": [
+            "tired",
+            "guess",
+            "month"
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "thoughts",
+            "reflects",
+            "surround"
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "effortlessly",
+            "ferociously",
+            "surroundin'"
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            2,
+            3
+          ],
+          "distractors": [
+            "Take",
+            "mind",
+            "once"
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            2,
+            5
+          ],
+          "distractors": [
+            "intimately",
+            "inside-out",
+            "surroundin'"
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            0,
+            3
+          ],
+          "distractors": [
+            "floor",
+            "won't",
+            "heart"
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            5,
+            6
+          ],
+          "distractors": [
+            "wear",
+            "done",
+            "Like"
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "month",
+            "floor",
+            "happy"
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            0,
+            3,
+            5
+          ],
+          "distractors": [
+            "month",
+            "Tryna",
+            "guess"
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            0,
+            3,
+            5
+          ],
+          "distractors": [
+            "feels",
+            "dance",
+            "floor"
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            1,
+            2,
+            5
+          ],
+          "distractors": [
+            "turn",
+            "it's",
+            "Burn"
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            2,
+            3,
+            7
+          ],
+          "distractors": [
+            "won't",
+            "Tryna",
+            "guess"
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "effortlessly",
+            "surroundin'",
+            "self-sabotage"
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            0,
+            2
+          ],
+          "distractors": [
+            "But",
+            "all",
+            "are"
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            4,
+            7
+          ],
+          "distractors": [
+            "dancing",
+            "tonight",
+            "therapy"
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            1,
+            2,
+            6
+          ],
+          "distractors": [
+            "month",
+            "happy",
+            "heart"
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            5,
+            6,
+            9
+          ],
+          "distractors": [
+            "done",
+            "baby",
+            "what"
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "floor",
+            "won't",
+            "dance"
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            0,
+            3,
+            5
+          ],
+          "distractors": [
+            "heart",
+            "guess",
+            "While"
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            0,
+            3,
+            5
+          ],
+          "distractors": [
+            "happy",
+            "tired",
+            "Tryna"
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            1,
+            2,
+            5
+          ],
+          "distractors": [
+            "dark",
+            "rest",
+            "feel"
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            2,
+            3,
+            7
+          ],
+          "distractors": [
+            "guess",
+            "Tryna",
+            "Don't"
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            0,
+            1,
+            3,
+            7
+          ],
+          "distractors": [
+            "right",
+            "guess",
+            "Every"
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            0,
+            1,
+            3,
+            7
+          ],
+          "distractors": [
+            "While",
+            "floor",
+            "Every"
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            1,
+            2,
+            3,
+            7
+          ],
+          "distractors": [
+            "down",
+            "dark",
+            "rest"
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            2,
+            3,
+            7
+          ],
+          "distractors": [
+            "Tryna",
+            "won't",
+            "feels"
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            3,
+            4,
+            6,
+            8
+          ],
+          "distractors": [
+            "dance",
+            "heart",
+            "happy"
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            3,
+            4,
+            6,
+            8
+          ],
+          "distractors": [
+            "right",
+            "Every",
+            "tired"
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "I've",
+            "rest",
+            "Take"
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "mind",
+            "dark",
+            "it's"
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            4,
+            5,
+            9,
+            11
+          ],
+          "distractors": [
+            "Tryna",
+            "right",
+            "floor"
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            0,
+            1,
+            3,
+            7
+          ],
+          "distractors": [
+            "dance",
+            "While",
+            "Tryna"
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            2,
+            3
+          ],
+          "distractors": [
+            "month",
+            "While",
+            "tired"
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            0,
+            1,
+            3,
+            7
+          ],
+          "distractors": [
+            "month",
+            "heart",
+            "dance"
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            1,
+            2,
+            3,
+            7
+          ],
+          "distractors": [
+            "done",
+            "dive",
+            "wear"
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            2,
+            3,
+            7
+          ],
+          "distractors": [
+            "Every",
+            "feels",
+            "won't"
+          ]
+        }
+      ],
+      "hard": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            2,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "lineId": "line-2",
+          "tokens": [
+            0,
+            3
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            2,
+            3,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            1,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            0,
+            2,
+            5,
+            7
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            0,
+            3,
+            4,
+            7
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            1,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            0,
+            1,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            0,
+            1,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            1,
+            2,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            0,
+            2,
+            3,
+            7,
+            9
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            1,
+            2,
+            4,
+            7
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            1,
+            2,
+            4,
+            6,
+            7,
+            10
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            1,
+            3,
+            5,
+            6,
+            9
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            0,
+            1,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            0,
+            1,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            1,
+            2,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            0,
+            2,
+            3,
+            7,
+            9
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            0,
+            1,
+            3,
+            4,
+            7,
+            8
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            0,
+            1,
+            3,
+            4,
+            7,
+            8
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            1,
+            2,
+            3,
+            4,
+            7,
+            8
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            0,
+            2,
+            3,
+            7,
+            9
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            12
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            3,
+            4,
+            6,
+            8,
+            9,
+            11
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            1,
+            2,
+            6
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            1,
+            2,
+            4,
+            5,
+            9,
+            11
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            0,
+            1,
+            3,
+            4,
+            7,
+            8
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            0,
+            1,
+            3,
+            4,
+            7,
+            8
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            1,
+            2,
+            3,
+            4,
+            7,
+            8
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            0,
+            2,
+            3,
+            7,
+            9
+          ]
+        }
+      ]
+    }
+  },
+  "echo": {
+    "version": 1,
+    "lineIds": [
+      "line-2",
+      "line-5",
+      "line-7",
+      "line-10",
+      "line-14",
+      "line-16",
+      "line-19",
+      "line-28",
+      "line-30",
+      "line-34"
     ]
   }
 }
