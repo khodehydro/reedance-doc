@@ -10151,90 +10151,6 @@
       ]
     },
     {
-      "id": "story-problem",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "کدام نشانه لینا را نگران کرد؟",
-      "promptEn": "Which sign worried Lina?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "نامش از برچسبِ کاسه‌هایش جا افتاده بود",
-          "en": "Her name was missing from the labels on her bowls"
-        },
-        {
-          "id": "o-2",
-          "fa": "هیچ‌وقت هیچ کاسه‌ای نساخته بود",
-          "en": "She had never made any bowls"
-        },
-        {
-          "id": "o-3",
-          "fa": "عمر پولِ کتری را گرفته بود",
-          "en": "Omar had taken the kettle money"
-        }
-      ],
-      "correctId": "o-1",
-      "explanationFa": "این مشکل با عکس‌های تحریف‌شده و تقسیمِ ناعادلانهٔ کار همراه شد.",
-      "explanationEn": "This joined distorted photos and unfair work allocation."
-    },
-    {
-      "id": "story-action",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "لینا پس از تصمیمِ رفتن چه کرد؟",
-      "promptEn": "What did Lina do after deciding to leave?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "همهٔ مدارک را نابود کرد",
-          "en": "Destroyed all records"
-        },
-        {
-          "id": "o-2",
-          "fa": "درخواستِ کتبیِ پولش را داد و غرفه‌ای را امتحان کرد",
-          "en": "Submitted a written payment request and tried a market stall"
-        },
-        {
-          "id": "o-3",
-          "fa": "فروشگاه را به آتش کشید",
-          "en": "Set the shop on fire"
-        }
-      ],
-      "correctId": "o-2",
-      "explanationFa": "آسیبِ استعاریِ ترانه به کنشِ واقعیِ مخرب تبدیل نشده است.",
-      "explanationEn": "The lyric’s damage metaphor is not turned into actual destructive action."
-    },
-    {
-      "id": "story-ending",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "کدام مشکل در پایان هنوز باقی بود؟",
-      "promptEn": "Which issue remained at the end?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "نامِ هیچ‌کس معلوم نبود",
-          "en": "Nobody’s name was known"
-        },
-        {
-          "id": "o-2",
-          "fa": "تمامِ کاسه‌ها ناپدید شده بودند",
-          "en": "All bowls had disappeared"
-        },
-        {
-          "id": "o-3",
-          "fa": "موضوعِ پولِ بدهکارِ فروشگاه",
-          "en": "The money the shop still owed"
-        }
-      ],
-      "correctId": "o-3",
-      "explanationFa": "پایان امید دارد، اما حلِ فوریِ همه‌چیز را وعده نمی‌دهد.",
-      "explanationEn": "The ending is hopeful without promising an instant solution to everything."
-    },
-    {
       "id": "match-metaphor",
       "type": "match",
       "skillFa": "تطبیق واژه",
@@ -10356,7 +10272,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "تو رو گذاشتم اولِ همه‌چیز و خوشت می‌آمد"
     },
     {
       "id": "order-lose",
@@ -10386,7 +10303,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "باید از دستت می‌دادم تا خودمو دوست داشته باشم"
     },
     {
       "id": "order-chapter",
@@ -10416,7 +10334,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "و حالا این فصل بسته شد و تمومه"
     },
     {
       "id": "type-signs",
@@ -10553,6 +10472,613 @@
       "relatedLexemeIds": [
         "en:easy"
       ]
+    },
+    {
+      "id": "say-line-2",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "I put you first and you adored it",
+      "minScore": 70,
+      "lineId": "line-2",
+      "relatedLexemeIds": [
+        "en:i",
+        "en:put",
+        "en:you",
+        "en:first",
+        "en:and",
+        "en:adore",
+        "en:it"
+      ],
+      "translationFa": "تو رو گذاشتم اولِ همه‌چیز و خوشت می‌آمد",
+      "explanationFa": "جمله را روان و پیوسته بگو؛ تکیه روی «adored» است و بقیهٔ واژه‌ها کوتاه و نرم می‌آیند.",
+      "explanationEn": "Say the line smoothly and linked; stress “adored” and keep the other words short and light."
+    },
+    {
+      "id": "listen-line-4",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-4",
+      "listen": {
+        "lineIds": [
+          "line-4"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:and",
+        "en:you",
+        "en:let",
+        "en:it",
+        "en:burn"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "و گذاشتی بسوزه",
+      "explanationEn": "And you let it burn.",
+      "translationFa": "و گذاشتی بسوزه",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "And"
+        },
+        {
+          "id": "part-2",
+          "text": "you"
+        },
+        {
+          "id": "part-3",
+          "text": "let"
+        },
+        {
+          "id": "part-4",
+          "text": "it"
+        },
+        {
+          "id": "part-5",
+          "text": "burn"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "and I"
+        },
+        {
+          "id": "extra-2",
+          "text": "to my"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-11",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-11",
+      "listen": {
+        "lineIds": [
+          "line-11"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:you",
+        "en:get",
+        "en:off",
+        "en:on",
+        "en:the",
+        "en:hurt"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«You got off on the hurting» یعنی «از داغوندنم لذت می‌بردی»",
+      "explanationEn": "\"You got off on the hurting\" means \"You took pleasure in the hurting\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "از"
+        },
+        {
+          "id": "part-2",
+          "text": "داغوندنم"
+        },
+        {
+          "id": "part-3",
+          "text": "لذت"
+        },
+        {
+          "id": "part-4",
+          "text": "می‌بردی"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "و همه"
+        },
+        {
+          "id": "extra-2",
+          "text": "تو رو"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-18",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-18",
+      "listen": {
+        "lineIds": [
+          "line-18"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:to",
+        "en:love",
+        "en:yeah"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "To love, love, yeah — تا دوست داشته باشم، دوست داشته باشم، آره",
+      "explanationEn": "To love, love, yeah — To love, love, yeah.",
+      "context": "To ____, love, yeah",
+      "translationFa": "تا دوست داشته باشم، دوست داشته باشم، آره",
+      "accepted": [
+        "love"
+      ]
+    },
+    {
+      "id": "say-line-20",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "I needed to lose you to love me, yeah",
+      "minScore": 70,
+      "lineId": "line-20",
+      "relatedLexemeIds": [
+        "en:i",
+        "en:need",
+        "en:to",
+        "en:lose",
+        "en:you",
+        "en:love",
+        "en:me",
+        "en:yeah"
+      ],
+      "translationFa": "باید از دستت می‌دادم تا خودمو دوست داشته باشم، آره",
+      "explanationFa": "جمله را روان و پیوسته بگو؛ تکیه روی «needed» است و بقیهٔ واژه‌ها کوتاه و نرم می‌آیند.",
+      "explanationEn": "Say the line smoothly and linked; stress “needed” and keep the other words short and light."
+    },
+    {
+      "id": "listen-line-25",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-25",
+      "listen": {
+        "lineIds": [
+          "line-25"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:i",
+        "en:give",
+        "en:my",
+        "en:all",
+        "en:and",
+        "en:they",
+        "en:know",
+        "en:it"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "هر چی داشتم گذاشتم و همه می‌دونن",
+      "explanationEn": "I gave everything I had, and they all know it.",
+      "translationFa": "هر چی داشتم گذاشتم و همه می‌دونن",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "I"
+        },
+        {
+          "id": "part-2",
+          "text": "gave"
+        },
+        {
+          "id": "part-3",
+          "text": "my"
+        },
+        {
+          "id": "part-4",
+          "text": "all"
+        },
+        {
+          "id": "part-5",
+          "text": "and"
+        },
+        {
+          "id": "part-6",
+          "text": "they"
+        },
+        {
+          "id": "part-7",
+          "text": "all"
+        },
+        {
+          "id": "part-8",
+          "text": "know"
+        },
+        {
+          "id": "part-9",
+          "text": "it"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "I let"
+        },
+        {
+          "id": "extra-2",
+          "text": "in my"
+        }
+      ]
+    },
+    {
+      "id": "say-line-29",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "Made me think I deserved it",
+      "minScore": 70,
+      "lineId": "line-29",
+      "relatedLexemeIds": [
+        "en:make",
+        "en:me",
+        "en:think",
+        "en:i",
+        "en:deserve",
+        "en:it"
+      ],
+      "translationFa": "کاری کردی فکر کنم حقم بود",
+      "explanationFa": "جمله را روان و پیوسته بگو؛ تکیه روی «deserved» است و بقیهٔ واژه‌ها کوتاه و نرم می‌آیند.",
+      "explanationEn": "Say the line smoothly and linked; stress “deserved” and keep the other words short and light."
+    },
+    {
+      "id": "listen-fa-line-32",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-32",
+      "listen": {
+        "lineIds": [
+          "line-32"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:i",
+        "en:need",
+        "en:to",
+        "en:lose",
+        "en:you",
+        "en:find",
+        "en:me"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«I needed to lose you to find me» یعنی «باید از دستت می‌دادم تا خودمو پیدا کنم»",
+      "explanationEn": "\"I needed to lose you to find me\" means \"I needed to lose you in order to find myself.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "باید"
+        },
+        {
+          "id": "part-2",
+          "text": "از"
+        },
+        {
+          "id": "part-3",
+          "text": "دستت"
+        },
+        {
+          "id": "part-4",
+          "text": "می‌دادم"
+        },
+        {
+          "id": "part-5",
+          "text": "تا"
+        },
+        {
+          "id": "part-6",
+          "text": "خودمو"
+        },
+        {
+          "id": "part-7",
+          "text": "پیدا"
+        },
+        {
+          "id": "part-8",
+          "text": "کنم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "و من"
+        },
+        {
+          "id": "extra-2",
+          "text": "شد و"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-39",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-39",
+      "listen": {
+        "lineIds": [
+          "line-39"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:to",
+        "en:love",
+        "en:yeah"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "To love, love, yeah — تا دوست داشته باشم، دوست داشته باشم، آره",
+      "explanationEn": "To love, love, yeah — To love, love, yeah.",
+      "context": "To ____, love, yeah",
+      "translationFa": "تا دوست داشته باشم، دوست داشته باشم، آره",
+      "accepted": [
+        "love"
+      ]
+    },
+    {
+      "id": "listen-line-46",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-46",
+      "listen": {
+        "lineIds": [
+          "line-46"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:and",
+        "en:you",
+        "en:let",
+        "en:it",
+        "en:burn"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "و گذاشتی بسوزه",
+      "explanationEn": "And you let it burn.",
+      "translationFa": "و گذاشتی بسوزه",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "And"
+        },
+        {
+          "id": "part-2",
+          "text": "you"
+        },
+        {
+          "id": "part-3",
+          "text": "let"
+        },
+        {
+          "id": "part-4",
+          "text": "it"
+        },
+        {
+          "id": "part-5",
+          "text": "burn"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "I let"
+        },
+        {
+          "id": "extra-2",
+          "text": "in my"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-53",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-53",
+      "listen": {
+        "lineIds": [
+          "line-53"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:to",
+        "en:love",
+        "en:yeah"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«To love, love, yeah» یعنی «تا دوست داشته باشم، دوست داشته باشم، آره»",
+      "explanationEn": "\"To love, love, yeah\" means \"To love, love, yeah.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "تا"
+        },
+        {
+          "id": "part-2",
+          "text": "دوست"
+        },
+        {
+          "id": "part-3",
+          "text": "داشته"
+        },
+        {
+          "id": "part-4",
+          "text": "باشم،"
+        },
+        {
+          "id": "part-5",
+          "text": "دوست"
+        },
+        {
+          "id": "part-6",
+          "text": "داشته"
+        },
+        {
+          "id": "part-7",
+          "text": "باشم،"
+        },
+        {
+          "id": "part-8",
+          "text": "آره"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "و من"
+        },
+        {
+          "id": "extra-2",
+          "text": "شد و"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-60",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-60",
+      "listen": {
+        "lineIds": [
+          "line-60"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:to",
+        "en:love",
+        "en:yeah"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "To love, love, yeah — تا دوست داشته باشم، دوست داشته باشم، آره",
+      "explanationEn": "To love, love, yeah — To love, love, yeah.",
+      "context": "To ____, love, yeah",
+      "translationFa": "تا دوست داشته باشم، دوست داشته باشم، آره",
+      "accepted": [
+        "love"
+      ]
+    },
+    {
+      "id": "story-problem",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "کدام نشانه لینا را نگران کرد؟",
+      "promptEn": "Which sign worried Lina?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "نامش از برچسبِ کاسه‌هایش جا افتاده بود",
+          "en": "Her name was missing from the labels on her bowls"
+        },
+        {
+          "id": "o-2",
+          "fa": "هیچ‌وقت هیچ کاسه‌ای نساخته بود",
+          "en": "She had never made any bowls"
+        },
+        {
+          "id": "o-3",
+          "fa": "عمر پولِ کتری را گرفته بود",
+          "en": "Omar had taken the kettle money"
+        }
+      ],
+      "correctId": "o-1",
+      "explanationFa": "این مشکل با عکس‌های تحریف‌شده و تقسیمِ ناعادلانهٔ کار همراه شد.",
+      "explanationEn": "This joined distorted photos and unfair work allocation."
+    },
+    {
+      "id": "story-action",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "لینا پس از تصمیمِ رفتن چه کرد؟",
+      "promptEn": "What did Lina do after deciding to leave?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "همهٔ مدارک را نابود کرد",
+          "en": "Destroyed all records"
+        },
+        {
+          "id": "o-2",
+          "fa": "درخواستِ کتبیِ پولش را داد و غرفه‌ای را امتحان کرد",
+          "en": "Submitted a written payment request and tried a market stall"
+        },
+        {
+          "id": "o-3",
+          "fa": "فروشگاه را به آتش کشید",
+          "en": "Set the shop on fire"
+        }
+      ],
+      "correctId": "o-2",
+      "explanationFa": "آسیبِ استعاریِ ترانه به کنشِ واقعیِ مخرب تبدیل نشده است.",
+      "explanationEn": "The lyric’s damage metaphor is not turned into actual destructive action."
+    },
+    {
+      "id": "story-ending",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "کدام مشکل در پایان هنوز باقی بود؟",
+      "promptEn": "Which issue remained at the end?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "نامِ هیچ‌کس معلوم نبود",
+          "en": "Nobody’s name was known"
+        },
+        {
+          "id": "o-2",
+          "fa": "تمامِ کاسه‌ها ناپدید شده بودند",
+          "en": "All bowls had disappeared"
+        },
+        {
+          "id": "o-3",
+          "fa": "موضوعِ پولِ بدهکارِ فروشگاه",
+          "en": "The money the shop still owed"
+        }
+      ],
+      "correctId": "o-3",
+      "explanationFa": "پایان امید دارد، اما حلِ فوریِ همه‌چیز را وعده نمی‌دهد.",
+      "explanationEn": "The ending is hopeful without promising an instant solution to everything."
     }
   ],
   "highlights": {
@@ -13773,6 +14299,1948 @@
         ],
         "scriptFa": "خطِ In the thick of healing رو ببین. thick یعنی ضخیم و غلیظ، ولی اینجا معنیِ ضخامت نمی‌ده. in the thick of something یه اصطلاحه و معنی‌اش اینه: درست وسطِ سخت‌ترین و شلوغ‌ترین بخشِ اون چیز. پس in the thick of healing یعنی وسطِ دورهٔ التیام، وقتی هنوز همه‌چیز تازه و سخته. دقت کن این با پایانِ التیام فرق داره. اینجا هنوز وسطِ ماجراست. مثال‌های تازه: We're in the thick of exam season یعنی وسطِ فصلِ امتحان‌ها هستیم. یا She called me in the thick of it یعنی درست وسطِ اون ماجرا به من زنگ زد. یا اگه توی یه پروژهٔ شلوغ هستی: I'm in the thick of it right now, call you later. ببین که در همه‌شون یه حسِ فشار و شلوغی هست. در فارسی نزدیک‌ترین معنی «در قلبِ» یا «در اوجِ» هست، ولی با یه تفاوت: در انگلیسی بارِ سختی بیشتره. اشتباه رایج فارسی‌زبان‌ها اینه که thick رو با hard قاطی می‌کنن و می‌گن in the hard of healing. این عبارت وجود نداره. thick ثابته. یه نکتهٔ ظریف: این عبارت همیشه با of می‌آد، مگر اینکه بگی in the thick of it. پس ساختارش دو حالته: in the thick of + اسم، یا in the thick of it. توی این خط، of healing اومده و healing اسمه، نه فعل. و همین اسم بودنش، حسِ یه دورهٔ طولانی رو می‌سازه. جمع‌بندی: in the thick of یعنی درست وسطِ سخت‌ترین بخش، و اینجا وسطِ التیام است."
       }
+    ]
+  },
+  "gapFill": {
+    "version": 1,
+    "levels": {
+      "easy": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "replaced",
+            "deserved",
+            "distort"
+          ]
+        },
+        {
+          "lineId": "line-2",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "always",
+            "forest",
+            "closed"
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "softly",
+            "wasn't",
+            "closed"
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "love",
+            "hurt",
+            "Like"
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "because",
+            "killing",
+            "purpose"
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "months",
+            "ignore",
+            "needed"
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "replace",
+            "healing",
+            "distort"
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "replaced",
+            "promised",
+            "deserved"
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "promise",
+            "healing",
+            "off-key"
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "into",
+            "When",
+            "down"
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            5
+          ],
+          "distractors": [
+            "ignored",
+            "dancing",
+            "chapter"
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "months",
+            "forest",
+            "closed"
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            5
+          ],
+          "distractors": [
+            "off-key",
+            "promise",
+            "purpose"
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "chorus",
+            "'Cause",
+            "wasn't"
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "glasses",
+            "goodbye",
+            "chapter"
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "softly",
+            "forest",
+            "'Cause"
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "world",
+            "dance",
+            "fires"
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "thick",
+            "glass",
+            "world"
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "fires",
+            "first",
+            "month"
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "forest",
+            "softly",
+            "wasn't"
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "think",
+            "glass",
+            "dance"
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "yours",
+            "would",
+            "glass"
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "adore",
+            "glass",
+            "thick"
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "adored",
+            "months",
+            "'Cause"
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "hurt",
+            "hate",
+            "Sang"
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            8
+          ],
+          "distractors": [
+            "blindly",
+            "dancing",
+            "chapter"
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "deserved",
+            "promised",
+            "ignored"
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "heal",
+            "fall",
+            "sign"
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "promised",
+            "replaced",
+            "showing"
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "replaced",
+            "deserved",
+            "promised"
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            5
+          ],
+          "distractors": [
+            "ignored",
+            "promise",
+            "purpose"
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "months",
+            "'Cause",
+            "ignore"
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "off-key",
+            "hurting",
+            "promise"
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "ignore",
+            "chorus",
+            "adored"
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "fires",
+            "glass",
+            "first"
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "world",
+            "yours",
+            "fires"
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "yours",
+            "first",
+            "dance"
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "adored",
+            "chorus",
+            "ignore"
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "would",
+            "adore",
+            "thick"
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "fires",
+            "first",
+            "dance"
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "dance",
+            "glass",
+            "world"
+          ]
+        },
+        {
+          "lineId": "line-42",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "adored",
+            "months",
+            "softly"
+          ]
+        },
+        {
+          "lineId": "line-43",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "deserved",
+            "replaced",
+            "distorted"
+          ]
+        },
+        {
+          "lineId": "line-44",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "softly",
+            "always",
+            "forest"
+          ]
+        },
+        {
+          "lineId": "line-45",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "wasn't",
+            "closed",
+            "needed"
+          ]
+        },
+        {
+          "lineId": "line-46",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "lose",
+            "Sang",
+            "fell"
+          ]
+        },
+        {
+          "lineId": "line-47",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "replace",
+            "healing",
+            "distort"
+          ]
+        },
+        {
+          "lineId": "line-48",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "adore",
+            "month",
+            "first"
+          ]
+        },
+        {
+          "lineId": "line-49",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "yours",
+            "would",
+            "dance"
+          ]
+        },
+        {
+          "lineId": "line-50",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "dance",
+            "think",
+            "would"
+          ]
+        },
+        {
+          "lineId": "line-51",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "wasn't",
+            "softly",
+            "always"
+          ]
+        },
+        {
+          "lineId": "line-52",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "signs",
+            "fires",
+            "first"
+          ]
+        },
+        {
+          "lineId": "line-53",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "world",
+            "adore",
+            "would"
+          ]
+        },
+        {
+          "lineId": "line-54",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "first",
+            "fires",
+            "adore"
+          ]
+        },
+        {
+          "lineId": "line-55",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "wasn't",
+            "always",
+            "ignore"
+          ]
+        },
+        {
+          "lineId": "line-56",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "first",
+            "glass",
+            "thick"
+          ]
+        },
+        {
+          "lineId": "line-57",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "month",
+            "first",
+            "think"
+          ]
+        },
+        {
+          "lineId": "line-58",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "fires",
+            "yours",
+            "world"
+          ]
+        },
+        {
+          "lineId": "line-59",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "replace",
+            "goodbye",
+            "off-key"
+          ]
+        },
+        {
+          "lineId": "line-60",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "month",
+            "world",
+            "signs"
+          ]
+        },
+        {
+          "lineId": "line-61",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "world",
+            "would",
+            "yours"
+          ]
+        },
+        {
+          "lineId": "line-62",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "adore",
+            "yours",
+            "month"
+          ]
+        },
+        {
+          "lineId": "line-63",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "promised",
+            "replaced",
+            "deserved"
+          ]
+        }
+      ],
+      "medium": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            1,
+            3,
+            6
+          ],
+          "distractors": [
+            "replaced",
+            "deserved",
+            "goodbye"
+          ]
+        },
+        {
+          "lineId": "line-2",
+          "tokens": [
+            3,
+            6
+          ],
+          "distractors": [
+            "fires",
+            "signs",
+            "adore"
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "would",
+            "glass",
+            "yours"
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            0,
+            4
+          ],
+          "distractors": [
+            "all",
+            "off",
+            "put"
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "killing",
+            "chapter",
+            "distort"
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "needed",
+            "closed",
+            "always"
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            3,
+            6
+          ],
+          "distractors": [
+            "glass",
+            "world",
+            "fires"
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "promised",
+            "deserved",
+            "replaced"
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "done",
+            "burn",
+            "tear"
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            0,
+            4
+          ],
+          "distractors": [
+            "off",
+            "the",
+            "Set"
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            0,
+            5
+          ],
+          "distractors": [
+            "Set",
+            "let",
+            "get"
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "forest",
+            "ignore",
+            "needed"
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "forest",
+            "months",
+            "adored"
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "ignore",
+            "adored",
+            "'Cause"
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "purpose",
+            "blindly",
+            "showing"
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "months",
+            "wasn't",
+            "adored"
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "world",
+            "signs",
+            "thick"
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "month",
+            "signs",
+            "would"
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "glass",
+            "dance",
+            "world"
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "softly",
+            "adored",
+            "closed"
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "yours",
+            "signs",
+            "thick"
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "fires",
+            "first",
+            "think"
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "yours",
+            "signs",
+            "dance"
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "softly",
+            "forest",
+            "adored"
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            1,
+            5,
+            7
+          ],
+          "distractors": [
+            "sing",
+            "sign",
+            "lose"
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            0,
+            2,
+            8
+          ],
+          "distractors": [
+            "This",
+            "heal",
+            "done"
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "distort",
+            "purpose",
+            "off-key"
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "need",
+            "they",
+            "fell"
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "dance",
+            "adore",
+            "world"
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "yours",
+            "would",
+            "glass"
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "closed",
+            "forest",
+            "ignore"
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "always",
+            "'Cause",
+            "ignore"
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "replace",
+            "deserve",
+            "distort"
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "always",
+            "chorus",
+            "months"
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "glass",
+            "dance",
+            "signs"
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "thick",
+            "month",
+            "adore"
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "glass",
+            "month",
+            "dance"
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "months",
+            "'Cause",
+            "ignore"
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "signs",
+            "glass",
+            "yours"
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "signs",
+            "glass",
+            "dance"
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "month",
+            "would",
+            "fires"
+          ]
+        },
+        {
+          "lineId": "line-42",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "chorus",
+            "softly",
+            "forest"
+          ]
+        },
+        {
+          "lineId": "line-43",
+          "tokens": [
+            1,
+            3,
+            6
+          ],
+          "distractors": [
+            "deserved",
+            "replaced",
+            "goodbye"
+          ]
+        },
+        {
+          "lineId": "line-44",
+          "tokens": [
+            3,
+            6
+          ],
+          "distractors": [
+            "thick",
+            "month",
+            "think"
+          ]
+        },
+        {
+          "lineId": "line-45",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "first",
+            "signs",
+            "adore"
+          ]
+        },
+        {
+          "lineId": "line-46",
+          "tokens": [
+            0,
+            4
+          ],
+          "distractors": [
+            "put",
+            "Set",
+            "two"
+          ]
+        },
+        {
+          "lineId": "line-47",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "dancing",
+            "promise",
+            "healing"
+          ]
+        },
+        {
+          "lineId": "line-48",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "think",
+            "thick",
+            "yours"
+          ]
+        },
+        {
+          "lineId": "line-49",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "signs",
+            "yours",
+            "would"
+          ]
+        },
+        {
+          "lineId": "line-50",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "think",
+            "dance",
+            "thick"
+          ]
+        },
+        {
+          "lineId": "line-51",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "chorus",
+            "closed",
+            "months"
+          ]
+        },
+        {
+          "lineId": "line-52",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "would",
+            "adore",
+            "thick"
+          ]
+        },
+        {
+          "lineId": "line-53",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "would",
+            "first",
+            "fires"
+          ]
+        },
+        {
+          "lineId": "line-54",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "yours",
+            "first",
+            "dance"
+          ]
+        },
+        {
+          "lineId": "line-55",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "wasn't",
+            "softly",
+            "always"
+          ]
+        },
+        {
+          "lineId": "line-56",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "first",
+            "dance",
+            "adore"
+          ]
+        },
+        {
+          "lineId": "line-57",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "signs",
+            "fires",
+            "first"
+          ]
+        },
+        {
+          "lineId": "line-58",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "yours",
+            "would",
+            "glass"
+          ]
+        },
+        {
+          "lineId": "line-59",
+          "tokens": [
+            3,
+            5
+          ],
+          "distractors": [
+            "killing",
+            "because",
+            "ignored"
+          ]
+        },
+        {
+          "lineId": "line-60",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "fires",
+            "first",
+            "world"
+          ]
+        },
+        {
+          "lineId": "line-61",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "signs",
+            "thick",
+            "adore"
+          ]
+        },
+        {
+          "lineId": "line-62",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "dance",
+            "glass",
+            "adore"
+          ]
+        },
+        {
+          "lineId": "line-63",
+          "tokens": [
+            3,
+            5
+          ],
+          "distractors": [
+            "promised",
+            "replaced",
+            "deserved"
+          ]
+        }
+      ],
+      "hard": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "lineId": "line-2",
+          "tokens": [
+            1,
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            1,
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            0,
+            3
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            0,
+            1,
+            5
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            1,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            1,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            1
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            1,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            1
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            1,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            1,
+            3,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            0,
+            1,
+            2,
+            4,
+            8
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            0,
+            3
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            1,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            1,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            1
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            1,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            1
+          ]
+        },
+        {
+          "lineId": "line-42",
+          "tokens": [
+            1,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-43",
+          "tokens": [
+            0,
+            1,
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "lineId": "line-44",
+          "tokens": [
+            1,
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "lineId": "line-45",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-46",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-47",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-48",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-49",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-50",
+          "tokens": [
+            1
+          ]
+        },
+        {
+          "lineId": "line-51",
+          "tokens": [
+            1,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-52",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-53",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-54",
+          "tokens": [
+            1
+          ]
+        },
+        {
+          "lineId": "line-55",
+          "tokens": [
+            1,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-56",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-57",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-58",
+          "tokens": [
+            1
+          ]
+        },
+        {
+          "lineId": "line-59",
+          "tokens": [
+            0,
+            3,
+            5,
+            7
+          ]
+        },
+        {
+          "lineId": "line-60",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-61",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-62",
+          "tokens": [
+            1
+          ]
+        },
+        {
+          "lineId": "line-63",
+          "tokens": [
+            0,
+            1,
+            3,
+            5
+          ]
+        }
+      ]
+    }
+  },
+  "echo": {
+    "version": 1,
+    "lineIds": [
+      "line-2",
+      "line-4",
+      "line-7",
+      "line-9",
+      "line-12",
+      "line-14",
+      "line-20",
+      "line-26",
+      "line-29",
+      "line-59"
     ]
   }
 }
