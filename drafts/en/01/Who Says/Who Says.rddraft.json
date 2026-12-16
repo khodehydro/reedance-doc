@@ -9897,90 +9897,6 @@
       ]
     },
     {
-      "id": "story-box",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "چرا مارا نقاشی‌ها را در جعبه نگه می‌داشت؟",
-      "promptEn": "Why did Mara keep her drawings in a box?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "جعبه متعلق به کتابخانه بود",
-          "en": "The box belonged to the library"
-        },
-        {
-          "id": "o-2",
-          "fa": "هیچ اتاقی در شهر نبود",
-          "en": "There were no rooms in town"
-        },
-        {
-          "id": "o-3",
-          "fa": "پس از نقدِ معلم به کارش مطمئن نبود",
-          "en": "She lacked confidence after a teacher’s criticism"
-        }
-      ],
-      "correctId": "o-3",
-      "explanationFa": "گفتهٔ معلم دربارهٔ کافی نبودنِ کیفیت، هنوز روی اعتمادبه‌نفسش اثر داشت.",
-      "explanationEn": "The teacher’s judgment still affected her confidence."
-    },
-    {
-      "id": "story-picture",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "مارا برای نمایشگاه اول کدام نقاشی را انتخاب کرد؟",
-      "promptEn": "Which picture did Mara first choose for the show?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "نانوایی در خیابانِ آرام",
-          "en": "The bakery on the quiet street"
-        },
-        {
-          "id": "o-2",
-          "fa": "ملکه برای نمایشِ قدیمی",
-          "en": "The queen from the old play"
-        },
-        {
-          "id": "o-3",
-          "fa": "فیلم سینماییِ دنیل",
-          "en": "Daniel’s movie"
-        }
-      ],
-      "correctId": "o-1",
-      "explanationFa": "نقاشی نانوایی جایی را نشان می‌داد که خوب می‌شناخت.",
-      "explanationEn": "The bakery picture showed a place she knew well."
-    },
-    {
-      "id": "story-ending",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "تصمیم بعدیِ مارا چه بود؟",
-      "promptEn": "What did Mara decide to do next?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "جعبه را دور بیندازد",
-          "en": "Throw the box away"
-        },
-        {
-          "id": "o-2",
-          "fa": "جمعه نقاشی دومی بیاورد",
-          "en": "Bring a second picture on Friday"
-        },
-        {
-          "id": "o-3",
-          "fa": "نانوایی را تعطیل کند",
-          "en": "Close the bakery"
-        }
-      ],
-      "correctId": "o-2",
-      "explanationFa": "او هنوز خودش است، اما برای نشان دادنِ اثر دوم آماده‌تر می‌شود.",
-      "explanationEn": "She remains herself but becomes ready to show a second work."
-    },
-    {
       "id": "match-art",
       "type": "match",
       "skillFa": "تطبیق واژه",
@@ -10102,7 +10018,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "باور کن، این بهای قشنگیه"
     },
     {
       "id": "order-listen",
@@ -10132,7 +10049,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "به من گوش کن، به من گوش کن"
     },
     {
       "id": "order-request",
@@ -10162,7 +10080,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "می‌شه بگی کی اینو گفت؟"
     },
     {
       "id": "type-beauty",
@@ -10281,6 +10200,664 @@
       "relatedLexemeIds": [
         "en:sure"
       ]
+    },
+    {
+      "id": "word-judge",
+      "type": "choice",
+      "skillFa": "درک واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «judge» در این خط چیست؟",
+      "promptEn": "What does “judge” mean in this line?",
+      "context": "But who are you to judge, when you're a diamond in the rough?",
+      "lineId": "line-4",
+      "relatedLexemeIds": [
+        "en:judge"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "fa": "قضاوت کردن، داوری کردن",
+          "en": "form an opinion about"
+        },
+        {
+          "id": "b",
+          "fa": "یک، حرف تعریف نکره",
+          "en": "an unspecified single thing"
+        },
+        {
+          "id": "c",
+          "fa": "چیز، موضوع",
+          "en": "item or matter"
+        },
+        {
+          "id": "d",
+          "fa": "در the rough: حالتِ تراش‌نخورده، خشن",
+          "en": "an unfinished state in the rough"
+        }
+      ],
+      "correctId": "a",
+      "explanationFa": "در این خط «judge» یعنی «قضاوت کردن، داوری کردن». «یک، حرف تعریف نکره» معنی واژهٔ «a» است.",
+      "explanationEn": "In this line “judge” means “form an opinion about”. “an unspecified single thing” is the meaning of “a”."
+    },
+    {
+      "id": "listen-line-6",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-6",
+      "listen": {
+        "lineIds": [
+          "line-6"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:but",
+        "en:when",
+        "en:it",
+        "en:come",
+        "en:to",
+        "en:me",
+        "en:i",
+        "en:would",
+        "en:want",
+        "en:be",
+        "en:anybody",
+        "en:else"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "ولی وقتی نوبت به من می‌رسه، نمی‌خوام کسِ دیگه‌ای باشم",
+      "explanationEn": "But as for me, I would not want to be anybody else.",
+      "translationFa": "ولی وقتی نوبت به من می‌رسه، نمی‌خوام کسِ دیگه‌ای باشم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "But when"
+        },
+        {
+          "id": "part-2",
+          "text": "it comes"
+        },
+        {
+          "id": "part-3",
+          "text": "to me,"
+        },
+        {
+          "id": "part-4",
+          "text": "I wouldn't"
+        },
+        {
+          "id": "part-5",
+          "text": "wanna be"
+        },
+        {
+          "id": "part-6",
+          "text": "anybody else"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "Listen to"
+        },
+        {
+          "id": "extra-2",
+          "text": "a work of"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-12",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-12",
+      "listen": {
+        "lineIds": [
+          "line-12"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:have-auxiliary",
+        "en:get",
+        "en:every",
+        "en:right",
+        "en:to",
+        "en:a",
+        "en:beautiful",
+        "en:life",
+        "en:come",
+        "en:on"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«You've got every right to a beautiful life, come on» یعنی «تو حق داری یه زندگی قشنگ داشته باشی، بیا دیگه»",
+      "explanationEn": "\"You've got every right to a beautiful life, come on\" means \"You have every right to a beautiful life; come on, believe it.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "تو"
+        },
+        {
+          "id": "part-2",
+          "text": "حق"
+        },
+        {
+          "id": "part-3",
+          "text": "داری"
+        },
+        {
+          "id": "part-4",
+          "text": "یه"
+        },
+        {
+          "id": "part-5",
+          "text": "زندگی"
+        },
+        {
+          "id": "part-6",
+          "text": "قشنگ"
+        },
+        {
+          "id": "part-7",
+          "text": "داشته"
+        },
+        {
+          "id": "part-8",
+          "text": "باشی،"
+        },
+        {
+          "id": "part-9",
+          "text": "بیا"
+        },
+        {
+          "id": "part-10",
+          "text": "دیگه"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "که به"
+        },
+        {
+          "id": "extra-2",
+          "text": "تو حق"
+        }
+      ]
+    },
+    {
+      "id": "say-line-14",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "Who says you're not worth it?",
+      "minScore": 70,
+      "lineId": "line-14",
+      "relatedLexemeIds": [
+        "en:who",
+        "en:say",
+        "en:be",
+        "en:not",
+        "en:worth",
+        "en:it"
+      ],
+      "translationFa": "کی می‌گه ارزششو نداری؟",
+      "explanationFa": "شکل مخفف «you're» را سریع و پیوسته بگو؛ صدای حرف دوم کم شنیده می‌شود و تکیه روی واژهٔ مهم جمله است.",
+      "explanationEn": "Say the contraction “you're” quickly and linked; the second sound is barely heard and the stress falls on the key word."
+    },
+    {
+      "id": "dictation-line-18",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-18",
+      "listen": {
+        "lineIds": [
+          "line-18"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:who",
+        "en:say",
+        "en:be",
+        "en:not",
+        "en:beautiful"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Who says you're not beautiful? Who says? — کی می‌گه زیبا نیستی؟ کی می‌گه؟",
+      "explanationEn": "Who says you're not beautiful? Who says? — Who says you are not beautiful? Who says?",
+      "context": "Who says you're not ____? Who says?",
+      "translationFa": "کی می‌گه زیبا نیستی؟ کی می‌گه؟",
+      "accepted": [
+        "beautiful"
+      ]
+    },
+    {
+      "id": "listen-line-26",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-26",
+      "listen": {
+        "lineIds": [
+          "line-26"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "نا-نا-نا-نا، نا-نا-نا-نا، نا-نا-نا-نا-نا",
+      "explanationEn": "Na-na-na-na, na-na-na-na, na-na-na-na-na.",
+      "translationFa": "نا-نا-نا-نا، نا-نا-نا-نا، نا-نا-نا-نا-نا",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Na-na-na-na,"
+        },
+        {
+          "id": "part-2",
+          "text": "na-na-na-na,"
+        },
+        {
+          "id": "part-3",
+          "text": "na-na-na-na-na"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "never gets to"
+        },
+        {
+          "id": "extra-2",
+          "text": "I'm no beauty"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-32",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-32",
+      "listen": {
+        "lineIds": [
+          "line-32"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:who",
+        "en:say",
+        "en:be",
+        "en:the",
+        "en:only",
+        "en:one",
+        "en:hurt"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Who says you're the only one that's hurtin'?» یعنی «کی می‌گه فقط تویی که داری درد می‌کشی؟»",
+      "explanationEn": "\"Who says you're the only one that's hurtin'?\" means \"Who says you are the only one hurting?\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "کی"
+        },
+        {
+          "id": "part-2",
+          "text": "می‌گه"
+        },
+        {
+          "id": "part-3",
+          "text": "فقط"
+        },
+        {
+          "id": "part-4",
+          "text": "تویی"
+        },
+        {
+          "id": "part-5",
+          "text": "که"
+        },
+        {
+          "id": "part-6",
+          "text": "داری"
+        },
+        {
+          "id": "part-7",
+          "text": "درد"
+        },
+        {
+          "id": "part-8",
+          "text": "می‌کشی؟"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "تو حق"
+        },
+        {
+          "id": "extra-2",
+          "text": "به من"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-38",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-38",
+      "listen": {
+        "lineIds": [
+          "line-38"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:who",
+        "en:say",
+        "en:you",
+        "en:can",
+        "en:be",
+        "en:in",
+        "en:movie"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Who says you can't be in movies? — کی می‌گه نمی‌تونی توی فیلم‌ها باشی؟",
+      "explanationEn": "Who says you can't be in movies? — Who says you cannot be in movies?",
+      "context": "Who says you can't be in ____?",
+      "translationFa": "کی می‌گه نمی‌تونی توی فیلم‌ها باشی؟",
+      "accepted": [
+        "movies"
+      ]
+    },
+    {
+      "id": "say-line-40",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "Who says you don't pass the test?",
+      "minScore": 70,
+      "lineId": "line-40",
+      "relatedLexemeIds": [
+        "en:who",
+        "en:say",
+        "en:you",
+        "en:do",
+        "en:pass",
+        "en:the",
+        "en:test"
+      ],
+      "translationFa": "کی می‌گه از آزمون رد می‌شی؟",
+      "explanationFa": "شکل مخفف «don't» را سریع و پیوسته بگو؛ صدای حرف دوم کم شنیده می‌شود و تکیه روی واژهٔ مهم جمله است.",
+      "explanationEn": "Say the contraction “don't” quickly and linked; the second sound is barely heard and the stress falls on the key word."
+    },
+    {
+      "id": "listen-line-44",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-44",
+      "listen": {
+        "lineIds": [
+          "line-44"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:yeah",
+        "en:who",
+        "en:say"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "آره، کی گفت؟",
+      "explanationEn": "Yeah, who said it?",
+      "translationFa": "آره، کی گفت؟",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Yeah,"
+        },
+        {
+          "id": "part-2",
+          "text": "who"
+        },
+        {
+          "id": "part-3",
+          "text": "said?"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "me I"
+        },
+        {
+          "id": "extra-2",
+          "text": "to a"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-50",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-50",
+      "listen": {
+        "lineIds": [
+          "line-50"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:who",
+        "en:say",
+        "en:be",
+        "en:not",
+        "en:beautiful",
+        "en:just",
+        "en:me"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Who says you're not beautiful? I'm just beautiful me» یعنی «کی می‌گه زیبا نیستی؟ من فقط خودِ خوشگلِ خودمم»",
+      "explanationEn": "\"Who says you're not beautiful? I'm just beautiful me\" means \"Who says you are not beautiful? I am simply my own beautiful self.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "کی"
+        },
+        {
+          "id": "part-2",
+          "text": "می‌گه"
+        },
+        {
+          "id": "part-3",
+          "text": "زیبا"
+        },
+        {
+          "id": "part-4",
+          "text": "نیستی؟"
+        },
+        {
+          "id": "part-5",
+          "text": "من"
+        },
+        {
+          "id": "part-6",
+          "text": "فقط"
+        },
+        {
+          "id": "part-7",
+          "text": "خودِ"
+        },
+        {
+          "id": "part-8",
+          "text": "خوشگلِ"
+        },
+        {
+          "id": "part-9",
+          "text": "خودمم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "تو کی"
+        },
+        {
+          "id": "extra-2",
+          "text": "که به"
+        }
+      ]
+    },
+    {
+      "id": "say-line-55",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "Trust me, that's the price of beauty Yeah",
+      "minScore": 70,
+      "lineId": "line-55",
+      "relatedLexemeIds": [
+        "en:trust",
+        "en:me",
+        "en:be",
+        "en:the",
+        "en:price",
+        "en:of",
+        "en:beauty",
+        "en:yeah"
+      ],
+      "translationFa": "باور کن، این بهای قشنگیه، آره",
+      "explanationFa": "شکل مخفف «that's» را سریع و پیوسته بگو؛ صدای حرف دوم کم شنیده می‌شود و تکیه روی واژهٔ مهم جمله است.",
+      "explanationEn": "Say the contraction “that's” quickly and linked; the second sound is barely heard and the stress falls on the key word."
+    },
+    {
+      "id": "dictation-line-56",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-56",
+      "listen": {
+        "lineIds": [
+          "line-56"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:who",
+        "en:say",
+        "en:be",
+        "en:not",
+        "en:pretty",
+        "en:beautiful"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Who says you're not pretty? Who says you're not beautiful? — کی می‌گه خوشگل نیستی؟ کی می‌گه زیبا نیستی؟",
+      "explanationEn": "Who says you're not pretty? Who says you're not beautiful? — Who says you are not pretty? Who says you are not beautiful?",
+      "context": "Who says you're not pretty? Who says you're not ____?",
+      "translationFa": "کی می‌گه خوشگل نیستی؟ کی می‌گه زیبا نیستی؟",
+      "accepted": [
+        "beautiful"
+      ]
+    },
+    {
+      "id": "story-box",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "چرا مارا نقاشی‌ها را در جعبه نگه می‌داشت؟",
+      "promptEn": "Why did Mara keep her drawings in a box?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "جعبه متعلق به کتابخانه بود",
+          "en": "The box belonged to the library"
+        },
+        {
+          "id": "o-2",
+          "fa": "هیچ اتاقی در شهر نبود",
+          "en": "There were no rooms in town"
+        },
+        {
+          "id": "o-3",
+          "fa": "پس از نقدِ معلم به کارش مطمئن نبود",
+          "en": "She lacked confidence after a teacher’s criticism"
+        }
+      ],
+      "correctId": "o-3",
+      "explanationFa": "گفتهٔ معلم دربارهٔ کافی نبودنِ کیفیت، هنوز روی اعتمادبه‌نفسش اثر داشت.",
+      "explanationEn": "The teacher’s judgment still affected her confidence."
+    },
+    {
+      "id": "story-picture",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "مارا برای نمایشگاه اول کدام نقاشی را انتخاب کرد؟",
+      "promptEn": "Which picture did Mara first choose for the show?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "نانوایی در خیابانِ آرام",
+          "en": "The bakery on the quiet street"
+        },
+        {
+          "id": "o-2",
+          "fa": "ملکه برای نمایشِ قدیمی",
+          "en": "The queen from the old play"
+        },
+        {
+          "id": "o-3",
+          "fa": "فیلم سینماییِ دنیل",
+          "en": "Daniel’s movie"
+        }
+      ],
+      "correctId": "o-1",
+      "explanationFa": "نقاشی نانوایی جایی را نشان می‌داد که خوب می‌شناخت.",
+      "explanationEn": "The bakery picture showed a place she knew well."
+    },
+    {
+      "id": "story-ending",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "تصمیم بعدیِ مارا چه بود؟",
+      "promptEn": "What did Mara decide to do next?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "جعبه را دور بیندازد",
+          "en": "Throw the box away"
+        },
+        {
+          "id": "o-2",
+          "fa": "جمعه نقاشی دومی بیاورد",
+          "en": "Bring a second picture on Friday"
+        },
+        {
+          "id": "o-3",
+          "fa": "نانوایی را تعطیل کند",
+          "en": "Close the bakery"
+        }
+      ],
+      "correctId": "o-2",
+      "explanationFa": "او هنوز خودش است، اما برای نشان دادنِ اثر دوم آماده‌تر می‌شود.",
+      "explanationEn": "She remains herself but becomes ready to show a second work."
     }
   ],
   "highlights": {
@@ -13542,6 +14119,1850 @@
         ],
         "scriptFa": "این دو خط رو با هم ببین. You made me insecure, told me I wasn't good enough. But who are you to judge, when you're a diamond in the rough? اول diamond in the rough چیه؟ الماسی که توی سنگِ خامه، هنوز تراش نخورده و صیقل نشده. به آدم که می‌گیم، یعنی کسی با استعداد و ارزشِ زیاد که هنوز آموزش ندیده و خودش رو نشون نداده. پس برعکسِ تحقیر نیست؛ یه تعریفِ مشروط و همراه با انتقاده. دقت کن خواننده طرف رو الماس خام می‌دونه، ولی می‌گه تو حقِ قضاوت نداری. و ساختار who are you to judge هم یه پرسشِ rhetorical هست: تو کی هستی که قضاوت کنی؟ مثال‌های تازه: Your new student is a diamond in the rough یعنی شاگرد جدیدت استعداد خامی داره که باید پرورش پیدا کنه. یا This little café is a diamond in the rough یعنی این کافهٔ کوچیک جواهری ناشناخته‌ست. ببین که در دومی دربارهٔ یه مکان به کار رفته، نه یه آدم. پس این اصطلاح هم برای آدم و هم برای چیز به کار می‌ره. اشتباه رایج فارسی‌زبان‌ها اینه که rough رو «خشن» ترجمه می‌کنن و بعد فکر می‌کنن معنیِ اصطلاح توهینه. نه، rough اینجا یعنی صیقل‌نخورده و خام. یه نکتهٔ ظریف: همین اصطلاح در انگلیسیِ بریتانیایی به شکل a rough diamond هم می‌آد. معنی همونه، فقط ترتیب کلمه‌ها عوض شده. و چرا این نکته برای این آهنگ مهمه؟ چون آهنگ دربارهٔ قضاوتِ دیگرانه. خواننده جواب می‌ده: تو هم خودت یه الماسِ خامی، پس چه حقی داری؟ جمع‌بندی: a diamond in the rough یعنی ارزشمندی که هنوز پرورش نیافته، و اینجا جوابی به تحقیر است."
       }
+    ]
+  },
+  "gapFill": {
+    "version": 1,
+    "levels": {
+      "easy": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "insecure",
+            "yourself",
+            "hurtin'"
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            3,
+            9
+          ],
+          "distractors": [
+            "nothing's",
+            "beautiful",
+            "potential"
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            5,
+            9
+          ],
+          "distractors": [
+            "that's",
+            "movies",
+            "Listen"
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            5,
+            11
+          ],
+          "distractors": [
+            "enough",
+            "pretty",
+            "beauty"
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            7,
+            10
+          ],
+          "distractors": [
+            "yourself",
+            "insecure",
+            "nothing"
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "presidential",
+            "potential",
+            "nothing's"
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "presidential",
+            "beautiful",
+            "potential"
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "nothing's",
+            "potential",
+            "wouldn't"
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "presidential",
+            "beautiful",
+            "potential"
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "presidential",
+            "potential",
+            "beautiful"
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            0,
+            6
+          ],
+          "distractors": [
+            "wasn't",
+            "movies",
+            "enough"
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "wouldn't",
+            "yourself",
+            "insecure"
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "movie",
+            "rough",
+            "white"
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            7
+          ],
+          "distractors": [
+            "wouldn't",
+            "yourself",
+            "insecure"
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "movies",
+            "things",
+            "enough"
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "beneath",
+            "whitin'",
+            "hurtin'"
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "Na-na-na-na",
+            "nothing's",
+            "potential"
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            3,
+            6
+          ],
+          "distractors": [
+            "about",
+            "price",
+            "touch"
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            9,
+            12
+          ],
+          "distractors": [
+            "hurtin'",
+            "perfect",
+            "anybody"
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            7,
+            12
+          ],
+          "distractors": [
+            "Trust",
+            "comes",
+            "thing"
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "hurtin'",
+            "whitin'",
+            "diamond"
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "presidential",
+            "nothing's",
+            "beautiful"
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "presidential",
+            "potential",
+            "nothing's"
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "potential",
+            "nothing's",
+            "insecure"
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "presidential",
+            "beautiful",
+            "potential"
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "presidential",
+            "potential",
+            "nothing's"
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "potential",
+            "nothing's",
+            "wouldn't"
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "life",
+            "gets",
+            "like"
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "insecure",
+            "wouldn't",
+            "yourself"
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "you'd",
+            "Would",
+            "rough"
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            7
+          ],
+          "distractors": [
+            "insecure",
+            "wouldn't",
+            "yourself"
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "pretty",
+            "things",
+            "you're"
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "whitin'",
+            "nothing",
+            "beneath"
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "potential",
+            "nothing's",
+            "Na-na-na-na"
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            5
+          ],
+          "distractors": [
+            "Na-na-na-na",
+            "beautiful",
+            "nothing's"
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "na-na-na-na-na",
+            "Na-na-na-na",
+            "nothing's"
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "perfect",
+            "nothing",
+            "beneath"
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "enough",
+            "pretty",
+            "movies"
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "Would",
+            "can't",
+            "wanna"
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "like",
+            "want",
+            "what"
+          ]
+        },
+        {
+          "lineId": "line-42",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "light",
+            "won't",
+            "don't"
+          ]
+        },
+        {
+          "lineId": "line-43",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "funny",
+            "touch",
+            "comes"
+          ]
+        },
+        {
+          "lineId": "line-44",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "funny",
+            "thing",
+            "light"
+          ]
+        },
+        {
+          "lineId": "line-45",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "insecure",
+            "yourself",
+            "wouldn't"
+          ]
+        },
+        {
+          "lineId": "line-46",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "every",
+            "light",
+            "comes"
+          ]
+        },
+        {
+          "lineId": "line-47",
+          "tokens": [
+            8
+          ],
+          "distractors": [
+            "potential",
+            "nothing's",
+            "insecure"
+          ]
+        },
+        {
+          "lineId": "line-48",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "pretty",
+            "wasn't",
+            "Listen"
+          ]
+        },
+        {
+          "lineId": "line-49",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "diamond",
+            "nothing",
+            "anybody"
+          ]
+        },
+        {
+          "lineId": "line-50",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "Na-na-na-na",
+            "potential",
+            "nothing's"
+          ]
+        },
+        {
+          "lineId": "line-51",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "rough",
+            "Trust",
+            "every"
+          ]
+        },
+        {
+          "lineId": "line-52",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "wouldn't",
+            "yourself",
+            "insecure"
+          ]
+        },
+        {
+          "lineId": "line-53",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "right",
+            "about",
+            "queen"
+          ]
+        },
+        {
+          "lineId": "line-54",
+          "tokens": [
+            7
+          ],
+          "distractors": [
+            "wouldn't",
+            "yourself",
+            "insecure"
+          ]
+        },
+        {
+          "lineId": "line-55",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "change",
+            "wasn't",
+            "movies"
+          ]
+        },
+        {
+          "lineId": "line-56",
+          "tokens": [
+            4,
+            9
+          ],
+          "distractors": [
+            "perfect",
+            "whitin'",
+            "beneath"
+          ]
+        },
+        {
+          "lineId": "line-57",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "potential",
+            "Na-na-na-na",
+            "nothing's"
+          ]
+        },
+        {
+          "lineId": "line-58",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "rough",
+            "don't",
+            "price"
+          ]
+        }
+      ],
+      "medium": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "yourself",
+            "insecure",
+            "hurtin'"
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            3,
+            7,
+            9
+          ],
+          "distractors": [
+            "beautiful",
+            "potential",
+            "nothing's"
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            5,
+            7,
+            9,
+            12
+          ],
+          "distractors": [
+            "that's",
+            "things",
+            "Listen"
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            2,
+            5,
+            9,
+            11
+          ],
+          "distractors": [
+            "wasn't",
+            "that's",
+            "pretty"
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            3,
+            7,
+            8,
+            10
+          ],
+          "distractors": [
+            "queen",
+            "price",
+            "right"
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "presidential",
+            "beautiful",
+            "nothing's"
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "presidential",
+            "potential",
+            "beautiful"
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            2,
+            6
+          ],
+          "distractors": [
+            "enough",
+            "wasn't",
+            "you've"
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "presidential",
+            "potential",
+            "beautiful"
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "presidential",
+            "nothing's",
+            "potential"
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            0,
+            2,
+            6
+          ],
+          "distractors": [
+            "pretty",
+            "things",
+            "wasn't"
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            4,
+            6
+          ],
+          "distractors": [
+            "change",
+            "enough",
+            "pretty"
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "things",
+            "you've",
+            "Listen"
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            2,
+            7
+          ],
+          "distractors": [
+            "wasn't",
+            "things",
+            "change"
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            0,
+            6
+          ],
+          "distractors": [
+            "worth",
+            "every",
+            "funny"
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "that's",
+            "enough",
+            "change"
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "that's",
+            "Listen",
+            "pretty"
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            3,
+            4,
+            6
+          ],
+          "distractors": [
+            "never",
+            "worth",
+            "Trust"
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            1,
+            3,
+            9,
+            12
+          ],
+          "distractors": [
+            "work",
+            "that",
+            "will"
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            1,
+            3,
+            7,
+            12
+          ],
+          "distractors": [
+            "such",
+            "sure",
+            "they"
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            2,
+            4,
+            8
+          ],
+          "distractors": [
+            "anybody",
+            "whitin'",
+            "hurtin'"
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "presidential",
+            "beautiful",
+            "potential"
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "presidential",
+            "nothing's",
+            "potential"
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            2,
+            6
+          ],
+          "distractors": [
+            "enough",
+            "Listen",
+            "pretty"
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "presidential",
+            "nothing's",
+            "potential"
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "presidential",
+            "nothing's",
+            "potential"
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            0,
+            6
+          ],
+          "distractors": [
+            "you're",
+            "beauty",
+            "Listen"
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "best",
+            "like",
+            "made"
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            4,
+            6
+          ],
+          "distractors": [
+            "beauty",
+            "pretty",
+            "Listen"
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "that's",
+            "change",
+            "movies"
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            2,
+            7
+          ],
+          "distractors": [
+            "movies",
+            "wasn't",
+            "things"
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            0,
+            6
+          ],
+          "distractors": [
+            "don't",
+            "won't",
+            "right"
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "that's",
+            "movies",
+            "things"
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "change",
+            "wasn't",
+            "pretty"
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            2,
+            5
+          ],
+          "distractors": [
+            "Listen",
+            "beauty",
+            "change"
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "beauty",
+            "Listen",
+            "enough"
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            1,
+            6
+          ],
+          "distractors": [
+            "hurt",
+            "that",
+            "keep"
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            0,
+            3
+          ],
+          "distractors": [
+            "pretty",
+            "wasn't",
+            "beauty"
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            1,
+            6
+          ],
+          "distractors": [
+            "when",
+            "want",
+            "what"
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "tell",
+            "will",
+            "work"
+          ]
+        },
+        {
+          "lineId": "line-42",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "white",
+            "light",
+            "comes"
+          ]
+        },
+        {
+          "lineId": "line-43",
+          "tokens": [
+            0,
+            2
+          ],
+          "distractors": [
+            "white",
+            "don't",
+            "movie"
+          ]
+        },
+        {
+          "lineId": "line-44",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "touch",
+            "worth",
+            "can't"
+          ]
+        },
+        {
+          "lineId": "line-45",
+          "tokens": [
+            4,
+            6
+          ],
+          "distractors": [
+            "beauty",
+            "wasn't",
+            "change"
+          ]
+        },
+        {
+          "lineId": "line-46",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "Listen",
+            "change",
+            "enough"
+          ]
+        },
+        {
+          "lineId": "line-47",
+          "tokens": [
+            2,
+            7,
+            8
+          ],
+          "distractors": [
+            "change",
+            "Listen",
+            "things"
+          ]
+        },
+        {
+          "lineId": "line-48",
+          "tokens": [
+            6,
+            9
+          ],
+          "distractors": [
+            "enough",
+            "you're",
+            "you've"
+          ]
+        },
+        {
+          "lineId": "line-49",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "that's",
+            "enough",
+            "wasn't"
+          ]
+        },
+        {
+          "lineId": "line-50",
+          "tokens": [
+            2,
+            4,
+            7
+          ],
+          "distractors": [
+            "enough",
+            "Listen",
+            "pretty"
+          ]
+        },
+        {
+          "lineId": "line-51",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "wanna",
+            "Trust",
+            "judge"
+          ]
+        },
+        {
+          "lineId": "line-52",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "things",
+            "enough",
+            "pretty"
+          ]
+        },
+        {
+          "lineId": "line-53",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "wasn't",
+            "movies",
+            "enough"
+          ]
+        },
+        {
+          "lineId": "line-54",
+          "tokens": [
+            2,
+            7
+          ],
+          "distractors": [
+            "you've",
+            "beauty",
+            "pretty"
+          ]
+        },
+        {
+          "lineId": "line-55",
+          "tokens": [
+            0,
+            6
+          ],
+          "distractors": [
+            "won't",
+            "movie",
+            "Would"
+          ]
+        },
+        {
+          "lineId": "line-56",
+          "tokens": [
+            2,
+            4,
+            9
+          ],
+          "distractors": [
+            "change",
+            "beauty",
+            "movies"
+          ]
+        },
+        {
+          "lineId": "line-57",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "Listen",
+            "beauty",
+            "enough"
+          ]
+        },
+        {
+          "lineId": "line-58",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "Trust",
+            "never",
+            "don't"
+          ]
+        }
+      ],
+      "hard": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            1,
+            3,
+            4,
+            7,
+            9
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            0,
+            1,
+            5,
+            6,
+            7,
+            9,
+            12
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            1,
+            2,
+            5,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            1,
+            3,
+            7,
+            8,
+            10,
+            11
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            2,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            0,
+            2,
+            3,
+            6,
+            7
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            1,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            1,
+            2,
+            6,
+            7
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            0,
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            1,
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            1,
+            3,
+            4,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            1,
+            3,
+            5,
+            7,
+            8,
+            9,
+            12
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            0,
+            1,
+            3,
+            6,
+            7,
+            8,
+            12
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            8
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            2,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            0,
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            0
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            1,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            1,
+            2,
+            6,
+            7
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            0,
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            1,
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            0,
+            1,
+            3,
+            6
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            1,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            0,
+            1,
+            3,
+            6
+          ]
+        },
+        {
+          "lineId": "line-42",
+          "tokens": [
+            1,
+            3
+          ]
+        },
+        {
+          "lineId": "line-43",
+          "tokens": [
+            0,
+            2,
+            5,
+            6
+          ]
+        },
+        {
+          "lineId": "line-44",
+          "tokens": [
+            2
+          ]
+        },
+        {
+          "lineId": "line-45",
+          "tokens": [
+            1,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-46",
+          "tokens": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-47",
+          "tokens": [
+            1,
+            2,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "lineId": "line-48",
+          "tokens": [
+            0,
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "lineId": "line-49",
+          "tokens": [
+            1,
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-50",
+          "tokens": [
+            1,
+            2,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "lineId": "line-51",
+          "tokens": [
+            1
+          ]
+        },
+        {
+          "lineId": "line-52",
+          "tokens": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-53",
+          "tokens": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-54",
+          "tokens": [
+            1,
+            2,
+            6,
+            7
+          ]
+        },
+        {
+          "lineId": "line-55",
+          "tokens": [
+            0,
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-56",
+          "tokens": [
+            1,
+            2,
+            4,
+            7,
+            9
+          ]
+        },
+        {
+          "lineId": "line-57",
+          "tokens": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-58",
+          "tokens": [
+            1
+          ]
+        }
+      ]
+    }
+  },
+  "echo": {
+    "version": 1,
+    "lineIds": [
+      "line-3",
+      "line-6",
+      "line-14",
+      "line-17",
+      "line-20",
+      "line-28",
+      "line-38",
+      "line-43",
+      "line-49",
+      "line-56"
     ]
   }
 }
