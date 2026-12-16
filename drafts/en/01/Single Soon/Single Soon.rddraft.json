@@ -8,7 +8,7 @@
   "level": "B1",
   "createdAt": "2026-11-27T21:04:31Z",
   "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
-  "notes": "متن کاملِ همین فایل بررسی شد، رابطهٔ بزرگسالانه و جدایی بدون بیان جنسی یا ناسزا است. high در پایانِ یک سطر با Maintenance در آغازِ سطرِ بعد ترکیب high-maintenance می‌سازد و شاهدِ مصرف ماده نیست، در ترجمه و گرامر بافتِ دو سطر روشن شده است. section labels حذف شده‌اند، پرانتزِ آواها حذف و خودِ آواها و تمام تکرارها حفظ شده‌اند. I’ma به I am going to، wanna به want to، ’Cause به because و weekend’s به weekend is توضیح داده شده‌اند. همهٔ توکن‌های واقعی انگلیسی پیوند دارند، Ha-ah آوای بی‌معنا و بی‌پیوند است. Oh در Oh well واکنشِ گفتمانیِ معنادار است و کارت مستقل دارد. فعل try و اسم try دو کارت دارند. high-maintenance در دو سطر حفظ شده تا شناسه‌ها با منبعِ اولیه سازگار بمانند، sentence و grammar هر دو به ادامهٔ آن تصریح می‌کنند. داستانِ مستقل دربارهٔ تعمیرکار لباس و انتقال کسب‌وکار پس از ناایمن شدن سقف است، نه بازنویسیِ داستانِ جداییِ ترانه، tear در داستان پارگی با تلفظ /ter/ است و عمداً به tear به معنی اشک با /tɪr/ پیوند ندارد. well به معنی خوب در داستان نیز به کارتِ گفتمانی well پیوند ندارد. ارزیابی سطح B1/A2 تحریری است، صوت و متن رسمیِ دارای مجوز تطبیق داده نشده‌اند و حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.",
+  "notes": "متن کاملِ همین فایل بررسی شد، رابطهٔ بزرگسالانه و جدایی بدون بیان جنسی یا ناسزا است. high در پایانِ یک سطر با Maintenance در آغازِ سطرِ بعد ترکیب high-maintenance می‌سازد و شاهدِ مصرف ماده نیست، در ترجمه و گرامر بافتِ دو سطر روشن شده است. section labels حذف شده‌اند، پرانتزِ آواها حذف و خودِ آواها و تمام تکرارها حفظ شده‌اند. I’ma به I am going to، wanna به want to، ’Cause به because و weekend’s به weekend is توضیح داده شده‌اند. همهٔ توکن‌های واقعی انگلیسی پیوند دارند، Ha-ah آوای بی‌معنا و بی‌پیوند است. Oh در Oh well واکنشِ گفتمانیِ معنادار است و کارت مستقل دارد. فعل try و اسم try دو کارت دارند. high-maintenance در دو سطر حفظ شده تا شناسه‌ها با منبعِ اولیه سازگار بمانند، sentence و grammar هر دو به ادامهٔ آن تصریح می‌کنند. داستانِ مستقل دربارهٔ تعمیرکار لباس و انتقال کسب‌وکار پس از ناایمن شدن سقف است، نه بازنویسیِ داستانِ جداییِ ترانه، tear در داستان پارگی با تلفظ /ter/ است و عمداً به tear به معنی اشک با /tɪr/ پیوند ندارد. well به معنی خوب در داستان نیز به کارتِ گفتمانی well پیوند ندارد. ارزیابی سطح B1/A2 تحریری است، صوت و متن رسمیِ دارای مجوز تطبیق داده نشده‌اند و حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved. | اصلاح داستان: «tear» (پارگی) به «hole» تغییر کرد چون کارت لغت tear یعنی اشک.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/Single Soon.txt",
@@ -8948,90 +8948,6 @@
       ]
     },
     {
-      "id": "story-reason",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "چرا نورا باید از مغازهٔ قدیمی برود؟",
-      "promptEn": "Why must Nora leave the old shop?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "دیگر لباس تعمیر نمی‌کند",
-          "en": "She no longer repairs clothes"
-        },
-        {
-          "id": "o-2",
-          "fa": "سقف ناایمن است",
-          "en": "The roof is unsafe"
-        },
-        {
-          "id": "o-3",
-          "fa": "سم مشتری پیدا نکرده است",
-          "en": "Sam found no customers"
-        }
-      ],
-      "correctId": "o-2",
-      "explanationFa": "صاحب‌ملک می‌گوید ساختمان به خاطر سقف ناایمن بسته می‌شود.",
-      "explanationEn": "The owner says the shop will close because the roof is unsafe."
-    },
-    {
-      "id": "story-note",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "یادداشتِ جیبِ کت چه اطلاعاتی داشت؟",
-      "promptEn": "What information was on the note in the coat pocket?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "قیمت یک پیراهن",
-          "en": "A dress price"
-        },
-        {
-          "id": "o-2",
-          "fa": "نشانیِ ایستگاه",
-          "en": "The station address"
-        },
-        {
-          "id": "o-3",
-          "fa": "شماره‌تلفنِ بازار محلی",
-          "en": "The local market’s phone number"
-        }
-      ],
-      "correctId": "o-3",
-      "explanationFa": "نورا شماره را پیدا می‌کند و بعد با مینا صحبت می‌کند.",
-      "explanationEn": "Nora finds the number and later speaks to Mina."
-    },
-    {
-      "id": "story-decision",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "بازار چه کمکی به نورا می‌کند؟",
-      "promptEn": "How does the market help Nora?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "تا یافتن مغازهٔ دائمی جایی برای کار می‌دهد",
-          "en": "It offers space until she finds a permanent shop"
-        },
-        {
-          "id": "o-2",
-          "fa": "او را مجبور می‌کند شغلش را کنار بگذارد",
-          "en": "It makes her abandon her trade"
-        },
-        {
-          "id": "o-3",
-          "fa": "همهٔ مشتری‌ها را از او پنهان می‌کند",
-          "en": "It hides all her customers"
-        }
-      ],
-      "correctId": "o-1",
-      "explanationFa": "یک گوشهٔ بازار تقریباً آماده است و کسب‌وکارش می‌تواند ادامه یابد.",
-      "explanationEn": "A corner is nearly ready, allowing her business to continue."
-    },
-    {
       "id": "match-clothes",
       "type": "match",
       "skillFa": "تطبیق واژه",
@@ -9153,7 +9069,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "تلفنی بهش بگم؟"
     },
     {
       "id": "order-news",
@@ -9183,7 +9100,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "وقتی خبرو بهش می‌دم"
     },
     {
       "id": "order-final",
@@ -9213,7 +9131,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "خب، نفر بعدی کیه؟"
     },
     {
       "id": "typing-soon",
@@ -9333,6 +9252,685 @@
       "relatedLexemeIds": [
         "en:young"
       ]
+    },
+    {
+      "id": "listen-line-4",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-4",
+      "listen": {
+        "lineIds": [
+          "line-4"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:maybe",
+        "en:will",
+        "en:just",
+        "en:disappear"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "شایدم بی‌خبر غیب بشم",
+      "explanationEn": "Maybe I will simply disappear without a word.",
+      "translationFa": "شایدم بی‌خبر غیب بشم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Maybe"
+        },
+        {
+          "id": "part-2",
+          "text": "I'll"
+        },
+        {
+          "id": "part-3",
+          "text": "just"
+        },
+        {
+          "id": "part-4",
+          "text": "disappear"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "it on"
+        },
+        {
+          "id": "extra-2",
+          "text": "of fun"
+        }
+      ]
+    },
+    {
+      "id": "word-almost",
+      "type": "choice",
+      "skillFa": "درک واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «almost» در این خط چیست؟",
+      "promptEn": "What does “almost” mean in this line?",
+      "context": "And the weekend's almost here",
+      "lineId": "line-6",
+      "relatedLexemeIds": [
+        "en:almost"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "fa": "ارزندهٔ، ارزشِ چیزی را داشتن",
+          "en": "deserving the cost or effort"
+        },
+        {
+          "id": "b",
+          "fa": "دیدن، فهمیدن",
+          "en": "perceive with the eyes"
+        },
+        {
+          "id": "c",
+          "fa": "تقریباً، نزدیک به",
+          "en": "nearly"
+        },
+        {
+          "id": "d",
+          "fa": "کمکیِ آینده، خواستن نیست",
+          "en": "future auxiliary"
+        }
+      ],
+      "correctId": "c",
+      "explanationFa": "در این خط «almost» یعنی «تقریباً، نزدیک به». «ارزندهٔ، ارزشِ چیزی را داشتن» معنی واژهٔ «worth» است.",
+      "explanationEn": "In this line “almost” means “nearly”. “deserving the cost or effort” is the meaning of “worth”."
+    },
+    {
+      "id": "say-line-8",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "Tryin' on these shoes",
+      "minScore": 75,
+      "lineId": "line-8",
+      "relatedLexemeIds": [
+        "en:try",
+        "en:on",
+        "en:these",
+        "en:shoe"
+      ],
+      "translationFa": "دارم این کفش‌ها رو پرو می‌کنم",
+      "explanationFa": "جمله را روان و پیوسته بگو؛ تکیه روی «Tryin'» است و بقیهٔ واژه‌ها کوتاه و نرم می‌آیند.",
+      "explanationEn": "Say the line smoothly and linked; stress “Tryin'” and keep the other words short and light."
+    },
+    {
+      "id": "listen-fa-line-11",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-11",
+      "listen": {
+        "lineIds": [
+          "line-11"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:i",
+        "en:know",
+        "en:he",
+        "en:be",
+        "en:a",
+        "en:mess"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«I know he'll be a mess» یعنی «می‌دونم حالش خراب می‌شه»",
+      "explanationEn": "\"I know he'll be a mess\" means \"I know he will be emotionally upset.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "می‌دونم"
+        },
+        {
+          "id": "part-2",
+          "text": "حالش"
+        },
+        {
+          "id": "part-3",
+          "text": "خراب"
+        },
+        {
+          "id": "part-4",
+          "text": "می‌شه"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "یا یه"
+        },
+        {
+          "id": "extra-2",
+          "text": "با هر"
+        }
+      ]
+    },
+    {
+      "id": "say-line-13",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "But I'll be single soon",
+      "minScore": 75,
+      "lineId": "line-13",
+      "relatedLexemeIds": [
+        "en:but",
+        "en:will",
+        "en:be",
+        "en:single",
+        "en:soon"
+      ],
+      "translationFa": "ولی زود مجرد می‌شم",
+      "explanationFa": "شکل مخفف «I'll» را سریع و پیوسته بگو؛ صدای حرف دوم کم شنیده می‌شود و تکیه روی واژهٔ مهم جمله است.",
+      "explanationEn": "Say the contraction “I'll” quickly and linked; the second sound is barely heard and the stress falls on the key word."
+    },
+    {
+      "id": "word-stay",
+      "type": "choice",
+      "skillFa": "درک واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «stay» در این خط چیست؟",
+      "promptEn": "What does “stay” mean in this line?",
+      "context": "Stay out late if I wanna",
+      "lineId": "line-16",
+      "relatedLexemeIds": [
+        "en:stay"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "fa": "ماندن",
+          "en": "remain"
+        },
+        {
+          "id": "b",
+          "fa": "حرف تعریف معین، آنِ مشخص",
+          "en": "the specific or already known"
+        },
+        {
+          "id": "c",
+          "fa": "اینجا",
+          "en": "in this place"
+        },
+        {
+          "id": "d",
+          "fa": "خواستن",
+          "en": "desire"
+        }
+      ],
+      "correctId": "a",
+      "explanationFa": "در این خط «stay» یعنی «ماندن». «حرف تعریف معین، آنِ مشخص» معنی واژهٔ «the» است.",
+      "explanationEn": "In this line “stay” means “remain”. “the specific or already known” is the meaning of “the”."
+    },
+    {
+      "id": "dictation-line-18",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-18",
+      "listen": {
+        "lineIds": [
+          "line-18"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:be",
+        "en:pick",
+        "en:out",
+        "en:this",
+        "en:dress"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "I'm pickin' out this dress — دارم این پیراهن رو انتخاب می‌کنم",
+      "explanationEn": "I'm pickin' out this dress — I am choosing this dress.",
+      "context": "I'm ____ out this dress",
+      "translationFa": "دارم این پیراهن رو انتخاب می‌کنم",
+      "accepted": [
+        "pickin'"
+      ]
+    },
+    {
+      "id": "word-reason",
+      "type": "choice",
+      "skillFa": "درک واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «reason» در این خط چیست؟",
+      "promptEn": "What does “reason” mean in this line?",
+      "context": "Might not give a reason why Oh, well",
+      "lineId": "line-24",
+      "relatedLexemeIds": [
+        "en:reason"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "fa": "او، ضمیر فاعلی مرد",
+          "en": "masculine subject pronoun"
+        },
+        {
+          "id": "b",
+          "fa": "دلیل",
+          "en": "an explanation or cause"
+        },
+        {
+          "id": "c",
+          "fa": "پیراهن زنانه",
+          "en": "a one-piece garment"
+        },
+        {
+          "id": "d",
+          "fa": "خوشی، تفریح",
+          "en": "enjoyment"
+        }
+      ],
+      "correctId": "b",
+      "explanationFa": "در این خط «reason» یعنی «دلیل». «او، ضمیر فاعلی مرد» معنی واژهٔ «he» است.",
+      "explanationEn": "In this line “reason” means “an explanation or cause”. “masculine subject pronoun” is the meaning of “he”."
+    },
+    {
+      "id": "listen-line-25",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-25",
+      "listen": {
+        "lineIds": [
+          "line-25"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:we",
+        "en:both",
+        "en:have",
+        "en:a",
+        "en:lot",
+        "en:of",
+        "en:fun"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "هردومون خیلی خوش گذروندیم",
+      "explanationEn": "We both had a lot of fun.",
+      "translationFa": "هردومون خیلی خوش گذروندیم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "We"
+        },
+        {
+          "id": "part-2",
+          "text": "both"
+        },
+        {
+          "id": "part-3",
+          "text": "had"
+        },
+        {
+          "id": "part-4",
+          "text": "a"
+        },
+        {
+          "id": "part-5",
+          "text": "lot"
+        },
+        {
+          "id": "part-6",
+          "text": "of"
+        },
+        {
+          "id": "part-7",
+          "text": "fun"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "be a"
+        },
+        {
+          "id": "extra-2",
+          "text": "I do"
+        }
+      ]
+    },
+    {
+      "id": "say-line-27",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "Blame it all on feelin' young",
+      "minScore": 70,
+      "lineId": "line-27",
+      "relatedLexemeIds": [
+        "en:blame",
+        "en:it",
+        "en:all",
+        "en:on",
+        "en:feel",
+        "en:young"
+      ],
+      "translationFa": "تقصیر رو بنداز گردنِ حسِ جوونی",
+      "explanationFa": "جمله را روان و پیوسته بگو؛ تکیه روی «feelin'» است و بقیهٔ واژه‌ها کوتاه و نرم می‌آیند.",
+      "explanationEn": "Say the line smoothly and linked; stress “feelin'” and keep the other words short and light."
+    },
+    {
+      "id": "listen-fa-line-32",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-32",
+      "listen": {
+        "lineIds": [
+          "line-32"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:i",
+        "en:know",
+        "en:he",
+        "en:be",
+        "en:a",
+        "en:mess"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«I know he'll be a mess» یعنی «می‌دونم حالش خراب می‌شه»",
+      "explanationEn": "\"I know he'll be a mess\" means \"I know he will be emotionally upset.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "می‌دونم"
+        },
+        {
+          "id": "part-2",
+          "text": "حالش"
+        },
+        {
+          "id": "part-3",
+          "text": "خراب"
+        },
+        {
+          "id": "part-4",
+          "text": "می‌شه"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "هر کی"
+        },
+        {
+          "id": "extra-2",
+          "text": "با هر"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-38",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-38",
+      "listen": {
+        "lineIds": [
+          "line-38"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:go",
+        "en:do",
+        "en:what",
+        "en:i",
+        "en:want"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "I'ma do what I wanna do — هر کاری بخوام می‌کنم",
+      "explanationEn": "I'ma do what I wanna do — I am going to do what I want to do.",
+      "context": "I'ma do what I ____ do",
+      "translationFa": "هر کاری بخوام می‌کنم",
+      "accepted": [
+        "wanna"
+      ]
+    },
+    {
+      "id": "listen-line-45",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-45",
+      "listen": {
+        "lineIds": [
+          "line-45"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:yeah",
+        "en:will",
+        "en:be",
+        "en:single",
+        "en:soon"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "آره، زود مجرد می‌شم، ها-آه",
+      "explanationEn": "Yeah, I will be single soon; ha-ah.",
+      "translationFa": "آره، زود مجرد می‌شم، ها-آه",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Yeah,"
+        },
+        {
+          "id": "part-2",
+          "text": "I'll"
+        },
+        {
+          "id": "part-3",
+          "text": "be"
+        },
+        {
+          "id": "part-4",
+          "text": "single"
+        },
+        {
+          "id": "part-5",
+          "text": "soon"
+        },
+        {
+          "id": "part-6",
+          "text": "Ha-ah"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "I do"
+        },
+        {
+          "id": "extra-2",
+          "text": "be a"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-52",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-52",
+      "listen": {
+        "lineIds": [
+          "line-52"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:when",
+        "en:i",
+        "en:break",
+        "en:the",
+        "en:news"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«When I break the news» یعنی «وقتی خبرو بهش می‌دم»",
+      "explanationEn": "\"When I break the news\" means \"When I tell him the news of the breakup.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "وقتی"
+        },
+        {
+          "id": "part-2",
+          "text": "خبرو"
+        },
+        {
+          "id": "part-3",
+          "text": "بهش"
+        },
+        {
+          "id": "part-4",
+          "text": "می‌دم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "هر کی"
+        },
+        {
+          "id": "extra-2",
+          "text": "یه کم"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-59",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-59",
+      "listen": {
+        "lineIds": [
+          "line-59"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:try",
+        "en:on",
+        "en:these",
+        "en:shoe"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Tryin' on these shoes — دارم این کفش‌ها رو پرو می‌کنم",
+      "explanationEn": "Tryin' on these shoes — I am trying these shoes on.",
+      "context": "____ on these shoes",
+      "translationFa": "دارم این کفش‌ها رو پرو می‌کنم",
+      "accepted": [
+        "Tryin'"
+      ]
+    },
+    {
+      "id": "story-reason",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "چرا نورا باید از مغازهٔ قدیمی برود؟",
+      "promptEn": "Why must Nora leave the old shop?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "دیگر لباس تعمیر نمی‌کند",
+          "en": "She no longer repairs clothes"
+        },
+        {
+          "id": "o-2",
+          "fa": "سقف ناایمن است",
+          "en": "The roof is unsafe"
+        },
+        {
+          "id": "o-3",
+          "fa": "سم مشتری پیدا نکرده است",
+          "en": "Sam found no customers"
+        }
+      ],
+      "correctId": "o-2",
+      "explanationFa": "صاحب‌ملک می‌گوید ساختمان به خاطر سقف ناایمن بسته می‌شود.",
+      "explanationEn": "The owner says the shop will close because the roof is unsafe."
+    },
+    {
+      "id": "story-note",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "یادداشتِ جیبِ کت چه اطلاعاتی داشت؟",
+      "promptEn": "What information was on the note in the coat pocket?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "قیمت یک پیراهن",
+          "en": "A dress price"
+        },
+        {
+          "id": "o-2",
+          "fa": "نشانیِ ایستگاه",
+          "en": "The station address"
+        },
+        {
+          "id": "o-3",
+          "fa": "شماره‌تلفنِ بازار محلی",
+          "en": "The local market’s phone number"
+        }
+      ],
+      "correctId": "o-3",
+      "explanationFa": "نورا شماره را پیدا می‌کند و بعد با مینا صحبت می‌کند.",
+      "explanationEn": "Nora finds the number and later speaks to Mina."
+    },
+    {
+      "id": "story-decision",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "بازار چه کمکی به نورا می‌کند؟",
+      "promptEn": "How does the market help Nora?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "تا یافتن مغازهٔ دائمی جایی برای کار می‌دهد",
+          "en": "It offers space until she finds a permanent shop"
+        },
+        {
+          "id": "o-2",
+          "fa": "او را مجبور می‌کند شغلش را کنار بگذارد",
+          "en": "It makes her abandon her trade"
+        },
+        {
+          "id": "o-3",
+          "fa": "همهٔ مشتری‌ها را از او پنهان می‌کند",
+          "en": "It hides all her customers"
+        }
+      ],
+      "correctId": "o-1",
+      "explanationFa": "یک گوشهٔ بازار تقریباً آماده است و کسب‌وکارش می‌تواند ادامه یابد.",
+      "explanationEn": "A corner is nearly ready, allowing her business to continue."
     }
   ],
   "highlights": {
@@ -9985,9 +10583,9 @@
           },
           {
             "id": "story-2-2",
-            "text": "There is a tear in one of its pockets.",
-            "translationFa": "یکی از جیب‌های آن پارگی دارد.",
-            "translationEn": "There is a tear in one of its pockets.",
+            "text": "There is a hole in one of its pockets.",
+            "translationFa": "یکی از جیب‌های آن سوراخ دارد.",
+            "translationEn": "There is a hole in one of its pockets.",
             "tokens": [
               {
                 "surface": "There",
@@ -10007,9 +10605,9 @@
                 "lexemeId": "en:a"
               },
               {
-                "surface": "tear",
-                "translationFa": "پارگی",
-                "translationEn": "tear (a rip)"
+                "surface": "hole",
+                "translationFa": "سوراخ",
+                "translationEn": "a hole"
               },
               {
                 "surface": "in",
@@ -12651,6 +13249,1919 @@
         ],
         "scriptFa": "این دو خط رو با هم بشنو. I'm pickin' out this dress. Tryin' on these shoes. هر دو فعلِ عبارتی هستن و هر دو یه ذره دارن: out و on. pick out یعنی از بین چند چیز انتخاب کردن. try on یعنی لباس رو تن کردن تا ببینی اندازه‌ست یا نه. نکتهٔ اصلی اینه که این دو فعل جدا شدنی‌ان. یعنی می‌تونی بگی pick out this dress یا pick this dress out؛ هر دو درسته. ولی با ضمیر فقط یه راه داری: pick it out. نمی‌گیم pick out it. همین برای try on هم هست: try on these shoes یا try these shoes on، ولی try them on. چند مثال تازه: I picked out a dress for the party یعنی برای مهمونی یه لباس انتخاب کردم. یا Can I try these shoes on یعنی می‌تونم این کفش‌ها رو تن کنم؟ و اگه کفش رو دوست نداشتی: I tried them on, but they were too small. حالا یه نکتهٔ شنیدنی. توی آهنگ، this dress و these shoes رو با هم می‌شنوی و این دو تا از نظر صدا خیلی نزدیکن. dress با صدای /s/ تموم می‌شه و shoes با /z/. این تفاوت کوچیکه، ولی همون چیزیه که معلوم می‌کنه داره دربارهٔ یه لباس حرف می‌زنه یا کفش‌ها. یه چیز دیگه هم هست: خواننده tryin' رو بدون g می‌گه. این حذفِ g در آهنگ و گفتار خودمونی خیلی رایجه. pickin', tryin', goin' همه همین‌طورن. پس اگه توی متن دیدی pickin'، بدون که همون picking هست و فقط تلفظش خودمونی شده. اشتباه رایج: خیلی‌ها می‌گن try on it یا pick out it. این دو تا در انگلیسی غلط‌ان، حتی اگه معنی‌اشون رو بشه حدس زد. ضمیر همیشه بین فعل و ذره می‌آد. پس این دو خط رو این‌طور بخون: دارم این لباس رو انتخاب می‌کنم و این کفش‌ها رو تن می‌کنم. یه آماده‌شدنِ شاد برای یه تصمیم. جمع‌بندی: pick out انتخاب کردن است و try on تن کردن، و با ضمیر ذره بعد از ضمیر می‌آد."
       }
+    ]
+  },
+  "gapFill": {
+    "version": 1,
+    "levels": {
+      "easy": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "Tryin'",
+            "reason",
+            "'Cause"
+          ]
+        },
+        {
+          "lineId": "line-2",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "reason",
+            "single",
+            "almost"
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "little",
+            "'Cause",
+            "Should"
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "weekend's",
+            "weekend",
+            "because"
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "Blame",
+            "phone",
+            "Ha-ah"
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "pocket",
+            "single",
+            "reason"
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "another",
+            "feelin'",
+            "because"
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "reason",
+            "almost",
+            "'Cause"
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "reason",
+            "almost",
+            "Should"
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "pocket",
+            "almost",
+            "reason"
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "late",
+            "high",
+            "When"
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "Might",
+            "dress",
+            "shoes"
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "'Cause",
+            "pocket",
+            "Tryin'"
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "'Cause",
+            "pocket",
+            "little"
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "leave",
+            "don't",
+            "break"
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "give",
+            "tear",
+            "want"
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "break",
+            "don't",
+            "leave"
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "weekend",
+            "another",
+            "because"
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "almost",
+            "pocket",
+            "single"
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "reason",
+            "pocket",
+            "almost"
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "'Cause",
+            "Should",
+            "little"
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "'Cause",
+            "Tryin'",
+            "almost"
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "Maybe",
+            "Ha-ah",
+            "these"
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "Tryin'",
+            "almost",
+            "'Cause"
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "feel",
+            "have",
+            "know"
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "pickin'",
+            "feelin'",
+            "because"
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "these",
+            "don't",
+            "wanna"
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "weekend",
+            "because",
+            "another"
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "'Cause",
+            "Should",
+            "pocket"
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "reason",
+            "Tryin'",
+            "pocket"
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "reason",
+            "almost",
+            "little"
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "next",
+            "date",
+            "coat"
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "Maybe",
+            "wanna",
+            "Ha-ah"
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "almost",
+            "pocket",
+            "Should"
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "almost",
+            "'Cause",
+            "pocket"
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "worth",
+            "young",
+            "phone"
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "tear",
+            "I'ma",
+            "mess"
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "Blame",
+            "Might",
+            "leave"
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "weekend",
+            "another",
+            "because"
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "reason",
+            "Should",
+            "little"
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "almost",
+            "pocket",
+            "little"
+          ]
+        },
+        {
+          "lineId": "line-42",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "little",
+            "pocket",
+            "Tryin'"
+          ]
+        },
+        {
+          "lineId": "line-43",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "Tryin'",
+            "almost",
+            "little"
+          ]
+        },
+        {
+          "lineId": "line-44",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "little",
+            "reason",
+            "pocket"
+          ]
+        },
+        {
+          "lineId": "line-45",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "Tryin'",
+            "pocket",
+            "almost"
+          ]
+        },
+        {
+          "lineId": "line-46",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "'Cause",
+            "Tryin'",
+            "Should"
+          ]
+        },
+        {
+          "lineId": "line-47",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "another",
+            "feelin'",
+            "because"
+          ]
+        },
+        {
+          "lineId": "line-48",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "almost",
+            "'Cause",
+            "pocket"
+          ]
+        },
+        {
+          "lineId": "line-49",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "little",
+            "Tryin'",
+            "pocket"
+          ]
+        },
+        {
+          "lineId": "line-50",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "'Cause",
+            "pocket",
+            "almost"
+          ]
+        },
+        {
+          "lineId": "line-51",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "date",
+            "pick",
+            "what"
+          ]
+        },
+        {
+          "lineId": "line-52",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "phone",
+            "Might",
+            "leave"
+          ]
+        },
+        {
+          "lineId": "line-53",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "little",
+            "'Cause",
+            "almost"
+          ]
+        },
+        {
+          "lineId": "line-54",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "pocket",
+            "little",
+            "Should"
+          ]
+        },
+        {
+          "lineId": "line-55",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "Blame",
+            "Might",
+            "phone"
+          ]
+        },
+        {
+          "lineId": "line-56",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "have",
+            "date",
+            "note"
+          ]
+        },
+        {
+          "lineId": "line-57",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "Ha-ah",
+            "don't",
+            "he'll"
+          ]
+        },
+        {
+          "lineId": "line-58",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "another",
+            "because",
+            "feelin'"
+          ]
+        },
+        {
+          "lineId": "line-59",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "single",
+            "almost",
+            "'Cause"
+          ]
+        },
+        {
+          "lineId": "line-60",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "almost",
+            "little",
+            "Should"
+          ]
+        },
+        {
+          "lineId": "line-61",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "Should",
+            "'Cause",
+            "pocket"
+          ]
+        },
+        {
+          "lineId": "line-62",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "shoes",
+            "Might",
+            "Maybe"
+          ]
+        }
+      ],
+      "medium": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            0,
+            6
+          ],
+          "distractors": [
+            "'Cause",
+            "almost",
+            "Tryin'"
+          ]
+        },
+        {
+          "lineId": "line-2",
+          "tokens": [
+            0,
+            4
+          ],
+          "distractors": [
+            "reason",
+            "pocket",
+            "'Cause"
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            2,
+            5
+          ],
+          "distractors": [
+            "'Cause",
+            "single",
+            "almost"
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "weekend's",
+            "another",
+            "Maintenance"
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "worth",
+            "who's",
+            "dress"
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            2,
+            3
+          ],
+          "distractors": [
+            "disappear",
+            "pickin'",
+            "another"
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "feelin'",
+            "because",
+            "weekend"
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "little",
+            "Should",
+            "pocket"
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            3,
+            4
+          ],
+          "distractors": [
+            "pocket",
+            "little",
+            "almost"
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "'Cause",
+            "Should",
+            "Tryin'"
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "shoe",
+            "just",
+            "this"
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            0,
+            2
+          ],
+          "distractors": [
+            "will",
+            "tear",
+            "here"
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            3,
+            4
+          ],
+          "distractors": [
+            "Should",
+            "little",
+            "'Cause"
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "pocket",
+            "Tryin'",
+            "little"
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "find",
+            "want",
+            "note"
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            0,
+            5
+          ],
+          "distractors": [
+            "want",
+            "soon",
+            "high"
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "feel",
+            "have",
+            "note"
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "weekend",
+            "another",
+            "feelin'"
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "pocket",
+            "almost",
+            "little"
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            3,
+            4
+          ],
+          "distractors": [
+            "Should",
+            "pocket",
+            "almost"
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "reason",
+            "little",
+            "Should"
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "pick",
+            "soon",
+            "give"
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            0,
+            3
+          ],
+          "distractors": [
+            "weekend's",
+            "disappear",
+            "because"
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            0,
+            4
+          ],
+          "distractors": [
+            "don't",
+            "young",
+            "worth"
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "want",
+            "pick",
+            "note"
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            0,
+            3
+          ],
+          "distractors": [
+            "just",
+            "high",
+            "will"
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            0,
+            4
+          ],
+          "distractors": [
+            "these",
+            "phone",
+            "dress"
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "another",
+            "feelin'",
+            "weekend"
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "'Cause",
+            "reason",
+            "single"
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            3,
+            4
+          ],
+          "distractors": [
+            "reason",
+            "pocket",
+            "little"
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "almost",
+            "pocket",
+            "Should"
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "I'll",
+            "what",
+            "have"
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            0,
+            2
+          ],
+          "distractors": [
+            "just",
+            "coat",
+            "high"
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            3,
+            4
+          ],
+          "distractors": [
+            "Tryin'",
+            "little",
+            "Should"
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "'Cause",
+            "almost",
+            "Tryin'"
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "feel",
+            "well",
+            "what"
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            0,
+            5
+          ],
+          "distractors": [
+            "I'll",
+            "both",
+            "this"
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "pick",
+            "well",
+            "both"
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "because",
+            "weekend",
+            "feelin'"
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "pocket",
+            "'Cause",
+            "Should"
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            3,
+            4
+          ],
+          "distractors": [
+            "almost",
+            "Tryin'",
+            "reason"
+          ]
+        },
+        {
+          "lineId": "line-42",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "Should",
+            "little",
+            "reason"
+          ]
+        },
+        {
+          "lineId": "line-43",
+          "tokens": [
+            3,
+            4
+          ],
+          "distractors": [
+            "reason",
+            "Tryin'",
+            "pocket"
+          ]
+        },
+        {
+          "lineId": "line-44",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "Tryin'",
+            "Should",
+            "reason"
+          ]
+        },
+        {
+          "lineId": "line-45",
+          "tokens": [
+            3,
+            4
+          ],
+          "distractors": [
+            "Tryin'",
+            "pocket",
+            "'Cause"
+          ]
+        },
+        {
+          "lineId": "line-46",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "'Cause",
+            "Should",
+            "little"
+          ]
+        },
+        {
+          "lineId": "line-47",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "feelin'",
+            "because",
+            "weekend"
+          ]
+        },
+        {
+          "lineId": "line-48",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "almost",
+            "single",
+            "little"
+          ]
+        },
+        {
+          "lineId": "line-49",
+          "tokens": [
+            3,
+            4
+          ],
+          "distractors": [
+            "Tryin'",
+            "Should",
+            "pocket"
+          ]
+        },
+        {
+          "lineId": "line-50",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "reason",
+            "little",
+            "'Cause"
+          ]
+        },
+        {
+          "lineId": "line-51",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "well",
+            "have",
+            "I'ma"
+          ]
+        },
+        {
+          "lineId": "line-52",
+          "tokens": [
+            0,
+            2
+          ],
+          "distractors": [
+            "will",
+            "just",
+            "give"
+          ]
+        },
+        {
+          "lineId": "line-53",
+          "tokens": [
+            3,
+            4
+          ],
+          "distractors": [
+            "reason",
+            "'Cause",
+            "almost"
+          ]
+        },
+        {
+          "lineId": "line-54",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "reason",
+            "Tryin'",
+            "'Cause"
+          ]
+        },
+        {
+          "lineId": "line-55",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "well",
+            "Stay",
+            "pick"
+          ]
+        },
+        {
+          "lineId": "line-56",
+          "tokens": [
+            0,
+            5
+          ],
+          "distractors": [
+            "here",
+            "give",
+            "will"
+          ]
+        },
+        {
+          "lineId": "line-57",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "this",
+            "next",
+            "news"
+          ]
+        },
+        {
+          "lineId": "line-58",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "another",
+            "feelin'",
+            "because"
+          ]
+        },
+        {
+          "lineId": "line-59",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "single",
+            "little",
+            "pocket"
+          ]
+        },
+        {
+          "lineId": "line-60",
+          "tokens": [
+            3,
+            4
+          ],
+          "distractors": [
+            "Tryin'",
+            "reason",
+            "little"
+          ]
+        },
+        {
+          "lineId": "line-61",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "reason",
+            "almost",
+            "Should"
+          ]
+        },
+        {
+          "lineId": "line-62",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "Maybe",
+            "dress",
+            "worth"
+          ]
+        }
+      ],
+      "hard": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            0,
+            2,
+            5,
+            6
+          ]
+        },
+        {
+          "lineId": "line-2",
+          "tokens": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            0,
+            3
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            0,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            0,
+            2,
+            4,
+            7
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            1,
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            0,
+            4,
+            5
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            0,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-42",
+          "tokens": [
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-43",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-44",
+          "tokens": [
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-45",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-46",
+          "tokens": [
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-47",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-48",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-49",
+          "tokens": [
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-50",
+          "tokens": [
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-51",
+          "tokens": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-52",
+          "tokens": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-53",
+          "tokens": [
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-54",
+          "tokens": [
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-55",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-56",
+          "tokens": [
+            0,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-57",
+          "tokens": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-58",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-59",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-60",
+          "tokens": [
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-61",
+          "tokens": [
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-62",
+          "tokens": [
+            0,
+            1
+          ]
+        }
+      ]
+    }
+  },
+  "echo": {
+    "version": 1,
+    "lineIds": [
+      "line-2",
+      "line-4",
+      "line-7",
+      "line-9",
+      "line-11",
+      "line-15",
+      "line-17",
+      "line-24",
+      "line-26",
+      "line-43"
     ]
   }
 }
