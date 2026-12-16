@@ -8311,90 +8311,6 @@
       ]
     },
     {
-      "id": "story-problem",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "چه چیزی اجرای نورا را تهدید کرد؟",
-      "promptEn": "What threatened Nora’s performance?",
-      "explanationFa": "رعد و برق می‌آید و چراغ‌ها و موسیقی متوقف می‌شوند.",
-      "explanationEn": "Thunder and lightning are followed by the lights and music going off.",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "گم شدن بلیت‌ها",
-          "en": "Missing tickets"
-        },
-        {
-          "id": "o-2",
-          "fa": "قطع برق هنگام توفان",
-          "en": "A power cut during a storm"
-        },
-        {
-          "id": "o-3",
-          "fa": "دیر رسیدن قطار",
-          "en": "A late train"
-        }
-      ],
-      "correctId": "o-2"
-    },
-    {
-      "id": "story-solution",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "دنیل چه راهی پیشنهاد کرد؟",
-      "promptEn": "What did Daniel suggest?",
-      "explanationFa": "او می‌داند صدا در اتاق منتقل می‌شود و پیشنهاد می‌کند نورا از صدای خودش استفاده کند.",
-      "explanationEn": "He recognizes the room carries sound and suggests using Nora’s own voice.",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "خواندن با صدای طبیعی بدون بلندگو",
-          "en": "Singing in her own voice without speakers"
-        },
-        {
-          "id": "o-2",
-          "fa": "تعویض خواننده",
-          "en": "Replacing the singer"
-        },
-        {
-          "id": "o-3",
-          "fa": "منتظر ماندن تا فردا",
-          "en": "Waiting until tomorrow"
-        }
-      ],
-      "correctId": "o-1"
-    },
-    {
-      "id": "story-ending",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "نورا در پایان چه چیزی را فهمید؟",
-      "promptEn": "What did Nora understand at the end?",
-      "explanationFa": "نورا صریح می‌گوید اکنون می‌داند صدایش کافی است، شیوهٔ کارشان تغییر کرده است.",
-      "explanationEn": "Nora explicitly says her voice is enough, and their way of working changes.",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "هر اجرا باید بی‌نقص باشد",
-          "en": "Every show must be perfect"
-        },
-        {
-          "id": "o-2",
-          "fa": "بدون برق نمی‌تواند بخواند",
-          "en": "She cannot sing without power"
-        },
-        {
-          "id": "o-3",
-          "fa": "صدای خودش کافی است",
-          "en": "Her own voice is enough"
-        }
-      ],
-      "correctId": "o-3"
-    },
-    {
       "id": "match-nature",
       "type": "match",
       "skillFa": "تطبیق واژه",
@@ -8516,7 +8432,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "اینکه چطور خودتو نشون می‌دی"
     },
     {
       "id": "order-feelings",
@@ -8546,7 +8463,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "هرچی دلت می‌گه رو دنبال می‌کنی"
     },
     {
       "id": "order-moving",
@@ -8576,7 +8494,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "یه جوری دلمو می‌بری"
     },
     {
       "id": "type-takes",
@@ -8695,6 +8614,579 @@
       "relatedLexemeIds": [
         "en:exciting"
       ]
+    },
+    {
+      "id": "listen-line-3",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-3",
+      "listen": {
+        "lineIds": [
+          "line-3"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:it",
+        "en:come",
+        "en:naturally"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "از خودش میاد",
+      "explanationEn": "You do it easily and without forcing it.",
+      "translationFa": "از خودش میاد",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "It"
+        },
+        {
+          "id": "part-2",
+          "text": "comes"
+        },
+        {
+          "id": "part-3",
+          "text": "naturally"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "a way"
+        },
+        {
+          "id": "extra-2",
+          "text": "and I"
+        }
+      ]
+    },
+    {
+      "id": "say-line-4",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "You follow what you feel inside",
+      "minScore": 70,
+      "lineId": "line-4",
+      "relatedLexemeIds": [
+        "en:you",
+        "en:follow",
+        "en:what",
+        "en:feel",
+        "en:inside"
+      ],
+      "translationFa": "هرچی دلت می‌گه رو دنبال می‌کنی",
+      "explanationFa": "جمله را روان و پیوسته بگو؛ تکیه روی «follow» است و بقیهٔ واژه‌ها کوتاه و نرم می‌آیند.",
+      "explanationEn": "Say the line smoothly and linked; stress “follow” and keep the other words short and light."
+    },
+    {
+      "id": "listen-fa-line-8",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-8",
+      "listen": {
+        "lineIds": [
+          "line-8"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:and",
+        "en:it",
+        "en:take",
+        "en:my",
+        "en:breath",
+        "en:away"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«And it takes my breath away» یعنی «و نفسمو بند میاره»",
+      "explanationEn": "\"And it takes my breath away\" means \"And it amazes me.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "و"
+        },
+        {
+          "id": "part-2",
+          "text": "نفسمو"
+        },
+        {
+          "id": "part-3",
+          "text": "بند"
+        },
+        {
+          "id": "part-4",
+          "text": "میاره"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "و هر"
+        },
+        {
+          "id": "extra-2",
+          "text": "و من"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-12",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-12",
+      "listen": {
+        "lineIds": [
+          "line-12"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:and",
+        "en:to",
+        "en:me",
+        "en:be",
+        "en:exciting"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "And to me, it's exciting — و برای من هیجان‌انگیزه",
+      "explanationEn": "And to me, it's exciting — And I find that exciting.",
+      "context": "And to me, it's ____",
+      "translationFa": "و برای من هیجان‌انگیزه",
+      "accepted": [
+        "exciting"
+      ]
+    },
+    {
+      "id": "listen-line-18",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-18",
+      "listen": {
+        "lineIds": [
+          "line-18"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:you",
+        "en:have-verb",
+        "en:a",
+        "en:way",
+        "en:of",
+        "en:move",
+        "en:me"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "یه جوری دلمو می‌بری",
+      "explanationEn": "You have a special way of affecting me emotionally.",
+      "translationFa": "یه جوری دلمو می‌بری",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "You"
+        },
+        {
+          "id": "part-2",
+          "text": "have"
+        },
+        {
+          "id": "part-3",
+          "text": "a"
+        },
+        {
+          "id": "part-4",
+          "text": "way"
+        },
+        {
+          "id": "part-5",
+          "text": "of"
+        },
+        {
+          "id": "part-6",
+          "text": "moving"
+        },
+        {
+          "id": "part-7",
+          "text": "me"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "I am"
+        },
+        {
+          "id": "extra-2",
+          "text": "and I"
+        }
+      ]
+    },
+    {
+      "id": "say-line-19",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "A force of nature, your energy",
+      "minScore": 70,
+      "lineId": "line-19",
+      "relatedLexemeIds": [
+        "en:a",
+        "en:force",
+        "en:of",
+        "en:nature",
+        "en:your",
+        "en:energy"
+      ],
+      "translationFa": "انرژی‌ات مثل یه نیروی طبیعته",
+      "explanationFa": "جمله را روان و پیوسته بگو؛ تکیه روی «nature,» است و بقیهٔ واژه‌ها کوتاه و نرم می‌آیند.",
+      "explanationEn": "Say the line smoothly and linked; stress “nature,” and keep the other words short and light."
+    },
+    {
+      "id": "listen-fa-line-23",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-23",
+      "listen": {
+        "lineIds": [
+          "line-23"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:what",
+        "en:you",
+        "en:do-verb",
+        "en:so",
+        "en:naturally"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«What you do so naturally» یعنی «این کاری که این‌قدر راحت انجامش می‌دی»",
+      "explanationEn": "\"What you do so naturally\" means \"The things you do so effortlessly.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "این"
+        },
+        {
+          "id": "part-2",
+          "text": "کاری"
+        },
+        {
+          "id": "part-3",
+          "text": "که"
+        },
+        {
+          "id": "part-4",
+          "text": "این‌قدر"
+        },
+        {
+          "id": "part-5",
+          "text": "راحت"
+        },
+        {
+          "id": "part-6",
+          "text": "انجامش"
+        },
+        {
+          "id": "part-7",
+          "text": "می‌دی"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "و هر"
+        },
+        {
+          "id": "extra-2",
+          "text": "و من"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-27",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-27",
+      "listen": {
+        "lineIds": [
+          "line-27"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:when",
+        "en:you",
+        "en:know",
+        "en:be",
+        "en:mean",
+        "en:to"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "When you know it's meant to be — وقتی می‌دونی باید همین باشه",
+      "explanationEn": "When you know it's meant to be — When you feel this connection was destined to happen.",
+      "context": "When you know it's ____ to be",
+      "translationFa": "وقتی می‌دونی باید همین باشه",
+      "accepted": [
+        "meant"
+      ]
+    },
+    {
+      "id": "listen-line-33",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-33",
+      "listen": {
+        "lineIds": [
+          "line-33"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:when",
+        "en:you",
+        "en:look",
+        "en:in",
+        "en:my",
+        "en:eye"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "وقتی تو چشام نگاه می‌کنی",
+      "explanationEn": "When you look into my eyes.",
+      "translationFa": "وقتی تو چشام نگاه می‌کنی",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "When"
+        },
+        {
+          "id": "part-2",
+          "text": "you"
+        },
+        {
+          "id": "part-3",
+          "text": "look"
+        },
+        {
+          "id": "part-4",
+          "text": "in"
+        },
+        {
+          "id": "part-5",
+          "text": "my"
+        },
+        {
+          "id": "part-6",
+          "text": "eyes"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "I am"
+        },
+        {
+          "id": "extra-2",
+          "text": "a way"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-38",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-38",
+      "listen": {
+        "lineIds": [
+          "line-38"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:and",
+        "en:to",
+        "en:me",
+        "en:be",
+        "en:exciting"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«And to me, it's exciting» یعنی «و برای من هیجان‌انگیزه»",
+      "explanationEn": "\"And to me, it's exciting\" means \"And I find that exciting.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "و"
+        },
+        {
+          "id": "part-2",
+          "text": "برای"
+        },
+        {
+          "id": "part-3",
+          "text": "من"
+        },
+        {
+          "id": "part-4",
+          "text": "هیجان‌انگیزه"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "که از"
+        },
+        {
+          "id": "extra-2",
+          "text": "به هم"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-42",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-42",
+      "listen": {
+        "lineIds": [
+          "line-42"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:everything",
+        "en:come",
+        "en:naturally",
+        "en:it"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Everything comes naturally, it comes naturally — همه‌چیز راحت پیش می‌ره، راحت پیش می‌ره",
+      "explanationEn": "Everything comes naturally, it comes naturally — Everything feels easy and unforced.",
+      "context": "____ comes naturally, it comes naturally",
+      "translationFa": "همه‌چیز راحت پیش می‌ره، راحت پیش می‌ره",
+      "accepted": [
+        "Everything"
+      ]
+    },
+    {
+      "id": "say-line-47",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "Everything, baby, comes naturally",
+      "minScore": 75,
+      "lineId": "line-47",
+      "relatedLexemeIds": [
+        "en:everything",
+        "en:baby",
+        "en:come",
+        "en:naturally"
+      ],
+      "translationFa": "عزیزم، همه‌چیز راحت پیش می‌ره",
+      "explanationFa": "جمله را روان و پیوسته بگو؛ تکیه روی «Everything,» است و بقیهٔ واژه‌ها کوتاه و نرم می‌آیند.",
+      "explanationEn": "Say the line smoothly and linked; stress “Everything,” and keep the other words short and light."
+    },
+    {
+      "id": "story-problem",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "چه چیزی اجرای نورا را تهدید کرد؟",
+      "promptEn": "What threatened Nora’s performance?",
+      "explanationFa": "رعد و برق می‌آید و چراغ‌ها و موسیقی متوقف می‌شوند.",
+      "explanationEn": "Thunder and lightning are followed by the lights and music going off.",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "گم شدن بلیت‌ها",
+          "en": "Missing tickets"
+        },
+        {
+          "id": "o-2",
+          "fa": "قطع برق هنگام توفان",
+          "en": "A power cut during a storm"
+        },
+        {
+          "id": "o-3",
+          "fa": "دیر رسیدن قطار",
+          "en": "A late train"
+        }
+      ],
+      "correctId": "o-2"
+    },
+    {
+      "id": "story-solution",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "دنیل چه راهی پیشنهاد کرد؟",
+      "promptEn": "What did Daniel suggest?",
+      "explanationFa": "او می‌داند صدا در اتاق منتقل می‌شود و پیشنهاد می‌کند نورا از صدای خودش استفاده کند.",
+      "explanationEn": "He recognizes the room carries sound and suggests using Nora’s own voice.",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "خواندن با صدای طبیعی بدون بلندگو",
+          "en": "Singing in her own voice without speakers"
+        },
+        {
+          "id": "o-2",
+          "fa": "تعویض خواننده",
+          "en": "Replacing the singer"
+        },
+        {
+          "id": "o-3",
+          "fa": "منتظر ماندن تا فردا",
+          "en": "Waiting until tomorrow"
+        }
+      ],
+      "correctId": "o-1"
+    },
+    {
+      "id": "story-ending",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "نورا در پایان چه چیزی را فهمید؟",
+      "promptEn": "What did Nora understand at the end?",
+      "explanationFa": "نورا صریح می‌گوید اکنون می‌داند صدایش کافی است، شیوهٔ کارشان تغییر کرده است.",
+      "explanationEn": "Nora explicitly says her voice is enough, and their way of working changes.",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "هر اجرا باید بی‌نقص باشد",
+          "en": "Every show must be perfect"
+        },
+        {
+          "id": "o-2",
+          "fa": "بدون برق نمی‌تواند بخواند",
+          "en": "She cannot sing without power"
+        },
+        {
+          "id": "o-3",
+          "fa": "صدای خودش کافی است",
+          "en": "Her own voice is enough"
+        }
+      ],
+      "correctId": "o-3"
     }
   ],
   "highlights": {
@@ -11326,6 +11818,1354 @@
         ],
         "scriptFa": "خطِ When you know it's meant to be رو ببین. meant شکلِ گذشته و اسم مفعولِ mean هست، ولی معنی‌اش اینجا «معنی شده» نیست. be meant to be یه اصطلاحه و معنی‌اش اینه: قرار و تقدیر بر این بوده که اتفاق بیفته. برای رابطه، دقیقاً معنیِ «قسمت بوده» می‌ده. پس it's meant to be یعنی قراره باشه، قسمت شده. دقت کن همین meant یه ساختار دیگه هم داره: be meant to + فعل. اینجا معنی‌اش «قرار است که» هست، یعنی کارِ اصلیِ چیزی. مثال‌های تازه: Maybe it's just meant to be یعنی شاید واقعاً قسمت باشه. و This button is meant to open the door یعنی این دکمه قراره در رو باز کنه. ببین که در اولی meant to be خودش یه اصطلاحِ کاملِ، ولی در دومی meant to + فعل اومده. اشتباه رایج فارسی‌زبان‌ها اینه که meant to be رو کلمه به کلمه ترجمه می‌کنن: «معنی شده که باشد». این جمله در فارسی بی‌معنیه، ولی در انگلیسی کاملاً رایجه. پس یاد بگیر که meant دو معنی داره: یکی «قرار و تقدیر» و یکی «قرار است که». یه نکتهٔ ظریف: توی این آهنگ، meant to be با naturally هم‌خانواده‌ست. هر دو یه چیز رو می‌گن: این رابطه با زور ساخته نشده، خودبه‌خود اتفاق افتاده. و همین، حسِ آرامش و اطمینان رو می‌سازه. یه مثال سوم: They were meant for each other یعنی اونا برای هم ساخته شدن. اینجا meant for به جای meant to be اومده، ولی همون فکرِ تقدیر رو داره. جمع‌بندی: it's meant to be یعنی قسمت بوده، و be meant to + فعل یعنی قرار است که."
       }
+    ]
+  },
+  "gapFill": {
+    "version": 1,
+    "levels": {
+      "easy": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "collide",
+            "thunder",
+            "inside"
+          ]
+        },
+        {
+          "lineId": "line-2",
+          "tokens": [
+            9,
+            10
+          ],
+          "distractors": [
+            "force",
+            "meant",
+            "takes"
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "intuitive",
+            "lightning",
+            "Everything"
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            5
+          ],
+          "distractors": [
+            "moving",
+            "nature",
+            "you're"
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "Ba-ba-baby",
+            "Everything",
+            "naturally"
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "lightning",
+            "intuitive",
+            "exciting"
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "intuitive",
+            "lightning",
+            "exciting"
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "you're",
+            "moving",
+            "energy"
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "lightning",
+            "intuitive",
+            "Ba-ba-baby"
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            8
+          ],
+          "distractors": [
+            "naturally",
+            "intuitive",
+            "yourself"
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "When",
+            "feel",
+            "take"
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "yourself",
+            "lightning",
+            "intuitive"
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "takes",
+            "spark",
+            "force"
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "Ba-ba-baby",
+            "intuitive",
+            "lightning"
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "choose",
+            "nature",
+            "moving"
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "Ba-ba-baby",
+            "lightning",
+            "intuitive"
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "try",
+            "the",
+            "How"
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            5
+          ],
+          "distractors": [
+            "breath",
+            "follow",
+            "choose"
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "lightning",
+            "intuitive",
+            "exciting"
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "intuitive",
+            "lightning",
+            "Ba-ba-baby"
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "follow",
+            "energy",
+            "moving"
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "lightning",
+            "intuitive",
+            "yourself"
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            8
+          ],
+          "distractors": [
+            "naturally",
+            "intuitive",
+            "exciting"
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "feel",
+            "have",
+            "When"
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "yourself",
+            "express",
+            "lightning"
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "don't",
+            "comes",
+            "spark"
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "Ba-ba-baby",
+            "intuitive",
+            "lightning"
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "energy",
+            "inside",
+            "nature"
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "Ba-ba-baby",
+            "intuitive",
+            "lightning"
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "exciting",
+            "yourself",
+            "lightning"
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "your",
+            "It's",
+            "with"
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "follow",
+            "choose",
+            "nature"
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "own",
+            "fly",
+            "can"
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            8
+          ],
+          "distractors": [
+            "intuitive",
+            "naturally",
+            "Everything"
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "tell",
+            "time",
+            "mean"
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "yourself",
+            "intuitive",
+            "naturally"
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "takes",
+            "force",
+            "don't"
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "Ba-ba-baby",
+            "lightning",
+            "intuitive"
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "energy",
+            "moving",
+            "follow"
+          ]
+        },
+        {
+          "lineId": "line-42",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "Ba-ba-baby",
+            "intuitive",
+            "lightning"
+          ]
+        },
+        {
+          "lineId": "line-47",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "Ba-ba-baby",
+            "lightning",
+            "intuitive"
+          ]
+        },
+        {
+          "lineId": "line-48",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "Ba-ba-baby",
+            "intuitive",
+            "lightning"
+          ]
+        }
+      ],
+      "medium": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "nature",
+            "moving",
+            "you're"
+          ]
+        },
+        {
+          "lineId": "line-2",
+          "tokens": [
+            2,
+            9,
+            10
+          ],
+          "distractors": [
+            "have",
+            "know",
+            "love"
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "lightning",
+            "intuitive",
+            "Ba-ba-baby"
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "you're",
+            "nature",
+            "choose"
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "Ba-ba-baby",
+            "Everything",
+            "naturally"
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "intuitive",
+            "lightning",
+            "Ba-ba-baby"
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "intuitive",
+            "lightning",
+            "yourself"
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "spark",
+            "don't",
+            "comes"
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            0,
+            4
+          ],
+          "distractors": [
+            "eyes",
+            "does",
+            "come"
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            0,
+            3,
+            8
+          ],
+          "distractors": [
+            "own",
+            "can",
+            "How"
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            2,
+            4,
+            6
+          ],
+          "distractors": [
+            "come",
+            "It's",
+            "does"
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            0,
+            4
+          ],
+          "distractors": [
+            "own",
+            "can",
+            "are"
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            0,
+            4
+          ],
+          "distractors": [
+            "look",
+            "what",
+            "take"
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            0,
+            2
+          ],
+          "distractors": [
+            "Ba-ba-baby",
+            "intuitive",
+            "lightning"
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            0,
+            1
+          ],
+          "distractors": [
+            "have",
+            "what",
+            "time"
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            0,
+            2
+          ],
+          "distractors": [
+            "Ba-ba-baby",
+            "lightning",
+            "intuitive"
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            3,
+            5
+          ],
+          "distractors": [
+            "eye",
+            "How",
+            "are"
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "takes",
+            "meant",
+            "don't"
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "don't",
+            "meant",
+            "takes"
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "intuitive",
+            "lightning",
+            "Ba-ba-baby"
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "meant",
+            "spark",
+            "comes"
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            0,
+            4
+          ],
+          "distractors": [
+            "eyes",
+            "time",
+            "feel"
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            0,
+            3,
+            8
+          ],
+          "distractors": [
+            "try",
+            "can",
+            "all"
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            2,
+            4,
+            6
+          ],
+          "distractors": [
+            "away",
+            "When",
+            "It's"
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            0,
+            4
+          ],
+          "distractors": [
+            "who",
+            "are",
+            "try"
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            0,
+            4
+          ],
+          "distractors": [
+            "come",
+            "does",
+            "move"
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            0,
+            2
+          ],
+          "distractors": [
+            "Ba-ba-baby",
+            "intuitive",
+            "lightning"
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            0,
+            1
+          ],
+          "distractors": [
+            "love",
+            "eyes",
+            "feel"
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            0,
+            2
+          ],
+          "distractors": [
+            "Ba-ba-baby",
+            "intuitive",
+            "lightning"
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            2,
+            3
+          ],
+          "distractors": [
+            "exciting",
+            "yourself",
+            "lightning"
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            0,
+            2
+          ],
+          "distractors": [
+            "come",
+            "take",
+            "with"
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "don't",
+            "comes",
+            "Every"
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "eye",
+            "and",
+            "all"
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            0,
+            3,
+            8
+          ],
+          "distractors": [
+            "eye",
+            "can",
+            "way"
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            2,
+            4,
+            6
+          ],
+          "distractors": [
+            "tell",
+            "your",
+            "look"
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            0,
+            4
+          ],
+          "distractors": [
+            "all",
+            "fly",
+            "the"
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            0,
+            4
+          ],
+          "distractors": [
+            "move",
+            "does",
+            "with"
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            0,
+            2
+          ],
+          "distractors": [
+            "Ba-ba-baby",
+            "intuitive",
+            "lightning"
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            0,
+            1
+          ],
+          "distractors": [
+            "tell",
+            "away",
+            "It's"
+          ]
+        },
+        {
+          "lineId": "line-42",
+          "tokens": [
+            0,
+            2
+          ],
+          "distractors": [
+            "Ba-ba-baby",
+            "lightning",
+            "intuitive"
+          ]
+        },
+        {
+          "lineId": "line-47",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "Ba-ba-baby",
+            "intuitive",
+            "lightning"
+          ]
+        },
+        {
+          "lineId": "line-48",
+          "tokens": [
+            0,
+            2
+          ],
+          "distractors": [
+            "Ba-ba-baby",
+            "lightning",
+            "intuitive"
+          ]
+        }
+      ],
+      "hard": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            2,
+            4,
+            5
+          ]
+        },
+        {
+          "lineId": "line-2",
+          "tokens": [
+            0,
+            1,
+            2,
+            7,
+            9,
+            10
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            0,
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            2,
+            4,
+            5
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            0,
+            2,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            0,
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            0,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            0,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            0,
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            1,
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            2,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            0,
+            2,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            0,
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            0,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            0,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            0,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            0
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            0,
+            1,
+            2,
+            3,
+            8
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            0,
+            2,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            0,
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            0,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-42",
+          "tokens": [
+            0,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-47",
+          "tokens": [
+            0,
+            3
+          ]
+        },
+        {
+          "lineId": "line-48",
+          "tokens": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    }
+  },
+  "echo": {
+    "version": 1,
+    "lineIds": [
+      "line-2",
+      "line-4",
+      "line-8",
+      "line-10",
+      "line-12",
+      "line-15",
+      "line-19",
+      "line-22",
+      "line-33",
+      "line-47"
     ]
   }
 }
