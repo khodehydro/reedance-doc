@@ -10869,90 +10869,6 @@
       ]
     },
     {
-      "id": "story-problem",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "مشکلِ قطارِ موزه چه بود؟",
-      "promptEn": "What was wrong with the museum train?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "بن آن را فروخته بود",
-          "en": "Ben had sold it"
-        },
-        {
-          "id": "o-2",
-          "fa": "سیم به کلیدِ اشتباه برخورد می‌کرد",
-          "en": "A wire was touching the wrong switch"
-        },
-        {
-          "id": "o-3",
-          "fa": "رودخانه واقعی و پرآب بود",
-          "en": "The river was real and flooded"
-        }
-      ],
-      "correctId": "o-2",
-      "explanationFa": "با بازگرداندن سیم، قطار به ایستگاهِ جدید می‌رسد.",
-      "explanationEn": "Restoring the wire lets the train reach the new station."
-    },
-    {
-      "id": "story-recording",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "فایلِ ضبط‌شده شامل چه بود؟",
-      "promptEn": "What was in the recording?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "پیامِ صاحب ساختمان",
-          "en": "A message from the owner"
-        },
-        {
-          "id": "o-2",
-          "fa": "آزمونِ رانندگی",
-          "en": "A driving test"
-        },
-        {
-          "id": "o-3",
-          "fa": "آوازِ بن در نمایشِ قدیمی",
-          "en": "Ben singing at the first railway show"
-        }
-      ],
-      "correctId": "o-3",
-      "explanationFa": "ضبط، خاطرهٔ نمایشِ نخست را زنده می‌کند.",
-      "explanationEn": "The recording recalls the first show."
-    },
-    {
-      "id": "story-ending",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "در پایان چه اتفاقی افتاد؟",
-      "promptEn": "What happened at the end?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "قطار به ایستگاه رسید و گروه بعدی وارد شد",
-          "en": "The train reached the station and the next group entered"
-        },
-        {
-          "id": "o-2",
-          "fa": "موزه برای همیشه بسته شد",
-          "en": "The museum closed forever"
-        },
-        {
-          "id": "o-3",
-          "fa": "مینا به قطار دست نزد و رفت",
-          "en": "Mina left without helping"
-        }
-      ],
-      "correctId": "o-1",
-      "explanationFa": "دوستان مشکل را حل می‌کنند و بازدید ادامه پیدا می‌کند.",
-      "explanationEn": "The friends solve the problem and visits continue."
-    },
-    {
       "id": "match-body",
       "type": "match",
       "skillFa": "تطبیق واژه",
@@ -11074,7 +10990,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "دارم به ساعت زل می‌زنم"
     },
     {
       "id": "order-need",
@@ -11104,7 +11021,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "پسر، لازممه همین‌جا پیشِ من باشی"
     },
     {
       "id": "order-petals",
@@ -11134,7 +11052,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "بعد نگاه می‌کنم که چطور می‌افتن"
     },
     {
       "id": "order-round",
@@ -11164,7 +11083,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "داریم دورِ هم می‌چرخیم"
     },
     {
       "id": "type-clock",
@@ -11340,6 +11260,693 @@
       "relatedLexemeIds": [
         "en:stop"
       ]
+    },
+    {
+      "id": "listen-line-4",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-4",
+      "listen": {
+        "lineIds": [
+          "line-4"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:you",
+        "en:see",
+        "en:me",
+        "en:stand",
+        "en:there",
+        "en:and",
+        "en:act",
+        "en:like",
+        "en:do",
+        "en:know"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "می‌بینی این‌جا وایسادم و طوری رفتار می‌کنی که انگار نمی‌شناسی‌ام",
+      "explanationEn": "You see me standing there and act as if you do not know me.",
+      "translationFa": "می‌بینی این‌جا وایسادم و طوری رفتار می‌کنی که انگار نمی‌شناسی‌ام",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "You see"
+        },
+        {
+          "id": "part-2",
+          "text": "me standing"
+        },
+        {
+          "id": "part-3",
+          "text": "there and"
+        },
+        {
+          "id": "part-4",
+          "text": "act like"
+        },
+        {
+          "id": "part-5",
+          "text": "you don't"
+        },
+        {
+          "id": "part-6",
+          "text": "know me"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "then you"
+        },
+        {
+          "id": "extra-2",
+          "text": "the side,"
+        }
+      ]
+    },
+    {
+      "id": "say-line-9",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "Boy, I need you here with me",
+      "minScore": 70,
+      "lineId": "line-9",
+      "relatedLexemeIds": [
+        "en:boy",
+        "en:i",
+        "en:need",
+        "en:you",
+        "en:here",
+        "en:with",
+        "en:me"
+      ],
+      "translationFa": "پسر، لازممه همین‌جا پیشِ من باشی",
+      "explanationFa": "جمله را روان و پیوسته بگو؛ تکیه روی «Boy,» است و بقیهٔ واژه‌ها کوتاه و نرم می‌آیند.",
+      "explanationEn": "Say the line smoothly and linked; stress “Boy,” and keep the other words short and light."
+    },
+    {
+      "id": "listen-fa-line-11",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-11",
+      "listen": {
+        "lineIds": [
+          "line-11"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:be",
+        "en:fall",
+        "en:hard",
+        "en:for",
+        "en:you"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«I'm falling hard for you» یعنی «دارم بدجور عاشقت می‌شم»",
+      "explanationEn": "\"I'm falling hard for you\" means \"I am becoming deeply attached to you.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "دارم"
+        },
+        {
+          "id": "part-2",
+          "text": "بدجور"
+        },
+        {
+          "id": "part-3",
+          "text": "عاشقت"
+        },
+        {
+          "id": "part-4",
+          "text": "می‌شم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "دور و"
+        },
+        {
+          "id": "extra-2",
+          "text": "و دور"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-18",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-18",
+      "listen": {
+        "lineIds": [
+          "line-18"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:well",
+        "en:be",
+        "en:go",
+        "en:miss",
+        "en:me",
+        "en:because",
+        "en:get",
+        "en:dizzy"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Well, you're gonna miss me, 'cause I'm gettin' dizzy — خب، دلت برام تنگ می‌شه، چون دارم گیج می‌شم",
+      "explanationEn": "Well, you're gonna miss me, 'cause I'm gettin' dizzy — Well, you are going to miss me, because this is making me confused.",
+      "context": "Well, you're gonna ____ me, 'cause I'm gettin' dizzy",
+      "translationFa": "خب، دلت برام تنگ می‌شه، چون دارم گیج می‌شم",
+      "accepted": [
+        "miss"
+      ]
+    },
+    {
+      "id": "word-try",
+      "type": "choice",
+      "skillFa": "درک واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «try» در این خط چیست؟",
+      "promptEn": "What does “try” mean in this line?",
+      "context": "You try to pull me close and whisper in my ear",
+      "lineId": "line-20",
+      "relatedLexemeIds": [
+        "en:try"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "fa": "بودن، است، سازندهٔ استمراری و مجهول",
+          "en": "exist"
+        },
+        {
+          "id": "b",
+          "fa": "سعی کردن، تلاش کردن",
+          "en": "attempt"
+        },
+        {
+          "id": "c",
+          "fa": "افتادن، در fall for: دل باختن",
+          "en": "drop"
+        },
+        {
+          "id": "d",
+          "fa": "نجوا کردن، آرام گفتن",
+          "en": "speak very softly"
+        }
+      ],
+      "correctId": "b",
+      "explanationFa": "در این خط «try» یعنی «سعی کردن، تلاش کردن». «بودن، است، سازندهٔ استمراری و مجهول» معنی واژهٔ «be» است.",
+      "explanationEn": "In this line “try” means “attempt”. “exist” is the meaning of “be”."
+    },
+    {
+      "id": "word-whisper",
+      "type": "choice",
+      "skillFa": "درک واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «whisper» در این خط چیست؟",
+      "promptEn": "What does “whisper” mean in this line?",
+      "context": "You try to pull me close and whisper in my ear",
+      "lineId": "line-20",
+      "relatedLexemeIds": [
+        "en:whisper"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "fa": "احساس کردن",
+          "en": "experience a sensation or state"
+        },
+        {
+          "id": "b",
+          "fa": "متوقف شدن، متوقف کردن",
+          "en": "cease"
+        },
+        {
+          "id": "c",
+          "fa": "نجوا کردن، آرام گفتن",
+          "en": "speak very softly"
+        },
+        {
+          "id": "d",
+          "fa": "من",
+          "en": "first-person singular subject"
+        }
+      ],
+      "correctId": "c",
+      "explanationFa": "در این خط «whisper» یعنی «نجوا کردن، آرام گفتن». «احساس کردن» معنی واژهٔ «feel» است.",
+      "explanationEn": "In this line “whisper” means “speak very softly”. “experience a sensation or state” is the meaning of “feel”."
+    },
+    {
+      "id": "say-line-23",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "Br-bring 'em back, now you got me singing",
+      "minScore": 70,
+      "lineId": "line-23",
+      "relatedLexemeIds": [
+        "en:bring",
+        "en:them",
+        "en:back",
+        "en:now",
+        "en:you",
+        "en:get",
+        "en:me",
+        "en:sing"
+      ],
+      "translationFa": "دوباره برشون می‌گردونی، حالا کاری کردی که بخونم",
+      "explanationFa": "جمله را روان و پیوسته بگو؛ تکیه روی «Br-bring» است و بقیهٔ واژه‌ها کوتاه و نرم می‌آیند.",
+      "explanationEn": "Say the line smoothly and linked; stress “Br-bring” and keep the other words short and light."
+    },
+    {
+      "id": "listen-line-25",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-25",
+      "listen": {
+        "lineIds": [
+          "line-25"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:we",
+        "en:can",
+        "en:go",
+        "en:on",
+        "en:this",
+        "en:way"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "این‌طوری نمی‌تونیم ادامه بدیم",
+      "explanationEn": "We cannot continue this way.",
+      "translationFa": "این‌طوری نمی‌تونیم ادامه بدیم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "We"
+        },
+        {
+          "id": "part-2",
+          "text": "can't"
+        },
+        {
+          "id": "part-3",
+          "text": "go"
+        },
+        {
+          "id": "part-4",
+          "text": "on"
+        },
+        {
+          "id": "part-5",
+          "text": "this"
+        },
+        {
+          "id": "part-6",
+          "text": "way"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "in my"
+        },
+        {
+          "id": "extra-2",
+          "text": "I can"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-32",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-32",
+      "listen": {
+        "lineIds": [
+          "line-32"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:round",
+        "en:and"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«'Round and 'round» یعنی «دور و دور»",
+      "explanationEn": "\"'Round and 'round\" means \"Round and round, in a repeating cycle.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "دور"
+        },
+        {
+          "id": "part-2",
+          "text": "و"
+        },
+        {
+          "id": "part-3",
+          "text": "دور"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "و توی"
+        },
+        {
+          "id": "extra-2",
+          "text": "دور و"
+        }
+      ]
+    },
+    {
+      "id": "word-pick",
+      "type": "choice",
+      "skillFa": "درک واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «pick» در این خط چیست؟",
+      "promptEn": "What does “pick” mean in this line?",
+      "context": "I pick them flower petals off",
+      "lineId": "line-37",
+      "relatedLexemeIds": [
+        "en:pick"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "fa": "چیدن، جدا کردن، انتخاب کردن",
+          "en": "pluck"
+        },
+        {
+          "id": "b",
+          "fa": "تماس گرفتن، صدا زدن",
+          "en": "telephone"
+        },
+        {
+          "id": "c",
+          "fa": "نه، منفی‌ساز",
+          "en": "negative marker"
+        },
+        {
+          "id": "d",
+          "fa": "حالا، اکنون",
+          "en": "at the present time"
+        }
+      ],
+      "correctId": "a",
+      "explanationFa": "در این خط «pick» یعنی «چیدن، جدا کردن، انتخاب کردن». «تماس گرفتن، صدا زدن» معنی واژهٔ «call» است.",
+      "explanationEn": "In this line “pick” means “pluck”. “telephone” is the meaning of “call”."
+    },
+    {
+      "id": "dictation-line-38",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-38",
+      "listen": {
+        "lineIds": [
+          "line-38"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:and",
+        "en:then",
+        "en:i",
+        "en:watch",
+        "en:them",
+        "en:drop"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "And then I watch them drop — بعد نگاه می‌کنم که چطور می‌افتن",
+      "explanationEn": "And then I watch them drop — And then I watch them fall.",
+      "context": "And then I ____ them drop",
+      "translationFa": "بعد نگاه می‌کنم که چطور می‌افتن",
+      "accepted": [
+        "watch"
+      ]
+    },
+    {
+      "id": "listen-line-44",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-44",
+      "listen": {
+        "lineIds": [
+          "line-44"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:i",
+        "en:can",
+        "en:go",
+        "en:on",
+        "en:this",
+        "en:way"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "این‌طوری نمی‌تونم ادامه بدم",
+      "explanationEn": "I cannot continue this way.",
+      "translationFa": "این‌طوری نمی‌تونم ادامه بدم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "I"
+        },
+        {
+          "id": "part-2",
+          "text": "can't"
+        },
+        {
+          "id": "part-3",
+          "text": "go"
+        },
+        {
+          "id": "part-4",
+          "text": "on"
+        },
+        {
+          "id": "part-5",
+          "text": "this"
+        },
+        {
+          "id": "part-6",
+          "text": "way"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "I can"
+        },
+        {
+          "id": "extra-2",
+          "text": "All I"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-51",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-51",
+      "listen": {
+        "lineIds": [
+          "line-51"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:round",
+        "en:and"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«'Round and 'round» یعنی «دور و دور»",
+      "explanationEn": "\"'Round and 'round\" means \"Round and round, in a repeating cycle.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "دور"
+        },
+        {
+          "id": "part-2",
+          "text": "و"
+        },
+        {
+          "id": "part-3",
+          "text": "دور"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "و دور"
+        },
+        {
+          "id": "extra-2",
+          "text": "گل رو"
+        }
+      ]
+    },
+    {
+      "id": "say-line-52",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "Well, you're gonna miss me, 'cause I'm getting dizzy",
+      "minScore": 70,
+      "lineId": "line-52",
+      "relatedLexemeIds": [
+        "en:well",
+        "en:be",
+        "en:go",
+        "en:miss",
+        "en:me",
+        "en:because",
+        "en:get",
+        "en:dizzy"
+      ],
+      "translationFa": "خب، دلت برام تنگ می‌شه، چون دارم گیج می‌شم",
+      "explanationFa": "شکل مخفف «you're» را سریع و پیوسته بگو؛ صدای حرف دوم کم شنیده می‌شود و تکیه روی واژهٔ مهم جمله است.",
+      "explanationEn": "Say the contraction “you're” quickly and linked; the second sound is barely heard and the stress falls on the key word."
+    },
+    {
+      "id": "dictation-line-57",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-57",
+      "listen": {
+        "lineIds": [
+          "line-57"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:will",
+        "en:never",
+        "en:get",
+        "en:where",
+        "en:be",
+        "en:go"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "We'll never get where we're goin' — هیچ‌وقت به جایی که می‌خوایم نمی‌رسیم",
+      "explanationEn": "We'll never get where we're goin' — We will never reach where we are trying to go.",
+      "context": "____ never get where we're goin'",
+      "translationFa": "هیچ‌وقت به جایی که می‌خوایم نمی‌رسیم",
+      "accepted": [
+        "We'll"
+      ]
+    },
+    {
+      "id": "story-problem",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "مشکلِ قطارِ موزه چه بود؟",
+      "promptEn": "What was wrong with the museum train?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "بن آن را فروخته بود",
+          "en": "Ben had sold it"
+        },
+        {
+          "id": "o-2",
+          "fa": "سیم به کلیدِ اشتباه برخورد می‌کرد",
+          "en": "A wire was touching the wrong switch"
+        },
+        {
+          "id": "o-3",
+          "fa": "رودخانه واقعی و پرآب بود",
+          "en": "The river was real and flooded"
+        }
+      ],
+      "correctId": "o-2",
+      "explanationFa": "با بازگرداندن سیم، قطار به ایستگاهِ جدید می‌رسد.",
+      "explanationEn": "Restoring the wire lets the train reach the new station."
+    },
+    {
+      "id": "story-recording",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "فایلِ ضبط‌شده شامل چه بود؟",
+      "promptEn": "What was in the recording?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "پیامِ صاحب ساختمان",
+          "en": "A message from the owner"
+        },
+        {
+          "id": "o-2",
+          "fa": "آزمونِ رانندگی",
+          "en": "A driving test"
+        },
+        {
+          "id": "o-3",
+          "fa": "آوازِ بن در نمایشِ قدیمی",
+          "en": "Ben singing at the first railway show"
+        }
+      ],
+      "correctId": "o-3",
+      "explanationFa": "ضبط، خاطرهٔ نمایشِ نخست را زنده می‌کند.",
+      "explanationEn": "The recording recalls the first show."
+    },
+    {
+      "id": "story-ending",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "در پایان چه اتفاقی افتاد؟",
+      "promptEn": "What happened at the end?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "قطار به ایستگاه رسید و گروه بعدی وارد شد",
+          "en": "The train reached the station and the next group entered"
+        },
+        {
+          "id": "o-2",
+          "fa": "موزه برای همیشه بسته شد",
+          "en": "The museum closed forever"
+        },
+        {
+          "id": "o-3",
+          "fa": "مینا به قطار دست نزد و رفت",
+          "en": "Mina left without helping"
+        }
+      ],
+      "correctId": "o-1",
+      "explanationFa": "دوستان مشکل را حل می‌کنند و بازدید ادامه پیدا می‌کند.",
+      "explanationEn": "The friends solve the problem and visits continue."
     }
   ],
   "highlights": {
@@ -14608,6 +15215,1911 @@
         ],
         "scriptFa": "خطِ I push my feelings to the side, but then you bring 'em back رو ببین. push to the side یعنی چیزی رو کنار زدن و نادیده گرفتن. با feelings یعنی احساساتت رو سرکوب می‌کنی، بهشون توجه نمی‌کنی. دقت کن حرف اضافه to لازمه: push to the side. پس نمی‌گیم push my feelings the side. مثال‌های تازه: He pushed his doubts to the side یعنی تردیدهاش رو کنار زد. یا Don't push your feelings aside یعنی احساساتت رو نادیده نگیر. ببین که aside هم درسته و همون معنی رو می‌ده، ولی to the side بیشتر توی این نوع جمله‌ها شنیده می‌شه. حالا نیمهٔ دوم جمله: bring 'em back. 'em کوتاه‌شدهٔ them هست و به feelings برمی‌گرده. پس bring 'em back یعنی اون احساسات رو برمی‌گردونی. و همین تقابل، کلِ داستان رو می‌سازه: من کنار می‌زنم، تو برمی‌گردونی. این یه چرخه‌ست و اسم آهنگ هم همینه: round and round. اشتباه رایج فارسی‌زبان‌ها دو تاست. اول، to رو جا می‌ندازن. دوم، push رو با put قاطی می‌کنن. put to the side هم درسته، ولی push حسِ فشار و زور رو اضافه می‌کنه. پس اگه داری از سرکوبِ احساس حرف می‌زنی، push بهتره. یه نکتهٔ ظریف: توی جملهٔ آهنگ، دو نیمه با but به هم وصل شدن. و همین but، تضادِ اصلی رو نشون می‌ده: من می‌بندم، تو باز می‌کنی. جمع‌بندی: push something to the side یعنی کنار زدن و نادیده گرفتن، و حرف اضافه to لازم است."
       }
+    ]
+  },
+  "gapFill": {
+    "version": 1,
+    "levels": {
+      "easy": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "racin'",
+            "you're",
+            "flower"
+          ]
+        },
+        {
+          "lineId": "line-2",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "always",
+            "sayin'",
+            "'cause"
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "'cause",
+            "flower",
+            "that's"
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            3,
+            4
+          ],
+          "distractors": [
+            "Ooh-woah",
+            "feelings",
+            "Br-bring"
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            2,
+            5
+          ],
+          "distractors": [
+            "always",
+            "racin'",
+            "flower"
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            3,
+            6
+          ],
+          "distractors": [
+            "petals",
+            "'Round",
+            "sayin'"
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "don't",
+            "watch",
+            "cried"
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "cried",
+            "bring",
+            "gonna"
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "pull",
+            "push",
+            "this"
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "close",
+            "goin'",
+            "clock"
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "getting",
+            "whisper",
+            "gettin'"
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "cry",
+            "You",
+            "see"
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "there",
+            "We'll",
+            "cried"
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "pick",
+            "hard",
+            "Love"
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "sayin'",
+            "flower",
+            "you're"
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "there",
+            "cried",
+            "gonna"
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "flower",
+            "say-ay",
+            "'cause"
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "pick",
+            "need",
+            "like"
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "crazy",
+            "heart",
+            "night"
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            1,
+            7
+          ],
+          "distractors": [
+            "the",
+            "for",
+            "out"
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            1,
+            6
+          ],
+          "distractors": [
+            "flower",
+            "you're",
+            "petals"
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            3,
+            10
+          ],
+          "distractors": [
+            "Br-bring",
+            "standing",
+            "Ooh-woah"
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "standing",
+            "Ooh-woah",
+            "feelings"
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "Love",
+            "tell",
+            "were"
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "where",
+            "there",
+            "petal"
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "staring",
+            "gettin'",
+            "because"
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "see",
+            "got",
+            "not"
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "clock",
+            "where",
+            "close"
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "Love",
+            "like",
+            "lies"
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "say-ay",
+            "racin'",
+            "always"
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "petal",
+            "dizzy",
+            "tears"
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "that's",
+            "say-ay",
+            "racin'"
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "told",
+            "here",
+            "make"
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "crazy",
+            "don't",
+            "heart"
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "feel",
+            "told",
+            "then"
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "singing",
+            "falling",
+            "gettin'"
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "last",
+            "tell",
+            "tear"
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "never",
+            "crazy",
+            "clock"
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "race",
+            "want",
+            "told"
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "because",
+            "singing",
+            "whisper"
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "lies",
+            "like",
+            "want"
+          ]
+        },
+        {
+          "lineId": "line-42",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "don't",
+            "where",
+            "We'll"
+          ]
+        },
+        {
+          "lineId": "line-43",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "tell",
+            "stop",
+            "call"
+          ]
+        },
+        {
+          "lineId": "line-44",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "stare",
+            "watch",
+            "stand"
+          ]
+        },
+        {
+          "lineId": "line-45",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "because",
+            "callin'",
+            "feeling"
+          ]
+        },
+        {
+          "lineId": "line-46",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "sayin'",
+            "flower",
+            "'cause"
+          ]
+        },
+        {
+          "lineId": "line-47",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "sayin'",
+            "'cause",
+            "racin'"
+          ]
+        },
+        {
+          "lineId": "line-48",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "Well",
+            "last",
+            "know"
+          ]
+        },
+        {
+          "lineId": "line-49",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "you're",
+            "sayin'",
+            "that's"
+          ]
+        },
+        {
+          "lineId": "line-50",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "cried",
+            "petal",
+            "don't"
+          ]
+        },
+        {
+          "lineId": "line-51",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "always",
+            "say-ay",
+            "'cause"
+          ]
+        },
+        {
+          "lineId": "line-52",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "told",
+            "were",
+            "know"
+          ]
+        },
+        {
+          "lineId": "line-53",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "bring",
+            "goin'",
+            "cried"
+          ]
+        },
+        {
+          "lineId": "line-54",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "We'll",
+            "petal",
+            "clock"
+          ]
+        },
+        {
+          "lineId": "line-55",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "them",
+            "then",
+            "tear"
+          ]
+        },
+        {
+          "lineId": "line-56",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "racin'",
+            "petals",
+            "that's"
+          ]
+        },
+        {
+          "lineId": "line-57",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "tears",
+            "can't",
+            "don't"
+          ]
+        },
+        {
+          "lineId": "line-58",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "petals",
+            "flower",
+            "say-ay"
+          ]
+        },
+        {
+          "lineId": "line-59",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "I've",
+            "were",
+            "drop"
+          ]
+        },
+        {
+          "lineId": "line-60",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "bring",
+            "tears",
+            "there"
+          ]
+        }
+      ],
+      "medium": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "sayin'",
+            "you're",
+            "petals"
+          ]
+        },
+        {
+          "lineId": "line-2",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "say-ay",
+            "petals",
+            "'cause"
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "petals",
+            "always",
+            "'cause"
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            3,
+            4,
+            7,
+            9
+          ],
+          "distractors": [
+            "Br-bring",
+            "feelings",
+            "Ooh-woah"
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            2,
+            5,
+            7
+          ],
+          "distractors": [
+            "that's",
+            "'cause",
+            "petals"
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            3,
+            6,
+            11,
+            12
+          ],
+          "distractors": [
+            "you're",
+            "racin'",
+            "say-ay"
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            3,
+            4
+          ],
+          "distractors": [
+            "tears",
+            "crazy",
+            "night"
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "goin'",
+            "crazy",
+            "don't"
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "pull",
+            "push",
+            "tear"
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "goin'",
+            "there",
+            "tears"
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "because",
+            "staring",
+            "whisper"
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "cry",
+            "'em",
+            "But"
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "tears",
+            "cried",
+            "watch"
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "clock",
+            "stare",
+            "cried"
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "you're",
+            "petals",
+            "'cause"
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "cried",
+            "heart",
+            "going"
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "that's",
+            "always",
+            "racin'"
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            1,
+            3,
+            7
+          ],
+          "distractors": [
+            "racin'",
+            "petals",
+            "that's"
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            0,
+            1
+          ],
+          "distractors": [
+            "cried",
+            "watch",
+            "never"
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            1,
+            5,
+            7
+          ],
+          "distractors": [
+            "I'm",
+            "the",
+            "All"
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            1,
+            6,
+            10
+          ],
+          "distractors": [
+            "you're",
+            "'Round",
+            "sayin'"
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            1,
+            3,
+            6,
+            10
+          ],
+          "distractors": [
+            "them",
+            "pull",
+            "pick"
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            0,
+            7
+          ],
+          "distractors": [
+            "standing",
+            "Ooh-woah",
+            "feelings"
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "drop",
+            "race",
+            "lies"
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "dizzy",
+            "where",
+            "never"
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "because",
+            "whisper",
+            "feeling"
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "why",
+            "off",
+            "out"
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "night",
+            "clock",
+            "where"
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "bring",
+            "petal",
+            "watch"
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "you're",
+            "that's",
+            "sayin'"
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "dizzy",
+            "close",
+            "going"
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "always",
+            "say-ay",
+            "flower"
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            1,
+            3,
+            7
+          ],
+          "distractors": [
+            "petals",
+            "that's",
+            "say-ay"
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            0,
+            1
+          ],
+          "distractors": [
+            "close",
+            "stand",
+            "stare"
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            0,
+            3
+          ],
+          "distractors": [
+            "then",
+            "pick",
+            "them"
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "whisper",
+            "feeling",
+            "because"
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "tell",
+            "were",
+            "make"
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "stop",
+            "Love",
+            "miss"
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            0,
+            3
+          ],
+          "distractors": [
+            "drop",
+            "race",
+            "back"
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "gettin'",
+            "because",
+            "falling"
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "tell",
+            "will",
+            "fall"
+          ]
+        },
+        {
+          "lineId": "line-42",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "were",
+            "this",
+            "told"
+          ]
+        },
+        {
+          "lineId": "line-43",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "will",
+            "Love",
+            "push"
+          ]
+        },
+        {
+          "lineId": "line-44",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "night",
+            "close",
+            "heart"
+          ]
+        },
+        {
+          "lineId": "line-45",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "staring",
+            "because",
+            "whisper"
+          ]
+        },
+        {
+          "lineId": "line-46",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "petals",
+            "'cause",
+            "flower"
+          ]
+        },
+        {
+          "lineId": "line-47",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "always",
+            "that's",
+            "'cause"
+          ]
+        },
+        {
+          "lineId": "line-48",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "crazy",
+            "don't",
+            "can't"
+          ]
+        },
+        {
+          "lineId": "line-49",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "that's",
+            "always",
+            "'cause"
+          ]
+        },
+        {
+          "lineId": "line-50",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "close",
+            "dizzy",
+            "can't"
+          ]
+        },
+        {
+          "lineId": "line-51",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "that's",
+            "you're",
+            "flower"
+          ]
+        },
+        {
+          "lineId": "line-52",
+          "tokens": [
+            1,
+            3,
+            7
+          ],
+          "distractors": [
+            "racin'",
+            "always",
+            "say-ay"
+          ]
+        },
+        {
+          "lineId": "line-53",
+          "tokens": [
+            0,
+            1
+          ],
+          "distractors": [
+            "there",
+            "stare",
+            "cried"
+          ]
+        },
+        {
+          "lineId": "line-54",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "where",
+            "dizzy",
+            "never"
+          ]
+        },
+        {
+          "lineId": "line-55",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "petal",
+            "there",
+            "crazy"
+          ]
+        },
+        {
+          "lineId": "line-56",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "sayin'",
+            "petals",
+            "say-ay"
+          ]
+        },
+        {
+          "lineId": "line-57",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "cried",
+            "night",
+            "don't"
+          ]
+        },
+        {
+          "lineId": "line-58",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "flower",
+            "always",
+            "sayin'"
+          ]
+        },
+        {
+          "lineId": "line-59",
+          "tokens": [
+            1,
+            3,
+            7
+          ],
+          "distractors": [
+            "racin'",
+            "'Round",
+            "always"
+          ]
+        },
+        {
+          "lineId": "line-60",
+          "tokens": [
+            0,
+            1
+          ],
+          "distractors": [
+            "bring",
+            "can't",
+            "stand"
+          ]
+        }
+      ],
+      "hard": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-2",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            0,
+            3,
+            4,
+            7,
+            9,
+            10
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            1,
+            2,
+            4,
+            5,
+            7,
+            9
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            3,
+            4,
+            6,
+            7,
+            11,
+            12
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            0,
+            2,
+            4,
+            5
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            1,
+            2,
+            3,
+            5,
+            7
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            0,
+            1,
+            3,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            10
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            1,
+            3,
+            5,
+            6,
+            8,
+            10,
+            12
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            0,
+            2,
+            3,
+            7
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            0,
+            2,
+            4,
+            5
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            1,
+            2,
+            3,
+            5,
+            7
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            0,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            0,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-42",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-43",
+          "tokens": [
+            0,
+            2,
+            4,
+            5
+          ]
+        },
+        {
+          "lineId": "line-44",
+          "tokens": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "lineId": "line-45",
+          "tokens": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-46",
+          "tokens": [
+            0,
+            3
+          ]
+        },
+        {
+          "lineId": "line-47",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-48",
+          "tokens": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-49",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-50",
+          "tokens": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "lineId": "line-51",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-52",
+          "tokens": [
+            1,
+            2,
+            3,
+            5,
+            7
+          ]
+        },
+        {
+          "lineId": "line-53",
+          "tokens": [
+            0,
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-54",
+          "tokens": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-55",
+          "tokens": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-56",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-57",
+          "tokens": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "lineId": "line-58",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-59",
+          "tokens": [
+            1,
+            2,
+            3,
+            5,
+            7
+          ]
+        },
+        {
+          "lineId": "line-60",
+          "tokens": [
+            0,
+            1,
+            3
+          ]
+        }
+      ]
+    }
+  },
+  "echo": {
+    "version": 1,
+    "lineIds": [
+      "line-5",
+      "line-7",
+      "line-10",
+      "line-13",
+      "line-16",
+      "line-20",
+      "line-22",
+      "line-36",
+      "line-44",
+      "line-52"
     ]
   }
 }
