@@ -2,7 +2,7 @@
 
 **وضعیت فعلی: تولید محتوای تمام آهنگ‌های مجازِ این مجموعه کامل شد.** از ۳۳ فایل منبع، **۱۶ آهنگ JSON و داستانِ کاملِ اعتبارسنجی‌شده** دارند، **۱۷ آهنگ** طبق فیلتر محتواییِ مستند کنار گذاشته شده‌اند و **۰ آهنگ در انتظار تولید** است. چهار ردیفِ معوق در مرحلهٔ تولیدِ قبلی تکمیل شدند؛ این نوبت مهاجرتِ پیوندهای آموزشیِ هر ۱۶ خروجی انجام شد. این پایانِ تولید/مهاجرتِ متن است، نه تأیید حقوق انتشار یا ساخت بستهٔ نهایی.
 
-**آخرین به‌روزرسانی:** هر ۱۶ JSON برای برگهٔ «یادگیری این خط» در Studio 1.0.14 مهاجرت کردند؛ پوشش هر آهنگ ۸۰٪ تا ۱۰۰٪ است و `--strict --baseline` برای همه پاس شد. شناسه‌ها، متن/ترجمه/توکنِ سطرها، لغات و مترادف‌ها، سؤال‌ها و داستان‌ها حفظ شدند. آمارِ فعلی در جدول کلی و شواهد کامل در بخش «Migration — 2026-11-27 — Line learning sheet» در پایان گزارش است. سوابق مراحل قبل دست‌نخورده در بخش‌های تاریخی نگه داشته شده‌اند.
+**آخرین به‌روزرسانی (2026-12-07):** هر ۱۶ JSON با راهنمای جدید `SONG_DRAFT_AGENT_PROMPT_FA.md` (شاخهٔ `arena/0bd4efcc-reedance-desktop`) ارتقا یافت: حذف `class`، بانک ۳۰ تا ۴۵ سؤالی با هر ۵ نوع (۹ شنیداری + ۳ گفتن در هر آهنگ)، `gapFill` سه‌سطحی و `echo`، پرکردن `translationFa` سؤال‌های `order`، پوشش همهٔ واژه‌های «مهم‌ها» و دو اصلاح داستان. خروجی نهایی: `validate:draft --strict --require-voices --baseline` برای همهٔ فایل‌ها ✓ بدون هیچ ERROR/QUALITY/warning و با `changedLines=0`. جزئیات در بخش «Update — 2026-12-07» در انتها؛ آمار جدول کلی به‌روز شده است.
 
 ## متغیرهای استفاده‌شده
 
@@ -28,44 +28,43 @@
 
 ## جدول همهٔ آهنگ‌ها
 
-سطرها در این جدول، سطرهای خروجیِ بدون برچسب بخش‌اند. «—» یعنی خروجی موجود نیست و هیچ آماری برای آن ساخته نشده است. پوشش لغات ستون آخرِ مربوط به پوشش، مطابق مخرج اعتبارسنج Studio است؛ آواهای Mm/Mmm، Oh/Ooh/Woah، Dum/Da، Na، Ha-ah و Ah/Ah-ha نیز در مخرج آن شمرده می‌شوند. سطرهای اردو در Come & Get It با language=ur از آموزش و پوششِ انگلیسی کنار گذاشته شده‌اند؛ Selfish Love نیز ۱۴ سطر اسپانیایی دارد. در خروجی‌های تازه، اسم‌های خاص (Bowery، Libertines، Sharpie، DJ Snake و علامت X) و آواها نیز به‌درستی بدون پیوند مانده‌اند؛ جزئیات پایین آمده است.
+سطرها در این جدول، سطرهای خروجیِ بدون برچسب بخش‌اند. «—» یعنی خروجی موجود نیست. ستون‌های `practice` از آخرین اجرای اعتبارسنج‌اند: `9L/3S/3lv/10e` یعنی ۹ سؤال شنیداری، ۳ سؤال گفتن، ۳ سطح gapFill و ۱۰ سطر echo. سطرهای زبان دیگر با کد زبان و بازهٔ شناسه‌ها می‌آیند (اردو در Come & Get It و اسپانیایی در Selfish Love از آموزش کنارند). سطرهای `synced` نسبت سطرهای دارای زمان پیشنهادی است.
 
-| نام آهنگ | وضعیت | songId | سطح آهنگ | سطح داستان | سطرها | سطرهای زبان دیگر | لغات | جدول‌های دسته‌ای | گرامر | اصطلاحات | جمله‌ها | سؤال‌ها | سطرهای داستان | پوشش lexemeId | relatedWords | نتیجهٔ اعتبارسنج | lineSheets (1.0.14) |
-| --- | --- | --- | --- | --- | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | ---: | --- | ---: |
-| A Year Without Rain | ساخته شد | `selena-gomez-a-year-without-rain` | B2 | A2 | 52 | ۰؛ ندارد | 103 | 11 | 27 | 20 | 3 | 30 | 48 | 94% | 57 | ✓ strict + baseline؛ changedLines=0 | 100% |
-| Bad Liar | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Bluest Flame | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Come & Get It | ساخته شد | `selena-gomez-come-get-it` | B2 | A2 | 62 | ۳؛ `ur`: line-1 تا line-3 | 77 | 6 | 25 | 14 | 3 | 26 | 40 | 90% | 54 | ✓ strict + baseline؛ changedLines=0 | 100% |
-| Feel me | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| good for you | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| How Does It Feel To Be Forgotten | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Ice Cream | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| It Ain't Me (with Selena Gomez) | ساخته شد | `selena-gomez-it-ain-t-me-with-selena-gomez` | B2 | B1 | 58 | ۰؛ ندارد | 71 | 13 | 20 | 9 | 3 | 22 | 41 | 95% | 29 | ✓ strict + baseline؛ changedLines=0 | 98% |
-| Kill Em With Kindness | ساخته شد | `selena-gomez-kill-em-with-kindness` | B2 | A2 | 44 | ۰؛ ندارد | 60 | 8 | 22 | 12 | 4 | 26 | 40 | 100% | 39 | ✓ strict + baseline؛ changedLines=0 | 100% |
-| Let Me Get Me | ساخته شد | `selena-gomez-let-me-get-me` | B2 | B1 | 39 | ۰؛ ندارد | 78 | 15 | 19 | 8 | 3 | 18 | 45 | 95% | 36 | ✓ strict + baseline؛ changedLines=0 | 100% |
-| Look At Her Now | ساخته شد | `selena-gomez-look-at-her-now` | B2 | A2 | 63 | ۰؛ ندارد | 90 | 5 | 30 | 16 | 3 | 26 | 48 | 92% | 58 | ✓ strict + baseline؛ changedLines=0 | 84% |
-| Lose You To Love Me | ساخته شد | `selena-gomez-lose-you-to-love-me` | B2 | A2 | 63 | ۰؛ ندارد | 79 | 5 | 26 | 16 | 3 | 26 | 48 | 100% | 61 | ✓ strict + baseline؛ changedLines=0 | 100% |
-| Love On | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Love You Like A Love Song | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Me & My Girls | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Me & The Rhythm | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| My Mind & Me | ساخته شد | `selena-gomez-my-mind-me` | B2 | A2 | 32 | ۰؛ ندارد | 90 | 5 | 25 | 16 | 3 | 26 | 48 | 95% | 55 | ✓ strict + baseline؛ changedLines=0 | 100% |
-| Naturally | ساخته شد | `selena-gomez-naturally` | B2 | A2 | 48 | ۰؛ ندارد | 62 | 8 | 20 | 12 | 4 | 26 | 40 | 99% | 30 | ✓ strict + baseline؛ changedLines=0 | 100% |
-| People You Know | ساخته شد | `selena-gomez-people-you-know` | B2 | A2 | 60 | ۰؛ ندارد | 61 | 7 | 23 | 13 | 3 | 26 | 40 | 92% | 34 | ✓ strict + baseline؛ changedLines=0 | 80% |
-| Perfect | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Rare | ساخته شد | `selena-gomez-rare` | B2 | A2 | 64 | ۰؛ ندارد | 78 | 5 | 26 | 16 | 3 | 30 | 48 | 97% | 52 | ✓ strict + baseline؛ changedLines=0 | 98% |
-| Round & Round | ساخته شد | `selena-gomez-round-round` | B2 | A2 | 63 | ۰؛ ندارد | 87 | 5 | 27 | 16 | 3 | 30 | 48 | 98% | 54 | ✓ strict + baseline؛ changedLines=0 | 95% |
-| Same Old Love | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Scared Of Loving You | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Selfish Love (with Selena Gomez) | ساخته شد | `selena-gomez-selfish-love-with-selena-gomez` | B2 | B1 | 38 | ۱۴؛ `es` (شناسه‌ها در بخش تکمیل) | 35 | 5 | 16 | 6 | 3 | 18 | 40 | 89% | 17 | ✓ strict + baseline؛ changedLines=0 | 96% |
-| Single Soon | ساخته شد | `selena-gomez-single-soon` | B1 | A2 | 62 | ۰؛ ندارد | 79 | 5 | 25 | 14 | 3 | 26 | 48 | 99% | 38 | ✓ strict + baseline؛ changedLines=0 | 100% |
-| Sunset Blvd | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Talk | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| The Heart Wants What It Wants | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Who Says | ساخته شد | `selena-gomez-who-says` | B2 | A2 | 58 | ۰؛ ندارد | 88 | 5 | 24 | 15 | 3 | 27 | 48 | 94% | 52 | ✓ strict + baseline؛ changedLines=0 | 84% |
-| Wolves | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
-| Younger And Hotter Than Me | ساخته شد | `selena-gomez-younger-and-hotter-than-me` | B2 | B1 | 31 | ۰؛ ندارد | 74 | 11 | 19 | 6 | 3 | 18 | 41 | 99% | 27 | ✓ strict + baseline؛ changedLines=0 | 100% |
-
+| نام آهنگ | وضعیت | songId | سطح آهنگ | سطح داستان | سطرها | سطرهای زبان دیگر | سطرهای sync | لغات | جدول دسته‌ای | گرامر | اصطلاحات | جمله‌ها | سؤال‌ها | practice | باکس‌های ویس (مدت) | مهم‌ها | سطرهای داستان | پوشش lexemeId | relatedWords | lineSheets | نتیجهٔ اعتبارسنج |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| A Year Without Rain | ساخته شد | `selena-gomez-a-year-without-rain` | B2 | A2 | 52 | ۰؛ ندارد | — | 103 | 45 | 27 | 20 | 3 | 44 | `9L/3S/3lv/10e` | 4 باکس ≈~6:58 | 10w/3g/3i/2s | 48 | 94% | 57 | 100% | ✓ strict + require-voices + baseline؛ changedLines=0 |
+| Bad Liar | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Bluest Flame | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Come & Get It | ساخته شد | `selena-gomez-come-get-it` | B2 | A2 | 62 | 3؛ `ur` line-1–line-3 | — | 77 | 28 | 25 | 14 | 3 | 41 | `9L/3S/3lv/10e` | 4 باکس ≈~6:59 | 10w/3g/3i/2s | 40 | 90% | 54 | 100% | ✓ strict + require-voices + baseline؛ changedLines=0 |
+| Feel me | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| good for you | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| How Does It Feel To Be Forgotten | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Ice Cream | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| It Ain't Me (with Selena Gomez) | ساخته شد | `selena-gomez-it-ain-t-me-with-selena-gomez` | B2 | B1 | 58 | ۰؛ ندارد | — | 71 | 31 | 20 | 9 | 3 | 34 | `9L/3S/3lv/10e` | 4 باکس ≈~6:42 | 10w/3g/3i/2s | 41 | 95% | 29 | 98% | ✓ strict + require-voices + baseline؛ changedLines=0 |
+| Kill Em With Kindness | ساخته شد | `selena-gomez-kill-em-with-kindness` | B2 | A2 | 44 | ۰؛ ندارد | — | 60 | 20 | 22 | 12 | 4 | 41 | `9L/3S/3lv/10e` | 4 باکس ≈~6:54 | 10w/3g/3i/2s | 40 | 100% | 39 | 100% | ✓ strict + require-voices + baseline؛ changedLines=0 |
+| Let Me Get Me | ساخته شد | `selena-gomez-let-me-get-me` | B2 | B1 | 39 | ۰؛ ندارد | — | 78 | 37 | 19 | 8 | 3 | 32 | `9L/3S/3lv/10e` | 4 باکس ≈~6:52 | 10w/3g/3i/2s | 45 | 95% | 36 | 100% | ✓ strict + require-voices + baseline؛ changedLines=0 |
+| Look At Her Now | ساخته شد | `selena-gomez-look-at-her-now` | B2 | A2 | 63 | ۰؛ ندارد | — | 90 | 23 | 30 | 16 | 3 | 40 | `9L/3S/3lv/10e` | 4 باکس ≈~6:21 | 10w/3g/3i/2s | 48 | 92% | 58 | 84% | ✓ strict + require-voices + baseline؛ changedLines=0 |
+| Lose You To Love Me | ساخته شد | `selena-gomez-lose-you-to-love-me` | B2 | A2 | 63 | ۰؛ ندارد | 63/63 | 79 | 35 | 26 | 16 | 3 | 38 | `9L/3S/3lv/10e` | 4 باکس ≈~6:35 | 10w/3g/3i/2s | 48 | 100% | 61 | 100% | ✓ strict + require-voices + baseline؛ changedLines=0 |
+| Love On | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Love You Like A Love Song | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Me & My Girls | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Me & The Rhythm | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| My Mind & Me | ساخته شد | `selena-gomez-my-mind-me` | B2 | A2 | 32 | ۰؛ ندارد | 26/32 | 90 | 33 | 25 | 16 | 3 | 42 | `9L/3S/3lv/10e` | 4 باکس ≈~6:42 | 10w/3g/3i/2s | 48 | 95% | 55 | 100% | ✓ strict + require-voices + baseline؛ changedLines=0 |
+| Naturally | ساخته شد | `selena-gomez-naturally` | B2 | A2 | 48 | ۰؛ ندارد | 46/48 | 62 | 25 | 20 | 12 | 4 | 38 | `9L/3S/3lv/10e` | 4 باکس ≈~6:43 | 10w/3g/3i/2s | 40 | 99% | 30 | 100% | ✓ strict + require-voices + baseline؛ changedLines=0 |
+| People You Know | ساخته شد | `selena-gomez-people-you-know` | B2 | A2 | 60 | ۰؛ ندارد | 46/60 | 61 | 24 | 23 | 13 | 3 | 39 | `9L/3S/3lv/10e` | 4 باکس ≈~6:31 | 10w/3g/3i/2s | 40 | 92% | 34 | 80% | ✓ strict + require-voices + baseline؛ changedLines=0 |
+| Perfect | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Rare | ساخته شد | `selena-gomez-rare` | B2 | A2 | 64 | ۰؛ ندارد | 57/64 | 78 | 34 | 26 | 16 | 3 | 44 | `9L/3S/3lv/10e` | 5 باکس ≈~8:58 | 10w/3g/3i/2s | 48 | 97% | 52 | 98% | ✓ strict + require-voices + baseline؛ changedLines=0 |
+| Round & Round | ساخته شد | `selena-gomez-round-round` | B2 | A2 | 63 | ۰؛ ندارد | 58/63 | 87 | 40 | 27 | 16 | 3 | 45 | `9L/3S/3lv/10e` | 4 باکس ≈~6:20 | 10w/3g/3i/2s | 48 | 98% | 54 | 95% | ✓ strict + require-voices + baseline؛ changedLines=0 |
+| Same Old Love | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Scared Of Loving You | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Selfish Love (with Selena Gomez) | ساخته شد | `selena-gomez-selfish-love-with-selena-gomez` | B2 | B1 | 38 | 14؛ `es` line-1–line-31 | 35/38 | 35 | 14 | 16 | 6 | 3 | 30 | `9L/3S/3lv/9e` | 4 باکس ≈~6:47 | 10w/3g/3i/2s | 40 | 89% | 17 | 96% | ✓ strict + require-voices + baseline؛ changedLines=0 |
+| Single Soon | ساخته شد | `selena-gomez-single-soon` | B1 | A2 | 62 | ۰؛ ندارد | 41/62 | 79 | 23 | 25 | 14 | 3 | 41 | `9L/3S/3lv/10e` | 5 باکس ≈~9:22 | 10w/3g/3i/2s | 48 | 99% | 38 | 100% | ✓ strict + require-voices + baseline؛ changedLines=0 |
+| Sunset Blvd | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Talk | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| The Heart Wants What It Wants | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Who Says | ساخته شد | `selena-gomez-who-says` | B2 | A2 | 58 | ۰؛ ندارد | 56/58 | 88 | 28 | 24 | 15 | 3 | 40 | `9L/3S/3lv/10e` | 4 باکس ≈~6:29 | 10w/3g/3i/2s | 48 | 94% | 52 | 84% | ✓ strict + require-voices + baseline؛ changedLines=0 |
+| Wolves | حذف شد | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+| Younger And Hotter Than Me | ساخته شد | `selena-gomez-younger-and-hotter-than-me` | B2 | B1 | 31 | ۰؛ ندارد | 26/31 | 74 | 29 | 19 | 6 | 3 | 33 | `9L/3S/3lv/10e` | 4 باکس ≈~6:36 | 10w/3g/3i/2s | 41 | 99% | 27 | 100% | ✓ strict + require-voices + baseline؛ changedLines=0 |
 
 ## آهنگ‌های کنارگذاشته‌شده
 
@@ -722,3 +721,208 @@ stdout کامل:
 - چند تکرارِ کورس، یک کارتِ معنایی، اصطلاح‌ها و یک سطرِ خارجی را در «آموزش ← بر اساس خط» و پیش‌نمایش بررسی کنید؛ نکاتِ دارای lineId عمداً فقط روی اولین وقوع‌اند، نه تکثیرِ خودکار در همهٔ تکرارها.
 - بسته‌های دارای relatedWords همچنان نیازمند **Android >= 0.1.2** هستند. حقوق لیریک‌ها `unverified` است؛ نسخهٔ نصبی یا بستهٔ نهایی منتشر نشده است.
 - هر ۱۶ کامیتِ جدول روی شاخهٔ `arena/795a5855-reedance-doc` پوش شدند؛ گزارش و راهنمای محلی در کامیتِ مستقل ثبت می‌شوند.
+
+## Update — 2026-12-07 — راهنمای جدید ساخت آهنگ (۳۰+ سؤال، تمرین شنیداری، ویس‌ها)
+
+### دامنه، منابع و نتیجه
+
+- راهنمای اصلی: `SONG_DRAFT_AGENT_PROMPT_FA.md` و `DRAFT_MIGRATION_PROMPT_FA.md` از شاخهٔ `arena/0bd4efcc-reedance-desktop` (commit `a529613`); قراردادها و اعتبارسنج همان شاخه در `/tmp/s48` با `ELECTRON_SKIP_BINARY_DOWNLOAD=1 npm ci`.
+- هر **۱۶ JSON موجود** در همان مسیر ارتقا یافت (نوع A، پیش‌نویس Studio): **۱۶ upgraded / ۰ new / ۰ skipped**. شناسه‌ها (songId، خط، lexemeId، سؤال، باکس) حفظ شدند؛ نسخهٔ مرجع `--baseline` کپی همان ۱۶ فایل پیش از این نوبت در `/tmp/baseline` بود و `changedLines=0` گزارش شد.
+- فرمان نهایی: `npm run validate:draft -- "<repo>/drafts/en/01" --strict --require-voices --baseline /tmp/baseline` → **۱۶/۱۶ pass** بدون هیچ ERROR، QUALITY یا warning (تنها note اطلاعاتی `class` که راهنما می‌گوید نادیده گرفته شود).
+
+### چه چیزی اضافه و اصلاح شد
+
+- **حذف `class`** از A Year Without Rain (کلاس آهنگ در راهنمای جدید کنار گذاشته شد؛ ۱۶ خطای QUALITY مربوط به آن هم رفت).
+- **`translationFa` برای سؤال‌های `order`**: در مجموع ۴۷ سؤالِ بدون ترجمه، با برابر دقیقِ متنِ همان سطر از `lyrics[].translationFa` پر شد.
+- **۹ سؤال شنیداری در هر آهنگ (۱۴۴ تا)** با `listen.lineIds` تک‌سطری و `lineId` برابر سطر اول، پخش در اول/وسط/آخر آهنگ، به سه شکل الزامی: ساخت جملهٔ شنیده‌شده (`order`)، ساخت معنی فارسی (`order` + `chunksLanguage: "fa"`) و دیکته (`typing`). تکه‌های غلطِ سؤال‌های `order` از عبارت‌های واقعیِ سطرهای دیگر همان آهنگ با طول مشابه ساخته شد.
+- **۳ سؤال گفتن در هر آهنگ (۴۸ تا)** روی سطرهای کوتاه ۴ تا ۹ واژه‌ای با `minScore` ۷۰ یا ۷۵ و نکتهٔ تلفظ (وصل شدن، شکل مخفف، تکیه) در `explanationFa`.
+- **پوشش «مهم‌ها»**: برای واژه‌های مهمِ بدون سؤال، سؤال «درک واژه» با گزینه‌های هم‌نقش ساخته شد (۲۹ سؤال تازه؛ در چند آهنگ پوشش از قبل با سؤال‌های شنیداری/گفتن کامل بود).
+- **`gapFill` سه سطح** (آسان/متوسط/سخت) برای همهٔ سطرهای آموزشی، با انتخاب خودکار واژه‌های مهم و حداقل ۳ گزینهٔ غلط در آسان/متوسط، و **`echo`** با ۹ تا ۱۰ سطر خوش‌آهنگ (در Selfish Love ۹ سطر چون سطرهای انگلیسی کمترند) — هر دو با منطق پیشنهادیِ خود استودیو (`suggestGapFill` / `suggestEcho`).
+- **اصلاح داستان (۲ فایل، با به‌روزرسانی `.story.txt`):**
+  - Single Soon: «There is a **tear** in one of its pockets» → «There is a **hole** …» چون کارت `en:tear` یعنی «اشک» و داستان «پارگی» می‌گفت (هم‌نویسه با معنای دیگر نباید Bold شود).
+  - My Mind & Me: «Rosa asks if she would **like** a quiet minute» → «… she **wants** a quiet minute» چون کارت `en:like` یعنی «مثلِ/مانند» (حرف اضافه)، نه «می‌خواستن».
+- **اصلاح نگارشی**: یک حرف عربی «ک» در `idioms[9].contextFa` مایند اند مای به «ک» فارسی تبدیل شد.
+- ویس‌ها، «مهم‌ها»، لغات/گرامر/اصطلاحات/جمله‌ها، داستان و `.story.txt` از نوبت‌های قبل موجود بودند و دست نخوردند (جز موارد بالا).
+
+### تفکیک مهارتی سؤال‌ها (ستون‌های جدول ۱۳.۱ راهنما)
+
+سؤال‌های شنیداری از روی `listen` و بقیه از روی نوع و `skillEn` شمرده شده‌اند؛ جمع هر سطر با `questions` جدول کلی برابر است.
+
+| آهنگ | درک واژه | وصل کردن | معنای اصطلاح | گرامر و نکات | صرف فعل | مترادف و متضاد | ساخت جمله | جای خالی | گفتن | شنیداری | درک داستان | جمع |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| A Year Without Rain | 2 | 2 | 1 | 10 | 6 | 2 | 3 | 3 | 3 | 9 | 3 | 44 |
+| Come & Get It | 3 | 2 | 1 | 7 | 5 | 2 | 3 | 3 | 3 | 9 | 3 | 41 |
+| It Ain't Me (with Selena Gomez) | 0 | 2 | 0 | 4 | 4 | 2 | 3 | 4 | 3 | 9 | 3 | 34 |
+| Kill Em With Kindness | 3 | 2 | 3 | 5 | 5 | 2 | 3 | 3 | 3 | 9 | 3 | 41 |
+| Let Me Get Me | 2 | 1 | 0 | 4 | 3 | 2 | 2 | 3 | 3 | 9 | 3 | 32 |
+| Look At Her Now | 2 | 2 | 0 | 6 | 6 | 2 | 3 | 4 | 3 | 9 | 3 | 40 |
+| Lose You To Love Me | 0 | 2 | 0 | 6 | 6 | 2 | 3 | 4 | 3 | 9 | 3 | 38 |
+| My Mind & Me | 4 | 2 | 0 | 6 | 6 | 2 | 3 | 4 | 3 | 9 | 3 | 42 |
+| Naturally | 0 | 2 | 1 | 6 | 6 | 2 | 3 | 3 | 3 | 9 | 3 | 38 |
+| People You Know | 1 | 2 | 3 | 4 | 6 | 2 | 3 | 3 | 3 | 9 | 3 | 39 |
+| Rare | 2 | 2 | 0 | 7 | 6 | 2 | 4 | 6 | 3 | 9 | 3 | 44 |
+| Round & Round | 3 | 2 | 0 | 7 | 6 | 2 | 4 | 6 | 3 | 9 | 3 | 45 |
+| Selfish Love (with Selena Gomez) | 0 | 1 | 0 | 4 | 3 | 2 | 2 | 3 | 3 | 9 | 3 | 30 |
+| Single Soon | 3 | 2 | 0 | 7 | 6 | 2 | 3 | 3 | 3 | 9 | 3 | 41 |
+| Who Says | 1 | 2 | 0 | 8 | 6 | 2 | 3 | 3 | 3 | 9 | 3 | 40 |
+| Younger And Hotter Than Me | 3 | 1 | 0 | 4 | 3 | 2 | 2 | 3 | 3 | 9 | 3 | 33 |
+
+### ویس‌های مدرس (بخش ۱۶)
+
+هر باکس یک نکتهٔ مستقل با `scriptFa` (۱۱۷۰ تا ۲۳۴۰ حرف)، مثال تازه و ۲ سؤال است. مدت تقریبی از `len(scriptFa) ÷ ۷۸۰ حرف در دقیقه` برآورد شده؛ کل ویس‌های هر آهنگ زیر ۱۵ دقیقه است (validator: V1–V12 و W1–W8 همه پاس).
+
+**A Year Without Rain** — مدرس سارا (woman):
+- `v-1` · mistake · Can't help it — «کمک» اینجا معنی نمی‌دهد — 1372 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-10, line-27
+- `v-2` · usage · no matter what — بدونِ that و بدونِ جابه‌جایی — 1363 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-5
+- `v-3` · usage · like + اسم یا like + جمله — دو تشبیه، دو ساختار — 1370 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-11, line-22
+- `v-4` · colloquial · gonna و حذف g — چیزی که در آهنگ می‌شنوی — 1326 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-24, line-7
+
+**Come & Get It** — مدرس سارا (woman):
+- `v-1` · usage · come and get it — دعوتی که در خانه هم می‌شنوی — 1348 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-4, line-9
+- `v-2` · colloquial · ain't gotta — نفیِ باید، در زبان گفتاری — 1393 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-11, line-35
+- `v-3` · usage · once I get it — once با زمان حال، معنیِ آینده — 1348 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-33, line-31
+- `v-4` · mistake · too shy to show — «آن‌قدر خجالتی که نمی‌شود» — 1356 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-18, line-20
+
+**It Ain't Me (with Selena Gomez)** — مدرس سارا (woman):
+- `v-1` · usage · Who's gonna …? — پرسشِ بلند با gonna — 1276 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-13, line-14, line-15
+- `v-2` · meaning · the dark side of the morning — صبحی که طرفِ تاریک دارد — 1447 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-13, line-17
+- `v-3` · mistake · I've had enough یا I had enough؟ — 1310 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-5, line-8
+- `v-4` · usage · whiskey neat و on the rocks — دو اصطلاح بار — 1193 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-2, line-19
+
+**Kill Em With Kindness** — مدرس سارا (woman):
+- `v-1` · meaning · Kill 'em with kindness — kindness سلاح است — 1405 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-5, line-6, line-7
+- `v-2` · usage · put down و put out — یک فعل، دو ذره، دو معنی — 1450 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-4, line-20
+- `v-3` · mistake · everyday یا every day؟ — فاصله‌ای که معنی را عوض می‌کند — 1256 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-13
+- `v-4` · usage · running out of time — «وقت تمام شدن» با of — 1267 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-11, line-12
+
+**Let Me Get Me** — مدرس سارا (woman):
+- `v-1` · meaning · I won't let me get me — سه بار «من» در یک جمله — 1340 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-11, line-12, line-13
+- `v-2` · usage · let my mind rest — let با مفعول و فعل ساده — 1282 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-9, line-19
+- `v-3` · usage · for once — «برای یک بار هم که شده» — 1324 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-8
+- `v-4` · meaning · turn it inside-out — «از درون دگرگون کردن» — 1406 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-14, line-24
+
+**Look At Her Now** — مدرس سارا (woman):
+- `v-1` · meaning · dodge a bullet — جاخالی دادن از یک بلای بزرگ — 1303 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-10, line-11
+- `v-2` · colloquial · Shiny 'til it wasn't — حذفِ هوشمندانه در پایان جمله — 1261 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-4, line-5
+- `v-3` · usage · soak up the tears — مایع و عاطفه در یک فعل — 1214 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-12, line-33
+- `v-4` · colloquial · on the up — رو به بالا، در گفتار — 1170 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-53
+
+**Lose You To Love Me** — مدرس سارا (woman):
+- `v-1` · usage · I needed to lose you to find me — هدف با to — 1201 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-14, line-16, line-20
+- `v-2` · meaning · rose-colored glasses — عینکی که خوبی‌ها را بزرگ می‌کند — 1426 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-7, line-8
+- `v-3` · colloquial · let it burn — let با مفعول و فعل ساده — 1332 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-3, line-4, line-45
+- `v-4` · usage · in the thick of — وسطِ گرفتاری — 1172 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-30
+
+**My Mind & Me** — مدرس سارا (woman):
+- `v-1` · usage · feel heard — احساسِ شنیده شدن، با اسم مفعول — 1264 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-14, line-16
+- `v-2` · meaning · sweep it under the table — زیرِ فرش نکردن، زیرِ میز کردن — 1345 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-1, line-2
+- `v-3` · usage · feel like a burden — بارِ دیگران بودن — 1286 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-14, line-15
+- `v-4` · usage · it gets hard to breathe — get + صفت برای تغییر — 1334 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-9, line-22
+
+**Naturally** — مدرس سارا (woman):
+- `v-1` · mistake · naturally و natural — قید و صفت در یک خط — 1365 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-2, line-20
+- `v-2` · meaning · You are the thunder and I am the lightning — دو نیمهٔ یک نیرو — 1275 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-10, line-24
+- `v-3` · mistake · don't have to try — لازم نیست، نه ممنوع است — 1327 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-4, line-5
+- `v-4` · meaning · it's meant to be — تقدیر در یک عبارت — 1277 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-13
+
+**People You Know** — مدرس سارا (woman):
+- `v-1` · mistake · people you know to people you don't — اسم جمع با فعل جمع — 1256 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-9, line-10
+- `v-2` · meaning · we were on fire — آتش به جای شور — 1301 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-17, line-18
+- `v-3` · usage · wish I could — آرزو دربارهٔ گذشتهٔ نزدیک — 1201 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-7, line-8
+- `v-4` · usage · what hurts the most — ساختارِ تأکیدی با what — 1330 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-11, line-12
+
+**Rare** — مدرس سارا (woman):
+- `v-1` · usage · I'm not claiming to — فعلِ حذف‌شده بعد از to — 1474 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-15, line-16
+- `v-2` · meaning · Burnin' toast in the toaster — تصویرِ یک زندگیِ مشترک — 1482 حرف ≈ 0:02 دقیقه؛ 3 چک؛ سطرها: line-5, line-6, line-7
+- `v-3` · mistake · too high یا very high — «بیش از حد» با بارِ منفی — 1371 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-7
+- `v-4` · usage · call you baby — صدا زدن با یک اسم — 1269 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-4
+- `v-5` · mistake · make و let — اجبار و اجازه، بدون to — 1403 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-22, line-42
+
+**Round & Round** — مدرس سارا (woman):
+- `v-1` · usage · get me dizzy و got my heart racin' — get با دو ساختار — 1316 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-7, line-18
+- `v-2` · usage · act like you don't know me — وانمود کردن با like — 1217 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-4, line-5
+- `v-3` · colloquial · love me, love me not — حذفِ do در عبارتِ بازی — 1207 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-35, line-39
+- `v-4` · usage · push my feelings to the side — کنار زدن، با to the side — 1199 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-21, line-22
+
+**Selfish Love (with Selena Gomez)** — مدرس سارا (woman):
+- `v-1` · usage · got me thinking — get + مفعول + ing در گفتار — 1243 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-6, line-8, line-25
+- `v-2` · colloquial · you be gettin' me thinking — be برای عادت — 1259 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-8, line-25
+- `v-3` · mistake · Does somebody else care? — پرسش با does و فعل ساده — 1469 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-7, line-9
+- `v-4` · usage · all this time — مدتِ طولانی با this — 1315 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-11, line-28
+
+**Single Soon** — مدرس سارا (woman):
+- `v-1` · colloquial · I'ma … — تصمیمِ خودی، نه آیندهٔ دور — 1413 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-15, line-16, line-17
+- `v-2` · usage · high-maintenance — لقبی که با احتیاط به کار می‌رود — 1530 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-22, line-23
+- `v-3` · meaning · break the news — خبر را شکستن یا رساندن؟ — 1438 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-11, line-12, line-13
+- `v-4` · usage · Should I …? — پرسشِ تصمیم با خودت — 1403 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-1, line-2, line-4
+- `v-5` · sound · pick out و try on — دو فعلِ جدا شدنی در خرید — 1525 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-7, line-8
+
+**Who Says** — مدرس سارا (woman):
+- `v-1` · usage · Who says? — پرسشی که جواب می‌خواهد، نه اطلاعات — 1241 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-13, line-14, line-42
+- `v-2` · mistake · I'm no beauty queen و I'm not a beauty queen — 1213 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-9, line-25
+- `v-3` · usage · keep whitin' out the truth — keep + ing برای تکرار — 1265 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-19, line-20
+- `v-4` · meaning · a diamond in the rough — ارزشی که هنوز صیقل نخورده — 1332 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-3, line-4
+
+**Younger And Hotter Than Me** — مدرس سارا (woman):
+- `v-1` · usage · not getting any younger — یک ساختارِ کامل برای سن — 1280 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-14, line-15
+- `v-2` · usage · Wish I never loved you — wish با گذشتهٔ ساده — 1399 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-13, line-23
+- `v-3` · meaning · Is it all in my head? — پرسشی که جواب ندارد — 1211 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-19, line-20
+- `v-4` · usage · someone else — «یک نفرِ دیگر»، با else — 1255 حرف ≈ 0:02 دقیقه؛ 2 چک؛ سطرها: line-26, line-27, line-28
+
+**جمع کل:** ۶۶ باکس، حدود ۱۱۲ دقیقه متن (در ۱۶ آهنگ).
+
+### ابهام‌ها و تصمیم‌های تحریری
+
+- دو اصلاح داستان بالا تنها تغییر متن داستان‌هاست؛ `.story.txt` کلمه‌به‌کلمه همراهی شد و `--baseline` فقط روی متن لیریک‌ها حساس است (`changedLines=0`).
+- سؤال‌های شنیداری عمداً **تک‌سطری** انتخاب شدند تا با آهنگ‌های دارای `sync` هم کلیپ زیر ۳۰ ثانیه بماند (Lose You To Love Me کامل‌زمان‌بندی‌شده است).
+- `skillEn` سؤال‌های قدیمی دست‌نخورده ماند (برچسب‌هایی مثل «Sentence order») تا محتوای قبلی تغییر نکند؛ سؤال‌های تازه برچسب دقیق جدول ۱۳.۱ را دارند. سه مهارتِ شمارش‌شدهٔ اعتبارسنج (Story comprehension، Conjugation، Synonyms & antonyms) در همهٔ آهنگ‌ها از قبل واجد حداقل‌ها بودند.
+- `sync` فقط در جایی هست که قبلاً ثبت شده بود؛ زمان جدیدی اضافه نشد (فایل‌های لیریک خام دست‌نخورده‌اند).
+- حذف/تغییر هیچ سطر لیریکی، لغت، گرامر، اصطلاح، جمله، سؤال یا باکس قبلی رخ نداده است.
+
+### خروجی کامل آخرین اجرای `validate:draft --strict --require-voices --baseline`
+
+```
+
+> reedance-studio@1.0.66 validate:draft
+> node --import tsx scripts/validate-draft.ts /home/user/reedance-doc/drafts/en/01 --strict --require-voices --baseline /tmp/baseline
+
+✓ ../../home/user/reedance-doc/drafts/en/01/A Year Without Rain/A Year Without Rain.rddraft.json  lines=52 foreignLines=0 vocabulary=103 grammar=27 idioms=20 sentences=3 questions=44 practice=9L/3S/3lv/10e storyLines=48 storySongWords=100/103 (226 bold) lexemeCoverage=94% relatedWords=57 lineSheets=100% highlights=10w/3g/3i/2s voices=4 box(es) ~6:58 voiceChecks=8 baseline=A Year Without Rain.rddraft.json changedLines=0
+    note     class: Q1 the song has no class yet (docs/interop/SONG_CLASS_FA.md)
+✓ ../../home/user/reedance-doc/drafts/en/01/Come & Get It/Come & Get It.rddraft.json  lines=62 foreignLines=3 vocabulary=77 grammar=25 idioms=14 sentences=3 questions=41 practice=9L/3S/3lv/10e storyLines=40 storySongWords=62/77 (171 bold) lexemeCoverage=90% relatedWords=54 lineSheets=100% highlights=10w/3g/3i/2s voices=4 box(es) ~6:59 voiceChecks=8 baseline=Come & Get It.rddraft.json changedLines=0
+    note     class: Q1 the song has no class yet (docs/interop/SONG_CLASS_FA.md)
+✓ ../../home/user/reedance-doc/drafts/en/01/It Ain't Me (with Selena Gomez)/It Ain't Me (with Selena Gomez).rddraft.json  lines=58 foreignLines=0 vocabulary=71 grammar=20 idioms=9 sentences=3 questions=34 practice=9L/3S/3lv/10e storyLines=41 storySongWords=48/71 (121 bold) lexemeCoverage=95% relatedWords=29 lineSheets=98% highlights=10w/3g/3i/2s voices=4 box(es) ~6:42 voiceChecks=8 baseline=It Ain't Me (with Selena Gomez).rddraft.json changedLines=0
+    note     class: Q1 the song has no class yet (docs/interop/SONG_CLASS_FA.md)
+✓ ../../home/user/reedance-doc/drafts/en/01/Kill Em With Kindness/Kill Em With Kindness.rddraft.json  lines=44 foreignLines=0 vocabulary=60 grammar=22 idioms=12 sentences=4 questions=41 practice=9L/3S/3lv/10e storyLines=40 storySongWords=55/60 (139 bold) lexemeCoverage=100% relatedWords=39 lineSheets=100% highlights=10w/3g/3i/2s voices=4 box(es) ~6:54 voiceChecks=8 baseline=Kill Em With Kindness.rddraft.json changedLines=0
+    note     class: Q1 the song has no class yet (docs/interop/SONG_CLASS_FA.md)
+✓ ../../home/user/reedance-doc/drafts/en/01/Let Me Get Me/Let Me Get Me.rddraft.json  lines=39 foreignLines=0 vocabulary=78 grammar=19 idioms=8 sentences=3 questions=32 practice=9L/3S/3lv/10e storyLines=45 storySongWords=65/78 (148 bold) lexemeCoverage=95% relatedWords=36 lineSheets=100% highlights=10w/3g/3i/2s voices=4 box(es) ~6:52 voiceChecks=8 baseline=Let Me Get Me.rddraft.json changedLines=0
+    note     class: Q1 the song has no class yet (docs/interop/SONG_CLASS_FA.md)
+✓ ../../home/user/reedance-doc/drafts/en/01/Look At Her Now/Look At Her Now.rddraft.json  lines=63 foreignLines=0 vocabulary=90 grammar=30 idioms=16 sentences=3 questions=40 practice=9L/3S/3lv/10e storyLines=48 storySongWords=82/90 (235 bold) lexemeCoverage=92% relatedWords=58 lineSheets=84% highlights=10w/3g/3i/2s voices=4 box(es) ~6:21 voiceChecks=8 baseline=Look At Her Now.rddraft.json changedLines=0
+    note     class: Q1 the song has no class yet (docs/interop/SONG_CLASS_FA.md)
+✓ ../../home/user/reedance-doc/drafts/en/01/Lose You To Love Me/Lose You To Love Me.rddraft.json  lines=63 foreignLines=0 vocabulary=79 grammar=26 idioms=16 sentences=3 questions=38 practice=9L/3S/3lv/10e storyLines=48 storySongWords=66/79 (141 bold) lexemeCoverage=100% relatedWords=61 lineSheets=100% highlights=10w/3g/3i/2s voices=4 box(es) ~6:35 voiceChecks=8 synced=63/63 baseline=Lose You To Love Me.rddraft.json changedLines=0
+    note     class: Q1 the song has no class yet (docs/interop/SONG_CLASS_FA.md)
+✓ ../../home/user/reedance-doc/drafts/en/01/My Mind & Me/My Mind & Me.rddraft.json  lines=32 foreignLines=0 vocabulary=90 grammar=25 idioms=16 sentences=3 questions=42 practice=9L/3S/3lv/10e storyLines=48 storySongWords=74/90 (215 bold) lexemeCoverage=95% relatedWords=55 lineSheets=100% highlights=10w/3g/3i/2s voices=4 box(es) ~6:42 voiceChecks=8 synced=26/32 baseline=My Mind & Me.rddraft.json changedLines=0
+    note     class: Q1 the song has no class yet (docs/interop/SONG_CLASS_FA.md)
+✓ ../../home/user/reedance-doc/drafts/en/01/Naturally/Naturally.rddraft.json  lines=48 foreignLines=0 vocabulary=62 grammar=20 idioms=12 sentences=4 questions=38 practice=9L/3S/3lv/10e storyLines=40 storySongWords=58/62 (153 bold) lexemeCoverage=99% relatedWords=30 lineSheets=100% highlights=10w/3g/3i/2s voices=4 box(es) ~6:43 voiceChecks=8 synced=46/48 baseline=Naturally.rddraft.json changedLines=0
+    note     class: Q1 the song has no class yet (docs/interop/SONG_CLASS_FA.md)
+✓ ../../home/user/reedance-doc/drafts/en/01/People You Know/People You Know.rddraft.json  lines=60 foreignLines=0 vocabulary=61 grammar=23 idioms=13 sentences=3 questions=39 practice=9L/3S/3lv/10e storyLines=40 storySongWords=55/61 (142 bold) lexemeCoverage=92% relatedWords=34 lineSheets=80% highlights=10w/3g/3i/2s voices=4 box(es) ~6:31 voiceChecks=8 synced=46/60 baseline=People You Know.rddraft.json changedLines=0
+    note     class: Q1 the song has no class yet (docs/interop/SONG_CLASS_FA.md)
+✓ ../../home/user/reedance-doc/drafts/en/01/Rare/Rare.rddraft.json  lines=64 foreignLines=0 vocabulary=78 grammar=26 idioms=16 sentences=3 questions=44 practice=9L/3S/3lv/10e storyLines=48 storySongWords=60/78 (177 bold) lexemeCoverage=97% relatedWords=52 lineSheets=98% highlights=10w/3g/3i/2s voices=5 box(es) ~8:58 voiceChecks=11 synced=57/64 baseline=Rare.rddraft.json changedLines=0
+    note     class: Q1 the song has no class yet (docs/interop/SONG_CLASS_FA.md)
+✓ ../../home/user/reedance-doc/drafts/en/01/Round & Round/Round & Round.rddraft.json  lines=63 foreignLines=0 vocabulary=87 grammar=27 idioms=16 sentences=3 questions=45 practice=9L/3S/3lv/10e storyLines=48 storySongWords=75/87 (202 bold) lexemeCoverage=98% relatedWords=54 lineSheets=95% highlights=10w/3g/3i/2s voices=4 box(es) ~6:20 voiceChecks=8 synced=58/63 baseline=Round & Round.rddraft.json changedLines=0
+    note     class: Q1 the song has no class yet (docs/interop/SONG_CLASS_FA.md)
+✓ ../../home/user/reedance-doc/drafts/en/01/Selfish Love (with Selena Gomez)/Selfish Love (with Selena Gomez).rddraft.json  lines=38 foreignLines=14 vocabulary=35 grammar=16 idioms=6 sentences=3 questions=30 practice=9L/3S/3lv/9e storyLines=40 storySongWords=30/35 (69 bold) lexemeCoverage=89% relatedWords=17 lineSheets=96% highlights=10w/3g/3i/2s voices=4 box(es) ~6:47 voiceChecks=8 synced=35/38 baseline=Selfish Love (with Selena Gomez).rddraft.json changedLines=0
+    note     class: Q1 the song has no class yet (docs/interop/SONG_CLASS_FA.md)
+✓ ../../home/user/reedance-doc/drafts/en/01/Single Soon/Single Soon.rddraft.json  lines=62 foreignLines=0 vocabulary=79 grammar=25 idioms=14 sentences=3 questions=41 practice=9L/3S/3lv/10e storyLines=48 storySongWords=73/79 (212 bold) lexemeCoverage=99% relatedWords=38 lineSheets=100% highlights=10w/3g/3i/2s voices=5 box(es) ~9:22 voiceChecks=10 synced=41/62 baseline=Single Soon.rddraft.json changedLines=0
+    note     class: Q1 the song has no class yet (docs/interop/SONG_CLASS_FA.md)
+✓ ../../home/user/reedance-doc/drafts/en/01/Who Says/Who Says.rddraft.json  lines=58 foreignLines=0 vocabulary=88 grammar=24 idioms=15 sentences=3 questions=40 practice=9L/3S/3lv/10e storyLines=48 storySongWords=76/88 (218 bold) lexemeCoverage=94% relatedWords=52 lineSheets=84% highlights=10w/3g/3i/2s voices=4 box(es) ~6:29 voiceChecks=8 synced=56/58 baseline=Who Says.rddraft.json changedLines=0
+    note     class: Q1 the song has no class yet (docs/interop/SONG_CLASS_FA.md)
+✓ ../../home/user/reedance-doc/drafts/en/01/Younger And Hotter Than Me/Younger And Hotter Than Me.rddraft.json  lines=31 foreignLines=0 vocabulary=74 grammar=19 idioms=6 sentences=3 questions=33 practice=9L/3S/3lv/10e storyLines=41 storySongWords=60/74 (167 bold) lexemeCoverage=99% relatedWords=27 lineSheets=100% highlights=10w/3g/3i/2s voices=4 box(es) ~6:36 voiceChecks=8 synced=26/31 baseline=Younger And Hotter Than Me.rddraft.json changedLines=0
+    note     class: Q1 the song has no class yet (docs/interop/SONG_CLASS_FA.md)
+
+16/16 draft(s) pass (strict).
+```
+
+### کامیت‌ها
+
+- به‌ازای هر آهنگ: `content(en/01): <song-stem> — draft + story + voices`
+- گزارش: `content(en/01): report — 16 built drafts, 0 skipped`
