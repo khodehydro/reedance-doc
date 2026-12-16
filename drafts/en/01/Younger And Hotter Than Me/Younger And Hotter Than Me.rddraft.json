@@ -7285,105 +7285,6 @@
       ]
     },
     {
-      "id": "story-check-1",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "چرا مینا به مرکز رفت؟",
-      "promptEn": "Why did Mina go to the centre?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "برای کلاسِ نقاشیِ بزرگسالان",
-          "en": "For an adult drawing class"
-        },
-        {
-          "id": "o-2",
-          "fa": "برای عوض کردنِ خانه",
-          "en": "To move house"
-        },
-        {
-          "id": "o-3",
-          "fa": "برای خریدِ لباس",
-          "en": "To buy clothes"
-        },
-        {
-          "id": "o-4",
-          "fa": "برای دیدنِ فیلم",
-          "en": "To see a film"
-        }
-      ],
-      "correctId": "o-1",
-      "explanationFa": "او و برادرش به کلاسِ نقاشی رفتند.",
-      "explanationEn": "She and her brother attended a drawing class."
-    },
-    {
-      "id": "story-check-2",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "معلم از مینا خواست دربارهٔ چه حرف بزند؟",
-      "promptEn": "What did the teacher ask Mina to describe?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "مهمانیِ مدرسه",
-          "en": "A school party"
-        },
-        {
-          "id": "o-2",
-          "fa": "پنجرهٔ آشپزخانهٔ مادربزرگ",
-          "en": "Her grandmother’s kitchen window"
-        },
-        {
-          "id": "o-3",
-          "fa": "خریدِ خودرو",
-          "en": "Buying a car"
-        },
-        {
-          "id": "o-4",
-          "fa": "برنامهٔ سینما",
-          "en": "Cinema times"
-        }
-      ],
-      "correctId": "o-2",
-      "explanationFa": "توصیفِ پنجره خاطره را زنده کرد.",
-      "explanationEn": "Describing the window brought back a memory."
-    },
-    {
-      "id": "story-check-3",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "در پایان چه برای مینا مهم‌تر شد؟",
-      "promptEn": "What mattered more to Mina at the end?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "جوان‌تر دیده شدن",
-          "en": "Looking younger"
-        },
-        {
-          "id": "o-2",
-          "fa": "قضاوتِ دیگران",
-          "en": "Judging others"
-        },
-        {
-          "id": "o-3",
-          "fa": "ساختنِ چیزی",
-          "en": "Making something"
-        },
-        {
-          "id": "o-4",
-          "fa": "بردنِ مسابقه",
-          "en": "Winning a contest"
-        }
-      ],
-      "correctId": "o-3",
-      "explanationFa": "او ساختن را به ظاهرِ بی‌نقص ترجیح داد.",
-      "explanationEn": "She valued creating over looking perfect."
-    },
-    {
       "id": "gap-1",
       "type": "typing",
       "skillFa": "تکمیل واژه",
@@ -7465,7 +7366,8 @@
         "c-3",
         "c-1",
         "c-2"
-      ]
+      ],
+      "translationFa": "حالا کارتِ شناساییِ خودمو نشون می‌دم"
     },
     {
       "id": "order-2",
@@ -7495,7 +7397,8 @@
         "c-3",
         "c-1",
         "c-2"
-      ]
+      ],
+      "translationFa": "همه‌ش توهمِ خودمه؟"
     },
     {
       "id": "context-1",
@@ -7765,6 +7668,728 @@
       "relatedLexemeIds": [
         "en:different"
       ]
+    },
+    {
+      "id": "listen-line-2",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-2",
+      "listen": {
+        "lineIds": [
+          "line-2"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:you",
+        "en:use-auxiliary",
+        "en:to",
+        "en:come",
+        "en:down",
+        "en:for",
+        "en:me"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "قبلاً برام می‌اومدی پایین",
+      "explanationEn": "You used to come downstairs for me.",
+      "translationFa": "قبلاً برام می‌اومدی پایین",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "You"
+        },
+        {
+          "id": "part-2",
+          "text": "used"
+        },
+        {
+          "id": "part-3",
+          "text": "to"
+        },
+        {
+          "id": "part-4",
+          "text": "come"
+        },
+        {
+          "id": "part-5",
+          "text": "down"
+        },
+        {
+          "id": "part-6",
+          "text": "for"
+        },
+        {
+          "id": "part-7",
+          "text": "me"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "X on"
+        },
+        {
+          "id": "extra-2",
+          "text": "Is it"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-6",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-6",
+      "listen": {
+        "lineIds": [
+          "line-6"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:on",
+        "en:my",
+        "en:hand",
+        "en:draw",
+        "en:in"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«X on my hand drawn in Sharpie» یعنی «با ماژیکِ شارپی، یه ایکس روی دستم کشیده بودم»",
+      "explanationEn": "\"X on my hand drawn in Sharpie\" means \"An X marked on my hand with a Sharpie.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "با"
+        },
+        {
+          "id": "part-2",
+          "text": "ماژیکِ"
+        },
+        {
+          "id": "part-3",
+          "text": "شارپی،"
+        },
+        {
+          "id": "part-4",
+          "text": "یه"
+        },
+        {
+          "id": "part-5",
+          "text": "ایکس"
+        },
+        {
+          "id": "part-6",
+          "text": "روی"
+        },
+        {
+          "id": "part-7",
+          "text": "دستم"
+        },
+        {
+          "id": "part-8",
+          "text": "کشیده"
+        },
+        {
+          "id": "part-9",
+          "text": "بودم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "و از"
+        },
+        {
+          "id": "extra-2",
+          "text": "ما که"
+        }
+      ]
+    },
+    {
+      "id": "word-party",
+      "type": "choice",
+      "skillFa": "درک واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «party» در این خط چیست؟",
+      "promptEn": "What does “party” mean in this line?",
+      "context": "All of the girls at this party",
+      "lineId": "line-8",
+      "relatedLexemeIds": [
+        "en:party"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "fa": "مهمانی",
+          "en": "a social gathering"
+        },
+        {
+          "id": "b",
+          "fa": "خودم",
+          "en": "reflexive or intensive first-person pronoun"
+        },
+        {
+          "id": "c",
+          "fa": "بیزار بودن، متنفر بودن",
+          "en": "strongly dislike"
+        },
+        {
+          "id": "d",
+          "fa": "بیشتر، دیگر",
+          "en": "an additional amount"
+        }
+      ],
+      "correctId": "a",
+      "explanationFa": "در این خط «party» یعنی «مهمانی». «خودم» معنی واژهٔ «myself» است.",
+      "explanationEn": "In this line “party” means “a social gathering”. “reflexive or intensive first-person pronoun” is the meaning of “myself”."
+    },
+    {
+      "id": "dictation-line-9",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-9",
+      "listen": {
+        "lineIds": [
+          "line-9"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:be",
+        "en:young",
+        "en:and",
+        "en:hot",
+        "en:than",
+        "en:me"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Are younger and hotter than me — از من جوون‌ترن و خوشگل‌ترن",
+      "explanationEn": "Are younger and hotter than me — Are younger and more attractive than me.",
+      "context": "Are ____ and hotter than me",
+      "translationFa": "از من جوون‌ترن و خوشگل‌ترن",
+      "accepted": [
+        "younger"
+      ]
+    },
+    {
+      "id": "say-line-10",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "And I hate what I wore",
+      "minScore": 70,
+      "lineId": "line-10",
+      "relatedLexemeIds": [
+        "en:and",
+        "en:i",
+        "en:hate",
+        "en:what",
+        "en:wear"
+      ],
+      "translationFa": "و از این‌که چی پوشیدم بدم می‌آد",
+      "explanationFa": "جمله را روان و پیوسته بگو؛ تکیه روی «hate» است و بقیهٔ واژه‌ها کوتاه و نرم می‌آیند.",
+      "explanationEn": "Say the line smoothly and linked; stress “hate” and keep the other words short and light."
+    },
+    {
+      "id": "word-myself",
+      "type": "choice",
+      "skillFa": "درک واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «myself» در این خط چیست؟",
+      "promptEn": "What does “myself” mean in this line?",
+      "context": "But I hate myself more",
+      "lineId": "line-11",
+      "relatedLexemeIds": [
+        "en:myself"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "fa": "گفتن، بیان کردن به کسی",
+          "en": "communicate something to someone"
+        },
+        {
+          "id": "b",
+          "fa": "دلیل",
+          "en": "an explanation or cause"
+        },
+        {
+          "id": "c",
+          "fa": "خودم",
+          "en": "reflexive or intensive first-person pronoun"
+        },
+        {
+          "id": "d",
+          "fa": "فکر کردن، اندیشیدن",
+          "en": "have thoughts"
+        }
+      ],
+      "correctId": "c",
+      "explanationFa": "در این خط «myself» یعنی «خودم». «گفتن، بیان کردن به کسی» معنی واژهٔ «tell» است.",
+      "explanationEn": "In this line “myself” means “reflexive or intensive first-person pronoun”. “communicate something to someone” is the meaning of “tell”."
+    },
+    {
+      "id": "listen-line-13",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-13",
+      "listen": {
+        "lineIds": [
+          "line-13"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:wish",
+        "en:i",
+        "en:never",
+        "en:love",
+        "en:you"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "کاش هیچ‌وقت عاشقت نمی‌شدم",
+      "explanationEn": "I wish I had never loved you.",
+      "translationFa": "کاش هیچ‌وقت عاشقت نمی‌شدم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Wish"
+        },
+        {
+          "id": "part-2",
+          "text": "I"
+        },
+        {
+          "id": "part-3",
+          "text": "never"
+        },
+        {
+          "id": "part-4",
+          "text": "loved"
+        },
+        {
+          "id": "part-5",
+          "text": "you"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "X on"
+        },
+        {
+          "id": "extra-2",
+          "text": "But I"
+        }
+      ]
+    },
+    {
+      "id": "say-line-14",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "We're not gettin' any younger",
+      "minScore": 75,
+      "lineId": "line-14",
+      "relatedLexemeIds": [
+        "en:we",
+        "en:not",
+        "en:get",
+        "en:any",
+        "en:young"
+      ],
+      "translationFa": "ما که داریم جوون‌تر نمی‌شیم",
+      "explanationFa": "شکل مخفف «We're» را سریع و پیوسته بگو؛ صدای حرف دوم کم شنیده می‌شود و تکیه روی واژهٔ مهم جمله است.",
+      "explanationEn": "Say the contraction “We're” quickly and linked; the second sound is barely heard and the stress falls on the key word."
+    },
+    {
+      "id": "listen-fa-line-16",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-16",
+      "listen": {
+        "lineIds": [
+          "line-16"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:look",
+        "en:for",
+        "en:something",
+        "en:to",
+        "en:tell",
+        "en:you"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Lookin' for something to tell you» یعنی «دنبال یه چیزی می‌گردم که بهت بگم»",
+      "explanationEn": "\"Lookin' for something to tell you\" means \"Looking for something to tell you.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "دنبال"
+        },
+        {
+          "id": "part-2",
+          "text": "یه"
+        },
+        {
+          "id": "part-3",
+          "text": "چیزی"
+        },
+        {
+          "id": "part-4",
+          "text": "می‌گردم"
+        },
+        {
+          "id": "part-5",
+          "text": "که"
+        },
+        {
+          "id": "part-6",
+          "text": "بهت"
+        },
+        {
+          "id": "part-7",
+          "text": "بگم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "و از"
+        },
+        {
+          "id": "extra-2",
+          "text": "از من"
+        }
+      ]
+    },
+    {
+      "id": "word-speak",
+      "type": "choice",
+      "skillFa": "درک واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «speak» در این خط چیست؟",
+      "promptEn": "What does “speak” mean in this line?",
+      "context": "Lookin' for reasons to speak",
+      "lineId": "line-17",
+      "relatedLexemeIds": [
+        "en:speak"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "fa": "هرگز، هیچ‌وقت",
+          "en": "at no time"
+        },
+        {
+          "id": "b",
+          "fa": "حرف زدن، صحبت کردن",
+          "en": "express oneself in speech"
+        },
+        {
+          "id": "c",
+          "fa": "اما، ولی",
+          "en": "contrasts two ideas"
+        },
+        {
+          "id": "d",
+          "fa": "در move on: از گذشته گذشتن، حرکت کردن",
+          "en": "move on: progress beyond a past experience"
+        }
+      ],
+      "correctId": "b",
+      "explanationFa": "در این خط «speak» یعنی «حرف زدن، صحبت کردن». «هرگز، هیچ‌وقت» معنی واژهٔ «never» است.",
+      "explanationEn": "In this line “speak” means “express oneself in speech”. “at no time” is the meaning of “never”."
+    },
+    {
+      "id": "dictation-line-19",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-19",
+      "listen": {
+        "lineIds": [
+          "line-19"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:be",
+        "en:she",
+        "en:young",
+        "en:and",
+        "en:hot",
+        "en:than",
+        "en:me"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Is she younger and hotter than me? — اون از من جوون‌تره و خوشگل‌تره؟",
+      "explanationEn": "Is she younger and hotter than me? — Is she younger and more attractive than me?",
+      "context": "Is she ____ and hotter than me?",
+      "translationFa": "اون از من جوون‌تره و خوشگل‌تره؟",
+      "accepted": [
+        "younger"
+      ]
+    },
+    {
+      "id": "say-line-21",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "Should have moved on instead",
+      "minScore": 75,
+      "lineId": "line-21",
+      "relatedLexemeIds": [
+        "en:should",
+        "en:have-auxiliary",
+        "en:move",
+        "en:on",
+        "en:instead"
+      ],
+      "translationFa": "باید از اول می‌گذشتم",
+      "explanationFa": "جمله را روان و پیوسته بگو؛ تکیه روی «instead» است و بقیهٔ واژه‌ها کوتاه و نرم می‌آیند.",
+      "explanationEn": "Say the line smoothly and linked; stress “instead” and keep the other words short and light."
+    },
+    {
+      "id": "listen-line-23",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-23",
+      "listen": {
+        "lineIds": [
+          "line-23"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:wish",
+        "en:i",
+        "en:never",
+        "en:love",
+        "en:you"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "کاش هیچ‌وقت عاشقت نمی‌شدم",
+      "explanationEn": "I wish I had never loved you.",
+      "translationFa": "کاش هیچ‌وقت عاشقت نمی‌شدم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Wish"
+        },
+        {
+          "id": "part-2",
+          "text": "I"
+        },
+        {
+          "id": "part-3",
+          "text": "never"
+        },
+        {
+          "id": "part-4",
+          "text": "loved"
+        },
+        {
+          "id": "part-5",
+          "text": "you"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "X on"
+        },
+        {
+          "id": "extra-2",
+          "text": "I use"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-26",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-26",
+      "listen": {
+        "lineIds": [
+          "line-26"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:someone",
+        "en:else"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Someone else» یعنی «یه نفرِ دیگه»",
+      "explanationEn": "\"Someone else\" means \"Someone else.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "یه"
+        },
+        {
+          "id": "part-2",
+          "text": "نفرِ"
+        },
+        {
+          "id": "part-3",
+          "text": "دیگه"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "و از"
+        },
+        {
+          "id": "extra-2",
+          "text": "ما که"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-30",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-30",
+      "listen": {
+        "lineIds": [
+          "line-30"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:wait",
+        "en:outside",
+        "en:your",
+        "en:apartment"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Waited outside your apartment — دمِ درِ آپارتمانت وایسادم",
+      "explanationEn": "Waited outside your apartment — I waited outside your apartment.",
+      "context": "Waited outside your ____",
+      "translationFa": "دمِ درِ آپارتمانت وایسادم",
+      "accepted": [
+        "apartment"
+      ]
+    },
+    {
+      "id": "story-check-1",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "چرا مینا به مرکز رفت؟",
+      "promptEn": "Why did Mina go to the centre?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "برای کلاسِ نقاشیِ بزرگسالان",
+          "en": "For an adult drawing class"
+        },
+        {
+          "id": "o-2",
+          "fa": "برای عوض کردنِ خانه",
+          "en": "To move house"
+        },
+        {
+          "id": "o-3",
+          "fa": "برای خریدِ لباس",
+          "en": "To buy clothes"
+        },
+        {
+          "id": "o-4",
+          "fa": "برای دیدنِ فیلم",
+          "en": "To see a film"
+        }
+      ],
+      "correctId": "o-1",
+      "explanationFa": "او و برادرش به کلاسِ نقاشی رفتند.",
+      "explanationEn": "She and her brother attended a drawing class."
+    },
+    {
+      "id": "story-check-2",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "معلم از مینا خواست دربارهٔ چه حرف بزند؟",
+      "promptEn": "What did the teacher ask Mina to describe?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "مهمانیِ مدرسه",
+          "en": "A school party"
+        },
+        {
+          "id": "o-2",
+          "fa": "پنجرهٔ آشپزخانهٔ مادربزرگ",
+          "en": "Her grandmother’s kitchen window"
+        },
+        {
+          "id": "o-3",
+          "fa": "خریدِ خودرو",
+          "en": "Buying a car"
+        },
+        {
+          "id": "o-4",
+          "fa": "برنامهٔ سینما",
+          "en": "Cinema times"
+        }
+      ],
+      "correctId": "o-2",
+      "explanationFa": "توصیفِ پنجره خاطره را زنده کرد.",
+      "explanationEn": "Describing the window brought back a memory."
+    },
+    {
+      "id": "story-check-3",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "در پایان چه برای مینا مهم‌تر شد؟",
+      "promptEn": "What mattered more to Mina at the end?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "جوان‌تر دیده شدن",
+          "en": "Looking younger"
+        },
+        {
+          "id": "o-2",
+          "fa": "قضاوتِ دیگران",
+          "en": "Judging others"
+        },
+        {
+          "id": "o-3",
+          "fa": "ساختنِ چیزی",
+          "en": "Making something"
+        },
+        {
+          "id": "o-4",
+          "fa": "بردنِ مسابقه",
+          "en": "Winning a contest"
+        }
+      ],
+      "correctId": "o-3",
+      "explanationFa": "او ساختن را به ظاهرِ بی‌نقص ترجیح داد.",
+      "explanationEn": "She valued creating over looking perfect."
     }
   ],
   "highlights": {
@@ -10483,6 +11108,986 @@
         ],
         "scriptFa": "این سه خط رو با هم ببین. Someone else. Was I someone else? Now you are someone else. someone else یعنی کسِ دیگری، غیر از کسی که قبلاً گفته شد. و نکتهٔ گرامریش اینه که else بعد از someone می‌آد، نه قبلش. پس می‌گیم someone else، نه else someone. همین قاعده برای anyone، nothing، what و everywhere هم هست: anything else، nothing else، what else، everywhere else. مثال‌های تازه: Is there someone else یعنی کسی دیگه هم هست؟ یا Nothing else matters یعنی چیز دیگه‌ای مهم نیست. یا Do you want anything else یعنی چیز دیگه‌ای می‌خوای؟ ببین که در همه‌شون else آخر اومده. حالا چرا این خط سه بار تکرار شده؟ چون داره یه زنجیره می‌سازه: یه نفرِ دیگه، آیا من هم یه نفرِ دیگه بودم، حالا تو یه نفرِ دیگه شدی. و همین تکرار، حسِ گم شدنِ هویت رو می‌ده. اشتباه رایج فارسی‌زبان‌ها اینه که else رو با other قاطی می‌کنن. other قبل از اسم می‌آد: another person، other people. ولی else بعد از ضمیرهای نامعین می‌آد. پس نمی‌گیم someone other. یه نکتهٔ ظریف: someone else می‌تونه دربارهٔ رقیبِ عاطفی هم باشه، مثل خطِ اول این بند. و همین معنی، حسادتِ آهنگ رو می‌سازه. یه مثال سوم: Somebody else answered the phone یعنی یه نفرِ دیگه گوشی رو برداشت. اینجا هم else بعد از somebody اومده و همون قاعده رو نگه داشته. جمع‌بندی: else بعد از someone و nothing و what می‌آید و همیشه آخر می‌نشیند."
       }
+    ]
+  },
+  "gapFill": {
+    "version": 1,
+    "levels": {
+      "easy": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "different",
+            "something",
+            "thinkin'"
+          ]
+        },
+        {
+          "lineId": "line-2",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "draw",
+            "hate",
+            "have"
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "speak",
+            "never",
+            "girls"
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "never",
+            "We're",
+            "movie"
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "picture",
+            "Sharpie",
+            "younger"
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "speak",
+            "movie",
+            "young"
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "get",
+            "beg",
+            "Are"
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "think",
+            "leash",
+            "movie"
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "picture",
+            "Sharpie",
+            "reasons"
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            5
+          ],
+          "distractors": [
+            "wear",
+            "down",
+            "your"
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "movies",
+            "reason",
+            "hotter"
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "apartment",
+            "something",
+            "girlfriend"
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "move",
+            "hand",
+            "have"
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "Lookin'",
+            "Someone",
+            "Begging"
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "girl",
+            "down",
+            "have"
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "different",
+            "apartment",
+            "Pictures"
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "moved",
+            "drawn",
+            "leash"
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "thinkin'",
+            "Sharpie",
+            "something"
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "Sharpie",
+            "Begging",
+            "gettin'"
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            5
+          ],
+          "distractors": [
+            "leash",
+            "loved",
+            "speak"
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "Someone",
+            "reasons",
+            "Begging"
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "apartment",
+            "something",
+            "girlfriend"
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "tell",
+            "girl",
+            "were"
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "used to",
+            "picture",
+            "outside"
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "feel",
+            "have",
+            "hate"
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "younger",
+            "instead",
+            "used to"
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "used to",
+            "reasons",
+            "younger"
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "gettin'",
+            "reasons",
+            "younger"
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "instead",
+            "younger",
+            "Begging"
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "different",
+            "something",
+            "thinkin'"
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "tell",
+            "Wish",
+            "were"
+          ]
+        }
+      ],
+      "medium": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "different",
+            "something",
+            "Pictures"
+          ]
+        },
+        {
+          "lineId": "line-2",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "have",
+            "hate",
+            "draw"
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            1,
+            6
+          ],
+          "distractors": [
+            "love",
+            "were",
+            "look"
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            5,
+            6
+          ],
+          "distractors": [
+            "come",
+            "tell",
+            "were"
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "gettin'",
+            "Sharpie",
+            "instead"
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            3,
+            4
+          ],
+          "distractors": [
+            "your",
+            "used",
+            "were"
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            0,
+            2
+          ],
+          "distractors": [
+            "All",
+            "Are",
+            "get"
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            3,
+            6
+          ],
+          "distractors": [
+            "think",
+            "speak",
+            "young"
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "reasons",
+            "Lookin'",
+            "picture"
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            2,
+            5
+          ],
+          "distractors": [
+            "come",
+            "head",
+            "else"
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            2,
+            3
+          ],
+          "distractors": [
+            "else",
+            "wear",
+            "this"
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "Pictures",
+            "Begging",
+            "Someone"
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            0,
+            2
+          ],
+          "distractors": [
+            "look",
+            "than",
+            "what"
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "used to",
+            "Lookin'",
+            "Begging"
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            2,
+            3
+          ],
+          "distractors": [
+            "girlfriend",
+            "apartment",
+            "different"
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            0,
+            2
+          ],
+          "distractors": [
+            "younger",
+            "picture",
+            "gettin'"
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "used to",
+            "picture",
+            "Sharpie"
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            0,
+            5
+          ],
+          "distractors": [
+            "thinkin'",
+            "apartment",
+            "instead"
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            2,
+            5
+          ],
+          "distractors": [
+            "reasons",
+            "used to",
+            "outside"
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            2,
+            5
+          ],
+          "distractors": [
+            "dog",
+            "Now",
+            "beg"
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            0,
+            4
+          ],
+          "distractors": [
+            "hotter",
+            "myself",
+            "Waited"
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "Pictures",
+            "apartment",
+            "instead"
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            0,
+            2
+          ],
+          "distractors": [
+            "like",
+            "were",
+            "feel"
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "used to",
+            "reasons",
+            "outside"
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            2,
+            3
+          ],
+          "distractors": [
+            "girlfriend",
+            "apartment",
+            "something"
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "instead",
+            "Sharpie",
+            "Begging"
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "Sharpie",
+            "Begging",
+            "outside"
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            3,
+            4
+          ],
+          "distractors": [
+            "gettin'",
+            "Lookin'",
+            "used to"
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "reasons",
+            "used to",
+            "younger"
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "something",
+            "different",
+            "girlfriend"
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "tell",
+            "wear",
+            "head"
+          ]
+        }
+      ],
+      "hard": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            1,
+            3
+          ]
+        },
+        {
+          "lineId": "line-2",
+          "tokens": [
+            0,
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            1,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            0,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            0,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            0,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            1,
+            2,
+            4,
+            5
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            0,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            0
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            0
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            1,
+            3
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            0,
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  "echo": {
+    "version": 1,
+    "lineIds": [
+      "line-2",
+      "line-4",
+      "line-7",
+      "line-9",
+      "line-11",
+      "line-14",
+      "line-16",
+      "line-19",
+      "line-21",
+      "line-27"
     ]
   }
 }
