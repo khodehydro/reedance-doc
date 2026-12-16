@@ -10301,90 +10301,6 @@
       ]
     },
     {
-      "id": "story-problem",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "مشکلِ اصلیِ نادیا چه بود؟",
-      "promptEn": "What was Nadia’s main problem?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "نمی‌خواست کسی یاد بگیرد",
-          "en": "She did not want anyone to learn"
-        },
-        {
-          "id": "o-2",
-          "fa": "برنامه برای یک نفر بزرگ بود و تقسیمِ کار روشن نبود",
-          "en": "The plan was too big for one person and responsibilities were unclear"
-        },
-        {
-          "id": "o-3",
-          "fa": "مرکز هیچ اتاقی نداشت",
-          "en": "The center had no rooms"
-        }
-      ],
-      "correctId": "o-2",
-      "explanationFa": "درخواستِ روشن و انتخابِ کار برای هر داوطلب کمک می‌کند.",
-      "explanationEn": "Clear requests and task choices help."
-    },
-    {
-      "id": "story-help",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "نادیا از داوطلبان چه خواست؟",
-      "promptEn": "What did Nadia ask the volunteers to do?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "تا نیمه‌شب بیدار بمانند",
-          "en": "Stay awake until midnight"
-        },
-        {
-          "id": "o-2",
-          "fa": "کلاس را برای همیشه تعطیل کنند",
-          "en": "Close the class forever"
-        },
-        {
-          "id": "o-3",
-          "fa": "هر کدام یک کار انتخاب کنند",
-          "en": "Choose one task each"
-        }
-      ],
-      "correctId": "o-3",
-      "explanationFa": "او پیامِ روشن فرستاد و به هر نفر حق انتخاب داد.",
-      "explanationEn": "She sent a clear message and offered each person a choice."
-    },
-    {
-      "id": "story-ending",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "در پایان، چه چیزی در برنامهٔ بعدی فرق می‌کند؟",
-      "promptEn": "What changes in the next schedule?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "داوطلب دیگری وسایل را می‌شمارد و کارها مشترک‌اند",
-          "en": "Another volunteer counts supplies and tasks are shared"
-        },
-        {
-          "id": "o-2",
-          "fa": "نادیا همهٔ کارها را پنهانی انجام می‌دهد",
-          "en": "Nadia secretly does every task"
-        },
-        {
-          "id": "o-3",
-          "fa": "همهٔ نام‌ها حذف می‌شوند",
-          "en": "All names are removed"
-        }
-      ],
-      "correctId": "o-1",
-      "explanationFa": "برنامهٔ مشترک برای نامِ همه جا دارد.",
-      "explanationEn": "The shared schedule has room for everyone’s name."
-    },
-    {
       "id": "match-home",
       "type": "match",
       "skillFa": "تطبیق واژه",
@@ -10506,7 +10422,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "تو اما برام همون‌کارو نمی‌کنی، این انصاف نیست"
     },
     {
       "id": "order-claim",
@@ -10536,7 +10453,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "ادعاشم نمی‌کنم"
     },
     {
       "id": "order-beg",
@@ -10566,7 +10484,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "قرار نیست برات التماس کنم"
     },
     {
       "id": "order-know",
@@ -10596,7 +10515,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "نمی‌دونستی پیدا کردنم سخته؟ پیدا کردن، سخته پیدا کردن"
     },
     {
       "id": "type-rare",
@@ -10769,6 +10689,699 @@
       "relatedLexemeIds": [
         "en:fair"
       ]
+    },
+    {
+      "id": "listen-line-5",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-5",
+      "listen": {
+        "lineIds": [
+          "line-5"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:see",
+        "en:us",
+        "en:get",
+        "en:old"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "داشتم می‌دیدم چطور با هم پیر می‌شیم، پیرتر",
+      "explanationEn": "I was picturing us growing old together; older.",
+      "translationFa": "داشتم می‌دیدم چطور با هم پیر می‌شیم، پیرتر",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Saw"
+        },
+        {
+          "id": "part-2",
+          "text": "us"
+        },
+        {
+          "id": "part-3",
+          "text": "gettin'"
+        },
+        {
+          "id": "part-4",
+          "text": "older"
+        },
+        {
+          "id": "part-5",
+          "text": "Older"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "and I"
+        },
+        {
+          "id": "extra-2",
+          "text": "But I"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-11",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-11",
+      "listen": {
+        "lineIds": [
+          "line-11"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:it",
+        "en:feel",
+        "en:like",
+        "en:you",
+        "en:do",
+        "en:care"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«It feels like you don't care» یعنی «حسش اینه که برات مهم نیستم»",
+      "explanationEn": "\"It feels like you don't care\" means \"It feels as though you do not care.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "حسش"
+        },
+        {
+          "id": "part-2",
+          "text": "اینه"
+        },
+        {
+          "id": "part-3",
+          "text": "که"
+        },
+        {
+          "id": "part-4",
+          "text": "برات"
+        },
+        {
+          "id": "part-5",
+          "text": "مهم"
+        },
+        {
+          "id": "part-6",
+          "text": "نیستم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "و تو"
+        },
+        {
+          "id": "extra-2",
+          "text": "من و"
+        }
+      ]
+    },
+    {
+      "id": "say-line-12",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "Why don't you recognize I'm so rare?",
+      "minScore": 70,
+      "lineId": "line-12",
+      "relatedLexemeIds": [
+        "en:why",
+        "en:do",
+        "en:you",
+        "en:recognize",
+        "en:be",
+        "en:so",
+        "en:rare"
+      ],
+      "translationFa": "چرا نمی‌فهمی من یه چیز خاصم؟",
+      "explanationFa": "شکل مخفف «don't» را سریع و پیوسته بگو؛ صدای حرف دوم کم شنیده می‌شود و تکیه روی واژهٔ مهم جمله است.",
+      "explanationEn": "Say the contraction “don't” quickly and linked; the second sound is barely heard and the stress falls on the key word."
+    },
+    {
+      "id": "dictation-line-18",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-18",
+      "listen": {
+        "lineIds": [
+          "line-18"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:and",
+        "en:will",
+        "en:bet",
+        "en:there",
+        "en:somebody",
+        "en:else",
+        "en:out"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "And I'll bet there's somebody else out there — و شرط می‌بندم یه نفر یه جایی هست",
+      "explanationEn": "And I'll bet there's somebody else out there — And I'd bet there is somebody out there",
+      "context": "And I'll ____ there's somebody else out there",
+      "translationFa": "و شرط می‌بندم یه نفر یه جایی هست",
+      "accepted": [
+        "bet"
+      ]
+    },
+    {
+      "id": "word-reason",
+      "type": "choice",
+      "skillFa": "درک واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «reason» در این خط چیست؟",
+      "promptEn": "What does “reason” mean in this line?",
+      "context": "Don't make me count up all the reasons to stay with you",
+      "lineId": "line-22",
+      "relatedLexemeIds": [
+        "en:reason"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "fa": "دلیل",
+          "en": "an explanation or cause"
+        },
+        {
+          "id": "b",
+          "fa": "گریه کردن",
+          "en": "shed tears"
+        },
+        {
+          "id": "c",
+          "fa": "دقیقاً، در right now: همین حالا",
+          "en": "exactly"
+        },
+        {
+          "id": "d",
+          "fa": "عزیزم، نیز نوزاد",
+          "en": "affectionate address"
+        }
+      ],
+      "correctId": "a",
+      "explanationFa": "در این خط «reason» یعنی «دلیل». «گریه کردن» معنی واژهٔ «cry» است.",
+      "explanationEn": "In this line “reason” means “an explanation or cause”. “shed tears” is the meaning of “cry”."
+    },
+    {
+      "id": "listen-line-25",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-25",
+      "listen": {
+        "lineIds": [
+          "line-25"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:see",
+        "en:us",
+        "en:get",
+        "en:old",
+        "en:oh"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "داشتم می‌دیدم چطور با هم پیر می‌شیم، اوه",
+      "explanationEn": "I pictured us growing older together; oh.",
+      "translationFa": "داشتم می‌دیدم چطور با هم پیر می‌شیم، اوه",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Saw"
+        },
+        {
+          "id": "part-2",
+          "text": "us"
+        },
+        {
+          "id": "part-3",
+          "text": "gettin'"
+        },
+        {
+          "id": "part-4",
+          "text": "older"
+        },
+        {
+          "id": "part-5",
+          "text": "Oh"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "ah So"
+        },
+        {
+          "id": "extra-2",
+          "text": "and I"
+        }
+      ]
+    },
+    {
+      "id": "say-line-30",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "Baby, right now it feels like What?",
+      "minScore": 70,
+      "lineId": "line-30",
+      "relatedLexemeIds": [
+        "en:baby",
+        "en:right",
+        "en:now",
+        "en:it",
+        "en:feel",
+        "en:like",
+        "en:what"
+      ],
+      "translationFa": "عزیزم، الان حسش اینه که... چی؟",
+      "explanationFa": "جمله را روان و پیوسته بگو؛ تکیه روی «Baby,» است و بقیهٔ واژه‌ها کوتاه و نرم می‌آیند.",
+      "explanationEn": "Say the line smoothly and linked; stress “Baby,” and keep the other words short and light."
+    },
+    {
+      "id": "listen-fa-line-32",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-32",
+      "listen": {
+        "lineIds": [
+          "line-32"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:why",
+        "en:do",
+        "en:you",
+        "en:recognize",
+        "en:be",
+        "en:so",
+        "en:rare"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Why don't you recognize I'm so rare? I'm so rare» یعنی «چرا نمی‌فهمی من یه چیز خاصم؟ من یه چیز خاصم»",
+      "explanationEn": "\"Why don't you recognize I'm so rare? I'm so rare\" means \"Why do you not recognize that I am uniquely valuable? I am uniquely valuable.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "چرا"
+        },
+        {
+          "id": "part-2",
+          "text": "نمی‌فهمی"
+        },
+        {
+          "id": "part-3",
+          "text": "من"
+        },
+        {
+          "id": "part-4",
+          "text": "یه"
+        },
+        {
+          "id": "part-5",
+          "text": "چیز"
+        },
+        {
+          "id": "part-6",
+          "text": "خاصم؟"
+        },
+        {
+          "id": "part-7",
+          "text": "من"
+        },
+        {
+          "id": "part-8",
+          "text": "یه"
+        },
+        {
+          "id": "part-9",
+          "text": "چیز"
+        },
+        {
+          "id": "part-10",
+          "text": "خاصم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "من و"
+        },
+        {
+          "id": "extra-2",
+          "text": "و تو"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-38",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-38",
+      "listen": {
+        "lineIds": [
+          "line-38"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:and",
+        "en:will",
+        "en:bet",
+        "en:there",
+        "en:somebody",
+        "en:else",
+        "en:out"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "And I'll bet there's somebody else out there — و شرط می‌بندم یه نفر یه جایی هست",
+      "explanationEn": "And I'll bet there's somebody else out there — And I am confident somebody else is out there",
+      "context": "And I'll ____ there's somebody else out there",
+      "translationFa": "و شرط می‌بندم یه نفر یه جایی هست",
+      "accepted": [
+        "bet"
+      ]
+    },
+    {
+      "id": "word-enough",
+      "type": "choice",
+      "skillFa": "درک واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «enough» در این خط چیست؟",
+      "promptEn": "What does “enough” mean in this line?",
+      "context": "Not getting enough from you No-oh",
+      "lineId": "line-43",
+      "relatedLexemeIds": [
+        "en:enough"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "fa": "موفق شدن، به نتیجه رسیدن",
+          "en": "achieve an aim"
+        },
+        {
+          "id": "b",
+          "fa": "کافی، به قدر کافی",
+          "en": "sufficient"
+        },
+        {
+          "id": "c",
+          "fa": "در، در حالتِ",
+          "en": "inside"
+        },
+        {
+          "id": "d",
+          "fa": "این‌قدر، خیلی",
+          "en": "to such a degree"
+        }
+      ],
+      "correctId": "b",
+      "explanationFa": "در این خط «enough» یعنی «کافی، به قدر کافی». «موفق شدن، به نتیجه رسیدن» معنی واژهٔ «succeed» است.",
+      "explanationEn": "In this line “enough” means “sufficient”. “achieve an aim” is the meaning of “succeed”."
+    },
+    {
+      "id": "listen-line-45",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-45",
+      "listen": {
+        "lineIds": [
+          "line-45"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:see",
+        "en:us",
+        "en:get",
+        "en:old"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "داشتم می‌دیدم چطور با هم پیر می‌شیم",
+      "explanationEn": "I pictured us growing older together.",
+      "translationFa": "داشتم می‌دیدم چطور با هم پیر می‌شیم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Saw"
+        },
+        {
+          "id": "part-2",
+          "text": "us"
+        },
+        {
+          "id": "part-3",
+          "text": "gettin'"
+        },
+        {
+          "id": "part-4",
+          "text": "older"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "ah So"
+        },
+        {
+          "id": "extra-2",
+          "text": "and I"
+        }
+      ]
+    },
+    {
+      "id": "say-line-51",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "It feels like you don't care You don't care",
+      "minScore": 70,
+      "lineId": "line-51",
+      "relatedLexemeIds": [
+        "en:it",
+        "en:feel",
+        "en:like",
+        "en:you",
+        "en:do",
+        "en:care"
+      ],
+      "translationFa": "حسش اینه که برات مهم نیستم، برات مهم نیستم",
+      "explanationFa": "شکل مخفف «don't» را سریع و پیوسته بگو؛ صدای حرف دوم کم شنیده می‌شود و تکیه روی واژهٔ مهم جمله است.",
+      "explanationEn": "Say the contraction “don't” quickly and linked; the second sound is barely heard and the stress falls on the key word."
+    },
+    {
+      "id": "listen-fa-line-52",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-52",
+      "listen": {
+        "lineIds": [
+          "line-52"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:why",
+        "en:do",
+        "en:you",
+        "en:recognize",
+        "en:be",
+        "en:so",
+        "en:rare"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Why don't you recognize I'm so rare? So rare» یعنی «چرا نمی‌فهمی من یه چیز خاصم؟ یه چیز خاص»",
+      "explanationEn": "\"Why don't you recognize I'm so rare? So rare\" means \"Why do you not recognize that I am uniquely valuable? So rare.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "چرا"
+        },
+        {
+          "id": "part-2",
+          "text": "نمی‌فهمی"
+        },
+        {
+          "id": "part-3",
+          "text": "من"
+        },
+        {
+          "id": "part-4",
+          "text": "یه"
+        },
+        {
+          "id": "part-5",
+          "text": "چیز"
+        },
+        {
+          "id": "part-6",
+          "text": "خاصم؟"
+        },
+        {
+          "id": "part-7",
+          "text": "یه"
+        },
+        {
+          "id": "part-8",
+          "text": "چیز"
+        },
+        {
+          "id": "part-9",
+          "text": "خاص"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "من و"
+        },
+        {
+          "id": "extra-2",
+          "text": "و تو"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-58",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-58",
+      "listen": {
+        "lineIds": [
+          "line-58"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:and",
+        "en:will",
+        "en:bet",
+        "en:there",
+        "en:somebody",
+        "en:else",
+        "en:out"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "And I'll bet there's somebody else out there — و شرط می‌بندم یه نفر یه جایی هست",
+      "explanationEn": "And I'll bet there's somebody else out there — And I am confident somebody else is out there",
+      "context": "And I'll ____ there's somebody else out there",
+      "translationFa": "و شرط می‌بندم یه نفر یه جایی هست",
+      "accepted": [
+        "bet"
+      ]
+    },
+    {
+      "id": "story-problem",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "مشکلِ اصلیِ نادیا چه بود؟",
+      "promptEn": "What was Nadia’s main problem?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "نمی‌خواست کسی یاد بگیرد",
+          "en": "She did not want anyone to learn"
+        },
+        {
+          "id": "o-2",
+          "fa": "برنامه برای یک نفر بزرگ بود و تقسیمِ کار روشن نبود",
+          "en": "The plan was too big for one person and responsibilities were unclear"
+        },
+        {
+          "id": "o-3",
+          "fa": "مرکز هیچ اتاقی نداشت",
+          "en": "The center had no rooms"
+        }
+      ],
+      "correctId": "o-2",
+      "explanationFa": "درخواستِ روشن و انتخابِ کار برای هر داوطلب کمک می‌کند.",
+      "explanationEn": "Clear requests and task choices help."
+    },
+    {
+      "id": "story-help",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "نادیا از داوطلبان چه خواست؟",
+      "promptEn": "What did Nadia ask the volunteers to do?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "تا نیمه‌شب بیدار بمانند",
+          "en": "Stay awake until midnight"
+        },
+        {
+          "id": "o-2",
+          "fa": "کلاس را برای همیشه تعطیل کنند",
+          "en": "Close the class forever"
+        },
+        {
+          "id": "o-3",
+          "fa": "هر کدام یک کار انتخاب کنند",
+          "en": "Choose one task each"
+        }
+      ],
+      "correctId": "o-3",
+      "explanationFa": "او پیامِ روشن فرستاد و به هر نفر حق انتخاب داد.",
+      "explanationEn": "She sent a clear message and offered each person a choice."
+    },
+    {
+      "id": "story-ending",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "در پایان، چه چیزی در برنامهٔ بعدی فرق می‌کند؟",
+      "promptEn": "What changes in the next schedule?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "داوطلب دیگری وسایل را می‌شمارد و کارها مشترک‌اند",
+          "en": "Another volunteer counts supplies and tasks are shared"
+        },
+        {
+          "id": "o-2",
+          "fa": "نادیا همهٔ کارها را پنهانی انجام می‌دهد",
+          "en": "Nadia secretly does every task"
+        },
+        {
+          "id": "o-3",
+          "fa": "همهٔ نام‌ها حذف می‌شوند",
+          "en": "All names are removed"
+        }
+      ],
+      "correctId": "o-1",
+      "explanationFa": "برنامهٔ مشترک برای نامِ همه جا دارد.",
+      "explanationEn": "The shared schedule has room for everyone’s name."
     }
   ],
   "highlights": {
@@ -14054,6 +14667,1898 @@
         ],
         "scriptFa": "دو خط از این آهنگ رو با هم ببینیم. Don't make me count up all the reasons. و بعد I'm not gonna let you make me cry. هر دو خط یه ساختار مشترک دارن و همون ساختار، نکته‌ی اصلیه: فعل + مفعول + فعلِ دوم، بدون to. make یعنی کسی رو وادار کردن یا باعث شدن که کاری بکنه. پس Don't make me count یعنی مجبورم نکن بشمرم. let یعنی اجازه دادن. I'm not gonna let you make me cry یعنی نمی‌ذارم کاری کنی که گریه‌ام بگیره. دقت کن چه کسی گریه می‌کنه. خواننده گریه می‌کنه، ولی اون اجازه نمی‌ده. پس make me cry یعنی باعث شدن که من گریه کنم؛ فاعلِ گریه منم. این دقیقاً جایی‌ست که خیلی‌ها اشتباه می‌کنن و فکر می‌کنن معنی‌اش اینه که طرف گریه می‌کنه. چند مثال تازه: مجبورم نکن انتخاب کنم. Don't make me choose. بذار اول توضیح بدم. Let me explain first. یا اون کاری کرد که من بخندم. She made me laugh. همهٔ این‌ها بدون to هستن. اما اگه فعل به جای make یا let چیز دیگری باشه، to برمی‌گرده. مثلاً I want you to come. اینجا to لازمه، چون want با make و let فرق داره. اشتباه رایج فارسی‌زبان‌ها همینه: I made him to go یا I want that you come. هر دو غلط‌اند. قاعده رو این‌طور یاد بگیر: make و let برهنهٔ فعل رو می‌گیرن، بقیه to می‌خوان. یه نکتهٔ ظریف هم توی خط اول هست. count up یعنی یکی‌یکی شمردن، نه فقط شمردن. همون up حسِ جمع‌کردن و کامل شمردن رو می‌رسونه؛ مثل add up. پس Don't make me count up all the reasons یعنی مجبورم نکن همهٔ دلیل‌ها رو یکی‌یکی بشمرم. جمع‌بندی: make اجبار است و let اجازه، و هر دو فعل بعدی رو بدون to می‌گیرن."
       }
+    ]
+  },
+  "gapFill": {
+    "version": 1,
+    "levels": {
+      "easy": [
+        {
+          "lineId": "line-2",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "special",
+            "Waiting",
+            "gettin'"
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "You've",
+            "reason",
+            "that's"
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "older",
+            "claim",
+            "No-oh"
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "toaster",
+            "there's",
+            "succeed"
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "getting",
+            "distant",
+            "succeed"
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "recognize",
+            "claiming",
+            "upstairs"
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "toaster",
+            "reasons",
+            "there's"
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "reason",
+            "Didn't",
+            "enough"
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "Don't",
+            "older",
+            "gonna"
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "count",
+            "ah-ah",
+            "older"
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "ambitions",
+            "upstairs",
+            "claiming"
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "enough",
+            "You've",
+            "Didn't"
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            7,
+            9
+          ],
+          "distractors": [
+            "lately",
+            "enough",
+            "reason"
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "toast",
+            "gonna",
+            "ah-ah"
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "somebody",
+            "ambition",
+            "upstairs"
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            5
+          ],
+          "distractors": [
+            "succeed",
+            "Burnin'",
+            "there's"
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "beg",
+            "nah",
+            "the"
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "were",
+            "I'll",
+            "know"
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "even",
+            "hard",
+            "been"
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            3,
+            7
+          ],
+          "distractors": [
+            "claim",
+            "right",
+            "No-oh"
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "enough",
+            "lately",
+            "that's"
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "recognize",
+            "ambitions",
+            "ambition"
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "toaster",
+            "reasons",
+            "Burnin'"
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "succeed",
+            "there's",
+            "distant"
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "recognize",
+            "claiming",
+            "ambition"
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "gettin'",
+            "reasons",
+            "succeed"
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "You've",
+            "Always",
+            "lately"
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "count",
+            "claim",
+            "ah-ah"
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "wanna",
+            "No-oh",
+            "right"
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            3,
+            6
+          ],
+          "distractors": [
+            "ambitions",
+            "succeeding",
+            "ambition"
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "that's",
+            "reason",
+            "enough"
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            7,
+            9
+          ],
+          "distractors": [
+            "Always",
+            "reason",
+            "enough"
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "right",
+            "Ah-ha",
+            "feels"
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "upstairs",
+            "somebody",
+            "ambition"
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            5
+          ],
+          "distractors": [
+            "succeed",
+            "reasons",
+            "distant"
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "Why",
+            "beg",
+            "let"
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "fair",
+            "from",
+            "been"
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "find",
+            "stay",
+            "tell"
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "count",
+            "Don't",
+            "claim"
+          ]
+        },
+        {
+          "lineId": "line-42",
+          "tokens": [
+            2,
+            5
+          ],
+          "distractors": [
+            "older",
+            "Ah-ha",
+            "right"
+          ]
+        },
+        {
+          "lineId": "line-43",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "that's",
+            "Didn't",
+            "Always"
+          ]
+        },
+        {
+          "lineId": "line-44",
+          "tokens": [
+            0,
+            2
+          ],
+          "distractors": [
+            "enough",
+            "reason",
+            "lately"
+          ]
+        },
+        {
+          "lineId": "line-45",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "toaster",
+            "there's",
+            "succeed"
+          ]
+        },
+        {
+          "lineId": "line-46",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "getting",
+            "distant",
+            "succeed"
+          ]
+        },
+        {
+          "lineId": "line-47",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "recognize",
+            "claiming",
+            "upstairs"
+          ]
+        },
+        {
+          "lineId": "line-48",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "toaster",
+            "reasons",
+            "there's"
+          ]
+        },
+        {
+          "lineId": "line-49",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "enough",
+            "Always",
+            "You've"
+          ]
+        },
+        {
+          "lineId": "line-50",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "ah-ah",
+            "toast",
+            "there"
+          ]
+        },
+        {
+          "lineId": "line-51",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "claim",
+            "toast",
+            "ah-ah"
+          ]
+        },
+        {
+          "lineId": "line-52",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "ambitions",
+            "upstairs",
+            "ambition"
+          ]
+        },
+        {
+          "lineId": "line-53",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "lately",
+            "You've",
+            "reason"
+          ]
+        },
+        {
+          "lineId": "line-54",
+          "tokens": [
+            7,
+            11
+          ],
+          "distractors": [
+            "lately",
+            "enough",
+            "You've"
+          ]
+        },
+        {
+          "lineId": "line-55",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "feels",
+            "wanna",
+            "older"
+          ]
+        },
+        {
+          "lineId": "line-56",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "ambition",
+            "somebody",
+            "upstairs"
+          ]
+        },
+        {
+          "lineId": "line-57",
+          "tokens": [
+            5
+          ],
+          "distractors": [
+            "Waiting",
+            "reasons",
+            "Burnin'"
+          ]
+        },
+        {
+          "lineId": "line-58",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "the",
+            "cry",
+            "But"
+          ]
+        },
+        {
+          "lineId": "line-59",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "were",
+            "been",
+            "from"
+          ]
+        },
+        {
+          "lineId": "line-60",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "know",
+            "else",
+            "fair"
+          ]
+        },
+        {
+          "lineId": "line-61",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "fair",
+            "wait",
+            "want"
+          ]
+        }
+      ],
+      "medium": [
+        {
+          "lineId": "line-2",
+          "tokens": [
+            3,
+            6
+          ],
+          "distractors": [
+            "toaster",
+            "succeed",
+            "getting"
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "Didn't",
+            "enough",
+            "You've"
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            0,
+            2
+          ],
+          "distractors": [
+            "toast",
+            "count",
+            "there"
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            2,
+            3
+          ],
+          "distractors": [
+            "Burnin'",
+            "distant",
+            "toaster"
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            0,
+            4
+          ],
+          "distractors": [
+            "getting",
+            "there's",
+            "distant"
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "recognize",
+            "succeeding",
+            "somebody"
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            0,
+            4
+          ],
+          "distractors": [
+            "reasons",
+            "gettin'",
+            "there's"
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            3,
+            6
+          ],
+          "distractors": [
+            "Baby",
+            "I'll",
+            "burn"
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "there",
+            "count",
+            "wanna"
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "older",
+            "count",
+            "toast"
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            3,
+            6
+          ],
+          "distractors": [
+            "ambitions",
+            "claiming",
+            "upstairs"
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "lately",
+            "Didn't",
+            "enough"
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            1,
+            7,
+            9
+          ],
+          "distractors": [
+            "claim",
+            "right",
+            "Ah-ha"
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "toast",
+            "there",
+            "claim"
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "somebody",
+            "ambition",
+            "upstairs"
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            5,
+            7
+          ],
+          "distractors": [
+            "getting",
+            "Burnin'",
+            "toaster"
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "beg",
+            "you",
+            "get"
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "find",
+            "have",
+            "that"
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            3,
+            4
+          ],
+          "distractors": [
+            "that",
+            "will",
+            "find"
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            0,
+            1,
+            3,
+            7
+          ],
+          "distractors": [
+            "toast",
+            "older",
+            "right"
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "You've",
+            "Always",
+            "lately"
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            0,
+            6
+          ],
+          "distractors": [
+            "Saw",
+            "the",
+            "cry"
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "special",
+            "Waiting",
+            "distant"
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            0,
+            4
+          ],
+          "distractors": [
+            "getting",
+            "distant",
+            "succeed"
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "recognize",
+            "upstairs",
+            "succeeding"
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            0,
+            4
+          ],
+          "distractors": [
+            "gettin'",
+            "toaster",
+            "there's"
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            3,
+            6
+          ],
+          "distractors": [
+            "rare",
+            "call",
+            "care"
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "claim",
+            "No-oh",
+            "older"
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "older",
+            "No-oh",
+            "count"
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            3,
+            6,
+            9
+          ],
+          "distractors": [
+            "ambitions",
+            "succeeding",
+            "ambition"
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "enough",
+            "reason",
+            "Didn't"
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            1,
+            7,
+            9
+          ],
+          "distractors": [
+            "toast",
+            "ah-ah",
+            "Ah-ha"
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "wanna",
+            "claim",
+            "Ah-ha"
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "ambition",
+            "somebody",
+            "upstairs"
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            5,
+            7
+          ],
+          "distractors": [
+            "there's",
+            "getting",
+            "distant"
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "But",
+            "all",
+            "see"
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "from",
+            "same",
+            "will"
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            3,
+            4
+          ],
+          "distractors": [
+            "even",
+            "call",
+            "want"
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "the",
+            "nah",
+            "bet"
+          ]
+        },
+        {
+          "lineId": "line-42",
+          "tokens": [
+            1,
+            2,
+            5,
+            11
+          ],
+          "distractors": [
+            "for",
+            "act",
+            "all"
+          ]
+        },
+        {
+          "lineId": "line-43",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "Waiting",
+            "distant",
+            "there's"
+          ]
+        },
+        {
+          "lineId": "line-44",
+          "tokens": [
+            0,
+            2,
+            4
+          ],
+          "distractors": [
+            "lately",
+            "reason",
+            "that's"
+          ]
+        },
+        {
+          "lineId": "line-45",
+          "tokens": [
+            2
+          ],
+          "distractors": [
+            "Burnin'",
+            "distant",
+            "toaster"
+          ]
+        },
+        {
+          "lineId": "line-46",
+          "tokens": [
+            0,
+            4
+          ],
+          "distractors": [
+            "getting",
+            "there's",
+            "distant"
+          ]
+        },
+        {
+          "lineId": "line-47",
+          "tokens": [
+            1,
+            2
+          ],
+          "distractors": [
+            "recognize",
+            "succeeding",
+            "upstairs"
+          ]
+        },
+        {
+          "lineId": "line-48",
+          "tokens": [
+            0,
+            4
+          ],
+          "distractors": [
+            "there's",
+            "succeed",
+            "getting"
+          ]
+        },
+        {
+          "lineId": "line-49",
+          "tokens": [
+            3,
+            6
+          ],
+          "distractors": [
+            "hard",
+            "else",
+            "have"
+          ]
+        },
+        {
+          "lineId": "line-50",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "ah-ah",
+            "older",
+            "wanna"
+          ]
+        },
+        {
+          "lineId": "line-51",
+          "tokens": [
+            1,
+            5,
+            8
+          ],
+          "distractors": [
+            "wanna",
+            "No-oh",
+            "Ah-ha"
+          ]
+        },
+        {
+          "lineId": "line-52",
+          "tokens": [
+            3,
+            6,
+            8
+          ],
+          "distractors": [
+            "ambitions",
+            "succeeding",
+            "ambition"
+          ]
+        },
+        {
+          "lineId": "line-53",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "reason",
+            "enough",
+            "that's"
+          ]
+        },
+        {
+          "lineId": "line-54",
+          "tokens": [
+            1,
+            7,
+            8,
+            11
+          ],
+          "distractors": [
+            "Ah-ha",
+            "ah-ah",
+            "right"
+          ]
+        },
+        {
+          "lineId": "line-55",
+          "tokens": [
+            1,
+            2,
+            6
+          ],
+          "distractors": [
+            "feels",
+            "claim",
+            "there"
+          ]
+        },
+        {
+          "lineId": "line-56",
+          "tokens": [
+            2,
+            6
+          ],
+          "distractors": [
+            "upstairs",
+            "ambition",
+            "somebody"
+          ]
+        },
+        {
+          "lineId": "line-57",
+          "tokens": [
+            5,
+            7
+          ],
+          "distractors": [
+            "gettin'",
+            "there's",
+            "succeed"
+          ]
+        },
+        {
+          "lineId": "line-58",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "old",
+            "for",
+            "act"
+          ]
+        },
+        {
+          "lineId": "line-59",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "high",
+            "stay",
+            "make"
+          ]
+        },
+        {
+          "lineId": "line-60",
+          "tokens": [
+            3,
+            4
+          ],
+          "distractors": [
+            "high",
+            "stay",
+            "from"
+          ]
+        },
+        {
+          "lineId": "line-61",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "tell",
+            "from",
+            "What"
+          ]
+        }
+      ],
+      "hard": [
+        {
+          "lineId": "line-2",
+          "tokens": [
+            0,
+            1,
+            3,
+            6
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            1
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            0,
+            4,
+            5
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            0,
+            1,
+            3,
+            6
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            0,
+            1,
+            3,
+            6
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            0
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            0,
+            1,
+            4,
+            7,
+            9
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            2,
+            3,
+            5,
+            7
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            2,
+            3,
+            4,
+            7
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            0,
+            1,
+            3,
+            7,
+            9,
+            10
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            1
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            0,
+            1,
+            2,
+            6
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            1,
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            0,
+            4,
+            5
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            0,
+            1,
+            3,
+            6
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            0,
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            0,
+            1,
+            3,
+            6,
+            9
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            0
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            0,
+            1,
+            4,
+            7,
+            9
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            2,
+            3,
+            5,
+            7
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            2,
+            3,
+            4,
+            7
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-42",
+          "tokens": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            11
+          ]
+        },
+        {
+          "lineId": "line-43",
+          "tokens": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-44",
+          "tokens": [
+            0,
+            2,
+            4,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "lineId": "line-45",
+          "tokens": [
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-46",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-47",
+          "tokens": [
+            1,
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-48",
+          "tokens": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-49",
+          "tokens": [
+            0,
+            1,
+            3,
+            6
+          ]
+        },
+        {
+          "lineId": "line-50",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-51",
+          "tokens": [
+            1,
+            2,
+            4,
+            5,
+            8
+          ]
+        },
+        {
+          "lineId": "line-52",
+          "tokens": [
+            0,
+            1,
+            3,
+            6,
+            8
+          ]
+        },
+        {
+          "lineId": "line-53",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-54",
+          "tokens": [
+            0,
+            1,
+            4,
+            7,
+            8,
+            11
+          ]
+        },
+        {
+          "lineId": "line-55",
+          "tokens": [
+            1,
+            2,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "lineId": "line-56",
+          "tokens": [
+            1,
+            2,
+            5,
+            6
+          ]
+        },
+        {
+          "lineId": "line-57",
+          "tokens": [
+            2,
+            3,
+            5,
+            7
+          ]
+        },
+        {
+          "lineId": "line-58",
+          "tokens": [
+            2,
+            3,
+            4,
+            7
+          ]
+        },
+        {
+          "lineId": "line-59",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-60",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-61",
+          "tokens": [
+            3
+          ]
+        }
+      ]
+    }
+  },
+  "echo": {
+    "version": 1,
+    "lineIds": [
+      "line-4",
+      "line-8",
+      "line-12",
+      "line-16",
+      "line-20",
+      "line-25",
+      "line-30",
+      "line-43",
+      "line-51",
+      "line-55"
     ]
   }
 }
