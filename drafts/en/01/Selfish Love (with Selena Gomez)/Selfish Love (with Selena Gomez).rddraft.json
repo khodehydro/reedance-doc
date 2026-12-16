@@ -4960,105 +4960,6 @@
       ]
     },
     {
-      "id": "story-check-1",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "سارا ابتدا به چه حسادت کرد؟",
-      "promptEn": "What initially made Sara jealous?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "ایده‌های تازهٔ دانشجو",
-          "en": "The student’s fresh ideas"
-        },
-        {
-          "id": "o-2",
-          "fa": "خودروی همسایه",
-          "en": "A neighbour’s car"
-        },
-        {
-          "id": "o-3",
-          "fa": "تعطیلاتِ برادرش",
-          "en": "Her brother’s holiday"
-        },
-        {
-          "id": "o-4",
-          "fa": "کتابخانهٔ مدرسه",
-          "en": "A school library"
-        }
-      ],
-      "correctId": "o-1",
-      "explanationFa": "سارا به ایده‌های تازهٔ ویترین حسادت کرد.",
-      "explanationEn": "She envied the fresh display ideas."
-    },
-    {
-      "id": "story-check-2",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "چرا برادرش زمانی مدام کتاب پیشنهاد می‌داد؟",
-      "promptEn": "Why had her brother once kept recommending books?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "برای خالی کردنِ مغازه",
-          "en": "To empty the shop"
-        },
-        {
-          "id": "o-2",
-          "fa": "برای ادامهٔ حرف با مشتریِ موردعلاقه‌اش",
-          "en": "To keep talking with a customer he liked"
-        },
-        {
-          "id": "o-3",
-          "fa": "برای بستنِ پنجره",
-          "en": "To close the window"
-        },
-        {
-          "id": "o-4",
-          "fa": "برای تمرینِ نوشتن",
-          "en": "To practise writing"
-        }
-      ],
-      "correctId": "o-2",
-      "explanationFa": "او به یکی از مشتریان دل‌باختگیِ گذرایی داشت.",
-      "explanationEn": "He had a crush on a customer."
-    },
-    {
-      "id": "story-check-3",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "راه‌حلِ نهایی چه بود؟",
-      "promptEn": "What was the eventual solution?",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "بستنِ فروشگاه",
-          "en": "Closing the shop"
-        },
-        {
-          "id": "o-2",
-          "fa": "کنار گذاشتنِ سارا",
-          "en": "Excluding Sara"
-        },
-        {
-          "id": "o-3",
-          "fa": "ساختنِ ویترین با تقسیمِ کار",
-          "en": "Sharing tasks on a display"
-        },
-        {
-          "id": "o-4",
-          "fa": "رد کردنِ هر ایده",
-          "en": "Rejecting every idea"
-        }
-      ],
-      "correctId": "o-3",
-      "explanationFa": "سارا، دانشجو و برادرش کارها را تقسیم کردند.",
-      "explanationEn": "Sara, the student and her brother shared the tasks."
-    },
-    {
       "id": "gap-1",
       "type": "typing",
       "skillFa": "تکمیل واژه",
@@ -5140,7 +5041,8 @@
         "c-3",
         "c-1",
         "c-2"
-      ]
+      ],
+      "translationFa": "خودت می‌دونی به هم اعتماد داریم"
     },
     {
       "id": "order-2",
@@ -5170,7 +5072,8 @@
         "c-3",
         "c-1",
         "c-2"
-      ]
+      ],
+      "translationFa": "بعد این همه مدت، هنوز همون عشقِ خودخواهانه رو داریم"
     },
     {
       "id": "context-1",
@@ -5440,6 +5343,697 @@
       "relatedLexemeIds": [
         "en:like"
       ]
+    },
+    {
+      "id": "listen-line-6",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-6",
+      "listen": {
+        "lineIds": [
+          "line-6"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:just",
+        "en:a",
+        "en:little",
+        "en:crush",
+        "en:get",
+        "en:me",
+        "en:over",
+        "en:here",
+        "en:think"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "فقط یه دل‌باختگیِ کوچیکه، منو انداخته به فکر کردن",
+      "explanationEn": "Just a small crush; it has me here wondering.",
+      "translationFa": "فقط یه دل‌باختگیِ کوچیکه، منو انداخته به فکر کردن",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Just"
+        },
+        {
+          "id": "part-2",
+          "text": "a"
+        },
+        {
+          "id": "part-3",
+          "text": "little"
+        },
+        {
+          "id": "part-4",
+          "text": "crush,"
+        },
+        {
+          "id": "part-5",
+          "text": "got"
+        },
+        {
+          "id": "part-6",
+          "text": "me"
+        },
+        {
+          "id": "part-7",
+          "text": "over"
+        },
+        {
+          "id": "part-8",
+          "text": "here"
+        },
+        {
+          "id": "part-9",
+          "text": "thinking"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "I get"
+        },
+        {
+          "id": "extra-2",
+          "text": "but I"
+        }
+      ]
+    },
+    {
+      "id": "say-line-6",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "Just a little crush, got me over here thinking",
+      "minScore": 70,
+      "lineId": "line-6",
+      "relatedLexemeIds": [
+        "en:just",
+        "en:a",
+        "en:little",
+        "en:crush",
+        "en:get",
+        "en:me",
+        "en:over",
+        "en:here",
+        "en:think"
+      ],
+      "translationFa": "فقط یه دل‌باختگیِ کوچیکه، منو انداخته به فکر کردن",
+      "explanationFa": "جمله را روان و پیوسته بگو؛ تکیه روی «thinking» است و بقیهٔ واژه‌ها کوتاه و نرم می‌آیند.",
+      "explanationEn": "Say the line smoothly and linked; stress “thinking” and keep the other words short and light."
+    },
+    {
+      "id": "say-line-7",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "Does somebody else care, somebody else care?",
+      "minScore": 70,
+      "lineId": "line-7",
+      "relatedLexemeIds": [
+        "en:do-aux",
+        "en:somebody",
+        "en:else",
+        "en:care"
+      ],
+      "translationFa": "یکی دیگه برات مهمه؟ یکی دیگه برات مهمه؟",
+      "explanationFa": "جمله را روان و پیوسته بگو؛ تکیه روی «somebody» است و بقیهٔ واژه‌ها کوتاه و نرم می‌آیند.",
+      "explanationEn": "Say the line smoothly and linked; stress “somebody” and keep the other words short and light."
+    },
+    {
+      "id": "listen-fa-line-8",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-8",
+      "listen": {
+        "lineIds": [
+          "line-8"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:i",
+        "en:know",
+        "en:we",
+        "en:get",
+        "en:trust",
+        "en:but",
+        "en:you",
+        "en:be",
+        "en:me",
+        "en:think"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«I know we got trust, but you be gettin' me thinking» یعنی «می‌دونم به هم اعتماد داریم، ولی تو مدام منو می‌ندازی به فکر»",
+      "explanationEn": "\"I know we got trust, but you be gettin' me thinking\" means \"I know we have trust, but you keep making me wonder.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "می‌دونم به"
+        },
+        {
+          "id": "part-2",
+          "text": "هم اعتماد"
+        },
+        {
+          "id": "part-3",
+          "text": "داریم، ولی"
+        },
+        {
+          "id": "part-4",
+          "text": "تو مدام"
+        },
+        {
+          "id": "part-5",
+          "text": "منو می‌ندازی"
+        },
+        {
+          "id": "part-6",
+          "text": "به فکر"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "من حسودیت"
+        },
+        {
+          "id": "extra-2",
+          "text": "مهمه؟ یکی"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-11",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-11",
+      "listen": {
+        "lineIds": [
+          "line-11"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:all",
+        "en:this",
+        "en:time",
+        "en:and",
+        "en:we",
+        "en:still",
+        "en:get",
+        "en:that",
+        "en:selfish",
+        "en:love"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "All this time and we still got that selfish love — بعد این همه مدت، هنوز همون عشقِ خودخواهانه رو داریم",
+      "explanationEn": "All this time and we still got that selfish love — After all this time, we still have this selfish love.",
+      "context": "All this time and we still got that ____ love",
+      "translationFa": "بعد این همه مدت، هنوز همون عشقِ خودخواهانه رو داریم",
+      "accepted": [
+        "selfish"
+      ]
+    },
+    {
+      "id": "listen-line-12",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-12",
+      "listen": {
+        "lineIds": [
+          "line-12"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:you",
+        "en:like",
+        "en:make",
+        "en:me",
+        "en:jealous",
+        "en:i"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "دوست داری من حسودیت رو دربیارم، من هم دوست دارم تو حسودی‌ام رو دربیاری",
+      "explanationEn": "You enjoy making me jealous; I enjoy making you jealous.",
+      "translationFa": "دوست داری من حسودیت رو دربیارم، من هم دوست دارم تو حسودی‌ام رو دربیاری",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "You"
+        },
+        {
+          "id": "part-2",
+          "text": "like"
+        },
+        {
+          "id": "part-3",
+          "text": "makin'"
+        },
+        {
+          "id": "part-4",
+          "text": "me"
+        },
+        {
+          "id": "part-5",
+          "text": "jealous"
+        },
+        {
+          "id": "part-6",
+          "text": "I"
+        },
+        {
+          "id": "part-7",
+          "text": "like"
+        },
+        {
+          "id": "part-8",
+          "text": "makin'"
+        },
+        {
+          "id": "part-9",
+          "text": "you"
+        },
+        {
+          "id": "part-10",
+          "text": "jealous"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "but I"
+        },
+        {
+          "id": "extra-2",
+          "text": "I get"
+        }
+      ]
+    },
+    {
+      "id": "say-line-16",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "You know we got trust",
+      "minScore": 75,
+      "lineId": "line-16",
+      "relatedLexemeIds": [
+        "en:you",
+        "en:know",
+        "en:we",
+        "en:get",
+        "en:trust"
+      ],
+      "translationFa": "خودت می‌دونی به هم اعتماد داریم",
+      "explanationFa": "جمله را روان و پیوسته بگو؛ تکیه روی «trust» است و بقیهٔ واژه‌ها کوتاه و نرم می‌آیند.",
+      "explanationEn": "Say the line smoothly and linked; stress “trust” and keep the other words short and light."
+    },
+    {
+      "id": "listen-fa-line-23",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-23",
+      "listen": {
+        "lineIds": [
+          "line-23"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:i",
+        "en:get",
+        "en:just",
+        "en:a",
+        "en:little",
+        "en:rush",
+        "en:when",
+        "en:be",
+        "en:over",
+        "en:there",
+        "en:think"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«I get just a little rush when you're over there thinking» یعنی «وقتی اون‌جا داری فکر می‌کنی، یه موجِ کوچیک هیجان می‌گیرم»",
+      "explanationEn": "\"I get just a little rush when you're over there thinking\" means \"I feel a small rush when you are over there wondering.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "وقتی"
+        },
+        {
+          "id": "part-2",
+          "text": "اون‌جا"
+        },
+        {
+          "id": "part-3",
+          "text": "داری"
+        },
+        {
+          "id": "part-4",
+          "text": "فکر"
+        },
+        {
+          "id": "part-5",
+          "text": "می‌کنی،"
+        },
+        {
+          "id": "part-6",
+          "text": "یه"
+        },
+        {
+          "id": "part-7",
+          "text": "موجِ"
+        },
+        {
+          "id": "part-8",
+          "text": "کوچیک"
+        },
+        {
+          "id": "part-9",
+          "text": "هیجان"
+        },
+        {
+          "id": "part-10",
+          "text": "می‌گیرم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "من هم"
+        },
+        {
+          "id": "extra-2",
+          "text": "به هم"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-25",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-25",
+      "listen": {
+        "lineIds": [
+          "line-25"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:you",
+        "en:know",
+        "en:we",
+        "en:get",
+        "en:trust",
+        "en:but",
+        "en:i",
+        "en:like",
+        "en:think"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "You know we got trust, but I like gettin' you thinking — می‌دونی که به هم اعتماد داریم، ولی دوست دارم بندازمش به فکرت",
+      "explanationEn": "You know we got trust, but I like gettin' you thinking — You know we have trust, but I enjoy making you wonder.",
+      "context": "You know we got trust, but I like gettin' you ____",
+      "translationFa": "می‌دونی که به هم اعتماد داریم، ولی دوست دارم بندازمش به فکرت",
+      "accepted": [
+        "thinking"
+      ]
+    },
+    {
+      "id": "listen-line-26",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-26",
+      "listen": {
+        "lineIds": [
+          "line-26"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:do-aux",
+        "en:somebody",
+        "en:else",
+        "en:care"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "یکی دیگه برات مهمه؟ یکی دیگه برات مهمه؟",
+      "explanationEn": "Does someone else care about you, someone else?",
+      "translationFa": "یکی دیگه برات مهمه؟ یکی دیگه برات مهمه؟",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Does"
+        },
+        {
+          "id": "part-2",
+          "text": "somebody"
+        },
+        {
+          "id": "part-3",
+          "text": "else"
+        },
+        {
+          "id": "part-4",
+          "text": "care,"
+        },
+        {
+          "id": "part-5",
+          "text": "somebody"
+        },
+        {
+          "id": "part-6",
+          "text": "else"
+        },
+        {
+          "id": "part-7",
+          "text": "care?"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "I get"
+        },
+        {
+          "id": "extra-2",
+          "text": "but I"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-29",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-29",
+      "listen": {
+        "lineIds": [
+          "line-29"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:i",
+        "en:like",
+        "en:make",
+        "en:you",
+        "en:jealous"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«I like makin' you jealous I like makin' you jealous» یعنی «دوست دارم حسودیت رو دربیارم، دوست دارم حسودیت رو دربیارم»",
+      "explanationEn": "\"I like makin' you jealous I like makin' you jealous\" means \"I enjoy making you jealous; I enjoy making you jealous.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "دوست"
+        },
+        {
+          "id": "part-2",
+          "text": "دارم"
+        },
+        {
+          "id": "part-3",
+          "text": "حسودیت"
+        },
+        {
+          "id": "part-4",
+          "text": "رو"
+        },
+        {
+          "id": "part-5",
+          "text": "دربیارم،"
+        },
+        {
+          "id": "part-6",
+          "text": "دوست"
+        },
+        {
+          "id": "part-7",
+          "text": "دارم"
+        },
+        {
+          "id": "part-8",
+          "text": "حسودیت"
+        },
+        {
+          "id": "part-9",
+          "text": "رو"
+        },
+        {
+          "id": "part-10",
+          "text": "دربیارم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "که به"
+        },
+        {
+          "id": "extra-2",
+          "text": "من هم"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-36",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-36",
+      "listen": {
+        "lineIds": [
+          "line-36"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "DJ Snake — دی‌جی اِسنِیک",
+      "explanationEn": "DJ Snake — DJ Snake.",
+      "context": "DJ ____",
+      "translationFa": "دی‌جی اِسنِیک",
+      "accepted": [
+        "Snake"
+      ]
+    },
+    {
+      "id": "story-check-1",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "سارا ابتدا به چه حسادت کرد؟",
+      "promptEn": "What initially made Sara jealous?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "ایده‌های تازهٔ دانشجو",
+          "en": "The student’s fresh ideas"
+        },
+        {
+          "id": "o-2",
+          "fa": "خودروی همسایه",
+          "en": "A neighbour’s car"
+        },
+        {
+          "id": "o-3",
+          "fa": "تعطیلاتِ برادرش",
+          "en": "Her brother’s holiday"
+        },
+        {
+          "id": "o-4",
+          "fa": "کتابخانهٔ مدرسه",
+          "en": "A school library"
+        }
+      ],
+      "correctId": "o-1",
+      "explanationFa": "سارا به ایده‌های تازهٔ ویترین حسادت کرد.",
+      "explanationEn": "She envied the fresh display ideas."
+    },
+    {
+      "id": "story-check-2",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "چرا برادرش زمانی مدام کتاب پیشنهاد می‌داد؟",
+      "promptEn": "Why had her brother once kept recommending books?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "برای خالی کردنِ مغازه",
+          "en": "To empty the shop"
+        },
+        {
+          "id": "o-2",
+          "fa": "برای ادامهٔ حرف با مشتریِ موردعلاقه‌اش",
+          "en": "To keep talking with a customer he liked"
+        },
+        {
+          "id": "o-3",
+          "fa": "برای بستنِ پنجره",
+          "en": "To close the window"
+        },
+        {
+          "id": "o-4",
+          "fa": "برای تمرینِ نوشتن",
+          "en": "To practise writing"
+        }
+      ],
+      "correctId": "o-2",
+      "explanationFa": "او به یکی از مشتریان دل‌باختگیِ گذرایی داشت.",
+      "explanationEn": "He had a crush on a customer."
+    },
+    {
+      "id": "story-check-3",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "راه‌حلِ نهایی چه بود؟",
+      "promptEn": "What was the eventual solution?",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "بستنِ فروشگاه",
+          "en": "Closing the shop"
+        },
+        {
+          "id": "o-2",
+          "fa": "کنار گذاشتنِ سارا",
+          "en": "Excluding Sara"
+        },
+        {
+          "id": "o-3",
+          "fa": "ساختنِ ویترین با تقسیمِ کار",
+          "en": "Sharing tasks on a display"
+        },
+        {
+          "id": "o-4",
+          "fa": "رد کردنِ هر ایده",
+          "en": "Rejecting every idea"
+        }
+      ],
+      "correctId": "o-3",
+      "explanationFa": "سارا، دانشجو و برادرش کارها را تقسیم کردند.",
+      "explanationEn": "Sara, the student and her brother shared the tasks."
     }
   ],
   "highlights": {
@@ -8050,6 +8644,531 @@
         ],
         "scriptFa": "خطِ All this time and we still got that selfish love رو ببین. all this time یعنی در تمام این مدت. و نکتهٔ اینجاست که this به یه دورهٔ نزدیک و ادامه‌دار اشاره می‌کنه، نه به گذشتهٔ دور. اگه بگی all that time، به یه دورهٔ دور و تموم‌شده اشاره کردی. این تفاوت کوچیک، حسِ جمله رو عوض می‌کنه. مثال‌های تازه: I've been waiting all this time یعنی تمام این مدت منتظر بوده‌م. یا All this time, I thought you knew یعنی تمام این مدت فکر می‌کردم تو می‌دونی. یا بعد از یه کشف: All this time, it was right here یعنی تمام این مدت، همین‌جا بود. ببین که در همه‌شون یه حسِ «تا حالا» هست. حالا نیمهٔ دوم جمله رو هم ببین: and we still got that selfish love. still یعنی هنوز. پس با وجود این همه مدت، همون عشقِ خودخواهانه مونده. و همین still، پیامِ اصلی آهنگ رو می‌سازه: این رابطه عوض نشده. اشتباه رایج فارسی‌زبان‌ها اینه که all this time رو با always قاطی می‌کنن. always یعنی همیشه، all this time یعنی تمام این مدتِ مشخص. پس این دو تا یکی نیستن. یه نکتهٔ ظریف: all this time می‌تونه اول جمله بیاد یا آخرش. اول جمله معمولاً تأکید بیشتری داره: All this time, I never knew. و یه مثال سوم برای بافتِ رابطه: All this time, you were right یعنی تمام این مدت حق با تو بود. اینجا هم that time غلط نیست، ولی حسِ فاصله و گذشتهٔ دور رو می‌رسونه. جمع‌بندی: all this time یعنی تمام این مدتِ نزدیک و ادامه‌دار، و with still تأکید روی «هنوز» را می‌آورد."
       }
+    ]
+  },
+  "gapFill": {
+    "version": 1,
+    "levels": {
+      "easy": [
+        {
+          "lineId": "line-6",
+          "tokens": [
+            8
+          ],
+          "distractors": [
+            "somebody",
+            "selfish",
+            "gettin'"
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "trust",
+            "crush",
+            "think"
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            4,
+            10
+          ],
+          "distractors": [
+            "you're",
+            "little",
+            "makin'"
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "Snake",
+            "still",
+            "there"
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            5,
+            8
+          ],
+          "distractors": [
+            "think",
+            "Snake",
+            "there"
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            4,
+            9
+          ],
+          "distractors": [
+            "selfish",
+            "gettin'",
+            "thinking"
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "crush",
+            "there",
+            "Snake"
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            5,
+            10
+          ],
+          "distractors": [
+            "care",
+            "time",
+            "make"
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "think",
+            "still",
+            "Snake"
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            4,
+            10
+          ],
+          "distractors": [
+            "you're",
+            "little",
+            "makin'"
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "crush",
+            "trust",
+            "think"
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            5,
+            8
+          ],
+          "distractors": [
+            "crush",
+            "think",
+            "there"
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            4,
+            9
+          ],
+          "distractors": [
+            "selfish",
+            "gettin'",
+            "somebody"
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "think",
+            "there",
+            "crush"
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "think",
+            "crush",
+            "still"
+          ]
+        }
+      ],
+      "medium": [
+        {
+          "lineId": "line-6",
+          "tokens": [
+            2,
+            3,
+            8
+          ],
+          "distractors": [
+            "makin'",
+            "you're",
+            "think"
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            3,
+            6
+          ],
+          "distractors": [
+            "still",
+            "trust",
+            "think"
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            4,
+            8,
+            10
+          ],
+          "distractors": [
+            "little",
+            "you're",
+            "makin'"
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            3,
+            6
+          ],
+          "distractors": [
+            "crush",
+            "trust",
+            "there"
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            1,
+            5,
+            8
+          ],
+          "distractors": [
+            "make",
+            "else",
+            "like"
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            2,
+            4,
+            9
+          ],
+          "distractors": [
+            "you're",
+            "little",
+            "still"
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "make",
+            "Just",
+            "love"
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            4,
+            5,
+            10
+          ],
+          "distractors": [
+            "makin'",
+            "Snake",
+            "still"
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            3,
+            6
+          ],
+          "distractors": [
+            "there",
+            "trust",
+            "crush"
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            4,
+            7,
+            10
+          ],
+          "distractors": [
+            "makin'",
+            "little",
+            "you're"
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            3,
+            6
+          ],
+          "distractors": [
+            "trust",
+            "still",
+            "Snake"
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            1,
+            5,
+            8
+          ],
+          "distractors": [
+            "Baby",
+            "rush",
+            "when"
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            2,
+            4,
+            9
+          ],
+          "distractors": [
+            "you're",
+            "little",
+            "Snake"
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "care",
+            "Baby",
+            "Does"
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "there",
+            "trust",
+            "crush"
+          ]
+        }
+      ],
+      "hard": [
+        {
+          "lineId": "line-6",
+          "tokens": [
+            0,
+            2,
+            3,
+            6,
+            8
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            1,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            1,
+            3,
+            4,
+            5,
+            8,
+            10
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            1,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            1,
+            2,
+            5,
+            7,
+            8
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            1,
+            2,
+            4,
+            7,
+            9
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            2,
+            4,
+            5,
+            7,
+            9,
+            10
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            1,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            0,
+            1,
+            4,
+            7,
+            8,
+            10
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            1,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            1,
+            2,
+            5,
+            7,
+            8
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            1,
+            2,
+            4,
+            7,
+            9
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            1
+          ]
+        }
+      ]
+    }
+  },
+  "echo": {
+    "version": 1,
+    "lineIds": [
+      "line-6",
+      "line-7",
+      "line-8",
+      "line-11",
+      "line-12",
+      "line-16",
+      "line-23",
+      "line-25",
+      "line-29"
     ]
   }
 }
