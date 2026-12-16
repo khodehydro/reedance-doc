@@ -7412,90 +7412,6 @@
       ]
     },
     {
-      "id": "story-conflict",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "چه چیزی پروژهٔ مینا و کریم را تهدید می‌کرد؟",
-      "promptEn": "What threatened Mina and Karim’s project?",
-      "explanationFa": "پیامی ادعا می‌کرد کریم از گروه پول برداشته، همین شایعه دعوا را نزدیک کرد.",
-      "explanationEn": "A message claimed Karim took team money, bringing the group close to a fight.",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "خبرِ نادرست دربارهٔ پول",
-          "en": "An untrue claim about money"
-        },
-        {
-          "id": "o-2",
-          "fa": "دزدیده شدن تفنگ",
-          "en": "A stolen gun"
-        },
-        {
-          "id": "o-3",
-          "fa": "بسته شدن ایستگاه",
-          "en": "The station closing"
-        }
-      ],
-      "correctId": "o-1"
-    },
-    {
-      "id": "story-evidence",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "چه مدرکی سوءتفاهم را روشن کرد؟",
-      "promptEn": "What evidence clarified the misunderstanding?",
-      "explanationFa": "کریم رسید داشت و هزینهٔ محفظه را از پول خودش پرداخته بود.",
-      "explanationEn": "Karim had the receipt and had used his own money for the display case.",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "بلیت قطار",
-          "en": "A train ticket"
-        },
-        {
-          "id": "o-2",
-          "fa": "رسید خرجِ محفظهٔ شیشه‌ای",
-          "en": "The receipt for the glass case"
-        },
-        {
-          "id": "o-3",
-          "fa": "عکس یک گلوله",
-          "en": "A photograph of a bullet"
-        }
-      ],
-      "correctId": "o-2"
-    },
-    {
-      "id": "story-resolution",
-      "type": "choice",
-      "skillFa": "درک داستان",
-      "skillEn": "Story comprehension",
-      "promptFa": "سارا چگونه به جبران اشتباهش کمک کرد؟",
-      "promptEn": "How did Sara help repair her mistake?",
-      "explanationFa": "سارا حقیقت را می‌نویسد و سپس چراغ‌ها را بررسی می‌کند، مهربانی فرصت جبران می‌دهد.",
-      "explanationEn": "Sara posts the truth and helps check the lights; kindness makes repair possible.",
-      "options": [
-        {
-          "id": "o-1",
-          "fa": "سکوت کرد و رفت",
-          "en": "She left without speaking"
-        },
-        {
-          "id": "o-2",
-          "fa": "نمایشگاه را لغو کرد",
-          "en": "She canceled the exhibition"
-        },
-        {
-          "id": "o-3",
-          "fa": "حقیقت را نوشت و در کار کمک کرد",
-          "en": "She posted the truth and helped with the work"
-        }
-      ],
-      "correctId": "o-3"
-    },
-    {
       "id": "match-conflict",
       "type": "match",
       "skillFa": "تطبیق واژه",
@@ -7609,7 +7525,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "دنیا می‌تونه جای بدی باشه"
     },
     {
       "id": "order-time",
@@ -7639,7 +7556,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "وقتمون داره تموم می‌شه"
     },
     {
       "id": "order-weapons",
@@ -7669,7 +7587,8 @@
         "c-3",
         "c-2",
         "c-1"
-      ]
+      ],
+      "translationFa": "سلاح‌هایی که باهاشون می‌جنگی رو بذار زمین"
     },
     {
       "id": "type-them",
@@ -7789,6 +7708,661 @@
       "relatedLexemeIds": [
         "en:nasty"
       ]
+    },
+    {
+      "id": "listen-line-3",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-3",
+      "listen": {
+        "lineIds": [
+          "line-3"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:we",
+        "en:do",
+        "en:have",
+        "en:to",
+        "en:fall",
+        "en:from",
+        "en:grace"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "لازم نیست از چشم بیفتیم",
+      "explanationEn": "We do not need to lose our integrity or good standing.",
+      "translationFa": "لازم نیست از چشم بیفتیم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "We"
+        },
+        {
+          "id": "part-2",
+          "text": "don’t"
+        },
+        {
+          "id": "part-3",
+          "text": "have"
+        },
+        {
+          "id": "part-4",
+          "text": "to"
+        },
+        {
+          "id": "part-5",
+          "text": "fall"
+        },
+        {
+          "id": "part-6",
+          "text": "from"
+        },
+        {
+          "id": "part-7",
+          "text": "grace"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "be a"
+        },
+        {
+          "id": "extra-2",
+          "text": "a gun"
+        }
+      ]
+    },
+    {
+      "id": "word-put",
+      "type": "choice",
+      "skillFa": "درک واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «put» در این خط چیست؟",
+      "promptEn": "What does “put” mean in this line?",
+      "context": "Put down the weapons you fight with",
+      "lineId": "line-4",
+      "relatedLexemeIds": [
+        "en:put"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "fa": "گذاشتن، قرار دادن",
+          "en": "place something somewhere"
+        },
+        {
+          "id": "b",
+          "fa": "هیچ‌وقت، تا به حال، در هیچ زمانی",
+          "en": "at any time"
+        },
+        {
+          "id": "c",
+          "fa": "همیشه، پیوسته",
+          "en": "every time"
+        },
+        {
+          "id": "d",
+          "fa": "از، از مبدأِ",
+          "en": "starting at or leaving"
+        }
+      ],
+      "correctId": "a",
+      "explanationFa": "در این خط «put» یعنی «گذاشتن، قرار دادن». «هیچ‌وقت، تا به حال، در هیچ زمانی» معنی واژهٔ «ever» است.",
+      "explanationEn": "In this line “put” means “place something somewhere”. “at any time” is the meaning of “ever”."
+    },
+    {
+      "id": "say-line-5",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "Kill 'em with kindness",
+      "minScore": 75,
+      "lineId": "line-5",
+      "relatedLexemeIds": [
+        "en:kill",
+        "en:them",
+        "en:with",
+        "en:kindness"
+      ],
+      "translationFa": "با مهربونی بکششون",
+      "explanationFa": "جمله را روان و پیوسته بگو؛ تکیه روی «kindness» است و بقیهٔ واژه‌ها کوتاه و نرم می‌آیند.",
+      "explanationEn": "Say the line smoothly and linked; stress “kindness” and keep the other words short and light."
+    },
+    {
+      "id": "listen-fa-line-8",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-8",
+      "listen": {
+        "lineIds": [
+          "line-8"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:kill",
+        "en:them",
+        "en:with",
+        "en:kindness"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Kill 'em with kindness» یعنی «با مهربونی بکششون»",
+      "explanationEn": "\"Kill 'em with kindness\" means \"Respond to their hostility with kindness.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "با"
+        },
+        {
+          "id": "part-2",
+          "text": "مهربونی"
+        },
+        {
+          "id": "part-3",
+          "text": "بکششون"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "که از"
+        },
+        {
+          "id": "extra-2",
+          "text": "و هیچ"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-13",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-13",
+      "listen": {
+        "lineIds": [
+          "line-13"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:everyday",
+        "en:a",
+        "en:small",
+        "en:piece",
+        "en:of",
+        "en:you",
+        "en:die"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Everyday a small piece of you dies — هر روز یه تیکهٔ کوچیک از تو می‌میره",
+      "explanationEn": "Everyday a small piece of you dies — Each day a little of your inner self fades away.",
+      "context": "Everyday a small ____ of you dies",
+      "translationFa": "هر روز یه تیکهٔ کوچیک از تو می‌میره",
+      "accepted": [
+        "piece"
+      ]
+    },
+    {
+      "id": "say-line-15",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "You’re willing to fight, to be right",
+      "minScore": 70,
+      "lineId": "line-15",
+      "relatedLexemeIds": [
+        "en:be",
+        "en:willing",
+        "en:to",
+        "en:fight",
+        "en:right"
+      ],
+      "translationFa": "که حاضری باهاش بجنگی تا ثابت کنی حق با توئه",
+      "explanationFa": "جمله را روان و پیوسته بگو؛ تکیه روی «willing» است و بقیهٔ واژه‌ها کوتاه و نرم می‌آیند.",
+      "explanationEn": "Say the line smoothly and linked; stress “willing” and keep the other words short and light."
+    },
+    {
+      "id": "listen-line-18",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-18",
+      "listen": {
+        "lineIds": [
+          "line-18"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:and",
+        "en:no",
+        "en:war",
+        "en:in",
+        "en:anger"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "و هیچ جنگی که از خشم بپا شده",
+      "explanationEn": "And no conflict driven by anger",
+      "translationFa": "و هیچ جنگی که از خشم بپا شده",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "And"
+        },
+        {
+          "id": "part-2",
+          "text": "no"
+        },
+        {
+          "id": "part-3",
+          "text": "war"
+        },
+        {
+          "id": "part-4",
+          "text": "in"
+        },
+        {
+          "id": "part-5",
+          "text": "anger"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "be a"
+        },
+        {
+          "id": "extra-2",
+          "text": "a gun"
+        }
+      ]
+    },
+    {
+      "id": "word-ever",
+      "type": "choice",
+      "skillFa": "درک واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «ever» در این خط چیست؟",
+      "promptEn": "What does “ever” mean in this line?",
+      "context": "Was ever won",
+      "lineId": "line-19",
+      "relatedLexemeIds": [
+        "en:ever"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "fa": "دروغ",
+          "en": "an intentionally untrue statement"
+        },
+        {
+          "id": "b",
+          "fa": "هیچ‌وقت، تا به حال، در هیچ زمانی",
+          "en": "at any time"
+        },
+        {
+          "id": "c",
+          "fa": "خوش‌نامی و مقبولیت، لطف، وقار",
+          "en": "favor or approval"
+        },
+        {
+          "id": "d",
+          "fa": "جنگیدن، دعوا کردن، مبارزه کردن",
+          "en": "argue"
+        }
+      ],
+      "correctId": "b",
+      "explanationFa": "در این خط «ever» یعنی «هیچ‌وقت، تا به حال، در هیچ زمانی». «دروغ» معنی واژهٔ «lie» است.",
+      "explanationEn": "In this line “ever” means “at any time”. “an intentionally untrue statement” is the meaning of “lie”."
+    },
+    {
+      "id": "word-before",
+      "type": "choice",
+      "skillFa": "درک واژه",
+      "skillEn": "Word meaning",
+      "promptFa": "معنی «before» در این خط چیست؟",
+      "promptEn": "What does “before” mean in this line?",
+      "context": "Put out the fire before igniting",
+      "lineId": "line-20",
+      "relatedLexemeIds": [
+        "en:before"
+      ],
+      "options": [
+        {
+          "id": "a",
+          "fa": "دروغ",
+          "en": "an intentionally untrue statement"
+        },
+        {
+          "id": "b",
+          "fa": "کسی، یک نفر",
+          "en": "someone"
+        },
+        {
+          "id": "c",
+          "fa": "پیش از، قبل از",
+          "en": "earlier than"
+        },
+        {
+          "id": "d",
+          "fa": "ممکن است، توانستن",
+          "en": "be able to"
+        }
+      ],
+      "correctId": "c",
+      "explanationFa": "در این خط «before» یعنی «پیش از، قبل از». «دروغ» معنی واژهٔ «lie» است.",
+      "explanationEn": "In this line “before” means “earlier than”. “an intentionally untrue statement” is the meaning of “lie”."
+    },
+    {
+      "id": "say-line-21",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر را بلند بگو.",
+      "promptEn": "Say this line out loud.",
+      "text": "Next time you’re fighting",
+      "minScore": 75,
+      "lineId": "line-21",
+      "relatedLexemeIds": [
+        "en:next",
+        "en:time",
+        "en:be",
+        "en:fight"
+      ],
+      "translationFa": "دفعهٔ بعد که داری می‌جنگی",
+      "explanationFa": "جمله را روان و پیوسته بگو؛ تکیه روی «fighting» است و بقیهٔ واژه‌ها کوتاه و نرم می‌آیند.",
+      "explanationEn": "Say the line smoothly and linked; stress “fighting” and keep the other words short and light."
+    },
+    {
+      "id": "listen-fa-line-23",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-23",
+      "listen": {
+        "lineIds": [
+          "line-23"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:kill",
+        "en:them",
+        "en:with",
+        "en:kindness"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Kill 'em with kindness» یعنی «با مهربونی بکششون»",
+      "explanationEn": "\"Kill 'em with kindness\" means \"Respond to their hostility with kindness.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "با"
+        },
+        {
+          "id": "part-2",
+          "text": "مهربونی"
+        },
+        {
+          "id": "part-3",
+          "text": "بکششون"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "که از"
+        },
+        {
+          "id": "extra-2",
+          "text": "و هیچ"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-27",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-27",
+      "listen": {
+        "lineIds": [
+          "line-27"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:go",
+        "en:ahead",
+        "en:now"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Go ahead, go ahead, go ahead now — برو جلو، برو جلو، الان برو جلو",
+      "explanationEn": "Go ahead, go ahead, go ahead now — Go on, keep doing it, do it now.",
+      "context": "Go ____, go ahead, go ahead now",
+      "translationFa": "برو جلو، برو جلو، الان برو جلو",
+      "accepted": [
+        "ahead"
+      ]
+    },
+    {
+      "id": "listen-line-32",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: build the line",
+      "lineId": "line-32",
+      "listen": {
+        "lineIds": [
+          "line-32"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:no",
+        "en:war",
+        "en:in",
+        "en:anger"
+      ],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "هیچ جنگی که از خشم بپا شده",
+      "explanationEn": "No conflict driven by anger",
+      "translationFa": "هیچ جنگی که از خشم بپا شده",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "No"
+        },
+        {
+          "id": "part-2",
+          "text": "war"
+        },
+        {
+          "id": "part-3",
+          "text": "in"
+        },
+        {
+          "id": "part-4",
+          "text": "anger"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "be a"
+        },
+        {
+          "id": "extra-2",
+          "text": "a gun"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-37",
+      "type": "order",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: meaning",
+      "lineId": "line-37",
+      "listen": {
+        "lineIds": [
+          "line-37"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:kill",
+        "en:them",
+        "en:with",
+        "en:kindness"
+      ],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Kill 'em with kindness» یعنی «با مهربونی بکششون»",
+      "explanationEn": "\"Kill 'em with kindness\" means \"Respond to their hostility with kindness.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "با"
+        },
+        {
+          "id": "part-2",
+          "text": "مهربونی"
+        },
+        {
+          "id": "part-3",
+          "text": "بکششون"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "که از"
+        },
+        {
+          "id": "extra-2",
+          "text": "از تو"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-42",
+      "type": "typing",
+      "skillFa": "درک شنیداری",
+      "skillEn": "Listening: dictation",
+      "lineId": "line-42",
+      "listen": {
+        "lineIds": [
+          "line-42"
+        ]
+      },
+      "relatedLexemeIds": [
+        "en:go",
+        "en:ahead",
+        "en:now"
+      ],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Go ahead, go ahead now — برو جلو، الان برو جلو",
+      "explanationEn": "Go ahead, go ahead now — Keep going; go on now.",
+      "context": "Go ____, go ahead now",
+      "translationFa": "برو جلو، الان برو جلو",
+      "accepted": [
+        "ahead"
+      ]
+    },
+    {
+      "id": "story-conflict",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "چه چیزی پروژهٔ مینا و کریم را تهدید می‌کرد؟",
+      "promptEn": "What threatened Mina and Karim’s project?",
+      "explanationFa": "پیامی ادعا می‌کرد کریم از گروه پول برداشته، همین شایعه دعوا را نزدیک کرد.",
+      "explanationEn": "A message claimed Karim took team money, bringing the group close to a fight.",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "خبرِ نادرست دربارهٔ پول",
+          "en": "An untrue claim about money"
+        },
+        {
+          "id": "o-2",
+          "fa": "دزدیده شدن تفنگ",
+          "en": "A stolen gun"
+        },
+        {
+          "id": "o-3",
+          "fa": "بسته شدن ایستگاه",
+          "en": "The station closing"
+        }
+      ],
+      "correctId": "o-1"
+    },
+    {
+      "id": "story-evidence",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "چه مدرکی سوءتفاهم را روشن کرد؟",
+      "promptEn": "What evidence clarified the misunderstanding?",
+      "explanationFa": "کریم رسید داشت و هزینهٔ محفظه را از پول خودش پرداخته بود.",
+      "explanationEn": "Karim had the receipt and had used his own money for the display case.",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "بلیت قطار",
+          "en": "A train ticket"
+        },
+        {
+          "id": "o-2",
+          "fa": "رسید خرجِ محفظهٔ شیشه‌ای",
+          "en": "The receipt for the glass case"
+        },
+        {
+          "id": "o-3",
+          "fa": "عکس یک گلوله",
+          "en": "A photograph of a bullet"
+        }
+      ],
+      "correctId": "o-2"
+    },
+    {
+      "id": "story-resolution",
+      "type": "choice",
+      "skillFa": "درک داستان",
+      "skillEn": "Story comprehension",
+      "promptFa": "سارا چگونه به جبران اشتباهش کمک کرد؟",
+      "promptEn": "How did Sara help repair her mistake?",
+      "explanationFa": "سارا حقیقت را می‌نویسد و سپس چراغ‌ها را بررسی می‌کند، مهربانی فرصت جبران می‌دهد.",
+      "explanationEn": "Sara posts the truth and helps check the lights; kindness makes repair possible.",
+      "options": [
+        {
+          "id": "o-1",
+          "fa": "سکوت کرد و رفت",
+          "en": "She left without speaking"
+        },
+        {
+          "id": "o-2",
+          "fa": "نمایشگاه را لغو کرد",
+          "en": "She canceled the exhibition"
+        },
+        {
+          "id": "o-3",
+          "fa": "حقیقت را نوشت و در کار کمک کرد",
+          "en": "She posted the truth and helped with the work"
+        }
+      ],
+      "correctId": "o-3"
     }
   ],
   "highlights": {
@@ -10424,6 +10998,1360 @@
         ],
         "scriptFa": "خطِ We're running out of time رو ببین. run out of یعنی چیزی تمام شدن. ولی ساختارش یه دام داره که خیلی‌ها توش می‌افتن. فاعلِ جمله کسی‌ست که اون چیز رو مصرف می‌کنه، نه خودِ چیز. پس می‌گیم we're running out of time: ما داریم وقتمون رو تموم می‌کنیم. نه time is running out of us. ولی یه ساختار دوم هم هست که خیلی رایجه: Time is running out. اینجا وقت خودش فاعله و out تنها اومده، بدون of. پس دو تا جملهٔ درست داری: We're running out of time و Time is running out. مثال‌های تازه: We're running out of milk یعنی شیرمون داره تموم می‌شه. یا I ran out of ideas یعنی ایده‌هام تموم شد. یا اگه می‌خوای بگی وقت داره تموم می‌شه: Time is running out, hurry up. دقت کن ofthe رو نمی‌شه حذف کرد. We're running out time غلطه. یه نکتهٔ ظریف: برای چیزهایی که خودت مصرف می‌کنی، running out of از همه طبیعی‌تره. ولی برای چیزهایی که دیگه موجود نیست، sold out یا none left بهتره. مثلاً The tickets are sold out یعنی بلیت‌ها تموم شده. در آهنگ، running out of time حسِ فوریت می‌سازه: وقت داره تموم می‌شه، پس تصمیم بگیر. خط بعدی، Chasing our lies، هم همون فوریت رو ادامه می‌ده. اشتباه رایج فارسی‌زبان‌ها اینه که of رو جا می‌ندازن یا فاعل رو جابه‌جا می‌کنن. پس جمله رو با فاعلِ درست و of بساز. جمع‌بندی: run out of + چیز یعنی آن چیز تمام شدن، و Time is running out شکل بدون of و با فاعلِ وقت است."
       }
+    ]
+  },
+  "gapFill": {
+    "version": 1,
+    "levels": {
+      "easy": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "chase",
+            "grace",
+            "right"
+          ]
+        },
+        {
+          "lineId": "line-2",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "have",
+            "time",
+            "lies"
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            6
+          ],
+          "distractors": [
+            "place",
+            "chase",
+            "mouth"
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            5
+          ],
+          "distractors": [
+            "mouth",
+            "We’re",
+            "world"
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "igniting",
+            "somebody",
+            "fighting"
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "igniting",
+            "fighting",
+            "somebody"
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            7
+          ],
+          "distractors": [
+            "igniting",
+            "somebody",
+            "fighting"
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "fighting",
+            "igniting",
+            "Everyday"
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "somebody",
+            "fighting",
+            "Everyday"
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "ignite",
+            "bullet",
+            "before"
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "Chasing",
+            "mouth's",
+            "bullets"
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "bullets",
+            "willing",
+            "running"
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "nasty",
+            "chase",
+            "right"
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "Everyday",
+            "igniting",
+            "kindness"
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "Always",
+            "bullet",
+            "ignite"
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "willing",
+            "weapons",
+            "Chasing"
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "willing",
+            "weapons",
+            "bullets"
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "world",
+            "nasty",
+            "grace"
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "Your",
+            "know",
+            "time"
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "You’re",
+            "Always",
+            "weapon"
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "kindness",
+            "igniting",
+            "Everyday"
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "somebody",
+            "igniting",
+            "Everyday"
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "fighting",
+            "somebody",
+            "Everyday"
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            7
+          ],
+          "distractors": [
+            "igniting",
+            "Everyday",
+            "fighting"
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "Everyday",
+            "fighting",
+            "somebody"
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "fighting",
+            "Everyday",
+            "igniting"
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "bullet",
+            "weapon",
+            "You’re"
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "before",
+            "bullet",
+            "weapon"
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "weapon",
+            "You’re",
+            "Always"
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "weapons",
+            "Chasing",
+            "running"
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "bullets",
+            "willing",
+            "Chasing"
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "fight",
+            "mouth",
+            "piece"
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "down",
+            "Next",
+            "with"
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            4
+          ],
+          "distractors": [
+            "ignite",
+            "Always",
+            "You’re"
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "kindness",
+            "Everyday",
+            "igniting"
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "somebody",
+            "Everyday",
+            "fighting"
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "somebody",
+            "fighting",
+            "igniting"
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            7
+          ],
+          "distractors": [
+            "fighting",
+            "igniting",
+            "Everyday"
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "fighting",
+            "somebody",
+            "igniting"
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "Everyday",
+            "somebody",
+            "fighting"
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "You’re",
+            "Always",
+            "ignite"
+          ]
+        },
+        {
+          "lineId": "line-42",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "bullet",
+            "weapon",
+            "before"
+          ]
+        },
+        {
+          "lineId": "line-43",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "before",
+            "Always",
+            "You’re"
+          ]
+        },
+        {
+          "lineId": "line-44",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "bullet",
+            "Always",
+            "weapon"
+          ]
+        }
+      ],
+      "medium": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            1,
+            5
+          ],
+          "distractors": [
+            "We’re",
+            "chase",
+            "ahead"
+          ]
+        },
+        {
+          "lineId": "line-2",
+          "tokens": [
+            1,
+            4
+          ],
+          "distractors": [
+            "have",
+            "time",
+            "with"
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            1,
+            6
+          ],
+          "distractors": [
+            "small",
+            "We’re",
+            "chase"
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            0,
+            5
+          ],
+          "distractors": [
+            "die",
+            "Was",
+            "are"
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "somebody",
+            "fighting",
+            "Everyday"
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "igniting",
+            "somebody",
+            "Everyday"
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            0,
+            7
+          ],
+          "distractors": [
+            "know",
+            "ever",
+            "time"
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "fighting",
+            "Everyday",
+            "igniting"
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "somebody",
+            "fighting",
+            "igniting"
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "You’re",
+            "weapon",
+            "bullet"
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            0,
+            1
+          ],
+          "distractors": [
+            "chase",
+            "fight",
+            "mouth"
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            0
+          ],
+          "distractors": [
+            "mouth's",
+            "bullets",
+            "willing"
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            0,
+            3
+          ],
+          "distractors": [
+            "kindness",
+            "igniting",
+            "somebody"
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "Everyday",
+            "fighting",
+            "igniting"
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "mouth's",
+            "weapons",
+            "Chasing"
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "weapons",
+            "Chasing",
+            "willing"
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "running",
+            "weapons",
+            "Chasing"
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            2,
+            4
+          ],
+          "distractors": [
+            "lie",
+            "gun",
+            "are"
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "them",
+            "have",
+            "Your"
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            0,
+            4
+          ],
+          "distractors": [
+            "Was",
+            "run",
+            "You"
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "somebody",
+            "kindness",
+            "igniting"
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "fighting",
+            "igniting",
+            "Everyday"
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "Everyday",
+            "somebody",
+            "fighting"
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            0,
+            7
+          ],
+          "distractors": [
+            "dies",
+            "time",
+            "lies"
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "Everyday",
+            "igniting",
+            "somebody"
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "fighting",
+            "Everyday",
+            "somebody"
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "ignite",
+            "Always",
+            "before"
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "before",
+            "Always",
+            "weapon"
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "weapon",
+            "Always",
+            "You’re"
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "mouth's",
+            "weapons",
+            "willing"
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "weapons",
+            "Chasing",
+            "willing"
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "grace",
+            "piece",
+            "fight"
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            1
+          ],
+          "distractors": [
+            "fall",
+            "Kill",
+            "with"
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            0,
+            4
+          ],
+          "distractors": [
+            "war",
+            "won",
+            "are"
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "igniting",
+            "Everyday",
+            "somebody"
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "igniting",
+            "somebody",
+            "Everyday"
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "fighting",
+            "somebody",
+            "Everyday"
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            0,
+            7
+          ],
+          "distractors": [
+            "dies",
+            "Your",
+            "them"
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "igniting",
+            "somebody",
+            "fighting"
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            3
+          ],
+          "distractors": [
+            "Everyday",
+            "igniting",
+            "somebody"
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "bullet",
+            "You’re",
+            "ignite"
+          ]
+        },
+        {
+          "lineId": "line-42",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "Always",
+            "You’re",
+            "bullet"
+          ]
+        },
+        {
+          "lineId": "line-43",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "You’re",
+            "Always",
+            "bullet"
+          ]
+        },
+        {
+          "lineId": "line-44",
+          "tokens": [
+            1,
+            3
+          ],
+          "distractors": [
+            "ignite",
+            "weapon",
+            "You’re"
+          ]
+        }
+      ],
+      "hard": [
+        {
+          "lineId": "line-1",
+          "tokens": [
+            0,
+            1,
+            5,
+            6
+          ]
+        },
+        {
+          "lineId": "line-2",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-3",
+          "tokens": [
+            1,
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "lineId": "line-4",
+          "tokens": [
+            0,
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "lineId": "line-5",
+          "tokens": [
+            0,
+            3
+          ]
+        },
+        {
+          "lineId": "line-6",
+          "tokens": [
+            0,
+            3
+          ]
+        },
+        {
+          "lineId": "line-7",
+          "tokens": [
+            0,
+            2,
+            4,
+            7
+          ]
+        },
+        {
+          "lineId": "line-8",
+          "tokens": [
+            0,
+            3
+          ]
+        },
+        {
+          "lineId": "line-9",
+          "tokens": [
+            0,
+            3
+          ]
+        },
+        {
+          "lineId": "line-10",
+          "tokens": [
+            1,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "lineId": "line-11",
+          "tokens": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "lineId": "line-12",
+          "tokens": [
+            0,
+            2
+          ]
+        },
+        {
+          "lineId": "line-13",
+          "tokens": [
+            0,
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "lineId": "line-14",
+          "tokens": [
+            1
+          ]
+        },
+        {
+          "lineId": "line-15",
+          "tokens": [
+            0,
+            1,
+            3,
+            6
+          ]
+        },
+        {
+          "lineId": "line-16",
+          "tokens": [
+            0,
+            3
+          ]
+        },
+        {
+          "lineId": "line-17",
+          "tokens": [
+            0,
+            1
+          ]
+        },
+        {
+          "lineId": "line-18",
+          "tokens": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "lineId": "line-19",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-20",
+          "tokens": [
+            0,
+            4,
+            5
+          ]
+        },
+        {
+          "lineId": "line-21",
+          "tokens": [
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-22",
+          "tokens": [
+            0,
+            3
+          ]
+        },
+        {
+          "lineId": "line-23",
+          "tokens": [
+            0,
+            3
+          ]
+        },
+        {
+          "lineId": "line-24",
+          "tokens": [
+            0,
+            2,
+            4,
+            7
+          ]
+        },
+        {
+          "lineId": "line-25",
+          "tokens": [
+            0,
+            3
+          ]
+        },
+        {
+          "lineId": "line-26",
+          "tokens": [
+            0,
+            3
+          ]
+        },
+        {
+          "lineId": "line-27",
+          "tokens": [
+            1,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "lineId": "line-28",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-29",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-30",
+          "tokens": [
+            0,
+            3
+          ]
+        },
+        {
+          "lineId": "line-31",
+          "tokens": [
+            0,
+            1
+          ]
+        },
+        {
+          "lineId": "line-32",
+          "tokens": [
+            1,
+            3
+          ]
+        },
+        {
+          "lineId": "line-33",
+          "tokens": [
+            1,
+            2
+          ]
+        },
+        {
+          "lineId": "line-34",
+          "tokens": [
+            0,
+            4,
+            5
+          ]
+        },
+        {
+          "lineId": "line-35",
+          "tokens": [
+            2,
+            3
+          ]
+        },
+        {
+          "lineId": "line-36",
+          "tokens": [
+            0,
+            3
+          ]
+        },
+        {
+          "lineId": "line-37",
+          "tokens": [
+            0,
+            3
+          ]
+        },
+        {
+          "lineId": "line-38",
+          "tokens": [
+            0,
+            2,
+            4,
+            7
+          ]
+        },
+        {
+          "lineId": "line-39",
+          "tokens": [
+            0,
+            3
+          ]
+        },
+        {
+          "lineId": "line-40",
+          "tokens": [
+            0,
+            3
+          ]
+        },
+        {
+          "lineId": "line-41",
+          "tokens": [
+            1,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "lineId": "line-42",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-43",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "lineId": "line-44",
+          "tokens": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  "echo": {
+    "version": 1,
+    "lineIds": [
+      "line-1",
+      "line-3",
+      "line-5",
+      "line-10",
+      "line-12",
+      "line-15",
+      "line-17",
+      "line-19",
+      "line-21",
+      "line-32"
     ]
   }
 }
