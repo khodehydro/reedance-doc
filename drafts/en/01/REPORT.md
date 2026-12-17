@@ -2,7 +2,7 @@
 
 **وضعیت فعلی: تولید محتوای تمام آهنگ‌های مجازِ این مجموعه کامل شد.** از ۳۳ فایل منبع، **۱۶ آهنگ JSON و داستانِ کاملِ اعتبارسنجی‌شده** دارند، **۱۷ آهنگ** طبق فیلتر محتواییِ مستند کنار گذاشته شده‌اند و **۰ آهنگ در انتظار تولید** است. چهار ردیفِ معوق در مرحلهٔ تولیدِ قبلی تکمیل شدند؛ این نوبت مهاجرتِ پیوندهای آموزشیِ هر ۱۶ خروجی انجام شد. این پایانِ تولید/مهاجرتِ متن است، نه تأیید حقوق انتشار یا ساخت بستهٔ نهایی.
 
-**آخرین به‌روزرسانی (2026-12-07):** هر ۱۶ JSON با راهنمای جدید `SONG_DRAFT_AGENT_PROMPT_FA.md` (شاخهٔ `arena/0bd4efcc-reedance-desktop`) ارتقا یافت: حذف `class`، بانک ۳۰ تا ۴۵ سؤالی با هر ۵ نوع (۹ شنیداری + ۳ گفتن در هر آهنگ)، `gapFill` سه‌سطحی و `echo`، پرکردن `translationFa` سؤال‌های `order`، پوشش همهٔ واژه‌های «مهم‌ها» و دو اصلاح داستان. خروجی نهایی: `validate:draft --strict --require-voices --baseline` برای همهٔ فایل‌ها ✓ بدون هیچ ERROR/QUALITY/warning و با `changedLines=0`. جزئیات در بخش «Update — 2026-12-07» در انتها؛ آمار جدول کلی به‌روز شده است.
+**آخرین به‌روزرسانی (2026-12-16):** هر ۱۶ JSON با راهنمای جدید `SONG_DRAFT_AGENT_PROMPT_FA.md` (شاخهٔ `arena/0bd4efcc-reedance-desktop`) ارتقا یافت: حذف `class`، بانک ۳۰ تا ۴۵ سؤالی با هر ۵ نوع (۹ شنیداری + ۳ گفتن در هر آهنگ)، `gapFill` سه‌سطحی و `echo`، پرکردن `translationFa` سؤال‌های `order`، پوشش همهٔ واژه‌های «مهم‌ها» و دو اصلاح داستان. خروجی نهایی: `validate:draft --strict --require-voices --baseline` برای همهٔ فایل‌ها ✓ بدون هیچ ERROR/QUALITY/warning و با `changedLines=0`. جزئیات در بخش «Update — 2026-12-16» در انتها؛ آمار جدول کلی به‌روز شده است.
 
 ## متغیرهای استفاده‌شده
 
@@ -722,7 +722,7 @@ stdout کامل:
 - بسته‌های دارای relatedWords همچنان نیازمند **Android >= 0.1.2** هستند. حقوق لیریک‌ها `unverified` است؛ نسخهٔ نصبی یا بستهٔ نهایی منتشر نشده است.
 - هر ۱۶ کامیتِ جدول روی شاخهٔ `arena/795a5855-reedance-doc` پوش شدند؛ گزارش و راهنمای محلی در کامیتِ مستقل ثبت می‌شوند.
 
-## Update — 2026-12-07 — راهنمای جدید ساخت آهنگ (۳۰+ سؤال، تمرین شنیداری، ویس‌ها)
+## Update — 2026-12-16 — راهنمای جدید ساخت آهنگ (۳۰+ سؤال، تمرین شنیداری، ویس‌ها)
 
 ### دامنه، منابع و نتیجه
 
@@ -926,3 +926,137 @@ stdout کامل:
 
 - به‌ازای هر آهنگ: `content(en/01): <song-stem> — draft + story + voices`
 - گزارش: `content(en/01): report — 16 built drafts, 0 skipped`
+
+## Migration — 2026-12-17 — اجرای `DRAFT_MIGRATION_PROMPT_FA.md` روی هر ۱۶ فایل
+
+این بخش، اجرای راهنمای مهاجرت (پس از ارتقای پرامپت اصلی آهنگ) است. مرجع مقایسه (`--baseline`) نسخهٔ پیش از این ارتقا (کامیت `1a4e03b`) است. همهٔ فایل‌ها **نوع A** (پیش‌نویس استودیو، ارتقا درجا)‌اند؛ **۱۶ مهاجرت / ۰ جدید / ۰ علامت‌خورده**.
+
+### جدول مهاجرت
+
+| آهنگ | نوع | songId | سطرها (قبل ← بعد) | changedLines | سطرهای زبان دیگر | لغات (قبل ← بعد) | relatedWords (قبل ← بعد) | پوشش مترادف/متضاد | lineSheets (قبل ← بعد) | کارت گرامر جدید | سؤال‌ها (قبل ← بعد) | سطرهای داستان (قبل ← بعد) | نتیجه |
+| ---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| A Year Without Rain | A | `selena-gomez-a-year-without-rain` | 52 ← 52 | 0 | ۰ | 103 ← 103 | 57 ← 57 | 91% (40/44) | 100% ← 100% | ۰ | 30 ← 44 | 48 ← 48 | ✓ strict+baseline |
+| Come & Get It | A | `selena-gomez-come-get-it` | 62 ← 62 | 0 | 3؛ `ur` line-1–line-3 | 77 ← 77 | 54 ← 54 | 91% (32/35) | 100% ← 100% | ۰ | 26 ← 41 | 40 ← 40 | ✓ strict+baseline |
+| It Ain't Me (with Selena Gomez) | A | `selena-gomez-it-ain-t-me-with-selena-gomez` | 58 ← 58 | 0 | ۰ | 71 ← 71 | 29 ← 29 | 76% (25/33) | 98% ← 98% | ۰ | 22 ← 34 | 41 ← 41 | ✓ strict+baseline |
+| Kill Em With Kindness | A | `selena-gomez-kill-em-with-kindness` | 44 ← 44 | 0 | ۰ | 60 ← 60 | 39 ← 39 | 91% (21/23) | 100% ← 100% | ۰ | 26 ← 41 | 40 ← 40 | ✓ strict+baseline |
+| Let Me Get Me | A | `selena-gomez-let-me-get-me` | 39 ← 39 | 0 | ۰ | 78 ← 78 | 36 ← 36 | 87% (34/39) | 100% ← 100% | ۰ | 18 ← 32 | 45 ← 45 | ✓ strict+baseline |
+| Look At Her Now | A | `selena-gomez-look-at-her-now` | 63 ← 63 | 0 | ۰ | 90 ← 90 | 58 ← 58 | 92% (36/39) | 84% ← 84% | ۰ | 26 ← 40 | 48 ← 48 | ✓ strict+baseline |
+| Lose You To Love Me | A | `selena-gomez-lose-you-to-love-me` | 63 ← 63 | 0 | ۰ | 79 ← 79 | 61 ← 61 | 95% (42/44) | 100% ← 100% | ۰ | 26 ← 38 | 48 ← 48 | ✓ strict+baseline |
+| My Mind & Me | A | `selena-gomez-my-mind-me` | 32 ← 32 | 0 | ۰ | 90 ← 90 | 55 ← 55 | 95% (40/42) | 100% ← 100% | ۰ | 26 ← 42 | 48 ← 48 | ✓ strict+baseline |
+| Naturally | A | `selena-gomez-naturally` | 48 ← 48 | 0 | ۰ | 62 ← 62 | 30 ← 30 | 92% (23/25) | 100% ← 100% | ۰ | 26 ← 38 | 40 ← 40 | ✓ strict+baseline |
+| People You Know | A | `selena-gomez-people-you-know` | 60 ← 60 | 0 | ۰ | 61 ← 61 | 34 ← 34 | 93% (27/29) | 80% ← 80% | ۰ | 26 ← 39 | 40 ← 40 | ✓ strict+baseline |
+| Rare | A | `selena-gomez-rare` | 64 ← 64 | 0 | ۰ | 78 ← 78 | 52 ← 52 | 89% (41/46) | 98% ← 98% | ۰ | 30 ← 44 | 48 ← 48 | ✓ strict+baseline |
+| Round & Round | A | `selena-gomez-round-round` | 63 ← 63 | 0 | ۰ | 87 ← 87 | 54 ← 54 | 87% (40/46) | 95% ← 95% | ۰ | 30 ← 45 | 48 ← 48 | ✓ strict+baseline |
+| Selfish Love (with Selena Gomez) | A | `selena-gomez-selfish-love-with-selena-gomez` | 38 ← 38 | 0 | 14؛ `es` line-1–line-31 | 35 ← 35 | 17 ← 17 | 93% (13/14) | 96% ← 96% | ۰ | 18 ← 30 | 40 ← 40 | ✓ strict+baseline |
+| Single Soon | A | `selena-gomez-single-soon` | 62 ← 62 | 0 | ۰ | 79 ← 79 | 38 ← 38 | 87% (27/31) | 100% ← 100% | ۰ | 26 ← 41 | 48 ← 48 | ✓ strict+baseline |
+| Who Says | A | `selena-gomez-who-says` | 58 ← 58 | 0 | ۰ | 88 ← 88 | 52 ← 52 | 94% (33/35) | 84% ← 84% | ۰ | 27 ← 40 | 48 ← 48 | ✓ strict+baseline |
+| Younger And Hotter Than Me | A | `selena-gomez-younger-and-hotter-than-me` | 31 ← 31 | 0 | ۰ | 74 ← 74 | 27 ← 27 | 85% (23/27) | 100% ← 100% | ۰ | 18 ← 33 | 41 ← 41 | ✓ strict+baseline |
+
+### چه چیزی در این نوبت تغییر کرد (بخش ۵.۶ و ۵.۰ راهنما)
+
+- **متادیتا:** در هر ۱۶ فایل یک جمله به `notes` دربارهٔ این ارتقا اضافه شد و `createdAt` به زمان همین مهاجرت (`2026-12-17T09:00:49Z`) به‌روز شد. `draftSchemaVersion=1` و `generator` دست‌نخورده ماندند. هیچ کلید ممنوعی (`idAliases`، `media`، `startMs`/`endMs` بیرون `sync`) در فایل نبود.
+- **حذف فایل‌های جانبی کلاس (بخش ۵.۰):** `A Year Without Rain/CLASS_REVIEW_FA.md` و `A Year Without Rain/CLASS_V7_FA.md` حذف شدند. کلید `class` خودِ جیسون در نوبت قبلی حذف شده بود.
+- کلید `class` در هیچ فایلی نیست؛ جست‌وجوی `"class"` در جیسون‌ها خالی است.
+
+### برگهٔ «یادگیری این خط» (بخش ۵.۴)
+
+- پوشش `lineSheets` بین ۸۰٪ تا ۱۰۰٪ و بالاتر از حدّ الزامیِ ۸۰٪ است؛ هیچ کارت گرامر بی‌پیوند، هیچ اصطلاح بدون `lineId` و هیچ تکرارِ جاافتاده در `lineIds` نیست (همه در خروجی strict بررسی شد).
+- **۳۷ خطی که عمداً خالی مانده‌اند** — همگی واکال/تک‌واژه یا اسم خاص‌اند (معیار راهنما: «فقط خط‌های واقعاً ساده مثل Oh, oh, oh»):
+
+  - It Ain't Me (with Selena Gomez) `line-49`: «Ah-ooh»
+  - Look At Her Now `line-1`: «Yeah»
+  - Look At Her Now `line-14`: «Mm-mm-mm, mm-mm-mm, mm-mm»
+  - Look At Her Now `line-16`: «Mm-mm-mm, mm-mm-mm, mm-mm»
+  - Look At Her Now `line-18`: «Mm-mm-mm, mm-mm-mm, mm-mm»
+  - Look At Her Now `line-20`: «Mm-mm-mm, mm-mm-mm, mm-mm»
+  - Look At Her Now `line-35`: «Mm-mm-mm, mm-mm-mm, mm-mm»
+  - Look At Her Now `line-37`: «Mm-mm-mm, mm-mm-mm, mm-mm»
+  - Look At Her Now `line-39`: «Mm-mm-mm, mm-mm-mm, mm-mm»
+  - Look At Her Now `line-41`: «Mm-mm-mm, mm-mm-mm, mm-mm»
+  - Look At Her Now `line-43`: «Ah»
+  - People You Know `line-33`: «Dum-dum-dum, da-da-dum-dum-dum»
+  - People You Know `line-34`: «Da-da-dum-dum, da-da-da-dum»
+  - People You Know `line-36`: «Dum-dum-dum, da-da-dum-dum-dum»
+  - People You Know `line-37`: «Da-da-dum-dum, da-da-da-dum»
+  - People You Know `line-49`: «Dum-dum-dum, da-da-dum-dum-dum Ooh»
+  - People You Know `line-50`: «Da-da-dum-dum, da-da-dum»
+  - People You Know `line-52`: «Dum-dum-dum, da-da-dum-dum-dum Ooh»
+  - People You Know `line-53`: «Da-da-dum-dum, da-da-dum»
+  - People You Know `line-55`: «Dum-dum-dum, da-da-dum-dum-dum Ooh»
+  - People You Know `line-56`: «Da-da-dum-dum, da-da-dum»
+  - People You Know `line-58`: «Dum-dum-dum, da-da-dum-dum-dum Ooh»
+  - People You Know `line-59`: «Da-da-dum-dum, da-da-dum»
+  - Rare `line-63`: «Ah, ah»
+  - Round & Round `line-61`: «Ooh-woah, ooh-woah, ooh-woah»
+  - Round & Round `line-62`: «Ooh-woah, ooh-woah, ooh-woah»
+  - Round & Round `line-63`: «Ooh-woah, ooh-woah, ooh-woah»
+  - Selfish Love (with Selena Gomez) `line-36`: «DJ Snake»
+  - Who Says `line-2`: «Hey»
+  - Who Says `line-7`: «Na-na-na-na, na-na-na-na, na-na-na-na-na»
+  - Who Says `line-8`: «Na-na-na-na, na-na-na-na, na-na-na-na-na»
+  - Who Says `line-10`: «Na-na-na-na, na-na-na-na, na-na-na-na-na»
+  - Who Says `line-11`: «Na-na-na-na, na-na-na-na, na-na-na-na-na»
+  - Who Says `line-23`: «Na-na-na-na, na-na-na-na, na-na-na-na-na»
+  - Who Says `line-24`: «Na-na-na-na, na-na-na-na, na-na-na-na-na»
+  - Who Says `line-26`: «Na-na-na-na, na-na-na-na, na-na-na-na-na»
+  - Who Says `line-27`: «Na-na-na-na, na-na-na-na, na-na-na-na-na»
+
+### مترادف/متضاد (بخش ۵.۱ و ۵.۲)
+
+- پوشش صفت/قید/فعلِ هر فایل با قاعدهٔ اعتبارسنج (بدون احتساب auxiliary/modal) بین ۷۰٪ تا ۱۰۰٪ است؛ حداقل ۲ سؤال «مترادف و متضاد» در همهٔ فایل‌ها هست. فهرست خالی وجود ندارد و `lexemeId` هر مترادف فقط وقتی هست که واژه در همین آهنگ کارت داشته باشد.
+- واژه‌های واجد شرایطی که **هیچ مترادف/متضادی ندارند** (طبق راهنما در REPORT می‌آید):
+
+- **A Year Without Rain**: `how`, `back`, `there`, `go`
+- **Come & Get It**: `go`, `once`, `even`
+- **It Ain't Me (with Selena Gomez)**: `out`, `where`, `own`, `up`, `somewhere`, `home`, `behind`, `back`
+- **Kill Em With Kindness**: `out`, `ever`
+- **Let Me Get Me**: `once`, `now`, `go`, `so`, `tonight`
+- **Look At Her Now**: `other`, `out`, `human`
+- **Lose You To Love Me**: `down`, `off`
+- **My Mind & Me**: `so`, `along`
+- **Naturally**: `how`, `away`
+- **People You Know**: `back`, `how`
+- **Rare**: `even`, `there`, `why`, `go`, `up`
+- **Round & Round**: `back`, `out`, `there`, `why`, `where`, `off`
+- **Selfish Love (with Selena Gomez)**: `over`
+- **Single Soon**: `here`, `out`, `go`, `why`
+- **Who Says**: `out`, `presidential`
+- **Younger And Hotter Than Me**: `now`, `more`, `own`, `any`
+
+### سطرهایی که متن‌شان تغییر کرد / شکسته شد / lexemeId حذف شد
+
+- **خط لیریکی تغییرکرده:۰** در هر ۱۶ فایل (`changedLines=0`)؛ سطر جدید یا شکسته‌شده:۰؛ `lexemeId` حذف‌شده:۰ (حالت۵.۳ رخ نداده).
+- **متن داستان** (خارج از شمارش `changedLines`، همراه با `.story.txt`):۲ اصلاح در همین ارتقا:
+  - Single Soon ص۱ خط۲: «There is a tear in one of its pockets» ← «There is a hole in one of its pockets» — کارت `en:tear` یعنی «اشک».
+  - My Mind & Me ص۴ خط۷: «Rosa asks if she would like a quiet minute» ← «Rosa asks if she wants a quiet minute» — کارت `en:like` یعنی «مثلِ».
+
+### فیلتر محتوا
+
+هیچ آهنگی در این نوبت علامت «باید حذف شود» نگرفته؛ ۱۷ آهنگ حذف‌شدهٔ قبلی در جدول کلی همین گزارش مانده‌اند. `It Ain't Me` (الکل/مستی صریح) و `Selfish Love` (جدایی/حسادت) طبق فیلتر قبلی مجاز تشخیص داده شده‌اند و یادداشت فایل همین را می‌گوید.
+
+### خروجی کامل آخرین اجرای `validate:draft --strict --require-voices --baseline`
+
+```
+
+> reedance-studio@1.0.71 validate:draft
+> node --import tsx scripts/validate-draft.ts /home/user/reedance-doc/drafts/en/01 --strict --require-voices --baseline /tmp/baseline
+
+✓ ../../home/user/reedance-doc/drafts/en/01/A Year Without Rain/A Year Without Rain.rddraft.json  lines=52 foreignLines=0 vocabulary=103 grammar=27 idioms=20 sentences=3 questions=44 practice=9L/3S/3lv/10e storyLines=48 storySongWords=100/103 (226 bold) lexemeCoverage=94% relatedWords=57 lineSheets=100% highlights=10w/3g/3i/2s voices=4 box(es) ~6:58 voiceChecks=8 baseline=A Year Without Rain.rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/Come & Get It/Come & Get It.rddraft.json  lines=62 foreignLines=3 vocabulary=77 grammar=25 idioms=14 sentences=3 questions=41 practice=9L/3S/3lv/10e storyLines=40 storySongWords=62/77 (171 bold) lexemeCoverage=90% relatedWords=54 lineSheets=100% highlights=10w/3g/3i/2s voices=4 box(es) ~6:59 voiceChecks=8 baseline=Come & Get It.rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/It Ain't Me (with Selena Gomez)/It Ain't Me (with Selena Gomez).rddraft.json  lines=58 foreignLines=0 vocabulary=71 grammar=20 idioms=9 sentences=3 questions=34 practice=9L/3S/3lv/10e storyLines=41 storySongWords=48/71 (121 bold) lexemeCoverage=95% relatedWords=29 lineSheets=98% highlights=10w/3g/3i/2s voices=4 box(es) ~6:42 voiceChecks=8 baseline=It Ain't Me (with Selena Gomez).rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/Kill Em With Kindness/Kill Em With Kindness.rddraft.json  lines=44 foreignLines=0 vocabulary=60 grammar=22 idioms=12 sentences=4 questions=41 practice=9L/3S/3lv/10e storyLines=40 storySongWords=55/60 (139 bold) lexemeCoverage=100% relatedWords=39 lineSheets=100% highlights=10w/3g/3i/2s voices=4 box(es) ~6:54 voiceChecks=8 baseline=Kill Em With Kindness.rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/Let Me Get Me/Let Me Get Me.rddraft.json  lines=39 foreignLines=0 vocabulary=78 grammar=19 idioms=8 sentences=3 questions=32 practice=9L/3S/3lv/10e storyLines=45 storySongWords=65/78 (148 bold) lexemeCoverage=95% relatedWords=36 lineSheets=100% highlights=10w/3g/3i/2s voices=4 box(es) ~6:52 voiceChecks=8 baseline=Let Me Get Me.rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/Look At Her Now/Look At Her Now.rddraft.json  lines=63 foreignLines=0 vocabulary=90 grammar=30 idioms=16 sentences=3 questions=40 practice=9L/3S/3lv/10e storyLines=48 storySongWords=82/90 (235 bold) lexemeCoverage=92% relatedWords=58 lineSheets=84% highlights=10w/3g/3i/2s voices=4 box(es) ~6:21 voiceChecks=8 baseline=Look At Her Now.rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/Lose You To Love Me/Lose You To Love Me.rddraft.json  lines=63 foreignLines=0 vocabulary=79 grammar=26 idioms=16 sentences=3 questions=38 practice=9L/3S/3lv/10e storyLines=48 storySongWords=66/79 (141 bold) lexemeCoverage=100% relatedWords=61 lineSheets=100% highlights=10w/3g/3i/2s voices=4 box(es) ~6:35 voiceChecks=8 synced=63/63 baseline=Lose You To Love Me.rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/My Mind & Me/My Mind & Me.rddraft.json  lines=32 foreignLines=0 vocabulary=90 grammar=25 idioms=16 sentences=3 questions=42 practice=9L/3S/3lv/10e storyLines=48 storySongWords=74/90 (215 bold) lexemeCoverage=95% relatedWords=55 lineSheets=100% highlights=10w/3g/3i/2s voices=4 box(es) ~6:42 voiceChecks=8 synced=26/32 baseline=My Mind & Me.rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/Naturally/Naturally.rddraft.json  lines=48 foreignLines=0 vocabulary=62 grammar=20 idioms=12 sentences=4 questions=38 practice=9L/3S/3lv/10e storyLines=40 storySongWords=58/62 (153 bold) lexemeCoverage=99% relatedWords=30 lineSheets=100% highlights=10w/3g/3i/2s voices=4 box(es) ~6:43 voiceChecks=8 synced=46/48 baseline=Naturally.rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/People You Know/People You Know.rddraft.json  lines=60 foreignLines=0 vocabulary=61 grammar=23 idioms=13 sentences=3 questions=39 practice=9L/3S/3lv/10e storyLines=40 storySongWords=55/61 (142 bold) lexemeCoverage=92% relatedWords=34 lineSheets=80% highlights=10w/3g/3i/2s voices=4 box(es) ~6:31 voiceChecks=8 synced=46/60 baseline=People You Know.rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/Rare/Rare.rddraft.json  lines=64 foreignLines=0 vocabulary=78 grammar=26 idioms=16 sentences=3 questions=44 practice=9L/3S/3lv/10e storyLines=48 storySongWords=60/78 (177 bold) lexemeCoverage=97% relatedWords=52 lineSheets=98% highlights=10w/3g/3i/2s voices=5 box(es) ~8:58 voiceChecks=11 synced=57/64 baseline=Rare.rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/Round & Round/Round & Round.rddraft.json  lines=63 foreignLines=0 vocabulary=87 grammar=27 idioms=16 sentences=3 questions=45 practice=9L/3S/3lv/10e storyLines=48 storySongWords=75/87 (202 bold) lexemeCoverage=98% relatedWords=54 lineSheets=95% highlights=10w/3g/3i/2s voices=4 box(es) ~6:20 voiceChecks=8 synced=58/63 baseline=Round & Round.rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/Selfish Love (with Selena Gomez)/Selfish Love (with Selena Gomez).rddraft.json  lines=38 foreignLines=14 vocabulary=35 grammar=16 idioms=6 sentences=3 questions=30 practice=9L/3S/3lv/9e storyLines=40 storySongWords=30/35 (69 bold) lexemeCoverage=89% relatedWords=17 lineSheets=96% highlights=10w/3g/3i/2s voices=4 box(es) ~6:47 voiceChecks=8 synced=35/38 baseline=Selfish Love (with Selena Gomez).rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/Single Soon/Single Soon.rddraft.json  lines=62 foreignLines=0 vocabulary=79 grammar=25 idioms=14 sentences=3 questions=41 practice=9L/3S/3lv/10e storyLines=48 storySongWords=73/79 (212 bold) lexemeCoverage=99% relatedWords=38 lineSheets=100% highlights=10w/3g/3i/2s voices=5 box(es) ~9:22 voiceChecks=10 synced=41/62 baseline=Single Soon.rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/Who Says/Who Says.rddraft.json  lines=58 foreignLines=0 vocabulary=88 grammar=24 idioms=15 sentences=3 questions=40 practice=9L/3S/3lv/10e storyLines=48 storySongWords=76/88 (218 bold) lexemeCoverage=94% relatedWords=52 lineSheets=84% highlights=10w/3g/3i/2s voices=4 box(es) ~6:29 voiceChecks=8 synced=56/58 baseline=Who Says.rddraft.json changedLines=0
+✓ ../../home/user/reedance-doc/drafts/en/01/Younger And Hotter Than Me/Younger And Hotter Than Me.rddraft.json  lines=31 foreignLines=0 vocabulary=74 grammar=19 idioms=6 sentences=3 questions=33 practice=9L/3S/3lv/10e storyLines=41 storySongWords=60/74 (167 bold) lexemeCoverage=99% relatedWords=27 lineSheets=100% highlights=10w/3g/3i/2s voices=4 box(es) ~6:36 voiceChecks=8 synced=26/31 baseline=Younger And Hotter Than Me.rddraft.json changedLines=0
+
+16/16 draft(s) pass (strict).
+```
