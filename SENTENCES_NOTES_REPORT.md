@@ -175,7 +175,7 @@ Scene context stays where it belongs: the card `contextFa`. No `background` note
 
 ## 9. Ambiguities (reported, not silently fixed)
 
-1. **`Kill Em With Kindness` idiom `knock-it` text reads «knit it»** (in `drafts/en/01/Kill Em With Kindness/…`) — almost certainly a lyric typo in the source text. Text left unchanged (migration rule: `changedLines=0`, text edits are not part of this pass). Flagged for a separate lyrics fix.
+1. **`Kill Em With Kindness` idiom `knock-it` text reads «knit it»** (in `drafts/en/01/Kill Em With Kindness/…`) — almost certainly a lyric typo in the source text. Text left unchanged (migration rule: `changedLines=0`, text edits are not part of this pass). Flagged for a separate lyrics fix. **Same class:** `Who Says` line-20 reads «they keep whitin' out the truth» — the reviewer flagged `whitin'` as a probable source-text typo (the `white-out` idiom sits in this file). The draft text is left unchanged (`changedLines=0`); the note `note-hurtin-g` only teaches final `-ing` dropping, which applies to the line as written either way.
 2. **Remaining empty line sheets** (IAM-49, Rare-63, WS-2, SL-36) — deliberately left empty; §5.7 forbids inventing non-educational notes to fill lines.
 3. **Question ids such as `idiom-help` (AYWR), `idiom-kindness`/`idiom-time` (KWK), `idiom-diamond`/`idiom-price`/`idiom-light` (WS)** are pre-existing **question** ids (skill «معنای اصطلاح»), not the old idioms list — kept unchanged. `grep '"idiom'` also hits these (see checklist).
 4. **Kind judgments for borderline items** follow the rubric + edge list in §2 (e.g. `run dry`→idiom vs `no matter what`→expression); one item's kind may reasonably be argued differently but none is blind-`idiom`.
@@ -225,3 +225,20 @@ Scene context stays where it belongs: the card `contextFa`. No `background` note
 - [x] `authorNotes` holds the operator note: original string preserved verbatim in all 16 files.
 - [x] `highlights.sentences` ≤8 refs (5/file), every ref valid; voices `sentenceIds` ≤4 and valid; no `idiomIds`.
 - [x] Strict + baseline pass: `16/16 draft(s) pass (strict)` with `changedLines=0` everywhere; reeview `1/1 … pass (strict)` (§10).
+
+## 12. Post-review corrections (2026-12-07)
+
+A reviewer pass found three scientifically wrong notes and one missed film reference. All four fixed on this branch; both validators re-run green afterwards (`16/16` + `1/1`, `changedLines=0` unchanged):
+
+| File | Note | Was (wrong) | Now (correct) |
+|---|---|---|---|
+| Kill Em With Kindness | `note-kill-linking` | «d و tِ پایانِ kill نرم می‌شود» / "the final t softens" — `kill` ends in **l**, has no d/t | Final **l** of `kill` links into `’em`: «کیلِم» as one unit / "the final l of kill carries into ’em" |
+| Lose You To Love Me | `note-wed-mistake` | title+body claimed `We'd` = **had** (and "look at always") | `We'd` = **would** here (bare `go` after `always`); the next verb decides: would + bare form vs had + past participle (`We'd always gone`) |
+| Selfish Love (with Selena Gomez) | `note-youre-sound` | reduction given as «چِر» | `you're` /jʊər/ reduces unstressed to «یِر» ("yir"); only the initial y is heard, no stress |
+| Reeview | `c-11-n-3` | «در این **فیلم** شکل اول گفته می‌شود» | «در این **دیالوگ** شکل اول گفته می‌شود» (matches the §8.3 pattern) |
+
+Acknowledged from the same review, **not** changed (within scope/law):
+- Repeated boilerplate notes across songs (wanna/’cause/-in'/’em) — legal (different lines/scopes) but thin; a future pass may personalize them.
+- `note-she-mistake` in Look At Her Now carries `lineIds` = 38 lines — schema-legal (≤50) but broad; kept because the he/she distinction applies to every such line.
+- Borderline kinds (e.g. `Naturally/thunder-lightning` → idiom) — rubric judgments, listed as arguable in §9.4.
+- Source-text typos `knit it` / `whitin'` — flagged in §9.1, texts untouched (`changedLines=0`).
