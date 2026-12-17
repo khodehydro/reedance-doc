@@ -8,7 +8,7 @@
   "level": "B2",
   "createdAt": "2026-12-17T09:00:49Z",
   "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
-  "notes": "همهٔ ۵۸ سطرِ غیرساختاری با تکرار و هم‌خوانی حفظ شدند، هیچ سطر بیش از ۱۴ واژه یا سطرِ زبان دیگر وجود ندارد. واژه‌های حقیقی پیوند آموزشی دارند، Na-na-na-na و Na-na-na-na-na آوای بی‌پیوندند. ’em به کارتِ they و در توضیح به شکل مفعولی them متصل است. like در would like فعل و در It’s like حرف اضافه است و کارتِ جدا دارد. whitin’ دقیقاً املای فایل است و شکل کاملش whiting از white در white out، نه whiten، آموزش داده شده است. beautiful me و star potential بازگوییِ نثر معیار دارند، در سطر Keep you beneath … فاعل و پیوند از بافت بازسازی شده و قطعی بودنِ واژه‌های حذف‌شده ادعا نشده است. perfect و price of beauty در بافتِ حمایتی و فشارِ قضاوت زیبایی توضیح داده شده‌اند، ارزش انسان به ظاهر محدود نشده و کمالِ واقعیِ بی‌نقص ادعا نشده است. اثر هنریِ ندیده‌شده، الماسِ تراش‌نخورده و آسمان استعاری ترجمه و با معنای لفظی مقایسه شده‌اند. داستانِ مستقل دربارهٔ تصویرگرِ بزرگسال و نمایشگاهِ کتابخانه است. CEFR تحریری است، صوت و لیریک رسمی تطبیق داده نشده و حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nMigration editorial correction: en:mean in Who Says now prioritizes intended meaning, with a new non-lyric example and a contextual table introduction; its ID and conjugation forms are unchanged.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.؛ 2026-12-17: ارتقا طبق پرامپت‌های جدید — شنیداری/گفتن، gapFill و echo، translationFa سؤال‌های order، پوشش مهم‌ها، برگهٔ یادگیری هر خط.",
+  "authorNotes": "همهٔ ۵۸ سطرِ غیرساختاری با تکرار و هم‌خوانی حفظ شدند، هیچ سطر بیش از ۱۴ واژه یا سطرِ زبان دیگر وجود ندارد. واژه‌های حقیقی پیوند آموزشی دارند، Na-na-na-na و Na-na-na-na-na آوای بی‌پیوندند. ’em به کارتِ they و در توضیح به شکل مفعولی them متصل است. like در would like فعل و در It’s like حرف اضافه است و کارتِ جدا دارد. whitin’ دقیقاً املای فایل است و شکل کاملش whiting از white در white out، نه whiten، آموزش داده شده است. beautiful me و star potential بازگوییِ نثر معیار دارند، در سطر Keep you beneath … فاعل و پیوند از بافت بازسازی شده و قطعی بودنِ واژه‌های حذف‌شده ادعا نشده است. perfect و price of beauty در بافتِ حمایتی و فشارِ قضاوت زیبایی توضیح داده شده‌اند، ارزش انسان به ظاهر محدود نشده و کمالِ واقعیِ بی‌نقص ادعا نشده است. اثر هنریِ ندیده‌شده، الماسِ تراش‌نخورده و آسمان استعاری ترجمه و با معنای لفظی مقایسه شده‌اند. داستانِ مستقل دربارهٔ تصویرگرِ بزرگسال و نمایشگاهِ کتابخانه است. CEFR تحریری است، صوت و لیریک رسمی تطبیق داده نشده و حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nMigration editorial correction: en:mean in Who Says now prioritizes intended meaning, with a new non-lyric example and a contextual table introduction; its ID and conjugation forms are unchanged.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.؛ 2026-12-17: ارتقا طبق پرامپت‌های جدید — شنیداری/گفتن، gapFill و echo، translationFa سؤال‌های order، پوشش مهم‌ها، برگهٔ یادگیری هر خط.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/Who Says.txt",
@@ -8133,82 +8133,6 @@
       }
     },
     {
-      "id": "meaning-funny",
-      "conceptId": "en:meaning-funny",
-      "tagFa": "معنا در بافت",
-      "tagEn": "Contextual meaning",
-      "titleFa": "«funny» یعنی عجیب یا خنده‌دار؟",
-      "titleEn": "Funny: strange or amusing?",
-      "bodyFa": "در «It's such a funny thing, now nothing's funny when it's you» کلمهٔ funny دو بار می‌آید و هر بار معنی‌اش کمی می‌چرخد: اول «عجیب و طعنه‌آمیز»، بعد «خنده‌دار». وقتی خودت هدفِ قضاوت باشی، دیگر چیزی خنده‌دار نیست. در ترجمه هم باید همین چرخش بماند: «چه چیزِ خنده‌داریه، ولی وقتی نوبتِ خودت باشه هیچی خنده‌دار نیست». it's you یعنی «وقتی خودتی»، نه «این تو هستی».",
-      "bodyEn": "In “It's such a funny thing, now nothing's funny when it's you”, funny comes twice and shifts each time: first “odd, ironic”, then “amusing”. Once you are the target of the judgement, nothing is amusing. Persian keeps the turn. It's you means “when it is you”, not “this is you”.",
-      "example": {
-        "text": "It sounds funny until you are the person waiting outside.",
-        "translationFa": "خنده‌دار به نظر می‌رسد تا وقتی خودت آن کسی باشی که بیرون منتظر است.",
-        "translationEn": "It sounds funny until you are the person waiting outside."
-      },
-      "lineIds": [
-        "line-19"
-      ],
-      "takeawayFa": "هم‌املایی الزاماً هم‌معنایی در دو بافت نیست.",
-      "takeawayEn": "Repeated spelling need not mean identical contextual sense.",
-      "check": {
-        "promptFa": "funny اول می‌تواند «عجیب» باشد؟",
-        "promptEn": "Can the first funny mean strange?",
-        "answerFa": "بله.",
-        "answerEn": "Yes."
-      }
-    },
-    {
-      "id": "beauty-worth",
-      "conceptId": "en:beauty-worth",
-      "tagFa": "نکتهٔ معنایی",
-      "tagEn": "Meaning note",
-      "titleFa": "«worth it» و «the price of beauty»",
-      "titleEn": "Worth it, price of beauty and perfect",
-      "bodyFa": "در «Who says you're not worth it?» عبارت worth it ارزش و لیاقتِ خودِ شخص را می‌سنجد، نه قیمتِ مالی. در «Trust me, that's the price of beauty» هم price استعارهٔ هزینه و فشارِ قضاوتِ زیبایی است. perfect در «Who says you're not perfect?» اغراقِ حمایتی است. درس ادعا نمی‌کند آدم‌ها بی‌نقص‌اند یا ارزششان فقط به ظاهر است. در فارسی «ارزششو نداری» و «بهای قشنگی» همان لحن را دارند.",
-      "bodyEn": "In “Who says you're not worth it?”, worth it measures the person's value, not a price tag. In “Trust me, that's the price of beauty”, price is the metaphor for what beauty judgement costs. Perfect in “Who says you're not perfect?” is supportive exaggeration; the lesson does not claim anyone is flawless or that looks are all a person is worth. “ارزششو نداری” and “بهای قشنگی” carry the tone.",
-      "example": {
-        "text": "Your worth does not depend on a perfect photograph.",
-        "translationFa": "ارزش تو به عکسِ بی‌نقص وابسته نیست.",
-        "translationEn": "Your worth does not depend on a perfect photograph."
-      },
-      "lineIds": [
-        "line-4",
-        "line-9",
-        "line-12",
-        "line-13",
-        "line-14",
-        "line-16",
-        "line-17",
-        "line-18",
-        "line-25",
-        "line-28",
-        "line-30",
-        "line-31",
-        "line-33",
-        "line-34",
-        "line-35",
-        "line-45",
-        "line-46",
-        "line-48",
-        "line-49",
-        "line-50",
-        "line-52",
-        "line-53",
-        "line-55",
-        "line-56",
-        "line-57"
-      ],
-      "takeawayFa": "استعارهٔ ارزش و بها را مالی یا مالکیتی نخوان.",
-      "takeawayEn": "Do not interpret worth and price as literal financial ownership.",
-      "check": {
-        "promptFa": "price اینجا فقط برچسب قیمتِ خرید است؟",
-        "promptEn": "Is price merely a purchase label here?",
-        "answerFa": "نه، استعارهٔ هزینهٔ عاطفی است.",
-        "answerEn": "No; it is a figurative emotional cost."
-      }
-    },
-    {
       "id": "nouns-comparisons",
       "conceptId": "en:nouns-comparisons",
       "tagFa": "اسم و صفت",
@@ -8439,146 +8363,10 @@
       }
     }
   ],
-  "idioms": [
-    {
-      "id": "diamond-rough",
-      "text": "a diamond in the rough",
-      "translationFa": "فردی ارزشمند با استعدادِ هنوز پرورش‌نیافته",
-      "translationEn": "a valuable person with unpolished potential",
-      "contextFa": "در «when you're a diamond in the rough?» عبارت diamond in the rough یعنی الماسِ تراش‌نخورده: چیزی ارزشمند که هنوز صیقل نخورده. در فارسی هم «الماسِ تراش‌نخورده» شناخته‌شده است و بارِ مثبتش را نگه می‌دارد.",
-      "contextEn": "In “when you're a diamond in the rough?”, a diamond in the rough is something precious not yet cut and polished. Persian “الماسِ تراش‌نخورده” is familiar and keeps the praise.",
-      "lineId": "line-4"
-    },
-    {
-      "id": "comes-to",
-      "text": "when it comes to me",
-      "translationFa": "وقتی بحثِ من پیش میاد",
-      "translationEn": "as for me; regarding me",
-      "contextFa": "در «But when it comes to me» عبارت when it comes to یعنی وقتی نوبت به چیزی می‌رسد و بحثش پیش می‌آید. هیچ حرکتی در کار نیست. me پس از to آمده و موضوع را می‌گوید.",
-      "contextEn": "In “But when it comes to me”, when it comes to means when the topic turns to something. There is no movement. Me after to names the subject.",
-      "lineId": "line-6"
-    },
-    {
-      "id": "beauty-queen",
-      "text": "beauty queen",
-      "translationFa": "برندهٔ مسابقهٔ زیبایی",
-      "translationEn": "a beauty contest winner",
-      "contextFa": "در «I'm no beauty queen» عبارت beauty queen یعنی برندهٔ مسابقهٔ زیبایی، و no یعنی اصلاً نیستم. همین «no» لحنِ فروتن و کمی شیطنت‌آمیز می‌سازد، چون سطرِ بعد خودش را زیبا می‌داند.",
-      "contextEn": "In “I'm no beauty queen”, a beauty queen is a pageant winner, and no means not at all. That no gives a modest, slightly cheeky tone, since the next clause calls her beautiful anyway.",
-      "lineId": "line-9"
-    },
-    {
-      "id": "every-right",
-      "text": "have every right to",
-      "translationFa": "کاملاً حقِ چیزی را داشتن",
-      "translationEn": "be fully entitled to",
-      "contextFa": "در «You've got every right to a beautiful life, come on» عبارت have every right to یعنی کاملاً حقِ داشتنِ چیزی را داشتن. every تأکیدِ تمامیت است و to هم حرفِ اضافهٔ حق است.",
-      "contextEn": "In “You've got every right to a beautiful life, come on”, have every right to means being fully entitled. Every stresses the whole of it, and to belongs to the right.",
-      "lineId": "line-12"
-    },
-    {
-      "id": "come-on",
-      "text": "come on",
-      "translationFa": "بیا دیگه، باور کن",
-      "translationEn": "come on; encouragement to believe or act",
-      "contextFa": "در «come on» این عبارت تشویق است: بیا، ادامه بده، باور کن. هیچ حرکتی در آن نیست و به خطابِ سطرِ قبل وصل می‌شود.",
-      "contextEn": "In “come on”, the phrase is encouragement: go on, believe it. There is no movement in it, and it hooks onto the address in the line before.",
-      "lineId": "line-12"
-    },
-    {
-      "id": "worth-it",
-      "text": "be worth it",
-      "translationFa": "ارزشش رو داشتن، لایقش بودن",
-      "translationEn": "be worthy; deserve it",
-      "contextFa": "در «Who says you're not worth it?» عبارت be worth it یعنی ارزشِ آن را داشتن. it در این بافت به همان زندگیِ خوب و زیبایی اشاره دارد، نه به یک کالا.",
-      "contextEn": "In “Who says you're not worth it?”, be worth it means deserving it. It points at that good, beautiful life, not a product.",
-      "lineId": "line-14"
-    },
-    {
-      "id": "only-hurting",
-      "text": "the only one that’s hurting",
-      "translationFa": "تنها کسی که درد می‌کشد",
-      "translationEn": "the sole person who is hurting",
-      "contextFa": "در «Who says you're the only one that's hurtin'?» عبارت the only one that's hurting یعنی تنها کسی که درد می‌کشد. hurts صفتِ فاعلیِ حال است و جمله این تنهایی را رد می‌کند.",
-      "contextEn": "In “Who says you're the only one that's hurtin'?”, the only one that's hurting is the lone sufferer. Hurting describes the person, and the line denies that loneliness.",
-      "lineId": "line-15"
-    },
-    {
-      "id": "trust-me",
-      "text": "trust me",
-      "translationFa": "باورم کن، به حرفم اعتماد کن",
-      "translationEn": "believe me",
-      "contextFa": "در «Trust me, that's the price of beauty» عبارت trust me اطمینان‌بخشیِ گفتاری است: باورم کن. جمله بعد توضیح می‌دهد چرا.",
-      "contextEn": "In “Trust me, that's the price of beauty”, trust me is spoken reassurance: believe me. The next clause explains why.",
-      "lineId": "line-16"
-    },
-    {
-      "id": "price-beauty",
-      "text": "the price of beauty",
-      "translationFa": "بها یا فشارِ همراه با زیبایی و داوریِ آن",
-      "translationEn": "the cost or pressure associated with beauty judgments",
-      "contextFa": "در «that's the price of beauty» عبارت the price of beauty یعنی بهایی که برای زیبایی پرداخت می‌شود. در بافت، فشارِ داوریِ دیگران. price هزینهٔ عاطفی است، نه پول.",
-      "contextEn": "In “that's the price of beauty”, the price of beauty is what beauty costs; in this context, the pressure of other people's judgement. Price is emotional cost, not money.",
-      "lineId": "line-16"
-    },
-    {
-      "id": "white-out",
-      "text": "white out the truth",
-      "translationFa": "حقیقت را محو یا پنهان کردن",
-      "translationEn": "erase or conceal the truth",
-      "contextFa": "در «but they keep whitin' out the truth» (صورتِ گفتاریِ whiting out) عبارت white out از لاکِ سفیدِ روی کاغذ آمده: محو کردنِ نوشته. اینجا یعنی حقیقت را پاک کردن، همان‌طور که روی کاغذ را پاک می‌کنند.",
-      "contextEn": "In “but they keep whitin' out the truth” (spoken for whiting out), white out comes from correction fluid: erasing what is written. Here it means erasing the truth.",
-      "lineId": "line-20"
-    },
-    {
-      "id": "work-art",
-      "text": "a work of art",
-      "translationFa": "یک اثر هنری",
-      "translationEn": "a creative work",
-      "contextFa": "در «It's like a work of art that never gets to see the light» عبارت a work of art یعنی اثرِ هنری. a می‌آید چون اثر یکی از چند چیز است، برخلافِ art که غیرقابل‌شمارش است.",
-      "contextEn": "In “It's like a work of art that never gets to see the light”, a work of art is a piece of art. A appears because a work is one item, unlike art, which is uncountable.",
-      "lineId": "line-21"
-    },
-    {
-      "id": "see-light",
-      "text": "see the light",
-      "translationFa": "آشکار و دیده شدن",
-      "translationEn": "become visible or publicly known",
-      "contextFa": "در «a work of art that never gets to see the light» عبارت see the light برای اثرِ هنری یعنی به نمایش درآمدن و دیده شدن. معنای دیگرش «فهمیدنِ حقیقت» اینجا مقصود نیست.",
-      "contextEn": "In “a work of art that never gets to see the light”, see the light for an artwork means being shown and seen. The other sense, understanding the truth, is not meant here.",
-      "lineId": "line-21"
-    },
-    {
-      "id": "touch-sky",
-      "text": "touch the sky",
-      "translationFa": "به اوج آرزو و امکان رسیدن",
-      "translationEn": "reach high ambitions",
-      "contextFa": "در «Keep you beneath the stars won't let you touch the sky» عبارت touch the sky یعنی به اوجِ آرزو رسیدن. beneath the stars هم تصویرِ کسی است که زیرِ ستاره‌ها نگه داشته می‌شود. sky نمادِ سقفِ ممکن‌هاست.",
-      "contextEn": "In “Keep you beneath the stars won't let you touch the sky”, touch the sky means reaching the height of what you want. Beneath the stars pictures someone held down under the sky.",
-      "lineId": "line-22"
-    },
-    {
-      "id": "star-potential-phrase",
-      "text": "star potential",
-      "translationFa": "استعدادِ ستاره شدن",
-      "translationEn": "potential to become a star",
-      "contextFa": "در «Who says you're not star potential?» عبارت star potential یعنی استعدادِ ستاره شدن. star در بافتِ هنر و سینما یعنی چهرهٔ مشهور. ساختِ اسم + اسم است، نه جمله.",
-      "contextEn": "In “Who says you're not star potential?”, star potential means the makings of a star, and star in film and music means a famous face. The frame is noun + noun, not a sentence.",
-      "lineId": "line-36"
-    },
-    {
-      "id": "pass-test",
-      "text": "pass the test",
-      "translationFa": "از پسِ آزمون براومدن، قبول شدن",
-      "translationEn": "succeed in a test or assessment",
-      "contextFa": "در «Who says you don't pass the test?» عبارت pass the test یعنی در آزمون قبول شدن و از پسِ ارزیابی برآمدن. pass اینجا رد نشدن از کنارِ چیزی نیست.",
-      "contextEn": "In “Who says you don't pass the test?”, pass the test means succeeding in an assessment. Pass is not walking by something.",
-      "lineId": "line-40"
-    }
-  ],
   "sentences": [
     {
       "id": "sentence-identity",
+      "kind": "sentence",
       "text": "I wouldn't wanna be anybody else",
       "translationFa": "نمی‌خواهم هیچ کس دیگری باشم",
       "translationEn": "I would not want to be anyone else.",
@@ -8588,6 +8376,7 @@
     },
     {
       "id": "sentence-funny",
+      "kind": "sentence",
       "text": "It's such a funny thing, now nothing's funny when it's you",
       "translationFa": "عجیبه، وقتی پای خودت وسط بیاد دیگه خنده‌دار نیست",
       "translationEn": "It is strange: it stops being funny when you are the one affected.",
@@ -8597,12 +8386,232 @@
     },
     {
       "id": "sentence-request",
+      "kind": "sentence",
       "text": "Would you tell me who said that?",
       "translationFa": "می‌شود بگویی چه کسی آن را گفت؟",
       "translationEn": "Please tell me who said that.",
       "contextFa": "در «Would you tell me who said that?» فعلِ would درخواست را مؤدب می‌کند و جمله پرسشِ توکار است: چه کسی این را گفت؟ who فاعلِ said است، پس ترتیب عوض نمی‌شود.",
       "contextEn": "In “Would you tell me who said that?”, would makes the request polite, and the embedded question keeps statement order: who is the subject of said.",
       "lineId": "line-43"
+    },
+    {
+      "id": "diamond-rough",
+      "kind": "idiom",
+      "text": "a diamond in the rough",
+      "translationFa": "فردی ارزشمند با استعدادِ هنوز پرورش‌نیافته",
+      "translationEn": "a valuable person with unpolished potential",
+      "contextFa": "در «when you're a diamond in the rough?» عبارت diamond in the rough یعنی الماسِ تراش‌نخورده: چیزی ارزشمند که هنوز صیقل نخورده. در فارسی هم «الماسِ تراش‌نخورده» شناخته‌شده است و بارِ مثبتش را نگه می‌دارد.",
+      "contextEn": "In “when you're a diamond in the rough?”, a diamond in the rough is something precious not yet cut and polished. Persian “الماسِ تراش‌نخورده” is familiar and keeps the praise.",
+      "lineId": "line-4"
+    },
+    {
+      "id": "comes-to",
+      "kind": "expression",
+      "text": "when it comes to me",
+      "translationFa": "وقتی بحثِ من پیش میاد",
+      "translationEn": "as for me; regarding me",
+      "contextFa": "در «But when it comes to me» عبارت when it comes to یعنی وقتی نوبت به چیزی می‌رسد و بحثش پیش می‌آید. هیچ حرکتی در کار نیست. me پس از to آمده و موضوع را می‌گوید.",
+      "contextEn": "In “But when it comes to me”, when it comes to means when the topic turns to something. There is no movement. Me after to names the subject.",
+      "lineId": "line-6"
+    },
+    {
+      "id": "beauty-queen",
+      "kind": "expression",
+      "text": "beauty queen",
+      "translationFa": "برندهٔ مسابقهٔ زیبایی",
+      "translationEn": "a beauty contest winner",
+      "contextFa": "در «I'm no beauty queen» عبارت beauty queen یعنی برندهٔ مسابقهٔ زیبایی، و no یعنی اصلاً نیستم. همین «no» لحنِ فروتن و کمی شیطنت‌آمیز می‌سازد، چون سطرِ بعد خودش را زیبا می‌داند.",
+      "contextEn": "In “I'm no beauty queen”, a beauty queen is a pageant winner, and no means not at all. That no gives a modest, slightly cheeky tone, since the next clause calls her beautiful anyway.",
+      "lineId": "line-9"
+    },
+    {
+      "id": "every-right",
+      "kind": "expression",
+      "text": "have every right to",
+      "translationFa": "کاملاً حقِ چیزی را داشتن",
+      "translationEn": "be fully entitled to",
+      "contextFa": "در «You've got every right to a beautiful life, come on» عبارت have every right to یعنی کاملاً حقِ داشتنِ چیزی را داشتن. every تأکیدِ تمامیت است و to هم حرفِ اضافهٔ حق است.",
+      "contextEn": "In “You've got every right to a beautiful life, come on”, have every right to means being fully entitled. Every stresses the whole of it, and to belongs to the right.",
+      "lineId": "line-12"
+    },
+    {
+      "id": "come-on",
+      "kind": "expression",
+      "text": "come on",
+      "translationFa": "بیا دیگه، باور کن",
+      "translationEn": "come on; encouragement to believe or act",
+      "contextFa": "در «come on» این عبارت تشویق است: بیا، ادامه بده، باور کن. هیچ حرکتی در آن نیست و به خطابِ سطرِ قبل وصل می‌شود.",
+      "contextEn": "In “come on”, the phrase is encouragement: go on, believe it. There is no movement in it, and it hooks onto the address in the line before.",
+      "lineId": "line-12"
+    },
+    {
+      "id": "worth-it",
+      "kind": "expression",
+      "text": "be worth it",
+      "translationFa": "ارزشش رو داشتن، لایقش بودن",
+      "translationEn": "be worthy; deserve it",
+      "contextFa": "در «Who says you're not worth it?» عبارت be worth it یعنی ارزشِ آن را داشتن. it در این بافت به همان زندگیِ خوب و زیبایی اشاره دارد، نه به یک کالا.",
+      "contextEn": "In “Who says you're not worth it?”, be worth it means deserving it. It points at that good, beautiful life, not a product.",
+      "lineId": "line-14"
+    },
+    {
+      "id": "only-hurting",
+      "kind": "expression",
+      "text": "the only one that’s hurting",
+      "translationFa": "تنها کسی که درد می‌کشد",
+      "translationEn": "the sole person who is hurting",
+      "contextFa": "در «Who says you're the only one that's hurtin'?» عبارت the only one that's hurting یعنی تنها کسی که درد می‌کشد. hurts صفتِ فاعلیِ حال است و جمله این تنهایی را رد می‌کند.",
+      "contextEn": "In “Who says you're the only one that's hurtin'?”, the only one that's hurting is the lone sufferer. Hurting describes the person, and the line denies that loneliness.",
+      "lineId": "line-15"
+    },
+    {
+      "id": "trust-me",
+      "kind": "sentence",
+      "text": "trust me",
+      "translationFa": "باورم کن، به حرفم اعتماد کن",
+      "translationEn": "believe me",
+      "contextFa": "در «Trust me, that's the price of beauty» عبارت trust me اطمینان‌بخشیِ گفتاری است: باورم کن. جمله بعد توضیح می‌دهد چرا.",
+      "contextEn": "In “Trust me, that's the price of beauty”, trust me is spoken reassurance: believe me. The next clause explains why.",
+      "lineId": "line-16"
+    },
+    {
+      "id": "price-beauty",
+      "kind": "idiom",
+      "text": "the price of beauty",
+      "translationFa": "بها یا فشارِ همراه با زیبایی و داوریِ آن",
+      "translationEn": "the cost or pressure associated with beauty judgments",
+      "contextFa": "در «that's the price of beauty» عبارت the price of beauty یعنی بهایی که برای زیبایی پرداخت می‌شود. در بافت، فشارِ داوریِ دیگران. price هزینهٔ عاطفی است، نه پول.",
+      "contextEn": "In “that's the price of beauty”, the price of beauty is what beauty costs; in this context, the pressure of other people's judgement. Price is emotional cost, not money.",
+      "lineId": "line-16"
+    },
+    {
+      "id": "white-out",
+      "kind": "phrasalVerb",
+      "text": "white out the truth",
+      "translationFa": "حقیقت را محو یا پنهان کردن",
+      "translationEn": "erase or conceal the truth",
+      "contextFa": "در «but they keep whitin' out the truth» (صورتِ گفتاریِ whiting out) عبارت white out از لاکِ سفیدِ روی کاغذ آمده: محو کردنِ نوشته. اینجا یعنی حقیقت را پاک کردن، همان‌طور که روی کاغذ را پاک می‌کنند.",
+      "contextEn": "In “but they keep whitin' out the truth” (spoken for whiting out), white out comes from correction fluid: erasing what is written. Here it means erasing the truth.",
+      "lineId": "line-20"
+    },
+    {
+      "id": "work-art",
+      "kind": "expression",
+      "text": "a work of art",
+      "translationFa": "یک اثر هنری",
+      "translationEn": "a creative work",
+      "contextFa": "در «It's like a work of art that never gets to see the light» عبارت a work of art یعنی اثرِ هنری. a می‌آید چون اثر یکی از چند چیز است، برخلافِ art که غیرقابل‌شمارش است.",
+      "contextEn": "In “It's like a work of art that never gets to see the light”, a work of art is a piece of art. A appears because a work is one item, unlike art, which is uncountable.",
+      "lineId": "line-21"
+    },
+    {
+      "id": "see-light",
+      "kind": "idiom",
+      "text": "see the light",
+      "translationFa": "آشکار و دیده شدن",
+      "translationEn": "become visible or publicly known",
+      "contextFa": "در «a work of art that never gets to see the light» عبارت see the light برای اثرِ هنری یعنی به نمایش درآمدن و دیده شدن. معنای دیگرش «فهمیدنِ حقیقت» اینجا مقصود نیست.",
+      "contextEn": "In “a work of art that never gets to see the light”, see the light for an artwork means being shown and seen. The other sense, understanding the truth, is not meant here.",
+      "lineId": "line-21"
+    },
+    {
+      "id": "touch-sky",
+      "kind": "idiom",
+      "text": "touch the sky",
+      "translationFa": "به اوج آرزو و امکان رسیدن",
+      "translationEn": "reach high ambitions",
+      "contextFa": "در «Keep you beneath the stars won't let you touch the sky» عبارت touch the sky یعنی به اوجِ آرزو رسیدن. beneath the stars هم تصویرِ کسی است که زیرِ ستاره‌ها نگه داشته می‌شود. sky نمادِ سقفِ ممکن‌هاست.",
+      "contextEn": "In “Keep you beneath the stars won't let you touch the sky”, touch the sky means reaching the height of what you want. Beneath the stars pictures someone held down under the sky.",
+      "lineId": "line-22"
+    },
+    {
+      "id": "star-potential-phrase",
+      "kind": "expression",
+      "text": "star potential",
+      "translationFa": "استعدادِ ستاره شدن",
+      "translationEn": "potential to become a star",
+      "contextFa": "در «Who says you're not star potential?» عبارت star potential یعنی استعدادِ ستاره شدن. star در بافتِ هنر و سینما یعنی چهرهٔ مشهور. ساختِ اسم + اسم است، نه جمله.",
+      "contextEn": "In “Who says you're not star potential?”, star potential means the makings of a star, and star in film and music means a famous face. The frame is noun + noun, not a sentence.",
+      "lineId": "line-36"
+    },
+    {
+      "id": "pass-test",
+      "kind": "sentence",
+      "text": "pass the test",
+      "translationFa": "از پسِ آزمون براومدن، قبول شدن",
+      "translationEn": "succeed in a test or assessment",
+      "contextFa": "در «Who says you don't pass the test?» عبارت pass the test یعنی در آزمون قبول شدن و از پسِ ارزیابی برآمدن. pass اینجا رد نشدن از کنارِ چیزی نیست.",
+      "contextEn": "In “Who says you don't pass the test?”, pass the test means succeeding in an assessment. Pass is not walking by something.",
+      "lineId": "line-40"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-meaning-funny",
+      "kind": "usage",
+      "titleFa": "«funny» یعنی عجیب یا خنده‌دار؟",
+      "titleEn": "“funny”: odd or funny?",
+      "bodyFa": "در آهنگ: «It's such a funny thing, now nothing's funny when it's you». funny دو بار می‌آید و معنی می‌چرخد: بار اول «عجیب و طعنه‌آمیز»، بار دوم «خنده‌دار». معنی را از همان جمله بگیر، نه از فرهنگ لغتِ تنها.",
+      "bodyEn": "In the song: “It's such a funny thing, now nothing's funny when it's you”. Funny appears twice and shifts meaning: first “odd and ironic”, then “amusing”. Take the meaning from the sentence, not the dictionary alone.",
+      "lineIds": [
+        "line-19"
+      ]
+    },
+    {
+      "id": "note-em-colloquial",
+      "kind": "colloquial",
+      "titleFa": "کوتاهِ ’em همان them است",
+      "titleEn": "The short ’em is them",
+      "bodyFa": "در آهنگ: «You tell 'em what you mean». کوتاهِ ’em همان them است و در گفتارِ سریع به‌جایش می‌آید. در نوشتهٔ رسمی them کامل می‌آید.",
+      "bodyEn": "In the song: “You tell ’em what you mean”. The short ’em is them, used in fast speech. Formal writing uses full them.",
+      "lineIds": [
+        "line-20"
+      ]
+    },
+    {
+      "id": "note-hurtin-g",
+      "kind": "colloquial",
+      "titleFa": "hurtin' و whitin' بدونِ g پایانی",
+      "titleEn": "hurtin' and whitin' without the final g",
+      "bodyFa": "در آهنگ: «Who says you're the only one that's hurtin'?» و «they keep whitin' out the truth». g پایانِ این فعل‌ها در گفتارِ روان شنیده نمی‌شود: hurtin' همان hurting است. در نوشتهٔ رسمی -ing کامل می‌آید.",
+      "bodyEn": "In the song: “the only one that's hurtin'”. The final g drops in fluent speech: hurtin' is hurting. Formal writing keeps full -ing.",
+      "lineIds": [
+        "line-15",
+        "line-20",
+        "line-32",
+        "line-47",
+        "line-54"
+      ]
+    },
+    {
+      "id": "note-wanna-colloquial",
+      "kind": "colloquial",
+      "titleFa": "wanna شکلِ گفتاریِ want to",
+      "titleEn": "Wanna as the spoken form of “want to”",
+      "bodyFa": "در آهنگ: «I wouldn't wanna be anybody else». wanna در گفتار یعنی want to و با wouldn't می‌آید: «نمی‌خواهم باشم». در نوشتهٔ رسمی want to کامل می‌آید.",
+      "bodyEn": "In the song: “I wouldn't wanna be anybody else”. Wanna means want to in speech and follows wouldn't here. Formal writing uses full want to.",
+      "lineIds": [
+        "line-1",
+        "line-6"
+      ]
+    },
+    {
+      "id": "note-na-vocal",
+      "kind": "listening",
+      "titleFa": "آواهای Na-na و Hey جمله نیستند",
+      "titleEn": "The sounds Na-na and Hey are not sentences",
+      "bodyFa": "در آهنگ: «Na-na-na-na, na-na-na-na, na-na-na-na-na». این سطر جمله نیست؛ آوای ریتمیکِ هم‌خوانی است و فاعل و فعلی حذف نشده. در ترجمه همان صدا می‌ماند: «نا نا نا نا».",
+      "bodyEn": "In the song: “Na-na-na-na…”. This line is not a sentence; it is a rhythmic chorus sound with no elided subject or verb. The translation keeps the sound.",
+      "lineIds": [
+        "line-7",
+        "line-8",
+        "line-10",
+        "line-11",
+        "line-23",
+        "line-24",
+        "line-26",
+        "line-27"
+      ]
     }
   ],
   "vocabularyTables": [
@@ -10930,23 +10939,6 @@
         "reasonEn": "§3: make plus object plus adjective — made me insecure."
       }
     ],
-    "idioms": [
-      {
-        "idiomId": "worth-it",
-        "reasonFa": "اصل ۴٫۱: be worth it عبارتی بسیار رایجِ گفتار.",
-        "reasonEn": "§4.1: be worth it — a very common spoken phrase."
-      },
-      {
-        "idiomId": "come-on",
-        "reasonFa": "اصل ۴٫۱: come on در گفتار برای تشویق و باور، رایج.",
-        "reasonEn": "§4.1: come on — the common spoken word for urging and disbelief."
-      },
-      {
-        "idiomId": "diamond-rough",
-        "reasonFa": "اصل ۴٫۱: a diamond in the rough اصطلاحِ رایج دربارهٔ استعدادِ نهفته.",
-        "reasonEn": "§4.1: a diamond in the rough — the common idiom for hidden potential."
-      }
-    ],
     "sentences": [
       {
         "sentenceId": "sentence-identity",
@@ -10957,6 +10949,21 @@
         "sentenceId": "sentence-request",
         "reasonFa": "اصل ۴٫۲: Would you tell me who said that? الگوی مؤدبانهٔ درخواست.",
         "reasonEn": "§4.2: Would you tell me who said that? — the polite request pattern."
+      },
+      {
+        "sentenceId": "worth-it",
+        "reasonFa": "اصل ۴٫۱: be worth it عبارتی بسیار رایجِ گفتار.",
+        "reasonEn": "§4.1: be worth it — a very common spoken phrase."
+      },
+      {
+        "sentenceId": "come-on",
+        "reasonFa": "اصل ۴٫۱: come on در گفتار برای تشویق و باور، رایج.",
+        "reasonEn": "§4.1: come on — the common spoken word for urging and disbelief."
+      },
+      {
+        "sentenceId": "diamond-rough",
+        "reasonFa": "اصل ۴٫۱: a diamond in the rough اصطلاحِ رایج دربارهٔ استعدادِ نهفته.",
+        "reasonEn": "§4.1: a diamond in the rough — the common idiom for hidden potential."
       }
     ]
   },
@@ -13938,12 +13945,12 @@
             "en:beauty",
             "en:beautiful"
           ],
-          "idiomIds": [
-            "beauty-queen"
-          ],
           "grammarIds": [
             "such-no-only",
             "beautiful-me"
+          ],
+          "sentenceIds": [
+            "beauty-queen"
           ]
         },
         "checks": [
@@ -14009,12 +14016,12 @@
             "en:truth",
             "en:they"
           ],
-          "idiomIds": [
-            "white-out"
-          ],
           "grammarIds": [
             "keep-ing",
             "get-to-see"
+          ],
+          "sentenceIds": [
+            "white-out"
           ]
         },
         "checks": [
@@ -14080,12 +14087,12 @@
             "en:rough",
             "en:judge"
           ],
-          "idiomIds": [
-            "diamond-rough"
-          ],
           "grammarIds": [
             "rhetorical-infinitive",
             "be-forms"
+          ],
+          "sentenceIds": [
+            "diamond-rough"
           ]
         },
         "checks": [

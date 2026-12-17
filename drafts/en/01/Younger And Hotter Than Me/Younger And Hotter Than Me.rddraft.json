@@ -8,7 +8,7 @@
   "level": "B2",
   "createdAt": "2026-12-17T09:00:49Z",
   "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
-  "notes": "تولید تازه، بازبینی محتوا: مجاز. مقایسهٔ سن و جذابیت و جدایی بدون توصیفِ جنسی، سن یا مقرراتِ ID از متن حدس زده نشده. تمام ۳۱ سطر با تکرارها حفظ شده‌اند، فقط برچسب و پرانتزِ آوایی برداشته شده. داستانِ مستقل دربارهٔ کلاسِ بزرگسالان است، نه بازنویسیِ ترانه. شباهت‌های نزدیکِ واژگانی یادداشتِ دوسویه دارند. برای انتشارِ related words اندروید حداقل 0.1.2 لازم است، بسته‌ای منتشر نشده است. سطحِ داستان B1 (ساده‌تر از B2 آهنگ)، جدولِ غیرفعلی صرفِ مستقلِ ساختگی نیست.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.؛ 2026-12-17: ارتقا طبق پرامپت‌های جدید — شنیداری/گفتن، gapFill و echo، translationFa سؤال‌های order، پوشش مهم‌ها، برگهٔ یادگیری هر خط.",
+  "authorNotes": "تولید تازه، بازبینی محتوا: مجاز. مقایسهٔ سن و جذابیت و جدایی بدون توصیفِ جنسی، سن یا مقرراتِ ID از متن حدس زده نشده. تمام ۳۱ سطر با تکرارها حفظ شده‌اند، فقط برچسب و پرانتزِ آوایی برداشته شده. داستانِ مستقل دربارهٔ کلاسِ بزرگسالان است، نه بازنویسیِ ترانه. شباهت‌های نزدیکِ واژگانی یادداشتِ دوسویه دارند. برای انتشارِ related words اندروید حداقل 0.1.2 لازم است، بسته‌ای منتشر نشده است. سطحِ داستان B1 (ساده‌تر از B2 آهنگ)، جدولِ غیرفعلی صرفِ مستقلِ ساختگی نیست.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.؛ 2026-12-17: ارتقا طبق پرامپت‌های جدید — شنیداری/گفتن، gapFill و echo، translationFa سؤال‌های order، پوشش مهم‌ها، برگهٔ یادگیری هر خط.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from khodehydro/reedance-doc / reedance/en/01/Younger And Hotter Than Me.txt",
@@ -5462,65 +5462,10 @@
       ]
     }
   ],
-  "idioms": [
-    {
-      "id": "leash",
-      "text": "on your leash",
-      "translationFa": "زیرِ فرمانِ تو",
-      "translationEn": "under your control",
-      "contextFa": "در «Now I'm a dog on your leash» عبارت on a leash یعنی قلاده به گردن داشتن: کسی که به دیگری وابسته و تحتِ کنترل است. تصویرِ قلاده استعاری است و از سطرِ «angel» تا «dog» همان سقوط را نشان می‌دهد.",
-      "contextEn": "In “Now I'm a dog on your leash”, on a leash means tied and controlled. The leash is a metaphor, and the drop from angel to dog is the fall.",
-      "lineId": "line-4"
-    },
-    {
-      "id": "mind",
-      "text": "in my head",
-      "translationFa": "در تصورِ من",
-      "translationEn": "in my imagination",
-      "contextFa": "در «Is it all in my head?» عبارت all in my head یعنی ساختهٔ ذهنِ خودم و واقعیت نداشتن. حالا خودش شک می‌کند که آن نگرانی‌ها را از خودش درآورده.",
-      "contextEn": "In “Is it all in my head?”, all in my head means made up by me, not real. Now she doubts her own suspicions.",
-      "lineId": "line-20"
-    },
-    {
-      "id": "past",
-      "text": "move on",
-      "translationFa": "از گذشته عبور کردن",
-      "translationEn": "progress beyond a past experience",
-      "contextFa": "در «Should have moved on instead» ساختِ should have + اسم مفعول یعنی کاری را که نکردی و حالا حسرتش را می‌خوری. move on یعنی گذشتن از یک رابطه و ادامه دادن. instead هم می‌گوید به‌جای این کار، آن کار را می‌کردم.",
-      "contextEn": "In “Should have moved on instead”, should have + participle is the regret for the thing you did not do. Move on is to leave a relationship behind. Instead says what she should have done in place of it.",
-      "lineId": "line-21"
-    },
-    {
-      "id": "search",
-      "text": "look for",
-      "translationFa": "دنبالِ چیزی گشتن",
-      "translationEn": "search for",
-      "contextFa": "در «Lookin' for something to tell you» عبارت look for یعنی دنبالِ چیزی گشتن. برای گفتن دنبالِ موضوع می‌گردد، یعنی حرفی برای گفتن ندارد.",
-      "contextEn": "In “Lookin' for something to tell you”, look for is to search. She is hunting for a topic, which means she has nothing to say.",
-      "lineId": "line-16"
-    },
-    {
-      "id": "cinema",
-      "text": "at the movies",
-      "translationFa": "در سینما",
-      "translationEn": "at the cinema",
-      "contextFa": "در «Pictures of you at the movies» عبارت at the movies یعنی در سینما، نه در حالِ تماشای فیلم در خانه. pictures جمع است و عکس‌ها را می‌گوید.",
-      "contextEn": "In “Pictures of you at the movies”, at the movies means at the cinema, not watching at home. Pictures is a plural: photographs.",
-      "lineId": "line-18"
-    },
-    {
-      "id": "age",
-      "text": "not getting any younger",
-      "translationFa": "جوون‌تر نشدن، سن که داره می‌ره بالا",
-      "translationEn": "aging rather than becoming younger",
-      "contextFa": "در «We're not gettin' any younger» عبارت not getting any younger یعنی دارد پیر می‌شود و وقت کم است. any در جملهٔ منفی تأکید می‌کند و صفتِ تفضیلیِ younger ثابت می‌ماند.",
-      "contextEn": "In “We're not gettin' any younger”, not getting any younger means time is passing and there is less of it. Any adds emphasis in the negative, and the comparative younger stays put.",
-      "lineId": "line-14"
-    }
-  ],
   "sentences": [
     {
       "id": "sentence-1",
+      "kind": "sentence",
       "text": "Now I use my own ID",
       "translationFa": "حالا از مدرکِ شناساییِ خودم استفاده می‌کنم",
       "translationEn": "Now I use my own ID.",
@@ -5530,6 +5475,7 @@
     },
     {
       "id": "sentence-2",
+      "kind": "sentence",
       "text": "Is it all in my head?",
       "translationFa": "آیا همه‌اش ساختهٔ ذهنِ من است؟",
       "translationEn": "Is it all only in my imagination?",
@@ -5539,12 +5485,114 @@
     },
     {
       "id": "sentence-3",
+      "kind": "sentence",
       "text": "Someone else",
       "translationFa": "کسی دیگر",
       "translationEn": "Someone else.",
       "contextFa": "در «Someone else» و «Was I someone else?» و «Now you are someone else» یک عبارت سه بار با فاعلِ مختلف تکرار می‌شود و هر بار معنا عوض می‌شود: کسِ دیگر، کسِ دیگر بودم، تو کسِ دیگر شدی.",
       "contextEn": "In “Someone else”, “Was I someone else?” and “Now you are someone else”, one phrase returns three times with a different subject and a different meaning each time.",
       "lineId": "line-26"
+    },
+    {
+      "id": "leash",
+      "kind": "expression",
+      "text": "on your leash",
+      "translationFa": "زیرِ فرمانِ تو",
+      "translationEn": "under your control",
+      "contextFa": "در «Now I'm a dog on your leash» عبارت on a leash یعنی قلاده به گردن داشتن: کسی که به دیگری وابسته و تحتِ کنترل است. تصویرِ قلاده استعاری است و از سطرِ «angel» تا «dog» همان سقوط را نشان می‌دهد.",
+      "contextEn": "In “Now I'm a dog on your leash”, on a leash means tied and controlled. The leash is a metaphor, and the drop from angel to dog is the fall.",
+      "lineId": "line-4"
+    },
+    {
+      "id": "mind",
+      "kind": "expression",
+      "text": "in my head",
+      "translationFa": "در تصورِ من",
+      "translationEn": "in my imagination",
+      "contextFa": "در «Is it all in my head?» عبارت all in my head یعنی ساختهٔ ذهنِ خودم و واقعیت نداشتن. حالا خودش شک می‌کند که آن نگرانی‌ها را از خودش درآورده.",
+      "contextEn": "In “Is it all in my head?”, all in my head means made up by me, not real. Now she doubts her own suspicions.",
+      "lineId": "line-20"
+    },
+    {
+      "id": "past",
+      "kind": "phrasalVerb",
+      "text": "move on",
+      "translationFa": "از گذشته عبور کردن",
+      "translationEn": "progress beyond a past experience",
+      "contextFa": "در «Should have moved on instead» ساختِ should have + اسم مفعول یعنی کاری را که نکردی و حالا حسرتش را می‌خوری. move on یعنی گذشتن از یک رابطه و ادامه دادن. instead هم می‌گوید به‌جای این کار، آن کار را می‌کردم.",
+      "contextEn": "In “Should have moved on instead”, should have + participle is the regret for the thing you did not do. Move on is to leave a relationship behind. Instead says what she should have done in place of it.",
+      "lineId": "line-21"
+    },
+    {
+      "id": "search",
+      "kind": "phrasalVerb",
+      "text": "look for",
+      "translationFa": "دنبالِ چیزی گشتن",
+      "translationEn": "search for",
+      "contextFa": "در «Lookin' for something to tell you» عبارت look for یعنی دنبالِ چیزی گشتن. برای گفتن دنبالِ موضوع می‌گردد، یعنی حرفی برای گفتن ندارد.",
+      "contextEn": "In “Lookin' for something to tell you”, look for is to search. She is hunting for a topic, which means she has nothing to say.",
+      "lineId": "line-16"
+    },
+    {
+      "id": "cinema",
+      "kind": "expression",
+      "text": "at the movies",
+      "translationFa": "در سینما",
+      "translationEn": "at the cinema",
+      "contextFa": "در «Pictures of you at the movies» عبارت at the movies یعنی در سینما، نه در حالِ تماشای فیلم در خانه. pictures جمع است و عکس‌ها را می‌گوید.",
+      "contextEn": "In “Pictures of you at the movies”, at the movies means at the cinema, not watching at home. Pictures is a plural: photographs.",
+      "lineId": "line-18"
+    },
+    {
+      "id": "age",
+      "kind": "expression",
+      "text": "not getting any younger",
+      "translationFa": "جوون‌تر نشدن، سن که داره می‌ره بالا",
+      "translationEn": "aging rather than becoming younger",
+      "contextFa": "در «We're not gettin' any younger» عبارت not getting any younger یعنی دارد پیر می‌شود و وقت کم است. any در جملهٔ منفی تأکید می‌کند و صفتِ تفضیلیِ younger ثابت می‌ماند.",
+      "contextEn": "In “We're not gettin' any younger”, not getting any younger means time is passing and there is less of it. Any adds emphasis in the negative, and the comparative younger stays put.",
+      "lineId": "line-14"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-ing-g-colloquial",
+      "kind": "colloquial",
+      "titleFa": "فعل‌های ing بدونِ g پایانی",
+      "titleEn": "Final -ing without the g",
+      "bodyFa": "در آهنگ: «We're not gettin' any younger» و «For thinkin' you were different». g پایانِ این فعل‌ها در گفتارِ روان شنیده نمی‌شود: gettin' همان getting است. این شکل فقط در متنِ ترانه می‌آید؛ در نوشتهٔ رسمی -ing کامل است.",
+      "bodyEn": "In the song: “We're not gettin' any younger”. The final g drops in fluent speech: gettin' is getting. The spelling belongs to lyrics; formal writing keeps full -ing.",
+      "lineIds": [
+        "line-12",
+        "line-14",
+        "line-16",
+        "line-17",
+        "line-22",
+        "line-24"
+      ]
+    },
+    {
+      "id": "note-waited-ed",
+      "kind": "pronunciation",
+      "titleFa": "هجایِ جداِ -ed در «waited»",
+      "titleEn": "The separate -ed syllable in “waited”",
+      "bodyFa": "در آهنگ: «Waited outside your apartment». بعد از t و d، پسوندِ -ed یک هجای جدا می‌شود: waited دو هجاست (وِیتِد) و در فارسی نباید به «وِیت» برسد. همین قانون در wanted و needed هست.",
+      "bodyEn": "In the song: “Waited outside your apartment”. After t or d the -ed ending becomes its own syllable: waited has two syllables, not one. The same rule applies to wanted and needed.",
+      "lineIds": [
+        "line-1",
+        "line-30"
+      ]
+    },
+    {
+      "id": "note-linking-im-a",
+      "kind": "pronunciation",
+      "titleFa": "چسبیدنِ I'm a به هم",
+      "titleEn": "Linking I'm to a",
+      "bodyFa": "در آهنگ: «Now I'm a dog on your leash». در تلفظِ روان، I'm a به هم می‌چسبد و «آیمَ» یک واحد شنیده می‌شود؛ مِِِ a ضعیف است. این چسبیدن را linking می‌گویند و معنی عوض نمی‌شود.",
+      "bodyEn": "In the song: “Now I'm a dog on your leash”. In fluent speech I'm and a link as one unit and the a is weak. This is called linking; the meaning does not change.",
+      "lineIds": [
+        "line-4"
+      ]
     }
   ],
   "vocabularyTables": [
@@ -8462,23 +8510,6 @@
         "reasonEn": "§3: should have plus past participle for regret — a common pattern."
       }
     ],
-    "idioms": [
-      {
-        "idiomId": "past",
-        "reasonFa": "اصل ۴٫۱: move on یعنی از گذشته گذشتن، فعلِ عبارتیِ بسیار رایج.",
-        "reasonEn": "§4.1: move on — a very common phrasal verb for moving past something."
-      },
-      {
-        "idiomId": "mind",
-        "reasonFa": "اصل ۴٫۱: in my head عبارتی رایج برای «در تصورِ من».",
-        "reasonEn": "§4.1: in my head — the common phrase for 'in my imagination'."
-      },
-      {
-        "idiomId": "age",
-        "reasonFa": "اصل ۴٫۱: not getting any younger عبارتی رایج دربارهٔ گذرِ سن.",
-        "reasonEn": "§4.1: not getting any younger — a common phrase about ageing."
-      }
-    ],
     "sentences": [
       {
         "sentenceId": "sentence-2",
@@ -8489,6 +8520,21 @@
         "sentenceId": "sentence-1",
         "reasonFa": "اصل ۴٫۲: Now I use my own ID الگوی use my own … را می‌آموزد.",
         "reasonEn": "§4.2: Now I use my own ID teaches the use my own … pattern."
+      },
+      {
+        "sentenceId": "past",
+        "reasonFa": "اصل ۴٫۱: move on یعنی از گذشته گذشتن، فعلِ عبارتیِ بسیار رایج.",
+        "reasonEn": "§4.1: move on — a very common phrasal verb for moving past something."
+      },
+      {
+        "sentenceId": "mind",
+        "reasonFa": "اصل ۴٫۱: in my head عبارتی رایج برای «در تصورِ من».",
+        "reasonEn": "§4.1: in my head — the common phrase for 'in my imagination'."
+      },
+      {
+        "sentenceId": "age",
+        "reasonFa": "اصل ۴٫۱: not getting any younger عبارتی رایج دربارهٔ گذرِ سن.",
+        "reasonEn": "§4.1: not getting any younger — a common phrase about ageing."
       }
     ]
   },
@@ -10869,12 +10915,12 @@
             "en:get",
             "en:seem"
           ],
-          "idiomIds": [
-            "age"
-          ],
           "grammarIds": [
             "comparison",
             "seem-to-ellipsis"
+          ],
+          "sentenceIds": [
+            "age"
           ]
         },
         "checks": [
@@ -11001,12 +11047,12 @@
             "en:all",
             "en:movie"
           ],
-          "idiomIds": [
-            "mind"
-          ],
           "grammarIds": [
             "head",
             "question"
+          ],
+          "sentenceIds": [
+            "mind"
           ]
         },
         "checks": [

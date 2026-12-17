@@ -8,7 +8,7 @@
   "level": "B2",
   "createdAt": "2026-12-17T09:00:49Z",
   "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
-  "notes": "تمام ۶۰ سطر غیرساختاری فایل خام با حفظ ترتیب و تکرارها آمده‌اند. پرانتزِ دور هم‌خوانی از نمایش حذف شده اما واژه‌های داخل آن، در جای خود حفظ شده‌اند. آواهای Dum/Da/Ooh lexemeId ندارند. هیچ سطر زبان دیگر وجود ندارد. how’s it feel با خوانش how does it feel آموزش داده شده، نه how is it feel. feeling’s یعنی feeling is. people جمعِ person و most شکل عالیِ much است. used to حالتِ گذشته را می‌رساند و با be used to یکی نیست. dry/on fire/ashes/taste استعاره‌های پیوسته‌اند. higher با احتیاط، اوجِ هیجان ترجمه شده، معنای احتمالیِ دیگرش در گرامر ذکر شده و به مصرفِ مادهٔ مشخصی نسبت داده نشده است. take it back مرجعِ بافتی دارد و به شیء مشخصی محدود نشده است. هیچ غلط تایپی بدون منبع رسمی اصلاح نشده و صوت شنیده نشده است. سطح داستان A2 ارزیابی تحریری است، تعداد محدودی صورتِ کامل یا شرطیِ رایج در روایت هست. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.؛ 2026-12-17: ارتقا طبق پرامپت‌های جدید — شنیداری/گفتن، gapFill و echo، translationFa سؤال‌های order، پوشش مهم‌ها، برگهٔ یادگیری هر خط.",
+  "authorNotes": "تمام ۶۰ سطر غیرساختاری فایل خام با حفظ ترتیب و تکرارها آمده‌اند. پرانتزِ دور هم‌خوانی از نمایش حذف شده اما واژه‌های داخل آن، در جای خود حفظ شده‌اند. آواهای Dum/Da/Ooh lexemeId ندارند. هیچ سطر زبان دیگر وجود ندارد. how’s it feel با خوانش how does it feel آموزش داده شده، نه how is it feel. feeling’s یعنی feeling is. people جمعِ person و most شکل عالیِ much است. used to حالتِ گذشته را می‌رساند و با be used to یکی نیست. dry/on fire/ashes/taste استعاره‌های پیوسته‌اند. higher با احتیاط، اوجِ هیجان ترجمه شده، معنای احتمالیِ دیگرش در گرامر ذکر شده و به مصرفِ مادهٔ مشخصی نسبت داده نشده است. take it back مرجعِ بافتی دارد و به شیء مشخصی محدود نشده است. هیچ غلط تایپی بدون منبع رسمی اصلاح نشده و صوت شنیده نشده است. سطح داستان A2 ارزیابی تحریری است، تعداد محدودی صورتِ کامل یا شرطیِ رایج در روایت هست. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.؛ 2026-12-17: ارتقا طبق پرامپت‌های جدید — شنیداری/گفتن، gapFill و echo، translationFa سؤال‌های order، پوشش مهم‌ها، برگهٔ یادگیری هر خط.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/People You Know.txt",
@@ -7113,188 +7113,12 @@
           ]
         }
       ]
-    },
-    {
-      "id": "meaning-water-fire",
-      "conceptId": "en:meaning-water-fire",
-      "tagFa": "نکتهٔ معنایی",
-      "tagEn": "Meaning note",
-      "titleFa": "آب، خشکی، آتش و خاکستر",
-      "titleEn": "Water, dryness, fire and a relationship’s ashes",
-      "bodyFa": "در «You were runnin' through me like water» آب تصویرِ حضورِ همه‌جای طرف مقابل است. در «the feeling's leavin' me dry» همان آب می‌رود و خشکی می‌ماند، پس خشکی یعنی تهی شدن، نه تشنگی. در «we were on fire» آتش اوجِ رابطه است و در «I'm breathin' ashes and dust» همان آتش خاکستر شده. این زنجیرهٔ آب و آتش کلِ قوسِ آهنگ است و در ترجمه هم باید بماند: «مثل آب»، «خشکم می‌کنه»، «آتیش بودیم»، «خاکستر و خاک».",
-      "bodyEn": "In “You were runnin' through me like water”, water is the other person filling everything; in “the feeling's leavin' me dry”, the water drains and dry is left, so dry means emptied, not thirsty. In “we were on fire” fire is the relationship at its peak, and in “I'm breathin' ashes and dust” that fire is ash. The water-and-fire chain is the arc of the whole song and must survive translation.",
-      "example": {
-        "text": "The silence after the argument felt heavier than the words.",
-        "translationFa": "سکوت پس از بحث سنگین‌تر از خودِ حرف‌ها به نظر می‌رسید.",
-        "translationEn": "The silence after the argument felt heavier than the words."
-      },
-      "lineIds": [
-        "line-1",
-        "line-2",
-        "line-17",
-        "line-18"
-      ],
-      "takeawayFa": "تصویرِ آتشِ قبلی و خاکسترِ اکنون یک استعارهٔ پیوسته است.",
-      "takeawayEn": "Past fire and present ashes form one extended metaphor.",
-      "check": {
-        "promptFa": "on fire اینجا گزارش آتش‌سوزی است؟",
-        "promptEn": "Is on fire here a report of a literal fire?",
-        "answerFa": "نه، شدتِ شورِ رابطه را می‌رساند.",
-        "answerEn": "No; it expresses the connection’s intensity."
-      }
-    },
-    {
-      "id": "meaning-higher",
-      "conceptId": "en:meaning-higher",
-      "tagFa": "نکتهٔ معنایی",
-      "tagEn": "Meaning note",
-      "titleFa": "«I always wanna get higher»",
-      "titleEn": "Higher and recognizing a limit",
-      "bodyFa": "در «I always wanna get higher» فعلِ get higher اوجِ بیشترِ هیجان را می‌خواهد و سطرِ بعد «I never know when enough is enough» نشان می‌دهد همین خواستن حد ندارد و به همین دلیل رابطه سوخت. در زبانِ محاورهٔ انگلیسی این عبارت گاهی کنایهٔ مواد هم هست، ولی این سطر به‌تنهایی آن را ثابت نمی‌کند، پس در ترجمه همان «بالاتر رفتن» را می‌آوریم و به خواننده چیزی را تحمیل نمی‌کنیم.",
-      "bodyEn": "In “I always wanna get higher”, get higher asks for a bigger peak of feeling, and the next line, “I never know when enough is enough”, shows that the wanting has no limit — which is why the relationship burned out. In casual English the phrase can carry a drug connotation, but this line alone does not prove it, so the translation says “بالاتر رفتن” and forces nothing on the reader.",
-      "example": {
-        "text": "She kept seeking more success and forgot to rest.",
-        "translationFa": "او مدام موفقیت بیشتری می‌خواست و استراحت را فراموش کرد.",
-        "translationEn": "She kept seeking more success and forgot to rest."
-      },
-      "lineIds": [
-        "line-8",
-        "line-19",
-        "line-20",
-        "line-24"
-      ],
-      "takeawayFa": "خوانشِ بافتی را روشن کن و برای ابهام، ادعای بی‌شاهد نساز.",
-      "takeawayEn": "Explain the contextual reading without inventing facts to resolve ambiguity.",
-      "check": {
-        "promptFa": "آیا higher در این سطر حتماً ارتفاع مکانی است؟",
-        "promptEn": "Must higher here mean physical altitude?",
-        "answerFa": "نه، می‌تواند شدتِ بیشترِ هیجان باشد.",
-        "answerEn": "No; it can mean greater emotional intensity."
-      }
-    }
-  ],
-  "idioms": [
-    {
-      "id": "flow-water",
-      "text": "You were runnin' through me like water",
-      "translationFa": "حضور تو در تمام وجود و زندگی‌ام جریان داشت",
-      "translationEn": "your presence filled my whole life like a flowing current",
-      "contextFa": "در «You were runnin' through me like water» تصویر این است که حضورِ طرف مقابل مثل آب از سراسرِ وجودِ راوی می‌گذشت: همه‌جا بود. فعل run through یعنی جاری شدن از میان چیزی، نه دویدنِ فیزیکی. فارسی «مثل آب از توی من رد می‌شدی» همان تصویر است و «می‌دویدی» را کنار می‌گذارد که خشک و گنگ می‌شد. با سطرِ بعد، «خشکم می‌کنه»، آب و خشکی جفت می‌شوند.",
-      "contextEn": "In “You were runnin' through me like water”, the picture is that the other person moved through the whole of the narrator like water: everywhere at once. Run through means to flow across something, not to jog. Persian “مثل آب از توی من رد می‌شدی” keeps the picture, and the next line, “خشکم می‌کنه”, pairs water with dry.",
-      "lineId": "line-1"
-    },
-    {
-      "id": "leave-dry",
-      "text": "the feeling's leavin' me dry",
-      "translationFa": "آن احساس مرا خالی و فرسوده می‌کند",
-      "translationEn": "the feeling leaves me emotionally depleted",
-      "contextFa": "در «Now the feeling's leavin' me dry» نتیجه این است که آن حس، راوی را خالی و خشک رها می‌کند: مثل زمینی که آبش رفته. dry اینجا صفتِ حالِ راوی است، نه خشکیِ جسمی. و همین خشکی جفتِ آبِ سطرِ اول است. فارسی «داره خشکم می‌کنه» هم نتیجه را می‌رساند و هم با «مثل آب» جفت می‌شود. «مرا خشک رها می‌کند» ترجمهٔ درست ولی کتابی است و لحنِ آهنگ را می‌کشد.",
-      "contextEn": "In “Now the feeling's leavin' me dry”, that feeling leaves the narrator empty and dry, like ground whose water is gone. Dry is the narrator's state, not physical dryness, and it answers the water of the first line. Persian “داره خشکم می‌کنه” keeps the result and pairs with “مثل آب”.",
-      "lineId": "line-2"
-    },
-    {
-      "id": "farther-apart",
-      "text": "we couldn't be farther",
-      "translationFa": "از این دورتر نمی‌شه، فاصله‌مون به آخر خط رسیده",
-      "translationEn": "we feel as far apart as possible",
-      "contextFa": "در «These days, we couldn't be farther» معنا این است که فاصله از این بیشتر نمی‌شود: به آخر خط رسیده. couldn't اینجا نفیِ امکان است، نه گذشتهٔ ساده، پس «نمی‌توانستیم دورتر باشیم» را باید «از این دورتر نمی‌شه» خواند. farther فاصلهٔ عاطفی را می‌گوید، نه متری. فارسی «این روزها از این دورتر نمی‌شه» همین انتها را با لحنِ گفتاری می‌رساند.",
-      "contextEn": "In “These days, we couldn't be farther”, the meaning is that the distance cannot grow: it is at its limit. Couldn't negates possibility here, not a plain past, so it reads as “we can't be any farther apart”. Farther measures emotional distance, not metres. Persian “این روزها از این دورتر نمی‌شه” lands the same end point.",
-      "lineId": "line-3"
-    },
-    {
-      "id": "other-side",
-      "text": "on the other side",
-      "translationFa": "در جایگاه یا سمتِ مقابلِ این رابطه",
-      "translationEn": "in the other person’s position in this relationship",
-      "contextFa": "در «So how’s it feel to be on the other side?» عبارت on the other side یعنی آن سوی این جدایی ایستادن. راوی حالا آن‌جاست و از طرفِ مقابل می‌پرسد چه حسی دارد. side استعارهٔ دو سوی یک شکاف است، نه سمتِ جغرافیایی. فارسی «اون طرفِ ماجرا بودن چه حسی داره؟» همین جایگاه را می‌رساند و از «طرفِ دیگرِ رابطه» خشک‌تر و طبیعی‌تر است.",
-      "contextEn": "In “So how’s it feel to be on the other side?”, on the other side means standing across the break-up: the narrator is there now and asks the other person how it feels. Side pictures two banks of one gap, not a compass direction. Persian “اون طرفِ ماجرا بودن چه حسی داره؟” puts the speaker in that position.",
-      "lineId": "line-4"
-    },
-    {
-      "id": "taste-memory",
-      "text": "I still can taste it",
-      "translationFa": "هنوز خاطره‌اش را زنده حس می‌کنم",
-      "translationEn": "I still vividly remember the experience",
-      "contextFa": "در «I still can taste it» فعل taste از حسِ چشایی به یادآوریِ زنده رسیده: خاطره هنوز مزه دارد. it به همان شب‌های هدررفته برمی‌گردد. still هم می‌گوید با این‌که باید فراموش شده باشد، هنوز هست. فارسی «هنوز مزه‌ش زیر زبونمه» همین را با تصویرِ خودمونی می‌گوید و از «هنوز می‌توانم مزه‌اش را بچشم» زنده‌تر است.",
-      "contextEn": "In “I still can taste it”, taste has moved from the tongue to vivid memory: the memory still has flavour. It points back at the wasted nights. Still adds “even now, when it should have faded”. Persian “هنوز مزه‌ش زیر زبونمه” is the lived version of “هنوز می‌توانم مزه‌اش را بچشم”.",
-      "lineId": "line-7"
-    },
-    {
-      "id": "take-back",
-      "text": "take it back",
-      "translationFa": "پس گرفتن، کاش می‌شد جبرانش کرد",
-      "translationEn": "undo or reclaim the past experience or time",
-      "contextFa": "در «I hate it, wish I could take it back» عبارت take it back یعنی حرفی را پس گرفتن یا کاری را نشده کردن. اینجا آرزوی برگرداندنِ همان شب‌هاست. با wish + could، گوینده می‌داند که ممکن نیست و همین بی‌فایده بودن، حسرت را می‌سازد. فارسی «کاش می‌تونستم پسش بگیرم» همین بار را دارد. «کاش جبرانش کنم» معنا را به ترمیمِ آینده می‌برد که در آهنگ نیست.",
-      "contextEn": "In “I hate it, wish I could take it back”, take it back means to unsay a word or undo a deed; here the wish is to take back those nights. With wish + could the singer knows it cannot happen, and that futility is the ache. Persian “کاش می‌تونستم پسش بگیرم” keeps the weight; “جبران کردن” would shift it to future repair, which the song does not say.",
-      "lineId": "line-8"
-    },
-    {
-      "id": "go-from-to",
-      "text": "people can go",
-      "translationFa": "آدم‌ها می‌توانند از وضعی به وضع دیگر تغییر کنند",
-      "translationEn": "people can change from one state to another",
-      "contextFa": "در «people can go / From people you know to people you don't» فعل go با from … to … تغییرِ وضعیت را می‌گوید، نه رفتنِ فیزیکی: آدم‌ها می‌توانند از آشنا به غریبه تبدیل شوند. can هم امکانِ همیشگیِ این تغییر را می‌رساند. در فارسی «آدم‌ها عوض می‌شن» همین را با کلمهٔ روشن‌تر می‌گوید و از «آدم‌ها می‌توانند بروند» که در فارسی گنگ است پرهیز می‌کند.",
-      "contextEn": "In “people can go / From people you know to people you don't”, go with from … to … marks a change of state, not physical travel: people can turn from someone you know into a stranger. Can adds that this can always happen. Persian “آدم‌ها عوض می‌شن” says it with a clearer verb and avoids the vague “آدم‌ها می‌توانند بروند”.",
-      "lineId": "line-9"
-    },
-    {
-      "id": "know-strangers",
-      "text": "From people you know to people you don't",
-      "translationFa": "از آشنا به غریبه تبدیل شدن",
-      "translationEn": "from familiar people to people you no longer really know",
-      "contextFa": "در «From people you know to people you don't» دو سرِ یک طیف آمده: آشنایی که به غریبگی می‌رسد. فعلِ دوم (know) حذف شده و از تکهٔ اول فهمیده می‌شود. این سطر نامِ آهنگ هم هست و ضربه‌اش از تکرارِ همین ساخت می‌آید. فارسی «از آدم‌هایی که می‌شناسی به آدم‌هایی که دیگه نمی‌شناسی» ساخت را نگه می‌دارد و با «دیگه» خبر از دست رفتن می‌دهد، همان چیزی که don’t در انگلیسی ضمنی دارد.",
-      "contextEn": "In “From people you know to people you don't”, the two ends of one scale: acquaintance sliding into estrangement. The second know is dropped and understood from the first half. This line names the song, and its punch comes from the repeated frame. Persian keeps it and adds “دیگه” to carry the loss that don't implies.",
-      "lineId": "line-10"
-    },
-    {
-      "id": "on-fire",
-      "text": "we were on fire",
-      "translationFa": "رابطه‌مان پرشور و سرزنده بود",
-      "translationEn": "our connection was intense and full of energy",
-      "contextFa": "در «When it was good, we were on fire» عبارت on fire یعنی رابطه داغ و پرشور بود، نه آتش‌سوزیِ واقعی. همین تصویر در سطرِ بعد ادامه پیدا می‌کند: «Now I'm breathin' ashes and dust» باقی‌ماندهٔ همان آتش است. پس on fire و ashes یک جفت‌اند و ترجمه هم باید هر دو را نگه دارد: «آتیش بودیم» و «خاکستر و خاک نفس می‌کشم».",
-      "contextEn": "In “When it was good, we were on fire”, on fire means the relationship burned bright, not an actual fire. The image continues in the next line: “Now I'm breathin' ashes and dust” is what is left of that fire. On fire and ashes are a pair, and the translation must keep both.",
-      "lineId": "line-17"
-    },
-    {
-      "id": "ashes-dust",
-      "text": "I'm breathin' ashes and dust",
-      "translationFa": "در تلخیِ ویرانه‌های آن رابطه مانده‌ام",
-      "translationEn": "I am left with the painful ruins of the connection",
-      "contextFa": "در «Now I'm breathin' ashes and dust» نفس کشیدن در خاکستر و خاک تصویرِ ماندن در ویرانه است: چیزی از رابطه نمانده و راوی هنوز همان‌جاست. ashes و dust تقریباً یک چیز را دو بار می‌گویند و همین تکرار، سنگینیِ هوا را می‌رساند. فارسی «دارم خاکستر و خاک نفس می‌کشم» هم تصویر را نگه می‌دارد و هم مثل انگلیسی ساده و مستقیم است.",
-      "contextEn": "In “Now I'm breathin' ashes and dust”, breathing ash and dust pictures staying in the ruins: nothing is left of the relationship and the narrator is still there. Ashes and dust say nearly the same thing twice, and the repetition is the heavy air. Persian “دارم خاکستر و خاک نفس می‌کشم” keeps the image and stays as plain as the English.",
-      "lineId": "line-18"
-    },
-    {
-      "id": "get-higher",
-      "text": "get higher",
-      "translationFa": "به اوجِ بیشتری از شور و هیجان رسیدن",
-      "translationEn": "seek an even stronger emotional high",
-      "contextFa": "در «I always wanna get higher» عبارت get higher یعنی به اوجِ بیشتری از شور و هیجان رسیدن. always می‌گوید این خواستن همیشگی است و سطرِ بعد نشان می‌دهد بی‌حد است: «I never know when enough is enough». همین بی‌حدی است که رابطه را سوزاند. فارسی «همیشه می‌خوام بالاتر برم» همین را می‌گوید و از «به اوج بیشتری برسم» طبیعی‌تر است.",
-      "contextEn": "In “I always wanna get higher”, get higher means reaching a bigger peak of intensity. Always marks the appetite as constant, and the next line shows it has no limit — “I never know when enough is enough” — which is what burned the relationship out. Persian “همیشه می‌خوام بالاتر برم” is the spoken match.",
-      "lineId": "line-19"
-    },
-    {
-      "id": "enough-is-enough",
-      "text": "enough is enough",
-      "translationFa": "دیگه بسه، باید یه حدی گذاشت",
-      "translationEn": "the limit has been reached; it is time to stop",
-      "contextFa": "در «I never know when enough is enough» تکرارِ enough اصطلاح است: جایی که باید بگویی بس است. never با حالِ ساده آمده و هم اکنون را می‌گوید و هم گذشته را. when هم بندِ زمانی می‌سازد و after یا that لازم ندارد. فارسی «هیچ‌وقت نمی‌فهمم کِی دیگه بسه» همین اصطلاح را با لحنِ خودمونی می‌آورد. «کافی، کافی است» ترجمهٔ درست ولی خشک است.",
-      "contextEn": "In “I never know when enough is enough”, the repeated enough is the idiom for the moment you must say stop. Never with the simple present covers now and the past. When builds the time clause with no after or that needed. Persian “هیچ‌وقت نمی‌فهمم کِی دیگه بسه” is the spoken version.",
-      "lineId": "line-20"
-    },
-    {
-      "id": "used-close",
-      "text": "We used to be close",
-      "translationFa": "قبلاً صمیمی بودیم و حالا نیستیم",
-      "translationEn": "we were close before, but no longer are",
-      "contextFa": "در «We used to be close, but people can go» عبارت used to be close یعنی قبلاً صمیمی بودیم. خودِ used to پایان را در خود دارد، پس but طبیعی است. close اینجا صفتِ رابطه است: نزدیک و صمیمی، نه بسته. فارسی «قبلاً نزدیک بودیم» هم صمیمیت را می‌رساند و هم از دست رفتنش را، چون «قبلاً» زمان را می‌بندد.",
-      "contextEn": "In “We used to be close, but people can go”, used to be close means we were close once; used to already contains the ending, so but follows naturally. Close here describes the relationship: near and intimate, not shut. Persian “قبلاً نزدیک بودیم” carries both the closeness and its loss, because “قبلاً” closes the time.",
-      "lineId": "line-9"
     }
   ],
   "sentences": [
     {
       "id": "how-feel",
+      "kind": "sentence",
       "text": "how’s it feel to be on the other side?",
       "translationFa": "آن طرف بودن چه حسی دارد؟",
       "translationEn": "how does it feel to be on the other side?",
@@ -7304,6 +7128,7 @@
     },
     {
       "id": "wish-pattern",
+      "kind": "sentence",
       "text": "wish I could take it back",
       "translationFa": "کاش می‌توانستم پسش بگیرم",
       "translationEn": "I wish I could undo or reclaim it",
@@ -7313,12 +7138,201 @@
     },
     {
       "id": "never-limit",
+      "kind": "sentence",
       "text": "I never know when enough is enough",
       "translationFa": "هیچ‌وقت نمی‌فهمم کی باید بگویم کافی است",
       "translationEn": "I never recognize when to stop",
       "contextFa": "در «I never know when enough is enough» گوینده اعتراف می‌کند که حد را نمی‌شناسد. never با know یعنی تا حالا هم نفهمیده. enough is enough اصطلاح است، نه جملهٔ ریاضی. فارسی «هیچ‌وقت نمی‌فهمم کِی دیگه بسه» اعتراف را نگه می‌دارد و «دیگه» همان پیامِ «باید تمام شود» را می‌رساند. ترجمهٔ «نمی‌دانم کی کافی کافی است» درست ولی بی‌جان است.",
       "contextEn": "In “I never know when enough is enough”, the narrator admits not recognising the limit; never with know says it has not happened yet. Enough is enough is an idiom, not arithmetic. Persian “هیچ‌وقت نمی‌فهمم کِی دیگه بسه” keeps the admission, and “دیگه” carries the “it has to stop”.",
       "lineId": "line-20"
+    },
+    {
+      "id": "flow-water",
+      "kind": "idiom",
+      "text": "You were runnin' through me like water",
+      "translationFa": "حضور تو در تمام وجود و زندگی‌ام جریان داشت",
+      "translationEn": "your presence filled my whole life like a flowing current",
+      "contextFa": "در «You were runnin' through me like water» تصویر این است که حضورِ طرف مقابل مثل آب از سراسرِ وجودِ راوی می‌گذشت: همه‌جا بود. فعل run through یعنی جاری شدن از میان چیزی، نه دویدنِ فیزیکی. فارسی «مثل آب از توی من رد می‌شدی» همان تصویر است و «می‌دویدی» را کنار می‌گذارد که خشک و گنگ می‌شد. با سطرِ بعد، «خشکم می‌کنه»، آب و خشکی جفت می‌شوند.",
+      "contextEn": "In “You were runnin' through me like water”, the picture is that the other person moved through the whole of the narrator like water: everywhere at once. Run through means to flow across something, not to jog. Persian “مثل آب از توی من رد می‌شدی” keeps the picture, and the next line, “خشکم می‌کنه”, pairs water with dry.",
+      "lineId": "line-1"
+    },
+    {
+      "id": "leave-dry",
+      "kind": "idiom",
+      "text": "the feeling's leavin' me dry",
+      "translationFa": "آن احساس مرا خالی و فرسوده می‌کند",
+      "translationEn": "the feeling leaves me emotionally depleted",
+      "contextFa": "در «Now the feeling's leavin' me dry» نتیجه این است که آن حس، راوی را خالی و خشک رها می‌کند: مثل زمینی که آبش رفته. dry اینجا صفتِ حالِ راوی است، نه خشکیِ جسمی. و همین خشکی جفتِ آبِ سطرِ اول است. فارسی «داره خشکم می‌کنه» هم نتیجه را می‌رساند و هم با «مثل آب» جفت می‌شود. «مرا خشک رها می‌کند» ترجمهٔ درست ولی کتابی است و لحنِ آهنگ را می‌کشد.",
+      "contextEn": "In “Now the feeling's leavin' me dry”, that feeling leaves the narrator empty and dry, like ground whose water is gone. Dry is the narrator's state, not physical dryness, and it answers the water of the first line. Persian “داره خشکم می‌کنه” keeps the result and pairs with “مثل آب”.",
+      "lineId": "line-2"
+    },
+    {
+      "id": "farther-apart",
+      "kind": "sentence",
+      "text": "we couldn't be farther",
+      "translationFa": "از این دورتر نمی‌شه، فاصله‌مون به آخر خط رسیده",
+      "translationEn": "we feel as far apart as possible",
+      "contextFa": "در «These days, we couldn't be farther» معنا این است که فاصله از این بیشتر نمی‌شود: به آخر خط رسیده. couldn't اینجا نفیِ امکان است، نه گذشتهٔ ساده، پس «نمی‌توانستیم دورتر باشیم» را باید «از این دورتر نمی‌شه» خواند. farther فاصلهٔ عاطفی را می‌گوید، نه متری. فارسی «این روزها از این دورتر نمی‌شه» همین انتها را با لحنِ گفتاری می‌رساند.",
+      "contextEn": "In “These days, we couldn't be farther”, the meaning is that the distance cannot grow: it is at its limit. Couldn't negates possibility here, not a plain past, so it reads as “we can't be any farther apart”. Farther measures emotional distance, not metres. Persian “این روزها از این دورتر نمی‌شه” lands the same end point.",
+      "lineId": "line-3"
+    },
+    {
+      "id": "other-side",
+      "kind": "expression",
+      "text": "on the other side",
+      "translationFa": "در جایگاه یا سمتِ مقابلِ این رابطه",
+      "translationEn": "in the other person’s position in this relationship",
+      "contextFa": "در «So how’s it feel to be on the other side?» عبارت on the other side یعنی آن سوی این جدایی ایستادن. راوی حالا آن‌جاست و از طرفِ مقابل می‌پرسد چه حسی دارد. side استعارهٔ دو سوی یک شکاف است، نه سمتِ جغرافیایی. فارسی «اون طرفِ ماجرا بودن چه حسی داره؟» همین جایگاه را می‌رساند و از «طرفِ دیگرِ رابطه» خشک‌تر و طبیعی‌تر است.",
+      "contextEn": "In “So how’s it feel to be on the other side?”, on the other side means standing across the break-up: the narrator is there now and asks the other person how it feels. Side pictures two banks of one gap, not a compass direction. Persian “اون طرفِ ماجرا بودن چه حسی داره؟” puts the speaker in that position.",
+      "lineId": "line-4"
+    },
+    {
+      "id": "taste-memory",
+      "kind": "sentence",
+      "text": "I still can taste it",
+      "translationFa": "هنوز خاطره‌اش را زنده حس می‌کنم",
+      "translationEn": "I still vividly remember the experience",
+      "contextFa": "در «I still can taste it» فعل taste از حسِ چشایی به یادآوریِ زنده رسیده: خاطره هنوز مزه دارد. it به همان شب‌های هدررفته برمی‌گردد. still هم می‌گوید با این‌که باید فراموش شده باشد، هنوز هست. فارسی «هنوز مزه‌ش زیر زبونمه» همین را با تصویرِ خودمونی می‌گوید و از «هنوز می‌توانم مزه‌اش را بچشم» زنده‌تر است.",
+      "contextEn": "In “I still can taste it”, taste has moved from the tongue to vivid memory: the memory still has flavour. It points back at the wasted nights. Still adds “even now, when it should have faded”. Persian “هنوز مزه‌ش زیر زبونمه” is the lived version of “هنوز می‌توانم مزه‌اش را بچشم”.",
+      "lineId": "line-7"
+    },
+    {
+      "id": "take-back",
+      "kind": "phrasalVerb",
+      "text": "take it back",
+      "translationFa": "پس گرفتن، کاش می‌شد جبرانش کرد",
+      "translationEn": "undo or reclaim the past experience or time",
+      "contextFa": "در «I hate it, wish I could take it back» عبارت take it back یعنی حرفی را پس گرفتن یا کاری را نشده کردن. اینجا آرزوی برگرداندنِ همان شب‌هاست. با wish + could، گوینده می‌داند که ممکن نیست و همین بی‌فایده بودن، حسرت را می‌سازد. فارسی «کاش می‌تونستم پسش بگیرم» همین بار را دارد. «کاش جبرانش کنم» معنا را به ترمیمِ آینده می‌برد که در آهنگ نیست.",
+      "contextEn": "In “I hate it, wish I could take it back”, take it back means to unsay a word or undo a deed; here the wish is to take back those nights. With wish + could the singer knows it cannot happen, and that futility is the ache. Persian “کاش می‌تونستم پسش بگیرم” keeps the weight; “جبران کردن” would shift it to future repair, which the song does not say.",
+      "lineId": "line-8"
+    },
+    {
+      "id": "go-from-to",
+      "kind": "sentence",
+      "text": "people can go",
+      "translationFa": "آدم‌ها می‌توانند از وضعی به وضع دیگر تغییر کنند",
+      "translationEn": "people can change from one state to another",
+      "contextFa": "در «people can go / From people you know to people you don't» فعل go با from … to … تغییرِ وضعیت را می‌گوید، نه رفتنِ فیزیکی: آدم‌ها می‌توانند از آشنا به غریبه تبدیل شوند. can هم امکانِ همیشگیِ این تغییر را می‌رساند. در فارسی «آدم‌ها عوض می‌شن» همین را با کلمهٔ روشن‌تر می‌گوید و از «آدم‌ها می‌توانند بروند» که در فارسی گنگ است پرهیز می‌کند.",
+      "contextEn": "In “people can go / From people you know to people you don't”, go with from … to … marks a change of state, not physical travel: people can turn from someone you know into a stranger. Can adds that this can always happen. Persian “آدم‌ها عوض می‌شن” says it with a clearer verb and avoids the vague “آدم‌ها می‌توانند بروند”.",
+      "lineId": "line-9"
+    },
+    {
+      "id": "know-strangers",
+      "kind": "sentence",
+      "text": "From people you know to people you don't",
+      "translationFa": "از آشنا به غریبه تبدیل شدن",
+      "translationEn": "from familiar people to people you no longer really know",
+      "contextFa": "در «From people you know to people you don't» دو سرِ یک طیف آمده: آشنایی که به غریبگی می‌رسد. فعلِ دوم (know) حذف شده و از تکهٔ اول فهمیده می‌شود. این سطر نامِ آهنگ هم هست و ضربه‌اش از تکرارِ همین ساخت می‌آید. فارسی «از آدم‌هایی که می‌شناسی به آدم‌هایی که دیگه نمی‌شناسی» ساخت را نگه می‌دارد و با «دیگه» خبر از دست رفتن می‌دهد، همان چیزی که don’t در انگلیسی ضمنی دارد.",
+      "contextEn": "In “From people you know to people you don't”, the two ends of one scale: acquaintance sliding into estrangement. The second know is dropped and understood from the first half. This line names the song, and its punch comes from the repeated frame. Persian keeps it and adds “دیگه” to carry the loss that don't implies.",
+      "lineId": "line-10"
+    },
+    {
+      "id": "on-fire",
+      "kind": "idiom",
+      "text": "we were on fire",
+      "translationFa": "رابطه‌مان پرشور و سرزنده بود",
+      "translationEn": "our connection was intense and full of energy",
+      "contextFa": "در «When it was good, we were on fire» عبارت on fire یعنی رابطه داغ و پرشور بود، نه آتش‌سوزیِ واقعی. همین تصویر در سطرِ بعد ادامه پیدا می‌کند: «Now I'm breathin' ashes and dust» باقی‌ماندهٔ همان آتش است. پس on fire و ashes یک جفت‌اند و ترجمه هم باید هر دو را نگه دارد: «آتیش بودیم» و «خاکستر و خاک نفس می‌کشم».",
+      "contextEn": "In “When it was good, we were on fire”, on fire means the relationship burned bright, not an actual fire. The image continues in the next line: “Now I'm breathin' ashes and dust” is what is left of that fire. On fire and ashes are a pair, and the translation must keep both.",
+      "lineId": "line-17"
+    },
+    {
+      "id": "ashes-dust",
+      "kind": "idiom",
+      "text": "I'm breathin' ashes and dust",
+      "translationFa": "در تلخیِ ویرانه‌های آن رابطه مانده‌ام",
+      "translationEn": "I am left with the painful ruins of the connection",
+      "contextFa": "در «Now I'm breathin' ashes and dust» نفس کشیدن در خاکستر و خاک تصویرِ ماندن در ویرانه است: چیزی از رابطه نمانده و راوی هنوز همان‌جاست. ashes و dust تقریباً یک چیز را دو بار می‌گویند و همین تکرار، سنگینیِ هوا را می‌رساند. فارسی «دارم خاکستر و خاک نفس می‌کشم» هم تصویر را نگه می‌دارد و هم مثل انگلیسی ساده و مستقیم است.",
+      "contextEn": "In “Now I'm breathin' ashes and dust”, breathing ash and dust pictures staying in the ruins: nothing is left of the relationship and the narrator is still there. Ashes and dust say nearly the same thing twice, and the repetition is the heavy air. Persian “دارم خاکستر و خاک نفس می‌کشم” keeps the image and stays as plain as the English.",
+      "lineId": "line-18"
+    },
+    {
+      "id": "get-higher",
+      "kind": "idiom",
+      "text": "get higher",
+      "translationFa": "به اوجِ بیشتری از شور و هیجان رسیدن",
+      "translationEn": "seek an even stronger emotional high",
+      "contextFa": "در «I always wanna get higher» عبارت get higher یعنی به اوجِ بیشتری از شور و هیجان رسیدن. always می‌گوید این خواستن همیشگی است و سطرِ بعد نشان می‌دهد بی‌حد است: «I never know when enough is enough». همین بی‌حدی است که رابطه را سوزاند. فارسی «همیشه می‌خوام بالاتر برم» همین را می‌گوید و از «به اوج بیشتری برسم» طبیعی‌تر است.",
+      "contextEn": "In “I always wanna get higher”, get higher means reaching a bigger peak of intensity. Always marks the appetite as constant, and the next line shows it has no limit — “I never know when enough is enough” — which is what burned the relationship out. Persian “همیشه می‌خوام بالاتر برم” is the spoken match.",
+      "lineId": "line-19"
+    },
+    {
+      "id": "enough-is-enough",
+      "kind": "expression",
+      "text": "enough is enough",
+      "translationFa": "دیگه بسه، باید یه حدی گذاشت",
+      "translationEn": "the limit has been reached; it is time to stop",
+      "contextFa": "در «I never know when enough is enough» تکرارِ enough اصطلاح است: جایی که باید بگویی بس است. never با حالِ ساده آمده و هم اکنون را می‌گوید و هم گذشته را. when هم بندِ زمانی می‌سازد و after یا that لازم ندارد. فارسی «هیچ‌وقت نمی‌فهمم کِی دیگه بسه» همین اصطلاح را با لحنِ خودمونی می‌آورد. «کافی، کافی است» ترجمهٔ درست ولی خشک است.",
+      "contextEn": "In “I never know when enough is enough”, the repeated enough is the idiom for the moment you must say stop. Never with the simple present covers now and the past. When builds the time clause with no after or that needed. Persian “هیچ‌وقت نمی‌فهمم کِی دیگه بسه” is the spoken version.",
+      "lineId": "line-20"
+    },
+    {
+      "id": "used-close",
+      "kind": "sentence",
+      "text": "We used to be close",
+      "translationFa": "قبلاً صمیمی بودیم و حالا نیستیم",
+      "translationEn": "we were close before, but no longer are",
+      "contextFa": "در «We used to be close, but people can go» عبارت used to be close یعنی قبلاً صمیمی بودیم. خودِ used to پایان را در خود دارد، پس but طبیعی است. close اینجا صفتِ رابطه است: نزدیک و صمیمی، نه بسته. فارسی «قبلاً نزدیک بودیم» هم صمیمیت را می‌رساند و هم از دست رفتنش را، چون «قبلاً» زمان را می‌بندد.",
+      "contextEn": "In “We used to be close, but people can go”, used to be close means we were close once; used to already contains the ending, so but follows naturally. Close here describes the relationship: near and intimate, not shut. Persian “قبلاً نزدیک بودیم” carries both the closeness and its loss, because “قبلاً” closes the time.",
+      "lineId": "line-9"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-water-flap",
+      "kind": "pronunciation",
+      "titleFa": "tِ نرم در «water»",
+      "titleEn": "The soft t in “water”",
+      "bodyFa": "در آهنگ: «You were runnin' through me like water». در انگلیسیِ آمریکاییِ روان، tِ water بینِ دو صدا نرم می‌شود و مثلِ دِِ کوتاه شنیده می‌شود: «وا دِر»، نه «واتر» با tِ تیز.",
+      "bodyEn": "In the song: “You were runnin' through me like water”. In fluent American English the t in water softens between vowels and sounds like a quick d: “wa-der”, not a sharp “wa-ter”.",
+      "lineIds": [
+        "line-1"
+      ]
+    },
+    {
+      "id": "note-cause-colloquial",
+      "kind": "colloquial",
+      "titleFa": "’cause کوتاهِ because است",
+      "titleEn": "’cause is the short form of because",
+      "bodyFa": "در آهنگ: «I hate it, wish I could take it back 'cause». ’cause کوتاهِ because است و در گفتارِ روزمره و آهنگ رایج است. در نوشتهٔ رسمی because کامل می‌آید.",
+      "bodyEn": "In the song: “wish I could take it back ’cause”. ’cause is short for because, common in speech and songs. Formal writing uses full because.",
+      "lineIds": [
+        "line-8",
+        "line-24"
+      ]
+    },
+    {
+      "id": "note-dum-vocal",
+      "kind": "listening",
+      "titleFa": "آواهای Dum-dum و Da-da جمله نیستند",
+      "titleEn": "The sounds Dum-dum and Da-da are not sentences",
+      "bodyFa": "در آهنگ: «Dum-dum-dum, da-da-dum-dum-dum». این سطر جمله نیست؛ آوای ریتمیکِ هم‌خوانی است و فاعل و فعلی حذف نشده. در ترجمه همان صدا می‌ماند: «دُم دُم دُم».",
+      "bodyEn": "In the song: “Dum-dum-dum, da-da-dum-dum-dum”. This line is not a sentence; it is a rhythmic chorus sound with no elided subject or verb. The translation keeps the sound.",
+      "lineIds": [
+        "line-33",
+        "line-34",
+        "line-36",
+        "line-37",
+        "line-49",
+        "line-50",
+        "line-52",
+        "line-53",
+        "line-55",
+        "line-56",
+        "line-58",
+        "line-59"
+      ]
+    },
+    {
+      "id": "note-wanna-colloquial",
+      "kind": "colloquial",
+      "titleFa": "wanna شکلِ گفتاریِ want to",
+      "titleEn": "Wanna as the spoken form of “want to”",
+      "bodyFa": "در آهنگ: «I always wanna get higher». wanna در گفتار یعنی want to. در نوشتهٔ رسمی want to کامل می‌آید.",
+      "bodyEn": "In the song: “I always wanna get higher”. Wanna means want to in speech. Formal writing uses full want to.",
+      "lineIds": [
+        "line-19"
+      ]
     }
   ],
   "vocabularyTables": [
@@ -10091,23 +10105,6 @@
         "reasonEn": "§3: What hurts the most is … — an everyday focusing structure."
       }
     ],
-    "idioms": [
-      {
-        "idiomId": "enough-is-enough",
-        "reasonFa": "اصل ۴٫۱: enough is enough عبارتی رایج برای «دیگر بس است».",
-        "reasonEn": "§4.1: enough is enough — the common phrase for 'no more'."
-      },
-      {
-        "idiomId": "other-side",
-        "reasonFa": "اصل ۴٫۱: on the other side عبارتی روزمره در گفتارِ رابطه و مقایسه.",
-        "reasonEn": "§4.1: on the other side — an everyday phrase in relationship talk."
-      },
-      {
-        "idiomId": "take-back",
-        "reasonFa": "اصل ۴٫۱: take it back عبارتی روزمره برای پس گرفتنِ حرف.",
-        "reasonEn": "§4.1: take it back — the everyday phrase for retracting a word."
-      }
-    ],
     "sentences": [
       {
         "sentenceId": "wish-pattern",
@@ -10118,6 +10115,21 @@
         "sentenceId": "never-limit",
         "reasonFa": "اصل ۴٫۲: I never know when enough is enough الگوی کنایه‌آمیزِ روزمره.",
         "reasonEn": "§4.2: I never know when enough is enough — an everyday self-aware line."
+      },
+      {
+        "sentenceId": "enough-is-enough",
+        "reasonFa": "اصل ۴٫۱: enough is enough عبارتی رایج برای «دیگر بس است».",
+        "reasonEn": "§4.1: enough is enough — the common phrase for 'no more'."
+      },
+      {
+        "sentenceId": "other-side",
+        "reasonFa": "اصل ۴٫۱: on the other side عبارتی روزمره در گفتارِ رابطه و مقایسه.",
+        "reasonEn": "§4.1: on the other side — an everyday phrase in relationship talk."
+      },
+      {
+        "sentenceId": "take-back",
+        "reasonFa": "اصل ۴٫۱: take it back عبارتی روزمره برای پس گرفتنِ حرف.",
+        "reasonEn": "§4.1: take it back — the everyday phrase for retracting a word."
       }
     ]
   },
@@ -12506,13 +12518,12 @@
             "en:ash",
             "en:dust"
           ],
-          "idiomIds": [
+          "grammarIds": [
+            "past-continuous"
+          ],
+          "sentenceIds": [
             "on-fire",
             "ashes-dust"
-          ],
-          "grammarIds": [
-            "meaning-water-fire",
-            "past-continuous"
           ]
         },
         "checks": [
@@ -12571,13 +12582,13 @@
             "en:taste",
             "en:take"
           ],
-          "idiomIds": [
-            "take-back",
-            "taste-memory"
-          ],
           "grammarIds": [
             "wish-could",
             "wish-subject"
+          ],
+          "sentenceIds": [
+            "take-back",
+            "taste-memory"
           ]
         },
         "checks": [

@@ -8,7 +8,7 @@
   "level": "B2",
   "createdAt": "2026-12-17T09:00:49Z",
   "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
-  "notes": "سه سطر آغازین فایل خام، اردو هستند و با language: ur حفظ شده‌اند، ترجمهٔ کامل دارند، هیچ توکنشان lexemeId ندارد و هیچ کارت/گرامر/اصطلاح/جمله/سؤال به آن‌ها ارجاع نمی‌دهد. املای میری محبوب بدون ادعای اصلاح رسمی نگه داشته شده، واژهٔ خطابِ محبوب در بافتِ شعر «محبوبم» ترجمه شده است. نشان جهت متن U+200E در آغاز سطر سومِ منبع برای تطابق متن حفظ شد. باقی سطرها انگلیسی‌اند، آواهای Na بدون lexemeId هستند. ترجمهٔ come and get it دعوت به پذیرفتن عشق در بافت همین متن است و شیء یا عملِ صریحِ بی‌شاهد نمی‌سازد. ain’t چند بازسازیِ معیارِ بافتی دارد، got در I got no regrets داشتنِ حال است، real patient و standby با توضیح نثر معیار آمده‌اند. love اسم و فعل کارت جدا دارند. addicted و the death of me اغراق عاطفی‌اند، نه تشخیص پزشکی یا اعلام قصدِ آسیب. هم‌خوانی‌ها و تمام تکرارها حفظ شدند، پرانتز فقط از نمایش حذف شد. صوت یا لیریک رسمی تطبیق داده نشده و اپراتور باید مکث و هم‌خوانی‌های هم‌زمان را بررسی کند. سطح داستان A2 ارزیابی تحریری است و چند صورت آیندهٔ استمراریِ آهنگ تمرین می‌شود. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.؛ 2026-12-17: ارتقا طبق پرامپت‌های جدید — شنیداری/گفتن، gapFill و echo، translationFa سؤال‌های order، پوشش مهم‌ها، برگهٔ یادگیری هر خط.",
+  "authorNotes": "سه سطر آغازین فایل خام، اردو هستند و با language: ur حفظ شده‌اند، ترجمهٔ کامل دارند، هیچ توکنشان lexemeId ندارد و هیچ کارت/گرامر/اصطلاح/جمله/سؤال به آن‌ها ارجاع نمی‌دهد. املای میری محبوب بدون ادعای اصلاح رسمی نگه داشته شده، واژهٔ خطابِ محبوب در بافتِ شعر «محبوبم» ترجمه شده است. نشان جهت متن U+200E در آغاز سطر سومِ منبع برای تطابق متن حفظ شد. باقی سطرها انگلیسی‌اند، آواهای Na بدون lexemeId هستند. ترجمهٔ come and get it دعوت به پذیرفتن عشق در بافت همین متن است و شیء یا عملِ صریحِ بی‌شاهد نمی‌سازد. ain’t چند بازسازیِ معیارِ بافتی دارد، got در I got no regrets داشتنِ حال است، real patient و standby با توضیح نثر معیار آمده‌اند. love اسم و فعل کارت جدا دارند. addicted و the death of me اغراق عاطفی‌اند، نه تشخیص پزشکی یا اعلام قصدِ آسیب. هم‌خوانی‌ها و تمام تکرارها حفظ شدند، پرانتز فقط از نمایش حذف شد. صوت یا لیریک رسمی تطبیق داده نشده و اپراتور باید مکث و هم‌خوانی‌های هم‌زمان را بررسی کند. سطح داستان A2 ارزیابی تحریری است و چند صورت آیندهٔ استمراریِ آهنگ تمرین می‌شود. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.؛ 2026-12-17: ارتقا طبق پرامپت‌های جدید — شنیداری/گفتن، gapFill و echo، translationFa سؤال‌های order، پوشش مهم‌ها، برگهٔ یادگیری هر خط.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/Come & Get It.txt",
@@ -7701,86 +7701,202 @@
           ]
         }
       ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "ready-pattern",
+      "kind": "sentence",
+      "text": "Whenever you're ready",
+      "translationFa": "هر وقت آماده‌ای",
+      "translationEn": "whenever you are ready",
+      "contextFa": "در «So baby, whenever you're ready» عبارت whenever you're ready یعنی هر وقت که آماده شدی. whenever (نه when) هر زمانی را باز می‌گذارد و با in the pocket of his coat در آهنگِ دیگر جفت نمی‌شود، همین‌جا هم بی‌قید است.",
+      "contextEn": "In “So baby, whenever you're ready”, whenever you're ready leaves the time wide open. Whenever, not when, keeps every moment available.",
+      "lineId": "line-23"
     },
     {
-      "id": "meaning-attachment",
-      "conceptId": "en:meaning-attachment",
-      "tagFa": "نکتهٔ معنایی",
-      "tagEn": "Meaning note",
+      "id": "show-pattern",
+      "kind": "sentence",
+      "text": "I'm not too shy to show I love you",
+      "translationFa": "آن‌قدر خجالتی نیستم که نتوانم عشقم را نشان بدهم",
+      "translationEn": "I am not so shy that I cannot show my love",
+      "contextFa": "در «I'm not too shy to show I love you» ساختِ not too + صفت + to یعنی به‌قدری خجالت‌زده نیستم که نشانش ندهم. show هم فعلِ پایه بعد از to است و I love you مفعولش.",
+      "contextEn": "In “I'm not too shy to show I love you”, not too + adjective + to means I am not shy enough to keep it hidden. Show stays bare after to and I love you is its object.",
+      "lineId": "line-18"
+    },
+    {
+      "id": "let-pattern",
+      "kind": "sentence",
+      "text": "Let me get that",
+      "translationFa": "بگذار آن را بگیرم",
+      "translationEn": "let me receive that",
+      "contextFa": "در «You got the kind of love that I want, let me get that» عبارت let me get that یعنی بگذار بردارمش. بعد از let مفعول و فعلِ پایه می‌آید، بدون to. لحنش بازیگوش و طلبکار است، نه مؤدبانه.",
+      "contextEn": "In “You got the kind of love that I want, let me get that”, let me get that asks to take it. After let comes object plus bare verb, no to. The tone is playful and grabbing, not polite.",
+      "lineId": "line-31"
+    },
+    {
+      "id": "come-get",
+      "kind": "sentence",
+      "text": "When you're ready, come and get it",
+      "translationFa": "هر وقت آماده‌ای بیا و این عشق را بپذیر",
+      "translationEn": "come and accept this love whenever you are ready",
+      "contextFa": "در «When you're ready, come and get it» عبارت come and get it یعنی بیا و بردار، با لحنِ دعوت و بازی. اینجا it به عشق و خودِ او برمی‌گردد. come and get ساختِ گفتاریِ دو فعلِ پشتِ سرِ هم است، نه دو جملهٔ جدا.",
+      "contextEn": "In “When you're ready, come and get it”, come and get it means come and take it, in a playful inviting tone. It points at her love, and at her. Come and get is a spoken pair of verbs, not two sentences.",
+      "lineId": "line-4"
+    },
+    {
+      "id": "open-invitation",
+      "kind": "expression",
+      "text": "an open invitation",
+      "translationFa": "دعوتی که همیشه بازه و قید و شرطی نداره",
+      "translationEn": "an available, welcoming invitation",
+      "contextFa": "در «You ain't gotta worry, it's an open invitation» عبارت open invitation یعنی دعوتی بی‌قید و بی‌مهلت که همیشه باز است. ain't gotta = don't have to. تصویرِ درِ باز در ادامهٔ «come and get it» می‌نشیند.",
+      "contextEn": "In “You ain't gotta worry, it's an open invitation”, an open invitation is one with no deadline that stays open. Ain't gotta is don't have to. The open door answers the come and get it.",
+      "lineId": "line-11"
+    },
+    {
+      "id": "on-standby",
+      "kind": "expression",
+      "text": "I'll be waitin' standby",
+      "translationFa": "آماده و منتظرت می‌مانم",
+      "translationEn": "I will be ready and waiting",
+      "contextFa": "در «All day, all night, I'll be waitin' standby» عبارت on standby یعنی آماده و در دسترس، منتظرِ یک اشاره. waitin' standby یعنی همان‌جا آماده ماندن، نه ایستادن کنارِ تخت.",
+      "contextEn": "In “All day, all night, I'll be waitin' standby”, on standby means ready and on call, waiting for a sign. It is staying ready, not standing beside a bed.",
+      "lineId": "line-13"
+    },
+    {
+      "id": "hate-love",
+      "kind": "sentence",
+      "text": "Hate the way I love you",
+      "translationFa": "از شدت و شیوهٔ دل‌بستگی‌ام حرصم می‌گیرد",
+      "translationEn": "I feel frustrated by how strongly I love you",
+      "contextFa": "در «Hate the way I love you» حرفِ تعریفِ the way یعنی «این‌طور که»: از این‌که این‌طوری دوستت دارم بدم می‌آید. hate و love در یک سطر کنارِ هم آمده‌اند و همین تناقض، لحنِ آهنگ است.",
+      "contextEn": "In “Hate the way I love you”, the way I love you means the manner of it: I hate that I love you like this. Hate and love in one line is the tension of the song.",
+      "lineId": "line-15"
+    },
+    {
+      "id": "addicted-love",
+      "kind": "sentence",
+      "text": "I'm addicted",
+      "translationFa": "سخت دل‌بسته و وابسته‌ام",
+      "translationEn": "I am intensely attached",
+      "contextFa": "در «Maybe I'm addicted for life, no lie» صفتِ addicted با to هم می‌آید ولی اینجا بی‌واسطه مانده: معتاد. استعارهٔ اعتیاد برای عشقی است که ترکش سخت است، نه ادعای پزشکی.",
+      "contextEn": "In “Maybe I'm addicted for life, no lie”, addicted normally takes to, but here it stands alone: hooked. The addiction is a metaphor for a love that is hard to quit, not a medical claim.",
+      "lineId": "line-17"
+    },
+    {
+      "id": "for-life",
+      "kind": "expression",
+      "text": "for life",
+      "translationFa": "تا آخرِ عمر، مادام‌العمر",
+      "translationEn": "for the rest of one’s life",
+      "contextFa": "در «Maybe I'm addicted for life, no lie» عبارت for life یعنی تا آخرِ عمر، مادام‌العمر. با for a living اشتباه نشود که یعنی «برای گذرانِ زندگی».",
+      "contextEn": "In “Maybe I'm addicted for life, no lie”, for life means for the rest of my life. It is not for a living, which means earning money.",
+      "lineId": "line-17"
+    },
+    {
+      "id": "no-lie",
+      "kind": "expression",
+      "text": "no lie",
+      "translationFa": "راست می‌گم، شوخی ندارم",
+      "translationEn": "it is true; I mean it",
+      "contextFa": "در «Maybe I'm addicted for life, no lie» عبارت no lie یعنی بی‌شوخی و صادقانه. در گفتار برای تأکید می‌آید، نه برای منعِ دروغ گفتن.",
+      "contextEn": "In “Maybe I'm addicted for life, no lie”, no lie means no kidding, honestly. It is emphasis in speech, not a ban on lying.",
+      "lineId": "line-17"
+    },
+    {
+      "id": "no-regrets",
+      "kind": "sentence",
+      "text": "I got no regrets",
+      "translationFa": "هیچ پشیمانی ندارم",
+      "translationEn": "I have no regrets",
+      "contextFa": "در «I got no regrets» عبارت have no regrets یعنی از کاری پشیمان نبودن. در گفتار got جای have می‌نشیند. regrets جمع و قابل‌شمارش است، پس no regrets درست است.",
+      "contextEn": "In “I got no regrets”, have no regrets means not being sorry for anything. In speech got stands in for have. Regrets is a countable plural, so no regrets works.",
+      "lineId": "line-19"
+    },
+    {
+      "id": "hide-love",
+      "kind": "expression",
+      "text": "too much to hide you",
+      "translationFa": "آن‌قدر دوستت دارم که نمی‌توانم این عشق یا رابطه را پنهان کنم",
+      "translationEn": "I love you too much to conceal you or the relationship",
+      "contextFa": "در «I love you much too much to hide you» ساختِ too … to یعنی آن‌قدر زیاد که کاری نشدنی می‌شود: آن‌قدر دوستت دارم که نمی‌توانم پنهانت کنم. much پیش از too much درجه را بیشتر می‌کند.",
+      "contextEn": "In “I love you much too much to hide you”, the too … to frame means so much that something becomes impossible: I love you too much to hide you. The first much pushes too much further.",
+      "lineId": "line-20"
+    },
+    {
+      "id": "im-yours",
+      "kind": "sentence",
+      "text": "I'm yours",
+      "translationFa": "دل‌سپرده و وفادار توام",
+      "translationEn": "I am devoted to you",
+      "contextFa": "در «And baby, once I get it, I'm yours, no take-backs» عبارت I'm yours یعنی از آنِ تو و متعلق به تو. اینجا با once I get it یک معاملهٔ بازیگوش ساخته می‌شود: بردار و مالِ توام.",
+      "contextEn": "In “And baby, once I get it, I'm yours, no take-backs”, I'm yours means I belong to you. With once I get it, it becomes a playful bargain: take it and I am yours.",
+      "lineId": "line-33"
+    },
+    {
+      "id": "take-backs",
+      "kind": "expression",
+      "text": "no take-backs",
+      "translationFa": "قولم را پس نمی‌گیرم",
+      "translationEn": "I will not retract this promise",
+      "contextFa": "در «I'm yours, no take-backs» عبارت no take-backs از بازیِ کودکانه آمده: قانونی که برگشت ندارد. یعنی یک بار که مالِ من شدی، پس گرفتن ممنوع.",
+      "contextEn": "In “I'm yours, no take-backs”, no take-backs comes from playground rules: once it is done, it cannot be undone. Once you are mine, no returns.",
+      "lineId": "line-33"
+    },
+    {
+      "id": "knock-it",
+      "kind": "expression",
+      "text": "knock it",
+      "translationFa": "ایراد گرفتن ازش، بد گفتن ازش",
+      "translationEn": "criticize it",
+      "contextFa": "در «Even if you knock it, ain't no way to stop it» فعلِ knock it در گفتار یعنی ایراد گرفتن و رد کردن. ain't no way ساختِ دوگانهٔ منفیِ گفتاری است که همان «هیچ راهی نیست» را می‌رساند.",
+      "contextEn": "In “Even if you knock it, ain't no way to stop it”, knock it in speech means to criticise or reject it. Ain't no way is the spoken double negative for “there is no way”.",
+      "lineId": "line-35"
+    },
+    {
+      "id": "leave-side",
+      "kind": "sentence",
+      "text": "I ain't leavin' your side",
+      "translationFa": "از کنارت نمی‌روم",
+      "translationEn": "I am not leaving you alone",
+      "contextFa": "در «Gon' love you for life, I ain't leavin' your side» عبارت leave someone's side یعنی از کنارِ کسی رفتن. ain't = am not. side اینجا جسم نیست، همان همراهی است.",
+      "contextEn": "In “Gon' love you for life, I ain't leavin' your side”, leave someone's side means walking away from them. Ain't is am not. Side is company, not a body part.",
+      "lineId": "line-34"
+    },
+    {
+      "id": "death-of-me",
+      "kind": "idiom",
+      "text": "This love will be the death of me",
+      "translationFa": "این عشق آخرش مرا از پا درمی‌آورد",
+      "translationEn": "this love will overwhelm and exhaust me",
+      "contextFa": "در «This love will be the death of me» عبارت be the death of me اصطلاح است: چیزی که مرا از پا درمی‌آورد، اغراقی دربارهٔ شدتِ عشق. مرگِ واقعی در کار نیست و سطرِ بعد هم با «happily» همین را نرم می‌کند.",
+      "contextEn": "In “This love will be the death of me”, be the death of me is an idiom: the thing that will finish me, an exaggeration for how strong the love is. Nothing literal, and the next line softens it with happily.",
+      "lineId": "line-48"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-meaning-attachment",
+      "kind": "usage",
       "titleFa": "«addicted» و «the death of me»",
-      "titleEn": "Addicted and death of me: hyperbole, not diagnosis or threat",
-      "bodyFa": "در «Maybe I'm addicted for life, no lie» و «Baby, I'm addicted, no lie, no lie» کلمهٔ addicted شدتِ دل‌بستگی را اغراق می‌کند و تشخیصِ پزشکی یا مصرفِ ماده نیست. در «This love will be the death of me» هم عبارت the death of me یعنی «منو از پا درمی‌آره»، نه تهدید. در فارسی «معتادش شدم» همان اغراقِ عامیانه است و «آخرش منو از پا درمی‌آره» هم همان بار را دارد، بدون اینکه معنیِ پزشکی بگیرد.",
-      "bodyEn": "In “Maybe I'm addicted for life, no lie” and “Baby, I'm addicted, no lie, no lie”, addicted exaggerates attachment; it is not a medical diagnosis and not about substances. In “This love will be the death of me”, the death of me means “it will be the end of me” — exhaustion, not a threat. Persian “معتادش شدم” is the same everyday exaggeration and “آخرش منو از پا درمی‌آره” keeps it.",
-      "example": {
-        "text": "He says the paperwork will be the death of him.",
-        "translationFa": "می‌گوید این کاغذبازی آخرش از پا درمی‌آوردش.",
-        "translationEn": "He says the paperwork will be the death of him."
-      },
+      "titleEn": "“addicted” and “the death of me”",
+      "bodyFa": "در آهنگ: «Maybe I'm addicted for life» و «This love will be the death of me». اینجا addicted و death تصویرِ شدتِ دل‌بستگی‌اند، نه تشخیصِ پزشکی و نه تهدید. در گفتارِ روزمرهٔ عاشقانه همین اغراق رایج است: «معتادِ تو شدم».",
+      "bodyEn": "In the song: “Maybe I'm addicted for life” and “This love will be the death of me”. Here addicted and death intensify love talk; they are neither a diagnosis nor a threat. Everyday romantic speech uses the same exaggeration.",
       "lineIds": [
         "line-17",
         "line-37",
         "line-48",
         "line-49"
-      ],
-      "takeawayFa": "اغراقِ عاطفی را با گزارشِ پزشکی یا قصدِ واقعی یکی ندان.",
-      "takeawayEn": "Do not equate emotional hyperbole with a diagnosis or concrete intent.",
-      "check": {
-        "promptFa": "death of me در این بافت الزاماً مرگِ واقعی است؟",
-        "promptEn": "Must the death of me mean literal death here?",
-        "answerFa": "نه، از پا درآوردن و فرسودگیِ شدید.",
-        "answerEn": "No; it can mean overwhelming exhaustion or distress."
-      }
+      ]
     },
     {
-      "id": "meaning-invitation",
-      "conceptId": "en:meaning-invitation",
-      "tagFa": "نکتهٔ معنایی",
-      "tagEn": "Meaning note",
-      "titleFa": "«come and get it» یعنی چه؟",
-      "titleEn": "An invitation to love and the language of devotion",
-      "bodyFa": "در «When you're ready, come and get it» کلمهٔ it به عشق یا فرصتی اشاره می‌کند که روی میز است، نه به یک شیءِ فیزیکی. «it's an open invitation» هم همین را می‌گوید: در باز است. در «You got the kind of love that I want, let me get that» هم get همان گرفتنِ عشق است. در فارسی «بیا بگیرش» و «درش همیشه بازه» همین تصویر را نگه می‌دارند و لازم نیست «این عشق را بپذیر» بنویسیم که خشک و توضیحی است.",
-      "bodyEn": "In “When you're ready, come and get it”, it points at the love or the chance on the table, not at a physical object. “it's an open invitation” says the same: the door is open. In “You got the kind of love that I want, let me get that”, get is taking that love. Persian “بیا بگیرش” and “درش همیشه بازه” keep the picture; “این عشق را بپذیر” is a stiff explanation.",
-      "example": {
-        "text": "The invitation stays open, and you can decide later.",
-        "translationFa": "دعوت همچنان برقرار است و می‌توانی بعداً تصمیم بگیری.",
-        "translationEn": "The invitation stays open, and you can decide later."
-      },
-      "lineIds": [
-        "line-4",
-        "line-6",
-        "line-9",
-        "line-11",
-        "line-24",
-        "line-26",
-        "line-29",
-        "line-31",
-        "line-33",
-        "line-36",
-        "line-41",
-        "line-43",
-        "line-46",
-        "line-53",
-        "line-55",
-        "line-59"
-      ],
-      "takeawayFa": "مرجعِ it و معنیِ مالکیت را با بافتِ عاطفی بخوان.",
-      "takeawayEn": "Read it and possessive language in their emotional context.",
-      "check": {
-        "promptFa": "I’m yours دربارهٔ یک رابطه، معمولاً چه می‌رساند؟",
-        "promptEn": "What does I’m yours normally express in a relationship?",
-        "answerFa": "دل‌سپردگی و تعهد، نه مالکیتِ حقوقی.",
-        "answerEn": "Devotion and commitment, not legal ownership."
-      }
-    },
-    {
-      "id": "line-vocal-refrain",
-      "conceptId": "en:line-vocal-refrain",
-      "tagFa": "نکتهٔ معنایی",
-      "tagEn": "Meaning note",
-      "titleFa": "«Na-na-na-na» و «اِی، اِی، اِی، اِی»",
-      "titleEn": "Sung vocalizations and syllabic repetition",
-      "bodyFa": "در «Na-na-na-na, na-na-na-na, na-na-na-na» و «اِی، اِی، اِی، اِی» هیچ فاعل و فعلی حذف نشده. از اول جمله نبودند. در فارسی هم همان صدا می‌ماند («نا نا نا نا»، «اِی اِی اِی اِی»)، نه «آوای ریتمیک نا» که توضیحِ زبان‌شناسی است. در «Yeah» پایانِ جمله هم اگر ترجمه لازم داشت، «آره» کافی است. تعداد تکرار را از خودِ آهنگ بگیر.",
-      "bodyEn": "“Na-na-na-na, na-na-na-na, na-na-na-na” and “اِی، اِی، اِی، اِی” never had a subject or verb to drop — they were never sentences. Persian keeps the sound (“نا نا نا نا”, “اِی اِی اِی اِی”), not “آوای ریتمیک نا”, which is a linguist's note. Yeah at the end of a line needs nothing more than “آره” if anything. Take the number of repeats from the song.",
+      "id": "note-vocal-refrain",
+      "kind": "listening",
+      "titleFa": "«Na-na-na-na» و آواهای هم‌خوانی",
+      "titleEn": "“Na-na-na-na” and the chorus sounds",
+      "bodyFa": "در آهنگ: «Na-na-na-na, na-na-na-na, na-na-na-na». این سطر جمله نیست؛ آوای ریتمیکِ هم‌خوانی است و فاعل و فعلی حذف نشده. در ترجمه همان صدا می‌ماند: «نا نا نا نا». همین آوا در بیشتر بند‌های آهنگ تکرار می‌شود.",
+      "bodyEn": "In the song: “Na-na-na-na…”. This line is not a sentence; it is a rhythmic chorus sound with no elided subject or verb. The translation keeps the sound itself.",
       "lineIds": [
         "line-5",
         "line-7",
@@ -7795,177 +7911,33 @@
         "line-54",
         "line-56",
         "line-62"
-      ],
-      "example": {
-        "text": "The audience sang a repeated vowel between the verses.",
-        "translationFa": "شنوندگان بینِ بندها آوایی کشیده را تکرار کردند.",
-        "translationEn": "The audience sang a repeated vowel between the verses."
-      },
-      "takeawayFa": "آوا را حفظ کن، اما برایش دستور یا لمّای ساختگی نساز.",
-      "takeawayEn": "Preserve the vocalization without inventing grammar or a lexeme.",
-      "check": {
-        "promptFa": "در این کاربرد چه تفاوتی مهم است؟",
-        "promptEn": "What distinction matters in this use?",
-        "answerFa": "آوا را حفظ کن، اما برایش دستور یا لمّای ساختگی نساز.",
-        "answerEn": "Preserve the vocalization without inventing grammar or a lexeme."
-      }
-    }
-  ],
-  "idioms": [
-    {
-      "id": "come-get",
-      "text": "When you're ready, come and get it",
-      "translationFa": "هر وقت آماده‌ای بیا و این عشق را بپذیر",
-      "translationEn": "come and accept this love whenever you are ready",
-      "contextFa": "در «When you're ready, come and get it» عبارت come and get it یعنی بیا و بردار، با لحنِ دعوت و بازی. اینجا it به عشق و خودِ او برمی‌گردد. come and get ساختِ گفتاریِ دو فعلِ پشتِ سرِ هم است، نه دو جملهٔ جدا.",
-      "contextEn": "In “When you're ready, come and get it”, come and get it means come and take it, in a playful inviting tone. It points at her love, and at her. Come and get is a spoken pair of verbs, not two sentences.",
-      "lineId": "line-4"
+      ]
     },
     {
-      "id": "open-invitation",
-      "text": "an open invitation",
-      "translationFa": "دعوتی که همیشه بازه و قید و شرطی نداره",
-      "translationEn": "an available, welcoming invitation",
-      "contextFa": "در «You ain't gotta worry, it's an open invitation» عبارت open invitation یعنی دعوتی بی‌قید و بی‌مهلت که همیشه باز است. ain't gotta = don't have to. تصویرِ درِ باز در ادامهٔ «come and get it» می‌نشیند.",
-      "contextEn": "In “You ain't gotta worry, it's an open invitation”, an open invitation is one with no deadline that stays open. Ain't gotta is don't have to. The open door answers the come and get it.",
-      "lineId": "line-11"
+      "id": "note-aint-colloquial",
+      "kind": "colloquial",
+      "titleFa": "ain't یعنی چه و کجا نمی‌آید",
+      "titleEn": "What ain't means and where it does not belong",
+      "bodyFa": "در آهنگ: «You ain't gotta worry» و «This love ain't finished yet». ain't در محاورهٔ آمریکایی جای is not، are not و have not را می‌گیرد و معنی از بافتِ جمله درمی‌آید. در نوشتهٔ رسمی و امتحان جایی ندارد؛ در گفتارِ روزمره و آهنگ رایج است.",
+      "bodyEn": "In the song: “You ain't gotta worry”. In American speech ain't stands for is not, are not or have not, and the sentence decides which. It has no place in formal writing or exams; it is common in speech and songs.",
+      "lineIds": [
+        "line-11",
+        "line-21",
+        "line-22",
+        "line-34",
+        "line-35"
+      ]
     },
     {
-      "id": "on-standby",
-      "text": "I'll be waitin' standby",
-      "translationFa": "آماده و منتظرت می‌مانم",
-      "translationEn": "I will be ready and waiting",
-      "contextFa": "در «All day, all night, I'll be waitin' standby» عبارت on standby یعنی آماده و در دسترس، منتظرِ یک اشاره. waitin' standby یعنی همان‌جا آماده ماندن، نه ایستادن کنارِ تخت.",
-      "contextEn": "In “All day, all night, I'll be waitin' standby”, on standby means ready and on call, waiting for a sign. It is staying ready, not standing beside a bed.",
-      "lineId": "line-13"
-    },
-    {
-      "id": "hate-love",
-      "text": "Hate the way I love you",
-      "translationFa": "از شدت و شیوهٔ دل‌بستگی‌ام حرصم می‌گیرد",
-      "translationEn": "I feel frustrated by how strongly I love you",
-      "contextFa": "در «Hate the way I love you» حرفِ تعریفِ the way یعنی «این‌طور که»: از این‌که این‌طوری دوستت دارم بدم می‌آید. hate و love در یک سطر کنارِ هم آمده‌اند و همین تناقض، لحنِ آهنگ است.",
-      "contextEn": "In “Hate the way I love you”, the way I love you means the manner of it: I hate that I love you like this. Hate and love in one line is the tension of the song.",
-      "lineId": "line-15"
-    },
-    {
-      "id": "addicted-love",
-      "text": "I'm addicted",
-      "translationFa": "سخت دل‌بسته و وابسته‌ام",
-      "translationEn": "I am intensely attached",
-      "contextFa": "در «Maybe I'm addicted for life, no lie» صفتِ addicted با to هم می‌آید ولی اینجا بی‌واسطه مانده: معتاد. استعارهٔ اعتیاد برای عشقی است که ترکش سخت است، نه ادعای پزشکی.",
-      "contextEn": "In “Maybe I'm addicted for life, no lie”, addicted normally takes to, but here it stands alone: hooked. The addiction is a metaphor for a love that is hard to quit, not a medical claim.",
-      "lineId": "line-17"
-    },
-    {
-      "id": "for-life",
-      "text": "for life",
-      "translationFa": "تا آخرِ عمر، مادام‌العمر",
-      "translationEn": "for the rest of one’s life",
-      "contextFa": "در «Maybe I'm addicted for life, no lie» عبارت for life یعنی تا آخرِ عمر، مادام‌العمر. با for a living اشتباه نشود که یعنی «برای گذرانِ زندگی».",
-      "contextEn": "In “Maybe I'm addicted for life, no lie”, for life means for the rest of my life. It is not for a living, which means earning money.",
-      "lineId": "line-17"
-    },
-    {
-      "id": "no-lie",
-      "text": "no lie",
-      "translationFa": "راست می‌گم، شوخی ندارم",
-      "translationEn": "it is true; I mean it",
-      "contextFa": "در «Maybe I'm addicted for life, no lie» عبارت no lie یعنی بی‌شوخی و صادقانه. در گفتار برای تأکید می‌آید، نه برای منعِ دروغ گفتن.",
-      "contextEn": "In “Maybe I'm addicted for life, no lie”, no lie means no kidding, honestly. It is emphasis in speech, not a ban on lying.",
-      "lineId": "line-17"
-    },
-    {
-      "id": "no-regrets",
-      "text": "I got no regrets",
-      "translationFa": "هیچ پشیمانی ندارم",
-      "translationEn": "I have no regrets",
-      "contextFa": "در «I got no regrets» عبارت have no regrets یعنی از کاری پشیمان نبودن. در گفتار got جای have می‌نشیند. regrets جمع و قابل‌شمارش است، پس no regrets درست است.",
-      "contextEn": "In “I got no regrets”, have no regrets means not being sorry for anything. In speech got stands in for have. Regrets is a countable plural, so no regrets works.",
-      "lineId": "line-19"
-    },
-    {
-      "id": "hide-love",
-      "text": "too much to hide you",
-      "translationFa": "آن‌قدر دوستت دارم که نمی‌توانم این عشق یا رابطه را پنهان کنم",
-      "translationEn": "I love you too much to conceal you or the relationship",
-      "contextFa": "در «I love you much too much to hide you» ساختِ too … to یعنی آن‌قدر زیاد که کاری نشدنی می‌شود: آن‌قدر دوستت دارم که نمی‌توانم پنهانت کنم. much پیش از too much درجه را بیشتر می‌کند.",
-      "contextEn": "In “I love you much too much to hide you”, the too … to frame means so much that something becomes impossible: I love you too much to hide you. The first much pushes too much further.",
-      "lineId": "line-20"
-    },
-    {
-      "id": "im-yours",
-      "text": "I'm yours",
-      "translationFa": "دل‌سپرده و وفادار توام",
-      "translationEn": "I am devoted to you",
-      "contextFa": "در «And baby, once I get it, I'm yours, no take-backs» عبارت I'm yours یعنی از آنِ تو و متعلق به تو. اینجا با once I get it یک معاملهٔ بازیگوش ساخته می‌شود: بردار و مالِ توام.",
-      "contextEn": "In “And baby, once I get it, I'm yours, no take-backs”, I'm yours means I belong to you. With once I get it, it becomes a playful bargain: take it and I am yours.",
-      "lineId": "line-33"
-    },
-    {
-      "id": "take-backs",
-      "text": "no take-backs",
-      "translationFa": "قولم را پس نمی‌گیرم",
-      "translationEn": "I will not retract this promise",
-      "contextFa": "در «I'm yours, no take-backs» عبارت no take-backs از بازیِ کودکانه آمده: قانونی که برگشت ندارد. یعنی یک بار که مالِ من شدی، پس گرفتن ممنوع.",
-      "contextEn": "In “I'm yours, no take-backs”, no take-backs comes from playground rules: once it is done, it cannot be undone. Once you are mine, no returns.",
-      "lineId": "line-33"
-    },
-    {
-      "id": "knock-it",
-      "text": "knock it",
-      "translationFa": "ایراد گرفتن ازش، بد گفتن ازش",
-      "translationEn": "criticize it",
-      "contextFa": "در «Even if you knock it, ain't no way to stop it» فعلِ knock it در گفتار یعنی ایراد گرفتن و رد کردن. ain't no way ساختِ دوگانهٔ منفیِ گفتاری است که همان «هیچ راهی نیست» را می‌رساند.",
-      "contextEn": "In “Even if you knock it, ain't no way to stop it”, knock it in speech means to criticise or reject it. Ain't no way is the spoken double negative for “there is no way”.",
-      "lineId": "line-35"
-    },
-    {
-      "id": "leave-side",
-      "text": "I ain't leavin' your side",
-      "translationFa": "از کنارت نمی‌روم",
-      "translationEn": "I am not leaving you alone",
-      "contextFa": "در «Gon' love you for life, I ain't leavin' your side» عبارت leave someone's side یعنی از کنارِ کسی رفتن. ain't = am not. side اینجا جسم نیست، همان همراهی است.",
-      "contextEn": "In “Gon' love you for life, I ain't leavin' your side”, leave someone's side means walking away from them. Ain't is am not. Side is company, not a body part.",
-      "lineId": "line-34"
-    },
-    {
-      "id": "death-of-me",
-      "text": "This love will be the death of me",
-      "translationFa": "این عشق آخرش مرا از پا درمی‌آورد",
-      "translationEn": "this love will overwhelm and exhaust me",
-      "contextFa": "در «This love will be the death of me» عبارت be the death of me اصطلاح است: چیزی که مرا از پا درمی‌آورد، اغراقی دربارهٔ شدتِ عشق. مرگِ واقعی در کار نیست و سطرِ بعد هم با «happily» همین را نرم می‌کند.",
-      "contextEn": "In “This love will be the death of me”, be the death of me is an idiom: the thing that will finish me, an exaggeration for how strong the love is. Nothing literal, and the next line softens it with happily.",
-      "lineId": "line-48"
-    }
-  ],
-  "sentences": [
-    {
-      "id": "ready-pattern",
-      "text": "Whenever you're ready",
-      "translationFa": "هر وقت آماده‌ای",
-      "translationEn": "whenever you are ready",
-      "contextFa": "در «So baby, whenever you're ready» عبارت whenever you're ready یعنی هر وقت که آماده شدی. whenever (نه when) هر زمانی را باز می‌گذارد و با in the pocket of his coat در آهنگِ دیگر جفت نمی‌شود، همین‌جا هم بی‌قید است.",
-      "contextEn": "In “So baby, whenever you're ready”, whenever you're ready leaves the time wide open. Whenever, not when, keeps every moment available.",
-      "lineId": "line-23"
-    },
-    {
-      "id": "show-pattern",
-      "text": "I'm not too shy to show I love you",
-      "translationFa": "آن‌قدر خجالتی نیستم که نتوانم عشقم را نشان بدهم",
-      "translationEn": "I am not so shy that I cannot show my love",
-      "contextFa": "در «I'm not too shy to show I love you» ساختِ not too + صفت + to یعنی به‌قدری خجالت‌زده نیستم که نشانش ندهم. show هم فعلِ پایه بعد از to است و I love you مفعولش.",
-      "contextEn": "In “I'm not too shy to show I love you”, not too + adjective + to means I am not shy enough to keep it hidden. Show stays bare after to and I love you is its object.",
-      "lineId": "line-18"
-    },
-    {
-      "id": "let-pattern",
-      "text": "Let me get that",
-      "translationFa": "بگذار آن را بگیرم",
-      "translationEn": "let me receive that",
-      "contextFa": "در «You got the kind of love that I want, let me get that» عبارت let me get that یعنی بگذار بردارمش. بعد از let مفعول و فعلِ پایه می‌آید، بدون to. لحنش بازیگوش و طلبکار است، نه مؤدبانه.",
-      "contextEn": "In “You got the kind of love that I want, let me get that”, let me get that asks to take it. After let comes object plus bare verb, no to. The tone is playful and grabbing, not polite.",
-      "lineId": "line-31"
+      "id": "note-gotta-colloquial",
+      "kind": "colloquial",
+      "titleFa": "gotta شکلِ گفتاریِ لازم داشتن",
+      "titleEn": "Gotta as the spoken form of “have got to”",
+      "bodyFa": "در آهنگ: «You ain't gotta worry». gotta در گفتار یعنی have got to، یعنی «لازم داری». در نوشتهٔ رسمی have got to یا must کامل می‌آید و gotta فقط در گفتار و متنِ غیررسمی دیده می‌شود.",
+      "bodyEn": "In the song: “You ain't gotta worry”. Gotta means have got to in speech. Formal writing uses full have got to or must; gotta belongs to speech and informal text.",
+      "lineIds": [
+        "line-11"
+      ]
     }
   ],
   "vocabularyTables": [
@@ -10634,23 +10606,6 @@
         "reasonEn": "§3: can't plus base in can't stop — a common error for Persian speakers."
       }
     ],
-    "idioms": [
-      {
-        "idiomId": "come-get",
-        "reasonFa": "اصل ۴٫۱: come and get it عبارتی رایج در گفتار برای «بیا و بردار».",
-        "reasonEn": "§4.1: come and get it is a common spoken phrase for 'come and take it'."
-      },
-      {
-        "idiomId": "open-invitation",
-        "reasonFa": "اصل ۴٫۱: an open invitation ترکیبِ رایج در گفتارِ اجتماعی.",
-        "reasonEn": "§4.1: an open invitation is a common phrase in social talk."
-      },
-      {
-        "idiomId": "no-regrets",
-        "reasonFa": "اصل ۴٫۱: no regrets عبارتِ روزمره و قابلِ استفاده در هر گفت‌وگو.",
-        "reasonEn": "§4.1: no regrets is an everyday phrase usable in any conversation."
-      }
-    ],
     "sentences": [
       {
         "sentenceId": "ready-pattern",
@@ -10661,6 +10616,21 @@
         "sentenceId": "let-pattern",
         "reasonFa": "اصل ۴٫۲: Let me get that در موقعیت‌های روزمره (رستوران، در) گفته می‌شود.",
         "reasonEn": "§4.2: Let me get that is said in everyday situations like doors and bills."
+      },
+      {
+        "sentenceId": "come-get",
+        "reasonFa": "اصل ۴٫۱: come and get it عبارتی رایج در گفتار برای «بیا و بردار».",
+        "reasonEn": "§4.1: come and get it is a common spoken phrase for 'come and take it'."
+      },
+      {
+        "sentenceId": "open-invitation",
+        "reasonFa": "اصل ۴٫۱: an open invitation ترکیبِ رایج در گفتارِ اجتماعی.",
+        "reasonEn": "§4.1: an open invitation is a common phrase in social talk."
+      },
+      {
+        "sentenceId": "no-regrets",
+        "reasonFa": "اصل ۴٫۱: no regrets عبارتِ روزمره و قابلِ استفاده در هر گفت‌وگو.",
+        "reasonEn": "§4.1: no regrets is an everyday phrase usable in any conversation."
       }
     ]
   },
@@ -13047,12 +13017,12 @@
             "en:get",
             "en:ready"
           ],
-          "idiomIds": [
-            "come-get"
-          ],
           "grammarIds": [
             "imperative-come-get",
             "be-and-contractions"
+          ],
+          "sentenceIds": [
+            "come-get"
           ]
         },
         "checks": [

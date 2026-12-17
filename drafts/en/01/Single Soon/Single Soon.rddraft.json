@@ -8,7 +8,7 @@
   "level": "B1",
   "createdAt": "2026-12-17T09:00:49Z",
   "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
-  "notes": "متن کاملِ همین فایل بررسی شد، رابطهٔ بزرگسالانه و جدایی بدون بیان جنسی یا ناسزا است. high در پایانِ یک سطر با Maintenance در آغازِ سطرِ بعد ترکیب high-maintenance می‌سازد و شاهدِ مصرف ماده نیست، در ترجمه و گرامر بافتِ دو سطر روشن شده است. section labels حذف شده‌اند، پرانتزِ آواها حذف و خودِ آواها و تمام تکرارها حفظ شده‌اند. I’ma به I am going to، wanna به want to، ’Cause به because و weekend’s به weekend is توضیح داده شده‌اند. همهٔ توکن‌های واقعی انگلیسی پیوند دارند، Ha-ah آوای بی‌معنا و بی‌پیوند است. Oh در Oh well واکنشِ گفتمانیِ معنادار است و کارت مستقل دارد. فعل try و اسم try دو کارت دارند. high-maintenance در دو سطر حفظ شده تا شناسه‌ها با منبعِ اولیه سازگار بمانند، sentence و grammar هر دو به ادامهٔ آن تصریح می‌کنند. داستانِ مستقل دربارهٔ تعمیرکار لباس و انتقال کسب‌وکار پس از ناایمن شدن سقف است، نه بازنویسیِ داستانِ جداییِ ترانه، tear در داستان پارگی با تلفظ /ter/ است و عمداً به tear به معنی اشک با /tɪr/ پیوند ندارد. well به معنی خوب در داستان نیز به کارتِ گفتمانی well پیوند ندارد. ارزیابی سطح B1/A2 تحریری است، صوت و متن رسمیِ دارای مجوز تطبیق داده نشده‌اند و حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved. | اصلاح داستان: «tear» (پارگی) به «hole» تغییر کرد چون کارت لغت tear یعنی اشک.؛ 2026-12-17: ارتقا طبق پرامپت‌های جدید — شنیداری/گفتن، gapFill و echo، translationFa سؤال‌های order، پوشش مهم‌ها، برگهٔ یادگیری هر خط.",
+  "authorNotes": "متن کاملِ همین فایل بررسی شد، رابطهٔ بزرگسالانه و جدایی بدون بیان جنسی یا ناسزا است. high در پایانِ یک سطر با Maintenance در آغازِ سطرِ بعد ترکیب high-maintenance می‌سازد و شاهدِ مصرف ماده نیست، در ترجمه و گرامر بافتِ دو سطر روشن شده است. section labels حذف شده‌اند، پرانتزِ آواها حذف و خودِ آواها و تمام تکرارها حفظ شده‌اند. I’ma به I am going to، wanna به want to، ’Cause به because و weekend’s به weekend is توضیح داده شده‌اند. همهٔ توکن‌های واقعی انگلیسی پیوند دارند، Ha-ah آوای بی‌معنا و بی‌پیوند است. Oh در Oh well واکنشِ گفتمانیِ معنادار است و کارت مستقل دارد. فعل try و اسم try دو کارت دارند. high-maintenance در دو سطر حفظ شده تا شناسه‌ها با منبعِ اولیه سازگار بمانند، sentence و grammar هر دو به ادامهٔ آن تصریح می‌کنند. داستانِ مستقل دربارهٔ تعمیرکار لباس و انتقال کسب‌وکار پس از ناایمن شدن سقف است، نه بازنویسیِ داستانِ جداییِ ترانه، tear در داستان پارگی با تلفظ /ter/ است و عمداً به tear به معنی اشک با /tɪr/ پیوند ندارد. well به معنی خوب در داستان نیز به کارتِ گفتمانی well پیوند ندارد. ارزیابی سطح B1/A2 تحریری است، صوت و متن رسمیِ دارای مجوز تطبیق داده نشده‌اند و حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved. | اصلاح داستان: «tear» (پارگی) به «hole» تغییر کرد چون کارت لغت tear یعنی اشک.؛ 2026-12-17: ارتقا طبق پرامپت‌های جدید — شنیداری/گفتن، gapFill و echo، translationFa سؤال‌های order، پوشش مهم‌ها، برگهٔ یادگیری هر خط.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/Single Soon.txt",
@@ -6834,63 +6834,6 @@
       ]
     },
     {
-      "id": "high-maintenance",
-      "conceptId": "en:high-maintenance",
-      "tagFa": "معنای ترکیبی",
-      "tagEn": "Compound meaning",
-      "titleFa": "«a little high / Maintenance»",
-      "titleEn": "A little high-maintenance, not intoxication",
-      "bodyFa": "در آهنگ: «I know I'm a little high / Maintenance, but I'm worth a try». کلمهٔ high در پایانِ یک سطر و maintenance در آغازِ سطرِ بعد، یک صفتِ مرکب می‌سازند: high-maintenance، یعنی کسی که توجه و رسیدگیِ زیاد می‌خواهد. سطرِ بعد خودش توضیح می‌دهد که راوی این را با خنده می‌گوید: «ولی ارزش یه شانس رو داره». در فارسی هم همین شکاف نگه داشته می‌شود: «توقعم بالاست / پرتوقعم». متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: “I know I'm a little high / Maintenance, but I'm worth a try”. High at the end of one line and maintenance at the start of the next build one compound adjective: high-maintenance, meaning someone who needs a lot of attention and effort. The next clause shows she says it with a laugh: but worth a try. Persian keeps the break the same way. The performed text is left untouched.",
-      "example": {
-        "text": "The old house is beautiful but high-maintenance.",
-        "translationFa": "خانهٔ قدیمی زیباست، اما نگهداری زیادی می‌خواهد.",
-        "translationEn": "The old house is beautiful but high-maintenance."
-      },
-      "lineIds": [
-        "line-22",
-        "line-23"
-      ],
-      "takeawayFa": "برای معنیِ درست، ترکیبِ آن سوی شکست سطر را بخوان.",
-      "takeawayEn": "Read across the line break to recover the compound.",
-      "check": {
-        "promptFa": "آیا high در این دو سطر جدا از maintenance معنا می‌شود؟",
-        "promptEn": "Should high be interpreted independently of maintenance here?",
-        "answerFa": "نه، یک ترکیب است.",
-        "answerEn": "No; they form a compound."
-      },
-      "tables": [
-        {
-          "titleFa": "شکست سطر و نثر معیار",
-          "titleEn": "Line break and standard prose",
-          "columns": [
-            {
-              "fa": "در فایل",
-              "en": "In the source"
-            },
-            {
-              "fa": "نثر معیار",
-              "en": "Standard prose"
-            },
-            {
-              "fa": "معنا",
-              "en": "Meaning"
-            }
-          ],
-          "rows": [
-            [
-              "a little high / Maintenance",
-              "a little high-maintenance",
-              {
-                "fa": "کمی نیازمندِ توجه زیاد",
-                "en": "slightly demanding of attention"
-              }
-            ]
-          ]
-        }
-      ]
-    },
-    {
       "id": "worth-try",
       "conceptId": "en:worth-try",
       "tagFa": "صفت مسندی",
@@ -7521,137 +7464,10 @@
       ]
     }
   ],
-  "idioms": [
-    {
-      "id": "on-the-phone",
-      "text": "on the phone",
-      "translationFa": "تلفنی، از راهِ تماس",
-      "translationEn": "by telephone",
-      "contextFa": "در «Should I do it on the phone?» حرفِ اضافهٔ on شیوهٔ ارتباط را می‌گوید: تلفنی. با on به معنیِ «روی» قاطی نشود.",
-      "contextEn": "In “Should I do it on the phone?”, on names the means: by phone. It is not on as in on top of.",
-      "lineId": "line-1"
-    },
-    {
-      "id": "leave-note",
-      "text": "leave a note",
-      "translationFa": "یادداشت گذاشتن",
-      "translationEn": "leave a written message",
-      "contextFa": "در «Should I leave a little note» فعلِ leave با پیام یعنی گذاشتن و باقی گذاشتن، نه ترک کردنِ خانه. a little note هم یادداشتِ کوتاه است.",
-      "contextEn": "In “Should I leave a little note”, leave with a message means to leave it behind, not to leave home. A little note is a short one.",
-      "lineId": "line-2"
-    },
-    {
-      "id": "pick-out",
-      "text": "pick out",
-      "translationFa": "انتخاب کردن",
-      "translationEn": "choose; select",
-      "contextFa": "در «I'm pickin' out this dress» فعلِ عبارتیِ pick out یعنی انتخاب کردن از میانِ چند گزینه. ذرهٔ out انتخاب را کامل می‌کند.",
-      "contextEn": "In “I'm pickin' out this dress”, pick out means choosing from several options. The particle out completes the choice.",
-      "lineId": "line-7"
-    },
-    {
-      "id": "try-on",
-      "text": "try on",
-      "translationFa": "پوشیدن برای امتحان",
-      "translationEn": "put clothing on to test fit or appearance",
-      "contextFa": "در «Tryin' on these shoes» فعلِ عبارتیِ try on یعنی پوشیدن برای امتحانِ اندازه و ظاهر. با try به معنیِ تلاش کردن فرق دارد.",
-      "contextEn": "In “Tryin' on these shoes”, try on means putting something on to check fit and look. It is not try as in attempt.",
-      "lineId": "line-8"
-    },
-    {
-      "id": "be-single",
-      "text": "be single",
-      "translationFa": "مجرد بودن، شریکِ عاطفی نداشتن",
-      "translationEn": "not be in a romantic relationship",
-      "contextFa": "در «'Cause I'll be single soon» صفتِ single وضعیتِ رابطه را می‌گوید: بی‌شریک. تنها و بی‌کس نیست. will be آیندهٔ نزدیک را می‌سازد.",
-      "contextEn": "In “'Cause I'll be single soon”, single is relationship status: no partner. It does not mean lonely. Will be marks the near future.",
-      "lineId": "line-9"
-    },
-    {
-      "id": "be-mess",
-      "text": "be a mess",
-      "translationFa": "بسیار آشفته و ناراحت بودن",
-      "translationEn": "be emotionally distressed",
-      "contextFa": "در «I know he'll be a mess» عبارت be a mess برای آدم یعنی حالش خراب و آشفته بودن. mess جسم نیست. وضعیتِ احساسی است.",
-      "contextEn": "In “I know he'll be a mess”, be a mess about a person means falling apart emotionally. Mess is not an object; it is a state.",
-      "lineId": "line-11"
-    },
-    {
-      "id": "break-news",
-      "text": "break the news",
-      "translationFa": "خبر مهم یا ناخوشایند را گفتن",
-      "translationEn": "tell important or difficult news",
-      "contextFa": "در «When I break the news» عبارت break the news یعنی خبرِ مهم و معمولاً ناخوشایند را گفتن. break اینجا شکستنِ فیزیکی نیست.",
-      "contextEn": "In “When I break the news”, break the news means telling an important, usually bad piece of news. Break is not physical here.",
-      "lineId": "line-12"
-    },
-    {
-      "id": "stay-out",
-      "text": "stay out late",
-      "translationFa": "تا دیروقت بیرون ماندن",
-      "translationEn": "remain away from home until late",
-      "contextFa": "در «Stay out late if I wanna» فعلِ عبارتیِ stay out یعنی بیرون ماندن و به خانه برنگشتن. late مدت را می‌گوید و if I wanna شرطش.",
-      "contextEn": "In “Stay out late if I wanna”, stay out means staying away from home. Late gives the length and if I wanna the condition.",
-      "lineId": "line-16"
-    },
-    {
-      "id": "high-maintenance-phrase",
-      "text": "high-maintenance",
-      "translationFa": "پرتوقع، کسی که توجه و رسیدگیِ زیاد می‌خواد",
-      "translationEn": "demanding substantial attention and care",
-      "contextFa": "در «I know I'm a little high / Maintenance, but I'm worth a try» عبارت high-maintenance برای آدم یعنی کسی که توجه، رسیدگی و حوصلهٔ زیاد می‌خواهد. a little آن را کم می‌کند: نه پرتوقعِ تمام‌عیار، یه کم. راوی این را به خودش می‌گوید و بعد با «ولی ارزش یه شانس رو داره» جوابش را می‌دهد. در فارسی «یه کم توقعم بالاست» همان خودانتقادیِ شیطنت‌آمیز است.",
-      "contextEn": "In “I know I'm a little high / Maintenance, but I'm worth a try”, high-maintenance describes a person who needs a lot of attention, care and patience. A little softens it: not fully demanding, just a bit. She says it about herself and then answers with but I'm worth a try. Persian “یه کم توقعم بالاست” keeps the playful self-criticism.",
-      "lineId": "line-22"
-    },
-    {
-      "id": "worth-a-try",
-      "text": "worth a try",
-      "translationFa": "ارزش امتحان و فرصت دادن را داشتن",
-      "translationEn": "deserving an attempt or chance",
-      "contextFa": "در «Maintenance, but I'm worth a try» راوی خودش را تبلیغ می‌کند: ارزشِ یک بار امتحان کردن را دارم. worth اینجا صفتِ I است و a try اسم. لحن، نیمه‌شوخی است. نه فخر فروختن و نه عذرخواهی. در فارسی «ارزش یه شانس رو داره» همین را می‌گوید و «به ارزش یک تلاش» ترجمهٔ لفظی است که هیچ فارسی‌زبانی نمی‌گوید.",
-      "contextEn": "In “Maintenance, but I'm worth a try”, she is advertising herself: worth one chance. Worth is an adjective on I and a try is a noun. The tone is half-joking, neither boasting nor apologising. Persian “ارزش یه شانس رو داره” is the match, and the word-for-word version is something no Persian speaker says.",
-      "lineId": "line-23"
-    },
-    {
-      "id": "oh-well",
-      "text": "Oh, well",
-      "translationFa": "اوه، خب، چه می‌شه کرد",
-      "translationEn": "oh well; casual or resigned acceptance",
-      "contextFa": "در «Might not give a reason why Oh, well» عبارت Oh, well واکنشِ گذرا و بی‌خیال است: خب، چه می‌شود کرد. well اینجا صفتِ کیفیت نیست.",
-      "contextEn": "In “Might not give a reason why Oh, well”, oh, well is the shrug: so it goes. Well is not an adverb of quality here.",
-      "lineId": "line-24"
-    },
-    {
-      "id": "have-fun",
-      "text": "have a lot of fun",
-      "translationFa": "خیلی خوش گذراندن",
-      "translationEn": "enjoy oneself a lot",
-      "contextFa": "در «We both had a lot of fun» عبارت have fun یعنی خوش گذشتن و لذت بردن. fun غیرقابل‌شمارش است، پس a lot of fun درست است و a fun غلط. both تأکیدِ هر دو نفر است.",
-      "contextEn": "In “We both had a lot of fun”, have fun means having a good time. Fun is uncountable, so a lot of fun is right and a fun is wrong. Both stresses the two of them.",
-      "lineId": "line-25"
-    },
-    {
-      "id": "time-to",
-      "text": "time to find",
-      "translationFa": "وقتِ پیدا کردن است",
-      "translationEn": "it is time to find",
-      "contextFa": "در «Time to find another one» الگو وقتِ انجامِ کاری را مستقیم می‌گوید و It is حذف شده است. one جانشینِ partner می‌شود تا تکرار نشود.",
-      "contextEn": "In “Time to find another one”, the frame names the moment for an action and it is is dropped. One stands in for partner so it is not repeated.",
-      "lineId": "line-26"
-    },
-    {
-      "id": "blame-on",
-      "text": "blame it on feeling young",
-      "translationFa": "همه‌اش را به حسابِ احساس جوانی گذاشتن",
-      "translationEn": "attribute it to feeling young",
-      "contextFa": "در «Blame it all on feelin' young» الگو blame + چیز + on + علت است: تقصیر را گردنِ چیزی انداختن. پس از on فعل به ing می‌آید و feeling young حسِ جوانی است.",
-      "contextEn": "In “Blame it all on feelin' young”, the frame is blame + thing + on + cause: pinning the fault on something. After on the verb takes -ing, and feeling young is the sense of being young.",
-      "lineId": "line-27"
-    }
-  ],
   "sentences": [
     {
       "id": "sentence-phone",
+      "kind": "sentence",
       "text": "Should I do it on the phone?",
       "translationFa": "بهتر است تلفنی خبرِ جدایی را بدهم؟",
       "translationEn": "Should I end the relationship over the phone?",
@@ -7661,6 +7477,7 @@
     },
     {
       "id": "sentence-maintenance",
+      "kind": "sentence",
       "text": "I know I'm a little high / Maintenance, but I'm worth a try",
       "translationFa": "می‌دانم کمی پرتوقعم، اما ارزشِ فرصت دادن را دارم",
       "translationEn": "I know I need quite a bit of attention, but I deserve a chance.",
@@ -7670,12 +7487,219 @@
     },
     {
       "id": "sentence-next",
+      "kind": "sentence",
       "text": "Well, who's next?",
       "translationFa": "خب، نفر بعدی کیست؟",
       "translationEn": "Well, who is the next person?",
       "contextFa": "در «Well, who's next?» کلمهٔ Well نشانهٔ گذشتن از موضوع و رفتن به سؤالِ بعدی است، نه قیدِ کیفیت. who’s هم who is است. این سؤالِ کوتاه، کلِ آهنگ را با یک پوزخند می‌بندد: کی نفرِ بعدیه؟ در فارسی «خب، نفر بعدی کیه؟» همان پوزخند و همان کوتاهی را دارد.",
       "contextEn": "In “Well, who's next?”, well marks moving on to the next question rather than describing quality, and who’s is who is. This short question closes the whole song with a smirk: who is next? Persian “خب، نفر بعدی کیه؟” keeps the smirk and the brevity.",
       "lineId": "line-62"
+    },
+    {
+      "id": "on-the-phone",
+      "kind": "expression",
+      "text": "on the phone",
+      "translationFa": "تلفنی، از راهِ تماس",
+      "translationEn": "by telephone",
+      "contextFa": "در «Should I do it on the phone?» حرفِ اضافهٔ on شیوهٔ ارتباط را می‌گوید: تلفنی. با on به معنیِ «روی» قاطی نشود.",
+      "contextEn": "In “Should I do it on the phone?”, on names the means: by phone. It is not on as in on top of.",
+      "lineId": "line-1"
+    },
+    {
+      "id": "leave-note",
+      "kind": "sentence",
+      "text": "leave a note",
+      "translationFa": "یادداشت گذاشتن",
+      "translationEn": "leave a written message",
+      "contextFa": "در «Should I leave a little note» فعلِ leave با پیام یعنی گذاشتن و باقی گذاشتن، نه ترک کردنِ خانه. a little note هم یادداشتِ کوتاه است.",
+      "contextEn": "In “Should I leave a little note”, leave with a message means to leave it behind, not to leave home. A little note is a short one.",
+      "lineId": "line-2"
+    },
+    {
+      "id": "pick-out",
+      "kind": "phrasalVerb",
+      "text": "pick out",
+      "translationFa": "انتخاب کردن",
+      "translationEn": "choose; select",
+      "contextFa": "در «I'm pickin' out this dress» فعلِ عبارتیِ pick out یعنی انتخاب کردن از میانِ چند گزینه. ذرهٔ out انتخاب را کامل می‌کند.",
+      "contextEn": "In “I'm pickin' out this dress”, pick out means choosing from several options. The particle out completes the choice.",
+      "lineId": "line-7"
+    },
+    {
+      "id": "try-on",
+      "kind": "phrasalVerb",
+      "text": "try on",
+      "translationFa": "پوشیدن برای امتحان",
+      "translationEn": "put clothing on to test fit or appearance",
+      "contextFa": "در «Tryin' on these shoes» فعلِ عبارتیِ try on یعنی پوشیدن برای امتحانِ اندازه و ظاهر. با try به معنیِ تلاش کردن فرق دارد.",
+      "contextEn": "In “Tryin' on these shoes”, try on means putting something on to check fit and look. It is not try as in attempt.",
+      "lineId": "line-8"
+    },
+    {
+      "id": "be-single",
+      "kind": "sentence",
+      "text": "be single",
+      "translationFa": "مجرد بودن، شریکِ عاطفی نداشتن",
+      "translationEn": "not be in a romantic relationship",
+      "contextFa": "در «'Cause I'll be single soon» صفتِ single وضعیتِ رابطه را می‌گوید: بی‌شریک. تنها و بی‌کس نیست. will be آیندهٔ نزدیک را می‌سازد.",
+      "contextEn": "In “'Cause I'll be single soon”, single is relationship status: no partner. It does not mean lonely. Will be marks the near future.",
+      "lineId": "line-9"
+    },
+    {
+      "id": "be-mess",
+      "kind": "sentence",
+      "text": "be a mess",
+      "translationFa": "بسیار آشفته و ناراحت بودن",
+      "translationEn": "be emotionally distressed",
+      "contextFa": "در «I know he'll be a mess» عبارت be a mess برای آدم یعنی حالش خراب و آشفته بودن. mess جسم نیست. وضعیتِ احساسی است.",
+      "contextEn": "In “I know he'll be a mess”, be a mess about a person means falling apart emotionally. Mess is not an object; it is a state.",
+      "lineId": "line-11"
+    },
+    {
+      "id": "break-news",
+      "kind": "idiom",
+      "text": "break the news",
+      "translationFa": "خبر مهم یا ناخوشایند را گفتن",
+      "translationEn": "tell important or difficult news",
+      "contextFa": "در «When I break the news» عبارت break the news یعنی خبرِ مهم و معمولاً ناخوشایند را گفتن. break اینجا شکستنِ فیزیکی نیست.",
+      "contextEn": "In “When I break the news”, break the news means telling an important, usually bad piece of news. Break is not physical here.",
+      "lineId": "line-12"
+    },
+    {
+      "id": "stay-out",
+      "kind": "phrasalVerb",
+      "text": "stay out late",
+      "translationFa": "تا دیروقت بیرون ماندن",
+      "translationEn": "remain away from home until late",
+      "contextFa": "در «Stay out late if I wanna» فعلِ عبارتیِ stay out یعنی بیرون ماندن و به خانه برنگشتن. late مدت را می‌گوید و if I wanna شرطش.",
+      "contextEn": "In “Stay out late if I wanna”, stay out means staying away from home. Late gives the length and if I wanna the condition.",
+      "lineId": "line-16"
+    },
+    {
+      "id": "high-maintenance-phrase",
+      "kind": "expression",
+      "text": "high-maintenance",
+      "translationFa": "پرتوقع، کسی که توجه و رسیدگیِ زیاد می‌خواد",
+      "translationEn": "demanding substantial attention and care",
+      "contextFa": "در «I know I'm a little high / Maintenance, but I'm worth a try» عبارت high-maintenance برای آدم یعنی کسی که توجه، رسیدگی و حوصلهٔ زیاد می‌خواهد. a little آن را کم می‌کند: نه پرتوقعِ تمام‌عیار، یه کم. راوی این را به خودش می‌گوید و بعد با «ولی ارزش یه شانس رو داره» جوابش را می‌دهد. در فارسی «یه کم توقعم بالاست» همان خودانتقادیِ شیطنت‌آمیز است.",
+      "contextEn": "In “I know I'm a little high / Maintenance, but I'm worth a try”, high-maintenance describes a person who needs a lot of attention, care and patience. A little softens it: not fully demanding, just a bit. She says it about herself and then answers with but I'm worth a try. Persian “یه کم توقعم بالاست” keeps the playful self-criticism.",
+      "lineId": "line-22"
+    },
+    {
+      "id": "worth-a-try",
+      "kind": "expression",
+      "text": "worth a try",
+      "translationFa": "ارزش امتحان و فرصت دادن را داشتن",
+      "translationEn": "deserving an attempt or chance",
+      "contextFa": "در «Maintenance, but I'm worth a try» راوی خودش را تبلیغ می‌کند: ارزشِ یک بار امتحان کردن را دارم. worth اینجا صفتِ I است و a try اسم. لحن، نیمه‌شوخی است. نه فخر فروختن و نه عذرخواهی. در فارسی «ارزش یه شانس رو داره» همین را می‌گوید و «به ارزش یک تلاش» ترجمهٔ لفظی است که هیچ فارسی‌زبانی نمی‌گوید.",
+      "contextEn": "In “Maintenance, but I'm worth a try”, she is advertising herself: worth one chance. Worth is an adjective on I and a try is a noun. The tone is half-joking, neither boasting nor apologising. Persian “ارزش یه شانس رو داره” is the match, and the word-for-word version is something no Persian speaker says.",
+      "lineId": "line-23"
+    },
+    {
+      "id": "oh-well",
+      "kind": "expression",
+      "text": "Oh, well",
+      "translationFa": "اوه، خب، چه می‌شه کرد",
+      "translationEn": "oh well; casual or resigned acceptance",
+      "contextFa": "در «Might not give a reason why Oh, well» عبارت Oh, well واکنشِ گذرا و بی‌خیال است: خب، چه می‌شود کرد. well اینجا صفتِ کیفیت نیست.",
+      "contextEn": "In “Might not give a reason why Oh, well”, oh, well is the shrug: so it goes. Well is not an adverb of quality here.",
+      "lineId": "line-24"
+    },
+    {
+      "id": "have-fun",
+      "kind": "sentence",
+      "text": "have a lot of fun",
+      "translationFa": "خیلی خوش گذراندن",
+      "translationEn": "enjoy oneself a lot",
+      "contextFa": "در «We both had a lot of fun» عبارت have fun یعنی خوش گذشتن و لذت بردن. fun غیرقابل‌شمارش است، پس a lot of fun درست است و a fun غلط. both تأکیدِ هر دو نفر است.",
+      "contextEn": "In “We both had a lot of fun”, have fun means having a good time. Fun is uncountable, so a lot of fun is right and a fun is wrong. Both stresses the two of them.",
+      "lineId": "line-25"
+    },
+    {
+      "id": "time-to",
+      "kind": "expression",
+      "text": "time to find",
+      "translationFa": "وقتِ پیدا کردن است",
+      "translationEn": "it is time to find",
+      "contextFa": "در «Time to find another one» الگو وقتِ انجامِ کاری را مستقیم می‌گوید و It is حذف شده است. one جانشینِ partner می‌شود تا تکرار نشود.",
+      "contextEn": "In “Time to find another one”, the frame names the moment for an action and it is is dropped. One stands in for partner so it is not repeated.",
+      "lineId": "line-26"
+    },
+    {
+      "id": "blame-on",
+      "kind": "phrasalVerb",
+      "text": "blame it on feeling young",
+      "translationFa": "همه‌اش را به حسابِ احساس جوانی گذاشتن",
+      "translationEn": "attribute it to feeling young",
+      "contextFa": "در «Blame it all on feelin' young» الگو blame + چیز + on + علت است: تقصیر را گردنِ چیزی انداختن. پس از on فعل به ing می‌آید و feeling young حسِ جوانی است.",
+      "contextEn": "In “Blame it all on feelin' young”, the frame is blame + thing + on + cause: pinning the fault on something. After on the verb takes -ing, and feeling young is the sense of being young.",
+      "lineId": "line-27"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-high-maintenance",
+      "kind": "listening",
+      "titleFa": "«a little high / Maintenance» یک کلمهٔ مرکب است",
+      "titleEn": "“a little high / Maintenance” is one compound word",
+      "bodyFa": "در آهنگ: «I know I'm a little high / Maintenance». کلمهٔ high در پایانِ یک سطر و maintenance در آغازِ سطرِ بعد با هم یک صفتِ مرکب می‌سازند: high-maintenance، یعنی کسی که توجهِ زیاد می‌خواهد. هنگامِ خواندن و شنیدن سطر را از خطِ تیره عبور بده و یکی بخوان.",
+      "bodyEn": "In the song: “I know I'm a little high / Maintenance”. High ends one line and maintenance starts the next, but together they form one compound adjective: high-maintenance, someone who needs a lot of attention. Read and hear straight across the line break.",
+      "lineIds": [
+        "line-22",
+        "line-23"
+      ]
+    },
+    {
+      "id": "note-ima-colloquial",
+      "kind": "colloquial",
+      "titleFa": "I'ma شکلِ گفتاریِ I am going to",
+      "titleEn": "I'ma as the spoken form of “I am going to”",
+      "bodyFa": "در آهنگ: «I'ma date who I wanna». I'ma در گفتار یعنی I am going to: «می‌روم». در نوشتهٔ رسمی I am going to یا I will کامل می‌آید و I'ma فقط در گفتار دیده می‌شود.",
+      "bodyEn": "In the song: “I'ma date who I wanna”. I'ma means I am going to in speech. Formal writing uses full I am going to or I will; I'ma belongs to speech.",
+      "lineIds": [
+        "line-15",
+        "line-17",
+        "line-36",
+        "line-38",
+        "line-55",
+        "line-57"
+      ]
+    },
+    {
+      "id": "note-wanna-colloquial",
+      "kind": "colloquial",
+      "titleFa": "wanna شکلِ گفتاریِ want to",
+      "titleEn": "Wanna as the spoken form of “want to”",
+      "bodyFa": "در آهنگ: «I'ma date who I wanna» و «I don't wanna see a tear». wanna در گفتار یعنی want to. در نوشتهٔ رسمی want to کامل می‌آید.",
+      "bodyEn": "In the song: “I'ma date who I wanna”. Wanna means want to in speech. Formal writing uses full want to.",
+      "lineIds": [
+        "line-5",
+        "line-15",
+        "line-16",
+        "line-17",
+        "line-36",
+        "line-37",
+        "line-38",
+        "line-55",
+        "line-56",
+        "line-57"
+      ]
+    },
+    {
+      "id": "note-cause-colloquial",
+      "kind": "colloquial",
+      "titleFa": "’cause کوتاهِ because است",
+      "titleEn": "’cause is the short form of because",
+      "bodyFa": "در آهنگ: «'Cause I'll be single soon». ’cause کوتاهِ because است و در گفتارِ روزمره و آهنگ رایج است. در نوشتهٔ رسمی because کامل می‌آید.",
+      "bodyEn": "In the song: “'Cause I'll be single soon”. ’cause is short for because, common in speech and songs. Formal writing uses full because.",
+      "lineIds": [
+        "line-9",
+        "line-20",
+        "line-30",
+        "line-41",
+        "line-49",
+        "line-60"
+      ]
     }
   ],
   "vocabularyTables": [
@@ -10003,23 +10027,6 @@
         "reasonEn": "§3: object position in phrasal verbs — try them on, not try on them."
       }
     ],
-    "idioms": [
-      {
-        "idiomId": "break-news",
-        "reasonFa": "اصل ۴٫۱: break the news عبارتی رایج برای گفتنِ خبرِ مهم.",
-        "reasonEn": "§4.1: break the news — the common phrase for telling important news."
-      },
-      {
-        "idiomId": "worth-a-try",
-        "reasonFa": "اصل ۴٫۱: worth a try عبارتی روزمره و قابلِ استفاده.",
-        "reasonEn": "§4.1: worth a try — an everyday usable phrase."
-      },
-      {
-        "idiomId": "be-mess",
-        "reasonFa": "اصل ۴٫۱: be a mess توصیفِ روزمرهٔ آشفتگی.",
-        "reasonEn": "§4.1: be a mess — the everyday description of being in a state."
-      }
-    ],
     "sentences": [
       {
         "sentenceId": "sentence-phone",
@@ -10030,6 +10037,21 @@
         "sentenceId": "sentence-next",
         "reasonFa": "اصل ۴٫۲: Well, who's next? جملهٔ کوتاهِ کاربردی در گفتار.",
         "reasonEn": "§4.2: Well, who's next? — a short, usable spoken line."
+      },
+      {
+        "sentenceId": "break-news",
+        "reasonFa": "اصل ۴٫۱: break the news عبارتی رایج برای گفتنِ خبرِ مهم.",
+        "reasonEn": "§4.1: break the news — the common phrase for telling important news."
+      },
+      {
+        "sentenceId": "worth-a-try",
+        "reasonFa": "اصل ۴٫۱: worth a try عبارتی روزمره و قابلِ استفاده.",
+        "reasonEn": "§4.1: worth a try — an everyday usable phrase."
+      },
+      {
+        "sentenceId": "be-mess",
+        "reasonFa": "اصل ۴٫۱: be a mess توصیفِ روزمرهٔ آشفتگی.",
+        "reasonEn": "§4.1: be a mess — the everyday description of being in a state."
       }
     ]
   },
@@ -13006,8 +13028,10 @@
             "en:try-noun"
           ],
           "grammarIds": [
-            "high-maintenance",
             "worth-try"
+          ],
+          "noteIds": [
+            "note-high-maintenance"
           ]
         },
         "checks": [
@@ -13069,13 +13093,13 @@
             "en:news",
             "en:mess"
           ],
-          "idiomIds": [
-            "break-news",
-            "be-mess"
-          ],
           "grammarIds": [
             "be-and-future",
             "present-simple"
+          ],
+          "sentenceIds": [
+            "break-news",
+            "be-mess"
           ]
         },
         "checks": [

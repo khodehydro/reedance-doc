@@ -8,7 +8,7 @@
   "level": "B2",
   "createdAt": "2026-12-17T09:00:49Z",
   "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
-  "notes": "همهٔ ۴۸ سطر غیرساختاری فایل خام به همان ترتیب حفظ شده‌اند. پرانتزهای هم‌خوانی فقط از ظاهر متن حذف شده و خودِ واژه‌های خوانده‌شده در همان جای سطر مانده‌اند، تکرارهای انتهایی Naturally نیز کامل‌اند. Mm/Mmm آوای زمزمه است و lexemeId ندارد، yeah و baby واژهٔ واقعی‌اند. Ba-ba-baby یک توکن با تکرار آوایی و متصل به baby است. سطر زبان دیگر وجود ندارد. mean در be meant to be بافتِ سازگاری/سرنوشت دارد. چند سطر بازسازیِ نثر معیار دارند و یک سطر عمداً ناتمام مانده است. collide و sparks fly در این بافت تصویرِ کشش متقابل‌اند. هیچ غلط تایپی بدون منبع رسمی اصلاح نشده و تطبیق شنیداری انجام نشده است. سطح داستان A2 است، چند واژهٔ دشوار از خود آهنگ گرفته شده‌اند. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.؛ 2026-12-17: ارتقا طبق پرامپت‌های جدید — شنیداری/گفتن، gapFill و echo، translationFa سؤال‌های order، پوشش مهم‌ها، برگهٔ یادگیری هر خط.",
+  "authorNotes": "همهٔ ۴۸ سطر غیرساختاری فایل خام به همان ترتیب حفظ شده‌اند. پرانتزهای هم‌خوانی فقط از ظاهر متن حذف شده و خودِ واژه‌های خوانده‌شده در همان جای سطر مانده‌اند، تکرارهای انتهایی Naturally نیز کامل‌اند. Mm/Mmm آوای زمزمه است و lexemeId ندارد، yeah و baby واژهٔ واقعی‌اند. Ba-ba-baby یک توکن با تکرار آوایی و متصل به baby است. سطر زبان دیگر وجود ندارد. mean در be meant to be بافتِ سازگاری/سرنوشت دارد. چند سطر بازسازیِ نثر معیار دارند و یک سطر عمداً ناتمام مانده است. collide و sparks fly در این بافت تصویرِ کشش متقابل‌اند. هیچ غلط تایپی بدون منبع رسمی اصلاح نشده و تطبیق شنیداری انجام نشده است. سطح داستان A2 است، چند واژهٔ دشوار از خود آهنگ گرفته شده‌اند. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.؛ 2026-12-17: ارتقا طبق پرامپت‌های جدید — شنیداری/گفتن، gapFill و echo، translationFa سؤال‌های order، پوشش مهم‌ها، برگهٔ یادگیری هر خط.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/Naturally.txt",
@@ -6319,50 +6319,178 @@
           ]
         }
       ]
+    }
+  ],
+  "sentences": [
+    {
+      "id": "no-need-to-try",
+      "kind": "sentence",
+      "text": "you don't have to try",
+      "translationFa": "لازم نیست برایش زور بزنی",
+      "translationEn": "You do not need to force it.",
+      "contextFa": "در «It's intuitive, you don't have to try» عبارت don't have to یعنی لازم نیست، نه ممنوع است. intuitive صفت است: بدیهی و بی‌نیاز از فکر. جمله می‌گوید این کار خودبه‌خود می‌آید.",
+      "contextEn": "In “It's intuitive, you don't have to try”, don't have to means there is no need, not that it is forbidden. Intuitive is an adjective: obvious, needing no thought. The line says it comes on its own.",
+      "lineId": "line-5"
     },
     {
-      "id": "meaning-metaphors",
-      "conceptId": "en:meaning-metaphors",
-      "tagFa": "نکتهٔ معنایی",
-      "tagEn": "Meaning note",
-      "titleFa": "رعد و برق، جرقه و «force of nature»",
-      "titleEn": "Thunder, lightning and sparks of attraction",
-      "bodyFa": "در «You are the thunder and I am the lightning» دو نفر رعد و برق می‌شوند: دو نیروی پرانرژی که با هم کار می‌کنند. این ادعای هواشناسی نیست و ترتیبِ فیزیکیِ رعد و برق هم موضوعِ درس نیست. در «When we collide, sparks fly» جرقه تصویرِ کششِ عاشقانه است و در «A force of nature, your energy» انرژیِ او چیزی مهارنشدنی است. در فارسی هر سه تصویر باید بمانند: «رعد»، «برق»، «جرقه».",
-      "bodyEn": "In “You are the thunder and I am the lightning”, two people become thunder and lightning — two high-energy forces that work together. It is not a weather claim, and the physical order of thunder and lightning is not the lesson. In “When we collide, sparks fly”, sparks are romantic attraction, and in “A force of nature, your energy” the energy is something unstoppable. Persian keeps all three pictures: thunder, lightning, sparks.",
-      "example": {
-        "text": "Their different styles create an exciting partnership.",
-        "translationFa": "سبک‌های متفاوتشان همکاری هیجان‌انگیزی می‌سازد.",
-        "translationEn": "Their different styles create an exciting partnership."
-      },
-      "lineIds": [
-        "line-8",
-        "line-10",
-        "line-18",
-        "line-19",
-        "line-22",
-        "line-24",
-        "line-32",
-        "line-34",
-        "line-36"
-      ],
-      "takeawayFa": "بافت تعیین می‌کند sparks fly کشش است یا دعوا.",
-      "takeawayEn": "Context decides whether sparks fly signals attraction or conflict.",
-      "check": {
-        "promptFa": "sparks fly در این آهنگ بیشتر نشانهٔ چیست؟",
-        "promptEn": "What does sparks fly primarily signal in this song?",
-        "answerFa": "کشش و هیجان متقابل.",
-        "answerEn": "Mutual attraction and excitement."
-      }
+      "id": "to-me-exciting",
+      "kind": "sentence",
+      "text": "to me, it's exciting",
+      "translationFa": "از نظر من هیجان‌انگیز است",
+      "translationEn": "I find it exciting.",
+      "contextFa": "در «And to me, it's exciting» عبارت to me دیدگاهِ شخصی را جدا می‌کند: برای من. exciting صفتِ حال است و با excited که حسِ خودِ آدم است فرق دارد.",
+      "contextEn": "In “And to me, it's exciting”, to me sets off the personal view: as far as I am concerned. Exciting describes what something does to you, unlike excited, which is how you feel.",
+      "lineId": "line-12"
     },
     {
-      "id": "line-vocative-baby",
-      "conceptId": "en:line-vocative-baby",
-      "tagFa": "نکتهٔ معنایی",
-      "tagEn": "Meaning note",
+      "id": "with-me",
+      "kind": "sentence",
+      "text": "When you're with me, baby",
+      "translationFa": "وقتی کنار منی، عزیزم",
+      "translationEn": "When you are with me, my dear.",
+      "contextFa": "در «When you're with me, baby» بندِ when زمان را می‌گوید و baby خطابِ مستقیم است، پس فعلِ جمله را صرف نمی‌کند. جمله به ادامهٔ سطرِ بعد نیاز دارد تا کامل شود.",
+      "contextEn": "In “When you're with me, baby”, the when clause gives the time and baby is direct address, so it does not affect the verb. The line needs the next one to finish.",
+      "lineId": "line-15"
+    },
+    {
+      "id": "know-does",
+      "kind": "sentence",
+      "text": "You know it does",
+      "translationFa": "خودت هم می‌دانی همین‌طور است",
+      "translationEn": "You know it really does.",
+      "contextFa": "در «It comes naturally You know it does» فعلِ does جانشینِ کلِ عبارتِ comes naturally شده است: خودت می‌دانی که همین‌طور است. این جانشینی از تکرار جلوگیری می‌کند و در گفتار بسیار رایج است.",
+      "contextEn": "In “It comes naturally You know it does”, does stands in for the whole phrase comes naturally: you know it does. The substitute avoids repetition and is everywhere in speech.",
+      "lineId": "line-20"
+    },
+    {
+      "id": "come-naturally",
+      "kind": "sentence",
+      "text": "comes naturally",
+      "translationFa": "خودبه‌خود میاد، بی‌زحمت و بدونِ تصنع",
+      "translationEn": "happens easily and without forced effort",
+      "contextFa": "در «It's all your own and I can tell it comes naturally» عبارت come naturally یعنی خودبه‌خود و بی‌زحمت پیش آمدن، مثلِ استعدادی که کسی یاد نگرفته. come با صفتِ naturally می‌آید، نه با hard.",
+      "contextEn": "In “It's all your own and I can tell it comes naturally”, come naturally means happening on its own, with no effort, like an untaught gift. Come takes naturally, not hard.",
+      "lineId": "line-2"
+    },
+    {
+      "id": "take-breath-away",
+      "kind": "phrasalVerb",
+      "text": "takes my breath away",
+      "translationFa": "مرا از شگفتی مبهوت می‌کند",
+      "translationEn": "amazes me deeply",
+      "contextFa": "در «And it takes my breath away» عبارت take someone's breath away یعنی نفس را بند آوردن از شدتِ زیبایی یا هیجان. جمله نمی‌گوید کسی نفسش را گرفته. استعاره است.",
+      "contextEn": "In “And it takes my breath away”, take someone's breath away means stunning them. Nobody is actually squeezing anything; it is a figure of speech.",
+      "lineId": "line-8"
+    },
+    {
+      "id": "your-own",
+      "kind": "expression",
+      "text": "all your own",
+      "translationFa": "کاملاً مخصوص خودت و بازتابِ شخصیت تو",
+      "translationEn": "entirely your own and personal to you",
+      "contextFa": "در «It's all your own and I can tell it comes naturally» عبارت all your own یعنی کاملاً از خودت و مالِ خودت. something of your own. all شدت را زیاد می‌کند، نه شمارش.",
+      "contextEn": "In “It's all your own and I can tell it comes naturally”, all your own means entirely yours. All adds intensity, not counting.",
+      "lineId": "line-2"
+    },
+    {
+      "id": "can-tell",
+      "kind": "sentence",
+      "text": "I can tell",
+      "translationFa": "می‌فهمم، از نشانه‌ها تشخیص می‌دم",
+      "translationEn": "I can recognize or see that it is true",
+      "contextFa": "در «It's all your own and I can tell it comes naturally» عبارت can tell یعنی «می‌فهمم/تشخیص می‌دهم»، نه «می‌توانم بگویم» به معنی حرف زدن. can برای همهٔ شخص‌ها یک شکل دارد و بعدش فعلِ پایه می‌آید: can tell، بدون to و بدون s. after tell هم می‌توان that آورد: I can tell (that) it comes naturally.",
+      "contextEn": "In “It's all your own and I can tell it comes naturally”, can tell means “I can see it / I can tell”, not “I am able to speak”. Can has one form for every person and takes a bare verb: can tell, with no to and no -s. Tell can also take that: I can tell (that) it comes naturally.",
+      "lineId": "line-2"
+    },
+    {
+      "id": "express-yourself",
+      "kind": "sentence",
+      "text": "express yourself",
+      "translationFa": "احساس و شخصیت خود را بیان کردن",
+      "translationEn": "show your feelings and personality",
+      "contextFa": "در «How you choose to express yourself» عبارت express yourself یعنی خودت را نشان دادن و بیرون ریختنِ آنچه هستی. فعلِ express مفعولِ انعکاسی می‌گیرد و how you choose نحوهٔ آن را می‌گوید.",
+      "contextEn": "In “How you choose to express yourself”, express yourself means showing who you are. The verb takes a reflexive object, and how you choose gives the manner.",
+      "lineId": "line-1"
+    },
+    {
+      "id": "follow-feelings",
+      "kind": "sentence",
+      "text": "follow what you feel inside",
+      "translationFa": "به احساس درونت اعتماد کن و مطابق آن پیش برو",
+      "translationEn": "act according to your inner feelings",
+      "contextFa": "در «You follow what you feel inside» عبارت follow what you feel inside یعنی به حسِ درونیِ خودت گوش کن و پشتش برو. inside قید است و inside feelings در انگلیسیِ معیار جای دیگری می‌نشیند. همین ترتیب، حسِ درونی را برجسته می‌کند.",
+      "contextEn": "In “You follow what you feel inside”, follow what you feel inside means trusting your inner sense and going with it. Inside is an adverb, and the order puts the inner feeling in front.",
+      "lineId": "line-4"
+    },
+    {
+      "id": "meant-to-be",
+      "kind": "expression",
+      "text": "it's meant to be",
+      "translationFa": "انگار مقدر و مناسبِ هم است",
+      "translationEn": "it feels destined or right",
+      "contextFa": "در «When you know it's meant to be» عبارت meant to be یعنی مقدر و سرنوشت‌شده. meant اسم مفعولِ mean است و با be می‌آید. یعنی چیزی که قرار بوده اتفاق بیفتد.",
+      "contextEn": "In “When you know it's meant to be”, meant to be means destined. Meant is the participle of mean plus be: the thing that was supposed to happen.",
+      "lineId": "line-13"
+    },
+    {
+      "id": "way-moving",
+      "kind": "expression",
+      "text": "a way of moving me",
+      "translationFa": "روشی خاص برای برانگیختن احساساتم",
+      "translationEn": "a special way of affecting me emotionally",
+      "contextFa": "در «You have a way of moving me» عبارت have a way of doing something یعنی در کاری استاد و اثرگذار بودن. move اینجا اثر گذاشتن روی دل است، نه جابه‌جا کردنِ جسم.",
+      "contextEn": "In “You have a way of moving me”, have a way of doing something means being good at it and having an effect. Move here is emotional, not physical.",
+      "lineId": "line-18"
+    },
+    {
+      "id": "force-nature",
+      "kind": "idiom",
+      "text": "A force of nature",
+      "translationFa": "نیرویی پرقدرت و مهارنشدنی",
+      "translationEn": "a powerful, irresistible force",
+      "contextFa": "در «A force of nature, your energy» عبارت force of nature یعنی نیرویی طبیعی و رام‌نشدنی. برای آدم هم به کار می‌رود: کسی که قدرتش مثلِ طوفان است. اسمِ a force خودش قدرت را می‌رساند.",
+      "contextEn": "In “A force of nature, your energy”, a force of nature is an unstoppable natural power, and it describes a person whose energy is like weather. The noun force already carries the strength.",
+      "lineId": "line-19"
+    },
+    {
+      "id": "sparks-fly",
+      "kind": "idiom",
+      "text": "sparks fly",
+      "translationFa": "جرقهٔ کشش و هیجان بین دو نفر روشن می‌شود",
+      "translationEn": "mutual attraction flares up",
+      "contextFa": "در «When we collide, sparks fly» عبارت sparks fly یعنی جرقه پریدن از برخورد، و در بافتِ عشق یعنی کششِ ناگهانی و انفجاری. collide برخوردِ دو نیرو است، نه دعوای فیزیکی.",
+      "contextEn": "In “When we collide, sparks fly”, sparks fly comes from things striking together, and here it means sudden electric attraction. Collide is two forces meeting, not a fight.",
+      "lineId": "line-32"
+    },
+    {
+      "id": "thunder-lightning",
+      "kind": "idiom",
+      "text": "You are the thunder and I am the lightning",
+      "translationFa": "تو و من مثل دو نیروی پرانرژی و مکمل همیم",
+      "translationEn": "you and I are energetic, complementary forces",
+      "contextFa": "در «You are the thunder and I am the lightning» تشبیه دو نیمهٔ یک طوفان است: رعد صدا و برق نور. جمله می‌گوید ما با هم یک نیرو می‌سازیم، نه این‌که یکی بر دیگری برتری دارد.",
+      "contextEn": "In “You are the thunder and I am the lightning”, two halves of one storm: thunder is the sound, lightning the light. The line says together they make one force, not that one outranks the other.",
+      "lineId": "line-10"
+    },
+    {
+      "id": "when-collide",
+      "kind": "sentence",
+      "text": "When we collide",
+      "translationFa": "وقتی پرکشش به هم می‌رسیم",
+      "translationEn": "when we meet with strong chemistry",
+      "contextFa": "در «When we collide, sparks fly» بندِ when وضعیتِ هم‌زمان را می‌گوید و جملهٔ اصلی بعدش می‌آید. وقتی به هم می‌خوریم، جرقه می‌پرد. حالِ ساده برای هر دو تکه درست است، چون نتیجهٔ همیشگی است.",
+      "contextEn": "In “When we collide, sparks fly”, the when clause sets the moment and the main clause follows. Simple present on both sides works because the result is always true.",
+      "lineId": "line-32"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-vocative-baby",
+      "kind": "usage",
       "titleFa": "«baby» در پایانِ سطرها",
-      "titleEn": "Baby: affectionate address, not a subject",
-      "bodyFa": "در «When you're with me, baby» و «Everything, baby, comes naturally» کلمهٔ baby کسی را صدا می‌زند و در فارسی «عزیزم» است، جدا شده با ویرگول. در «Ba-ba-baby» فقط هجای اول تکرار شده و همان خطاب است، نه یک واژهٔ تازه و نه اشاره به کودک. در «Naturally, naturally, everything, baby, comes naturally» هم خطاب وسطِ جمله می‌نشیند و ترجمهٔ فارسی همان‌جا نگهش می‌دارد.",
-      "bodyEn": "In “When you're with me, baby” and “Everything, baby, comes naturally”, baby addresses someone and Persian uses “عزیزم”, set off by a comma. “Ba-ba-baby” only repeats the first syllable of the same address — no new word, no child. In “Naturally, naturally, everything, baby, comes naturally” the address sits mid-sentence, and Persian keeps it there.",
+      "titleEn": "“baby” at the end of lines",
+      "bodyFa": "در آهنگ: «When you're with me, baby» و «Everything, baby, comes naturally». baby خطاب است و با ویرگول از جمله جدا می‌آید. در فارسی «عزیزم» همان نقش را دارد. در «Ba-ba-baby» فقط هجای اول تکرار شده، نه کلمهٔ دیگری.",
+      "bodyEn": "In the song: “When you're with me, baby”. Baby is an address set off by a comma; Persian “عزیزم” works the same way. In “Ba-ba-baby” only the first syllable is repeated.",
       "lineIds": [
         "line-15",
         "line-17",
@@ -6373,168 +6501,45 @@
         "line-45",
         "line-47",
         "line-48"
-      ],
-      "example": {
-        "text": "Thanks, my friend, for waiting.",
-        "translationFa": "دوستِ من، ممنون که منتظر ماندی.",
-        "translationEn": "Thanks, my friend, for waiting."
-      },
-      "takeawayFa": "خطاب را با فاعلِ جمله اشتباه نگیر.",
-      "takeawayEn": "Do not mistake a vocative for the subject.",
-      "check": {
-        "promptFa": "در این کاربرد چه تفاوتی مهم است؟",
-        "promptEn": "What distinction matters in this use?",
-        "answerFa": "خطاب را با فاعلِ جمله اشتباه نگیر.",
-        "answerEn": "Do not mistake a vocative for the subject."
-      }
-    }
-  ],
-  "idioms": [
-    {
-      "id": "come-naturally",
-      "text": "comes naturally",
-      "translationFa": "خودبه‌خود میاد، بی‌زحمت و بدونِ تصنع",
-      "translationEn": "happens easily and without forced effort",
-      "lineId": "line-2",
-      "contextFa": "در «It's all your own and I can tell it comes naturally» عبارت come naturally یعنی خودبه‌خود و بی‌زحمت پیش آمدن، مثلِ استعدادی که کسی یاد نگرفته. come با صفتِ naturally می‌آید، نه با hard.",
-      "contextEn": "In “It's all your own and I can tell it comes naturally”, come naturally means happening on its own, with no effort, like an untaught gift. Come takes naturally, not hard."
+      ]
     },
     {
-      "id": "take-breath-away",
-      "text": "takes my breath away",
-      "translationFa": "مرا از شگفتی مبهوت می‌کند",
-      "translationEn": "amazes me deeply",
-      "lineId": "line-8",
-      "contextFa": "در «And it takes my breath away» عبارت take someone's breath away یعنی نفس را بند آوردن از شدتِ زیبایی یا هیجان. جمله نمی‌گوید کسی نفسش را گرفته. استعاره است.",
-      "contextEn": "In “And it takes my breath away”, take someone's breath away means stunning them. Nobody is actually squeezing anything; it is a figure of speech."
+      "id": "note-ba-ba-baby",
+      "kind": "pronunciation",
+      "titleFa": "تکرارِ هجای اول در «Ba-ba-baby»",
+      "titleEn": "Repeating the first syllable in “Ba-ba-baby”",
+      "bodyFa": "در آهنگ: «Ba-ba-baby». تکرارِ هجای اول برای لحنِ مهربانانه است، نه تلفظِ اشتباه؛ کلمه همان baby است و تلفظش عوض نمی‌شود. در فارسی هم خطابِ مهربانانه را می‌شود تکرار کرد.",
+      "bodyEn": "In the song: “Ba-ba-baby”. The first syllable is repeated for a warm tone, not a mispronunciation; the word is still baby and its pronunciation does not change.",
+      "lineIds": [
+        "line-17",
+        "line-31",
+        "line-43",
+        "line-45"
+      ]
     },
     {
-      "id": "your-own",
-      "text": "all your own",
-      "translationFa": "کاملاً مخصوص خودت و بازتابِ شخصیت تو",
-      "translationEn": "entirely your own and personal to you",
-      "lineId": "line-2",
-      "contextFa": "در «It's all your own and I can tell it comes naturally» عبارت all your own یعنی کاملاً از خودت و مالِ خودت. something of your own. all شدت را زیاد می‌کند، نه شمارش.",
-      "contextEn": "In “It's all your own and I can tell it comes naturally”, all your own means entirely yours. All adds intensity, not counting."
+      "id": "note-th-mistake",
+      "kind": "mistake",
+      "titleFa": "صدای th برای فارسی‌زبان‌ها",
+      "titleEn": "The th sound for Persian speakers",
+      "bodyFa": "در آهنگ: «You are the thunder and I am the lightning». حرفِ th در the و thunder بینِ دندان‌ها تلفظ می‌شود: زبان را از پشتِ دندان‌ها بیرون بگذار و بگو. فارسی‌زبان‌ها اغلب «ز» یا «س» می‌گویند؛ اینجا درست «دَ» و «ثَندر» است.",
+      "bodyEn": "In the song: “You are the thunder and I am the lightning”. The th in the and thunder is pronounced with the tongue between the teeth. Persian speakers often say “z” or “s” instead; here it should be a real th.",
+      "lineIds": [
+        "line-10",
+        "line-24",
+        "line-36"
+      ]
     },
     {
-      "id": "can-tell",
-      "text": "I can tell",
-      "translationFa": "می‌فهمم، از نشانه‌ها تشخیص می‌دم",
-      "translationEn": "I can recognize or see that it is true",
-      "lineId": "line-2",
-      "contextFa": "در «It's all your own and I can tell it comes naturally» عبارت can tell یعنی «می‌فهمم/تشخیص می‌دهم»، نه «می‌توانم بگویم» به معنی حرف زدن. can برای همهٔ شخص‌ها یک شکل دارد و بعدش فعلِ پایه می‌آید: can tell، بدون to و بدون s. after tell هم می‌توان that آورد: I can tell (that) it comes naturally.",
-      "contextEn": "In “It's all your own and I can tell it comes naturally”, can tell means “I can see it / I can tell”, not “I am able to speak”. Can has one form for every person and takes a bare verb: can tell, with no to and no -s. Tell can also take that: I can tell (that) it comes naturally."
-    },
-    {
-      "id": "express-yourself",
-      "text": "express yourself",
-      "translationFa": "احساس و شخصیت خود را بیان کردن",
-      "translationEn": "show your feelings and personality",
-      "lineId": "line-1",
-      "contextFa": "در «How you choose to express yourself» عبارت express yourself یعنی خودت را نشان دادن و بیرون ریختنِ آنچه هستی. فعلِ express مفعولِ انعکاسی می‌گیرد و how you choose نحوهٔ آن را می‌گوید.",
-      "contextEn": "In “How you choose to express yourself”, express yourself means showing who you are. The verb takes a reflexive object, and how you choose gives the manner."
-    },
-    {
-      "id": "follow-feelings",
-      "text": "follow what you feel inside",
-      "translationFa": "به احساس درونت اعتماد کن و مطابق آن پیش برو",
-      "translationEn": "act according to your inner feelings",
-      "lineId": "line-4",
-      "contextFa": "در «You follow what you feel inside» عبارت follow what you feel inside یعنی به حسِ درونیِ خودت گوش کن و پشتش برو. inside قید است و inside feelings در انگلیسیِ معیار جای دیگری می‌نشیند. همین ترتیب، حسِ درونی را برجسته می‌کند.",
-      "contextEn": "In “You follow what you feel inside”, follow what you feel inside means trusting your inner sense and going with it. Inside is an adverb, and the order puts the inner feeling in front."
-    },
-    {
-      "id": "meant-to-be",
-      "text": "it's meant to be",
-      "translationFa": "انگار مقدر و مناسبِ هم است",
-      "translationEn": "it feels destined or right",
-      "lineId": "line-13",
-      "contextFa": "در «When you know it's meant to be» عبارت meant to be یعنی مقدر و سرنوشت‌شده. meant اسم مفعولِ mean است و با be می‌آید. یعنی چیزی که قرار بوده اتفاق بیفتد.",
-      "contextEn": "In “When you know it's meant to be”, meant to be means destined. Meant is the participle of mean plus be: the thing that was supposed to happen."
-    },
-    {
-      "id": "way-moving",
-      "text": "a way of moving me",
-      "translationFa": "روشی خاص برای برانگیختن احساساتم",
-      "translationEn": "a special way of affecting me emotionally",
-      "lineId": "line-18",
-      "contextFa": "در «You have a way of moving me» عبارت have a way of doing something یعنی در کاری استاد و اثرگذار بودن. move اینجا اثر گذاشتن روی دل است، نه جابه‌جا کردنِ جسم.",
-      "contextEn": "In “You have a way of moving me”, have a way of doing something means being good at it and having an effect. Move here is emotional, not physical."
-    },
-    {
-      "id": "force-nature",
-      "text": "A force of nature",
-      "translationFa": "نیرویی پرقدرت و مهارنشدنی",
-      "translationEn": "a powerful, irresistible force",
-      "lineId": "line-19",
-      "contextFa": "در «A force of nature, your energy» عبارت force of nature یعنی نیرویی طبیعی و رام‌نشدنی. برای آدم هم به کار می‌رود: کسی که قدرتش مثلِ طوفان است. اسمِ a force خودش قدرت را می‌رساند.",
-      "contextEn": "In “A force of nature, your energy”, a force of nature is an unstoppable natural power, and it describes a person whose energy is like weather. The noun force already carries the strength."
-    },
-    {
-      "id": "sparks-fly",
-      "text": "sparks fly",
-      "translationFa": "جرقهٔ کشش و هیجان بین دو نفر روشن می‌شود",
-      "translationEn": "mutual attraction flares up",
-      "lineId": "line-32",
-      "contextFa": "در «When we collide, sparks fly» عبارت sparks fly یعنی جرقه پریدن از برخورد، و در بافتِ عشق یعنی کششِ ناگهانی و انفجاری. collide برخوردِ دو نیرو است، نه دعوای فیزیکی.",
-      "contextEn": "In “When we collide, sparks fly”, sparks fly comes from things striking together, and here it means sudden electric attraction. Collide is two forces meeting, not a fight."
-    },
-    {
-      "id": "thunder-lightning",
-      "text": "You are the thunder and I am the lightning",
-      "translationFa": "تو و من مثل دو نیروی پرانرژی و مکمل همیم",
-      "translationEn": "you and I are energetic, complementary forces",
-      "lineId": "line-10",
-      "contextFa": "در «You are the thunder and I am the lightning» تشبیه دو نیمهٔ یک طوفان است: رعد صدا و برق نور. جمله می‌گوید ما با هم یک نیرو می‌سازیم، نه این‌که یکی بر دیگری برتری دارد.",
-      "contextEn": "In “You are the thunder and I am the lightning”, two halves of one storm: thunder is the sound, lightning the light. The line says together they make one force, not that one outranks the other."
-    },
-    {
-      "id": "when-collide",
-      "text": "When we collide",
-      "translationFa": "وقتی پرکشش به هم می‌رسیم",
-      "translationEn": "when we meet with strong chemistry",
-      "lineId": "line-32",
-      "contextFa": "در «When we collide, sparks fly» بندِ when وضعیتِ هم‌زمان را می‌گوید و جملهٔ اصلی بعدش می‌آید. وقتی به هم می‌خوریم، جرقه می‌پرد. حالِ ساده برای هر دو تکه درست است، چون نتیجهٔ همیشگی است.",
-      "contextEn": "In “When we collide, sparks fly”, the when clause sets the moment and the main clause follows. Simple present on both sides works because the result is always true."
-    }
-  ],
-  "sentences": [
-    {
-      "id": "no-need-to-try",
-      "text": "you don't have to try",
-      "translationFa": "لازم نیست برایش زور بزنی",
-      "translationEn": "You do not need to force it.",
-      "contextFa": "در «It's intuitive, you don't have to try» عبارت don't have to یعنی لازم نیست، نه ممنوع است. intuitive صفت است: بدیهی و بی‌نیاز از فکر. جمله می‌گوید این کار خودبه‌خود می‌آید.",
-      "contextEn": "In “It's intuitive, you don't have to try”, don't have to means there is no need, not that it is forbidden. Intuitive is an adjective: obvious, needing no thought. The line says it comes on its own.",
-      "lineId": "line-5"
-    },
-    {
-      "id": "to-me-exciting",
-      "text": "to me, it's exciting",
-      "translationFa": "از نظر من هیجان‌انگیز است",
-      "translationEn": "I find it exciting.",
-      "contextFa": "در «And to me, it's exciting» عبارت to me دیدگاهِ شخصی را جدا می‌کند: برای من. exciting صفتِ حال است و با excited که حسِ خودِ آدم است فرق دارد.",
-      "contextEn": "In “And to me, it's exciting”, to me sets off the personal view: as far as I am concerned. Exciting describes what something does to you, unlike excited, which is how you feel.",
-      "lineId": "line-12"
-    },
-    {
-      "id": "with-me",
-      "text": "When you're with me, baby",
-      "translationFa": "وقتی کنار منی، عزیزم",
-      "translationEn": "When you are with me, my dear.",
-      "contextFa": "در «When you're with me, baby» بندِ when زمان را می‌گوید و baby خطابِ مستقیم است، پس فعلِ جمله را صرف نمی‌کند. جمله به ادامهٔ سطرِ بعد نیاز دارد تا کامل شود.",
-      "contextEn": "In “When you're with me, baby”, the when clause gives the time and baby is direct address, so it does not affect the verb. The line needs the next one to finish.",
-      "lineId": "line-15"
-    },
-    {
-      "id": "know-does",
-      "text": "You know it does",
-      "translationFa": "خودت هم می‌دانی همین‌طور است",
-      "translationEn": "You know it really does.",
-      "contextFa": "در «It comes naturally You know it does» فعلِ does جانشینِ کلِ عبارتِ comes naturally شده است: خودت می‌دانی که همین‌طور است. این جانشینی از تکرار جلوگیری می‌کند و در گفتار بسیار رایج است.",
-      "contextEn": "In “It comes naturally You know it does”, does stands in for the whole phrase comes naturally: you know it does. The substitute avoids repetition and is everywhere in speech.",
-      "lineId": "line-20"
+      "id": "note-mm-vocal",
+      "kind": "listening",
+      "titleFa": "آوای «Mm» در میانِ سطر",
+      "titleEn": "The sound “Mm” in the middle of a line",
+      "bodyFa": "در آهنگ: «Mm, it comes naturally». Mm آوایِ تأیید با دهنِ بسته است؛ جمله نیست و فاعل و فعلی ندارد. در ترجمه همان صدا می‌ماند: «اِم».",
+      "bodyEn": "In the song: “Mm, it comes naturally”. Mm is a closed-mouth sound of agreement, not a sentence with a subject and verb. The translation keeps the sound.",
+      "lineIds": [
+        "line-7"
+      ]
     }
   ],
   "vocabularyTables": [
@@ -9259,23 +9264,6 @@
         "reasonEn": "§3: is meant to be — passive form with an idiomatic meaning."
       }
     ],
-    "idioms": [
-      {
-        "idiomId": "come-naturally",
-        "reasonFa": "اصل ۴٫۱: comes naturally عبارتی رایج برای کارِ بی‌تکلف.",
-        "reasonEn": "§4.1: comes naturally — a common phrase for doing something effortlessly."
-      },
-      {
-        "idiomId": "take-breath-away",
-        "reasonFa": "اصل ۴٫۱: takes my breath away اصطلاحِ رایجِ شگفتی.",
-        "reasonEn": "§4.1: takes my breath away — the common idiom for amazement."
-      },
-      {
-        "idiomId": "meant-to-be",
-        "reasonFa": "اصل ۴٫۱: it's meant to be عبارتی رایج دربارهٔ سرنوشت.",
-        "reasonEn": "§4.1: it's meant to be — a common phrase about destiny."
-      }
-    ],
     "sentences": [
       {
         "sentenceId": "no-need-to-try",
@@ -9286,6 +9274,21 @@
         "sentenceId": "to-me-exciting",
         "reasonFa": "اصل ۴٫۲: to me, it's exciting الگوی «از نظر من» را می‌آموزد.",
         "reasonEn": "§4.2: to me, it's exciting teaches the 'in my view' pattern."
+      },
+      {
+        "sentenceId": "come-naturally",
+        "reasonFa": "اصل ۴٫۱: comes naturally عبارتی رایج برای کارِ بی‌تکلف.",
+        "reasonEn": "§4.1: comes naturally — a common phrase for doing something effortlessly."
+      },
+      {
+        "sentenceId": "take-breath-away",
+        "reasonFa": "اصل ۴٫۱: takes my breath away اصطلاحِ رایجِ شگفتی.",
+        "reasonEn": "§4.1: takes my breath away — the common idiom for amazement."
+      },
+      {
+        "sentenceId": "meant-to-be",
+        "reasonFa": "اصل ۴٫۱: it's meant to be عبارتی رایج دربارهٔ سرنوشت.",
+        "reasonEn": "§4.1: it's meant to be — a common phrase about destiny."
       }
     ]
   },
@@ -11640,12 +11643,11 @@
             "en:lightning",
             "en:force"
           ],
-          "idiomIds": [
-            "thunder-lightning"
-          ],
           "grammarIds": [
-            "be-linking",
-            "meaning-metaphors"
+            "be-linking"
+          ],
+          "sentenceIds": [
+            "thunder-lightning"
           ]
         },
         "checks": [
@@ -11772,12 +11774,12 @@
             "en:mean",
             "en:everything"
           ],
-          "idiomIds": [
-            "meant-to-be"
-          ],
           "grammarIds": [
             "be-meant-to-be",
             "infinitive-choose"
+          ],
+          "sentenceIds": [
+            "meant-to-be"
           ]
         },
         "checks": [

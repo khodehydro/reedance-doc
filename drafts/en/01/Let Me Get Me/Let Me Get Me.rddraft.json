@@ -8,7 +8,7 @@
   "level": "B2",
   "createdAt": "2026-12-17T09:00:49Z",
   "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
-  "notes": "تولید تازه، غربال محتوا: مجاز. رقص و پیوند با خود و کنار گذاشتنِ خودتخریبی است، intimately در بافتِ connected to me به نزدیکی با خود اشاره دارد، نه شریک یا کنشِ جنسی. ۳۷ سطر با همهٔ آواها و تکرارها و inside— ناتمام حفظ شده‌اند. therapy ادعای درمانِ پزشکی نیست. داستان مستقل و بزرگسالانه است و مزیتِ آرامش‌بخشی را از درمان جدا می‌کند. related words نیازمند Android>=0.1.2، بسته‌ای منتشر نشده است. سطحِ داستان B1 (ساده‌تر از B2 آهنگ)، جدولِ غیرفعلی صرفِ مستقلِ ساختگی نیست. دو سطرِ بلندِ منبع (۳۰ و ۳۴ در شمارشِ بدون برچسب) در مرزِ آوا/تکرار شکسته شدند، خروجی ۳۹ سطر است و توالیِ همهٔ واژه‌ها بی‌تغییر مانده است.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.؛ 2026-12-17: ارتقا طبق پرامپت‌های جدید — شنیداری/گفتن، gapFill و echo، translationFa سؤال‌های order، پوشش مهم‌ها، برگهٔ یادگیری هر خط.",
+  "authorNotes": "تولید تازه، غربال محتوا: مجاز. رقص و پیوند با خود و کنار گذاشتنِ خودتخریبی است، intimately در بافتِ connected to me به نزدیکی با خود اشاره دارد، نه شریک یا کنشِ جنسی. ۳۷ سطر با همهٔ آواها و تکرارها و inside— ناتمام حفظ شده‌اند. therapy ادعای درمانِ پزشکی نیست. داستان مستقل و بزرگسالانه است و مزیتِ آرامش‌بخشی را از درمان جدا می‌کند. related words نیازمند Android>=0.1.2، بسته‌ای منتشر نشده است. سطحِ داستان B1 (ساده‌تر از B2 آهنگ)، جدولِ غیرفعلی صرفِ مستقلِ ساختگی نیست. دو سطرِ بلندِ منبع (۳۰ و ۳۴ در شمارشِ بدون برچسب) در مرزِ آوا/تکرار شکسته شدند، خروجی ۳۹ سطر است و توالیِ همهٔ واژه‌ها بی‌تغییر مانده است.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.؛ 2026-12-17: ارتقا طبق پرامپت‌های جدید — شنیداری/گفتن، gapFill و echo، translationFa سؤال‌های order، پوشش مهم‌ها، برگهٔ یادگیری هر خط.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from khodehydro/reedance-doc / reedance/en/01/Let Me Get Me.txt",
@@ -6286,33 +6286,6 @@
       ]
     },
     {
-      "id": "images",
-      "conceptId": "en:images",
-      "tagFa": "نکتهٔ معنایی",
-      "tagEn": "Meaning note",
-      "titleFa": "«like a prayer» و «dance floor therapy»",
-      "titleEn": "Prayer and therapy: two images",
-      "bodyFa": "در «Like a prayer surroundin' us, movin' effortlessly» دعا تشبیهی برای حسِ محافظت است. نه ادعای مناسکِ دینی. در «I'm in dance floor therapy, all my babies and me» عبارتِ therapy هم مجازی است: رقص آرامش می‌دهد، نه این‌که درمانِ پزشکیِ اثبات‌شده باشد. babies در این جمع خطابِ محبت‌آمیز به دوستان است، نه کودک. در فارسی «مثل یه دعا» و «خوددرمانی روی زمینِ رقص» همین دو تصویر را نگه می‌دارند.",
-      "bodyEn": "In “Like a prayer surroundin' us, movin' effortlessly”, prayer is a simile for feeling safe, not a religious claim. “I'm in dance floor therapy, all my babies and me” uses therapy figuratively too: dancing calms, it is not a proven medical treatment. Babies here addresses friends affectionately, not children. Persian keeps both pictures with “مثل یه دعا” and “خوددرمانی روی زمینِ رقص”.",
-      "example": {
-        "text": "For her, gardening felt like therapy.",
-        "translationFa": "برای او باغبانی مثلِ درمان بود.",
-        "translationEn": "For her, gardening felt like therapy."
-      },
-      "lineIds": [
-        "line-1",
-        "line-3"
-      ],
-      "takeawayFa": "از تصویرِ هنری ادعای پزشکی نساز.",
-      "takeawayEn": "Do not turn an artistic image into a medical claim.",
-      "check": {
-        "promptFa": "این ساخت در این بافت چه می‌رساند؟",
-        "promptEn": "What does this construction express here?",
-        "answerFa": "از تصویرِ هنری ادعای پزشکی نساز.",
-        "answerEn": "Do not turn an artistic image into a medical claim."
-      }
-    },
-    {
       "id": "participles",
       "conceptId": "en:participles",
       "tagFa": "ساختار و معنا",
@@ -6553,36 +6526,6 @@
       }
     },
     {
-      "id": "transform",
-      "conceptId": "en:transform",
-      "tagFa": "نکتهٔ معنایی",
-      "tagEn": "Meaning note",
-      "titleFa": "«turn it inside-out»",
-      "titleEn": "Tired heart and cut-off inside-out",
-      "bodyFa": "در «Take that tired heart and go and turn it inside-out» عبارت turn inside-out یعنی از درون دگرگون کردن یا برون‌ریزیِ احساس. heart مرکزِ احساس است و tired صفتِ آن. در «Take that tired heart and go and turn it inside—» سطر عمداً با خطِ تیره تمام می‌شود و در سطرِ بعد ادامه پیدا می‌کند. این تعلیقِ اجرایی است و در ترجمه هم با «—» نگه داشته می‌شود. go and turn هم ساختِ گفتاریِ «برو و ...» است، نه دو فرمانِ جدا.",
-      "bodyEn": "In “Take that tired heart and go and turn it inside-out”, turn inside-out means turning it over from the inside or spilling the feeling out. Heart is the seat of feeling and tired describes it. In “Take that tired heart and go and turn it inside—” the line ends on a dash on purpose and continues in the next; the translation keeps the dash. Go and turn is the spoken “go and …”, one movement, not two separate orders.",
-      "example": {
-        "text": "Talking helped her bring hidden feelings out.",
-        "translationFa": "حرف زدن کمک کرد احساس‌های پنهانش را بیرون بریزد.",
-        "translationEn": "Talking helped her bring hidden feelings out."
-      },
-      "lineIds": [
-        "line-14",
-        "line-24",
-        "line-28",
-        "line-34",
-        "line-39"
-      ],
-      "takeawayFa": "بخشِ ناتمام را در متنِ اجرا تکمیل نکن.",
-      "takeawayEn": "Do not complete the cut-off source text.",
-      "check": {
-        "promptFa": "این ساخت در این بافت چه می‌رساند؟",
-        "promptEn": "What does this construction express here?",
-        "answerFa": "بخشِ ناتمام را در متنِ اجرا تکمیل نکن.",
-        "answerEn": "Do not complete the cut-off source text."
-      }
-    },
-    {
       "id": "connected",
       "conceptId": "en:connected",
       "tagFa": "نکتهٔ معنایی",
@@ -6636,38 +6579,6 @@
         "promptEn": "What does this construction express here?",
         "answerFa": "پرسشِ غیرمستقیم وارونگی ندارد: what it feels like.",
         "answerEn": "The embedded clause has no inversion: what it feels like."
-      }
-    },
-    {
-      "id": "free",
-      "conceptId": "en:free",
-      "tagFa": "نکتهٔ معنایی",
-      "tagEn": "Meaning note",
-      "titleFa": "«it's for free» و «to be free»",
-      "titleEn": "Two senses of free and right now",
-      "bodyFa": "در «But tonight, it's for free» عبارت for free یعنی «مجانی»، در حالی که در «this is what it feels like to be free» کلمهٔ free یعنی «آزاد». یک صفت، دو معنیِ کاملاً متفاوت، و در فارسی هم دو کلمهٔ جدا: «مجانی» و «آزاد». در «I'm good right now» هم right تأکیدِ now است، نه «راست» و نه «درست». so در «I'm so connected to me» شدت را زیاد می‌کند و در «so anonymously» هم همین نقش را دارد.",
-      "bodyEn": "In “But tonight, it's for free”, for free means at no cost, while in “this is what it feels like to be free”, free means unbound. One adjective, two completely different senses, and Persian has two words for them: “مجانی” and “آزاد”. In “I'm good right now”, right stresses now; it is not a direction. So in “I'm so connected to me” adds degree, as it does in “so anonymously”.",
-      "example": {
-        "text": "The event is free, and I am free tonight.",
-        "translationFa": "رویداد رایگان است و امشب وقتِ آزاد دارم.",
-        "translationEn": "The event is free, and I am free tonight."
-      },
-      "lineIds": [
-        "line-4",
-        "line-13",
-        "line-18",
-        "line-23",
-        "line-27",
-        "line-29",
-        "line-38"
-      ],
-      "takeawayFa": "ترکیبِ واژه معنایش را تعیین می‌کند.",
-      "takeawayEn": "The surrounding construction selects the sense.",
-      "check": {
-        "promptFa": "این ساخت در این بافت چه می‌رساند؟",
-        "promptEn": "What does this construction express here?",
-        "answerFa": "ترکیبِ واژه معنایش را تعیین می‌کند.",
-        "answerEn": "The surrounding construction selects the sense."
       }
     },
     {
@@ -6907,83 +6818,10 @@
       ]
     }
   ],
-  "idioms": [
-    {
-      "id": "down",
-      "text": "get me down",
-      "translationFa": "دلسردم کردن",
-      "translationEn": "discourage me",
-      "contextFa": "در «Don't get me down, I won't let me get me» عبارت get someone down یعنی دلسرد کردن و حالِ کسی را گرفتن. down ذرهٔ پایین آمدنِ حال است، نه جهتِ فیزیکی.",
-      "contextEn": "In “Don't get me down, I won't let me get me”, get someone down means to discourage them and flatten their mood. Down is the sinking mood, not a direction.",
-      "lineId": "line-11"
-    },
-    {
-      "id": "go",
-      "text": "let go",
-      "translationFa": "رها کردن، دست از کنترل کشیدن",
-      "translationEn": "release control",
-      "contextFa": "در «In the dark, I'm letting go, so anonymously» عبارت let go یعنی رها کردن و دست از کنترل کشیدن. go ذرهٔ رها شدن است و with let بدون to می‌آید.",
-      "contextEn": "In “In the dark, I'm letting go, so anonymously”, let go means releasing and dropping control. Go carries the release, and let takes it bare.",
-      "lineId": "line-17"
-    },
-    {
-      "id": "one",
-      "text": "for once",
-      "translationFa": "برای یک بار برخلافِ همیشه",
-      "translationEn": "for one occasion unlike usual",
-      "contextFa": "در «Tryna let a little happy in for once» عبارت for once یعنی برای یک بار هم که شده، با این بار که همیشه این‌طور نیست. once را با one به معنیِ عدد قاطی نکن.",
-      "contextEn": "In “Tryna let a little happy in for once”, for once means just this one time, with the sense that it is not how it usually goes. Once is not the number.",
-      "lineId": "line-8"
-    },
-    {
-      "id": "mask",
-      "text": "wear camouflage",
-      "translationFa": "احساس را پشتِ نقاب پنهان کردن",
-      "translationEn": "hide feelings behind a disguise",
-      "contextFa": "در «Burn this camouflage I've been wearing for months» عبارت wear camouflage یعنی نقاب زدن و پنهان کردنِ احساس، نه پوشیدنِ لباسِ استتار. burn هم استعارهٔ کنار گذاشتن است.",
-      "contextEn": "In “Burn this camouflage I've been wearing for months”, wear camouflage means putting on a mask and hiding feelings, not army gear. Burn is the metaphor for putting it away.",
-      "lineId": "line-7"
-    },
-    {
-      "id": "spiral",
-      "text": "this spiral",
-      "translationFa": "این چرخهٔ نزولیِ فکر",
-      "translationEn": "this worsening thought cycle",
-      "contextFa": "در «Me and this spiral are done» کلمهٔ spiral چرخهٔ فکریِ نزولی است: فکری که مدام بدتر می‌شود و به خودش می‌پیچد. شکلِ مارپیچ تصویرِ همین فرو رفتن است.",
-      "contextEn": "In “Me and this spiral are done”, spiral is the downward loop of thought that keeps worsening and curling in on itself. The shape is the sinking.",
-      "lineId": "line-6"
-    },
-    {
-      "id": "heart",
-      "text": "turn it inside-out",
-      "translationFa": "آن را از درون دگرگون کردن",
-      "translationEn": "transform it completely",
-      "contextFa": "در «Take that tired heart and go and turn it inside-out» عبارت turn it inside-out یعنی از درون دگرگون کردن یا احساسِ درون را بیرون ریختن. inside-out یعنی برعکس و از تویِ آن، نه پشت و رو شدنِ لباس.",
-      "contextEn": "In “Take that tired heart and go and turn it inside-out”, turn inside-out means turning it over from within, or spilling the feeling out. Inside-out is from the inside, not a shirt worn backwards.",
-      "lineId": "line-14"
-    },
-    {
-      "id": "plunge",
-      "text": "dive in",
-      "translationFa": "با تمامِ انرژی وارد شدن",
-      "translationEn": "engage wholeheartedly",
-      "contextFa": "در «Diving in ferociously, dancing intimately» عبارت dive in یعنی با تمامِ انرژی خودت را وسطِ ماجرا انداختن. ferociously شدت را می‌دهد. شیرجه در آب استعاره است.",
-      "contextEn": "In “Diving in ferociously, dancing intimately”, dive in means throwing yourself in with everything. Ferociously gives the force. The dive is a metaphor, not water.",
-      "lineId": "line-15"
-    },
-    {
-      "id": "cost",
-      "text": "for free",
-      "translationFa": "رایگان",
-      "translationEn": "at no cost",
-      "contextFa": "در «But tonight, it's for free» عبارت for free یعنی مجانی و بی‌هزینه. با be free به معنیِ آزاد فرق دارد. یک کلمه، دو معنی.",
-      "contextEn": "In “But tonight, it's for free”, for free means at no cost. It is not be free as in unbound; one word, two senses.",
-      "lineId": "line-4"
-    }
-  ],
   "sentences": [
     {
       "id": "sentence-1",
+      "kind": "sentence",
       "text": "I need to let my mind rest",
       "translationFa": "باید بذارم ذهنم آروم بگیره",
       "translationEn": "I need to let my mind rest.",
@@ -6993,6 +6831,7 @@
     },
     {
       "id": "sentence-2",
+      "kind": "sentence",
       "text": "Every word is relief",
       "translationFa": "هر کلمه آرامش است",
       "translationEn": "Every word brings relief.",
@@ -7002,12 +6841,128 @@
     },
     {
       "id": "sentence-3",
+      "kind": "sentence",
       "text": "Me and this spiral are done",
       "translationFa": "کارِ من و این چرخهٔ نزولی تمام است",
       "translationEn": "I am finished with this downward spiral.",
       "contextFa": "در «Me and this spiral are done» فاعلِ مرکب me and this spiral است و are می‌گیرد. در گفتار me در این جایگاه عادی است. done صفت است: تمام‌شده.",
       "contextEn": "In “Me and this spiral are done”, the compound subject takes are, and me in that slot is normal in speech. Done is an adjective: finished.",
       "lineId": "line-6"
+    },
+    {
+      "id": "down",
+      "kind": "phrasalVerb",
+      "text": "get me down",
+      "translationFa": "دلسردم کردن",
+      "translationEn": "discourage me",
+      "contextFa": "در «Don't get me down, I won't let me get me» عبارت get someone down یعنی دلسرد کردن و حالِ کسی را گرفتن. down ذرهٔ پایین آمدنِ حال است، نه جهتِ فیزیکی.",
+      "contextEn": "In “Don't get me down, I won't let me get me”, get someone down means to discourage them and flatten their mood. Down is the sinking mood, not a direction.",
+      "lineId": "line-11"
+    },
+    {
+      "id": "go",
+      "kind": "phrasalVerb",
+      "text": "let go",
+      "translationFa": "رها کردن، دست از کنترل کشیدن",
+      "translationEn": "release control",
+      "contextFa": "در «In the dark, I'm letting go, so anonymously» عبارت let go یعنی رها کردن و دست از کنترل کشیدن. go ذرهٔ رها شدن است و with let بدون to می‌آید.",
+      "contextEn": "In “In the dark, I'm letting go, so anonymously”, let go means releasing and dropping control. Go carries the release, and let takes it bare.",
+      "lineId": "line-17"
+    },
+    {
+      "id": "one",
+      "kind": "expression",
+      "text": "for once",
+      "translationFa": "برای یک بار برخلافِ همیشه",
+      "translationEn": "for one occasion unlike usual",
+      "contextFa": "در «Tryna let a little happy in for once» عبارت for once یعنی برای یک بار هم که شده، با این بار که همیشه این‌طور نیست. once را با one به معنیِ عدد قاطی نکن.",
+      "contextEn": "In “Tryna let a little happy in for once”, for once means just this one time, with the sense that it is not how it usually goes. Once is not the number.",
+      "lineId": "line-8"
+    },
+    {
+      "id": "mask",
+      "kind": "expression",
+      "text": "wear camouflage",
+      "translationFa": "احساس را پشتِ نقاب پنهان کردن",
+      "translationEn": "hide feelings behind a disguise",
+      "contextFa": "در «Burn this camouflage I've been wearing for months» عبارت wear camouflage یعنی نقاب زدن و پنهان کردنِ احساس، نه پوشیدنِ لباسِ استتار. burn هم استعارهٔ کنار گذاشتن است.",
+      "contextEn": "In “Burn this camouflage I've been wearing for months”, wear camouflage means putting on a mask and hiding feelings, not army gear. Burn is the metaphor for putting it away.",
+      "lineId": "line-7"
+    },
+    {
+      "id": "spiral",
+      "kind": "expression",
+      "text": "this spiral",
+      "translationFa": "این چرخهٔ نزولیِ فکر",
+      "translationEn": "this worsening thought cycle",
+      "contextFa": "در «Me and this spiral are done» کلمهٔ spiral چرخهٔ فکریِ نزولی است: فکری که مدام بدتر می‌شود و به خودش می‌پیچد. شکلِ مارپیچ تصویرِ همین فرو رفتن است.",
+      "contextEn": "In “Me and this spiral are done”, spiral is the downward loop of thought that keeps worsening and curling in on itself. The shape is the sinking.",
+      "lineId": "line-6"
+    },
+    {
+      "id": "heart",
+      "kind": "phrasalVerb",
+      "text": "turn it inside-out",
+      "translationFa": "آن را از درون دگرگون کردن",
+      "translationEn": "transform it completely",
+      "contextFa": "در «Take that tired heart and go and turn it inside-out» عبارت turn it inside-out یعنی از درون دگرگون کردن یا احساسِ درون را بیرون ریختن. inside-out یعنی برعکس و از تویِ آن، نه پشت و رو شدنِ لباس.",
+      "contextEn": "In “Take that tired heart and go and turn it inside-out”, turn inside-out means turning it over from within, or spilling the feeling out. Inside-out is from the inside, not a shirt worn backwards.",
+      "lineId": "line-14"
+    },
+    {
+      "id": "plunge",
+      "kind": "phrasalVerb",
+      "text": "dive in",
+      "translationFa": "با تمامِ انرژی وارد شدن",
+      "translationEn": "engage wholeheartedly",
+      "contextFa": "در «Diving in ferociously, dancing intimately» عبارت dive in یعنی با تمامِ انرژی خودت را وسطِ ماجرا انداختن. ferociously شدت را می‌دهد. شیرجه در آب استعاره است.",
+      "contextEn": "In “Diving in ferociously, dancing intimately”, dive in means throwing yourself in with everything. Ferociously gives the force. The dive is a metaphor, not water.",
+      "lineId": "line-15"
+    },
+    {
+      "id": "cost",
+      "kind": "expression",
+      "text": "for free",
+      "translationFa": "رایگان",
+      "translationEn": "at no cost",
+      "contextFa": "در «But tonight, it's for free» عبارت for free یعنی مجانی و بی‌هزینه. با be free به معنیِ آزاد فرق دارد. یک کلمه، دو معنی.",
+      "contextEn": "In “But tonight, it's for free”, for free means at no cost. It is not be free as in unbound; one word, two senses.",
+      "lineId": "line-4"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-tryna-colloquial",
+      "kind": "colloquial",
+      "titleFa": "tryna شکلِ گفتاریِ trying to",
+      "titleEn": "Tryna as the spoken form of “trying to”",
+      "bodyFa": "در آهنگ: «Tryna let a little happy in». tryna در گفتار یعنی trying to. در نوشتهٔ رسمی trying to کامل می‌آید و tryna فقط در گفتار و متنِ غیررسمی دیده می‌شود.",
+      "bodyEn": "In the song: “Tryna let a little happy in”. Tryna means trying to in speech. Formal writing uses full trying to; tryna belongs to speech and informal text.",
+      "lineIds": [
+        "line-8"
+      ]
+    },
+    {
+      "id": "note-ing-g-colloquial",
+      "kind": "colloquial",
+      "titleFa": "surroundin' و movin' بدونِ g پایانی",
+      "titleEn": "surroundin' and movin' without the final g",
+      "bodyFa": "در آهنگ: «Like a prayer surroundin' us, movin' effortlessly». g پایانِ این فعل‌ها در گفتارِ روان شنیده نمی‌شود: surroundin' همان surrounding است. این شکل فقط در متنِ ترانه می‌آید؛ در نوشتهٔ رسمی -ing کامل است.",
+      "bodyEn": "In the song: “Like a prayer surroundin' us”. The final g of these -ing forms drops in fluent speech: surroundin' is surrounding. The spelling belongs to lyrics; formal writing keeps full -ing.",
+      "lineIds": [
+        "line-1"
+      ]
+    },
+    {
+      "id": "note-little-flap",
+      "kind": "pronunciation",
+      "titleFa": "tِ نرم در «little»",
+      "titleEn": "The soft t in “little”",
+      "bodyFa": "در آهنگ: «Tryna let a little happy in». در انگلیسیِ آمریکاییِ روان، t بینِ دو صدا نرم می‌شود و مثلِ دِِ کوتاه شنیده می‌شود: little نزدیک به «لیـِل» است، نه «لیتل» با tِ تیز. همین قانون در water و city هم هست.",
+      "bodyEn": "In the song: “Tryna let a little happy in”. In fluent American English a t between vowels softens and sounds like a quick d: little is close to “li-ddle”, not a sharp “li-tl”. The same rule applies in water and city.",
+      "lineIds": [
+        "line-8"
+      ]
     }
   ],
   "vocabularyTables": [
@@ -10466,23 +10421,6 @@
         "reasonEn": "§3: need to plus base versus let plus object plus base — an important contrast."
       }
     ],
-    "idioms": [
-      {
-        "idiomId": "go",
-        "reasonFa": "اصل ۴٫۱: let go یکی از پرکاربردترین فعل‌های عبارتیِ گفتار است.",
-        "reasonEn": "§4.1: let go is one of the most common phrasal verbs in speech."
-      },
-      {
-        "idiomId": "one",
-        "reasonFa": "اصل ۴٫۱: for once عبارتی روزمره برای «برخلافِ همیشه».",
-        "reasonEn": "§4.1: for once is an everyday phrase meaning 'for a change'."
-      },
-      {
-        "idiomId": "down",
-        "reasonFa": "اصل ۴٫۱: get me down یعنی دلسرد کردن، فعلِ عبارتیِ رایج.",
-        "reasonEn": "§4.1: get me down — the common phrasal verb for discouraging someone."
-      }
-    ],
     "sentences": [
       {
         "sentenceId": "sentence-1",
@@ -10493,6 +10431,21 @@
         "sentenceId": "sentence-3",
         "reasonFa": "اصل ۴٫۲: Me and this spiral are done الگوی «… تمام شد» را نشان می‌دهد.",
         "reasonEn": "§4.2: Me and this spiral are done models the pattern 'I am done with …'."
+      },
+      {
+        "sentenceId": "go",
+        "reasonFa": "اصل ۴٫۱: let go یکی از پرکاربردترین فعل‌های عبارتیِ گفتار است.",
+        "reasonEn": "§4.1: let go is one of the most common phrasal verbs in speech."
+      },
+      {
+        "sentenceId": "one",
+        "reasonFa": "اصل ۴٫۱: for once عبارتی روزمره برای «برخلافِ همیشه».",
+        "reasonEn": "§4.1: for once is an everyday phrase meaning 'for a change'."
+      },
+      {
+        "sentenceId": "down",
+        "reasonFa": "اصل ۴٫۱: get me down یعنی دلسرد کردن، فعلِ عبارتیِ رایج.",
+        "reasonEn": "§4.1: get me down — the common phrasal verb for discouraging someone."
       }
     ]
   },
@@ -13047,12 +13000,12 @@
             "en:get",
             "en:down"
           ],
-          "idiomIds": [
-            "down"
-          ],
           "grammarIds": [
             "self-reference",
             "let-rest"
+          ],
+          "sentenceIds": [
+            "down"
           ]
         },
         "checks": [
@@ -13181,7 +13134,7 @@
             "en:little",
             "en:happy"
           ],
-          "idiomIds": [
+          "sentenceIds": [
             "one"
           ]
         },
@@ -13241,11 +13194,8 @@
             "en:heart",
             "en:tired"
           ],
-          "idiomIds": [
+          "sentenceIds": [
             "heart"
-          ],
-          "grammarIds": [
-            "transform"
           ]
         },
         "checks": [

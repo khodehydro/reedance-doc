@@ -8,7 +8,7 @@
   "level": "B2",
   "createdAt": "2026-12-17T09:00:49Z",
   "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
-  "notes": "تمام ۵۲ سطر غیرساختاری فایل خام با ترتیب و تکرارهای کامل حفظ شده‌اند، فقط برچسب بخش، پرانتزِ دور هم‌خوانی و فضای اضافه از نمایش حذف شده‌اند. هیچ سطر زبان دیگر وجود ندارد. آواهای oh/ooh/woah واژهٔ آموزشی نیستند و lexemeId ندارند، baby واژهٔ واقعی است. شکل‌های ing کوتاه، gonna و نفیِ don’t … no more بدون اصلاحِ متن اجرا حفظ و در گرامر بازسازی شده‌اند. flower در «And make this desert flower again» فعل است، نه اسمِ گل، و love در in love اسم است. I در جمله‌های Don’t know/Can’t help it فهمیده‌شده است. شبکهٔ بیابان، خشکسالی، اقیانوس و باران موسمی بافتِ دلتنگی دارد و ترجمهٔ آن مجازی است. اصلاح تایپی یا تطبیق رسمی و شنیداری انجام نشده است. در Studio تکرارهای هم‌زمان و مکث واقعی باید بررسی شوند. سطح داستان A2 ارزیابی تحریری است، چند واژهٔ دشوارِ موضوعی از خود آهنگ‌اند. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved. | کلید class حذف شد (کلاس آهنگ در راهنمای جدید کنار گذاشته شده است).؛ 2026-12-17: ارتقا طبق پرامپت‌های جدید — شنیداری/گفتن، gapFill و echo، translationFa سؤال‌های order، پوشش مهم‌ها، برگهٔ یادگیری هر خط.",
+  "authorNotes": "تمام ۵۲ سطر غیرساختاری فایل خام با ترتیب و تکرارهای کامل حفظ شده‌اند، فقط برچسب بخش، پرانتزِ دور هم‌خوانی و فضای اضافه از نمایش حذف شده‌اند. هیچ سطر زبان دیگر وجود ندارد. آواهای oh/ooh/woah واژهٔ آموزشی نیستند و lexemeId ندارند، baby واژهٔ واقعی است. شکل‌های ing کوتاه، gonna و نفیِ don’t … no more بدون اصلاحِ متن اجرا حفظ و در گرامر بازسازی شده‌اند. flower در «And make this desert flower again» فعل است، نه اسمِ گل، و love در in love اسم است. I در جمله‌های Don’t know/Can’t help it فهمیده‌شده است. شبکهٔ بیابان، خشکسالی، اقیانوس و باران موسمی بافتِ دلتنگی دارد و ترجمهٔ آن مجازی است. اصلاح تایپی یا تطبیق رسمی و شنیداری انجام نشده است. در Studio تکرارهای هم‌زمان و مکث واقعی باید بررسی شوند. سطح داستان A2 ارزیابی تحریری است، چند واژهٔ دشوارِ موضوعی از خود آهنگ‌اند. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved. | کلید class حذف شد (کلاس آهنگ در راهنمای جدید کنار گذاشته شده است).؛ 2026-12-17: ارتقا طبق پرامپت‌های جدید — شنیداری/گفتن، gapFill و echo، translationFa سؤال‌های order، پوشش مهم‌ها، برگهٔ یادگیری هر خط.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/A Year Without Rain.txt",
@@ -8790,44 +8790,6 @@
       ]
     },
     {
-      "id": "meaning-water",
-      "conceptId": "en:meaning-water",
-      "tagFa": "نکتهٔ معنایی",
-      "tagEn": "Meaning note",
-      "titleFa": "خشکی، باران و برگشتنِ زندگی",
-      "titleEn": "Drought, longing and renewed life",
-      "bodyFa": "آهنگ همه‌چیز را با آب می‌گوید: «My world is an empty place» دنیای خالی، «Like I've been wanderin' the desert» بیابان، «A day without you is like a year without rain» سالِ بی‌باران. در «My heart is yearning like the ocean that's runnin' dry» اقیانوسِ خشک اغراقِ نیاز است. در «There's gonna be a monsoon when you get back to me» بارانِ موسمی برگشتنِ زندگی است، و «So let this drought come to an end» و «And make this desert flower again» همین تصویر را می‌بندند. در فارسی هم باید همین آب و بیابان بماند، نه توضیحِ فرهنگ‌نامه‌ای.",
-      "bodyEn": "The song says everything with water: “My world is an empty place”, “Like I've been wanderin' the desert”, “A day without you is like a year without rain”. In “My heart is yearning like the ocean that's runnin' dry”, the dry ocean is the exaggeration of need. “There's gonna be a monsoon when you get back to me” is life returning, and “So let this drought come to an end” with “And make this desert flower again” close the same image. Persian should keep the water and the desert, not explain them.",
-      "example": {
-        "text": "Her visit brought warmth back into his quiet days.",
-        "translationFa": "دیدار او دوباره به روزهای ساکتش گرما بخشید.",
-        "translationEn": "Her visit brought warmth back into his quiet days."
-      },
-      "lineIds": [
-        "line-6",
-        "line-7",
-        "line-11",
-        "line-14",
-        "line-20",
-        "line-24",
-        "line-28",
-        "line-31",
-        "line-34",
-        "line-35",
-        "line-41",
-        "line-45",
-        "line-48"
-      ],
-      "takeawayFa": "معنای واقعی را با شبکهٔ استعاره‌ها بفهم، نه با هواشناسیِ لفظی.",
-      "takeawayEn": "Read the linked emotional imagery rather than literal meteorology.",
-      "check": {
-        "promptFa": "سال بی‌باران چه حسی را تقویت می‌کند؟",
-        "promptEn": "What does a year without rain intensify?",
-        "answerFa": "طولانی و تهی بودنِ دوری.",
-        "answerEn": "The long, empty feeling of absence."
-      }
-    },
-    {
       "id": "meaning-support",
       "conceptId": "en:meaning-support",
       "tagFa": "نکتهٔ معنایی",
@@ -8864,45 +8826,262 @@
         "answerFa": "نه، ترکیب ثابت یعنی نتوانستنِ کنترل یا جلوگیری.",
         "answerEn": "No; the fixed expression means being unable to control or prevent it."
       }
+    }
+  ],
+  "sentences": [
+    {
+      "id": "need-beside",
+      "kind": "sentence",
+      "text": "I need you by my side",
+      "translationFa": "نیاز دارم کنارم باشی",
+      "translationEn": "I need you here beside me",
+      "contextFa": "در «I need you by my side» جمله با need مستقیم مفعول می‌گیرد و بی‌واسطه حرف می‌زند: تو را کنارِ خودم می‌خواهم. همین ساختِ کوتاه، نیاز را بی‌پرده می‌گوید.",
+      "contextEn": "In “I need you by my side”, need takes its object directly and says it plainly: I want you beside me. The short frame leaves the need bare.",
+      "lineId": "line-12"
     },
     {
-      "id": "line-vocative-baby",
-      "conceptId": "en:line-vocative-baby",
-      "tagFa": "نکتهٔ معنایی",
-      "tagEn": "Meaning note",
+      "id": "glad-found",
+      "kind": "sentence",
+      "text": "I'm so glad you found me",
+      "translationFa": "خیلی خوشحالم که پیدایم کردی",
+      "translationEn": "I am very pleased that you found me",
+      "contextFa": "در «I'm so glad you found me» صفتِ glad با بندِ you found me کامل می‌شود: خوشحالم که تو مرا پیدا کردی. found گذشتهٔ find است و اینجا پیدا کردنِ آدم در میانِ جمعیت معنا می‌دهد.",
+      "contextEn": "In “I'm so glad you found me”, glad is completed by the clause you found me. Found is the past of find, and here it means finding a person in the crowd.",
+      "lineId": "line-36"
+    },
+    {
+      "id": "cannot-explain",
+      "kind": "sentence",
+      "text": "I can't explain",
+      "translationFa": "نمی‌توانم توضیح بدهم",
+      "translationEn": "I cannot put it into an explanation",
+      "contextFa": "در «And I need you here, I can't explain» جمله دو نیمه دارد و نیمهٔ دوم با can't explain می‌گوید دلیلی برای این نیاز ندارد. can't برای همهٔ شخص‌ها یک شکل است و explain بی‌صرف می‌ماند.",
+      "contextEn": "In “And I need you here, I can't explain”, the second half says there is no reasoning behind the need. Can't keeps one form for every person and explain stays bare.",
+      "lineId": "line-40"
+    },
+    {
+      "id": "cant-help-it",
+      "kind": "expression",
+      "text": "Can't help it",
+      "translationFa": "دستِ خودم نیست، نمی‌تونم جلوی احساسم رو بگیرم",
+      "translationEn": "I cannot control or avoid the feeling",
+      "contextFa": "در «Can't help it, I'm in love» عبارت can't help it یعنی «دستِ خودم نیست، نمیتونم جلوی خودمو بگیرم». help اینجا کمک کردن نیست. ساختِ can't help + it یعنی نتوانستن در کنترلِ کاری. توانِ منفی با can't می‌آید و help بی‌صرف می‌ماند.",
+      "contextEn": "In “Can't help it, I'm in love”, can't help it means “I can't help myself”. Help here is not assistance; the frame can't help + it means being unable to control something. The negative goes on can't and help stays bare.",
+      "lineId": "line-10"
+    },
+    {
+      "id": "in-love",
+      "kind": "expression",
+      "text": "I'm in love",
+      "translationFa": "عاشق هستم",
+      "translationEn": "I am experiencing romantic love",
+      "contextFa": "در «Can't help it, I'm in love» عبارت be in love حالِ عاشقی است، نه عشق ورزیدن در یک لحظه. حرفِ اضافهٔ in بخشی از عبارت است و با fall in love که شروعِ عشق است فرق دارد.",
+      "contextEn": "In “Can't help it, I'm in love”, be in love is the state of being in love, not love as an act in a moment. The in belongs to the phrase, and it differs from fall in love, which is the start of it.",
+      "lineId": "line-10"
+    },
+    {
+      "id": "by-side",
+      "kind": "expression",
+      "text": "by my side",
+      "translationFa": "کنارم، همراه و پشتیبانم",
+      "translationEn": "beside me; present and supportive",
+      "contextFa": "در «I need you by my side» عبارت by my side یعنی کنارِ من، هم‌قدم و حاضر. نه دقیقاً سمتِ چپ یا راستِ بدن. need هم مستقیم مفعول می‌گیرد و to لازم ندارد.",
+      "contextEn": "In “I need you by my side”, by my side means beside me and there for me, not literally the left or right of a body. Need takes the object directly, with no to.",
+      "lineId": "line-12"
+    },
+    {
+      "id": "run-dry",
+      "kind": "idiom",
+      "text": "runnin' dry",
+      "translationFa": "خشک شدن و ته کشیدن",
+      "translationEn": "becoming dry; having the supply run out",
+      "contextFa": "در «My heart is yearning like the ocean that's runnin' dry» فعلِ عبارتیِ run dry یعنی آبش ته کشیدن و خشک شدن. تصویر این است: دلی که مثلِ اقیانوسی بی‌آب، تشنه و خالی مانده.",
+      "contextEn": "In “My heart is yearning like the ocean that's runnin' dry”, run dry means the water has gone and the bed is dry. The picture: a heart left empty and thirsty like an ocean with no water.",
+      "lineId": "line-20"
+    },
+    {
+      "id": "get-back",
+      "kind": "phrasalVerb",
+      "text": "get back to me",
+      "translationFa": "پیش من برگشتن",
+      "translationEn": "return to me",
+      "contextFa": "در «There's gonna be a monsoon when you get back to me» فعلِ عبارتیِ get back to someone یعنی برگشتن پیشِ کسی یا به او رسیدنِ دوباره. اینجا بازگشتِ عاشق است، نه جواب دادن به تلفن.",
+      "contextEn": "In “There's gonna be a monsoon when you get back to me”, get back to someone means returning to them. Here it is the lover coming back, not returning a phone call.",
+      "lineId": "line-24"
+    },
+    {
+      "id": "come-end",
+      "kind": "expression",
+      "text": "come to an end",
+      "translationFa": "به پایان رسیدن",
+      "translationEn": "finish; reach an endpoint",
+      "contextFa": "در «So let this drought come to an end» عبارت come to an end یعنی تمام شدن و به آخر رسیدن. let اینجا «بگذار» است، پس جمله دعا و اجازه دادن است، نه فرمان.",
+      "contextEn": "In “So let this drought come to an end”, come to an end means to finish. Let here is “allow”, so the line is a wish, not an order.",
+      "lineId": "line-34"
+    },
+    {
+      "id": "stick-around",
+      "kind": "phrasalVerb",
+      "text": "Stick around me",
+      "translationFa": "کنارم بمون، همین اطراف بمون",
+      "translationEn": "stay near me; remain around",
+      "contextFa": "در «Stick around me, baby» عبارت stick around یعنی ماندن نزدیکِ کسی و ترکش نکردن. تصویرِ چسبیدن در آن هست، ولی معنا همان همراهیِ ماندگار است.",
+      "contextEn": "In “Stick around me, baby”, stick around means staying close and not leaving. The picture of sticking is there, but the sense is staying.",
+      "lineId": "line-37"
+    },
+    {
+      "id": "world-wonder",
+      "kind": "sentence",
+      "text": "It's a world of wonder",
+      "translationFa": "دنیا برایم پر از شگفتی و زیبایی است",
+      "translationEn": "the world feels full of amazement and beauty",
+      "contextFa": "در «It's a world of wonder with you in my life» عبارت a world of wonder یعنی دنیایی پر از شگفتی. با in my life معلوم می‌شود این دنیا با حضورِ او ساخته می‌شود، نه به‌تنهایی.",
+      "contextEn": "In “It's a world of wonder with you in my life”, a world of wonder is a world full of marvels, and with you in my life says that presence is what makes it.",
+      "lineId": "line-38"
+    },
+    {
+      "id": "no-matter",
+      "kind": "expression",
+      "text": "no matter what I do",
+      "translationFa": "هر کاری هم که بکنم",
+      "translationEn": "whatever I do; regardless of my actions",
+      "contextFa": "در «Every minute, no matter what I do» عبارت no matter what یعنی هر کاری بکنم، بی‌تفاوت به اینکه چه کار کنم. بندِ بعدش فعلِ حال می‌گیرد و will لازم ندارد.",
+      "contextEn": "In “Every minute, no matter what I do”, no matter what means whatever I do. The clause takes a present verb and needs no will.",
+      "lineId": "line-5"
+    },
+    {
+      "id": "year-rain",
+      "kind": "sentence",
+      "text": "A day without you is like a year without rain",
+      "translationFa": "یک روز بی‌تو به اندازهٔ سالی بی‌باران طولانی و تهی است",
+      "translationEn": "one day apart feels extremely long and empty",
+      "contextFa": "در «A day without you is like a year without rain» تشبیه دو طرف دارد: یک روزِ بی او مثلِ یک سالِ بی باران است. like تشبیه می‌سازد، نه ادعای واقعیت. در فارسی هم با «مثلِ» می‌آید.",
+      "contextEn": "In “A day without you is like a year without rain”, the simile has two sides: one day without him equals a year without rain. Like builds a comparison, not a fact.",
+      "lineId": "line-11"
+    },
+    {
+      "id": "catch-falling",
+      "kind": "sentence",
+      "text": "Catch me, I'm fallin'",
+      "translationFa": "دستم رو بگیر، دارم از پا می‌افتم",
+      "translationEn": "support me; I feel emotionally unstable",
+      "contextFa": "در «Catch me, I'm fallin'» فعلِ catch me یعنی بگیرم و نگذار بیفتم. I'm fallin' حالِ استمراری است: همین حالا دارم می‌افتم. استعارهٔ افتادن برای از دست دادنِ تعادلِ عاطفی است.",
+      "contextEn": "In “Catch me, I'm fallin'”, catch me means take hold of me before I hit the ground. I'm fallin' is continuous: it is happening now. The fall stands for losing emotional balance.",
+      "lineId": "line-21"
+    },
+    {
+      "id": "ground-crumble",
+      "kind": "sentence",
+      "text": "the ground is crumblin' underneath my feet",
+      "translationFa": "احساس می‌کنم تکیه‌گاهم را از دست می‌دهم",
+      "translationEn": "I feel the support beneath me disappearing",
+      "contextFa": "در «It's like the ground is crumblin' underneath my feet» عبارت ground crumble یعنی زمینِ زیرِ پا خالی شدن. underneath دقیقاً همان زیرِ پاست و همین تصویر، حسِ بی‌تکیه‌گاه شدن را می‌سازد.",
+      "contextEn": "In “It's like the ground is crumblin' underneath my feet”, the ground crumbling is the floor giving way. Underneath pins it under her feet, and that is the feeling of having nothing solid left.",
+      "lineId": "line-22"
+    },
+    {
+      "id": "monsoon-return",
+      "kind": "sentence",
+      "text": "There's gonna be a monsoon",
+      "translationFa": "انگار یه موجِ تازه از زندگی و احساس می‌رسه",
+      "translationEn": "there will be an overwhelming emotional renewal",
+      "contextFa": "در «There's gonna be a monsoon when you get back to me» کلمهٔ monsoon بارانِ سیل‌آسای موسمی است، در برابرِ خشکسالیِ سطرهای قبل. تصویر این است: برگشتنِ او مثلِ بارانِ سنگینی است که کویر را سیراب می‌کند.",
+      "contextEn": "In “There's gonna be a monsoon when you get back to me”, a monsoon is the heavy seasonal rain that answers the drought of the earlier lines: his return is the flood that fills the desert.",
+      "lineId": "line-24"
+    },
+    {
+      "id": "desert-flower",
+      "kind": "sentence",
+      "text": "make this desert flower again",
+      "translationFa": "این زندگیِ بی‌روح را دوباره شکوفا کن",
+      "translationEn": "bring this barren-feeling life back to flourishing",
+      "contextFa": "در «And make this desert flower again» فعلِ flower یعنی گل دادن و شکفتن، نه گل چیدن. فاعلش desert است: کویر دوباره گل می‌دهد. اینجا اسم به فعل تبدیل شده و همین، تصویر را زنده می‌کند.",
+      "contextEn": "In “And make this desert flower again”, flower is a verb: to bloom, not to pick. The subject is the desert: it flowers again. A noun turned verb is what makes the image move.",
+      "lineId": "line-35"
+    },
+    {
+      "id": "empty-world",
+      "kind": "sentence",
+      "text": "My world is an empty place",
+      "translationFa": "زندگی‌ام بدون تو تهی و بی‌روح است",
+      "translationEn": "my life feels empty without you",
+      "contextFa": "در «My world is an empty place» عبارت empty place یعنی جای خالی و بی‌کس. world اینجا دنیای شخصی و زندگیِ روزمره است، نه کرهٔ زمین.",
+      "contextEn": "In “My world is an empty place”, empty place is a hollow, people-less space. World here is her own life, not the planet.",
+      "lineId": "line-6"
+    },
+    {
+      "id": "thousand-days",
+      "kind": "expression",
+      "text": "a thousand days",
+      "translationFa": "یه مدتِ خیلی طولانی، در تصویر هزار روز",
+      "translationEn": "an extremely long time, pictured as a thousand days",
+      "contextFa": "در «Like I've been wanderin' the desert for a thousand days» عددِ a thousand اغراق است: مدتِ بسیار طولانی، نه هزارِ دقیق. حالِ کاملِ استمراری هم می‌گوید این سرگردانی از قبل شروع شده و ادامه دارد.",
+      "contextEn": "In “Like I've been wanderin' the desert for a thousand days”, a thousand is exaggeration for a very long time, not an exact count. The present perfect continuous says the wandering started earlier and goes on.",
+      "lineId": "line-7"
+    },
+    {
+      "id": "stars-burning",
+      "kind": "sentence",
+      "text": "The stars are burnin'",
+      "translationFa": "ستاره‌ها آتش‌گون و پرشدت می‌درخشند",
+      "translationEn": "the stars shine with fire-like intensity",
+      "contextFa": "در «The stars are burnin'» فعلِ burn برای ستاره‌ها یعنی سوختن و درخشان بودن، ولی در این بافت حسِ بی‌قراری هم دارد، چون همه‌چیز داغ و ملتهب است. حالِ استمراری می‌گوید همین حالا در جریان است.",
+      "contextEn": "In “The stars are burnin'”, burn for stars is both shining and burning, and here it carries restlessness: everything feels heated. The continuous says it is happening now.",
+      "lineId": "line-17"
+    },
+    {
+      "id": "voice-mind",
+      "kind": "sentence",
+      "text": "I hear your voice in my mind",
+      "translationFa": "صدایت را در خاطرم زنده می‌شنوم",
+      "translationEn": "I recall your voice vividly in my thoughts",
+      "contextFa": "در «I hear your voice in my mind» عبارت in my mind یعنی در ذهن، نه با گوش. hear هم شنیدنِ خیالی و به‌یادآورده است. همین تفاوت، فاصلهٔ عاشق را نشان می‌دهد.",
+      "contextEn": "In “I hear your voice in my mind”, in my mind means inside her head, not through her ears. Hear is remembering, and that is the distance.",
+      "lineId": "line-18"
+    },
+    {
+      "id": "emotional-survival",
+      "kind": "sentence",
+      "text": "how I'll survive",
+      "translationFa": "چطور از این دوری جان سالم به در ببرم و دوام بیاورم",
+      "translationEn": "how I will cope with and endure the separation",
+      "contextFa": "در «Don't know how I'll survive» فعلِ survive یعنی زنده ماندن و از سختی گذشتن. با how و will، جمله یعنی نمی‌دانم چطور از این حال بیرون می‌آیم.",
+      "contextEn": "In “Don't know how I'll survive”, survive is getting through and staying whole. With how and will, the line means she cannot see a way out of this state.",
+      "lineId": "line-13"
+    },
+    {
+      "id": "heart-yearning",
+      "kind": "sentence",
+      "text": "My heart is yearning",
+      "translationFa": "دلم از اشتیاقِ تو پر است",
+      "translationEn": "I feel a deep longing for you",
+      "contextFa": "در «My heart is yearning like the ocean that's runnin' dry» فعلِ yearn یعنی سخت آرزو کردن و تشنه بودنِ دل. حالِ استمراری است و like آن را به اقیانوسِ خشک وصل می‌کند.",
+      "contextEn": "In “My heart is yearning like the ocean that's runnin' dry”, yearn is deep longing, a thirst. The continuous holds it, and like ties it to the dried ocean.",
+      "lineId": "line-20"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-vocative-baby",
+      "kind": "usage",
       "titleFa": "«Baby» و «Stick around me, baby»",
-      "titleEn": "Baby: affectionate address, not a subject",
-      "bodyFa": "در «Oh, baby» و «Stick around me, baby, baby, baby, ooh» کلمهٔ baby کسی را صدا می‌زند. در فارسی «عزیزم» درست است و در نوشتار با ویرگول جدا می‌شود. در «a day without you is like a year without rain, baby» هم همین خطاب در پایان جمله آمده. تکرارِ «عزیزم، عزیزم» در سطرِ استیک اروند همان تکرارِ آواییِ آهنگ است، نه سه نفرِ مختلف.",
-      "bodyEn": "In “Oh, baby” and “Stick around me, baby, baby, baby, ooh”, baby addresses someone; Persian uses “عزیزم” and sets it off with a comma. “a day without you is like a year without rain, baby” puts the same address at the end of the line. The run of “عزیزم، عزیزم” in the stick-around line is the song's own repetition, not three people.",
+      "titleEn": "“Baby” and “Stick around me, baby”",
+      "bodyFa": "در آهنگ: «Oh, baby» و «Stick around me, baby, baby, baby, ooh». کلمهٔ baby خطاب است، نه توصیف؛ یعنی طرف را صدا می‌زنی. در فارسی «عزیزم» همان نقش را دارد و با ویرگول جدا می‌آید: «عزیزم، ...». در «A day without you» هم همین خطاب ادامه دارد.",
+      "bodyEn": "In the song: “Oh, baby” and “Stick around me, baby…”. Here baby is a form of address, not a description; it calls the listener. Persian “عزیزم” does the same job and is set off by a comma.",
       "lineIds": [
         "line-8",
         "line-25",
         "line-37",
         "line-39"
-      ],
-      "example": {
-        "text": "Thanks, my friend, for waiting.",
-        "translationFa": "دوستِ من، ممنون که منتظر ماندی.",
-        "translationEn": "Thanks, my friend, for waiting."
-      },
-      "takeawayFa": "خطاب را با فاعلِ جمله اشتباه نگیر.",
-      "takeawayEn": "Do not mistake a vocative for the subject.",
-      "check": {
-        "promptFa": "در این کاربرد چه تفاوتی مهم است؟",
-        "promptEn": "What distinction matters in this use?",
-        "answerFa": "خطاب را با فاعلِ جمله اشتباه نگیر.",
-        "answerEn": "Do not mistake a vocative for the subject."
-      }
+      ]
     },
     {
-      "id": "line-vocal-refrain",
-      "conceptId": "en:line-vocal-refrain",
-      "tagFa": "نکتهٔ معنایی",
-      "tagEn": "Meaning note",
+      "id": "note-vocal-refrain",
+      "kind": "listening",
       "titleFa": "«Ooh-ooh» و «Woah, woah»",
-      "titleEn": "Sung vocalizations and syllabic repetition",
-      "bodyFa": "در «Ooh-ooh» و «Woah, woah, ooh» هیچ فاعل و فعلی حذف نشده. از اول جمله نیستند، فقط صدا هستند. در فارسی هم همان صدا می‌ماند («اوه اوه»، «وای وای»)، نه «آوای کشیدهٔ اوه» که توضیحِ زبان‌شناسی است. «Oh-oh» می‌تواند نگرانی هم برساند، ولی اینجا فقط ریتم است. کشش و تعدادِ تکرار را از خودِ آهنگ بگیر، نه از دیکشنری.",
-      "bodyEn": "In “Ooh-ooh” and “Woah, woah, ooh” nothing has been dropped — they were never sentences, just sound. Persian keeps the sound (“اوه اوه”, “وای وای”), not “آوای کشیدهٔ اوه”, which is a linguist's note. “Oh-oh” can signal worry, but here it is rhythm. Take the length and the number of repeats from the song, not from a dictionary.",
+      "titleEn": "“Ooh-ooh” and “Woah, woah”",
+      "bodyFa": "در آهنگ: «Ooh-ooh» و «Woah, woah». این‌ها جمله نیستند و حرفی حذف نشده؛ فقط آوای هم‌خوانی‌اند. در ترجمه به همان صدا نوشته می‌شوند: «اوه اوه»، «وای وای». فاعل و فعلی در کار نیست که بخواهد پیدا شود.",
+      "bodyEn": "In the song: “Ooh-ooh” and “Woah, woah”. These are not sentences and nothing is elided; they are chorus sounds. Translations keep the sound itself.",
       "lineIds": [
         "line-1",
         "line-2",
@@ -8915,231 +9094,48 @@
         "line-50",
         "line-51",
         "line-52"
-      ],
-      "example": {
-        "text": "The audience sang a repeated vowel between the verses.",
-        "translationFa": "شنوندگان بینِ بندها آوایی کشیده را تکرار کردند.",
-        "translationEn": "The audience sang a repeated vowel between the verses."
-      },
-      "takeawayFa": "آوا را حفظ کن، اما برایش دستور یا لمّای ساختگی نساز.",
-      "takeawayEn": "Preserve the vocalization without inventing grammar or a lexeme.",
-      "check": {
-        "promptFa": "در این کاربرد چه تفاوتی مهم است؟",
-        "promptEn": "What distinction matters in this use?",
-        "answerFa": "آوا را حفظ کن، اما برایش دستور یا لمّای ساختگی نساز.",
-        "answerEn": "Preserve the vocalization without inventing grammar or a lexeme."
-      }
-    }
-  ],
-  "idioms": [
-    {
-      "id": "cant-help-it",
-      "text": "Can't help it",
-      "translationFa": "دستِ خودم نیست، نمی‌تونم جلوی احساسم رو بگیرم",
-      "translationEn": "I cannot control or avoid the feeling",
-      "contextFa": "در «Can't help it, I'm in love» عبارت can't help it یعنی «دستِ خودم نیست، نمیتونم جلوی خودمو بگیرم». help اینجا کمک کردن نیست. ساختِ can't help + it یعنی نتوانستن در کنترلِ کاری. توانِ منفی با can't می‌آید و help بی‌صرف می‌ماند.",
-      "contextEn": "In “Can't help it, I'm in love”, can't help it means “I can't help myself”. Help here is not assistance; the frame can't help + it means being unable to control something. The negative goes on can't and help stays bare.",
-      "lineId": "line-10"
+      ]
     },
     {
-      "id": "in-love",
-      "text": "I'm in love",
-      "translationFa": "عاشق هستم",
-      "translationEn": "I am experiencing romantic love",
-      "contextFa": "در «Can't help it, I'm in love» عبارت be in love حالِ عاشقی است، نه عشق ورزیدن در یک لحظه. حرفِ اضافهٔ in بخشی از عبارت است و با fall in love که شروعِ عشق است فرق دارد.",
-      "contextEn": "In “Can't help it, I'm in love”, be in love is the state of being in love, not love as an act in a moment. The in belongs to the phrase, and it differs from fall in love, which is the start of it.",
-      "lineId": "line-10"
+      "id": "note-wanderin-g",
+      "kind": "colloquial",
+      "titleFa": "فعل‌های ing بدونِ g پایانی",
+      "titleEn": "Final -ing without the g",
+      "bodyFa": "در آهنگ: «Like I've been wanderin' the desert» و «I'm missin' you so much». در گفتارِ روان و آهنگ، g پایانِ این فعل‌ها اغلب شنیده نمی‌شود: wanderin' همان wandering است. این شکلِ نوشتاری فقط در متنِ ترانه و پیامِ غیررسمی می‌آید؛ در نوشتهٔ رسمی -ing کامل است.",
+      "bodyEn": "In the song: “Like I've been wanderin' the desert”. In fluent speech and songs the final g is often dropped: wanderin' is wandering. This spelling belongs to lyrics and informal messages; formal writing keeps full -ing.",
+      "lineIds": [
+        "line-7",
+        "line-9",
+        "line-17",
+        "line-19",
+        "line-20",
+        "line-21",
+        "line-22",
+        "line-26",
+        "line-43"
+      ]
     },
     {
-      "id": "by-side",
-      "text": "by my side",
-      "translationFa": "کنارم، همراه و پشتیبانم",
-      "translationEn": "beside me; present and supportive",
-      "contextFa": "در «I need you by my side» عبارت by my side یعنی کنارِ من، هم‌قدم و حاضر. نه دقیقاً سمتِ چپ یا راستِ بدن. need هم مستقیم مفعول می‌گیرد و to لازم ندارد.",
-      "contextEn": "In “I need you by my side”, by my side means beside me and there for me, not literally the left or right of a body. Need takes the object directly, with no to.",
-      "lineId": "line-12"
+      "id": "note-gonna-sound",
+      "kind": "listening",
+      "titleFa": "چطور شنیده می‌شود: gonna",
+      "titleEn": "How “gonna” sounds",
+      "bodyFa": "در آهنگ: «There's gonna be a monsoon». در تلفظِ سریع، gonna دو هجاست (گِنا) و رویش تکیه نمی‌افتد؛ به همین دلیل در شنیدنِ اول ممکن است یکی به گوش برسد. در نوشتهٔ رسمی همیشه going to کامل می‌آید.",
+      "bodyEn": "In the song: “There's gonna be a monsoon”. In fast speech gonna has two unstressed syllables, so it can sound like one word the first time you hear it. Formal writing always uses full going to.",
+      "lineIds": [
+        "line-24"
+      ]
     },
     {
-      "id": "run-dry",
-      "text": "runnin' dry",
-      "translationFa": "خشک شدن و ته کشیدن",
-      "translationEn": "becoming dry; having the supply run out",
-      "contextFa": "در «My heart is yearning like the ocean that's runnin' dry» فعلِ عبارتیِ run dry یعنی آبش ته کشیدن و خشک شدن. تصویر این است: دلی که مثلِ اقیانوسی بی‌آب، تشنه و خالی مانده.",
-      "contextEn": "In “My heart is yearning like the ocean that's runnin' dry”, run dry means the water has gone and the bed is dry. The picture: a heart left empty and thirsty like an ocean with no water.",
-      "lineId": "line-20"
-    },
-    {
-      "id": "get-back",
-      "text": "get back to me",
-      "translationFa": "پیش من برگشتن",
-      "translationEn": "return to me",
-      "contextFa": "در «There's gonna be a monsoon when you get back to me» فعلِ عبارتیِ get back to someone یعنی برگشتن پیشِ کسی یا به او رسیدنِ دوباره. اینجا بازگشتِ عاشق است، نه جواب دادن به تلفن.",
-      "contextEn": "In “There's gonna be a monsoon when you get back to me”, get back to someone means returning to them. Here it is the lover coming back, not returning a phone call.",
-      "lineId": "line-24"
-    },
-    {
-      "id": "come-end",
-      "text": "come to an end",
-      "translationFa": "به پایان رسیدن",
-      "translationEn": "finish; reach an endpoint",
-      "contextFa": "در «So let this drought come to an end» عبارت come to an end یعنی تمام شدن و به آخر رسیدن. let اینجا «بگذار» است، پس جمله دعا و اجازه دادن است، نه فرمان.",
-      "contextEn": "In “So let this drought come to an end”, come to an end means to finish. Let here is “allow”, so the line is a wish, not an order.",
-      "lineId": "line-34"
-    },
-    {
-      "id": "stick-around",
-      "text": "Stick around me",
-      "translationFa": "کنارم بمون، همین اطراف بمون",
-      "translationEn": "stay near me; remain around",
-      "contextFa": "در «Stick around me, baby» عبارت stick around یعنی ماندن نزدیکِ کسی و ترکش نکردن. تصویرِ چسبیدن در آن هست، ولی معنا همان همراهیِ ماندگار است.",
-      "contextEn": "In “Stick around me, baby”, stick around means staying close and not leaving. The picture of sticking is there, but the sense is staying.",
-      "lineId": "line-37"
-    },
-    {
-      "id": "world-wonder",
-      "text": "It's a world of wonder",
-      "translationFa": "دنیا برایم پر از شگفتی و زیبایی است",
-      "translationEn": "the world feels full of amazement and beauty",
-      "contextFa": "در «It's a world of wonder with you in my life» عبارت a world of wonder یعنی دنیایی پر از شگفتی. با in my life معلوم می‌شود این دنیا با حضورِ او ساخته می‌شود، نه به‌تنهایی.",
-      "contextEn": "In “It's a world of wonder with you in my life”, a world of wonder is a world full of marvels, and with you in my life says that presence is what makes it.",
-      "lineId": "line-38"
-    },
-    {
-      "id": "no-matter",
-      "text": "no matter what I do",
-      "translationFa": "هر کاری هم که بکنم",
-      "translationEn": "whatever I do; regardless of my actions",
-      "contextFa": "در «Every minute, no matter what I do» عبارت no matter what یعنی هر کاری بکنم، بی‌تفاوت به اینکه چه کار کنم. بندِ بعدش فعلِ حال می‌گیرد و will لازم ندارد.",
-      "contextEn": "In “Every minute, no matter what I do”, no matter what means whatever I do. The clause takes a present verb and needs no will.",
-      "lineId": "line-5"
-    },
-    {
-      "id": "year-rain",
-      "text": "A day without you is like a year without rain",
-      "translationFa": "یک روز بی‌تو به اندازهٔ سالی بی‌باران طولانی و تهی است",
-      "translationEn": "one day apart feels extremely long and empty",
-      "contextFa": "در «A day without you is like a year without rain» تشبیه دو طرف دارد: یک روزِ بی او مثلِ یک سالِ بی باران است. like تشبیه می‌سازد، نه ادعای واقعیت. در فارسی هم با «مثلِ» می‌آید.",
-      "contextEn": "In “A day without you is like a year without rain”, the simile has two sides: one day without him equals a year without rain. Like builds a comparison, not a fact.",
-      "lineId": "line-11"
-    },
-    {
-      "id": "catch-falling",
-      "text": "Catch me, I'm fallin'",
-      "translationFa": "دستم رو بگیر، دارم از پا می‌افتم",
-      "translationEn": "support me; I feel emotionally unstable",
-      "contextFa": "در «Catch me, I'm fallin'» فعلِ catch me یعنی بگیرم و نگذار بیفتم. I'm fallin' حالِ استمراری است: همین حالا دارم می‌افتم. استعارهٔ افتادن برای از دست دادنِ تعادلِ عاطفی است.",
-      "contextEn": "In “Catch me, I'm fallin'”, catch me means take hold of me before I hit the ground. I'm fallin' is continuous: it is happening now. The fall stands for losing emotional balance.",
-      "lineId": "line-21"
-    },
-    {
-      "id": "ground-crumble",
-      "text": "the ground is crumblin' underneath my feet",
-      "translationFa": "احساس می‌کنم تکیه‌گاهم را از دست می‌دهم",
-      "translationEn": "I feel the support beneath me disappearing",
-      "contextFa": "در «It's like the ground is crumblin' underneath my feet» عبارت ground crumble یعنی زمینِ زیرِ پا خالی شدن. underneath دقیقاً همان زیرِ پاست و همین تصویر، حسِ بی‌تکیه‌گاه شدن را می‌سازد.",
-      "contextEn": "In “It's like the ground is crumblin' underneath my feet”, the ground crumbling is the floor giving way. Underneath pins it under her feet, and that is the feeling of having nothing solid left.",
-      "lineId": "line-22"
-    },
-    {
-      "id": "monsoon-return",
-      "text": "There's gonna be a monsoon",
-      "translationFa": "انگار یه موجِ تازه از زندگی و احساس می‌رسه",
-      "translationEn": "there will be an overwhelming emotional renewal",
-      "contextFa": "در «There's gonna be a monsoon when you get back to me» کلمهٔ monsoon بارانِ سیل‌آسای موسمی است، در برابرِ خشکسالیِ سطرهای قبل. تصویر این است: برگشتنِ او مثلِ بارانِ سنگینی است که کویر را سیراب می‌کند.",
-      "contextEn": "In “There's gonna be a monsoon when you get back to me”, a monsoon is the heavy seasonal rain that answers the drought of the earlier lines: his return is the flood that fills the desert.",
-      "lineId": "line-24"
-    },
-    {
-      "id": "desert-flower",
-      "text": "make this desert flower again",
-      "translationFa": "این زندگیِ بی‌روح را دوباره شکوفا کن",
-      "translationEn": "bring this barren-feeling life back to flourishing",
-      "contextFa": "در «And make this desert flower again» فعلِ flower یعنی گل دادن و شکفتن، نه گل چیدن. فاعلش desert است: کویر دوباره گل می‌دهد. اینجا اسم به فعل تبدیل شده و همین، تصویر را زنده می‌کند.",
-      "contextEn": "In “And make this desert flower again”, flower is a verb: to bloom, not to pick. The subject is the desert: it flowers again. A noun turned verb is what makes the image move.",
-      "lineId": "line-35"
-    },
-    {
-      "id": "empty-world",
-      "text": "My world is an empty place",
-      "translationFa": "زندگی‌ام بدون تو تهی و بی‌روح است",
-      "translationEn": "my life feels empty without you",
-      "contextFa": "در «My world is an empty place» عبارت empty place یعنی جای خالی و بی‌کس. world اینجا دنیای شخصی و زندگیِ روزمره است، نه کرهٔ زمین.",
-      "contextEn": "In “My world is an empty place”, empty place is a hollow, people-less space. World here is her own life, not the planet.",
-      "lineId": "line-6"
-    },
-    {
-      "id": "thousand-days",
-      "text": "a thousand days",
-      "translationFa": "یه مدتِ خیلی طولانی، در تصویر هزار روز",
-      "translationEn": "an extremely long time, pictured as a thousand days",
-      "contextFa": "در «Like I've been wanderin' the desert for a thousand days» عددِ a thousand اغراق است: مدتِ بسیار طولانی، نه هزارِ دقیق. حالِ کاملِ استمراری هم می‌گوید این سرگردانی از قبل شروع شده و ادامه دارد.",
-      "contextEn": "In “Like I've been wanderin' the desert for a thousand days”, a thousand is exaggeration for a very long time, not an exact count. The present perfect continuous says the wandering started earlier and goes on.",
-      "lineId": "line-7"
-    },
-    {
-      "id": "stars-burning",
-      "text": "The stars are burnin'",
-      "translationFa": "ستاره‌ها آتش‌گون و پرشدت می‌درخشند",
-      "translationEn": "the stars shine with fire-like intensity",
-      "contextFa": "در «The stars are burnin'» فعلِ burn برای ستاره‌ها یعنی سوختن و درخشان بودن، ولی در این بافت حسِ بی‌قراری هم دارد، چون همه‌چیز داغ و ملتهب است. حالِ استمراری می‌گوید همین حالا در جریان است.",
-      "contextEn": "In “The stars are burnin'”, burn for stars is both shining and burning, and here it carries restlessness: everything feels heated. The continuous says it is happening now.",
-      "lineId": "line-17"
-    },
-    {
-      "id": "voice-mind",
-      "text": "I hear your voice in my mind",
-      "translationFa": "صدایت را در خاطرم زنده می‌شنوم",
-      "translationEn": "I recall your voice vividly in my thoughts",
-      "contextFa": "در «I hear your voice in my mind» عبارت in my mind یعنی در ذهن، نه با گوش. hear هم شنیدنِ خیالی و به‌یادآورده است. همین تفاوت، فاصلهٔ عاشق را نشان می‌دهد.",
-      "contextEn": "In “I hear your voice in my mind”, in my mind means inside her head, not through her ears. Hear is remembering, and that is the distance.",
-      "lineId": "line-18"
-    },
-    {
-      "id": "emotional-survival",
-      "text": "how I'll survive",
-      "translationFa": "چطور از این دوری جان سالم به در ببرم و دوام بیاورم",
-      "translationEn": "how I will cope with and endure the separation",
-      "contextFa": "در «Don't know how I'll survive» فعلِ survive یعنی زنده ماندن و از سختی گذشتن. با how و will، جمله یعنی نمی‌دانم چطور از این حال بیرون می‌آیم.",
-      "contextEn": "In “Don't know how I'll survive”, survive is getting through and staying whole. With how and will, the line means she cannot see a way out of this state.",
-      "lineId": "line-13"
-    },
-    {
-      "id": "heart-yearning",
-      "text": "My heart is yearning",
-      "translationFa": "دلم از اشتیاقِ تو پر است",
-      "translationEn": "I feel a deep longing for you",
-      "contextFa": "در «My heart is yearning like the ocean that's runnin' dry» فعلِ yearn یعنی سخت آرزو کردن و تشنه بودنِ دل. حالِ استمراری است و like آن را به اقیانوسِ خشک وصل می‌کند.",
-      "contextEn": "In “My heart is yearning like the ocean that's runnin' dry”, yearn is deep longing, a thirst. The continuous holds it, and like ties it to the dried ocean.",
-      "lineId": "line-20"
-    }
-  ],
-  "sentences": [
-    {
-      "id": "need-beside",
-      "text": "I need you by my side",
-      "translationFa": "نیاز دارم کنارم باشی",
-      "translationEn": "I need you here beside me",
-      "contextFa": "در «I need you by my side» جمله با need مستقیم مفعول می‌گیرد و بی‌واسطه حرف می‌زند: تو را کنارِ خودم می‌خواهم. همین ساختِ کوتاه، نیاز را بی‌پرده می‌گوید.",
-      "contextEn": "In “I need you by my side”, need takes its object directly and says it plainly: I want you beside me. The short frame leaves the need bare.",
-      "lineId": "line-12"
-    },
-    {
-      "id": "glad-found",
-      "text": "I'm so glad you found me",
-      "translationFa": "خیلی خوشحالم که پیدایم کردی",
-      "translationEn": "I am very pleased that you found me",
-      "contextFa": "در «I'm so glad you found me» صفتِ glad با بندِ you found me کامل می‌شود: خوشحالم که تو مرا پیدا کردی. found گذشتهٔ find است و اینجا پیدا کردنِ آدم در میانِ جمعیت معنا می‌دهد.",
-      "contextEn": "In “I'm so glad you found me”, glad is completed by the clause you found me. Found is the past of find, and here it means finding a person in the crowd.",
-      "lineId": "line-36"
-    },
-    {
-      "id": "cannot-explain",
-      "text": "I can't explain",
-      "translationFa": "نمی‌توانم توضیح بدهم",
-      "translationEn": "I cannot put it into an explanation",
-      "contextFa": "در «And I need you here, I can't explain» جمله دو نیمه دارد و نیمهٔ دوم با can't explain می‌گوید دلیلی برای این نیاز ندارد. can't برای همهٔ شخص‌ها یک شکل است و explain بی‌صرف می‌ماند.",
-      "contextEn": "In “And I need you here, I can't explain”, the second half says there is no reasoning behind the need. Can't keeps one form for every person and explain stays bare.",
-      "lineId": "line-40"
+      "id": "note-linking-when-i",
+      "kind": "pronunciation",
+      "titleFa": "چسبیدنِ کلمه‌ها در «feel me when I»",
+      "titleEn": "Linking in “feel me when I”",
+      "bodyFa": "در آهنگ: «Can you feel me when I think about you?». در گفتارِ روان، حرفِ پایانیِ feel به مِـِه می‌چسبد و when I نزدیک به «وِنای» شنیده می‌شود. این چسبیدن را linking می‌گویند و در آوازِ روان همه‌جا هست؛ معنی عوض نمی‌شود.",
+      "bodyEn": "In the song: “Can you feel me when I think about you?”. In fluent speech the final l of feel links to me, and when I sounds close to “wenn I”. This linking is everywhere in smooth singing; the meaning does not change.",
+      "lineIds": [
+        "line-3"
+      ]
     }
   ],
   "vocabularyTables": [
@@ -12823,23 +12819,6 @@
         "reasonEn": "§3: will plus base for promises and predictions — I'll survive, won't you …?"
       }
     ],
-    "idioms": [
-      {
-        "idiomId": "cant-help-it",
-        "reasonFa": "اصل ۴٫۱: اصطلاحِ رایجِ «اختیارش دستم نیست»، بیرون از آهنگ هم به کار می‌رود.",
-        "reasonEn": "§4.1: the common idiom 'I can't help it' — used far beyond this song."
-      },
-      {
-        "idiomId": "by-side",
-        "reasonFa": "اصل ۴٫۱: عبارتِ روزمرهٔ by my side برای همراهی و پشتیبانی.",
-        "reasonEn": "§4.1: the everyday phrase by my side for support and company."
-      },
-      {
-        "idiomId": "no-matter",
-        "reasonFa": "اصل ۴٫۱: الگوی no matter what در گفتار بسیار پرتکرار است.",
-        "reasonEn": "§4.1: no matter what is a very frequent spoken pattern."
-      }
-    ],
     "sentences": [
       {
         "sentenceId": "need-beside",
@@ -12850,6 +12829,21 @@
         "sentenceId": "glad-found",
         "reasonFa": "اصل ۴٫۲: الگوی I'm so glad you … قابل استفاده در تشکر و قدردانی.",
         "reasonEn": "§4.2: the pattern I'm so glad you … works for thanks and appreciation."
+      },
+      {
+        "sentenceId": "cant-help-it",
+        "reasonFa": "اصل ۴٫۱: اصطلاحِ رایجِ «اختیارش دستم نیست»، بیرون از آهنگ هم به کار می‌رود.",
+        "reasonEn": "§4.1: the common idiom 'I can't help it' — used far beyond this song."
+      },
+      {
+        "sentenceId": "by-side",
+        "reasonFa": "اصل ۴٫۱: عبارتِ روزمرهٔ by my side برای همراهی و پشتیبانی.",
+        "reasonEn": "§4.1: the everyday phrase by my side for support and company."
+      },
+      {
+        "sentenceId": "no-matter",
+        "reasonFa": "اصل ۴٫۱: الگوی no matter what در گفتار بسیار پرتکرار است.",
+        "reasonEn": "§4.1: no matter what is a very frequent spoken pattern."
       }
     ]
   },
@@ -15664,11 +15658,11 @@
             "en:can",
             "en:help"
           ],
-          "idiomIds": [
-            "cant-help-it"
-          ],
           "grammarIds": [
             "can-and-negation"
+          ],
+          "sentenceIds": [
+            "cant-help-it"
           ]
         },
         "checks": [
@@ -15733,7 +15727,7 @@
             "en:what",
             "en:do-verb"
           ],
-          "idiomIds": [
+          "sentenceIds": [
             "no-matter"
           ]
         },

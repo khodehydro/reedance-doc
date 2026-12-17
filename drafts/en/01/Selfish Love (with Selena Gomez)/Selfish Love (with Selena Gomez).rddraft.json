@@ -8,7 +8,7 @@
   "level": "B2",
   "createdAt": "2026-12-17T09:00:49Z",
   "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
-  "notes": "تولید تازه، غربال محتوا: مجاز، حسادت و میل به باهم‌بودنِ عاشقانه، بدون توصیفِ صریحِ جنسی یا بدن. ۳۷ سطرِ منبع به ۳۸ سطر تبدیل شد: Baby, از ادامهٔ اسپانیایی جدا شد. ۱۴ سطر language=es، ترجمه و توکن کامل، بدون lexemeId یا ارجاع آموزشی. نامِ هنرمند و آواها حفظ و بدون کارت‌اند، Baby خطابِ واقعی است و کارت دارد. داستان مستقل دربارهٔ همکاریِ خواهر و برادر است، crush در داستان دل‌باختگیِ گذشتهٔ برادر به یک زنِ مشتری است. related words نیازمند Android>=0.1.2، بسته منتشر نشده. سطحِ داستان B1 (ساده‌تر از B2 آهنگ)، جدولِ غیرفعلی صرفِ مستقلِ ساختگی نیست.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.؛ 2026-12-17: ارتقا طبق پرامپت‌های جدید — شنیداری/گفتن، gapFill و echo، translationFa سؤال‌های order، پوشش مهم‌ها، برگهٔ یادگیری هر خط.",
+  "authorNotes": "تولید تازه، غربال محتوا: مجاز، حسادت و میل به باهم‌بودنِ عاشقانه، بدون توصیفِ صریحِ جنسی یا بدن. ۳۷ سطرِ منبع به ۳۸ سطر تبدیل شد: Baby, از ادامهٔ اسپانیایی جدا شد. ۱۴ سطر language=es، ترجمه و توکن کامل، بدون lexemeId یا ارجاع آموزشی. نامِ هنرمند و آواها حفظ و بدون کارت‌اند، Baby خطابِ واقعی است و کارت دارد. داستان مستقل دربارهٔ همکاریِ خواهر و برادر است، crush در داستان دل‌باختگیِ گذشتهٔ برادر به یک زنِ مشتری است. related words نیازمند Android>=0.1.2، بسته منتشر نشده. سطحِ داستان B1 (ساده‌تر از B2 آهنگ)، جدولِ غیرفعلی صرفِ مستقلِ ساختگی نیست.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.؛ 2026-12-17: ارتقا طبق پرامپت‌های جدید — شنیداری/گفتن، gapFill و echo، translationFa سؤال‌های order، پوشش مهم‌ها، برگهٔ یادگیری هر خط.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from khodehydro/reedance-doc / reedance/en/01/Selfish Love (with Selena Gomez).txt",
@@ -3967,126 +3967,12 @@
           ]
         }
       ]
-    },
-    {
-      "id": "line-vocative-baby",
-      "conceptId": "en:line-vocative-baby",
-      "tagFa": "نکتهٔ معنایی",
-      "tagEn": "Meaning note",
-      "titleFa": "«Baby» در پایانِ بندِ اسپانیایی",
-      "titleEn": "Baby: affectionate address, not a subject",
-      "bodyFa": "در آهنگ: «Y te confieso que viéndolo / Baby, / me dan ganas de tenerte». کلمهٔ Baby خطابِ مستقیم است و به شنونده برمی‌گردد، نه به فاعلِ جمله. به همین دلیل در انگلیسی با ویرگول جدا می‌شود و فعلِ جمله را صرف نمی‌کند. در فارسی هم «عزیزم» تنها می‌آید و همین نقش را دارد. متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: “Y te confieso que viéndolo / Baby, / me dan ganas de tenerte”. Baby is direct address to the listener, not the subject of the sentence, which is why it is set off by commas and does not affect the verb. Persian “عزیزم” stands alone and does the same job. The performed text is left untouched.",
-      "lineIds": [
-        "line-4"
-      ],
-      "example": {
-        "text": "Thanks, my friend, for waiting.",
-        "translationFa": "دوستِ من، ممنون که منتظر ماندی.",
-        "translationEn": "Thanks, my friend, for waiting."
-      },
-      "takeawayFa": "خطاب را با فاعلِ جمله اشتباه نگیر.",
-      "takeawayEn": "Do not mistake a vocative for the subject.",
-      "check": {
-        "promptFa": "در این کاربرد چه تفاوتی مهم است؟",
-        "promptEn": "What distinction matters in this use?",
-        "answerFa": "خطاب را با فاعلِ جمله اشتباه نگیر.",
-        "answerEn": "Do not mistake a vocative for the subject."
-      }
-    },
-    {
-      "id": "line-vocal-refrain",
-      "conceptId": "en:line-vocal-refrain",
-      "tagFa": "نکتهٔ معنایی",
-      "tagEn": "Meaning note",
-      "titleFa": "«Yeah, yeah» و «Ayy»",
-      "titleEn": "Sung vocalizations and syllabic repetition",
-      "bodyFa": "در آهنگ: «Yeah, yeah» و «Ayy Yeah». این‌ها جمله نیستند. آواهای هم‌خوانی و ریتم‌اند و فاعل و فعل ندارند. در ترجمه هم به همان صدا نوشته می‌شوند: «آره، آره» و «اِی، آره»، نه «آوای هیجان». DJ Snake در سطرِ آخر نامِ تهیه‌کننده است و ترجمه نمی‌شود، فقط آوانگاری می‌شود. متنِ اجرا دست نمی‌خورد.",
-      "bodyEn": "In the song: “Yeah, yeah” and “Ayy Yeah”. These are not sentences; they are vocal and rhythmic fills with no subject or verb. They are translated as the sound itself, not glossed as a description of a sound. DJ Snake in the closing line is the producer's name: it is not translated, only transliterated. The performed text is left untouched.",
-      "lineIds": [
-        "line-15",
-        "line-17",
-        "line-18",
-        "line-32",
-        "line-34",
-        "line-35",
-        "line-37",
-        "line-38"
-      ],
-      "example": {
-        "text": "The audience sang a repeated vowel between the verses.",
-        "translationFa": "شنوندگان بینِ بندها آوایی کشیده را تکرار کردند.",
-        "translationEn": "The audience sang a repeated vowel between the verses."
-      },
-      "takeawayFa": "آوا را حفظ کن، اما برایش دستور یا لمّای ساختگی نساز.",
-      "takeawayEn": "Preserve the vocalization without inventing grammar or a lexeme.",
-      "check": {
-        "promptFa": "در این کاربرد چه تفاوتی مهم است؟",
-        "promptEn": "What distinction matters in this use?",
-        "answerFa": "آوا را حفظ کن، اما برایش دستور یا لمّای ساختگی نساز.",
-        "answerEn": "Preserve the vocalization without inventing grammar or a lexeme."
-      }
-    }
-  ],
-  "idioms": [
-    {
-      "id": "wonder",
-      "text": "get me thinking",
-      "translationFa": "مرا به فکر انداختن",
-      "translationEn": "cause me to wonder",
-      "contextFa": "در «Just a little crush, got me over here thinking» عبارت got me thinking یعنی ذهنم را درگیر کرد. thinking اینجا فکر کردنِ نگران‌وار است، نه حلِ مسئله.",
-      "contextEn": "In “Just a little crush, got me over here thinking”, got me thinking means it set her mind going. Thinking here is uneasy wondering, not problem-solving.",
-      "lineId": "line-6"
-    },
-    {
-      "id": "small",
-      "text": "a little crush",
-      "translationFa": "دل‌باختگیِ گذرا و کوچک",
-      "translationEn": "a small infatuation",
-      "contextFa": "در «Just a little crush» کلمهٔ crush دل‌باختگیِ کوچک و گذراست، نه عشق. a little و just هر دو کوچکش می‌کنند و همین کم‌گویی، ژستِ بی‌خیالی است. «یک خُردکردنِ کوچک» ترجمهٔ ریشه‌شناسانه است، نه معنا. در فارسی «یه دل‌باختگیِ کوچیک» همان را می‌گوید و «کراش» هم در گفتارِ جوان‌ها رایج است.",
-      "contextEn": "In “Just a little crush”, crush is a small passing infatuation, not love. A little and just both shrink it, and that understatement is the show of unconcern. Persian “یه دل‌باختگیِ کوچیک” is the match, and “کراش” is also common in casual speech.",
-      "lineId": "line-6"
-    },
-    {
-      "id": "excitement",
-      "text": "a little rush",
-      "translationFa": "موجِ کوچکی از هیجان",
-      "translationEn": "a small surge of excitement",
-      "contextFa": "در «I get just a little rush when you're over there thinking» کلمهٔ rush موجِ کوتاهِ هیجان است، مثل بالا رفتنِ ناگهانیِ ضربان. همان ریشهٔ rush hour و adrenalin rush است، نه هجومِ فیزیکی. a little آن را کوچک نگه می‌دارد: هیجانِ کم و کنترل‌شده. فارسی «یه موج کوچیک هیجان» همین تصویر را دارد.",
-      "contextEn": "In “I get just a little rush when you're over there thinking”, rush is a short surge of excitement, like a sudden lift in your pulse. It is the same rush as in rush hour or an adrenalin rush, not a physical charge. A little keeps it small and controlled. Persian “یه موج کوچیک هیجان” keeps the picture.",
-      "lineId": "line-23"
-    },
-    {
-      "id": "time",
-      "text": "all this time",
-      "translationFa": "پس از این همه مدت",
-      "translationEn": "after this long period",
-      "contextFa": "در «All this time and we still got that selfish love» عبارت all this time یعنی از همان اول تا همین حالا، و still می‌گوید همان وضع ادامه دارد.",
-      "contextEn": "In “All this time and we still got that selfish love”, all this time runs from the start until now, and still says it continues.",
-      "lineId": "line-11"
-    },
-    {
-      "id": "other",
-      "text": "somebody else",
-      "translationFa": "فردِ دیگری",
-      "translationEn": "another person",
-      "contextFa": "در «Does somebody else care, somebody else care?» عبارت somebody else یعنی فردِ دیگری جز من. else در انگلیسی همیشه پس از ضمیرِ نامعین می‌آید: somebody else، نه else somebody. پرسش دو بار پرسیده می‌شود و همین تکرار، تردیدِ بازیگوش را می‌سازد. فارسی «یکی دیگه» همان را می‌گوید و کوتاه است.",
-      "contextEn": "In “Does somebody else care, somebody else care?”, somebody else means another person besides me. Else always follows the indefinite pronoun in English: somebody else, never else somebody. The question comes twice, and that repetition is the playful doubt. Persian “یکی دیگه” is short and matches.",
-      "lineId": "line-7"
-    },
-    {
-      "id": "jealous",
-      "text": "make me jealous",
-      "translationFa": "حسادتم را برانگیختن",
-      "translationEn": "cause me to feel jealous",
-      "contextFa": "در «You like makin' me jealous» و «Tú quieres darme celos» هر دو یک چیز را می‌گویند: حسادت را در طرفِ مقابل بیدار کردن. در انگلیسی make + مفعول + صفت است و در اسپانیایی dar celos. حسادت اینجا بازی است، نه اتهام. در سطرِ «I like makin' you jealous» خودش می‌گوید هر دو از این کار خوششان می‌آید. فارسی «حسودت کنم» و «حسودیم رو دربیاری» همین بازی را نگه می‌دارد.",
-      "contextEn": "In “You like makin' me jealous” and “Tú quieres darme celos”, both say the same thing: stirring jealousy in the other. English uses make + object + adjective, Spanish uses dar celos. Jealousy here is a game, not an accusation — a few lines later she says they both enjoy it. Persian “حسودت کنم” and “حسودیم رو دربیاری” keep the play.",
-      "lineId": "line-12"
     }
   ],
   "sentences": [
     {
       "id": "sentence-1",
+      "kind": "sentence",
       "text": "You know we got trust",
       "translationFa": "می‌دانی به هم اعتماد داریم",
       "translationEn": "You know we trust each other.",
@@ -4096,6 +3982,7 @@
     },
     {
       "id": "sentence-2",
+      "kind": "sentence",
       "text": "All this time and we still got that selfish love",
       "translationFa": "بعد از این همه مدت هنوز این عشقِ خودخواهانه را داریم",
       "translationEn": "After all this time, we still have this selfish love.",
@@ -4105,12 +3992,127 @@
     },
     {
       "id": "sentence-3",
+      "kind": "sentence",
       "text": "Does somebody else care, somebody else care?",
       "translationFa": "آیا فردِ دیگری برایت اهمیت قائل است، فردِ دیگری؟",
       "translationEn": "Does someone else care about you, someone else?",
       "contextFa": "در «Does somebody else care, somebody else care?» پرسش این است که آیا کسِ دیگری برای تو مهم است. care برای کسی مهم بودن است، نه مراقبت کردن. does به‌خاطرِ somebody مفرد می‌آید و care بی‌صرف می‌ماند. جمله دو بار آمده و همین کشیدگی، رشکِ بازیگوش را نگه می‌دارد. فارسی «یکی دیگه برات مهمه؟» هم پرسش را دارد و هم لحن را.",
       "contextEn": "In “Does somebody else care, somebody else care?”, the question is whether someone else matters to you; care is about mattering, not caregiving. Does comes because somebody is singular, and care stays bare. The question comes twice and the drawn-out repetition holds the playful envy. Persian “یکی دیگه برات مهمه؟” keeps both.",
       "lineId": "line-7"
+    },
+    {
+      "id": "wonder",
+      "kind": "expression",
+      "text": "get me thinking",
+      "translationFa": "مرا به فکر انداختن",
+      "translationEn": "cause me to wonder",
+      "contextFa": "در «Just a little crush, got me over here thinking» عبارت got me thinking یعنی ذهنم را درگیر کرد. thinking اینجا فکر کردنِ نگران‌وار است، نه حلِ مسئله.",
+      "contextEn": "In “Just a little crush, got me over here thinking”, got me thinking means it set her mind going. Thinking here is uneasy wondering, not problem-solving.",
+      "lineId": "line-6"
+    },
+    {
+      "id": "small",
+      "kind": "expression",
+      "text": "a little crush",
+      "translationFa": "دل‌باختگیِ گذرا و کوچک",
+      "translationEn": "a small infatuation",
+      "contextFa": "در «Just a little crush» کلمهٔ crush دل‌باختگیِ کوچک و گذراست، نه عشق. a little و just هر دو کوچکش می‌کنند و همین کم‌گویی، ژستِ بی‌خیالی است. «یک خُردکردنِ کوچک» ترجمهٔ ریشه‌شناسانه است، نه معنا. در فارسی «یه دل‌باختگیِ کوچیک» همان را می‌گوید و «کراش» هم در گفتارِ جوان‌ها رایج است.",
+      "contextEn": "In “Just a little crush”, crush is a small passing infatuation, not love. A little and just both shrink it, and that understatement is the show of unconcern. Persian “یه دل‌باختگیِ کوچیک” is the match, and “کراش” is also common in casual speech.",
+      "lineId": "line-6"
+    },
+    {
+      "id": "excitement",
+      "kind": "expression",
+      "text": "a little rush",
+      "translationFa": "موجِ کوچکی از هیجان",
+      "translationEn": "a small surge of excitement",
+      "contextFa": "در «I get just a little rush when you're over there thinking» کلمهٔ rush موجِ کوتاهِ هیجان است، مثل بالا رفتنِ ناگهانیِ ضربان. همان ریشهٔ rush hour و adrenalin rush است، نه هجومِ فیزیکی. a little آن را کوچک نگه می‌دارد: هیجانِ کم و کنترل‌شده. فارسی «یه موج کوچیک هیجان» همین تصویر را دارد.",
+      "contextEn": "In “I get just a little rush when you're over there thinking”, rush is a short surge of excitement, like a sudden lift in your pulse. It is the same rush as in rush hour or an adrenalin rush, not a physical charge. A little keeps it small and controlled. Persian “یه موج کوچیک هیجان” keeps the picture.",
+      "lineId": "line-23"
+    },
+    {
+      "id": "time",
+      "kind": "expression",
+      "text": "all this time",
+      "translationFa": "پس از این همه مدت",
+      "translationEn": "after this long period",
+      "contextFa": "در «All this time and we still got that selfish love» عبارت all this time یعنی از همان اول تا همین حالا، و still می‌گوید همان وضع ادامه دارد.",
+      "contextEn": "In “All this time and we still got that selfish love”, all this time runs from the start until now, and still says it continues.",
+      "lineId": "line-11"
+    },
+    {
+      "id": "other",
+      "kind": "expression",
+      "text": "somebody else",
+      "translationFa": "فردِ دیگری",
+      "translationEn": "another person",
+      "contextFa": "در «Does somebody else care, somebody else care?» عبارت somebody else یعنی فردِ دیگری جز من. else در انگلیسی همیشه پس از ضمیرِ نامعین می‌آید: somebody else، نه else somebody. پرسش دو بار پرسیده می‌شود و همین تکرار، تردیدِ بازیگوش را می‌سازد. فارسی «یکی دیگه» همان را می‌گوید و کوتاه است.",
+      "contextEn": "In “Does somebody else care, somebody else care?”, somebody else means another person besides me. Else always follows the indefinite pronoun in English: somebody else, never else somebody. The question comes twice, and that repetition is the playful doubt. Persian “یکی دیگه” is short and matches.",
+      "lineId": "line-7"
+    },
+    {
+      "id": "jealous",
+      "kind": "sentence",
+      "text": "make me jealous",
+      "translationFa": "حسادتم را برانگیختن",
+      "translationEn": "cause me to feel jealous",
+      "contextFa": "در «You like makin' me jealous» و «Tú quieres darme celos» هر دو یک چیز را می‌گویند: حسادت را در طرفِ مقابل بیدار کردن. در انگلیسی make + مفعول + صفت است و در اسپانیایی dar celos. حسادت اینجا بازی است، نه اتهام. در سطرِ «I like makin' you jealous» خودش می‌گوید هر دو از این کار خوششان می‌آید. فارسی «حسودت کنم» و «حسودیم رو دربیاری» همین بازی را نگه می‌دارد.",
+      "contextEn": "In “You like makin' me jealous” and “Tú quieres darme celos”, both say the same thing: stirring jealousy in the other. English uses make + object + adjective, Spanish uses dar celos. Jealousy here is a game, not an accusation — a few lines later she says they both enjoy it. Persian “حسودت کنم” and “حسودیم رو دربیاری” keep the play.",
+      "lineId": "line-12"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-vocative-baby",
+      "kind": "usage",
+      "titleFa": "Baby به‌عنوان خطاب",
+      "titleEn": "Baby as a form of address",
+      "bodyFa": "در آهنگ: «Baby,» تنها در میان سطرها می‌آید. این کلمه شنونده را صدا می‌زند، نه فاعلِ جملهٔ قبل را؛ پس فعلی با آن صرف نمی‌شود و در فارسی هم «عزیزم» تنها می‌آید. متنِ اجرا دست نمی‌خورد.",
+      "bodyEn": "In the song, “Baby,” stands between lines. It addresses the listener, not the subject of the previous line, so no verb agrees with it; Persian “عزیزم” stands alone the same way.",
+      "lineIds": [
+        "line-4"
+      ]
+    },
+    {
+      "id": "note-vocal-refrain",
+      "kind": "listening",
+      "titleFa": "«Yeah, yeah» و «Ayy»",
+      "titleEn": "“Yeah, yeah” and “Ayy”",
+      "bodyFa": "در آهنگ: «Yeah, yeah» و «Ayy Yeah». این‌ها جمله نیستند؛ آواهای ریتمیکِ هم‌خوانی‌اند و فاعل و فعل ندارند. در ترجمه همان صدا می‌ماند: «آره، آره» و «اِی». چیزی حذف نشده که بخواهد کامل شود.",
+      "bodyEn": "In the song: “Yeah, yeah” and “Ayy Yeah”. These are rhythmic chorus sounds, not sentences; they have no subject or verb. The translation keeps the sound itself.",
+      "lineIds": [
+        "line-15",
+        "line-17",
+        "line-18",
+        "line-32",
+        "line-34",
+        "line-35",
+        "line-37",
+        "line-38"
+      ]
+    },
+    {
+      "id": "note-makin-g",
+      "kind": "colloquial",
+      "titleFa": "makin' بدونِ g پایانی",
+      "titleEn": "makin' without the final g",
+      "bodyFa": "در آهنگ: «You like makin' me jealous». g پایانِ makin' در گفتارِ روان شنیده نمی‌شود؛ همان making است. این شکل فقط در متنِ ترانه می‌آید و در نوشتهٔ رسمی -ing کامل است.",
+      "bodyEn": "In the song: “You like makin' me jealous”. The final g of makin' drops in fluent speech; it is making. The spelling belongs to lyrics; formal writing keeps full -ing.",
+      "lineIds": [
+        "line-12",
+        "line-29"
+      ]
+    },
+    {
+      "id": "note-youre-sound",
+      "kind": "colloquial",
+      "titleFa": "کوتاهِ you're در تلفظِ سریع",
+      "titleEn": "The short you're in fast speech",
+      "bodyFa": "در آهنگ: «I get just a little rush when you're over there thinking». کوتاهِ you're همان you are است و در گفتارِ سریع به یک هجا می‌رسد: «چِر». در نوشتهٔ رسمی you are کامل می‌آید.",
+      "bodyEn": "In the song: “when you're over there thinking”. The short you're is you are and can reduce to almost one syllable in fast speech. Formal writing uses full you are.",
+      "lineIds": [
+        "line-23"
+      ]
     }
   ],
   "vocabularyTables": [
@@ -6106,23 +6108,6 @@
         "reasonEn": "§3: like plus -ing versus make plus object plus adjective."
       }
     ],
-    "idioms": [
-      {
-        "idiomId": "other",
-        "reasonFa": "اصل ۴٫۱: somebody else ترکیبِ پرکاربردِ گفتار برای «یک نفر دیگر».",
-        "reasonEn": "§4.1: somebody else — a very common spoken combination."
-      },
-      {
-        "idiomId": "small",
-        "reasonFa": "اصل ۴٫۱: a little crush عبارتِ روزمره و قابلِ استفاده.",
-        "reasonEn": "§4.1: a little crush — an everyday, usable phrase."
-      },
-      {
-        "idiomId": "time",
-        "reasonFa": "اصل ۴٫۱: all this time عبارتی رایج برای «بعد از این همه مدت».",
-        "reasonEn": "§4.1: all this time — the common phrase for 'after all this while'."
-      }
-    ],
     "sentences": [
       {
         "sentenceId": "sentence-1",
@@ -6133,6 +6118,21 @@
         "sentenceId": "sentence-3",
         "reasonFa": "اصل ۴٫۲: Does somebody else care پرسشِ boolean که کاربر عیناً می‌پرسد.",
         "reasonEn": "§4.2: Does somebody else care — a yes/no question learners actually ask."
+      },
+      {
+        "sentenceId": "other",
+        "reasonFa": "اصل ۴٫۱: somebody else ترکیبِ پرکاربردِ گفتار برای «یک نفر دیگر».",
+        "reasonEn": "§4.1: somebody else — a very common spoken combination."
+      },
+      {
+        "sentenceId": "small",
+        "reasonFa": "اصل ۴٫۱: a little crush عبارتِ روزمره و قابلِ استفاده.",
+        "reasonEn": "§4.1: a little crush — an everyday, usable phrase."
+      },
+      {
+        "sentenceId": "time",
+        "reasonFa": "اصل ۴٫۱: all this time عبارتی رایج برای «بعد از این همه مدت».",
+        "reasonEn": "§4.1: all this time — the common phrase for 'after all this while'."
       }
     ]
   },
@@ -8402,7 +8402,7 @@
             "causative",
             "got"
           ],
-          "idiomIds": [
+          "sentenceIds": [
             "wonder"
           ]
         },

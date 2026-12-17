@@ -8,7 +8,7 @@
   "level": "B2",
   "createdAt": "2026-12-17T09:00:49Z",
   "generator": "Arena Reedance content agent 4.0 — line learning sheet migration",
-  "notes": "منبع: مخزن فعلی، پوشهٔ en/01، نام خواننده از دستور کار و پوشه استنباط شد. همهٔ ۴۴ سطر اجراشوندهٔ فایل، با حفظ ترتیب و تکرار، آمده‌اند. سطر زبان دیگر وجود ندارد. املای Everyday در سطر خام بدون ادعای تطبیق با منبع رسمی حفظ شده، تفاوت every day/everyday در گرامر توضیح داده شده است. mouth's یعنی mouth is. دو سطرِ پیاپی یک ساخت ناقص شعری با there is فهمیده‌شده می‌سازند، و دو جفت سطرِ پیاپیِ دیگر هر کدام دو نیمهٔ یک جمله‌اند. before igniting مفعولِ فهمیده‌شده دارد، بازسازی‌های معیار فقط آموزشی‌اند. fall from grace و chasing our lies خوانش بافتی دارند، تطبیق شنیداری و تأیید نهایی تکرارها به اپراتور استودیو واگذار می‌شود. سطح داستان A2 است، چند واژهٔ دشوار نمایشگاه عمداً از واژه‌های آهنگ‌اند. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.؛ 2026-12-17: ارتقا طبق پرامپت‌های جدید — شنیداری/گفتن، gapFill و echo، translationFa سؤال‌های order، پوشش مهم‌ها، برگهٔ یادگیری هر خط.",
+  "authorNotes": "منبع: مخزن فعلی، پوشهٔ en/01، نام خواننده از دستور کار و پوشه استنباط شد. همهٔ ۴۴ سطر اجراشوندهٔ فایل، با حفظ ترتیب و تکرار، آمده‌اند. سطر زبان دیگر وجود ندارد. املای Everyday در سطر خام بدون ادعای تطبیق با منبع رسمی حفظ شده، تفاوت every day/everyday در گرامر توضیح داده شده است. mouth's یعنی mouth is. دو سطرِ پیاپی یک ساخت ناقص شعری با there is فهمیده‌شده می‌سازند، و دو جفت سطرِ پیاپیِ دیگر هر کدام دو نیمهٔ یک جمله‌اند. before igniting مفعولِ فهمیده‌شده دارد، بازسازی‌های معیار فقط آموزشی‌اند. fall from grace و chasing our lies خوانش بافتی دارند، تطبیق شنیداری و تأیید نهایی تکرارها به اپراتور استودیو واگذار می‌شود. سطح داستان A2 است، چند واژهٔ دشوار نمایشگاه عمداً از واژه‌های آهنگ‌اند. حقوق لیریک تأیید نشده است.\nMigrated 2026-11-27 — contextual synonyms/antonyms and two related-word questions; existing song, language, line and lexeme identities preserved; grammar audio links extended to exact repeated lines and foreign-line exclusions rechecked.\nmigrated 2026-11 — line learning sheet: contextual grammar lineIds, all normalized repeats (max 50), earliest phrase anchors; existing synonyms/antonyms, word IDs, lines and story preserved.؛ 2026-12-17: ارتقا طبق پرامپت‌های جدید — شنیداری/گفتن، gapFill و echo، translationFa سؤال‌های order، پوشش مهم‌ها، برگهٔ یادگیری هر خط.",
   "sources": {
     "lyrics": {
       "description": "Raw lyrics from https://github.com/khodehydro/reedance-doc / reedance/en/01/Kill Em With Kindness.txt",
@@ -5271,85 +5271,6 @@
       ]
     },
     {
-      "id": "metaphor-kindness",
-      "conceptId": "en:metaphor-kindness",
-      "tagFa": "نکتهٔ معنایی",
-      "tagEn": "Meaning note",
-      "titleFa": "«Kill 'em with kindness»",
-      "titleEn": "Disarming hostility, not harming people",
-      "bodyFa": "در «Kill 'em with kindness» و «Kill 'em, kill 'em, kill 'em with kindness» عبارت یک اصطلاح است: با آن‌قدر مهربانی جواب بده که دشمنیِ طرف بی‌اثر شود. ترجمهٔ لفظی «با مهربانی بکششون» در فارسی هم همین اصطلاح است و همان را نگه می‌داریم. آهنگ در بقیهٔ سطرها همین را باز می‌کند: weapons، bullets، gun و war همه ابزارهای دعوایند که زمین گذاشته می‌شوند. kill اینجا کشتنِ واقعی نیست. خنثی کردنِ خصومت است.",
-      "bodyEn": "“Kill 'em with kindness” and “Kill 'em, kill 'em, kill 'em with kindness” use a fixed idiom: answer with so much kindness that the hostility dies. The literal Persian “با مهربانی بکششون” is the same idiom, so it stays. The rest of the song unpacks it: weapons, bullets, gun and war are the tools of the fight being put down. Kill here is not literal killing; it is disarming hostility.",
-      "example": {
-        "text": "She answered the unfair review with patience and kindness.",
-        "translationFa": "او با صبر و مهربانی به نقد ناعادلانه پاسخ داد.",
-        "translationEn": "She answered the unfair review with patience and kindness."
-      },
-      "lineIds": [
-        "line-4",
-        "line-5",
-        "line-6",
-        "line-7",
-        "line-8",
-        "line-9",
-        "line-16",
-        "line-17",
-        "line-18",
-        "line-19",
-        "line-20",
-        "line-22",
-        "line-23",
-        "line-24",
-        "line-25",
-        "line-26",
-        "line-30",
-        "line-31",
-        "line-32",
-        "line-33",
-        "line-34",
-        "line-36",
-        "line-37",
-        "line-38",
-        "line-39",
-        "line-40"
-      ],
-      "takeawayFa": "استعارهٔ جنگ را به دستورِ خشونت تبدیل نکن.",
-      "takeawayEn": "Do not read the conflict metaphor as a violent instruction.",
-      "check": {
-        "promptFa": "آیا kill در این اصطلاح معنای تحت‌اللفظی دارد؟",
-        "promptEn": "Is kill literal in this idiom?",
-        "answerFa": "خیر، منظور بی‌اثر کردن دشمنی با مهربانی است.",
-        "answerEn": "No; it means disarming hostility through kindness."
-      }
-    },
-    {
-      "id": "meaning-integrity",
-      "conceptId": "en:meaning-integrity",
-      "tagFa": "نکتهٔ معنایی",
-      "tagEn": "Meaning note",
-      "titleFa": "«fall from grace» و «chasing our lies»",
-      "titleEn": "Grace, lies and inner erosion",
-      "bodyFa": "در «We don’t have to fall from grace» عبارت fall from grace یعنی از چشم افتادن و آبرو از دست دادن. دعوت آهنگ این است که در برابر زشتیِ دنیا خودمان بدرفتار نشویم. در «Chasing our lies» هم دنبالِ دروغ‌های خودمان دویدن تصویرِ توجیه‌های تکراری است: با دروغ از خودمان دفاع می‌کنیم و همین ما را می‌فرساید. در «Everyday a small piece of you dies» نتیجهٔ همین فرسایش است. فارسی «از چشم بیفتیم» و «دنبال دروغ‌های خودمون» همین زنجیره را نگه می‌دارند.",
-      "bodyEn": "In “We don’t have to fall from grace”, fall from grace means losing standing and dignity; the song asks us not to become cruel back at a cruel world. In “Chasing our lies”, running after our own lies pictures the excuses we keep telling, defending ourselves with untruths and wearing ourselves down. “Everyday a small piece of you dies” is the cost. Persian “از چشم بیفتیم” and “دنبال دروغ‌های خودمون” hold the chain together.",
-      "example": {
-        "text": "The endless arguments slowly wore down her confidence.",
-        "translationFa": "بحث‌های بی‌پایان کم‌کم اعتمادبه‌نفسش را فرسوده کرد.",
-        "translationEn": "The endless arguments slowly wore down her confidence."
-      },
-      "lineIds": [
-        "line-3",
-        "line-12",
-        "line-13"
-      ],
-      "takeawayFa": "معنای اصطلاح ثابت را از تصویرسازیِ ویژهٔ این متن جدا کن.",
-      "takeawayEn": "Separate established idioms from context-specific imagery.",
-      "check": {
-        "promptFa": "در «Everyday a small piece of you dies» چه چیزی تحلیل می‌رود؟",
-        "promptEn": "In “Everyday a small piece of you dies”, what fades?",
-        "answerFa": "بخشی از احساس و وجود درونی، نه لزوماً جسم.",
-        "answerEn": "Part of one's inner self, not necessarily the physical body."
-      }
-    },
-    {
       "id": "phrasal-particles",
       "conceptId": "en:phrasal-particles",
       "tagFa": "فعل عبارتی",
@@ -5428,119 +5349,10 @@
       ]
     }
   ],
-  "idioms": [
-    {
-      "id": "kill-with-kindness",
-      "text": "Kill 'em with kindness",
-      "translationFa": "با مهربانی بدرفتاری‌شان را خنثی کن",
-      "translationEn": "Disarm their hostility by being kind",
-      "lineId": "line-5",
-      "contextFa": "در «Kill 'em with kindness» عبارت یک اصطلاح است: آن‌قدر مهربان باش که خصومتِ طرف بی‌اثر شود. kill کشتنِ واقعی نیست و 'em همان them است.",
-      "contextEn": "In “Kill 'em with kindness”, the phrase is an idiom: be so kind that the hostility dies. Kill is not literal and 'em is them."
-    },
-    {
-      "id": "fall-from-grace",
-      "text": "fall from grace",
-      "translationFa": "از چشم افتادن و آبرو از دست دادن",
-      "translationEn": "lose favor or standing; here, lose one’s integrity",
-      "lineId": "line-3",
-      "contextFa": "در «We don’t have to fall from grace» عبارت fall from grace یعنی از چشم افتادن و آبرو از دست دادن. grace اینجا موقعیتِ محترم است، نه لطفِ الهی.",
-      "contextEn": "In “We don’t have to fall from grace”, fall from grace means losing standing and respect. Grace here is standing, not divine favour."
-    },
-    {
-      "id": "put-down-weapons",
-      "text": "Put down the weapons",
-      "translationFa": "سلاح‌ها و ابزارهای آسیب‌زدن را کنار بگذار",
-      "translationEn": "lay aside weapons; here, stop hostile behavior",
-      "lineId": "line-4",
-      "contextFa": "در «Put down the weapons you fight with» فعلِ عبارتیِ put down یعنی زمین گذاشتن. weapons در این آهنگ استعارهٔ تندی و دعواست، نه سلاحِ واقعی.",
-      "contextEn": "In “Put down the weapons you fight with”, put down means to set something down. Weapons here stand for sharp words and fighting, not real arms."
-    },
-    {
-      "id": "go-ahead",
-      "text": "Go ahead",
-      "translationFa": "برو جلو، شروع کن",
-      "translationEn": "go on; proceed",
-      "lineId": "line-10",
-      "contextFa": "در «Go ahead, go ahead, go ahead now» عبارت go ahead یعنی برو جلو و انجامش بده، با لحنِ تشویق. تکرارش تأکید می‌آورد، نه سه فرمانِ جدا.",
-      "contextEn": "In “Go ahead, go ahead, go ahead now”, go ahead means go on and do it, as encouragement. Repeating it is emphasis, not three separate orders."
-    },
-    {
-      "id": "run-out-of-time",
-      "text": "running out of time",
-      "translationFa": "وقت کم آوردن، فرصت رو به تموم شدن",
-      "translationEn": "having less and less time left",
-      "lineId": "line-11",
-      "contextFa": "در «We’re running out of time» عبارت run out of یعنی ته کشیدنِ چیزی. حالِ استمراری می‌گوید فرصت همین حالا دارد تمام می‌شود، نه این‌که تمام شده.",
-      "contextEn": "In “We’re running out of time”, run out of is to exhaust a supply. The continuous says the time is draining right now, not that it is gone."
-    },
-    {
-      "id": "chase-lies",
-      "text": "Chasing our lies",
-      "translationFa": "دنبال دروغ‌های خودمان افتادن و ادامه دادنشان",
-      "translationEn": "continuing to pursue our own falsehoods",
-      "lineId": "line-12",
-      "contextFa": "در «Chasing our lies» فعلِ chase یعنی دنبال کردن و تصویرش دویدن پشتِ چیزی است. lies جمع است و به دروغ‌های خودمان برمی‌گردد: توجیه‌هایی که خودمان می‌سازیم.",
-      "contextEn": "In “Chasing our lies”, chase is running after something. Lies is plural and points at our own excuses, the ones we make ourselves."
-    },
-    {
-      "id": "piece-dies",
-      "text": "a small piece of you dies",
-      "translationFa": "ذره‌ای از وجود درونی‌ات تحلیل می‌رود",
-      "translationEn": "a little of your inner self fades away",
-      "lineId": "line-13",
-      "contextFa": "در «Everyday a small piece of you dies» قطعهٔ کوچکی از تو هر روز می‌میرد: تصویرِ فرسایشِ تدریجی. a piece of you یعنی بخشی از وجودت، نه جسم.",
-      "contextEn": "In “Everyday a small piece of you dies”, a small piece dies each day: gradual wearing away. A piece of you is part of who you are, not the body."
-    },
-    {
-      "id": "willing-to",
-      "text": "willing to fight",
-      "translationFa": "حاضر بودن به جنگیدن یا دعوا کردن",
-      "translationEn": "prepared to fight or argue",
-      "lineId": "line-15",
-      "contextFa": "در «You’re willing to fight, to be right» عبارت be willing to یعنی حاضر بودن به کاری، با رضایتِ خودت. willing صفت است، نه فعلِ استمراری. to be right هدفِ دعوا را می‌گوید.",
-      "contextEn": "In “You’re willing to fight, to be right”, be willing to means being ready to do something of your own accord. Willing is an adjective, not a continuous verb, and to be right gives the aim."
-    },
-    {
-      "id": "lies-bullets",
-      "text": "Your lies are bullets",
-      "translationFa": "دروغ‌هایت مانند گلوله آسیب می‌زنند",
-      "translationEn": "your lies hurt people like bullets",
-      "lineId": "line-16",
-      "contextFa": "در «Your lies are bullets» دروغ به گلوله تشبیه شده است: چیزی کوچک که زخم می‌زند. جمعِ bullets با جمعِ lies جفت شده و همین تقارن، ضربه را می‌سازد.",
-      "contextEn": "In “Your lies are bullets”, lies are compared to bullets: small things that wound. The plural bullets answers the plural lies, and the pairing is the punch."
-    },
-    {
-      "id": "mouth-gun",
-      "text": "Your mouth's a gun",
-      "translationFa": "دهانت وسیلهٔ آسیب‌زدن به دیگران شده",
-      "translationEn": "your words act like a weapon",
-      "lineId": "line-17",
-      "contextFa": "در «Your mouth's a gun» دهان به تفنگ تشبیه شده است و ’s کوتاه‌شدهٔ is است، نه مالکیت. تصویر ادامهٔ گلوله‌ها است: هرچه می‌گویی شلیک است.",
-      "contextEn": "In “Your mouth's a gun”, the mouth is compared to a gun and ’s is is, not possession. The image continues the bullets: whatever you say is a shot."
-    },
-    {
-      "id": "in-anger",
-      "text": "in anger",
-      "translationFa": "از روی عصبانیت",
-      "translationEn": "out of anger; while angry",
-      "lineId": "line-18",
-      "contextFa": "در «And no war in anger» حرفِ اضافهٔ in حالت را می‌گوید: جنگی که از خشم بپا شده. anger اسم است و in anger یعنی در حالِ خشم، نه با خشم به‌عنوان ابزار.",
-      "contextEn": "In “And no war in anger”, in marks the state: a war started out of anger. Anger is a noun, and in anger means while angry."
-    },
-    {
-      "id": "put-out-fire",
-      "text": "Put out the fire",
-      "translationFa": "آتیشِ دعوا رو خاموش کن، تنش رو بخوابون",
-      "translationEn": "extinguish the fire; here, calm the conflict",
-      "lineId": "line-20",
-      "contextFa": "در «Put out the fire before igniting» فعلِ عبارتیِ put out یعنی خاموش کردنِ آتش. تصویر این است: پیش از آن‌که چیزی شعله بگیرد، خاموشش کن. یعنی دعوا را قبل از شروع بخوابان.",
-      "contextEn": "In “Put out the fire before igniting”, put out means to extinguish. The picture: put it out before it catches, which means stopping the fight before it starts."
-    }
-  ],
   "sentences": [
     {
       "id": "you-know-it",
+      "kind": "sentence",
       "text": "You know it",
       "translationFa": "خودت می‌دانی",
       "translationEn": "You are already aware of it.",
@@ -5550,6 +5362,7 @@
     },
     {
       "id": "willing-pattern",
+      "kind": "sentence",
       "text": "You’re willing to fight",
       "translationFa": "حاضری بجنگی یا دعوا کنی",
       "translationEn": "You are prepared to argue or fight.",
@@ -5559,6 +5372,7 @@
     },
     {
       "id": "time-warning",
+      "kind": "sentence",
       "text": "We’re running out of time",
       "translationFa": "وقتمان دارد تمام می‌شود",
       "translationEn": "We have very little time left.",
@@ -5568,12 +5382,197 @@
     },
     {
       "id": "next-time-clause",
+      "kind": "sentence",
       "text": "Next time you’re fighting",
       "translationFa": "دفعهٔ بعد که دعوا می‌کنی",
       "translationEn": "On the next occasion when you are arguing.",
       "contextFa": "در «Next time you’re fighting» عبارت next time یک قیدِ زمانی است و بندِ بعدش بدون when می‌آید. این بند به‌تنهایی کامل نیست و به توصیهٔ سطرِ قبل وصل می‌شود.",
       "contextEn": "In “Next time you’re fighting”, next time is a time adverbial and the clause follows without when. It is not complete alone and hooks onto the advice in the line before.",
       "lineId": "line-21"
+    },
+    {
+      "id": "kill-with-kindness",
+      "kind": "idiom",
+      "text": "Kill 'em with kindness",
+      "translationFa": "با مهربانی بدرفتاری‌شان را خنثی کن",
+      "translationEn": "Disarm their hostility by being kind",
+      "contextFa": "در «Kill 'em with kindness» عبارت یک اصطلاح است: آن‌قدر مهربان باش که خصومتِ طرف بی‌اثر شود. kill کشتنِ واقعی نیست و 'em همان them است.",
+      "contextEn": "In “Kill 'em with kindness”, the phrase is an idiom: be so kind that the hostility dies. Kill is not literal and 'em is them.",
+      "lineId": "line-5"
+    },
+    {
+      "id": "fall-from-grace",
+      "kind": "idiom",
+      "text": "fall from grace",
+      "translationFa": "از چشم افتادن و آبرو از دست دادن",
+      "translationEn": "lose favor or standing; here, lose one’s integrity",
+      "contextFa": "در «We don’t have to fall from grace» عبارت fall from grace یعنی از چشم افتادن و آبرو از دست دادن. grace اینجا موقعیتِ محترم است، نه لطفِ الهی.",
+      "contextEn": "In “We don’t have to fall from grace”, fall from grace means losing standing and respect. Grace here is standing, not divine favour.",
+      "lineId": "line-3"
+    },
+    {
+      "id": "put-down-weapons",
+      "kind": "phrasalVerb",
+      "text": "Put down the weapons",
+      "translationFa": "سلاح‌ها و ابزارهای آسیب‌زدن را کنار بگذار",
+      "translationEn": "lay aside weapons; here, stop hostile behavior",
+      "contextFa": "در «Put down the weapons you fight with» فعلِ عبارتیِ put down یعنی زمین گذاشتن. weapons در این آهنگ استعارهٔ تندی و دعواست، نه سلاحِ واقعی.",
+      "contextEn": "In “Put down the weapons you fight with”, put down means to set something down. Weapons here stand for sharp words and fighting, not real arms.",
+      "lineId": "line-4"
+    },
+    {
+      "id": "go-ahead",
+      "kind": "expression",
+      "text": "Go ahead",
+      "translationFa": "برو جلو، شروع کن",
+      "translationEn": "go on; proceed",
+      "contextFa": "در «Go ahead, go ahead, go ahead now» عبارت go ahead یعنی برو جلو و انجامش بده، با لحنِ تشویق. تکرارش تأکید می‌آورد، نه سه فرمانِ جدا.",
+      "contextEn": "In “Go ahead, go ahead, go ahead now”, go ahead means go on and do it, as encouragement. Repeating it is emphasis, not three separate orders.",
+      "lineId": "line-10"
+    },
+    {
+      "id": "run-out-of-time",
+      "kind": "phrasalVerb",
+      "text": "running out of time",
+      "translationFa": "وقت کم آوردن، فرصت رو به تموم شدن",
+      "translationEn": "having less and less time left",
+      "contextFa": "در «We’re running out of time» عبارت run out of یعنی ته کشیدنِ چیزی. حالِ استمراری می‌گوید فرصت همین حالا دارد تمام می‌شود، نه این‌که تمام شده.",
+      "contextEn": "In “We’re running out of time”, run out of is to exhaust a supply. The continuous says the time is draining right now, not that it is gone.",
+      "lineId": "line-11"
+    },
+    {
+      "id": "chase-lies",
+      "kind": "expression",
+      "text": "Chasing our lies",
+      "translationFa": "دنبال دروغ‌های خودمان افتادن و ادامه دادنشان",
+      "translationEn": "continuing to pursue our own falsehoods",
+      "contextFa": "در «Chasing our lies» فعلِ chase یعنی دنبال کردن و تصویرش دویدن پشتِ چیزی است. lies جمع است و به دروغ‌های خودمان برمی‌گردد: توجیه‌هایی که خودمان می‌سازیم.",
+      "contextEn": "In “Chasing our lies”, chase is running after something. Lies is plural and points at our own excuses, the ones we make ourselves.",
+      "lineId": "line-12"
+    },
+    {
+      "id": "piece-dies",
+      "kind": "sentence",
+      "text": "a small piece of you dies",
+      "translationFa": "ذره‌ای از وجود درونی‌ات تحلیل می‌رود",
+      "translationEn": "a little of your inner self fades away",
+      "contextFa": "در «Everyday a small piece of you dies» قطعهٔ کوچکی از تو هر روز می‌میرد: تصویرِ فرسایشِ تدریجی. a piece of you یعنی بخشی از وجودت، نه جسم.",
+      "contextEn": "In “Everyday a small piece of you dies”, a small piece dies each day: gradual wearing away. A piece of you is part of who you are, not the body.",
+      "lineId": "line-13"
+    },
+    {
+      "id": "willing-to",
+      "kind": "expression",
+      "text": "willing to fight",
+      "translationFa": "حاضر بودن به جنگیدن یا دعوا کردن",
+      "translationEn": "prepared to fight or argue",
+      "contextFa": "در «You’re willing to fight, to be right» عبارت be willing to یعنی حاضر بودن به کاری، با رضایتِ خودت. willing صفت است، نه فعلِ استمراری. to be right هدفِ دعوا را می‌گوید.",
+      "contextEn": "In “You’re willing to fight, to be right”, be willing to means being ready to do something of your own accord. Willing is an adjective, not a continuous verb, and to be right gives the aim.",
+      "lineId": "line-15"
+    },
+    {
+      "id": "lies-bullets",
+      "kind": "idiom",
+      "text": "Your lies are bullets",
+      "translationFa": "دروغ‌هایت مانند گلوله آسیب می‌زنند",
+      "translationEn": "your lies hurt people like bullets",
+      "contextFa": "در «Your lies are bullets» دروغ به گلوله تشبیه شده است: چیزی کوچک که زخم می‌زند. جمعِ bullets با جمعِ lies جفت شده و همین تقارن، ضربه را می‌سازد.",
+      "contextEn": "In “Your lies are bullets”, lies are compared to bullets: small things that wound. The plural bullets answers the plural lies, and the pairing is the punch.",
+      "lineId": "line-16"
+    },
+    {
+      "id": "mouth-gun",
+      "kind": "idiom",
+      "text": "Your mouth's a gun",
+      "translationFa": "دهانت وسیلهٔ آسیب‌زدن به دیگران شده",
+      "translationEn": "your words act like a weapon",
+      "contextFa": "در «Your mouth's a gun» دهان به تفنگ تشبیه شده است و ’s کوتاه‌شدهٔ is است، نه مالکیت. تصویر ادامهٔ گلوله‌ها است: هرچه می‌گویی شلیک است.",
+      "contextEn": "In “Your mouth's a gun”, the mouth is compared to a gun and ’s is is, not possession. The image continues the bullets: whatever you say is a shot.",
+      "lineId": "line-17"
+    },
+    {
+      "id": "in-anger",
+      "kind": "expression",
+      "text": "in anger",
+      "translationFa": "از روی عصبانیت",
+      "translationEn": "out of anger; while angry",
+      "contextFa": "در «And no war in anger» حرفِ اضافهٔ in حالت را می‌گوید: جنگی که از خشم بپا شده. anger اسم است و in anger یعنی در حالِ خشم، نه با خشم به‌عنوان ابزار.",
+      "contextEn": "In “And no war in anger”, in marks the state: a war started out of anger. Anger is a noun, and in anger means while angry.",
+      "lineId": "line-18"
+    },
+    {
+      "id": "put-out-fire",
+      "kind": "phrasalVerb",
+      "text": "Put out the fire",
+      "translationFa": "آتیشِ دعوا رو خاموش کن، تنش رو بخوابون",
+      "translationEn": "extinguish the fire; here, calm the conflict",
+      "contextFa": "در «Put out the fire before igniting» فعلِ عبارتیِ put out یعنی خاموش کردنِ آتش. تصویر این است: پیش از آن‌که چیزی شعله بگیرد، خاموشش کن. یعنی دعوا را قبل از شروع بخوابان.",
+      "contextEn": "In “Put out the fire before igniting”, put out means to extinguish. The picture: put it out before it catches, which means stopping the fight before it starts.",
+      "lineId": "line-20"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-em-colloquial",
+      "kind": "colloquial",
+      "titleFa": "کوتاهِ ’em همان them است",
+      "titleEn": "The short ’em is them",
+      "bodyFa": "در آهنگ: «Kill 'em with kindness». کوتاهِ ’em همان them است و در گفتارِ سریعِ آمریکایی به‌جایش می‌آید. در نوشتهٔ رسمی them کامل می‌آید؛ آپاستروف فقط نشانِ حذفِ صداست.",
+      "bodyEn": "In the song: “Kill 'em with kindness”. The short ’em is them, used in fast American speech. Formal writing uses full them; the apostrophe only marks the dropped sound.",
+      "lineIds": [
+        "line-5",
+        "line-6",
+        "line-7",
+        "line-8",
+        "line-9",
+        "line-22",
+        "line-23",
+        "line-24",
+        "line-25",
+        "line-26",
+        "line-36",
+        "line-37",
+        "line-38",
+        "line-39",
+        "line-40"
+      ]
+    },
+    {
+      "id": "note-mouths-is",
+      "kind": "mistake",
+      "titleFa": "این ’s یعنی is، نه ملکیت",
+      "titleEn": "This ’s means is, not possession",
+      "bodyFa": "در آهنگ: «Your mouth's a gun». این ’s کوتاهِ is است: Your mouth is a gun. در انگلیسی ’s هم ملکیت می‌دهد (my friend's car) و هم is/has؛ فقط به بافتِ جمله نگاه کن. در فارسی چنین نشانه‌ای نداریم و اغلب قاطی می‌شود.",
+      "bodyEn": "In the song: “Your mouth's a gun”. This ’s is short for is: Your mouth is a gun. In English ’s marks both possession (my friend's car) and is/has; only the sentence tells them apart.",
+      "lineIds": [
+        "line-17",
+        "line-31"
+      ]
+    },
+    {
+      "id": "note-kill-linking",
+      "kind": "pronunciation",
+      "titleFa": "«Kill 'em» در تلفظِ روان",
+      "titleEn": "“Kill 'em” in fluent speech",
+      "bodyFa": "در آهنگ: «Kill 'em with kindness». در تلفظِ روان، ’em به kill می‌چسبد و «کیلِم» شنیده می‌شود؛ d و tِ پایانِ kill نرم می‌شود. معنی عوض نمی‌شود، فقط جمله روان‌تر شنیده می‌شود.",
+      "bodyEn": "In the song: “Kill 'em with kindness”. In fluent speech ’em links to kill and the final t softens, so it sounds like one unit. The meaning stays the same; the line just flows.",
+      "lineIds": [
+        "line-5",
+        "line-6",
+        "line-7",
+        "line-8",
+        "line-9",
+        "line-22",
+        "line-23",
+        "line-24",
+        "line-25",
+        "line-26",
+        "line-36",
+        "line-37",
+        "line-38",
+        "line-39",
+        "line-40"
+      ]
     }
   ],
   "vocabularyTables": [
@@ -8435,23 +8434,6 @@
         "reasonEn": "§3: the dropped relative and the final preposition — a very common spoken pattern."
       }
     ],
-    "idioms": [
-      {
-        "idiomId": "go-ahead",
-        "reasonFa": "اصل ۴٫۱: Go ahead در گفتار برای اجازه و تشویق بسیار رایج است.",
-        "reasonEn": "§4.1: Go ahead is very common in speech for permission and encouragement."
-      },
-      {
-        "idiomId": "run-out-of-time",
-        "reasonFa": "اصل ۴٫۱: run out of time عبارتی روزمره و قابلِ استفاده در هر بافت.",
-        "reasonEn": "§4.1: run out of time — an everyday phrase in any context."
-      },
-      {
-        "idiomId": "in-anger",
-        "reasonFa": "اصل ۴٫۱: in anger ترکیبِ رایج برای حالتِ عصبانیت.",
-        "reasonEn": "§4.1: in anger is a common phrase for the state of being angry."
-      }
-    ],
     "sentences": [
       {
         "sentenceId": "time-warning",
@@ -8462,6 +8444,21 @@
         "sentenceId": "you-know-it",
         "reasonFa": "اصل ۴٫۲: You know it پاسخِ کوتاه و پرکاربردِ گفتاری.",
         "reasonEn": "§4.2: You know it — a short, frequent spoken reply."
+      },
+      {
+        "sentenceId": "go-ahead",
+        "reasonFa": "اصل ۴٫۱: Go ahead در گفتار برای اجازه و تشویق بسیار رایج است.",
+        "reasonEn": "§4.1: Go ahead is very common in speech for permission and encouragement."
+      },
+      {
+        "sentenceId": "run-out-of-time",
+        "reasonFa": "اصل ۴٫۱: run out of time عبارتی روزمره و قابلِ استفاده در هر بافت.",
+        "reasonEn": "§4.1: run out of time — an everyday phrase in any context."
+      },
+      {
+        "sentenceId": "in-anger",
+        "reasonFa": "اصل ۴٫۱: in anger ترکیبِ رایج برای حالتِ عصبانیت.",
+        "reasonEn": "§4.1: in anger is a common phrase for the state of being angry."
       }
     ]
   },
@@ -10742,12 +10739,11 @@
             "en:kindness",
             "en:them"
           ],
-          "idiomIds": [
-            "kill-with-kindness"
-          ],
           "grammarIds": [
-            "metaphor-kindness",
             "contractions"
+          ],
+          "sentenceIds": [
+            "kill-with-kindness"
           ]
         },
         "checks": [
@@ -10807,13 +10803,13 @@
             "en:fire",
             "en:weapon"
           ],
-          "idiomIds": [
-            "put-down-weapons",
-            "put-out-fire"
-          ],
           "grammarIds": [
             "phrasal-particles",
             "imperatives"
+          ],
+          "sentenceIds": [
+            "put-down-weapons",
+            "put-out-fire"
           ]
         },
         "checks": [
@@ -10953,11 +10949,11 @@
             "en:run",
             "en:time"
           ],
-          "idiomIds": [
-            "run-out-of-time"
-          ],
           "grammarIds": [
             "present-continuous"
+          ],
+          "sentenceIds": [
+            "run-out-of-time"
           ]
         },
         "checks": [
