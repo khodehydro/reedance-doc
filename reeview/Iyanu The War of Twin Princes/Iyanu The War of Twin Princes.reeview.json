@@ -359,35 +359,7 @@
           "takeawayEn": "have / get + object + past participle = something done for or to you"
         }
       ],
-      "idioms": [
-        {
-          "id": "c-1-i-1",
-          "text": "By the way, …",
-          "translationFa": "راستی، ...؛ ضمناً",
-          "translationEn": "Speaking of something else…",
-          "contextFa": "وقتی یاد مطلبی می‌افتی که به گفت‌وگو ربط دارد ولی ادامهٔ آن نیست.",
-          "lineId": "c-1-l-1"
-        },
-        {
-          "id": "c-1-i-2",
-          "text": "turn your world upside down",
-          "translationFa": "دنیایت را زیر و رو کند",
-          "translationEn": "change everything you know",
-          "contextFa": "برای خبری که همه‌چیز را در ذهن آدم عوض می‌کند.",
-          "lineId": "c-1-l-5"
-        }
-      ],
       "notes": [
-        {
-          "id": "c-1-n-1",
-          "kind": "culture",
-          "titleFa": "بوجو کیست؟",
-          "bodyFa": "بوجو در این داستان «شاهزادهٔ تاریکی» لقب دارد و دفترچه‌اش را آدورا برای ایانو می‌خواند. آدورا از مردم دیپ است، سرزمینی که در نیمهٔ اول فیلم چند بار نامش می‌آید.",
-          "lineIds": [
-            "c-1-l-3",
-            "c-1-l-4"
-          ]
-        },
         {
           "id": "c-1-n-2",
           "kind": "listening",
@@ -396,7 +368,8 @@
           "bodyEn": "In fast speech found it sounds like one word: 'faun-dit'. The d links into it.",
           "lineIds": [
             "c-1-l-1"
-          ]
+          ],
+          "titleEn": "found it sounds like one word"
         },
         {
           "id": "c-1-n-3",
@@ -405,7 +378,9 @@
           "bodyFa": "پاسخ استاندارد به thank you است. در گفتار محاوره‌ای No problem یا Sure هم زیاد می‌شنوی.",
           "lineIds": [
             "c-1-l-2"
-          ]
+          ],
+          "titleEn": "You're welcome",
+          "bodyEn": "The standard reply to thank you. In casual speech No problem and Sure are also common."
         }
       ],
       "questions": [
@@ -492,6 +467,28 @@
             "a",
             "b"
           ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "c-1-i-1",
+          "kind": "expression",
+          "text": "By the way, …",
+          "translationFa": "راستی، ...؛ ضمناً",
+          "translationEn": "Speaking of something else…",
+          "contextFa": "وقتی یاد مطلبی می‌افتی که به گفت‌وگو ربط دارد ولی ادامهٔ آن نیست.",
+          "contextEn": "When you remember something related to the conversation but not its main line.",
+          "lineId": "c-1-l-1"
+        },
+        {
+          "id": "c-1-i-2",
+          "kind": "idiom",
+          "text": "turn your world upside down",
+          "translationFa": "دنیایت را زیر و رو کند",
+          "translationEn": "change everything you know",
+          "contextFa": "برای خبری که همه‌چیز را در ذهن آدم عوض می‌کند.",
+          "contextEn": "For news that changes everything in someone’s mind.",
+          "lineId": "c-1-l-5"
         }
       ]
     },
@@ -792,27 +789,7 @@
           }
         }
       ],
-      "idioms": [
-        {
-          "id": "c-2-i-1",
-          "text": "which is it?",
-          "translationFa": "کدام‌شان است؟",
-          "translationEn": "which one is the truth?",
-          "contextFa": "وقتی دو روایت یا دو جواب متفاوت شنیده‌ای و می‌خواهی بدانی کدام درست است.",
-          "lineId": "c-2-l-4"
-        }
-      ],
       "notes": [
-        {
-          "id": "c-2-n-1",
-          "kind": "culture",
-          "titleFa": "اِلو و دیپ",
-          "bodyFa": "اِلو شهر داستان است و دیپ سرزمین مردم آدورا. هر کدام روایت خودشان را از یک جنگ دارند و همین نکتهٔ اصلی این صحنه است.",
-          "lineIds": [
-            "c-2-l-1",
-            "c-2-l-3"
-          ]
-        },
         {
           "id": "c-2-n-2",
           "kind": "usage",
@@ -820,7 +797,9 @@
           "bodyFa": "این‌جا before را نمی‌شود «قبل از» ترجمه کرد؛ در روایت، before he ended up… یعنی «و در نهایت...». معنی را از کل جمله بگیر، نه از کلمه.",
           "lineIds": [
             "c-2-l-3"
-          ]
+          ],
+          "titleEn": "before meaning “and in the end”",
+          "bodyEn": "Here before cannot be translated as “before”; in the story, before he ended up… means “and in the end…”. Take the meaning from the whole sentence, not the word."
         },
         {
           "id": "c-2-n-3",
@@ -830,7 +809,8 @@
           "bodyEn": "At speed a hundred sounds like 'a hun-dred' with the d linking into years.",
           "lineIds": [
             "c-2-l-1"
-          ]
+          ],
+          "titleEn": "a hundred years ago"
         }
       ],
       "questions": [
@@ -936,6 +916,18 @@
             "a",
             "c"
           ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "c-2-i-1",
+          "kind": "sentence",
+          "text": "which is it?",
+          "translationFa": "کدام‌شان است؟",
+          "translationEn": "which one is the truth?",
+          "contextFa": "وقتی دو روایت یا دو جواب متفاوت شنیده‌ای و می‌خواهی بدانی کدام درست است.",
+          "contextEn": "When you have heard two different stories or answers and want to know which one is right.",
+          "lineId": "c-2-l-4"
         }
       ]
     },
@@ -1187,26 +1179,7 @@
           "takeawayEn": "It is time (that) + past simple = it should happen now"
         }
       ],
-      "idioms": [
-        {
-          "id": "c-3-i-1",
-          "text": "In the words of …",
-          "translationFa": "به قولِ ...، از زبانِ ...",
-          "translationEn": "Using someone's exact words",
-          "contextFa": "وقتی می‌خواهی حرف کس دیگری را عیناً نقل کنی.",
-          "lineId": "c-3-l-2"
-        }
-      ],
       "notes": [
-        {
-          "id": "c-3-n-1",
-          "kind": "culture",
-          "titleFa": "the Deep یعنی «دیپ»",
-          "bodyFa": "دیپ سرزمینی است که آدورا و مردمش از آن آمده‌اند؛ در برابر شهر اِلو قرار می‌گیرد. این اسم را ترجمه نمی‌کنیم و آوانویسی می‌کنیم.",
-          "lineIds": [
-            "c-3-l-1"
-          ]
-        },
         {
           "id": "c-3-n-2",
           "kind": "pronunciation",
@@ -1215,7 +1188,8 @@
           "bodyEn": "The s in division sounds like the s in television: /dɪˈvɪʒn/. Stress the second syllable.",
           "lineIds": [
             "c-3-l-3"
-          ]
+          ],
+          "titleEn": "Division"
         },
         {
           "id": "c-3-n-3",
@@ -1224,7 +1198,9 @@
           "bodyFa": "funny هم «خنده‌دار» است و هم «عجیب». این‌جا یعنی «چیز عجیبی است»، نه «خنده‌دار».",
           "lineIds": [
             "c-3-l-3"
-          ]
+          ],
+          "titleEn": "a funny thing",
+          "bodyEn": "Funny means both amusing and strange. Here it means “it is a strange thing”, not “amusing”."
         }
       ],
       "questions": [
@@ -1307,6 +1283,18 @@
             "disagreement",
             "argument"
           ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "c-3-i-1",
+          "kind": "expression",
+          "text": "In the words of …",
+          "translationFa": "به قولِ ...، از زبانِ ...",
+          "translationEn": "Using someone's exact words",
+          "contextFa": "وقتی می‌خواهی حرف کس دیگری را عیناً نقل کنی.",
+          "contextEn": "When you want to quote someone else exactly.",
+          "lineId": "c-3-l-2"
         }
       ]
     },
@@ -1532,17 +1520,17 @@
           }
         }
       ],
-      "idioms": [],
       "notes": [
         {
           "id": "c-4-n-1",
           "kind": "humor",
           "titleFa": "Well, I am.",
-          "bodyFa": "اولویه با این سه کلمه هم تأیید می‌کند که بهتر است، هم شوخی می‌کند. Well این‌جا یعنی «خب، راستش».",
-          "bodyEn": "With three words Oloye both agrees that she is better and makes a joke.",
+          "bodyFa": "در «Well, I am.» هم تأیید است هم شوخی: Well اینجا «خب، راستش» است و همان سه کلمه حرفِ قبلی را کوتاه و شوخ تأیید می‌کند.",
+          "bodyEn": "In “Well, I am.” there is both agreement and a joke: Well here means “well, actually”, and the three words confirm the previous line in a short, playful way.",
           "lineIds": [
             "c-4-l-3"
-          ]
+          ],
+          "titleEn": "Well, I am."
         },
         {
           "id": "c-4-n-2",
@@ -1551,7 +1539,9 @@
           "bodyFa": "rephrase یعنی «همان حرف را با جمله‌بندی دیگر زدن». در کلاس زبان زیاد می‌شنوی: Can you rephrase that?",
           "lineIds": [
             "c-4-l-4"
-          ]
+          ],
+          "titleEn": "rephrase",
+          "bodyEn": "Rephrase means saying the same thing with different wording. You hear it a lot in language class: Can you rephrase that?"
         },
         {
           "id": "c-4-n-3",
@@ -1561,7 +1551,8 @@
           "bodyEn": "In fast speech did you merges into 'dja': Why'd you lose?",
           "lineIds": [
             "c-4-l-5"
-          ]
+          ],
+          "titleEn": "did you sounds like “dija”"
         }
       ],
       "questions": [
@@ -1645,7 +1636,8 @@
             "c"
           ]
         }
-      ]
+      ],
+      "sentences": []
     },
     {
       "id": "c-5",
@@ -1921,37 +1913,7 @@
           }
         }
       ],
-      "idioms": [
-        {
-          "id": "c-5-i-1",
-          "text": "Well said.",
-          "translationFa": "خوب گفتی؛ حرف درستی بود.",
-          "translationEn": "That was a good thing to say.",
-          "contextFa": "برای تأیید حرف کسی، معمولاً بعد از یک جملهٔ قشنگ یا درست.",
-          "lineId": "c-5-l-4"
-        }
-      ],
       "notes": [
-        {
-          "id": "c-5-n-1",
-          "kind": "culture",
-          "titleFa": "مکتب برگ طلایی",
-          "bodyFa": "Way of the Golden Leaf یکی از دو مکتب مبارزهٔ این داستان است؛ دیگری Way of the Tortoise است. درخت آزادی (Tree of Freedom) نماد این مکتب است و برگ‌هایش ویژگی‌های آن را نشان می‌دهند.",
-          "lineIds": [
-            "c-5-l-2",
-            "c-5-l-3",
-            "c-5-l-5"
-          ]
-        },
-        {
-          "id": "c-5-n-2",
-          "kind": "usage",
-          "titleFa": "the corrupted animals",
-          "bodyFa": "corrupted یعنی «فاسدشده». در دنیای این فیلم، جانوران فاسد دشمنانی هستند که بیرون دیوارها زندگی می‌کنند.",
-          "lineIds": [
-            "c-5-l-5"
-          ]
-        },
         {
           "id": "c-5-n-3",
           "kind": "pronunciation",
@@ -1960,7 +1922,8 @@
           "bodyEn": "Stress the first syllable: /ˈkɒntəmpleɪt/.",
           "lineIds": [
             "c-5-l-2"
-          ]
+          ],
+          "titleEn": "contemplate"
         }
       ],
       "questions": [
@@ -2046,6 +2009,18 @@
           "accepted": [
             "leaf"
           ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "c-5-i-1",
+          "kind": "sentence",
+          "text": "Well said.",
+          "translationFa": "خوب گفتی؛ حرف درستی بود.",
+          "translationEn": "That was a good thing to say.",
+          "contextFa": "برای تأیید حرف کسی، معمولاً بعد از یک جملهٔ قشنگ یا درست.",
+          "contextEn": "To agree with what someone said, usually after a smart or correct sentence.",
+          "lineId": "c-5-l-4"
         }
       ]
     },
@@ -2331,27 +2306,7 @@
           }
         }
       ],
-      "idioms": [
-        {
-          "id": "c-6-i-1",
-          "text": "Why else?",
-          "translationFa": "برای چه چیز دیگری؟ (یعنی: معلوم است!)",
-          "translationEn": "What other reason could there be?",
-          "contextFa": "جواب کوتاه و کمی طعنه‌آمیز وقتی دلیل به نظرت واضح است.",
-          "lineId": "c-6-l-2"
-        }
-      ],
       "notes": [
-        {
-          "id": "c-6-n-1",
-          "kind": "culture",
-          "titleFa": "Agoni و Yorubaland",
-          "bodyFa": "آگونی فرقهٔ کاهنان و نگهبانان است و یوروبالند نام سرزمینی که اِلو در آن قرار دارد. دبو با لحن تحقیرآمیز می‌گوید آن‌ها فقط موعظه می‌کنند.",
-          "lineIds": [
-            "c-6-l-2",
-            "c-6-l-3"
-          ]
-        },
         {
           "id": "c-6-n-2",
           "kind": "mistake",
@@ -2360,7 +2315,8 @@
           "bodyEn": "assure means to tell a person something is true; ensure means to make sure something happens.",
           "lineIds": [
             "c-6-l-3"
-          ]
+          ],
+          "titleEn": "assure or ensure?"
         }
       ],
       "questions": [
@@ -2442,6 +2398,18 @@
             "d",
             "b"
           ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "c-6-i-1",
+          "kind": "sentence",
+          "text": "Why else?",
+          "translationFa": "برای چه چیز دیگری؟ (یعنی: معلوم است!)",
+          "translationEn": "What other reason could there be?",
+          "contextFa": "جواب کوتاه و کمی طعنه‌آمیز وقتی دلیل به نظرت واضح است.",
+          "contextEn": "A short, slightly sarcastic answer when the reason seems obvious.",
+          "lineId": "c-6-l-2"
         }
       ]
     },
@@ -2690,35 +2658,18 @@
           "takeawayEn": "used to + base verb = a past habit or state"
         }
       ],
-      "idioms": [
-        {
-          "id": "c-7-i-1",
-          "text": "no matter what",
-          "translationFa": "هر چه پیش بیاید، هر چه باشد",
-          "translationEn": "whatever happens",
-          "contextFa": "وقتی می‌خواهی بگویی هیچ چیزی مانع نمی‌شود.",
-          "lineId": "c-7-l-1"
-        }
-      ],
       "notes": [
-        {
-          "id": "c-7-n-1",
-          "kind": "culture",
-          "titleFa": "the corrupt",
-          "bodyFa": "جانوران فاسد که بیرون دیوارها زندگی می‌کنند. در این دنیا رفتن به بیرون دیوارها ممنوع است و دبو دقیقاً از همین حرف می‌زند.",
-          "lineIds": [
-            "c-7-l-3"
-          ]
-        },
         {
           "id": "c-7-n-2",
           "kind": "usage",
           "titleFa": "تقسیم یک جمله به دو خط",
-          "bodyFa": "جملهٔ دبو در متن فیلم یک جملهٔ بلند است؛ برای یادگیری، در مرز ویرگول به دو خط تقسیم شده و خط دوم با حرف کوچک by شروع می‌شود.",
+          "bodyFa": "این جمله در متنِ زیرنویس به دو خط تقسیم شده و خط دوم با حرفِ کوچکِ by شروع می‌شود. هنگامِ خواندن و شنیدن از خطِ تیره عبور کن و جمله را یکی بخوان.",
           "lineIds": [
             "c-7-l-2",
             "c-7-l-3"
-          ]
+          ],
+          "titleEn": "Splitting one sentence across two lines",
+          "bodyEn": "In the subtitle text this sentence is split across two lines, and the second line starts with lowercase by. Read straight across the break as one sentence."
         },
         {
           "id": "c-7-n-3",
@@ -2728,7 +2679,8 @@
           "bodyEn": "In speech used to sounds like 'yoos-ta'; the d almost disappears. Do not confuse it with use to.",
           "lineIds": [
             "c-7-l-2"
-          ]
+          ],
+          "titleEn": "used to"
         }
       ],
       "questions": [
@@ -2815,6 +2767,18 @@
             "used",
             "use"
           ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "c-7-i-1",
+          "kind": "expression",
+          "text": "no matter what",
+          "translationFa": "هر چه پیش بیاید، هر چه باشد",
+          "translationEn": "whatever happens",
+          "contextFa": "وقتی می‌خواهی بگویی هیچ چیزی مانع نمی‌شود.",
+          "contextEn": "When you want to say that nothing will stop you.",
+          "lineId": "c-7-l-1"
         }
       ]
     },
@@ -3033,34 +2997,18 @@
           }
         }
       ],
-      "idioms": [
-        {
-          "id": "c-8-i-1",
-          "text": "Sore loser",
-          "translationFa": "کسی که باخت را قبول نمی‌کند",
-          "translationEn": "someone who gets angry when they lose",
-          "contextFa": "برای کسی که بعد از باخت بهانه می‌آورد. متضادش good sport است.",
-          "lineId": "c-8-l-4"
-        },
-        {
-          "id": "c-8-i-2",
-          "text": "pretty much",
-          "translationFa": "تقریباً، کم‌وبیش",
-          "translationEn": "almost; more or less",
-          "contextFa": "قید محاوره‌ای که قبل از صفت یا فعل می‌آید.",
-          "lineId": "c-8-l-3"
-        }
-      ],
       "notes": [
         {
           "id": "c-8-n-1",
           "kind": "humor",
-          "titleFa": "شوخی دوقلوها",
-          "bodyFa": "لاجا می‌گوید فقط بیست ثانیه بزرگ‌تر است، پس «تقریباً مجبور است» بگذارد برادرش ببرد. این شوخی فقط بین دوقلوها معنی دارد.",
+          "titleFa": "شوخیِ obligated",
+          "bodyFa": "در «فقط بیست ثانیه بزرگ‌تر است، پس تقریباً مجبور است»، obligated شوخی است: بزرگ‌تر بودن به‌ظاهر طرف را وادار می‌کند — بازی با معنیٔ must در لحنی نیمه‌جدی.",
           "lineIds": [
             "c-8-l-3",
             "c-8-l-4"
-          ]
+          ],
+          "titleEn": "The obligated joke",
+          "bodyEn": "In “only twenty seconds older, so he is practically obligated”, obligated is the joke: being older seems to force him — a playful twist on must in a half-serious tone."
         },
         {
           "id": "c-8-n-2",
@@ -3070,7 +3018,8 @@
           "bodyEn": "pretty much means almost. obligated is formal; in everyday speech people say have to.",
           "lineIds": [
             "c-8-l-3"
-          ]
+          ],
+          "titleEn": "I'm pretty much obligated"
         }
       ],
       "questions": [
@@ -3157,6 +3106,28 @@
             "Sore",
             "sore"
           ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "c-8-i-1",
+          "kind": "expression",
+          "text": "Sore loser",
+          "translationFa": "کسی که باخت را قبول نمی‌کند",
+          "translationEn": "someone who gets angry when they lose",
+          "contextFa": "برای کسی که بعد از باخت بهانه می‌آورد. متضادش good sport است.",
+          "contextEn": "For someone who makes excuses after losing. Its opposite is good sport.",
+          "lineId": "c-8-l-4"
+        },
+        {
+          "id": "c-8-i-2",
+          "kind": "expression",
+          "text": "pretty much",
+          "translationFa": "تقریباً، کم‌وبیش",
+          "translationEn": "almost; more or less",
+          "contextFa": "قید محاوره‌ای که قبل از صفت یا فعل می‌آید.",
+          "contextEn": "A casual adverb that comes before an adjective or a verb.",
+          "lineId": "c-8-l-3"
         }
       ]
     },
@@ -3446,16 +3417,6 @@
           }
         }
       ],
-      "idioms": [
-        {
-          "id": "c-9-i-1",
-          "text": "Why can't it be both?",
-          "translationFa": "چرا نمی‌شه هر دوش باشه؟",
-          "translationEn": "Why not both?",
-          "contextFa": "وقتی کسی بین دو دلیل یا دو چیز حق انتخاب می‌دهد و تو هر دو را قبول داری.",
-          "lineId": "c-9-l-2"
-        }
-      ],
       "notes": [
         {
           "id": "c-9-n-1",
@@ -3465,16 +3426,20 @@
           "lineIds": [
             "c-9-l-3",
             "c-9-l-5"
-          ]
+          ],
+          "titleEn": "did nothing wrong is said fast",
+          "bodyEn": "The three words run together and the final d of did is almost silent: “did-nothing-wrong”. The w in wrong is silent: /rɒŋ/."
         },
         {
           "id": "c-9-n-2",
           "kind": "culture",
           "titleFa": "Oba یعنی پادشاه",
-          "bodyFa": "Oba در زبان یوروبا (نیجریه) یعنی پادشاه. در این انیمیشن به جای King زیاد شنیده می‌شود و ترجمه نمی‌شود.",
+          "bodyFa": "Oba در زبانِ یوروبا (نیجریه) یعنی پادشاه. در این دیالوگ به‌جایِ King زیاد شنیده می‌شود و ترجمه نمی‌شود، مثلِ نام‌های خاص.",
           "lineIds": [
             "c-9-l-1"
-          ]
+          ],
+          "titleEn": "Oba means king",
+          "bodyEn": "In the Yoruba language (Nigeria) Oba means king. In this dialogue it is heard instead of King and is not translated, like a proper name."
         }
       ],
       "questions": [
@@ -3556,6 +3521,18 @@
           "accepted": [
             "nothing"
           ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "c-9-i-1",
+          "kind": "sentence",
+          "text": "Why can't it be both?",
+          "translationFa": "چرا نمی‌شه هر دوش باشه؟",
+          "translationEn": "Why not both?",
+          "contextFa": "وقتی کسی بین دو دلیل یا دو چیز حق انتخاب می‌دهد و تو هر دو را قبول داری.",
+          "contextEn": "When someone gives you a choice between two reasons or two things and you accept both.",
+          "lineId": "c-9-l-2"
         }
       ]
     },
@@ -3741,24 +3718,6 @@
           }
         }
       ],
-      "idioms": [
-        {
-          "id": "c-10-i-1",
-          "text": "that's all",
-          "translationFa": "همین، چیز دیگری نیست",
-          "translationEn": "nothing more",
-          "contextFa": "برای کوچک نشان دادن مسئله یا تمام کردن حرف.",
-          "lineId": "c-10-l-2"
-        },
-        {
-          "id": "c-10-i-2",
-          "text": "I'm with you",
-          "translationFa": "کنارتم، هواتو دارم",
-          "translationEn": "I support you",
-          "contextFa": "قول همراهی و حمایت در گفتار.",
-          "lineId": "c-10-l-3"
-        }
-      ],
       "notes": [
         {
           "id": "c-10-n-1",
@@ -3768,7 +3727,8 @@
           "bodyEn": "For something that just happened, spoken English uses the past simple: You scared me.",
           "lineIds": [
             "c-10-l-2"
-          ]
+          ],
+          "titleEn": "You scared me"
         },
         {
           "id": "c-10-n-2",
@@ -3777,7 +3737,9 @@
           "bodyFa": "just این‌جا «فقط» به معنی محدودیت نیست؛ لحن را نرم و صمیمی می‌کند: «فقط یادت باشه».",
           "lineIds": [
             "c-10-l-3"
-          ]
+          ],
+          "titleEn": "just remember",
+          "bodyEn": "Just here is not the limiting “only”; it softens the tone and makes it friendly: “just remember”."
         }
       ],
       "questions": [
@@ -3860,6 +3822,28 @@
             "scared",
             "frightened"
           ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "c-10-i-1",
+          "kind": "expression",
+          "text": "that's all",
+          "translationFa": "همین، چیز دیگری نیست",
+          "translationEn": "nothing more",
+          "contextFa": "برای کوچک نشان دادن مسئله یا تمام کردن حرف.",
+          "contextEn": "To make a matter seem small, or to finish what you are saying.",
+          "lineId": "c-10-l-2"
+        },
+        {
+          "id": "c-10-i-2",
+          "kind": "expression",
+          "text": "I'm with you",
+          "translationFa": "کنارتم، هواتو دارم",
+          "translationEn": "I support you",
+          "contextFa": "قول همراهی و حمایت در گفتار.",
+          "contextEn": "A spoken promise of support and company.",
+          "lineId": "c-10-l-3"
         }
       ]
     },
@@ -4101,26 +4085,7 @@
           }
         }
       ],
-      "idioms": [
-        {
-          "id": "c-11-i-1",
-          "text": "After all these years",
-          "translationFa": "بعد از این همه سال",
-          "translationEn": "After so much time",
-          "contextFa": "وقتی از چیزی می‌گویی که سال‌ها ادامه داشته.",
-          "lineId": "c-11-l-1"
-        }
-      ],
       "notes": [
-        {
-          "id": "c-11-n-1",
-          "kind": "culture",
-          "titleFa": "آرزوی ملکه",
-          "bodyFa": "مادر دوقلوها می‌خواست مردم اِلو بتوانند بیرون دیوارها بروند؛ همین آرزو بعداً به جنگ می‌رسد. اسم او در این قسمت گفته نمی‌شود.",
-          "lineIds": [
-            "c-11-l-2"
-          ]
-        },
         {
           "id": "c-11-n-2",
           "kind": "mistake",
@@ -4129,7 +4094,8 @@
           "bodyEn": "neither of us takes a singular verb: comes close. The plural is heard in casual speech but is not the standard written form.",
           "lineIds": [
             "c-11-l-1"
-          ]
+          ],
+          "titleEn": "neither of us comes"
         },
         {
           "id": "c-11-n-3",
@@ -4139,7 +4105,8 @@
           "bodyEn": "neither has two pronunciations: /ˈniːðə/ and /ˈnaɪðə/. Both are correct.",
           "lineIds": [
             "c-11-l-1"
-          ]
+          ],
+          "titleEn": "neither"
         }
       ],
       "questions": [
@@ -4225,6 +4192,18 @@
           "accepted": [
             "neither"
           ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "c-11-i-1",
+          "kind": "expression",
+          "text": "After all these years",
+          "translationFa": "بعد از این همه سال",
+          "translationEn": "After so much time",
+          "contextFa": "وقتی از چیزی می‌گویی که سال‌ها ادامه داشته.",
+          "contextEn": "When you talk about something that has continued for years.",
+          "lineId": "c-11-l-1"
         }
       ]
     },
@@ -4460,35 +4439,17 @@
           }
         }
       ],
-      "idioms": [
-        {
-          "id": "c-12-i-1",
-          "text": "no matter the cost",
-          "translationFa": "به هر قیمتی",
-          "translationEn": "whatever it takes",
-          "contextFa": "برای وقتی که هدف آن‌قدر مهم است که هزینه‌اش مهم نیست.",
-          "lineId": "c-12-l-3"
-        }
-      ],
       "notes": [
-        {
-          "id": "c-12-n-1",
-          "kind": "culture",
-          "titleFa": "خاطرهٔ لاجا",
-          "bodyFa": "این صحنه خاطره است، نه اتفاق امروز: مادر دوقلوها پیش از تبعید این حرف‌ها را زده و لاجا هنوز صدایش را در ذهنش می‌شنود.",
-          "lineIds": [
-            "c-12-l-1",
-            "c-12-l-4"
-          ]
-        },
         {
           "id": "c-12-n-2",
           "kind": "usage",
           "titleFa": "Dominate or be dominated",
-          "bodyFa": "این جمله کوتاه، فلسفهٔ مادر را در چهار کلمه جمع می‌کند: یا غالب باش یا مغلوب. ساختار یا ... یا با or ساخته می‌شود.",
+          "bodyFa": "این جملهٔ کوتاه با چهار کلمه می‌گوید: یا غالب باش یا مغلوب. ساختارِ «یا ... یا» با or ساخته می‌شود و هر دو حالت را کنارِ هم می‌گذارد.",
           "lineIds": [
             "c-12-l-4"
-          ]
+          ],
+          "titleEn": "Dominate or be dominated",
+          "bodyEn": "This short four-word sentence says: either dominate or be dominated. The “either … or …” pattern is built with or and places both options side by side."
         }
       ],
       "questions": [
@@ -4571,6 +4532,18 @@
             "cost",
             "price"
           ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "c-12-i-1",
+          "kind": "expression",
+          "text": "no matter the cost",
+          "translationFa": "به هر قیمتی",
+          "translationEn": "whatever it takes",
+          "contextFa": "برای وقتی که هدف آن‌قدر مهم است که هزینه‌اش مهم نیست.",
+          "contextEn": "When the goal matters so much that the cost does not.",
+          "lineId": "c-12-l-3"
         }
       ]
     },
@@ -4752,25 +4725,17 @@
           }
         }
       ],
-      "idioms": [],
       "notes": [
-        {
-          "id": "c-13-n-1",
-          "kind": "culture",
-          "titleFa": "the first exile",
-          "bodyFa": "«اولین تبعیدی اِلو» شخصیتی از تاریخ این سرزمین است که با «معجزه‌های دروغین» تبعید شد. دبو ماسک او را نشانهٔ راه خود می‌داند.",
-          "lineIds": [
-            "c-13-l-3"
-          ]
-        },
         {
           "id": "c-13-n-2",
           "kind": "colloquial",
           "titleFa": "What is that?",
-          "bodyFa": "در گفتار سریع What is often به What's و حتی «واتس» تبدیل می‌شود. این‌جا لاجا با لحن کنجکاو و کمی نگران می‌پرسد.",
+          "bodyFa": "در گفتارِ سریع What is often به What’s و حتی «واتس» تبدیل می‌شود. این‌جا پرسشی کنجکاو و کمی نگران است.",
           "lineIds": [
             "c-13-l-1"
-          ]
+          ],
+          "titleEn": "What is that?",
+          "bodyEn": "In fast speech What is often becomes What’s, even “watts”. Here it is a curious and slightly worried question."
         }
       ],
       "questions": [
@@ -4877,7 +4842,8 @@
             "b"
           ]
         }
-      ]
+      ],
+      "sentences": []
     },
     {
       "id": "c-14",
@@ -5065,24 +5031,6 @@
           }
         }
       ],
-      "idioms": [
-        {
-          "id": "c-14-i-1",
-          "text": "think for yourself",
-          "translationFa": "خودت فکر کن، مستقل باش",
-          "translationEn": "make your own decisions",
-          "contextFa": "وقتی کسی فقط دنبال حرف دیگران است.",
-          "lineId": "c-14-l-1"
-        },
-        {
-          "id": "c-14-i-2",
-          "text": "make up for",
-          "translationFa": "جبران کردن",
-          "translationEn": "put right an old mistake",
-          "contextFa": "برای وقتی که می‌خواهی اشتباه گذشته را با کار خوب جبران کنی.",
-          "lineId": "c-14-l-4"
-        }
-      ],
       "notes": [
         {
           "id": "c-14-n-1",
@@ -5091,7 +5039,9 @@
           "bodyFa": "no قبل از اسم یعنی «هیچ، اصلاً»: You are no son of mine یعنی «تو اصلاً پسر من نیستی»، تندتر از You are not my son.",
           "lineIds": [
             "c-14-l-2"
-          ]
+          ],
+          "titleEn": "You are no son of mine",
+          "bodyEn": "No before a noun means “not any at all”: You are no son of mine means “you are not my son at all”, stronger than You are not my son."
         },
         {
           "id": "c-14-n-2",
@@ -5101,7 +5051,8 @@
           "bodyEn": "In speech haven't blurs and the final t almost disappears: 'havn-lernd'.",
           "lineIds": [
             "c-14-l-1"
-          ]
+          ],
+          "titleEn": "haven't learned"
         }
       ],
       "questions": [
@@ -5183,6 +5134,28 @@
           "accepted": [
             "mine"
           ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "c-14-i-1",
+          "kind": "sentence",
+          "text": "think for yourself",
+          "translationFa": "خودت فکر کن، مستقل باش",
+          "translationEn": "make your own decisions",
+          "contextFa": "وقتی کسی فقط دنبال حرف دیگران است.",
+          "contextEn": "When someone only follows what other people say.",
+          "lineId": "c-14-l-1"
+        },
+        {
+          "id": "c-14-i-2",
+          "kind": "phrasalVerb",
+          "text": "make up for",
+          "translationFa": "جبران کردن",
+          "translationEn": "put right an old mistake",
+          "contextFa": "برای وقتی که می‌خواهی اشتباه گذشته را با کار خوب جبران کنی.",
+          "contextEn": "When you want to cancel a past mistake with a good action.",
+          "lineId": "c-14-l-4"
         }
       ]
     },
@@ -5464,27 +5437,7 @@
           }
         }
       ],
-      "idioms": [
-        {
-          "id": "c-15-i-1",
-          "text": "off limits",
-          "translationFa": "ممنوع‌الورود",
-          "translationEn": "you may not go there",
-          "contextFa": "برای جایی که ورود به آن ممنوع است.",
-          "lineId": "c-15-l-4"
-        }
-      ],
       "notes": [
-        {
-          "id": "c-15-n-1",
-          "kind": "culture",
-          "titleFa": "معبد ممنوعه",
-          "bodyFa": "Forbidden Temple جایی است که فقط آگونی‌ها حق ورود دارند. اوبا می‌گوید فقط آدِدی، بنیان‌گذار، پایش را آنجا گذاشته است.",
-          "lineIds": [
-            "c-15-l-3",
-            "c-15-l-4"
-          ]
-        },
         {
           "id": "c-15-n-2",
           "kind": "mistake",
@@ -5493,7 +5446,8 @@
           "bodyEn": "The fixed phrase is set foot in a place, with no article.",
           "lineIds": [
             "c-15-l-3"
-          ]
+          ],
+          "titleEn": "set foot"
         },
         {
           "id": "c-15-n-3",
@@ -5503,7 +5457,8 @@
           "bodyEn": "In speech hold over links together and over is weak: 'houl-dova-ya'.",
           "lineIds": [
             "c-15-l-1"
-          ]
+          ],
+          "titleEn": "have a hold over you"
         }
       ],
       "questions": [
@@ -5590,6 +5545,18 @@
             "hold",
             "power"
           ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "c-15-i-1",
+          "kind": "expression",
+          "text": "off limits",
+          "translationFa": "ممنوع‌الورود",
+          "translationEn": "you may not go there",
+          "contextFa": "برای جایی که ورود به آن ممنوع است.",
+          "contextEn": "For a place where entry is forbidden.",
+          "lineId": "c-15-l-4"
         }
       ]
     },
@@ -5786,36 +5753,7 @@
           }
         }
       ],
-      "idioms": [
-        {
-          "id": "c-16-i-1",
-          "text": "just so good",
-          "translationFa": "واقعاً این‌قدر خوب",
-          "translationEn": "really, really good",
-          "contextFa": "just قبل از so شدت را بیشتر می‌کند؛ بسیار محاوره‌ای.",
-          "lineId": "c-16-l-2"
-        }
-      ],
-      "notes": [
-        {
-          "id": "c-16-n-1",
-          "kind": "culture",
-          "titleFa": "غذای این صحنه",
-          "bodyFa": "ایانو و آدورا در قاب امروز مشغول غذا هستند و آدورا هم‌زمان داستان را می‌خواند. در این صحنه اسم غذا گفته نمی‌شود.",
-          "lineIds": [
-            "c-16-l-2"
-          ]
-        },
-        {
-          "id": "c-16-n-2",
-          "kind": "humor",
-          "titleFa": "طعنهٔ آدورا",
-          "bodyFa": "آدورا با لحنی نیمه‌شوخی می‌پرسد چطور کسی که فقط به غذا فکر می‌کند «برگزیده» شده؛ لحن کنجکاو و کمی طعنه‌آمیز است، نه عصبانی.",
-          "lineIds": [
-            "c-16-l-4"
-          ]
-        }
-      ],
+      "notes": [],
       "questions": [
         {
           "id": "c-16-q-1",
@@ -5891,6 +5829,18 @@
             "stuff",
             "food"
           ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "c-16-i-1",
+          "kind": "expression",
+          "text": "just so good",
+          "translationFa": "واقعاً این‌قدر خوب",
+          "translationEn": "really, really good",
+          "contextFa": "just قبل از so شدت را بیشتر می‌کند؛ بسیار محاوره‌ای.",
+          "contextEn": "just before so increases the intensity; very casual.",
+          "lineId": "c-16-l-2"
         }
       ]
     },
@@ -6080,27 +6030,7 @@
           }
         }
       ],
-      "idioms": [
-        {
-          "id": "c-17-i-1",
-          "text": "Are you with me?",
-          "translationFa": "با منی؟ پشتم هستی؟",
-          "translationEn": "Will you support me?",
-          "contextFa": "پرسش کوتاه برای مطمئن شدن از همراهی کسی، معمولاً قبل از کار سخت.",
-          "lineId": "c-17-l-3"
-        }
-      ],
       "notes": [
-        {
-          "id": "c-17-n-1",
-          "kind": "culture",
-          "titleFa": "ژنرال آکین",
-          "bodyFa": "آکین فرماندهٔ سپاه دبو است. دبو در این صحنه او را برادر واقعی خودش می‌داند، چون لاجا در نظرش پشتش را خالی کرده است.",
-          "lineIds": [
-            "c-17-l-1",
-            "c-17-l-3"
-          ]
-        },
         {
           "id": "c-17-n-2",
           "kind": "listening",
@@ -6109,7 +6039,8 @@
           "bodyEn": "In speech more than ever links together: 'mor-thun-eva'. than has the voiced /ð/ sound.",
           "lineIds": [
             "c-17-l-2"
-          ]
+          ],
+          "titleEn": "more than ever"
         }
       ],
       "questions": [
@@ -6191,6 +6122,18 @@
           "accepted": [
             "side"
           ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "c-17-i-1",
+          "kind": "sentence",
+          "text": "Are you with me?",
+          "translationFa": "با منی؟ پشتم هستی؟",
+          "translationEn": "Will you support me?",
+          "contextFa": "پرسش کوتاه برای مطمئن شدن از همراهی کسی، معمولاً قبل از کار سخت.",
+          "contextEn": "A short question to check that someone is on your side, usually before something hard.",
+          "lineId": "c-17-l-3"
         }
       ]
     },
@@ -6378,26 +6321,7 @@
           }
         }
       ],
-      "idioms": [
-        {
-          "id": "c-18-i-1",
-          "text": "as your own",
-          "translationFa": "مثل بچهٔ خودت",
-          "translationEn": "like your own child",
-          "contextFa": "برای کسی که از فرزند دیگری مثل فرزند خودش مراقبت می‌کند.",
-          "lineId": "c-18-l-2"
-        }
-      ],
       "notes": [
-        {
-          "id": "c-18-n-1",
-          "kind": "culture",
-          "titleFa": "هیئت صلح",
-          "bodyFa": "سیمی به نمایندگی از اوبا لاجا آمده است. She is the Chancellor, مقامی که در جلسهٔ شورا هم حاضر بود.",
-          "lineIds": [
-            "c-18-l-1"
-          ]
-        },
         {
           "id": "c-18-n-2",
           "kind": "listening",
@@ -6406,7 +6330,8 @@
           "bodyEn": "In speech on behalf of runs together: 'on-bihaf-ov'.",
           "lineIds": [
             "c-18-l-1"
-          ]
+          ],
+          "titleEn": "on behalf of"
         }
       ],
       "questions": [
@@ -6493,6 +6418,18 @@
             "claimed",
             "said"
           ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "c-18-i-1",
+          "kind": "expression",
+          "text": "as your own",
+          "translationFa": "مثل بچهٔ خودت",
+          "translationEn": "like your own child",
+          "contextFa": "برای کسی که از فرزند دیگری مثل فرزند خودش مراقبت می‌کند.",
+          "contextEn": "For someone who cares for another person’s child as their own.",
+          "lineId": "c-18-l-2"
         }
       ]
     },
@@ -6682,26 +6619,17 @@
           }
         }
       ],
-      "idioms": [
-        {
-          "id": "c-19-i-1",
-          "text": "fight fire with ice",
-          "translationFa": "با آتش، با یخ جنگیدن",
-          "translationEn": "answer one force with an opposite one",
-          "contextFa": "بازی با عبارت معروف fight fire with fire است؛ این‌جا ice یعنی نیرویی سرد در برابر آتش.",
-          "lineId": "c-19-l-1"
-        }
-      ],
       "notes": [
         {
           "id": "c-19-n-1",
           "kind": "usage",
           "titleFa": "fight fire with fire",
-          "bodyFa": "عبارت رایج انگلیسی fight fire with fire است: «با آتش، آتش را خاموش کردن». این‌جا نویسنده آن را به ice تغییر داده تا نشان دهد راه‌حل لاجا متفاوت است.",
-          "bodyEn": "The usual English phrase is fight fire with fire. The writer changes fire to ice to show a different answer.",
+          "bodyFa": "عبارتِ رایج fight fire with fire یعنی با همان سلاحی جواب دادن که طرف استفاده کرده. این‌جا به‌جایِ fire از ice آمده تا راه‌حلِ سرد در برابرِ آتش نشان داده شود.",
+          "bodyEn": "The common phrase fight fire with fire means answering with the same weapon the other side used. Here ice replaces fire to show a cold solution against fire.",
           "lineIds": [
             "c-19-l-1"
-          ]
+          ],
+          "titleEn": "fight fire with fire"
         },
         {
           "id": "c-19-n-2",
@@ -6711,7 +6639,8 @@
           "bodyEn": "Stress the first syllable: /ˈdeɪndʒərəs/, three syllables.",
           "lineIds": [
             "c-19-l-3"
-          ]
+          ],
+          "titleEn": "dangerous"
         }
       ],
       "questions": [
@@ -6788,6 +6717,18 @@
           "accepted": [
             "afford"
           ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "c-19-i-1",
+          "kind": "idiom",
+          "text": "fight fire with ice",
+          "translationFa": "با آتش، با یخ جنگیدن",
+          "translationEn": "answer one force with an opposite one",
+          "contextFa": "بازی با عبارت معروف fight fire with fire است؛ این‌جا ice یعنی نیرویی سرد در برابر آتش.",
+          "contextEn": "A play on the well-known fight fire with fire; here ice means a cold force against fire.",
+          "lineId": "c-19-l-1"
         }
       ]
     },
@@ -7000,16 +6941,6 @@
           }
         }
       ],
-      "idioms": [
-        {
-          "id": "c-20-i-1",
-          "text": "live in the past",
-          "translationFa": "در گذشته زندگی کردن",
-          "translationEn": "keep thinking about old times",
-          "contextFa": "برای کسی که نمی‌تواند از گذشته بگذرد.",
-          "lineId": "c-20-l-2"
-        }
-      ],
       "notes": [
         {
           "id": "c-20-n-1",
@@ -7019,7 +6950,8 @@
           "bodyEn": "Whether … or … presents two possibilities without choosing between them.",
           "lineIds": [
             "c-20-l-1"
-          ]
+          ],
+          "titleEn": "Whether … or …"
         },
         {
           "id": "c-20-n-2",
@@ -7029,7 +6961,9 @@
           "lineIds": [
             "c-20-l-2",
             "c-20-l-3"
-          ]
+          ],
+          "titleEn": "I am done",
+          "bodyEn": "In speech I am done compresses to “I’m done” and the final d links to the next word."
         }
       ],
       "questions": [
@@ -7115,6 +7049,18 @@
           "accepted": [
             "wrong"
           ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "c-20-i-1",
+          "kind": "sentence",
+          "text": "live in the past",
+          "translationFa": "در گذشته زندگی کردن",
+          "translationEn": "keep thinking about old times",
+          "contextFa": "برای کسی که نمی‌تواند از گذشته بگذرد.",
+          "contextEn": "For someone who cannot leave the past behind.",
+          "lineId": "c-20-l-2"
         }
       ]
     },
@@ -7318,27 +7264,7 @@
           }
         }
       ],
-      "idioms": [
-        {
-          "id": "c-21-i-1",
-          "text": "do my part",
-          "translationFa": "سهم خودم را انجام دهم",
-          "translationEn": "do my share",
-          "contextFa": "وقتی کاری بین چند نفر تقسیم شده و هر کس باید بخش خودش را انجام دهد.",
-          "lineId": "c-21-l-2"
-        }
-      ],
       "notes": [
-        {
-          "id": "c-21-n-1",
-          "kind": "culture",
-          "titleFa": "الِتان",
-          "bodyFa": "الِتان مسافری است که از بیرون دیوارها آمده و به دبو قدرت «معجزه‌های دروغین» را پیشنهاد داده است. این‌جا دارد بهای آن را طلب می‌کند.",
-          "lineIds": [
-            "c-21-l-1",
-            "c-21-l-3"
-          ]
-        },
         {
           "id": "c-21-n-2",
           "kind": "mistake",
@@ -7347,7 +7273,8 @@
           "bodyEn": "honour an agreement is formal; in everyday speech people say keep a promise or keep an agreement.",
           "lineIds": [
             "c-21-l-3"
-          ]
+          ],
+          "titleEn": "honour or keep?"
         }
       ],
       "questions": [
@@ -7453,6 +7380,18 @@
             "d",
             "b"
           ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "c-21-i-1",
+          "kind": "sentence",
+          "text": "do my part",
+          "translationFa": "سهم خودم را انجام دهم",
+          "translationEn": "do my share",
+          "contextFa": "وقتی کاری بین چند نفر تقسیم شده و هر کس باید بخش خودش را انجام دهد.",
+          "contextEn": "When a task is shared and each person must do their own part.",
+          "lineId": "c-21-l-2"
         }
       ]
     },
@@ -7708,35 +7647,7 @@
           }
         }
       ],
-      "idioms": [
-        {
-          "id": "c-22-i-1",
-          "text": "make it",
-          "translationFa": "رسیدن، موفق شدن",
-          "translationEn": "to reach a place or succeed",
-          "contextFa": "در گفتار برای رسیدن به جایی یا موفق شدن در کاری.",
-          "lineId": "c-22-l-3"
-        },
-        {
-          "id": "c-22-i-2",
-          "text": "for all we know",
-          "translationFa": "تا آن‌جا که می‌دانیم، شاید",
-          "translationEn": "we cannot be sure",
-          "contextFa": "وقتی چیزی را نمی‌دانی و فقط حدس می‌زنی.",
-          "lineId": "c-22-l-5"
-        }
-      ],
       "notes": [
-        {
-          "id": "c-22-n-1",
-          "kind": "culture",
-          "titleFa": "قله",
-          "bodyFa": "قله جایی است بالای کوه مقدس که فقط با خطر زیاد می‌شود به آن رسید؛ در این داستان پادشاه برای یافتن عصای نخستین پدر به آن‌جا رفته است.",
-          "lineIds": [
-            "c-22-l-3",
-            "c-22-l-4"
-          ]
-        },
         {
           "id": "c-22-n-2",
           "kind": "listening",
@@ -7745,7 +7656,8 @@
           "bodyEn": "In speech for all we know runs together: 'fer-ol-wee-no'.",
           "lineIds": [
             "c-22-l-5"
-          ]
+          ],
+          "titleEn": "for all we know"
         }
       ],
       "questions": [
@@ -7831,6 +7743,28 @@
           "accepted": [
             "know"
           ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "c-22-i-1",
+          "kind": "idiom",
+          "text": "make it",
+          "translationFa": "رسیدن، موفق شدن",
+          "translationEn": "to reach a place or succeed",
+          "contextFa": "در گفتار برای رسیدن به جایی یا موفق شدن در کاری.",
+          "contextEn": "In speech, to reach a place or to succeed at something.",
+          "lineId": "c-22-l-3"
+        },
+        {
+          "id": "c-22-i-2",
+          "kind": "expression",
+          "text": "for all we know",
+          "translationFa": "تا آن‌جا که می‌دانیم، شاید",
+          "translationEn": "we cannot be sure",
+          "contextFa": "وقتی چیزی را نمی‌دانی و فقط حدس می‌زنی.",
+          "contextEn": "When you do not know something and are only guessing.",
+          "lineId": "c-22-l-5"
         }
       ]
     },
@@ -8064,27 +7998,7 @@
           }
         }
       ],
-      "idioms": [
-        {
-          "id": "c-23-i-1",
-          "text": "come in",
-          "translationFa": "به کار آمدن، وارد ماجرا شدن",
-          "translationEn": "become important",
-          "contextFa": "در ساختار That is where … comes in.",
-          "lineId": "c-23-l-3"
-        }
-      ],
       "notes": [
-        {
-          "id": "c-23-n-1",
-          "kind": "culture",
-          "titleFa": "درخت آزادی و اِلِدا",
-          "bodyFa": "درخت آزادی نماد مکتب برگ طلایی است و اِلِدا آفریدگار در باور مردم این سرزمین. آگونی‌ها می‌گویند نیروی سپر از همین درخت می‌آید.",
-          "lineIds": [
-            "c-23-l-1",
-            "c-23-l-4"
-          ]
-        },
         {
           "id": "c-23-n-2",
           "kind": "usage",
@@ -8092,7 +8006,9 @@
           "bodyFa": "choose to believe یعنی «انتخاب می‌کنیم باور کنیم»؛ نشان می‌دهد باورشان انتخابی آگاهانه است، نه فقط احساس.",
           "lineIds": [
             "c-23-l-4"
-          ]
+          ],
+          "titleEn": "choose to believe",
+          "bodyEn": "Choose to believe means “we decide to believe”; it shows their belief is a conscious choice, not only a feeling."
         }
       ],
       "questions": [
@@ -8178,6 +8094,18 @@
           "accepted": [
             "faith"
           ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "c-23-i-1",
+          "kind": "phrasalVerb",
+          "text": "come in",
+          "translationFa": "به کار آمدن، وارد ماجرا شدن",
+          "translationEn": "become important",
+          "contextFa": "در ساختار That is where … comes in.",
+          "contextEn": "In the structure That is where … comes in.",
+          "lineId": "c-23-l-3"
         }
       ]
     },
@@ -8354,35 +8282,28 @@
           }
         }
       ],
-      "idioms": [
-        {
-          "id": "c-24-i-1",
-          "text": "the posture of your heart",
-          "translationFa": "حالت قلبت، نیت قلبی‌ات",
-          "translationEn": "the true intention inside you",
-          "contextFa": "ترکیبی شاعرانه؛ posture معمولاً برای بدن است، این‌جا برای نیت.",
-          "lineId": "c-24-l-2"
-        }
-      ],
       "notes": [
         {
           "id": "c-24-n-1",
           "kind": "usage",
           "titleFa": "posture",
-          "bodyFa": "posture در اصل «حالت بدن» است (مثل نشستن و ایستادن). این‌جا نویسنده آن را برای «حالت قلب و نیت» به کار برده تا جمله‌ای شاعرانه بسازد.",
-          "bodyEn": "posture normally describes how you hold your body. Here it is used for the state of your heart, which makes the line poetic.",
+          "bodyFa": "posture در اصل «حالتِ بدن» است، مثل نشستن و ایستادن. در «the posture of your heart» از حالتِ بدن برای نیتِ قلب استفاده شده؛ این انتقالِ معنی را استعاره می‌گویند.",
+          "bodyEn": "Posture originally means body position, like sitting or standing. In “the posture of your heart” it moves from body position to intention; this shift of meaning is called a metaphor.",
           "lineIds": [
             "c-24-l-2"
-          ]
+          ],
+          "titleEn": "posture"
         },
         {
           "id": "c-24-n-2",
           "kind": "usage",
           "titleFa": "false wonders",
-          "bodyFa": "false wonders عبارتی است که در کل فیلم تکرار می‌شود: «معجزه‌های دروغین»، جادویی که از منبع نادرست می‌آید.",
+          "bodyFa": "false wonders یعنی «معجزهٔ دروغین»؛ false پیش از اسم معنیِ جعلی می‌دهد، مثل false alarm و false hope. پس wonder واقعی نیست و فقط ظاهرِ واقعی دارد.",
           "lineIds": [
             "c-24-l-1"
-          ]
+          ],
+          "titleEn": "false wonders",
+          "bodyEn": "False wonders means “fake miracles”; false before a noun gives the sense of fake, as in false alarm and false hope. The wonder is not real, it only looks real."
         }
       ],
       "questions": [
@@ -8464,6 +8385,18 @@
           "accepted": [
             "false"
           ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "c-24-i-1",
+          "kind": "expression",
+          "text": "the posture of your heart",
+          "translationFa": "حالت قلبت، نیت قلبی‌ات",
+          "translationEn": "the true intention inside you",
+          "contextFa": "ترکیبی شاعرانه؛ posture معمولاً برای بدن است، این‌جا برای نیت.",
+          "contextEn": "A poetic pairing: posture is usually for the body, here it is used for intention.",
+          "lineId": "c-24-l-2"
         }
       ]
     }
