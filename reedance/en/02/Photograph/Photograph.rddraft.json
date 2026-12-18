@@ -1738,6 +1738,49 @@
     },
     {
       "id": "line-41",
+      "text": "Wait for me to come home",
+      "translationFa": "منتظر بمان تا به خانه برگردم",
+      "translationEn": "Wait for me to come home",
+      "tokens": [
+        {
+          "surface": "Wait",
+          "translationFa": "صبر کردن، منتظر ماندن",
+          "translationEn": "to wait",
+          "lexemeId": "en:wait"
+        },
+        {
+          "surface": "for",
+          "translationFa": "برای، به‌خاطر",
+          "translationEn": "for",
+          "lexemeId": "en:for"
+        },
+        {
+          "surface": "me",
+          "translationFa": "مرا، به من",
+          "translationEn": "me",
+          "lexemeId": "en:me"
+        },
+        {
+          "surface": "to",
+          "translationFa": "به، برای (نشانهٔ مصدر)",
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
+        },
+        {
+          "surface": "come",
+          "translationFa": "",
+          "translationEn": ""
+        },
+        {
+          "surface": "home",
+          "translationFa": "خانه",
+          "translationEn": "home",
+          "lexemeId": "en:home"
+        }
+      ]
+    },
+    {
+      "id": "line-42",
       "text": "Oh, you can fit me",
       "translationFa": "اوه، می‌تونی منو جا بدی",
       "translationEn": "Oh, you can fit me",
@@ -1775,7 +1818,7 @@
       ]
     },
     {
-      "id": "line-42",
+      "id": "line-43",
       "text": "Inside the necklace you got when you were 16",
       "translationFa": "توی گردن‌بندی که وقتی ۱۶ ساله بودی گرفتی",
       "translationEn": "Inside the necklace you got when you were 16",
@@ -1835,7 +1878,7 @@
       ]
     },
     {
-      "id": "line-43",
+      "id": "line-44",
       "text": "Next to your heartbeat where I should be",
       "translationFa": "کنار ضربان قلبت جایی که باید باشم",
       "translationEn": "Next to your heartbeat where I should be",
@@ -1889,7 +1932,7 @@
       ]
     },
     {
-      "id": "line-44",
+      "id": "line-45",
       "text": "Keep it deep within your soul",
       "translationFa": "عمیق توی روحت نگه‌ش دار",
       "translationEn": "Keep it deep within your soul",
@@ -1933,7 +1976,7 @@
       ]
     },
     {
-      "id": "line-45",
+      "id": "line-46",
       "text": "And if you hurt me",
       "translationFa": "و اگه به من آسیب زدی",
       "translationEn": "And if you hurt me",
@@ -1971,7 +2014,7 @@
       ]
     },
     {
-      "id": "line-46",
+      "id": "line-47",
       "text": "Well, that's okay, baby, only words bleed",
       "translationFa": "خب اشکالی نداره عشقم، فقط کلمه‌ها خون‌ریزی می‌کنن",
       "translationEn": "Well, that's okay, baby, only words bleed",
@@ -2021,7 +2064,7 @@
       ]
     },
     {
-      "id": "line-47",
+      "id": "line-48",
       "text": "Inside these pages you just hold me",
       "translationFa": "توی این صفحه‌ها فقط منو نگه داری",
       "translationEn": "Inside these pages you just hold me",
@@ -2070,7 +2113,7 @@
       ]
     },
     {
-      "id": "line-48",
+      "id": "line-49",
       "text": "And I won't ever let you go",
       "translationFa": "و هیچ‌وقت نمی‌ذارم بری",
       "translationEn": "And I won't ever let you go",
@@ -2118,7 +2161,7 @@
       ]
     },
     {
-      "id": "line-49",
+      "id": "line-50",
       "text": "When I'm away",
       "translationFa": "وقتی دورم",
       "translationEn": "When I'm away",
@@ -2144,7 +2187,7 @@
       ]
     },
     {
-      "id": "line-50",
+      "id": "line-51",
       "text": "I will remember how you kissed me",
       "translationFa": "یادم می‌مونه چطور بوسیدمی",
       "translationEn": "I will remember how you kissed me",
@@ -2194,7 +2237,7 @@
       ]
     },
     {
-      "id": "line-51",
+      "id": "line-52",
       "text": "Under the lamppost back on 6th street",
       "translationFa": "زیر چراغ‌برق پشتِ خیابون ۶ام",
       "translationEn": "Under the lamppost back on 6th street",
@@ -2243,7 +2286,7 @@
       ]
     },
     {
-      "id": "line-52",
+      "id": "line-53",
       "text": "Hearing you whisper through the phone",
       "translationFa": "صدای زمزمه‌ات رو از توی گوشی می‌شنیدم",
       "translationEn": "Hearing you whisper through the phone",
@@ -2286,7 +2329,7 @@
       ]
     },
     {
-      "id": "line-53",
+      "id": "line-54",
       "text": "Wait for me to come home",
       "translationFa": "منتظر باش تا به خونه برگردم",
       "translationEn": "Wait for me to come home",
@@ -5389,8 +5432,8 @@
         "line-29",
         "line-24",
         "line-20",
-        "line-42",
-        "line-43"
+        "line-43",
+        "line-44"
       ],
       "takeawayFa": "مخفف = نقطة اپوستروف + فعل کمکی.",
       "takeawayEn": "Contraction = apostrophe + auxiliary.",
@@ -5447,9 +5490,9 @@
       },
       "lineIds": [
         "line-5",
-        "line-49",
+        "line-50",
         "line-24",
-        "line-45"
+        "line-46"
       ],
       "takeawayFa": "when + نقطهٔ زمانی.",
       "takeawayEn": "when + time point.",
@@ -5508,7 +5551,7 @@
         "line-8",
         "line-25",
         "line-36",
-        "line-46"
+        "line-47"
       ],
       "takeawayFa": "ساختن/ایجاد → make.",
       "takeawayEn": "create → make.",
@@ -5565,8 +5608,8 @@
         "line-11",
         "line-27",
         "line-28",
-        "line-44",
-        "line-52"
+        "line-45",
+        "line-53"
       ],
       "takeawayFa": "-ing = فعّال، -ed = مفعولی.",
       "takeawayEn": "-ing = active, -ed = passive.",
@@ -5648,12 +5691,12 @@
       "lineIds": [
         "line-22",
         "line-37",
-        "line-48",
-        "line-50",
+        "line-49",
+        "line-51",
         "line-16",
         "line-33",
-        "line-47",
-        "line-53"
+        "line-48",
+        "line-54"
       ],
       "takeawayFa": "will + مصدر = آینده.",
       "takeawayEn": "will + base = future.",
@@ -5705,7 +5748,7 @@
         "translationEn": "Remember how you kissed me."
       },
       "lineIds": [
-        "line-50",
+        "line-51",
         "line-38"
       ],
       "takeawayFa": "how = چطور.",
@@ -5733,7 +5776,7 @@
       },
       "lineIds": [
         "line-34",
-        "line-45"
+        "line-46"
       ],
       "takeawayFa": "if + جملهٔ شرط.",
       "takeawayEn": "if + condition.",
@@ -5899,7 +5942,7 @@
       "literalEn": "you can fit me inside the necklace",
       "contextFa": "عشق رو توی اشیای کوچیک نگه می‌داره.",
       "contextEn": "Keeping love in tiny objects.",
-      "lineId": "line-41",
+      "lineId": "line-42",
       "tone": "apricot"
     },
     {
@@ -5912,7 +5955,7 @@
       "literalEn": "I will remember how you kissed me",
       "contextFa": "خاطرهٔ بوسه توی ذهن می‌مونه.",
       "contextEn": "The memory of the kiss stays in mind.",
-      "lineId": "line-50",
+      "lineId": "line-51",
       "tone": "blue"
     },
     {
@@ -5925,7 +5968,7 @@
       "literalEn": "Under the lamppost on 6th street",
       "contextFa": "جزئیاتِ خیابونیِ خاص = نوستالژی.",
       "contextEn": "Specific street detail = nostalgia.",
-      "lineId": "line-51",
+      "lineId": "line-52",
       "tone": "amber"
     }
   ],
@@ -5940,7 +5983,9 @@
       "lineIds": [
         "line-8",
         "line-11",
-        "line-12"
+        "line-12",
+        "line-41",
+        "line-42"
       ]
     },
     {
@@ -6704,7 +6749,7 @@
         }
       ],
       "correctId": "o-1",
-      "lineId": "line-41",
+      "lineId": "line-42",
       "relatedLexemeIds": [
         "en:you",
         "en:can",
@@ -6739,7 +6784,7 @@
         }
       ],
       "correctId": "o-1",
-      "lineId": "line-50",
+      "lineId": "line-51",
       "relatedLexemeIds": [
         "en:i",
         "en:will",
@@ -6774,7 +6819,7 @@
         }
       ],
       "correctId": "o-1",
-      "lineId": "line-51",
+      "lineId": "line-52",
       "relatedLexemeIds": [
         "en:under",
         "en:the",
@@ -6973,7 +7018,7 @@
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
       "explanationFa": "ترتیب درست: Oh, you + can fit me",
       "explanationEn": "Correct order: Oh, you + can fit me",
-      "lineId": "line-41",
+      "lineId": "line-42",
       "chunks": [
         {
           "id": "c-1",
@@ -7089,7 +7134,7 @@
       "promptEn": "Complete the gap as in the song.",
       "explanationFa": "در متن اجرا «that's» شکل محاوره‌ای/تصریفی است.",
       "explanationEn": "The sung text uses the spoken form “that's”.",
-      "lineId": "line-46",
+      "lineId": "line-47",
       "relatedLexemeIds": [
         "en:that"
       ],
@@ -9258,8 +9303,8 @@
         "lineIds": [
           "line-34",
           "line-35",
-          "line-45",
-          "line-46"
+          "line-46",
+          "line-47"
         ],
         "noteFa": "وقتی می‌گه only words bleed یعنی حرفِ بد فقط روی کاغذ آسیب می‌زنه، نه توی واقعیت. یعنی عشق قوی‌تر از کلمه‌ست.",
         "examples": [
@@ -9312,10 +9357,10 @@
         "titleFa": "خیابون ۶ام و چراغ‌برق",
         "focus": "meaning",
         "lineIds": [
-          "line-49",
           "line-50",
           "line-51",
-          "line-52"
+          "line-52",
+          "line-53"
         ],
         "noteFa": "جزئیات خیابونی (lamppost، 6th street) نوستالژیِ خاصی می‌سازن: جایی که بوسه رخ داد و توی ذهن می‌مونه.",
         "examples": [
@@ -9823,7 +9868,7 @@
           ]
         },
         {
-          "lineId": "line-41",
+          "lineId": "line-42",
           "tokens": [
             0
           ],
@@ -9834,7 +9879,7 @@
           ]
         },
         {
-          "lineId": "line-42",
+          "lineId": "line-43",
           "tokens": [
             2
           ],
@@ -9845,7 +9890,7 @@
           ]
         },
         {
-          "lineId": "line-43",
+          "lineId": "line-44",
           "tokens": [
             3
           ],
@@ -9856,7 +9901,7 @@
           ]
         },
         {
-          "lineId": "line-44",
+          "lineId": "line-45",
           "tokens": [
             0
           ],
@@ -9867,7 +9912,7 @@
           ]
         },
         {
-          "lineId": "line-45",
+          "lineId": "line-46",
           "tokens": [
             1
           ],
@@ -9878,7 +9923,7 @@
           ]
         },
         {
-          "lineId": "line-46",
+          "lineId": "line-47",
           "tokens": [
             0
           ],
@@ -9889,7 +9934,7 @@
           ]
         },
         {
-          "lineId": "line-47",
+          "lineId": "line-48",
           "tokens": [
             1
           ],
@@ -9900,7 +9945,7 @@
           ]
         },
         {
-          "lineId": "line-48",
+          "lineId": "line-49",
           "tokens": [
             2
           ],
@@ -9911,7 +9956,7 @@
           ]
         },
         {
-          "lineId": "line-49",
+          "lineId": "line-50",
           "tokens": [
             0
           ],
@@ -9922,7 +9967,7 @@
           ]
         },
         {
-          "lineId": "line-50",
+          "lineId": "line-51",
           "tokens": [
             1
           ],
@@ -9933,7 +9978,7 @@
           ]
         },
         {
-          "lineId": "line-51",
+          "lineId": "line-52",
           "tokens": [
             0
           ],
@@ -9944,7 +9989,7 @@
           ]
         },
         {
-          "lineId": "line-52",
+          "lineId": "line-53",
           "tokens": [
             0
           ],
@@ -9955,7 +10000,7 @@
           ]
         },
         {
-          "lineId": "line-53",
+          "lineId": "line-54",
           "tokens": [
             0
           ],
@@ -10448,7 +10493,7 @@
           ]
         },
         {
-          "lineId": "line-41",
+          "lineId": "line-42",
           "tokens": [
             0,
             2
@@ -10460,7 +10505,7 @@
           ]
         },
         {
-          "lineId": "line-42",
+          "lineId": "line-43",
           "tokens": [
             2,
             4
@@ -10472,7 +10517,7 @@
           ]
         },
         {
-          "lineId": "line-43",
+          "lineId": "line-44",
           "tokens": [
             3,
             6
@@ -10484,7 +10529,7 @@
           ]
         },
         {
-          "lineId": "line-44",
+          "lineId": "line-45",
           "tokens": [
             0,
             2
@@ -10496,7 +10541,7 @@
           ]
         },
         {
-          "lineId": "line-45",
+          "lineId": "line-46",
           "tokens": [
             1,
             3
@@ -10508,7 +10553,7 @@
           ]
         },
         {
-          "lineId": "line-46",
+          "lineId": "line-47",
           "tokens": [
             0,
             1
@@ -10520,7 +10565,7 @@
           ]
         },
         {
-          "lineId": "line-47",
+          "lineId": "line-48",
           "tokens": [
             1,
             2
@@ -10532,7 +10577,7 @@
           ]
         },
         {
-          "lineId": "line-48",
+          "lineId": "line-49",
           "tokens": [
             2,
             6
@@ -10544,7 +10589,7 @@
           ]
         },
         {
-          "lineId": "line-49",
+          "lineId": "line-50",
           "tokens": [
             0,
             1
@@ -10556,7 +10601,7 @@
           ]
         },
         {
-          "lineId": "line-50",
+          "lineId": "line-51",
           "tokens": [
             1,
             2
@@ -10568,7 +10613,7 @@
           ]
         },
         {
-          "lineId": "line-51",
+          "lineId": "line-52",
           "tokens": [
             0,
             2
@@ -10580,7 +10625,7 @@
           ]
         },
         {
-          "lineId": "line-52",
+          "lineId": "line-53",
           "tokens": [
             0,
             2
@@ -10592,7 +10637,7 @@
           ]
         },
         {
-          "lineId": "line-53",
+          "lineId": "line-54",
           "tokens": [
             0,
             5
@@ -10916,7 +10961,7 @@
           ]
         },
         {
-          "lineId": "line-41",
+          "lineId": "line-42",
           "tokens": [
             0,
             2,
@@ -10924,7 +10969,7 @@
           ]
         },
         {
-          "lineId": "line-42",
+          "lineId": "line-43",
           "tokens": [
             2,
             4,
@@ -10932,30 +10977,30 @@
           ]
         },
         {
-          "lineId": "line-43",
+          "lineId": "line-44",
           "tokens": [
             3,
             6
           ]
         },
         {
-          "lineId": "line-44",
+          "lineId": "line-45",
           "tokens": [
             0,
             2,
-            3
-          ]
-        },
-        {
-          "lineId": "line-45",
-          "tokens": [
-            1,
             3
           ]
         },
         {
           "lineId": "line-46",
           "tokens": [
+            1,
+            3
+          ]
+        },
+        {
+          "lineId": "line-47",
+          "tokens": [
             0,
             1,
             2,
@@ -10963,7 +11008,7 @@
           ]
         },
         {
-          "lineId": "line-47",
+          "lineId": "line-48",
           "tokens": [
             1,
             2,
@@ -10971,14 +11016,14 @@
           ]
         },
         {
-          "lineId": "line-48",
+          "lineId": "line-49",
           "tokens": [
             2,
             6
           ]
         },
         {
-          "lineId": "line-49",
+          "lineId": "line-50",
           "tokens": [
             0,
             1,
@@ -10986,17 +11031,9 @@
           ]
         },
         {
-          "lineId": "line-50",
-          "tokens": [
-            1,
-            2,
-            3
-          ]
-        },
-        {
           "lineId": "line-51",
           "tokens": [
-            0,
+            1,
             2,
             3
           ]
@@ -11006,11 +11043,19 @@
           "tokens": [
             0,
             2,
-            5
+            3
           ]
         },
         {
           "lineId": "line-53",
+          "tokens": [
+            0,
+            2,
+            5
+          ]
+        },
+        {
+          "lineId": "line-54",
           "tokens": [
             0,
             5
@@ -11030,8 +11075,8 @@
       "line-26",
       "line-31",
       "line-36",
-      "line-41",
-      "line-46"
+      "line-42",
+      "line-47"
     ]
   }
 }
