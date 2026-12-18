@@ -2,7 +2,7 @@
 
 این فایل **تنها مرجعِ عملیاتی** برای ساخت و ویرایش JSONهای محتوا در این مخزن است (آهنگ، ری‌تالک، ری‌ویو). هر بار که ایجنت محتوا کار می‌کند، اول این راهنما را بخوان؛ نیازی نیست قوانین دوباره توضیح داده شوند.
 
-اگر تناقضی بین این راهنما و **قراردادهای Studio** (`reedance-desktop/contracts/*.schema.json` در شاخهٔ `arena/0bd4efcc-reedance-desktop`) پیش آمد، قراردادِ Studio برنده است — این راهنما متنِ قراردادها را بازنویسی نمی‌کند، فقط قواعدِ محتوایی را جمع می‌کند.
+مرجع محتواییِ sentences و notes، پرامپت [CONTENT_SENTENCES_NOTES_PROMPT_FA.md](https://github.com/khodehydro/reedance-desktop/blob/arena/0bd4efcc-reedance-desktop/docs/prompts/CONTENT_SENTENCES_NOTES_PROMPT_FA.md) در نسخهٔ Studio 1.0.75 است. این راهنما قواعد مربوط به آهنگ، داستان و ساختار این مخزن را هم اضافه می‌کند. اگر دربارهٔ ساختار داده اختلافی بود، قرارداد/اعتبارسنج Studio ملاک است؛ اگر دربارهٔ قانون محتوایی sentences و notes اختلافی بود، پرامپت 1.0.75 ملاک است.
 
 ---
 
@@ -23,7 +23,6 @@ other/                             ← راهنماها، گزارش‌ها، ا
 
 - کمک‌اسکریپت‌های موقت را در `/tmp` بساز؛ ابزارهای نگهداری‌شدهٔ مخزن در `other/scripts/` هستند.
 - همیشه اول `git fetch`؛ هرگز force-push؛ هرگز روی شاخهٔ دیگر کار نکن.
-- همیشه اول `git fetch`؛ هرگز force-push؛ هرگز روی شاخهٔ دیگر کار نکن.
 
 ## ۲. اعتبارسنجی (الزامی قبل از هر کامیت)
 
@@ -35,13 +34,28 @@ git clone --depth 1 -b arena/0bd4efcc-reedance-desktop \
 cd /tmp/s48 && ELECTRON_SKIP_BINARY_DOWNLOAD=1 npm ci
 ```
 
-**آهنگ‌ها** (baseline = نسخهٔ قبلِ تغییر، مثلاً از `git show <commit>:<path>`):
+**آهنگ‌ها:** در مخزن محتوا فایل `.story.txt` جداگانه نگه‌داری نمی‌شود، اما Studio 1.0.75 فعلاً validator را طوری پیاده کرده که این sidecar را کنار هر JSON می‌خواهد. پس اعتبارسنجی را روی یک کپی موقت در `/tmp` اجرا کن و sidecar را فقط در همان کپی از فیلد `story` بساز؛ هرگز آن را به مخزن برنگردان یا commit نکن. نمونه:
 
 ```bash
-cd /tmp/s48 && npm run validate:draft -- /home/user/reedance-doc/reedance/en/01 \
+python3 - <<'PY'
+from pathlib import Path
+import json, shutil
+src = Path('/home/user/reedance-doc/reedance/en/01')
+dst = Path('/tmp/reedance-audit/en/01')
+shutil.rmtree(dst.parent.parent, ignore_errors=True)
+for f in src.glob('*/*.rddraft.json'):
+    folder = dst / f.parent.name
+    folder.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(f, folder / f.name)
+    story = json.loads(f.read_text(encoding='utf-8'))['story']
+    lines = [story['title']] + [line['text'] for page in story['pages'] for line in page['lines']]
+    (folder / f'{f.stem.removesuffix(".rddraft")}.story.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8')
+PY
+cd /tmp/s48 && npm run validate:draft -- /tmp/reedance-audit/en/01 \
   --strict --require-voices --baseline /tmp/baseline/en/01
-# خروجی باید باشد: 16/16 draft(s) pass (strict)
 ```
+
+Baseline باید نسخهٔ قبل از تغییر باشد؛ خروجی مورد انتظار در این مجموعه `16/16 draft(s) pass (strict)` است. این workaround فقط محدودیت فعلی validator را دور می‌زند؛ تولید یا نگه‌داری sidecar در repo مجاز نیست.
 
 **ری‌ویو:**
 
@@ -123,7 +137,7 @@ cd /tmp/s48 && npm run validate:draft -- /home/user/reedance-doc/reeview --stric
 
 ---
 
-## ۶. جمله‌ها و اصطلاحات (`sentences`) — قانون Studio 1.0.74
+## ۶. جمله‌ها و اصطلاحات (`sentences`) — قانون Studio 1.0.75
 
 - **`idioms` دیگر لیست جدا نیست** — همه در `sentences`اند؛ کلید `idioms` نباید وجود داشته باشد (خطای strict).
 - ترتیب کلیدها: `id, kind, text, translationFa, translationEn, literalFa, literalEn, contextFa, contextEn, lineId, tone`.
@@ -146,9 +160,9 @@ cd /tmp/s48 && npm run validate:draft -- /home/user/reedance-doc/reeview --stric
 
 - `notes` **آرایه** است (رشته‌های قدیمی این‌جا `authorNotes` می‌شوند؛ کلید `notes` رشته‌ای خطای strict دارد).
 - **حداقل ۳ نکته در هر فایل آهنگ** (سقف ۲۰۰)؛ زیر ۳ یعنی فایل را کامیت نکن و دلیل را در گزارش بنویس.
-- فیلدهای الزامی: `id` (با پیشوند `note-` و اسلاگ، یکتا در کل درس)، `kind`، `titleFa`، `titleEn`، `bodyFa`، `bodyEn`، `lineIds`.
+- فیلدهای الزامی: `id` (با پیشوند `note-` و اسلاگ، یکتا در کل درس)، `kind`، `titleFa`، `titleEn`، `bodyFa` و `bodyEn`. `lineIds` اختیاری است.
 - `kind` فقط یکی از: `pronunciation | listening | colloquial | usage | mistake | culture | humor` — **`background` ممنوع**.
-- `lineIds` بین ۱ تا ۵۰، به ترتیبِ سطرِ آهنگ، و **همهٔ تکرارهای کورس** را پوشش دهد.
+- اگر `lineIds` دارد، باید فقط سطرهایی را بیاورد که نکته واقعاً توضیح می‌دهد؛ ترتیب سطرها حفظ شود و همهٔ تکرارهای مربوطِ کورس ذکر شوند. نکتهٔ بی‌`lineIds` دربارهٔ الگوی کلی/کل درس است؛ نکتهٔ دارای `lineIds` باید به همان سطر وصل باشد.
 - **قانون سه پرسش:** نکته فقط وقتی نوشته می‌شود که (۱) آموزشی باشد، (۲) مطمئن باشیم، (۳) از همین متن درآمده باشد.
 - **ممنوعیت‌های دائمی:** خواننده، داستانِ ترانه، آلبوم/چارت/جایزه/فروش/موزیک‌ویدیو/ناشر/ترانه‌سرا، داستانِ فیلم/بازیگر/کارگردان، تاریخ و سال‌ها، ریشه‌شناسی، آمار و درصد، تفسیر، تعمیمِ کشوری، سیاست/دین، تکرارِ محتوای کارتِ گرامر یا `contextFa`.
 - **قالب بدنه:** «در آهنگ: «…خط…». <حقیقتِ زبانی با دامنهٔ دقیق>. <مثال یا کاری که یادگیرنده می‌کند>.» — ۲ تا ۴ جملهٔ کوتاه، فارسیِ ساده و دوستانه با «تو»؛ `titleEn`/`bodyEn` همان یک نکته را می‌گویند، نه ترجمهٔ لفظ‌به‌لفت.

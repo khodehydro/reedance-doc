@@ -242,3 +242,16 @@ Acknowledged from the same review, **not** changed (within scope/law):
 - `note-she-mistake` in Look At Her Now carries `lineIds` = 38 lines — schema-legal (≤50) but broad; kept because the he/she distinction applies to every such line.
 - Borderline kinds (e.g. `Naturally/thunder-lightning` → idiom) — rubric judgments, listed as arguable in §9.4.
 - Source-text typos `knit it` / `whitin'` — flagged in §9.1, texts untouched (`changedLines=0`).
+
+## 13. Re-audit against CONTENT_SENTENCES_NOTES_PROMPT_FA.md (Studio 1.0.75)
+
+Re-audited the current content after the prompt link was supplied. The governing prompt is the 1.0.75 version at `https://github.com/khodehydro/reedance-desktop/blob/arena/0bd4efcc-reedance-desktop/docs/prompts/CONTENT_SENTENCES_NOTES_PROMPT_FA.md`.
+
+- **Songs:** 16 JSON files, 259 `sentences` cards and 64 learner notes. All songs have at least 3 notes; each note has the required ID/kind/Fa+En title/body fields. Current note kinds are `colloquial`, `listening`, `usage`, `pronunciation`, and `mistake`; no `background`.
+- **Sentence audit:** every `sentences` item has an allowed judged `kind`, both contexts are present, and every non-`sentence` item has `lineId`. No separate `idioms` list was found.
+- **Note audit:** optional `lineIds` are present on all 64 notes and resolve to lyric lines. Automated scan found no unsupported kind, missing required bilingual field, unresolved line reference, listed trivia/date/percentage/hedging red flag, or prohibited `background`.
+- **Studio 1.0.75 strict check:** all 16 drafts passed `--strict --require-voices` in a `/tmp` audit copy (`16/16`). For that copy only, a temporary `.story.txt` was synthesized from each JSON's `story.title` and `story.pages[].lines[].text`; no sidecars were added back to the repository. Reeview passed directly: `1/1 draft(s) pass (strict)` (24 cards, 38 notes).
+- **Repository/validator discrepancy:** running the song validator directly on the repository still reports the missing `.story.txt` sidecar for each draft. This repo intentionally omits those files per the owner's request; the current Studio 1.0.75 validator still requires them. The temporary-copy result checks the JSON content, but it does not make the direct-repository invocation pass.
+- **Guide sync:** `CONTENT_AGENT_GUIDE_FA.md` now points to the 1.0.75 prompt as the governing content source. It also reflects that `lineIds` on notes are optional (if present, they must be evidence-linked and ordered) and documents the temporary-copy workaround for the validator's sidecar requirement.
+
+Audit counts above can be reproduced by enumerating `reedance/en/01/*/*.rddraft.json` and `reeview/*/*.reeview.json`; the full strict validator output for songs was captured in `/tmp/song-audit.log` during this audit.
