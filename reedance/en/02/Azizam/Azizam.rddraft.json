@@ -6522,6 +6522,398 @@
       "accepted": [
         "love's"
       ]
+    },
+    {
+      "id": "listen-line-3",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-3",
+      "listen": {
+        "lineIds": [
+          "line-3"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "به من یاد بده چطور مثلِ آب حرکت کنم (بلند شو، بلند شو)",
+      "explanationEn": "Show me how to move like the water (get up, get up)",
+      "translationFa": "به من یاد بده چطور مثلِ آب حرکت کنم (بلند شو، بلند شو)",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Show me"
+        },
+        {
+          "id": "part-2",
+          "text": "how to"
+        },
+        {
+          "id": "part-3",
+          "text": "move like"
+        },
+        {
+          "id": "part-4",
+          "text": "the water"
+        },
+        {
+          "id": "part-5",
+          "text": "(get up,"
+        },
+        {
+          "id": "part-6",
+          "text": "get up)"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "hand"
+        },
+        {
+          "id": "extra-2",
+          "text": "kiss"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-9",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-9",
+      "listen": {
+        "lineIds": [
+          "line-9"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«I wanna be tangled and wrapped in your cloud» یعنی «می‌خوام درهم و گره‌خورده تو ابرِ تو باشم»",
+      "explanationEn": "\"I wanna be tangled and wrapped in your cloud\" means \"I wanna be tangled and wrapped in your cloud\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "می‌خوام"
+        },
+        {
+          "id": "part-2",
+          "text": "درهم"
+        },
+        {
+          "id": "part-3",
+          "text": "و"
+        },
+        {
+          "id": "part-4",
+          "text": "گره‌خورده"
+        },
+        {
+          "id": "part-5",
+          "text": "تو"
+        },
+        {
+          "id": "part-6",
+          "text": "ابرِ"
+        },
+        {
+          "id": "part-7",
+          "text": "تو"
+        },
+        {
+          "id": "part-8",
+          "text": "باشم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "امشب"
+        },
+        {
+          "id": "extra-2",
+          "text": "انجامش"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-14",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-14",
+      "listen": {
+        "lineIds": [
+          "line-14"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "And if love's just a game, then come and play — و اگه عشق فقط یه بازیه، پس بیا و بازی کن",
+      "explanationEn": "And if love's just a game, then come and play — And if love's just a game, then come and play",
+      "context": "And if ____ just a game, then come and play",
+      "translationFa": "و اگه عشق فقط یه بازیه، پس بیا و بازی کن",
+      "accepted": [
+        "love's"
+      ]
+    },
+    {
+      "id": "listen-line-19",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-19",
+      "listen": {
+        "lineIds": [
+          "line-19"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "مالِ من باش (بلند شو)، مالِ من باش (بلند شو)",
+      "explanationEn": "Be mine (get up), be mine (get up)",
+      "translationFa": "مالِ من باش (بلند شو)، مالِ من باش (بلند شو)",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Be"
+        },
+        {
+          "id": "part-2",
+          "text": "mine"
+        },
+        {
+          "id": "part-3",
+          "text": "(get"
+        },
+        {
+          "id": "part-4",
+          "text": "up),"
+        },
+        {
+          "id": "part-5",
+          "text": "be"
+        },
+        {
+          "id": "part-6",
+          "text": "mine"
+        },
+        {
+          "id": "part-7",
+          "text": "(get"
+        },
+        {
+          "id": "part-8",
+          "text": "up)"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "its"
+        },
+        {
+          "id": "extra-2",
+          "text": "but"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-28",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-28",
+      "listen": {
+        "lineIds": [
+          "line-28"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«'Til the sun is awake, be like a magnet on me» یعنی «تا وقتی خورشید بیداره، مثلِ یه آهنربا روی من باش»",
+      "explanationEn": "\"'Til the sun is awake, be like a magnet on me\" means \"'Til the sun is awake, be like a magnet on me\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "تا"
+        },
+        {
+          "id": "part-2",
+          "text": "وقتی"
+        },
+        {
+          "id": "part-3",
+          "text": "خورشید"
+        },
+        {
+          "id": "part-4",
+          "text": "بیداره،"
+        },
+        {
+          "id": "part-5",
+          "text": "مثلِ"
+        },
+        {
+          "id": "part-6",
+          "text": "یه"
+        },
+        {
+          "id": "part-7",
+          "text": "آهنربا"
+        },
+        {
+          "id": "part-8",
+          "text": "روی"
+        },
+        {
+          "id": "part-9",
+          "text": "من"
+        },
+        {
+          "id": "part-10",
+          "text": "باش"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "نمی‌دم"
+        },
+        {
+          "id": "extra-2",
+          "text": "یاد"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-33",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-33",
+      "listen": {
+        "lineIds": [
+          "line-33"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Show me how to move like the water (get up, get up) — به من یاد بده چطور مثلِ آب حرکت کنم (بلند شو، بلند شو)",
+      "explanationEn": "Show me how to move like the water (get up, get up) — Show me how to move like the water (get up, get up)",
+      "context": "Show me how to move like the ____ (get up, get up)",
+      "translationFa": "به من یاد بده چطور مثلِ آب حرکت کنم (بلند شو، بلند شو)",
+      "accepted": [
+        "water"
+      ]
+    },
+    {
+      "id": "listen-line-38",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-38",
+      "listen": {
+        "lineIds": [
+          "line-38"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "به من یاد بده چطور مثلِ آب حرکت کنم (بلند شو، بلند شو)",
+      "explanationEn": "Show me how to move like the water (get up, get up)",
+      "translationFa": "به من یاد بده چطور مثلِ آب حرکت کنم (بلند شو، بلند شو)",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Show me"
+        },
+        {
+          "id": "part-2",
+          "text": "how to"
+        },
+        {
+          "id": "part-3",
+          "text": "move like"
+        },
+        {
+          "id": "part-4",
+          "text": "the water"
+        },
+        {
+          "id": "part-5",
+          "text": "(get up,"
+        },
+        {
+          "id": "part-6",
+          "text": "get up)"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "into"
+        },
+        {
+          "id": "extra-2",
+          "text": "tangled"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-43",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-43",
+      "listen": {
+        "lineIds": [
+          "line-43"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«(Get up, get up)» یعنی «(بلند شو، بلند شو)»",
+      "explanationEn": "\"(Get up, get up)\" means \"(Get up, get up)\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "(بلند"
+        },
+        {
+          "id": "part-2",
+          "text": "شو،"
+        },
+        {
+          "id": "part-3",
+          "text": "بلند"
+        },
+        {
+          "id": "part-4",
+          "text": "شو)"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "جایی"
+        },
+        {
+          "id": "extra-2",
+          "text": "گم"
+        }
+      ]
     }
   ],
   "highlights": {

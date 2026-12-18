@@ -7135,6 +7135,374 @@
       "accepted": [
         "it's"
       ]
+    },
+    {
+      "id": "listen-line-3",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-3",
+      "listen": {
+        "lineIds": [
+          "line-3"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "و طعم شیرینِ بوی کوهستانِ چمنی که روش غلت زدم رو چشیدم",
+      "explanationEn": "And tasted the sweet scent of the mountain grass I rolled down",
+      "translationFa": "و طعم شیرینِ بوی کوهستانِ چمنی که روش غلت زدم رو چشیدم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "And tasted"
+        },
+        {
+          "id": "part-2",
+          "text": "the sweet"
+        },
+        {
+          "id": "part-3",
+          "text": "perfume of"
+        },
+        {
+          "id": "part-4",
+          "text": "the mountain"
+        },
+        {
+          "id": "part-5",
+          "text": "grass I"
+        },
+        {
+          "id": "part-6",
+          "text": "rolled down"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "real"
+        },
+        {
+          "id": "extra-2",
+          "text": "roaring"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-9",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-9",
+      "listen": {
+        "lineIds": [
+          "line-9"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«I'm on my way» یعنی «دارم می‌رم»",
+      "explanationEn": "\"I'm on my way\" means \"I'm on my way\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "دارم"
+        },
+        {
+          "id": "part-2",
+          "text": "می‌رم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "کنار"
+        },
+        {
+          "id": "extra-2",
+          "text": "فرار"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-15",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-15",
+      "listen": {
+        "lineIds": [
+          "line-15"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Running from the law through the backfields and — داشتم از پلیس توی زمین‌های پشتی فرار می‌کردم و",
+      "explanationEn": "Running from the law through the backfields and — Running from the law through the backfields and",
+      "context": "Running from the law through the ____ and",
+      "translationFa": "داشتم از پلیس توی زمین‌های پشتی فرار می‌کردم و",
+      "accepted": [
+        "backfields"
+      ]
+    },
+    {
+      "id": "listen-line-20",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-20",
+      "listen": {
+        "lineIds": [
+          "line-20"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "شغل‌های آخر هفته پیدا کردیم، وقتی حقوق گرفتیم",
+      "explanationEn": "We found weekend jobs, when we got paid",
+      "translationFa": "شغل‌های آخر هفته پیدا کردیم، وقتی حقوق گرفتیم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "We"
+        },
+        {
+          "id": "part-2",
+          "text": "found"
+        },
+        {
+          "id": "part-3",
+          "text": "weekend"
+        },
+        {
+          "id": "part-4",
+          "text": "jobs,"
+        },
+        {
+          "id": "part-5",
+          "text": "when"
+        },
+        {
+          "id": "part-6",
+          "text": "we"
+        },
+        {
+          "id": "part-7",
+          "text": "got"
+        },
+        {
+          "id": "part-8",
+          "text": "paid"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "the"
+        },
+        {
+          "id": "extra-2",
+          "text": "he"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-26",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-26",
+      "listen": {
+        "lineIds": [
+          "line-26"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Singing to Tiny Dancer» یعنی «با آهنگ «رقصندهٔ کوچک» هم‌خوانی می‌کنم»",
+      "explanationEn": "\"Singing to Tiny Dancer\" means \"Singing to Tiny Dancer\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "با"
+        },
+        {
+          "id": "part-2",
+          "text": "آهنگ"
+        },
+        {
+          "id": "part-3",
+          "text": "«رقصندهٔ"
+        },
+        {
+          "id": "part-4",
+          "text": "کوچک»"
+        },
+        {
+          "id": "part-5",
+          "text": "هم‌خوانی"
+        },
+        {
+          "id": "part-6",
+          "text": "می‌کنم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "هنوزم"
+        },
+        {
+          "id": "extra-2",
+          "text": "قلبم"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-31",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-31",
+      "listen": {
+        "lineIds": [
+          "line-31"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "One friend left to sell clothes — یه دوست رفت لباس بفروشه",
+      "explanationEn": "One friend left to sell clothes — One friend left to sell clothes",
+      "context": "One friend left to sell ____",
+      "translationFa": "یه دوست رفت لباس بفروشه",
+      "accepted": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "listen-line-37",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-37",
+      "listen": {
+        "lineIds": [
+          "line-37"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "این آدم‌ها منو بزرگ کردن",
+      "explanationEn": "These people raised me",
+      "translationFa": "این آدم‌ها منو بزرگ کردن",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "These"
+        },
+        {
+          "id": "part-2",
+          "text": "people"
+        },
+        {
+          "id": "part-3",
+          "text": "raised"
+        },
+        {
+          "id": "part-4",
+          "text": "me"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "castle"
+        },
+        {
+          "id": "extra-2",
+          "text": "thrown"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-43",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-43",
+      "listen": {
+        "lineIds": [
+          "line-43"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«When we watched the sunset over the castle on the hill (hill)» یعنی «وقتی غروب رو روی قلعهٔ توی تپه نگاه کردیم (تپه)»",
+      "explanationEn": "\"When we watched the sunset over the castle on the hill (hill)\" means \"When we watched the sunset over the castle on the hill (hill)\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "وقتی"
+        },
+        {
+          "id": "part-2",
+          "text": "غروب"
+        },
+        {
+          "id": "part-3",
+          "text": "رو"
+        },
+        {
+          "id": "part-4",
+          "text": "روی"
+        },
+        {
+          "id": "part-5",
+          "text": "قلعهٔ"
+        },
+        {
+          "id": "part-6",
+          "text": "توی"
+        },
+        {
+          "id": "part-7",
+          "text": "تپه"
+        },
+        {
+          "id": "part-8",
+          "text": "نگاه"
+        },
+        {
+          "id": "part-9",
+          "text": "کردیم"
+        },
+        {
+          "id": "part-10",
+          "text": "(تپه)"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "برگشتن"
+        },
+        {
+          "id": "extra-2",
+          "text": "شدم"
+        }
+      ]
     }
   ],
   "highlights": {

@@ -6166,6 +6166,378 @@
       "accepted": [
         "it's"
       ]
+    },
+    {
+      "id": "listen-line-4",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-4",
+      "listen": {
+        "lineIds": [
+          "line-4"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "حالمون خوبه؟",
+      "explanationEn": "Are we alright?",
+      "translationFa": "حالمون خوبه؟",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Are"
+        },
+        {
+          "id": "part-2",
+          "text": "we"
+        },
+        {
+          "id": "part-3",
+          "text": "alright?"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "say"
+        },
+        {
+          "id": "extra-2",
+          "text": "all"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-8",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-8",
+      "listen": {
+        "lineIds": [
+          "line-8"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«But let's dry our eyes and put it on the line» یعنی «اما بیا اشک‌هایمان را پاک کنیم و همه‌چیز را به خطر بیندازیم»",
+      "explanationEn": "\"But let's dry our eyes and put it on the line\" means \"But let's dry our eyes and put it on the line\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "اما بیا"
+        },
+        {
+          "id": "part-2",
+          "text": "اشک‌هایمان را"
+        },
+        {
+          "id": "part-3",
+          "text": "پاک کنیم"
+        },
+        {
+          "id": "part-4",
+          "text": "و همه‌چیز"
+        },
+        {
+          "id": "part-5",
+          "text": "را به"
+        },
+        {
+          "id": "part-6",
+          "text": "خطر بیندازیم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "وقتی"
+        },
+        {
+          "id": "extra-2",
+          "text": "ماهواره"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-12",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-12",
+      "listen": {
+        "lineIds": [
+          "line-12"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Drifting away, I was sliding — داشتم دور می‌شدم و می‌لغزیدم",
+      "explanationEn": "Drifting away, I was sliding — Drifting away, I was sliding",
+      "context": "____ away, I was sliding",
+      "translationFa": "داشتم دور می‌شدم و می‌لغزیدم",
+      "accepted": [
+        "Drifting"
+      ]
+    },
+    {
+      "id": "listen-line-23",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-23",
+      "listen": {
+        "lineIds": [
+          "line-23"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "دوباره حالمون خوبه؟",
+      "explanationEn": "Are we alright again?",
+      "translationFa": "دوباره حالمون خوبه؟",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Are"
+        },
+        {
+          "id": "part-2",
+          "text": "we"
+        },
+        {
+          "id": "part-3",
+          "text": "alright"
+        },
+        {
+          "id": "part-4",
+          "text": "again?"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "hiding"
+        },
+        {
+          "id": "extra-2",
+          "text": "got"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-27",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-27",
+      "listen": {
+        "lineIds": [
+          "line-27"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Arguin' on what might have been» یعنی «دربارهٔ آنچه شاید اتفاق می‌افتاد بحث می‌کنیم»",
+      "explanationEn": "\"Arguin' on what might have been\" means \"Arguin' on what might have been\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "دربارهٔ"
+        },
+        {
+          "id": "part-2",
+          "text": "آنچه"
+        },
+        {
+          "id": "part-3",
+          "text": "شاید"
+        },
+        {
+          "id": "part-4",
+          "text": "اتفاق"
+        },
+        {
+          "id": "part-5",
+          "text": "می‌افتاد"
+        },
+        {
+          "id": "part-6",
+          "text": "بحث"
+        },
+        {
+          "id": "part-7",
+          "text": "می‌کنیم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "فرصت"
+        },
+        {
+          "id": "extra-2",
+          "text": "آشتی"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-31",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-31",
+      "listen": {
+        "lineIds": [
+          "line-31"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Signing off, then no replies, yeah — پیام را تمام می‌کنم و بعد جوابی نمی‌آید",
+      "explanationEn": "Signing off, then no replies, yeah — Signing off, then no replies, yeah",
+      "context": "Signing off, then no ____, yeah",
+      "translationFa": "پیام را تمام می‌کنم و بعد جوابی نمی‌آید",
+      "accepted": [
+        "replies"
+      ]
+    },
+    {
+      "id": "listen-line-36",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-36",
+      "listen": {
+        "lineIds": [
+          "line-36"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "امشب بدنت را به بدنم نزدیک کن (اوه، نا-نا-نا)",
+      "explanationEn": "Put your body into mine tonight, na-na-na (oh, na-na-na-na-na)",
+      "translationFa": "امشب بدنت را به بدنم نزدیک کن (اوه، نا-نا-نا)",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Put"
+        },
+        {
+          "id": "part-2",
+          "text": "your"
+        },
+        {
+          "id": "part-3",
+          "text": "body"
+        },
+        {
+          "id": "part-4",
+          "text": "into"
+        },
+        {
+          "id": "part-5",
+          "text": "mine"
+        },
+        {
+          "id": "part-6",
+          "text": "tonight,"
+        },
+        {
+          "id": "part-7",
+          "text": "na-na-na"
+        },
+        {
+          "id": "part-8",
+          "text": "(oh,"
+        },
+        {
+          "id": "part-9",
+          "text": "na-na-na-na-na)"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "Arguin'"
+        },
+        {
+          "id": "extra-2",
+          "text": "friend"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-46",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-46",
+      "listen": {
+        "lineIds": [
+          "line-46"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Sit on your throne, baby, wear your crown» یعنی «روی تختِ پادشاهی‌ات بنشین، عزیزم، تاجت را بگذار»",
+      "explanationEn": "\"Sit on your throne, baby, wear your crown\" means \"Sit on your throne, baby, wear your crown\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "روی"
+        },
+        {
+          "id": "part-2",
+          "text": "تختِ"
+        },
+        {
+          "id": "part-3",
+          "text": "پادشاهی‌ات"
+        },
+        {
+          "id": "part-4",
+          "text": "بنشین،"
+        },
+        {
+          "id": "part-5",
+          "text": "عزیزم،"
+        },
+        {
+          "id": "part-6",
+          "text": "تاجت"
+        },
+        {
+          "id": "part-7",
+          "text": "را"
+        },
+        {
+          "id": "part-8",
+          "text": "بگذار"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "نورش"
+        },
+        {
+          "id": "extra-2",
+          "text": "نمی‌دانم"
+        }
+      ]
     }
   ],
   "highlights": {

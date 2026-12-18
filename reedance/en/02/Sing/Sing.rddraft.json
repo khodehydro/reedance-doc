@@ -6720,6 +6720,410 @@
       "accepted": [
         "you're"
       ]
+    },
+    {
+      "id": "listen-line-4",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-4",
+      "listen": {
+        "lineIds": [
+          "line-4"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "بیشترِ شب را",
+      "explanationEn": "For most of the night",
+      "translationFa": "بیشترِ شب را",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "For"
+        },
+        {
+          "id": "part-2",
+          "text": "most"
+        },
+        {
+          "id": "part-3",
+          "text": "of"
+        },
+        {
+          "id": "part-4",
+          "text": "the"
+        },
+        {
+          "id": "part-5",
+          "text": "night"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "hear"
+        },
+        {
+          "id": "extra-2",
+          "text": "We"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-12",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-12",
+      "listen": {
+        "lineIds": [
+          "line-12"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Take another step into the no-man's land» یعنی «یک قدم دیگر به سرزمینِ بی‌طرف بیا»",
+      "explanationEn": "\"Take another step into the no-man's land\" means \"Take another step into the no-man's land\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "یک"
+        },
+        {
+          "id": "part-2",
+          "text": "قدم"
+        },
+        {
+          "id": "part-3",
+          "text": "دیگر"
+        },
+        {
+          "id": "part-4",
+          "text": "به"
+        },
+        {
+          "id": "part-5",
+          "text": "سرزمینِ"
+        },
+        {
+          "id": "part-6",
+          "text": "بی‌طرف"
+        },
+        {
+          "id": "part-7",
+          "text": "بیا"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "ماندنی‌ای"
+        },
+        {
+          "id": "extra-2",
+          "text": "موقع"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-21",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-21",
+      "listen": {
+        "lineIds": [
+          "line-21"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Sing (oh-oh-oh-oh, oh, oh) — بخوان (اوه-اوه-اوه)",
+      "explanationEn": "Sing (oh-oh-oh-oh, oh, oh) — Sing (oh-oh-oh-oh, oh, oh)",
+      "context": "Sing (____, oh, oh)",
+      "translationFa": "بخوان (اوه-اوه-اوه)",
+      "accepted": [
+        "oh-oh-oh-oh"
+      ]
+    },
+    {
+      "id": "listen-line-30",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-30",
+      "listen": {
+        "lineIds": [
+          "line-30"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "بگذار ادامه پیدا کند تا وقتی تغییری نوشتم",
+      "explanationEn": "Let it go until I wrote a change",
+      "translationFa": "بگذار ادامه پیدا کند تا وقتی تغییری نوشتم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Let"
+        },
+        {
+          "id": "part-2",
+          "text": "it"
+        },
+        {
+          "id": "part-3",
+          "text": "go"
+        },
+        {
+          "id": "part-4",
+          "text": "until"
+        },
+        {
+          "id": "part-5",
+          "text": "I"
+        },
+        {
+          "id": "part-6",
+          "text": "wrote"
+        },
+        {
+          "id": "part-7",
+          "text": "a"
+        },
+        {
+          "id": "part-8",
+          "text": "change"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "ways"
+        },
+        {
+          "id": "extra-2",
+          "text": "up"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-38",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-38",
+      "listen": {
+        "lineIds": [
+          "line-38"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«If anybody finds out, I'm meant to drive home» یعنی «اگر کسی بفهمد، قرار است خودم رانندگی کنم خانه»",
+      "explanationEn": "\"If anybody finds out, I'm meant to drive home\" means \"If anybody finds out, I'm meant to drive home\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "اگر"
+        },
+        {
+          "id": "part-2",
+          "text": "کسی"
+        },
+        {
+          "id": "part-3",
+          "text": "بفهمد،"
+        },
+        {
+          "id": "part-4",
+          "text": "قرار"
+        },
+        {
+          "id": "part-5",
+          "text": "است"
+        },
+        {
+          "id": "part-6",
+          "text": "خودم"
+        },
+        {
+          "id": "part-7",
+          "text": "رانندگی"
+        },
+        {
+          "id": "part-8",
+          "text": "کنم"
+        },
+        {
+          "id": "part-9",
+          "text": "خانه"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "مال"
+        },
+        {
+          "id": "extra-2",
+          "text": "لیوان"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-47",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-47",
+      "listen": {
+        "lineIds": [
+          "line-47"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "If you love me, come on, get involved — اگر دوستم داری، بیا و همراه شو",
+      "explanationEn": "If you love me, come on, get involved — If you love me, come on, get involved",
+      "context": "If you love me, come on, get ____",
+      "translationFa": "اگر دوستم داری، بیا و همراه شو",
+      "accepted": [
+        "involved"
+      ]
+    },
+    {
+      "id": "listen-line-57",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-57",
+      "listen": {
+        "lineIds": [
+          "line-57"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "تنها چیزی که می‌شنوم موسیقی‌ای است که از پشت می‌آید",
+      "explanationEn": "All that I can hear is music from the back",
+      "translationFa": "تنها چیزی که می‌شنوم موسیقی‌ای است که از پشت می‌آید",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "All"
+        },
+        {
+          "id": "part-2",
+          "text": "that"
+        },
+        {
+          "id": "part-3",
+          "text": "I"
+        },
+        {
+          "id": "part-4",
+          "text": "can"
+        },
+        {
+          "id": "part-5",
+          "text": "hear"
+        },
+        {
+          "id": "part-6",
+          "text": "is"
+        },
+        {
+          "id": "part-7",
+          "text": "music"
+        },
+        {
+          "id": "part-8",
+          "text": "from"
+        },
+        {
+          "id": "part-9",
+          "text": "the"
+        },
+        {
+          "id": "part-10",
+          "text": "back"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "I've"
+        },
+        {
+          "id": "extra-2",
+          "text": "falling"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-65",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-65",
+      "listen": {
+        "lineIds": [
+          "line-65"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«If you feel you're falling» یعنی «اگر حس می‌کنی داری عاشق می‌شوی»",
+      "explanationEn": "\"If you feel you're falling\" means \"If you feel you're falling\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "اگر"
+        },
+        {
+          "id": "part-2",
+          "text": "حس"
+        },
+        {
+          "id": "part-3",
+          "text": "می‌کنی"
+        },
+        {
+          "id": "part-4",
+          "text": "داری"
+        },
+        {
+          "id": "part-5",
+          "text": "عاشق"
+        },
+        {
+          "id": "part-6",
+          "text": "می‌شوی"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "بود"
+        },
+        {
+          "id": "extra-2",
+          "text": "فقط"
+        }
+      ]
     }
   ],
   "highlights": {

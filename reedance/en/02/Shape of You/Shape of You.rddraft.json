@@ -8021,6 +8021,386 @@
       "accepted": [
         "let's"
       ]
+    },
+    {
+      "id": "listen-line-6",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-6",
+      "listen": {
+        "lineIds": [
+          "line-6"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "باور کن، حالا فرصتی به این آشنایی می‌دهم",
+      "explanationEn": "And trust me, I'll give it a chance now",
+      "translationFa": "باور کن، حالا فرصتی به این آشنایی می‌دهم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "And"
+        },
+        {
+          "id": "part-2",
+          "text": "trust"
+        },
+        {
+          "id": "part-3",
+          "text": "me,"
+        },
+        {
+          "id": "part-4",
+          "text": "I'll"
+        },
+        {
+          "id": "part-5",
+          "text": "give"
+        },
+        {
+          "id": "part-6",
+          "text": "it"
+        },
+        {
+          "id": "part-7",
+          "text": "a"
+        },
+        {
+          "id": "part-8",
+          "text": "chance"
+        },
+        {
+          "id": "part-9",
+          "text": "now"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "day"
+        },
+        {
+          "id": "extra-2",
+          "text": "We're"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-16",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-16",
+      "listen": {
+        "lineIds": [
+          "line-16"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Come on now, follow my lead» یعنی «بیا، از من پیروی کن»",
+      "explanationEn": "\"Come on now, follow my lead\" means \"Come on now, follow my lead\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "بیا،"
+        },
+        {
+          "id": "part-2",
+          "text": "از"
+        },
+        {
+          "id": "part-3",
+          "text": "من"
+        },
+        {
+          "id": "part-4",
+          "text": "پیروی"
+        },
+        {
+          "id": "part-5",
+          "text": "کن"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "کردن"
+        },
+        {
+          "id": "extra-2",
+          "text": "سلف"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-27",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-27",
+      "listen": {
+        "lineIds": [
+          "line-27"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Oh, I'm in love with your body — آه، عاشقِ بدنِ توام",
+      "explanationEn": "Oh, I'm in love with your body — Oh, I'm in love with your body",
+      "context": "Oh, I'm in ____ with your body",
+      "translationFa": "آه، عاشقِ بدنِ توام",
+      "accepted": [
+        "love"
+      ]
+    },
+    {
+      "id": "listen-line-39",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-39",
+      "listen": {
+        "lineIds": [
+          "line-39"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "و اینکه خانواده‌ات حالشان خوب است",
+      "explanationEn": "And how your family is doing okay (mm-mm)",
+      "translationFa": "و اینکه خانواده‌ات حالشان خوب است",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "And"
+        },
+        {
+          "id": "part-2",
+          "text": "how"
+        },
+        {
+          "id": "part-3",
+          "text": "your"
+        },
+        {
+          "id": "part-4",
+          "text": "family"
+        },
+        {
+          "id": "part-5",
+          "text": "is"
+        },
+        {
+          "id": "part-6",
+          "text": "doing"
+        },
+        {
+          "id": "part-7",
+          "text": "okay"
+        },
+        {
+          "id": "part-8",
+          "text": "(mm-mm)"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "also"
+        },
+        {
+          "id": "extra-2",
+          "text": "down"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-50",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-50",
+      "listen": {
+        "lineIds": [
+          "line-50"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Come, come on now, follow my lead» یعنی «بیا، از من پیروی کن»",
+      "explanationEn": "\"Come, come on now, follow my lead\" means \"Come, come on now, follow my lead\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "بیا،"
+        },
+        {
+          "id": "part-2",
+          "text": "از"
+        },
+        {
+          "id": "part-3",
+          "text": "من"
+        },
+        {
+          "id": "part-4",
+          "text": "پیروی"
+        },
+        {
+          "id": "part-5",
+          "text": "کن"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "شو"
+        },
+        {
+          "id": "extra-2",
+          "text": "چیز"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-62",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-62",
+      "listen": {
+        "lineIds": [
+          "line-62"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Oh, I'm in love with your body — آه، عاشقِ بدنِ توام",
+      "explanationEn": "Oh, I'm in love with your body — Oh, I'm in love with your body",
+      "context": "Oh, I'm in ____ with your body",
+      "translationFa": "آه، عاشقِ بدنِ توام",
+      "accepted": [
+        "love"
+      ]
+    },
+    {
+      "id": "listen-line-73",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-73",
+      "listen": {
+        "lineIds": [
+          "line-73"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "بیا عزیزِ من شو، بیا",
+      "explanationEn": "Come on, be my baby, come on",
+      "translationFa": "بیا عزیزِ من شو، بیا",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Come"
+        },
+        {
+          "id": "part-2",
+          "text": "on,"
+        },
+        {
+          "id": "part-3",
+          "text": "be"
+        },
+        {
+          "id": "part-4",
+          "text": "my"
+        },
+        {
+          "id": "part-5",
+          "text": "baby,"
+        },
+        {
+          "id": "part-6",
+          "text": "come"
+        },
+        {
+          "id": "part-7",
+          "text": "on"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "Fill"
+        },
+        {
+          "id": "extra-2",
+          "text": "Say"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-83",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-83",
+      "listen": {
+        "lineIds": [
+          "line-83"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Come on, be my baby, come on» یعنی «بیا عزیزِ من شو، بیا»",
+      "explanationEn": "\"Come on, be my baby, come on\" means \"Come on, be my baby, come on\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "بیا"
+        },
+        {
+          "id": "part-2",
+          "text": "عزیزِ"
+        },
+        {
+          "id": "part-3",
+          "text": "من"
+        },
+        {
+          "id": "part-4",
+          "text": "شو،"
+        },
+        {
+          "id": "part-5",
+          "text": "بیا"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "کسی"
+        },
+        {
+          "id": "extra-2",
+          "text": "شروع"
+        }
+      ]
     }
   ],
   "highlights": {

@@ -7169,6 +7169,382 @@
       "accepted": [
         "It's"
       ]
+    },
+    {
+      "id": "listen-line-4",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-4",
+      "listen": {
+        "lineIds": [
+          "line-4"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "هر بار که خورشید می‌ره پایین، می‌ذارم کنترل رو بگیری",
+      "explanationEn": "Every time the sun goes down, I let you take control",
+      "translationFa": "هر بار که خورشید می‌ره پایین، می‌ذارم کنترل رو بگیری",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Every time"
+        },
+        {
+          "id": "part-2",
+          "text": "the sun"
+        },
+        {
+          "id": "part-3",
+          "text": "goes down,"
+        },
+        {
+          "id": "part-4",
+          "text": "I let"
+        },
+        {
+          "id": "part-5",
+          "text": "you take"
+        },
+        {
+          "id": "part-6",
+          "text": "control"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "We"
+        },
+        {
+          "id": "extra-2",
+          "text": "say"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-10",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-10",
+      "listen": {
+        "lineIds": [
+          "line-10"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«I got nothin' left to lose, or use, or do» یعنی «دیگه چیزی برای از دست دادن یا استفاده یا انجام دادن ندارم»",
+      "explanationEn": "\"I got nothin' left to lose, or use, or do\" means \"I got nothin' left to lose, or use, or do\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "دیگه چیزی"
+        },
+        {
+          "id": "part-2",
+          "text": "برای از"
+        },
+        {
+          "id": "part-3",
+          "text": "دست دادن"
+        },
+        {
+          "id": "part-4",
+          "text": "یا استفاده"
+        },
+        {
+          "id": "part-5",
+          "text": "یا انجام"
+        },
+        {
+          "id": "part-6",
+          "text": "دادن ندارم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "رو"
+        },
+        {
+          "id": "extra-2",
+          "text": "و"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-16",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-16",
+      "listen": {
+        "lineIds": [
+          "line-16"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Ooh-ooh, ooh-ooh-ooh — اوه-اوه، اوه-اوه-اوه",
+      "explanationEn": "Ooh-ooh, ooh-ooh-ooh — Ooh-ooh, ooh-ooh-ooh",
+      "context": "Ooh-ooh, ____",
+      "translationFa": "اوه-اوه، اوه-اوه-اوه",
+      "accepted": [
+        "ooh-ooh-ooh"
+      ]
+    },
+    {
+      "id": "listen-line-22",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-22",
+      "listen": {
+        "lineIds": [
+          "line-22"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "زیرِ چراغ‌های نئون شروع شد، بعد همه‌ش تاریک شد",
+      "explanationEn": "It started under neon lights, and then it all got dark",
+      "translationFa": "زیرِ چراغ‌های نئون شروع شد، بعد همه‌ش تاریک شد",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "It started"
+        },
+        {
+          "id": "part-2",
+          "text": "under neon"
+        },
+        {
+          "id": "part-3",
+          "text": "lights, and"
+        },
+        {
+          "id": "part-4",
+          "text": "then it"
+        },
+        {
+          "id": "part-5",
+          "text": "all got"
+        },
+        {
+          "id": "part-6",
+          "text": "dark"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "here"
+        },
+        {
+          "id": "extra-2",
+          "text": "first"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-29",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-29",
+      "listen": {
+        "lineIds": [
+          "line-29"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«And I know I'll lose control of the things that I say» یعنی «و می‌دونم کنترلِ حرف‌هام رو از دست می‌دم»",
+      "explanationEn": "\"And I know I'll lose control of the things that I say\" means \"And I know I'll lose control of the things that I say\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "و"
+        },
+        {
+          "id": "part-2",
+          "text": "می‌دونم"
+        },
+        {
+          "id": "part-3",
+          "text": "کنترلِ"
+        },
+        {
+          "id": "part-4",
+          "text": "حرف‌هام"
+        },
+        {
+          "id": "part-5",
+          "text": "رو"
+        },
+        {
+          "id": "part-6",
+          "text": "از"
+        },
+        {
+          "id": "part-7",
+          "text": "دست"
+        },
+        {
+          "id": "part-8",
+          "text": "می‌دم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "قسم"
+        },
+        {
+          "id": "extra-2",
+          "text": "می‌خورم"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-35",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-35",
+      "listen": {
+        "lineIds": [
+          "line-35"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Ooh-ooh, ooh-ooh-ooh — اوه-اوه، اوه-اوه-اوه",
+      "explanationEn": "Ooh-ooh, ooh-ooh-ooh — Ooh-ooh, ooh-ooh-ooh",
+      "context": "Ooh-ooh, ____",
+      "translationFa": "اوه-اوه، اوه-اوه-اوه",
+      "accepted": [
+        "ooh-ooh-ooh"
+      ]
+    },
+    {
+      "id": "listen-line-41",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-41",
+      "listen": {
+        "lineIds": [
+          "line-41"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "دیگه چیزی برای از دست دادن یا استفاده یا انجام دادن ندارم",
+      "explanationEn": "I got nothin' left to lose, or use, or do",
+      "translationFa": "دیگه چیزی برای از دست دادن یا استفاده یا انجام دادن ندارم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "I"
+        },
+        {
+          "id": "part-2",
+          "text": "got"
+        },
+        {
+          "id": "part-3",
+          "text": "nothin'"
+        },
+        {
+          "id": "part-4",
+          "text": "left"
+        },
+        {
+          "id": "part-5",
+          "text": "to"
+        },
+        {
+          "id": "part-6",
+          "text": "lose,"
+        },
+        {
+          "id": "part-7",
+          "text": "or"
+        },
+        {
+          "id": "part-8",
+          "text": "use,"
+        },
+        {
+          "id": "part-9",
+          "text": "or"
+        },
+        {
+          "id": "part-10",
+          "text": "do"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "space"
+        },
+        {
+          "id": "extra-2",
+          "text": "alone"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-47",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-47",
+      "listen": {
+        "lineIds": [
+          "line-47"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Ooh-ooh, ooh-ooh-ooh» یعنی «اوه-اوه، اوه-اوه-اوه»",
+      "explanationEn": "\"Ooh-ooh, ooh-ooh-ooh\" means \"Ooh-ooh, ooh-ooh-ooh\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "اوه-اوه،"
+        },
+        {
+          "id": "part-2",
+          "text": "اوه-اوه-اوه"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "دوررو"
+        },
+        {
+          "id": "extra-2",
+          "text": "فرار"
+        }
+      ]
     }
   ],
   "highlights": {

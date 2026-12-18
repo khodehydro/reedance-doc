@@ -6009,6 +6009,402 @@
       "accepted": [
         "We're"
       ]
+    },
+    {
+      "id": "listen-line-3",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-3",
+      "listen": {
+        "lineIds": [
+          "line-3"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "प्यार सजन मेरा, प्यार सजन मेरा",
+      "explanationEn": "प्यार सजन मेरा, प्यार सजन मेरा",
+      "translationFa": "प्यार सजन मेरा, प्यार सजन मेरा",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "प्यार"
+        },
+        {
+          "id": "part-2",
+          "text": "सजन"
+        },
+        {
+          "id": "part-3",
+          "text": "मेरा,"
+        },
+        {
+          "id": "part-4",
+          "text": "प्यार"
+        },
+        {
+          "id": "part-5",
+          "text": "सजन"
+        },
+        {
+          "id": "part-6",
+          "text": "मेरा"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "ceiling"
+        },
+        {
+          "id": "extra-2",
+          "text": "hand"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-9",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-9",
+      "listen": {
+        "lineIds": [
+          "line-9"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Keep me awake 'til darkness turns into day here» یعنی «بیدار نگهم دار تا تاریکی اینجا به روز بدل شود»",
+      "explanationEn": "\"Keep me awake 'til darkness turns into day here\" means \"Keep me awake 'til darkness turns into day here\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "بیدار"
+        },
+        {
+          "id": "part-2",
+          "text": "نگهم"
+        },
+        {
+          "id": "part-3",
+          "text": "دار"
+        },
+        {
+          "id": "part-4",
+          "text": "تا"
+        },
+        {
+          "id": "part-5",
+          "text": "تاریکی"
+        },
+        {
+          "id": "part-6",
+          "text": "اینجا"
+        },
+        {
+          "id": "part-7",
+          "text": "به"
+        },
+        {
+          "id": "part-8",
+          "text": "روز"
+        },
+        {
+          "id": "part-9",
+          "text": "بدل"
+        },
+        {
+          "id": "part-10",
+          "text": "شود"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "کنار"
+        },
+        {
+          "id": "extra-2",
+          "text": "بگذار"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-17",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-17",
+      "listen": {
+        "lineIds": [
+          "line-17"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "(प्यार सजन मेरा, प्यार सजन मेरा) — (प्यार सजन मेरा, प्यार सजन मेरा)",
+      "explanationEn": "(प्यार सजन मेरा, प्यार सजन मेरा) — (प्यार सजन मेरा, प्यार सजन मेरा)",
+      "context": "(____ सजन मेरा, प्यार सजन मेरा)",
+      "translationFa": "(प्यार सजन मेरा, प्यार सजन मेरा)",
+      "accepted": [
+        "प्यार"
+      ]
+    },
+    {
+      "id": "listen-line-23",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-23",
+      "listen": {
+        "lineIds": [
+          "line-23"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "بیدار نگهم دار تا تاریکی اینجا به روز بدل شود",
+      "explanationEn": "Keep me awake 'til darkness turns into day here",
+      "translationFa": "بیدار نگهم دار تا تاریکی اینجا به روز بدل شود",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Keep"
+        },
+        {
+          "id": "part-2",
+          "text": "me"
+        },
+        {
+          "id": "part-3",
+          "text": "awake"
+        },
+        {
+          "id": "part-4",
+          "text": "'til"
+        },
+        {
+          "id": "part-5",
+          "text": "darkness"
+        },
+        {
+          "id": "part-6",
+          "text": "turns"
+        },
+        {
+          "id": "part-7",
+          "text": "into"
+        },
+        {
+          "id": "part-8",
+          "text": "day"
+        },
+        {
+          "id": "part-9",
+          "text": "here"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "them"
+        },
+        {
+          "id": "extra-2",
+          "text": "Cracked"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-29",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-29",
+      "listen": {
+        "lineIds": [
+          "line-29"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«(प्यार सजन मेरा, प्यार-)» یعنی «(प्यार सजन मेरा, प्यार-)»",
+      "explanationEn": "\"(प्यार सजन मेरा, प्यार-)\" means \"(प्यार सजन मेरा, प्यार-)\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "(प्यार"
+        },
+        {
+          "id": "part-2",
+          "text": "सजन"
+        },
+        {
+          "id": "part-3",
+          "text": "मेरा,"
+        },
+        {
+          "id": "part-4",
+          "text": "प्यार-)"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "قلبم"
+        },
+        {
+          "id": "extra-2",
+          "text": "چهره"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-37",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-37",
+      "listen": {
+        "lineIds": [
+          "line-37"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Push up, push up, push up the ceiling — بالا ببر، سقف را بالا ببر",
+      "explanationEn": "Push up, push up, push up the ceiling — Push up, push up, push up the ceiling",
+      "context": "Push up, push up, push up the ____",
+      "translationFa": "بالا ببر، سقف را بالا ببر",
+      "accepted": [
+        "ceiling"
+      ]
+    },
+    {
+      "id": "listen-line-44",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-44",
+      "listen": {
+        "lineIds": [
+          "line-44"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "زمان برایم مهم نیست؛ فقط شبت را به من بده",
+      "explanationEn": "I don't care about time, just give me your night",
+      "translationFa": "زمان برایم مهم نیست؛ فقط شبت را به من بده",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "I"
+        },
+        {
+          "id": "part-2",
+          "text": "don't"
+        },
+        {
+          "id": "part-3",
+          "text": "care"
+        },
+        {
+          "id": "part-4",
+          "text": "about"
+        },
+        {
+          "id": "part-5",
+          "text": "time,"
+        },
+        {
+          "id": "part-6",
+          "text": "just"
+        },
+        {
+          "id": "part-7",
+          "text": "give"
+        },
+        {
+          "id": "part-8",
+          "text": "me"
+        },
+        {
+          "id": "part-9",
+          "text": "your"
+        },
+        {
+          "id": "part-10",
+          "text": "night"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "silhouettes"
+        },
+        {
+          "id": "extra-2",
+          "text": "they"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-52",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-52",
+      "listen": {
+        "lineIds": [
+          "line-52"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«(प्यार सजन मेरा, प्यार-)» یعنی «(प्यार सजन मेरा, प्यार-)»",
+      "explanationEn": "\"(प्यार सजन मेरा, प्यार-)\" means \"(प्यार सजन मेरा, प्यार-)\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "(प्यार"
+        },
+        {
+          "id": "part-2",
+          "text": "सजन"
+        },
+        {
+          "id": "part-3",
+          "text": "मेरा,"
+        },
+        {
+          "id": "part-4",
+          "text": "प्यार-)"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "ببر"
+        },
+        {
+          "id": "extra-2",
+          "text": "کجا"
+        }
+      ]
     }
   ],
   "highlights": {

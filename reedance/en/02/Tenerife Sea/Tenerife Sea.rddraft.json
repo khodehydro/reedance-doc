@@ -5473,6 +5473,430 @@
       "accepted": [
         "'Cause"
       ]
+    },
+    {
+      "id": "listen-line-3",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-3",
+      "listen": {
+        "lineIds": [
+          "line-3"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "این‌طور که کنار گردنت می‌ریزد",
+      "explanationEn": "The way it falls on the side of your neck",
+      "translationFa": "این‌طور که کنار گردنت می‌ریزد",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "The"
+        },
+        {
+          "id": "part-2",
+          "text": "way"
+        },
+        {
+          "id": "part-3",
+          "text": "it"
+        },
+        {
+          "id": "part-4",
+          "text": "falls"
+        },
+        {
+          "id": "part-5",
+          "text": "on"
+        },
+        {
+          "id": "part-6",
+          "text": "the"
+        },
+        {
+          "id": "part-7",
+          "text": "side"
+        },
+        {
+          "id": "part-8",
+          "text": "of"
+        },
+        {
+          "id": "part-9",
+          "text": "your"
+        },
+        {
+          "id": "part-10",
+          "text": "neck"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "ever"
+        },
+        {
+          "id": "extra-2",
+          "text": "enough"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-8",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-8",
+      "listen": {
+        "lineIds": [
+          "line-8"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«As if no one knows anything but us» یعنی «انگار جز ما هیچ‌کس چیزی نمی‌داند»",
+      "explanationEn": "\"As if no one knows anything but us\" means \"As if no one knows anything but us\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "انگار"
+        },
+        {
+          "id": "part-2",
+          "text": "جز"
+        },
+        {
+          "id": "part-3",
+          "text": "ما"
+        },
+        {
+          "id": "part-4",
+          "text": "هیچ‌کس"
+        },
+        {
+          "id": "part-5",
+          "text": "چیزی"
+        },
+        {
+          "id": "part-6",
+          "text": "نمی‌داند"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "وقتی"
+        },
+        {
+          "id": "extra-2",
+          "text": "می‌کشی"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-13",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-13",
+      "listen": {
+        "lineIds": [
+          "line-13"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "So in love, so in love — این‌قدر عاشقم، این‌قدر عاشق",
+      "explanationEn": "So in love, so in love — So in love, so in love",
+      "context": "So in ____, so in love",
+      "translationFa": "این‌قدر عاشقم، این‌قدر عاشق",
+      "accepted": [
+        "love"
+      ]
+    },
+    {
+      "id": "listen-line-18",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-18",
+      "listen": {
+        "lineIds": [
+          "line-18"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "و همهٔ صداهایی که اینجا احاطه‌مان کرده‌اند",
+      "explanationEn": "And all of the voices surrounding us here",
+      "translationFa": "و همهٔ صداهایی که اینجا احاطه‌مان کرده‌اند",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "And"
+        },
+        {
+          "id": "part-2",
+          "text": "all"
+        },
+        {
+          "id": "part-3",
+          "text": "of"
+        },
+        {
+          "id": "part-4",
+          "text": "the"
+        },
+        {
+          "id": "part-5",
+          "text": "voices"
+        },
+        {
+          "id": "part-6",
+          "text": "surrounding"
+        },
+        {
+          "id": "part-7",
+          "text": "us"
+        },
+        {
+          "id": "part-8",
+          "text": "here"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "much"
+        },
+        {
+          "id": "extra-2",
+          "text": "You"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-24",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-24",
+      "listen": {
+        "lineIds": [
+          "line-24"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«'Cause all that you are is all that I'll ever need» یعنی «چون تمامِ وجودت همان چیزی است که همیشه نیاز دارم»",
+      "explanationEn": "\"'Cause all that you are is all that I'll ever need\" means \"'Cause all that you are is all that I'll ever need\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "چون"
+        },
+        {
+          "id": "part-2",
+          "text": "تمامِ"
+        },
+        {
+          "id": "part-3",
+          "text": "وجودت"
+        },
+        {
+          "id": "part-4",
+          "text": "همان"
+        },
+        {
+          "id": "part-5",
+          "text": "چیزی"
+        },
+        {
+          "id": "part-6",
+          "text": "است"
+        },
+        {
+          "id": "part-7",
+          "text": "که"
+        },
+        {
+          "id": "part-8",
+          "text": "همیشه"
+        },
+        {
+          "id": "part-9",
+          "text": "نیاز"
+        },
+        {
+          "id": "part-10",
+          "text": "دارم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "را"
+        },
+        {
+          "id": "extra-2",
+          "text": "می‌کند"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-29",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-29",
+      "listen": {
+        "lineIds": [
+          "line-29"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Lumiere, darling — لومیِر، عزیزم",
+      "explanationEn": "Lumiere, darling — Lumiere, darling",
+      "context": "____, darling",
+      "translationFa": "لومیِر، عزیزم",
+      "accepted": [
+        "Lumiere"
+      ]
+    },
+    {
+      "id": "listen-line-34",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-34",
+      "listen": {
+        "lineIds": [
+          "line-34"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "می‌خواهم بدانی که برایم کافی است",
+      "explanationEn": "I want you to know it's enough for me",
+      "translationFa": "می‌خواهم بدانی که برایم کافی است",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "I"
+        },
+        {
+          "id": "part-2",
+          "text": "want"
+        },
+        {
+          "id": "part-3",
+          "text": "you"
+        },
+        {
+          "id": "part-4",
+          "text": "to"
+        },
+        {
+          "id": "part-5",
+          "text": "know"
+        },
+        {
+          "id": "part-6",
+          "text": "it's"
+        },
+        {
+          "id": "part-7",
+          "text": "enough"
+        },
+        {
+          "id": "part-8",
+          "text": "for"
+        },
+        {
+          "id": "part-9",
+          "text": "me"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "too"
+        },
+        {
+          "id": "extra-2",
+          "text": "moment"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-39",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-39",
+      "listen": {
+        "lineIds": [
+          "line-39"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«You look so wonderful in your dress» یعنی «در پیراهنت فوق‌العاده زیبا به نظر می‌رسی»",
+      "explanationEn": "\"You look so wonderful in your dress\" means \"You look so wonderful in your dress\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "در"
+        },
+        {
+          "id": "part-2",
+          "text": "پیراهنت"
+        },
+        {
+          "id": "part-3",
+          "text": "فوق‌العاده"
+        },
+        {
+          "id": "part-4",
+          "text": "زیبا"
+        },
+        {
+          "id": "part-5",
+          "text": "به"
+        },
+        {
+          "id": "part-6",
+          "text": "نظر"
+        },
+        {
+          "id": "part-7",
+          "text": "می‌رسی"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "تنریف"
+        },
+        {
+          "id": "extra-2",
+          "text": "هیچ‌کس"
+        }
+      ]
     }
   ],
   "highlights": {

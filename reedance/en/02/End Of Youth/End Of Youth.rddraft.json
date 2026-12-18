@@ -6766,6 +6766,406 @@
       "accepted": [
         "that's"
       ]
+    },
+    {
+      "id": "listen-line-5",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-5",
+      "listen": {
+        "lineIds": [
+          "line-5"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "سعی کردم رشد کنم، اما گذشته خردم می‌کند",
+      "explanationEn": "Tried to grow, but the past, it tears me down to size",
+      "translationFa": "سعی کردم رشد کنم، اما گذشته خردم می‌کند",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Tried to"
+        },
+        {
+          "id": "part-2",
+          "text": "grow, but"
+        },
+        {
+          "id": "part-3",
+          "text": "the past,"
+        },
+        {
+          "id": "part-4",
+          "text": "it tears"
+        },
+        {
+          "id": "part-5",
+          "text": "me down"
+        },
+        {
+          "id": "part-6",
+          "text": "to size"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "meant"
+        },
+        {
+          "id": "extra-2",
+          "text": "well"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-10",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-10",
+      "listen": {
+        "lineIds": [
+          "line-10"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Is this the ending of our youth when pain starts taking over?» یعنی «آیا وقتی درد غلبه می‌کند، جوانیِ ما به پایان می‌رسد؟»",
+      "explanationEn": "\"Is this the ending of our youth when pain starts taking over?\" means \"Is this the ending of our youth when pain starts taking over?\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "آیا"
+        },
+        {
+          "id": "part-2",
+          "text": "وقتی"
+        },
+        {
+          "id": "part-3",
+          "text": "درد"
+        },
+        {
+          "id": "part-4",
+          "text": "غلبه"
+        },
+        {
+          "id": "part-5",
+          "text": "می‌کند،"
+        },
+        {
+          "id": "part-6",
+          "text": "جوانیِ"
+        },
+        {
+          "id": "part-7",
+          "text": "ما"
+        },
+        {
+          "id": "part-8",
+          "text": "به"
+        },
+        {
+          "id": "part-9",
+          "text": "پایان"
+        },
+        {
+          "id": "part-10",
+          "text": "می‌رسد؟"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "کردم"
+        },
+        {
+          "id": "extra-2",
+          "text": "بیایم"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-14",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-14",
+      "listen": {
+        "lineIds": [
+          "line-14"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "We spend our youth with arms and hearts wide open — جوانی‌مان را با آغوش و قلبی گشوده می‌گذرانیم",
+      "explanationEn": "We spend our youth with arms and hearts wide open — We spend our youth with arms and hearts wide open",
+      "context": "We spend our youth with arms and ____ wide open",
+      "translationFa": "جوانی‌مان را با آغوش و قلبی گشوده می‌گذرانیم",
+      "accepted": [
+        "hearts"
+      ]
+    },
+    {
+      "id": "listen-line-18",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-18",
+      "listen": {
+        "lineIds": [
+          "line-18"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "در آغاز فقط پسری بودم، اما مثل یک مرد به من تکیه کردند",
+      "explanationEn": "Just a boy at the start, they lent on like a man",
+      "translationFa": "در آغاز فقط پسری بودم، اما مثل یک مرد به من تکیه کردند",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Just a"
+        },
+        {
+          "id": "part-2",
+          "text": "boy at"
+        },
+        {
+          "id": "part-3",
+          "text": "the start,"
+        },
+        {
+          "id": "part-4",
+          "text": "they lent"
+        },
+        {
+          "id": "part-5",
+          "text": "on like"
+        },
+        {
+          "id": "part-6",
+          "text": "a man"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "hole"
+        },
+        {
+          "id": "extra-2",
+          "text": "hope"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-26",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-26",
+      "listen": {
+        "lineIds": [
+          "line-26"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«I just don't know if I can ever just let it go» یعنی «فقط نمی‌دانم اصلاً می‌توانم رهایش کنم یا نه»",
+      "explanationEn": "\"I just don't know if I can ever just let it go\" means \"I just don't know if I can ever just let it go\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "فقط"
+        },
+        {
+          "id": "part-2",
+          "text": "نمی‌دانم"
+        },
+        {
+          "id": "part-3",
+          "text": "اصلاً"
+        },
+        {
+          "id": "part-4",
+          "text": "می‌توانم"
+        },
+        {
+          "id": "part-5",
+          "text": "رهایش"
+        },
+        {
+          "id": "part-6",
+          "text": "کنم"
+        },
+        {
+          "id": "part-7",
+          "text": "یا"
+        },
+        {
+          "id": "part-8",
+          "text": "نه"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "سوگم"
+        },
+        {
+          "id": "extra-2",
+          "text": "نصیحت"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-30",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-30",
+      "listen": {
+        "lineIds": [
+          "line-30"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "And then the dark gets in and that's the end of youth — بعد تاریکی راه می‌یابد و این پایانِ جوانی است",
+      "explanationEn": "And then the dark gets in and that's the end of youth — And then the dark gets in and that's the end of youth",
+      "context": "And then the dark gets in and ____ the end of youth",
+      "translationFa": "بعد تاریکی راه می‌یابد و این پایانِ جوانی است",
+      "accepted": [
+        "that's"
+      ]
+    },
+    {
+      "id": "listen-line-35",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-35",
+      "listen": {
+        "lineIds": [
+          "line-35"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "فقط نمی‌دانم اصلاً می‌توانم رهایش کنم یا نه",
+      "explanationEn": "I just don't know if I can ever just let it go",
+      "translationFa": "فقط نمی‌دانم اصلاً می‌توانم رهایش کنم یا نه",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "I just"
+        },
+        {
+          "id": "part-2",
+          "text": "don't know"
+        },
+        {
+          "id": "part-3",
+          "text": "if I"
+        },
+        {
+          "id": "part-4",
+          "text": "can ever"
+        },
+        {
+          "id": "part-5",
+          "text": "just let"
+        },
+        {
+          "id": "part-6",
+          "text": "it go"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "past"
+        },
+        {
+          "id": "extra-2",
+          "text": "hands"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-40",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-40",
+      "listen": {
+        "lineIds": [
+          "line-40"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«We spend our youth with arms and hearts wide open» یعنی «جوانی‌مان را با آغوش و قلبی گشوده می‌گذرانیم»",
+      "explanationEn": "\"We spend our youth with arms and hearts wide open\" means \"We spend our youth with arms and hearts wide open\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "جوانی‌مان"
+        },
+        {
+          "id": "part-2",
+          "text": "را"
+        },
+        {
+          "id": "part-3",
+          "text": "با"
+        },
+        {
+          "id": "part-4",
+          "text": "آغوش"
+        },
+        {
+          "id": "part-5",
+          "text": "و"
+        },
+        {
+          "id": "part-6",
+          "text": "قلبی"
+        },
+        {
+          "id": "part-7",
+          "text": "گشوده"
+        },
+        {
+          "id": "part-8",
+          "text": "می‌گذرانیم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "بگیرم"
+        },
+        {
+          "id": "extra-2",
+          "text": "هیچ‌وقت"
+        }
+      ]
     }
   ],
   "highlights": {

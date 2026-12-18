@@ -7885,6 +7885,426 @@
       "accepted": [
         "it's"
       ]
+    },
+    {
+      "id": "listen-line-4",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-4",
+      "listen": {
+        "lineIds": [
+          "line-4"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "بسه دیگه، از حد گذشتی، بسه دیگه",
+      "explanationEn": "So stop this, you've gone too far, enough is enough",
+      "translationFa": "بسه دیگه، از حد گذشتی، بسه دیگه",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "So"
+        },
+        {
+          "id": "part-2",
+          "text": "stop"
+        },
+        {
+          "id": "part-3",
+          "text": "this,"
+        },
+        {
+          "id": "part-4",
+          "text": "you've"
+        },
+        {
+          "id": "part-5",
+          "text": "gone"
+        },
+        {
+          "id": "part-6",
+          "text": "too"
+        },
+        {
+          "id": "part-7",
+          "text": "far,"
+        },
+        {
+          "id": "part-8",
+          "text": "enough"
+        },
+        {
+          "id": "part-9",
+          "text": "is"
+        },
+        {
+          "id": "part-10",
+          "text": "enough"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "wonder"
+        },
+        {
+          "id": "extra-2",
+          "text": "we"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-10",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-10",
+      "listen": {
+        "lineIds": [
+          "line-10"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Now every day I hate you just a little more» یعنی «حالا هر روز یه ذره بیشتر ازت متنفتم»",
+      "explanationEn": "\"Now every day I hate you just a little more\" means \"Now every day I hate you just a little more\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "حالا"
+        },
+        {
+          "id": "part-2",
+          "text": "هر"
+        },
+        {
+          "id": "part-3",
+          "text": "روز"
+        },
+        {
+          "id": "part-4",
+          "text": "یه"
+        },
+        {
+          "id": "part-5",
+          "text": "ذره"
+        },
+        {
+          "id": "part-6",
+          "text": "بیشتر"
+        },
+        {
+          "id": "part-7",
+          "text": "ازت"
+        },
+        {
+          "id": "part-8",
+          "text": "متنفتم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "رو"
+        },
+        {
+          "id": "extra-2",
+          "text": "و"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-17",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-17",
+      "listen": {
+        "lineIds": [
+          "line-17"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Oh, I used to love you — آه، قبلاً دوستت داشتم",
+      "explanationEn": "Oh, I used to love you — Oh, I used to love you",
+      "context": "Oh, I ____ to love you",
+      "translationFa": "آه، قبلاً دوستت داشتم",
+      "accepted": [
+        "used"
+      ]
+    },
+    {
+      "id": "listen-line-26",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-26",
+      "listen": {
+        "lineIds": [
+          "line-26"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "همهٔ بخشش‌هات رو بذار تو سطل آشغال",
+      "explanationEn": "Take all your apologies and put 'em in a bin",
+      "translationFa": "همهٔ بخشش‌هات رو بذار تو سطل آشغال",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Take"
+        },
+        {
+          "id": "part-2",
+          "text": "all"
+        },
+        {
+          "id": "part-3",
+          "text": "your"
+        },
+        {
+          "id": "part-4",
+          "text": "apologies"
+        },
+        {
+          "id": "part-5",
+          "text": "and"
+        },
+        {
+          "id": "part-6",
+          "text": "put"
+        },
+        {
+          "id": "part-7",
+          "text": "'em"
+        },
+        {
+          "id": "part-8",
+          "text": "in"
+        },
+        {
+          "id": "part-9",
+          "text": "a"
+        },
+        {
+          "id": "part-10",
+          "text": "bin"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "time"
+        },
+        {
+          "id": "extra-2",
+          "text": "it's"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-32",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-32",
+      "listen": {
+        "lineIds": [
+          "line-32"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«But, between now and then» یعنی «ولی، بین حالا و اون موقع»",
+      "explanationEn": "\"But, between now and then\" means \"But, between now and then\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "ولی،"
+        },
+        {
+          "id": "part-2",
+          "text": "بین"
+        },
+        {
+          "id": "part-3",
+          "text": "حالا"
+        },
+        {
+          "id": "part-4",
+          "text": "و"
+        },
+        {
+          "id": "part-5",
+          "text": "اون"
+        },
+        {
+          "id": "part-6",
+          "text": "موقع"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "نگران"
+        },
+        {
+          "id": "extra-2",
+          "text": "نگاه"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-39",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-39",
+      "listen": {
+        "lineIds": [
+          "line-39"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "And say it's not your fault — و بگو تقصیر خودت نیست",
+      "explanationEn": "And say it's not your fault — And say it's not your fault",
+      "context": "And say it's not your ____",
+      "translationFa": "و بگو تقصیر خودت نیست",
+      "accepted": [
+        "fault"
+      ]
+    },
+    {
+      "id": "listen-line-46",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-46",
+      "listen": {
+        "lineIds": [
+          "line-46"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "و من، گاهی می‌پرسم، با حسرت زندگی می‌کنی؟",
+      "explanationEn": "And I, I sometimes wonder, do you live with regret?",
+      "translationFa": "و من، گاهی می‌پرسم، با حسرت زندگی می‌کنی؟",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "And"
+        },
+        {
+          "id": "part-2",
+          "text": "I,"
+        },
+        {
+          "id": "part-3",
+          "text": "I"
+        },
+        {
+          "id": "part-4",
+          "text": "sometimes"
+        },
+        {
+          "id": "part-5",
+          "text": "wonder,"
+        },
+        {
+          "id": "part-6",
+          "text": "do"
+        },
+        {
+          "id": "part-7",
+          "text": "you"
+        },
+        {
+          "id": "part-8",
+          "text": "live"
+        },
+        {
+          "id": "part-9",
+          "text": "with"
+        },
+        {
+          "id": "part-10",
+          "text": "regret?"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "crazy"
+        },
+        {
+          "id": "extra-2",
+          "text": "fault"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-53",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-53",
+      "listen": {
+        "lineIds": [
+          "line-53"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«And say it's not your fault» یعنی «و بگو تقصیر خودت نیست»",
+      "explanationEn": "\"And say it's not your fault\" means \"And say it's not your fault\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "و"
+        },
+        {
+          "id": "part-2",
+          "text": "بگو"
+        },
+        {
+          "id": "part-3",
+          "text": "تقصیر"
+        },
+        {
+          "id": "part-4",
+          "text": "خودت"
+        },
+        {
+          "id": "part-5",
+          "text": "نیست"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "می‌خوری"
+        },
+        {
+          "id": "extra-2",
+          "text": "لطفا"
+        }
+      ]
     }
   ],
   "highlights": {

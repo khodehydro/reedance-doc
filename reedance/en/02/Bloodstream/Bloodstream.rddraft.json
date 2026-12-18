@@ -7481,6 +7481,354 @@
       "accepted": [
         "I've"
       ]
+    },
+    {
+      "id": "listen-line-5",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-5",
+      "listen": {
+        "lineIds": [
+          "line-5"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "مدت‌هاست اینجا نشستم",
+      "explanationEn": "I've been sittin' here for ages",
+      "translationFa": "مدت‌هاست اینجا نشستم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "I've"
+        },
+        {
+          "id": "part-2",
+          "text": "been"
+        },
+        {
+          "id": "part-3",
+          "text": "sittin'"
+        },
+        {
+          "id": "part-4",
+          "text": "here"
+        },
+        {
+          "id": "part-5",
+          "text": "for"
+        },
+        {
+          "id": "part-6",
+          "text": "ages"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "meant"
+        },
+        {
+          "id": "extra-2",
+          "text": "tell"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-13",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-13",
+      "listen": {
+        "lineIds": [
+          "line-13"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«This is how it ends» یعنی «پایانش این‌طوریه»",
+      "explanationEn": "\"This is how it ends\" means \"This is how it ends\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "پایانش"
+        },
+        {
+          "id": "part-2",
+          "text": "این‌طوریه"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "زن"
+        },
+        {
+          "id": "extra-2",
+          "text": "محو"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-21",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-21",
+      "listen": {
+        "lineIds": [
+          "line-21"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "God, make me another one — خدایا، یکی دیگه برام بساز",
+      "explanationEn": "God, make me another one — God, make me another one",
+      "context": "God, make me ____ one",
+      "translationFa": "خدایا، یکی دیگه برام بساز",
+      "accepted": [
+        "another"
+      ]
+    },
+    {
+      "id": "listen-line-29",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-29",
+      "listen": {
+        "lineIds": [
+          "line-29"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "یکی‌دو تا می‌تونن ذهنم رو آزاد کنن",
+      "explanationEn": "One or two could free my mind",
+      "translationFa": "یکی‌دو تا می‌تونن ذهنم رو آزاد کنن",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "One"
+        },
+        {
+          "id": "part-2",
+          "text": "or"
+        },
+        {
+          "id": "part-3",
+          "text": "two"
+        },
+        {
+          "id": "part-4",
+          "text": "could"
+        },
+        {
+          "id": "part-5",
+          "text": "free"
+        },
+        {
+          "id": "part-6",
+          "text": "my"
+        },
+        {
+          "id": "part-7",
+          "text": "mind"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "Couple"
+        },
+        {
+          "id": "extra-2",
+          "text": "ways"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-38",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-38",
+      "listen": {
+        "lineIds": [
+          "line-38"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Calling out across the line» یعنی «از آن‌سوی خط صدام می‌زنن»",
+      "explanationEn": "\"Calling out across the line\" means \"Calling out across the line\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "از"
+        },
+        {
+          "id": "part-2",
+          "text": "آن‌سوی"
+        },
+        {
+          "id": "part-3",
+          "text": "خط"
+        },
+        {
+          "id": "part-4",
+          "text": "صدام"
+        },
+        {
+          "id": "part-5",
+          "text": "می‌زنن"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "دیدم"
+        },
+        {
+          "id": "extra-2",
+          "text": "مواد"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-46",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-46",
+      "listen": {
+        "lineIds": [
+          "line-46"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Calling out across the line — از آن‌سوی خط صدام می‌زنن",
+      "explanationEn": "Calling out across the line — Calling out across the line",
+      "context": "____ out across the line",
+      "translationFa": "از آن‌سوی خط صدام می‌زنن",
+      "accepted": [
+        "Calling"
+      ]
+    },
+    {
+      "id": "listen-line-55",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-55",
+      "listen": {
+        "lineIds": [
+          "line-55"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "بهم بگو کی اثر می‌کنه",
+      "explanationEn": "Tell me when it kicks in",
+      "translationFa": "بهم بگو کی اثر می‌کنه",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Tell"
+        },
+        {
+          "id": "part-2",
+          "text": "me"
+        },
+        {
+          "id": "part-3",
+          "text": "when"
+        },
+        {
+          "id": "part-4",
+          "text": "it"
+        },
+        {
+          "id": "part-5",
+          "text": "kicks"
+        },
+        {
+          "id": "part-6",
+          "text": "in"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "upon"
+        },
+        {
+          "id": "extra-2",
+          "text": "right"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-66",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-66",
+      "listen": {
+        "lineIds": [
+          "line-66"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«And I saw scars upon her» یعنی «و روی او زخم‌هایی دیدم»",
+      "explanationEn": "\"And I saw scars upon her\" means \"And I saw scars upon her\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "و"
+        },
+        {
+          "id": "part-2",
+          "text": "روی"
+        },
+        {
+          "id": "part-3",
+          "text": "او"
+        },
+        {
+          "id": "part-4",
+          "text": "زخم‌هایی"
+        },
+        {
+          "id": "part-5",
+          "text": "دیدم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "توی"
+        },
+        {
+          "id": "extra-2",
+          "text": "می‌سوزن"
+        }
+      ]
     }
   ],
   "highlights": {

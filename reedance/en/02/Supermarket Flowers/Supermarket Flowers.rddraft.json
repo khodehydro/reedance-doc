@@ -6469,6 +6469,402 @@
       "accepted": [
         "You're"
       ]
+    },
+    {
+      "id": "listen-line-3",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-3",
+      "listen": {
+        "lineIds": [
+          "line-3"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "آلبوم عکس‌هایی که مَتِو درست کرده بود رو جمع کردم",
+      "explanationEn": "Packed up the photo album Matthew had made",
+      "translationFa": "آلبوم عکس‌هایی که مَتِو درست کرده بود رو جمع کردم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Packed"
+        },
+        {
+          "id": "part-2",
+          "text": "up"
+        },
+        {
+          "id": "part-3",
+          "text": "the"
+        },
+        {
+          "id": "part-4",
+          "text": "photo"
+        },
+        {
+          "id": "part-5",
+          "text": "album"
+        },
+        {
+          "id": "part-6",
+          "text": "Matthew"
+        },
+        {
+          "id": "part-7",
+          "text": "had"
+        },
+        {
+          "id": "part-8",
+          "text": "made"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "put"
+        },
+        {
+          "id": "extra-2",
+          "text": "Spread"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-7",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-7",
+      "listen": {
+        "lineIds": [
+          "line-7"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Dad always told me, \"Don't you cry when you're down\"» یعنی «بابا همیشه می‌گفت: «وقتی حالت بدِّه گریه نکن»»",
+      "explanationEn": "\"Dad always told me, \"Don't you cry when you're down\"\" means \"Dad always told me, 'Don't you cry when you're down'\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "بابا"
+        },
+        {
+          "id": "part-2",
+          "text": "همیشه"
+        },
+        {
+          "id": "part-3",
+          "text": "می‌گفت:"
+        },
+        {
+          "id": "part-4",
+          "text": "«وقتی"
+        },
+        {
+          "id": "part-5",
+          "text": "حالت"
+        },
+        {
+          "id": "part-6",
+          "text": "بدِّه"
+        },
+        {
+          "id": "part-7",
+          "text": "گریه"
+        },
+        {
+          "id": "part-8",
+          "text": "نکن»"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "زیسته‌شده‌ست"
+        },
+        {
+          "id": "extra-2",
+          "text": "جان"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-11",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-11",
+      "listen": {
+        "lineIds": [
+          "line-11"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "So I'll sing Hallelujah — پس هاللویا می‌خونم",
+      "explanationEn": "So I'll sing Hallelujah — So I'll sing Hallelujah",
+      "context": "So I'll sing ____",
+      "translationFa": "پس هاللویا می‌خونم",
+      "accepted": [
+        "Hallelujah"
+      ]
+    },
+    {
+      "id": "listen-line-15",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-15",
+      "listen": {
+        "lineIds": [
+          "line-15"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "و وقتی خدا برمی‌دارِت، می‌گیم هاللویا",
+      "explanationEn": "And when God takes you back we'll say Hallelujah",
+      "translationFa": "و وقتی خدا برمی‌دارِت، می‌گیم هاللویا",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "And"
+        },
+        {
+          "id": "part-2",
+          "text": "when"
+        },
+        {
+          "id": "part-3",
+          "text": "God"
+        },
+        {
+          "id": "part-4",
+          "text": "takes"
+        },
+        {
+          "id": "part-5",
+          "text": "you"
+        },
+        {
+          "id": "part-6",
+          "text": "back"
+        },
+        {
+          "id": "part-7",
+          "text": "we'll"
+        },
+        {
+          "id": "part-8",
+          "text": "say"
+        },
+        {
+          "id": "part-9",
+          "text": "Hallelujah"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "an"
+        },
+        {
+          "id": "extra-2",
+          "text": "got"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-19",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-19",
+      "listen": {
+        "lineIds": [
+          "line-19"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«John says he'd drive then put his hand on my cheek» یعنی «جان می‌گه ماشین می‌رونه و دستش رو می‌ذاره روی گونه‌ام»",
+      "explanationEn": "\"John says he'd drive then put his hand on my cheek\" means \"John says he'd drive then put his hand on my cheek\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "جان"
+        },
+        {
+          "id": "part-2",
+          "text": "می‌گه"
+        },
+        {
+          "id": "part-3",
+          "text": "ماشین"
+        },
+        {
+          "id": "part-4",
+          "text": "می‌رونه"
+        },
+        {
+          "id": "part-5",
+          "text": "و"
+        },
+        {
+          "id": "part-6",
+          "text": "دستش"
+        },
+        {
+          "id": "part-7",
+          "text": "رو"
+        },
+        {
+          "id": "part-8",
+          "text": "می‌ذاره"
+        },
+        {
+          "id": "part-9",
+          "text": "روی"
+        },
+        {
+          "id": "part-10",
+          "text": "گونه‌ام"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "زنجبیلی"
+        },
+        {
+          "id": "extra-2",
+          "text": "چون"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-24",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-24",
+      "listen": {
+        "lineIds": [
+          "line-24"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "You were an angel in the shape of my mum — تو فرشته بودی به شکلِ مامانم",
+      "explanationEn": "You were an angel in the shape of my mum — You were an angel in the shape of my mum",
+      "context": "You were an ____ in the shape of my mum",
+      "translationFa": "تو فرشته بودی به شکلِ مامانم",
+      "accepted": [
+        "angel"
+      ]
+    },
+    {
+      "id": "listen-line-28",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-28",
+      "listen": {
+        "lineIds": [
+          "line-28"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "خونه‌ای",
+      "explanationEn": "You're home",
+      "translationFa": "خونه‌ای",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "You're"
+        },
+        {
+          "id": "part-2",
+          "text": "home"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "stacked"
+        },
+        {
+          "id": "extra-2",
+          "text": "says"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-33",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-33",
+      "listen": {
+        "lineIds": [
+          "line-33"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«That when God took you back he said Hallelujah» یعنی «که وقتی خدا برداشتِت، گفت هاللویا»",
+      "explanationEn": "\"That when God took you back he said Hallelujah\" means \"That when God took you back he said Hallelujah\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "که"
+        },
+        {
+          "id": "part-2",
+          "text": "وقتی"
+        },
+        {
+          "id": "part-3",
+          "text": "خدا"
+        },
+        {
+          "id": "part-4",
+          "text": "برداشتِت،"
+        },
+        {
+          "id": "part-5",
+          "text": "گفت"
+        },
+        {
+          "id": "part-6",
+          "text": "هاللویا"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "آبجوی"
+        },
+        {
+          "id": "extra-2",
+          "text": "قبل"
+        }
+      ]
     }
   ],
   "highlights": {

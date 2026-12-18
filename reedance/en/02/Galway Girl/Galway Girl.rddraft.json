@@ -6690,6 +6690,394 @@
       "accepted": [
         "we've"
       ]
+    },
+    {
+      "id": "listen-line-4",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-4",
+      "listen": {
+        "lineIds": [
+          "line-4"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "گفتم: «عزیزم، فقط می‌خواهم برقصم»",
+      "explanationEn": "Said, \"Baby, I just want to dance\"",
+      "translationFa": "گفتم: «عزیزم، فقط می‌خواهم برقصم»",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Said,"
+        },
+        {
+          "id": "part-2",
+          "text": "\"Baby,"
+        },
+        {
+          "id": "part-3",
+          "text": "I"
+        },
+        {
+          "id": "part-4",
+          "text": "just"
+        },
+        {
+          "id": "part-5",
+          "text": "want"
+        },
+        {
+          "id": "part-6",
+          "text": "to"
+        },
+        {
+          "id": "part-7",
+          "text": "dance\""
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "we"
+        },
+        {
+          "id": "extra-2",
+          "text": "perfect"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-11",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-11",
+      "listen": {
+        "lineIds": [
+          "line-11"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Chatted some more, one more drink at the bar» یعنی «بیشتر گپ زدیم و یک نوشیدنیِ دیگر در بار خوردیم»",
+      "explanationEn": "\"Chatted some more, one more drink at the bar\" means \"Chatted some more, one more drink at the bar\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "بیشتر"
+        },
+        {
+          "id": "part-2",
+          "text": "گپ"
+        },
+        {
+          "id": "part-3",
+          "text": "زدیم"
+        },
+        {
+          "id": "part-4",
+          "text": "و"
+        },
+        {
+          "id": "part-5",
+          "text": "یک"
+        },
+        {
+          "id": "part-6",
+          "text": "نوشیدنیِ"
+        },
+        {
+          "id": "part-7",
+          "text": "دیگر"
+        },
+        {
+          "id": "part-8",
+          "text": "در"
+        },
+        {
+          "id": "part-9",
+          "text": "بار"
+        },
+        {
+          "id": "part-10",
+          "text": "خوردیم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "خانه"
+        },
+        {
+          "id": "extra-2",
+          "text": "برقصد"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-17",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-17",
+      "listen": {
+        "lineIds": [
+          "line-17"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "With my pretty little Galway Girl — با دخترِ زیبای کوچکِ گالویِ من",
+      "explanationEn": "With my pretty little Galway Girl — With my pretty little Galway Girl",
+      "context": "With my ____ little Galway Girl",
+      "translationFa": "با دخترِ زیبای کوچکِ گالویِ من",
+      "accepted": [
+        "pretty"
+      ]
+    },
+    {
+      "id": "listen-line-24",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-24",
+      "listen": {
+        "lineIds": [
+          "line-24"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "در بار بی‌همراهی ساز می‌خواند و با پاهایش ضرب می‌گرفت",
+      "explanationEn": "A capella in the bar using her feet for a beat",
+      "translationFa": "در بار بی‌همراهی ساز می‌خواند و با پاهایش ضرب می‌گرفت",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "A capella"
+        },
+        {
+          "id": "part-2",
+          "text": "in the"
+        },
+        {
+          "id": "part-3",
+          "text": "bar using"
+        },
+        {
+          "id": "part-4",
+          "text": "her feet"
+        },
+        {
+          "id": "part-5",
+          "text": "for a"
+        },
+        {
+          "id": "part-6",
+          "text": "beat"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "repeat"
+        },
+        {
+          "id": "extra-2",
+          "text": "too"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-31",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-31",
+      "listen": {
+        "lineIds": [
+          "line-31"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«My pretty little Galway Girl» یعنی «دختر زیبای کوچکِ گالویِ من»",
+      "explanationEn": "\"My pretty little Galway Girl\" means \"My pretty little Galway Girl\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "دختر"
+        },
+        {
+          "id": "part-2",
+          "text": "زیبای"
+        },
+        {
+          "id": "part-3",
+          "text": "کوچکِ"
+        },
+        {
+          "id": "part-4",
+          "text": "گالویِ"
+        },
+        {
+          "id": "part-5",
+          "text": "من"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "اتاق"
+        },
+        {
+          "id": "extra-2",
+          "text": "همراهش"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-36",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-36",
+      "listen": {
+        "lineIds": [
+          "line-36"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "I was holding her hand, her hand was holding mine — دستش را گرفته بودم و او هم دست مرا",
+      "explanationEn": "I was holding her hand, her hand was holding mine — I was holding her hand, her hand was holding mine",
+      "context": "I was ____ her hand, her hand was holding mine",
+      "translationFa": "دستش را گرفته بودم و او هم دست مرا",
+      "accepted": [
+        "holding"
+      ]
+    },
+    {
+      "id": "listen-line-42",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-42",
+      "listen": {
+        "lineIds": [
+          "line-42"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "دربارهٔ دخترِ گالوی و شبی بی‌نقص",
+      "explanationEn": "About a Galway Girl and a perfect night",
+      "translationFa": "دربارهٔ دخترِ گالوی و شبی بی‌نقص",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "About"
+        },
+        {
+          "id": "part-2",
+          "text": "a"
+        },
+        {
+          "id": "part-3",
+          "text": "Galway"
+        },
+        {
+          "id": "part-4",
+          "text": "Girl"
+        },
+        {
+          "id": "part-5",
+          "text": "and"
+        },
+        {
+          "id": "part-6",
+          "text": "a"
+        },
+        {
+          "id": "part-7",
+          "text": "perfect"
+        },
+        {
+          "id": "part-8",
+          "text": "night"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "because"
+        },
+        {
+          "id": "extra-2",
+          "text": "tunes"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-48",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-48",
+      "listen": {
+        "lineIds": [
+          "line-48"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«My, my, my, my, my, my, my Galway Girl» یعنی «دختر زیبای کوچکِ گالویِ من»",
+      "explanationEn": "\"My, my, my, my, my, my, my Galway Girl\" means \"My, my, my, my, my, my, my Galway Girl\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "دختر"
+        },
+        {
+          "id": "part-2",
+          "text": "زیبای"
+        },
+        {
+          "id": "part-3",
+          "text": "کوچکِ"
+        },
+        {
+          "id": "part-4",
+          "text": "گالویِ"
+        },
+        {
+          "id": "part-5",
+          "text": "من"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "ترانه‌های"
+        },
+        {
+          "id": "extra-2",
+          "text": "گرافتون"
+        }
+      ]
     }
   ],
   "highlights": {

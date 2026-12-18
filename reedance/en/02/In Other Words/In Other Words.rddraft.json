@@ -5752,6 +5752,382 @@
       "accepted": [
         "there's"
       ]
+    },
+    {
+      "id": "listen-line-3",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-3",
+      "listen": {
+        "lineIds": [
+          "line-3"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "لبخندت را بده، با همهٔ گوشه‌های پنهانت",
+      "explanationEn": "Give me your smile, all your hidden corners",
+      "translationFa": "لبخندت را بده، با همهٔ گوشه‌های پنهانت",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Give"
+        },
+        {
+          "id": "part-2",
+          "text": "me"
+        },
+        {
+          "id": "part-3",
+          "text": "your"
+        },
+        {
+          "id": "part-4",
+          "text": "smile,"
+        },
+        {
+          "id": "part-5",
+          "text": "all"
+        },
+        {
+          "id": "part-6",
+          "text": "your"
+        },
+        {
+          "id": "part-7",
+          "text": "hidden"
+        },
+        {
+          "id": "part-8",
+          "text": "corners"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "surprise"
+        },
+        {
+          "id": "extra-2",
+          "text": "stars"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-9",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-9",
+      "listen": {
+        "lineIds": [
+          "line-9"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Give me what you hate and how you love» یعنی «چیزهایی را که از آن‌ها بدت می‌آید و شیوهٔ دوست‌داشتنت را بگو»",
+      "explanationEn": "\"Give me what you hate and how you love\" means \"Give me what you hate and how you love\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "چیزهایی را"
+        },
+        {
+          "id": "part-2",
+          "text": "که از"
+        },
+        {
+          "id": "part-3",
+          "text": "آن‌ها بدت"
+        },
+        {
+          "id": "part-4",
+          "text": "می‌آید و"
+        },
+        {
+          "id": "part-5",
+          "text": "شیوهٔ دوست‌داشتنت"
+        },
+        {
+          "id": "part-6",
+          "text": "را بگو"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "کنار"
+        },
+        {
+          "id": "extra-2",
+          "text": "بگذار"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-15",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-15",
+      "listen": {
+        "lineIds": [
+          "line-15"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Give me all your blues — همهٔ اندوه‌هایت را هم به من بسپار",
+      "explanationEn": "Give me all your blues — Give me all your blues",
+      "context": "Give me all your ____",
+      "translationFa": "همهٔ اندوه‌هایت را هم به من بسپار",
+      "accepted": [
+        "blues"
+      ]
+    },
+    {
+      "id": "listen-line-21",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-21",
+      "listen": {
+        "lineIds": [
+          "line-21"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "بگذار بدانم چطور می‌بوسی و چطور فریاد می‌زنی",
+      "explanationEn": "Give me how you kiss and how you shout",
+      "translationFa": "بگذار بدانم چطور می‌بوسی و چطور فریاد می‌زنی",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Give"
+        },
+        {
+          "id": "part-2",
+          "text": "me"
+        },
+        {
+          "id": "part-3",
+          "text": "how"
+        },
+        {
+          "id": "part-4",
+          "text": "you"
+        },
+        {
+          "id": "part-5",
+          "text": "kiss"
+        },
+        {
+          "id": "part-6",
+          "text": "and"
+        },
+        {
+          "id": "part-7",
+          "text": "how"
+        },
+        {
+          "id": "part-8",
+          "text": "you"
+        },
+        {
+          "id": "part-9",
+          "text": "shout"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "house"
+        },
+        {
+          "id": "extra-2",
+          "text": "fears"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-27",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-27",
+      "listen": {
+        "lineIds": [
+          "line-27"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Give me all your hopes» یعنی «همهٔ امیدهایت را به من بده»",
+      "explanationEn": "\"Give me all your hopes\" means \"Give me all your hopes\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "همهٔ"
+        },
+        {
+          "id": "part-2",
+          "text": "امیدهایت"
+        },
+        {
+          "id": "part-3",
+          "text": "را"
+        },
+        {
+          "id": "part-4",
+          "text": "به"
+        },
+        {
+          "id": "part-5",
+          "text": "من"
+        },
+        {
+          "id": "part-6",
+          "text": "بده"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "فرصت"
+        },
+        {
+          "id": "extra-2",
+          "text": "هستی"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-33",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-33",
+      "listen": {
+        "lineIds": [
+          "line-33"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "All of the stars in the moonlit sky — همهٔ ستاره‌های آسمانِ مهتابی",
+      "explanationEn": "All of the stars in the moonlit sky — All of the stars in the moonlit sky",
+      "context": "All of the stars in the ____ sky",
+      "translationFa": "همهٔ ستاره‌های آسمانِ مهتابی",
+      "accepted": [
+        "moonlit"
+      ]
+    },
+    {
+      "id": "listen-line-39",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-39",
+      "listen": {
+        "lineIds": [
+          "line-39"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "قول‌هایت را به من بده",
+      "explanationEn": "Give me promises",
+      "translationFa": "قول‌هایت را به من بده",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Give"
+        },
+        {
+          "id": "part-2",
+          "text": "me"
+        },
+        {
+          "id": "part-3",
+          "text": "promises"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "scared"
+        },
+        {
+          "id": "extra-2",
+          "text": "incomplete"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-45",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-45",
+      "listen": {
+        "lineIds": [
+          "line-45"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«'Til our days are through» یعنی «تا وقتی روزهایمان به پایان برسند»",
+      "explanationEn": "\"'Til our days are through\" means \"'Til our days are through\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "تا"
+        },
+        {
+          "id": "part-2",
+          "text": "وقتی"
+        },
+        {
+          "id": "part-3",
+          "text": "روزهایمان"
+        },
+        {
+          "id": "part-4",
+          "text": "به"
+        },
+        {
+          "id": "part-5",
+          "text": "پایان"
+        },
+        {
+          "id": "part-6",
+          "text": "برسند"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "لباس‌هایت"
+        },
+        {
+          "id": "extra-2",
+          "text": "انگار"
+        }
+      ]
     }
   ],
   "highlights": {

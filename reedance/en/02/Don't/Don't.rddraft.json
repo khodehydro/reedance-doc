@@ -7577,6 +7577,378 @@
       "accepted": [
         "It's"
       ]
+    },
+    {
+      "id": "listen-line-7",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-7",
+      "listen": {
+        "lineIds": [
+          "line-7"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "اما همان موقع پریدم وسط ماجرا و یک هفته بعد برگشتم",
+      "explanationEn": "But then I jumped right in, a week later returned",
+      "translationFa": "اما همان موقع پریدم وسط ماجرا و یک هفته بعد برگشتم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "But"
+        },
+        {
+          "id": "part-2",
+          "text": "then"
+        },
+        {
+          "id": "part-3",
+          "text": "I"
+        },
+        {
+          "id": "part-4",
+          "text": "jumped"
+        },
+        {
+          "id": "part-5",
+          "text": "right"
+        },
+        {
+          "id": "part-6",
+          "text": "in,"
+        },
+        {
+          "id": "part-7",
+          "text": "a"
+        },
+        {
+          "id": "part-8",
+          "text": "week"
+        },
+        {
+          "id": "part-9",
+          "text": "later"
+        },
+        {
+          "id": "part-10",
+          "text": "returned"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "his"
+        },
+        {
+          "id": "extra-2",
+          "text": "crying"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-16",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-16",
+      "listen": {
+        "lineIds": [
+          "line-16"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Baby, if you wanted me, then you should have just said» یعنی «عزیزم، اگر مرا می‌خواستی، کافی بود بگویی»",
+      "explanationEn": "\"Baby, if you wanted me, then you should have just said\" means \"Baby, if you wanted me, then you should have just said\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "عزیزم،"
+        },
+        {
+          "id": "part-2",
+          "text": "اگر"
+        },
+        {
+          "id": "part-3",
+          "text": "مرا"
+        },
+        {
+          "id": "part-4",
+          "text": "می‌خواستی،"
+        },
+        {
+          "id": "part-5",
+          "text": "کافی"
+        },
+        {
+          "id": "part-6",
+          "text": "بود"
+        },
+        {
+          "id": "part-7",
+          "text": "بگویی"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "دنبال"
+        },
+        {
+          "id": "extra-2",
+          "text": "نبودم"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-27",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-27",
+      "listen": {
+        "lineIds": [
+          "line-27"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "I don't wanna know that, babe — نمی‌خواهم این را بدانم، عزیزم",
+      "explanationEn": "I don't wanna know that, babe — I don't wanna know that, babe",
+      "context": "I ____ wanna know that, babe",
+      "translationFa": "نمی‌خواهم این را بدانم، عزیزم",
+      "accepted": [
+        "don't"
+      ]
+    },
+    {
+      "id": "listen-line-41",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-41",
+      "listen": {
+        "lineIds": [
+          "line-41"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "کاش می‌نوشتم که ماجراها چطور پیش رفتند",
+      "explanationEn": "Wish I'd have written it down, the way that things played out",
+      "translationFa": "کاش می‌نوشتم که ماجراها چطور پیش رفتند",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Wish I'd"
+        },
+        {
+          "id": "part-2",
+          "text": "have written"
+        },
+        {
+          "id": "part-3",
+          "text": "it down,"
+        },
+        {
+          "id": "part-4",
+          "text": "the way"
+        },
+        {
+          "id": "part-5",
+          "text": "that things"
+        },
+        {
+          "id": "part-6",
+          "text": "played out"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "sleep"
+        },
+        {
+          "id": "extra-2",
+          "text": "bed"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-53",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-53",
+      "listen": {
+        "lineIds": [
+          "line-53"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«I don't wanna know that, babe» یعنی «نمی‌خواهم این را بدانم، عزیزم»",
+      "explanationEn": "\"I don't wanna know that, babe\" means \"I don't wanna know that, babe\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "نمی‌خواهم"
+        },
+        {
+          "id": "part-2",
+          "text": "این"
+        },
+        {
+          "id": "part-3",
+          "text": "را"
+        },
+        {
+          "id": "part-4",
+          "text": "بدانم،"
+        },
+        {
+          "id": "part-5",
+          "text": "عزیزم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "سوار"
+        },
+        {
+          "id": "extra-2",
+          "text": "که"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-63",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-63",
+      "listen": {
+        "lineIds": [
+          "line-63"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "It's not like we were both on tour — انگار هر دوی ما در تور نبودیم",
+      "explanationEn": "It's not like we were both on tour — It's not like we were both on tour",
+      "context": "____ not like we were both on tour",
+      "translationFa": "انگار هر دوی ما در تور نبودیم",
+      "accepted": [
+        "It's"
+      ]
+    },
+    {
+      "id": "listen-line-73",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-73",
+      "listen": {
+        "lineIds": [
+          "line-73"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "همه‌اش روی قلبِ خودم",
+      "explanationEn": "All over my own",
+      "translationFa": "همه‌اش روی قلبِ خودم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "All"
+        },
+        {
+          "id": "part-2",
+          "text": "over"
+        },
+        {
+          "id": "part-3",
+          "text": "my"
+        },
+        {
+          "id": "part-4",
+          "text": "own"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "around"
+        },
+        {
+          "id": "extra-2",
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-84",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-84",
+      "listen": {
+        "lineIds": [
+          "line-84"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«I don't wanna know that, babe» یعنی «نمی‌خواهم این را بدانم، عزیزم»",
+      "explanationEn": "\"I don't wanna know that, babe\" means \"I don't wanna know that, babe\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "نمی‌خواهم"
+        },
+        {
+          "id": "part-2",
+          "text": "این"
+        },
+        {
+          "id": "part-3",
+          "text": "را"
+        },
+        {
+          "id": "part-4",
+          "text": "بدانم،"
+        },
+        {
+          "id": "part-5",
+          "text": "عزیزم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "وگرنه"
+        },
+        {
+          "id": "extra-2",
+          "text": "خوش‌گذرانی"
+        }
+      ]
     }
   ],
   "highlights": {

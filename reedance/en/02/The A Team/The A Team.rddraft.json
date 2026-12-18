@@ -6226,6 +6226,326 @@
       "accepted": [
         "It's"
       ]
+    },
+    {
+      "id": "listen-line-5",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-5",
+      "listen": {
+        "lineIds": [
+          "line-5"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "برای پرداخت اجاره دست‌وپا می‌زند",
+      "explanationEn": "Struggling to pay rent",
+      "translationFa": "برای پرداخت اجاره دست‌وپا می‌زند",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Struggling"
+        },
+        {
+          "id": "part-2",
+          "text": "to"
+        },
+        {
+          "id": "part-3",
+          "text": "pay"
+        },
+        {
+          "id": "part-4",
+          "text": "rent"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "well"
+        },
+        {
+          "id": "extra-2",
+          "text": "tell"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-14",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-14",
+      "listen": {
+        "lineIds": [
+          "line-14"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«And they scream» یعنی «و فریاد می‌زنند»",
+      "explanationEn": "\"And they scream\" means \"And they scream\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "و"
+        },
+        {
+          "id": "part-2",
+          "text": "فریاد"
+        },
+        {
+          "id": "part-3",
+          "text": "می‌زنند"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "بوده"
+        },
+        {
+          "id": "extra-2",
+          "text": "گیر"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-23",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-23",
+      "listen": {
+        "lineIds": [
+          "line-23"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Angels to fly — فرشته‌ها پرواز کنند",
+      "explanationEn": "Angels to fly — Angels to fly",
+      "context": "____ to fly",
+      "translationFa": "فرشته‌ها پرواز کنند",
+      "accepted": [
+        "Angels"
+      ]
+    },
+    {
+      "id": "listen-line-32",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-32",
+      "listen": {
+        "lineIds": [
+          "line-32"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "در رؤیاهایش گیر افتاده",
+      "explanationEn": "Stuck in her daydream",
+      "translationFa": "در رؤیاهایش گیر افتاده",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Stuck"
+        },
+        {
+          "id": "part-2",
+          "text": "in"
+        },
+        {
+          "id": "part-3",
+          "text": "her"
+        },
+        {
+          "id": "part-4",
+          "text": "daydream"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "memory"
+        },
+        {
+          "id": "extra-2",
+          "text": "this"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-40",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-40",
+      "listen": {
+        "lineIds": [
+          "line-40"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«And go mad for a couple grams» یعنی «و برای چند گرم مواد دیوانه می‌شویم»",
+      "explanationEn": "\"And go mad for a couple grams\" means \"And go mad for a couple grams\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "و"
+        },
+        {
+          "id": "part-2",
+          "text": "برای"
+        },
+        {
+          "id": "part-3",
+          "text": "چند"
+        },
+        {
+          "id": "part-4",
+          "text": "گرم"
+        },
+        {
+          "id": "part-5",
+          "text": "مواد"
+        },
+        {
+          "id": "part-6",
+          "text": "دیوانه"
+        },
+        {
+          "id": "part-7",
+          "text": "می‌شویم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "بیش"
+        },
+        {
+          "id": "extra-2",
+          "text": "همین‌طور"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-49",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-49",
+      "listen": {
+        "lineIds": [
+          "line-49"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "And hoping for a better life — و امیدوار به زندگیِ بهتر",
+      "explanationEn": "And hoping for a better life — And hoping for a better life",
+      "context": "And ____ for a better life",
+      "translationFa": "و امیدوار به زندگیِ بهتر",
+      "accepted": [
+        "hoping"
+      ]
+    },
+    {
+      "id": "listen-line-58",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-58",
+      "listen": {
+        "lineIds": [
+          "line-58"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "مثل شیرینی خرد می‌شود",
+      "explanationEn": "Crumbling like pastries",
+      "translationFa": "مثل شیرینی خرد می‌شود",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Crumbling"
+        },
+        {
+          "id": "part-2",
+          "text": "like"
+        },
+        {
+          "id": "part-3",
+          "text": "pastries"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "things"
+        },
+        {
+          "id": "extra-2",
+          "text": "right"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-67",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-67",
+      "listen": {
+        "lineIds": [
+          "line-67"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«For angels to fly» یعنی «برای پروازِ فرشته‌ها»",
+      "explanationEn": "\"For angels to fly\" means \"For angels to fly\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "برای"
+        },
+        {
+          "id": "part-2",
+          "text": "پروازِ"
+        },
+        {
+          "id": "part-3",
+          "text": "فرشته‌ها"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "می‌زنند"
+        },
+        {
+          "id": "extra-2",
+          "text": "حد"
+        }
+      ]
     }
   ],
   "highlights": {

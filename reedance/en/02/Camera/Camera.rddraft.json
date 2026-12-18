@@ -5846,6 +5846,374 @@
       "accepted": [
         "you're"
       ]
+    },
+    {
+      "id": "listen-line-3",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-3",
+      "listen": {
+        "lineIds": [
+          "line-3"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "در تاریکی می‌درخشی",
+      "explanationEn": "You're glowing in the dark",
+      "translationFa": "در تاریکی می‌درخشی",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "You're"
+        },
+        {
+          "id": "part-2",
+          "text": "glowing"
+        },
+        {
+          "id": "part-3",
+          "text": "in"
+        },
+        {
+          "id": "part-4",
+          "text": "the"
+        },
+        {
+          "id": "part-5",
+          "text": "dark"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "ever"
+        },
+        {
+          "id": "extra-2",
+          "text": "perfect"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-8",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-8",
+      "listen": {
+        "lineIds": [
+          "line-8"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«You're frozen in motion» یعنی «در حرکت، منجمد شده‌ای»",
+      "explanationEn": "\"You're frozen in motion\" means \"You're frozen in motion\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "در"
+        },
+        {
+          "id": "part-2",
+          "text": "حرکت،"
+        },
+        {
+          "id": "part-3",
+          "text": "منجمد"
+        },
+        {
+          "id": "part-4",
+          "text": "شده‌ای"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "وقتی"
+        },
+        {
+          "id": "extra-2",
+          "text": "است"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-13",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-13",
+      "listen": {
+        "lineIds": [
+          "line-13"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "When everything is black and white, your colour's exploding — وقتی همه‌چیز سیاه‌وسفید است، رنگِ تو فوران می‌کند",
+      "explanationEn": "When everything is black and white, your colour's exploding — When everything is black and white, your colour's exploding",
+      "context": "When ____ is black and white, your colour's exploding",
+      "translationFa": "وقتی همه‌چیز سیاه‌وسفید است، رنگِ تو فوران می‌کند",
+      "accepted": [
+        "everything"
+      ]
+    },
+    {
+      "id": "listen-line-18",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-18",
+      "listen": {
+        "lineIds": [
+          "line-18"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "دیر شده، اما برایم مهم نیست",
+      "explanationEn": "It's getting late, but I don't mind",
+      "translationFa": "دیر شده، اما برایم مهم نیست",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "It's"
+        },
+        {
+          "id": "part-2",
+          "text": "getting"
+        },
+        {
+          "id": "part-3",
+          "text": "late,"
+        },
+        {
+          "id": "part-4",
+          "text": "but"
+        },
+        {
+          "id": "part-5",
+          "text": "I"
+        },
+        {
+          "id": "part-6",
+          "text": "don't"
+        },
+        {
+          "id": "part-7",
+          "text": "mind"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "You"
+        },
+        {
+          "id": "extra-2",
+          "text": "hope"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-23",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-23",
+      "listen": {
+        "lineIds": [
+          "line-23"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«A photo could not show» یعنی «یک عکس نمی‌تواند نشان دهد»",
+      "explanationEn": "\"A photo could not show\" means \"A photo could not show\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "یک"
+        },
+        {
+          "id": "part-2",
+          "text": "عکس"
+        },
+        {
+          "id": "part-3",
+          "text": "نمی‌تواند"
+        },
+        {
+          "id": "part-4",
+          "text": "نشان"
+        },
+        {
+          "id": "part-5",
+          "text": "دهد"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "همچنان"
+        },
+        {
+          "id": "extra-2",
+          "text": "طرح"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-28",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-28",
+      "listen": {
+        "lineIds": [
+          "line-28"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "When everything is black and white, your colour's exploding — وقتی همه‌چیز سیاه‌وسفید است، رنگِ تو فوران می‌کند",
+      "explanationEn": "When everything is black and white, your colour's exploding — When everything is black and white, your colour's exploding",
+      "context": "When ____ is black and white, your colour's exploding",
+      "translationFa": "وقتی همه‌چیز سیاه‌وسفید است، رنگِ تو فوران می‌کند",
+      "accepted": [
+        "everything"
+      ]
+    },
+    {
+      "id": "listen-line-33",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-33",
+      "listen": {
+        "lineIds": [
+          "line-33"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "به تک‌تک جزئیاتِ بافته‌شده در دلِ شب",
+      "explanationEn": "To every little detail in the fabric of the night",
+      "translationFa": "به تک‌تک جزئیاتِ بافته‌شده در دلِ شب",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "To"
+        },
+        {
+          "id": "part-2",
+          "text": "every"
+        },
+        {
+          "id": "part-3",
+          "text": "little"
+        },
+        {
+          "id": "part-4",
+          "text": "detail"
+        },
+        {
+          "id": "part-5",
+          "text": "in"
+        },
+        {
+          "id": "part-6",
+          "text": "the"
+        },
+        {
+          "id": "part-7",
+          "text": "fabric"
+        },
+        {
+          "id": "part-8",
+          "text": "of"
+        },
+        {
+          "id": "part-9",
+          "text": "the"
+        },
+        {
+          "id": "part-10",
+          "text": "night"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "hope"
+        },
+        {
+          "id": "extra-2",
+          "text": "year"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-39",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-39",
+      "listen": {
+        "lineIds": [
+          "line-39"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«There's somethin' in the way you shine» یعنی «چیزی در شیوهٔ درخشیدنت هست»",
+      "explanationEn": "\"There's somethin' in the way you shine\" means \"There's somethin' in the way you shine\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "چیزی"
+        },
+        {
+          "id": "part-2",
+          "text": "در"
+        },
+        {
+          "id": "part-3",
+          "text": "شیوهٔ"
+        },
+        {
+          "id": "part-4",
+          "text": "درخشیدنت"
+        },
+        {
+          "id": "part-5",
+          "text": "هست"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "بعد"
+        },
+        {
+          "id": "extra-2",
+          "text": "داریم"
+        }
+      ]
     }
   ],
   "highlights": {

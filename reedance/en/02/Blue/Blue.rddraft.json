@@ -4860,6 +4860,394 @@
       "accepted": [
         "It's"
       ]
+    },
+    {
+      "id": "listen-line-2",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-2",
+      "listen": {
+        "lineIds": [
+          "line-2"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "اما او قبلاً دوستِ من بود",
+      "explanationEn": "But she used to be a friend of mine",
+      "translationFa": "اما او قبلاً دوستِ من بود",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "But"
+        },
+        {
+          "id": "part-2",
+          "text": "she"
+        },
+        {
+          "id": "part-3",
+          "text": "used"
+        },
+        {
+          "id": "part-4",
+          "text": "to"
+        },
+        {
+          "id": "part-5",
+          "text": "be"
+        },
+        {
+          "id": "part-6",
+          "text": "a"
+        },
+        {
+          "id": "part-7",
+          "text": "friend"
+        },
+        {
+          "id": "part-8",
+          "text": "of"
+        },
+        {
+          "id": "part-9",
+          "text": "mine"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "light"
+        },
+        {
+          "id": "extra-2",
+          "text": "home"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-5",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-5",
+      "listen": {
+        "lineIds": [
+          "line-5"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Over and all of above, I hope for» یعنی «با همهٔ این‌ها، امیدوارم به»",
+      "explanationEn": "\"Over and all of above, I hope for\" means \"Over and all of above, I hope for\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "با"
+        },
+        {
+          "id": "part-2",
+          "text": "همهٔ"
+        },
+        {
+          "id": "part-3",
+          "text": "این‌ها،"
+        },
+        {
+          "id": "part-4",
+          "text": "امیدوارم"
+        },
+        {
+          "id": "part-5",
+          "text": "به"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "کرده‌ام"
+        },
+        {
+          "id": "extra-2",
+          "text": "در"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-8",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-8",
+      "listen": {
+        "lineIds": [
+          "line-8"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Silence is never golden — سکوت همیشه هم طلا نیست",
+      "explanationEn": "Silence is never golden — Silence is never golden",
+      "context": "____ is never golden",
+      "translationFa": "سکوت همیشه هم طلا نیست",
+      "accepted": [
+        "Silence"
+      ]
+    },
+    {
+      "id": "listen-line-11",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-11",
+      "listen": {
+        "lineIds": [
+          "line-11"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "سکوت طلا نیست؛ می‌دانی که فقط رنگِ اندوه دارد",
+      "explanationEn": "Silence ain't golden, you know that it's only blue",
+      "translationFa": "سکوت طلا نیست؛ می‌دانی که فقط رنگِ اندوه دارد",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Silence"
+        },
+        {
+          "id": "part-2",
+          "text": "ain't"
+        },
+        {
+          "id": "part-3",
+          "text": "golden,"
+        },
+        {
+          "id": "part-4",
+          "text": "you"
+        },
+        {
+          "id": "part-5",
+          "text": "know"
+        },
+        {
+          "id": "part-6",
+          "text": "that"
+        },
+        {
+          "id": "part-7",
+          "text": "it's"
+        },
+        {
+          "id": "part-8",
+          "text": "only"
+        },
+        {
+          "id": "part-9",
+          "text": "blue"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "read"
+        },
+        {
+          "id": "extra-2",
+          "text": "eyes"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-17",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-17",
+      "listen": {
+        "lineIds": [
+          "line-17"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Yeah, we used to set the dream alive» یعنی «آره، قبلاً رؤیامان را زنده می‌کردیم»",
+      "explanationEn": "\"Yeah, we used to set the dream alive\" means \"Yeah, we used to set the dream alive\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "آره،"
+        },
+        {
+          "id": "part-2",
+          "text": "قبلاً"
+        },
+        {
+          "id": "part-3",
+          "text": "رؤیامان"
+        },
+        {
+          "id": "part-4",
+          "text": "را"
+        },
+        {
+          "id": "part-5",
+          "text": "زنده"
+        },
+        {
+          "id": "part-6",
+          "text": "می‌کردیم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "دارد"
+        },
+        {
+          "id": "extra-2",
+          "text": "روزی"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-20",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-20",
+      "listen": {
+        "lineIds": [
+          "line-20"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Happiness is all you know, but — تو فقط خوشبختی را می‌شناسی، اما",
+      "explanationEn": "Happiness is all you know, but — Happiness is all you know, but",
+      "context": "____ is all you know, but",
+      "translationFa": "تو فقط خوشبختی را می‌شناسی، اما",
+      "accepted": [
+        "Happiness"
+      ]
+    },
+    {
+      "id": "listen-line-23",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-23",
+      "listen": {
+        "lineIds": [
+          "line-23"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "بی‌صدا در آن لحظه گیر کرده‌ام؛ هنوز از تو نگذشته‌ام",
+      "explanationEn": "Quietly stuck in the moment, I'm not over you",
+      "translationFa": "بی‌صدا در آن لحظه گیر کرده‌ام؛ هنوز از تو نگذشته‌ام",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Quietly"
+        },
+        {
+          "id": "part-2",
+          "text": "stuck"
+        },
+        {
+          "id": "part-3",
+          "text": "in"
+        },
+        {
+          "id": "part-4",
+          "text": "the"
+        },
+        {
+          "id": "part-5",
+          "text": "moment,"
+        },
+        {
+          "id": "part-6",
+          "text": "I'm"
+        },
+        {
+          "id": "part-7",
+          "text": "not"
+        },
+        {
+          "id": "part-8",
+          "text": "over"
+        },
+        {
+          "id": "part-9",
+          "text": "you"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "them"
+        },
+        {
+          "id": "extra-2",
+          "text": "this"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-27",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-27",
+      "listen": {
+        "lineIds": [
+          "line-27"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«It's only blue» یعنی «فقط اندوه است»",
+      "explanationEn": "\"It's only blue\" means \"It's only blue\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "فقط"
+        },
+        {
+          "id": "part-2",
+          "text": "اندوه"
+        },
+        {
+          "id": "part-3",
+          "text": "است"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "سکوت"
+        },
+        {
+          "id": "extra-2",
+          "text": "کرده‌ام"
+        }
+      ]
     }
   ],
   "highlights": {

@@ -5334,6 +5334,414 @@
       "accepted": [
         "I'll"
       ]
+    },
+    {
+      "id": "listen-line-3",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-3",
+      "listen": {
+        "lineIds": [
+          "line-3"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "فقط یک ماه است که از هم جدا شده‌ایم",
+      "explanationEn": "Only a month we've been apart",
+      "translationFa": "فقط یک ماه است که از هم جدا شده‌ایم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Only"
+        },
+        {
+          "id": "part-2",
+          "text": "a"
+        },
+        {
+          "id": "part-3",
+          "text": "month"
+        },
+        {
+          "id": "part-4",
+          "text": "we've"
+        },
+        {
+          "id": "part-5",
+          "text": "been"
+        },
+        {
+          "id": "part-6",
+          "text": "apart"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "another's"
+        },
+        {
+          "id": "extra-2",
+          "text": "walk"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-7",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-7",
+      "listen": {
+        "lineIds": [
+          "line-7"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«I saw that both your smiles were twice as wide as ours» یعنی «دیدم لبخندهایتان دو برابرِ لبخندهای ما بود»",
+      "explanationEn": "\"I saw that both your smiles were twice as wide as ours\" means \"I saw that both your smiles were twice as wide as ours\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "دیدم"
+        },
+        {
+          "id": "part-2",
+          "text": "لبخندهایتان"
+        },
+        {
+          "id": "part-3",
+          "text": "دو"
+        },
+        {
+          "id": "part-4",
+          "text": "برابرِ"
+        },
+        {
+          "id": "part-5",
+          "text": "لبخندهای"
+        },
+        {
+          "id": "part-6",
+          "text": "ما"
+        },
+        {
+          "id": "part-7",
+          "text": "بود"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "فرد"
+        },
+        {
+          "id": "extra-2",
+          "text": "می‌رسی"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-11",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-11",
+      "listen": {
+        "lineIds": [
+          "line-11"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Promise that I will not take it personal, baby — قول می‌دهم عزیزم، به خودم نگیرم",
+      "explanationEn": "Promise that I will not take it personal, baby — Promise that I will not take it personal, baby",
+      "context": "Promise that I will not take it ____, baby",
+      "translationFa": "قول می‌دهم عزیزم، به خودم نگیرم",
+      "accepted": [
+        "personal"
+      ]
+    },
+    {
+      "id": "listen-line-15",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-15",
+      "listen": {
+        "lineIds": [
+          "line-15"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "تا آن روز لبخند می‌زنم تا حقیقت را پنهان کنم",
+      "explanationEn": "And until then I'll smile to hide the truth",
+      "translationFa": "تا آن روز لبخند می‌زنم تا حقیقت را پنهان کنم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "And"
+        },
+        {
+          "id": "part-2",
+          "text": "until"
+        },
+        {
+          "id": "part-3",
+          "text": "then"
+        },
+        {
+          "id": "part-4",
+          "text": "I'll"
+        },
+        {
+          "id": "part-5",
+          "text": "smile"
+        },
+        {
+          "id": "part-6",
+          "text": "to"
+        },
+        {
+          "id": "part-7",
+          "text": "hide"
+        },
+        {
+          "id": "part-8",
+          "text": "the"
+        },
+        {
+          "id": "part-9",
+          "text": "truth"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "an"
+        },
+        {
+          "id": "extra-2",
+          "text": "am"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-19",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-19",
+      "listen": {
+        "lineIds": [
+          "line-19"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Nursing an empty bottle and telling myself you're happier» یعنی «با بطریِ خالی ور می‌روم و به خودم می‌گویم تو شادتری»",
+      "explanationEn": "\"Nursing an empty bottle and telling myself you're happier\" means \"Nursing an empty bottle and telling myself you're happier\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "با بطریِ"
+        },
+        {
+          "id": "part-2",
+          "text": "خالی ور"
+        },
+        {
+          "id": "part-3",
+          "text": "می‌روم و"
+        },
+        {
+          "id": "part-4",
+          "text": "به خودم"
+        },
+        {
+          "id": "part-5",
+          "text": "می‌گویم تو"
+        },
+        {
+          "id": "part-6",
+          "text": "شادتری"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "چون"
+        },
+        {
+          "id": "extra-2",
+          "text": "لیاقتت"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-23",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-23",
+      "listen": {
+        "lineIds": [
+          "line-23"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "I know that there's others that deserve you — می‌دانم دیگرانی هستند که لیاقتت را دارند",
+      "explanationEn": "I know that there's others that deserve you — I know that there's others that deserve you",
+      "context": "I know that ____ others that deserve you",
+      "translationFa": "می‌دانم دیگرانی هستند که لیاقتت را دارند",
+      "accepted": [
+        "there's"
+      ]
+    },
+    {
+      "id": "listen-line-27",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-27",
+      "listen": {
+        "lineIds": [
+          "line-27"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "می‌توانم سعی کنم با لبخند حقیقت را پنهان کنم",
+      "explanationEn": "I could try to smile to hide the truth",
+      "translationFa": "می‌توانم سعی کنم با لبخند حقیقت را پنهان کنم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "I"
+        },
+        {
+          "id": "part-2",
+          "text": "could"
+        },
+        {
+          "id": "part-3",
+          "text": "try"
+        },
+        {
+          "id": "part-4",
+          "text": "to"
+        },
+        {
+          "id": "part-5",
+          "text": "smile"
+        },
+        {
+          "id": "part-6",
+          "text": "to"
+        },
+        {
+          "id": "part-7",
+          "text": "hide"
+        },
+        {
+          "id": "part-8",
+          "text": "the"
+        },
+        {
+          "id": "part-9",
+          "text": "truth"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "memory"
+        },
+        {
+          "id": "extra-2",
+          "text": "out"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-31",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-31",
+      "listen": {
+        "lineIds": [
+          "line-31"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«But if he breaks your heart like lovers do» یعنی «اما اگر او هم مثل عاشق‌ها دلت را بشکند»",
+      "explanationEn": "\"But if he breaks your heart like lovers do\" means \"But if he breaks your heart like lovers do\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "اما"
+        },
+        {
+          "id": "part-2",
+          "text": "اگر"
+        },
+        {
+          "id": "part-3",
+          "text": "او"
+        },
+        {
+          "id": "part-4",
+          "text": "هم"
+        },
+        {
+          "id": "part-5",
+          "text": "مثل"
+        },
+        {
+          "id": "part-6",
+          "text": "عاشق‌ها"
+        },
+        {
+          "id": "part-7",
+          "text": "دلت"
+        },
+        {
+          "id": "part-8",
+          "text": "را"
+        },
+        {
+          "id": "part-9",
+          "text": "بشکند"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "اتاق"
+        },
+        {
+          "id": "extra-2",
+          "text": "نشستم"
+        }
+      ]
     }
   ],
   "highlights": {

@@ -7155,6 +7155,378 @@
       "accepted": [
         "you're"
       ]
+    },
+    {
+      "id": "listen-line-4",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-4",
+      "listen": {
+        "lineIds": [
+          "line-4"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "حتی کسی هم به چشم‌هایم نگاه نمی‌کند",
+      "explanationEn": "Nobody's even looking me in my eyes",
+      "translationFa": "حتی کسی هم به چشم‌هایم نگاه نمی‌کند",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Nobody's"
+        },
+        {
+          "id": "part-2",
+          "text": "even"
+        },
+        {
+          "id": "part-3",
+          "text": "looking"
+        },
+        {
+          "id": "part-4",
+          "text": "me"
+        },
+        {
+          "id": "part-5",
+          "text": "in"
+        },
+        {
+          "id": "part-6",
+          "text": "my"
+        },
+        {
+          "id": "part-7",
+          "text": "eyes"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "hear"
+        },
+        {
+          "id": "extra-2",
+          "text": "we"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-10",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-10",
+      "listen": {
+        "lineIds": [
+          "line-10"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Everyone's got so much to say, yeah» یعنی «همه این‌قدر حرف برای گفتن دارند»",
+      "explanationEn": "\"Everyone's got so much to say, yeah\" means \"Everyone's got so much to say, yeah\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "همه"
+        },
+        {
+          "id": "part-2",
+          "text": "این‌قدر"
+        },
+        {
+          "id": "part-3",
+          "text": "حرف"
+        },
+        {
+          "id": "part-4",
+          "text": "برای"
+        },
+        {
+          "id": "part-5",
+          "text": "گفتن"
+        },
+        {
+          "id": "part-6",
+          "text": "دارند"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "می‌افتم"
+        },
+        {
+          "id": "extra-2",
+          "text": "و"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-17",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-17",
+      "listen": {
+        "lineIds": [
+          "line-17"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "When I'm with my baby, yeah — وقتی کنار عشقم هستم",
+      "explanationEn": "When I'm with my baby, yeah — When I'm with my baby, yeah",
+      "context": "When I'm with my ____, yeah",
+      "translationFa": "وقتی کنار عشقم هستم",
+      "accepted": [
+        "baby"
+      ]
+    },
+    {
+      "id": "listen-line-26",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-26",
+      "listen": {
+        "lineIds": [
+          "line-26"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "سعی می‌کنیم حرف بزنیم، اما صدای خودمان را هم نمی‌شنویم",
+      "explanationEn": "Tryna talk, but we can't hear ourselves",
+      "translationFa": "سعی می‌کنیم حرف بزنیم، اما صدای خودمان را هم نمی‌شنویم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Tryna"
+        },
+        {
+          "id": "part-2",
+          "text": "talk,"
+        },
+        {
+          "id": "part-3",
+          "text": "but"
+        },
+        {
+          "id": "part-4",
+          "text": "we"
+        },
+        {
+          "id": "part-5",
+          "text": "can't"
+        },
+        {
+          "id": "part-6",
+          "text": "hear"
+        },
+        {
+          "id": "part-7",
+          "text": "ourselves"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "time"
+        },
+        {
+          "id": "extra-2",
+          "text": "drink"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-32",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-32",
+      "listen": {
+        "lineIds": [
+          "line-32"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«When you make it better like that» یعنی «وقتی تو این‌طوری اوضاع را بهتر می‌کنی»",
+      "explanationEn": "\"When you make it better like that\" means \"When you make it better like that\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "وقتی"
+        },
+        {
+          "id": "part-2",
+          "text": "تو"
+        },
+        {
+          "id": "part-3",
+          "text": "این‌طوری"
+        },
+        {
+          "id": "part-4",
+          "text": "اوضاع"
+        },
+        {
+          "id": "part-5",
+          "text": "را"
+        },
+        {
+          "id": "part-6",
+          "text": "بهتر"
+        },
+        {
+          "id": "part-7",
+          "text": "می‌کنی"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "نگاه"
+        },
+        {
+          "id": "extra-2",
+          "text": "جور"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-39",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-39",
+      "listen": {
+        "lineIds": [
+          "line-39"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Yeah, you're making me feel like maybe I am somebody — آره، تو باعث می‌شوی حس کنم شاید من هم کسی باشم",
+      "explanationEn": "Yeah, you're making me feel like maybe I am somebody — Yeah, you're making me feel like maybe I am somebody",
+      "context": "Yeah, you're making me feel like maybe I am ____",
+      "translationFa": "آره، تو باعث می‌شوی حس کنم شاید من هم کسی باشم",
+      "accepted": [
+        "somebody"
+      ]
+    },
+    {
+      "id": "listen-line-47",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-47",
+      "listen": {
+        "lineIds": [
+          "line-47"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "وقتی کنار عشقم هستم",
+      "explanationEn": "When I'm with my baby, yeah",
+      "translationFa": "وقتی کنار عشقم هستم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "When"
+        },
+        {
+          "id": "part-2",
+          "text": "I'm"
+        },
+        {
+          "id": "part-3",
+          "text": "with"
+        },
+        {
+          "id": "part-4",
+          "text": "my"
+        },
+        {
+          "id": "part-5",
+          "text": "baby,"
+        },
+        {
+          "id": "part-6",
+          "text": "yeah"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "down"
+        },
+        {
+          "id": "extra-2",
+          "text": "maybe"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-57",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-57",
+      "listen": {
+        "lineIds": [
+          "line-57"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«When I'm with my baby, yeah» یعنی «وقتی کنار عشقم هستم»",
+      "explanationEn": "\"When I'm with my baby, yeah\" means \"When I'm with my baby, yeah\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "وقتی"
+        },
+        {
+          "id": "part-2",
+          "text": "کنار"
+        },
+        {
+          "id": "part-3",
+          "text": "عشقم"
+        },
+        {
+          "id": "part-4",
+          "text": "هستم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "پا"
+        },
+        {
+          "id": "extra-2",
+          "text": "ما"
+        }
+      ]
     }
   ],
   "highlights": {

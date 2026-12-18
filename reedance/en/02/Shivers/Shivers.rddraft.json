@@ -7181,6 +7181,366 @@
       "accepted": [
         "party's"
       ]
+    },
+    {
+      "id": "listen-line-4",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-4",
+      "listen": {
+        "lineIds": [
+          "line-4"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "اوه، آره، همه‌اش را می‌خواهم",
+      "explanationEn": "Ooh, yeah, I want it all",
+      "translationFa": "اوه، آره، همه‌اش را می‌خواهم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Ooh,"
+        },
+        {
+          "id": "part-2",
+          "text": "yeah,"
+        },
+        {
+          "id": "part-3",
+          "text": "I"
+        },
+        {
+          "id": "part-4",
+          "text": "want"
+        },
+        {
+          "id": "part-5",
+          "text": "it"
+        },
+        {
+          "id": "part-6",
+          "text": "all"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "party's"
+        },
+        {
+          "id": "extra-2",
+          "text": "we"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-12",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-12",
+      "listen": {
+        "lineIds": [
+          "line-12"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«I wanna drink that smile» یعنی «می‌خواهم لبخندت را بنوشم»",
+      "explanationEn": "\"I wanna drink that smile\" means \"I wanna drink that smile\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "می‌خواهم"
+        },
+        {
+          "id": "part-2",
+          "text": "لبخندت"
+        },
+        {
+          "id": "part-3",
+          "text": "را"
+        },
+        {
+          "id": "part-4",
+          "text": "بنوشم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "پاها"
+        },
+        {
+          "id": "extra-2",
+          "text": "می‌دانی"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-19",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-19",
+      "listen": {
+        "lineIds": [
+          "line-19"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Oh, baby, you wanna dance 'til the sunlight cracks — عزیزم، می‌خواهی تا شکافتنِ نورِ صبح برقصی",
+      "explanationEn": "Oh, baby, you wanna dance 'til the sunlight cracks — Oh, baby, you wanna dance 'til the sunlight cracks",
+      "context": "Oh, baby, you wanna dance 'til the ____ cracks",
+      "translationFa": "عزیزم، می‌خواهی تا شکافتنِ نورِ صبح برقصی",
+      "accepted": [
+        "sunlight"
+      ]
+    },
+    {
+      "id": "listen-line-28",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-28",
+      "listen": {
+        "lineIds": [
+          "line-28"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "مرا میان پاها و بازوانت در آغوش بگیر",
+      "explanationEn": "Wrap me up between your legs and arms",
+      "translationFa": "مرا میان پاها و بازوانت در آغوش بگیر",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Wrap"
+        },
+        {
+          "id": "part-2",
+          "text": "me"
+        },
+        {
+          "id": "part-3",
+          "text": "up"
+        },
+        {
+          "id": "part-4",
+          "text": "between"
+        },
+        {
+          "id": "part-5",
+          "text": "your"
+        },
+        {
+          "id": "part-6",
+          "text": "legs"
+        },
+        {
+          "id": "part-7",
+          "text": "and"
+        },
+        {
+          "id": "part-8",
+          "text": "arms"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "play"
+        },
+        {
+          "id": "extra-2",
+          "text": "for"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-36",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-36",
+      "listen": {
+        "lineIds": [
+          "line-36"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«I wanna kiss your eyes» یعنی «می‌خواهم چشم‌هایت را ببوسم»",
+      "explanationEn": "\"I wanna kiss your eyes\" means \"I wanna kiss your eyes\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "می‌خواهم"
+        },
+        {
+          "id": "part-2",
+          "text": "چشم‌هایت"
+        },
+        {
+          "id": "part-3",
+          "text": "را"
+        },
+        {
+          "id": "part-4",
+          "text": "ببوسم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "هوم"
+        },
+        {
+          "id": "extra-2",
+          "text": "دوباره"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-43",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-43",
+      "listen": {
+        "lineIds": [
+          "line-43"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "And when you're close up, give me the shivers — وقتی نزدیک می‌شوی، تنم می‌لرزد",
+      "explanationEn": "And when you're close up, give me the shivers — And when you're close up, give me the shivers",
+      "context": "And when you're close up, give me the ____",
+      "translationFa": "وقتی نزدیک می‌شوی، تنم می‌لرزد",
+      "accepted": [
+        "shivers"
+      ]
+    },
+    {
+      "id": "listen-line-52",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-52",
+      "listen": {
+        "lineIds": [
+          "line-52"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "با آتشی که داری، این چیزی که آغاز کردیم",
+      "explanationEn": "With the fire you got, this thing we started",
+      "translationFa": "با آتشی که داری، این چیزی که آغاز کردیم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "With"
+        },
+        {
+          "id": "part-2",
+          "text": "the"
+        },
+        {
+          "id": "part-3",
+          "text": "fire"
+        },
+        {
+          "id": "part-4",
+          "text": "you"
+        },
+        {
+          "id": "part-5",
+          "text": "got,"
+        },
+        {
+          "id": "part-6",
+          "text": "this"
+        },
+        {
+          "id": "part-7",
+          "text": "thing"
+        },
+        {
+          "id": "part-8",
+          "text": "we"
+        },
+        {
+          "id": "part-9",
+          "text": "started"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "think"
+        },
+        {
+          "id": "extra-2",
+          "text": "dancing"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-62",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-62",
+      "listen": {
+        "lineIds": [
+          "line-62"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«And we'll say» یعنی «و ما گفتن»",
+      "explanationEn": "\"And we'll say\" means \"And we'll say\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "و"
+        },
+        {
+          "id": "part-2",
+          "text": "ما"
+        },
+        {
+          "id": "part-3",
+          "text": "گفتن"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "تا"
+        },
+        {
+          "id": "extra-2",
+          "text": "می‌لرزد"
+        }
+      ]
     }
   ],
   "highlights": {

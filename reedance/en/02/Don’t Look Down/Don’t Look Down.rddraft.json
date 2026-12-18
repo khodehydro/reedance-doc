@@ -5681,6 +5681,358 @@
       "accepted": [
         "It's"
       ]
+    },
+    {
+      "id": "listen-line-3",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-3",
+      "listen": {
+        "lineIds": [
+          "line-3"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "بوی گل‌های رز، شیشه‌های شکسته",
+      "explanationEn": "The smell of roses, broken glass",
+      "translationFa": "بوی گل‌های رز، شیشه‌های شکسته",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "The"
+        },
+        {
+          "id": "part-2",
+          "text": "smell"
+        },
+        {
+          "id": "part-3",
+          "text": "of"
+        },
+        {
+          "id": "part-4",
+          "text": "roses,"
+        },
+        {
+          "id": "part-5",
+          "text": "broken"
+        },
+        {
+          "id": "part-6",
+          "text": "glass"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "turn"
+        },
+        {
+          "id": "extra-2",
+          "text": "hand"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-8",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-8",
+      "listen": {
+        "lineIds": [
+          "line-8"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Will it get better? There's nothing left» یعنی «آیا بهتر می‌شود؟ چیزی باقی نمانده»",
+      "explanationEn": "\"Will it get better? There's nothing left\" means \"Will it get better? There's nothing left\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "آیا"
+        },
+        {
+          "id": "part-2",
+          "text": "بهتر"
+        },
+        {
+          "id": "part-3",
+          "text": "می‌شود؟"
+        },
+        {
+          "id": "part-4",
+          "text": "چیزی"
+        },
+        {
+          "id": "part-5",
+          "text": "باقی"
+        },
+        {
+          "id": "part-6",
+          "text": "نمانده"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "وقتی"
+        },
+        {
+          "id": "extra-2",
+          "text": "شکسته"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-15",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-15",
+      "listen": {
+        "lineIds": [
+          "line-15"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "It's almost over, don't look down — تقریباً تمام شده؛ پایین را نگاه نکن",
+      "explanationEn": "It's almost over, don't look down — It's almost over, don't look down",
+      "context": "It's ____ over, don't look down",
+      "translationFa": "تقریباً تمام شده؛ پایین را نگاه نکن",
+      "accepted": [
+        "almost"
+      ]
+    },
+    {
+      "id": "listen-line-22",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-22",
+      "listen": {
+        "lineIds": [
+          "line-22"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "داریم از درون فرو می‌پاشیم و خاک می‌شویم",
+      "explanationEn": "We're imploding into dust",
+      "translationFa": "داریم از درون فرو می‌پاشیم و خاک می‌شویم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "We're"
+        },
+        {
+          "id": "part-2",
+          "text": "imploding"
+        },
+        {
+          "id": "part-3",
+          "text": "into"
+        },
+        {
+          "id": "part-4",
+          "text": "dust"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "here"
+        },
+        {
+          "id": "extra-2",
+          "text": "find"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-27",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-27",
+      "listen": {
+        "lineIds": [
+          "line-27"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Will it get better? There's nothing left» یعنی «آیا بهتر می‌شود؟ چیزی باقی نمانده»",
+      "explanationEn": "\"Will it get better? There's nothing left\" means \"Will it get better? There's nothing left\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "آیا"
+        },
+        {
+          "id": "part-2",
+          "text": "بهتر"
+        },
+        {
+          "id": "part-3",
+          "text": "می‌شود؟"
+        },
+        {
+          "id": "part-4",
+          "text": "چیزی"
+        },
+        {
+          "id": "part-5",
+          "text": "باقی"
+        },
+        {
+          "id": "part-6",
+          "text": "نمانده"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "آرامش"
+        },
+        {
+          "id": "extra-2",
+          "text": "فرصت"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-34",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-34",
+      "listen": {
+        "lineIds": [
+          "line-34"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "It's almost over, don't look down — تقریباً تمام شده؛ پایین را نگاه نکن",
+      "explanationEn": "It's almost over, don't look down — It's almost over, don't look down",
+      "context": "It's ____ over, don't look down",
+      "translationFa": "تقریباً تمام شده؛ پایین را نگاه نکن",
+      "accepted": [
+        "almost"
+      ]
+    },
+    {
+      "id": "listen-line-41",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-41",
+      "listen": {
+        "lineIds": [
+          "line-41"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "بگذار محو شود",
+      "explanationEn": "Let it fade away",
+      "translationFa": "بگذار محو شود",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Let"
+        },
+        {
+          "id": "part-2",
+          "text": "it"
+        },
+        {
+          "id": "part-3",
+          "text": "fade"
+        },
+        {
+          "id": "part-4",
+          "text": "away"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "more"
+        },
+        {
+          "id": "extra-2",
+          "text": "Give"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-46",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-46",
+      "listen": {
+        "lineIds": [
+          "line-46"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«'Til we feel nothing» یعنی «تا وقتی دیگر چیزی حس نکنیم»",
+      "explanationEn": "\"'Til we feel nothing\" means \"'Til we feel nothing\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "تا"
+        },
+        {
+          "id": "part-2",
+          "text": "وقتی"
+        },
+        {
+          "id": "part-3",
+          "text": "دیگر"
+        },
+        {
+          "id": "part-4",
+          "text": "چیزی"
+        },
+        {
+          "id": "part-5",
+          "text": "حس"
+        },
+        {
+          "id": "part-6",
+          "text": "نکنیم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "نمی‌دانم"
+        },
+        {
+          "id": "extra-2",
+          "text": "زده‌ایم"
+        }
+      ]
     }
   ],
   "highlights": {

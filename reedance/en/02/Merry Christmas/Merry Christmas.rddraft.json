@@ -6100,6 +6100,402 @@
       "accepted": [
         "We'll"
       ]
+    },
+    {
+      "id": "listen-line-3",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-3",
+      "listen": {
+        "lineIds": [
+          "line-3"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "پس زیر دارواش مرا ببوس",
+      "explanationEn": "So kiss me under the mistletoe",
+      "translationFa": "پس زیر دارواش مرا ببوس",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "So"
+        },
+        {
+          "id": "part-2",
+          "text": "kiss"
+        },
+        {
+          "id": "part-3",
+          "text": "me"
+        },
+        {
+          "id": "part-4",
+          "text": "under"
+        },
+        {
+          "id": "part-5",
+          "text": "the"
+        },
+        {
+          "id": "part-6",
+          "text": "mistletoe"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "trees"
+        },
+        {
+          "id": "extra-2",
+          "text": "pray"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-8",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-8",
+      "listen": {
+        "lineIds": [
+          "line-8"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Dance in the kitchen while embers glow» یعنی «در آشپزخانه می‌رقصیم، تا اخگرها بدرخشند»",
+      "explanationEn": "\"Dance in the kitchen while embers glow\" means \"Dance in the kitchen while embers glow\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "در"
+        },
+        {
+          "id": "part-2",
+          "text": "آشپزخانه"
+        },
+        {
+          "id": "part-3",
+          "text": "می‌رقصیم،"
+        },
+        {
+          "id": "part-4",
+          "text": "تا"
+        },
+        {
+          "id": "part-5",
+          "text": "اخگرها"
+        },
+        {
+          "id": "part-6",
+          "text": "بدرخشند"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "وقتی"
+        },
+        {
+          "id": "extra-2",
+          "text": "است"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-15",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-15",
+      "listen": {
+        "lineIds": [
+          "line-15"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Just having so much fun — فقط داریم خیلی خوش می‌گذرانیم",
+      "explanationEn": "Just having so much fun — Just having so much fun",
+      "context": "Just ____ so much fun",
+      "translationFa": "فقط داریم خیلی خوش می‌گذرانیم",
+      "accepted": [
+        "having"
+      ]
+    },
+    {
+      "id": "listen-line-21",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-21",
+      "listen": {
+        "lineIds": [
+          "line-21"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "پس همین‌طور زیر دارواش به بوسیدنم ادامه بده",
+      "explanationEn": "So just keep kissing me under the mistletoe",
+      "translationFa": "پس همین‌طور زیر دارواش به بوسیدنم ادامه بده",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "So"
+        },
+        {
+          "id": "part-2",
+          "text": "just"
+        },
+        {
+          "id": "part-3",
+          "text": "keep"
+        },
+        {
+          "id": "part-4",
+          "text": "kissing"
+        },
+        {
+          "id": "part-5",
+          "text": "me"
+        },
+        {
+          "id": "part-6",
+          "text": "under"
+        },
+        {
+          "id": "part-7",
+          "text": "the"
+        },
+        {
+          "id": "part-8",
+          "text": "mistletoe"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "up"
+        },
+        {
+          "id": "extra-2",
+          "text": "still"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-29",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-29",
+      "listen": {
+        "lineIds": [
+          "line-29"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«My God, you look beautiful» یعنی «خدای من، چقدر زیبا به نظر می‌رسی»",
+      "explanationEn": "\"My God, you look beautiful\" means \"My God, you look beautiful\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "خدای"
+        },
+        {
+          "id": "part-2",
+          "text": "من،"
+        },
+        {
+          "id": "part-3",
+          "text": "چقدر"
+        },
+        {
+          "id": "part-4",
+          "text": "زیبا"
+        },
+        {
+          "id": "part-5",
+          "text": "به"
+        },
+        {
+          "id": "part-6",
+          "text": "نظر"
+        },
+        {
+          "id": "part-7",
+          "text": "می‌رسی"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "همه"
+        },
+        {
+          "id": "extra-2",
+          "text": "عشق"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-33",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-33",
+      "listen": {
+        "lineIds": [
+          "line-33"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Filled up with so much love — سرشار از عشق",
+      "explanationEn": "Filled up with so much love — Filled up with so much love",
+      "context": "____ up with so much love",
+      "translationFa": "سرشار از عشق",
+      "accepted": [
+        "Filled"
+      ]
+    },
+    {
+      "id": "listen-line-42",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-42",
+      "listen": {
+        "lineIds": [
+          "line-42"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "شب خوبی خواهیم داشت و کریسمسی شاد",
+      "explanationEn": "We'll have a good night and a Merry Christmas",
+      "translationFa": "شب خوبی خواهیم داشت و کریسمسی شاد",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "We'll"
+        },
+        {
+          "id": "part-2",
+          "text": "have"
+        },
+        {
+          "id": "part-3",
+          "text": "a"
+        },
+        {
+          "id": "part-4",
+          "text": "good"
+        },
+        {
+          "id": "part-5",
+          "text": "night"
+        },
+        {
+          "id": "part-6",
+          "text": "and"
+        },
+        {
+          "id": "part-7",
+          "text": "a"
+        },
+        {
+          "id": "part-8",
+          "text": "Merry"
+        },
+        {
+          "id": "part-9",
+          "text": "Christmas"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "because"
+        },
+        {
+          "id": "extra-2",
+          "text": "raging"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-46",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-46",
+      "listen": {
+        "lineIds": [
+          "line-46"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«We'll have a good night and a Merry Christmas» یعنی «شب خوبی خواهیم داشت و کریسمسی شاد»",
+      "explanationEn": "\"We'll have a good night and a Merry Christmas\" means \"We'll have a good night and a Merry Christmas\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "شب"
+        },
+        {
+          "id": "part-2",
+          "text": "خوبی"
+        },
+        {
+          "id": "part-3",
+          "text": "خواهیم"
+        },
+        {
+          "id": "part-4",
+          "text": "داشت"
+        },
+        {
+          "id": "part-5",
+          "text": "و"
+        },
+        {
+          "id": "part-6",
+          "text": "کریسمسی"
+        },
+        {
+          "id": "part-7",
+          "text": "شاد"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "هم‌صدا"
+        },
+        {
+          "id": "extra-2",
+          "text": "یاد"
+        }
+      ]
     }
   ],
   "highlights": {

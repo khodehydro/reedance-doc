@@ -5679,6 +5679,362 @@
       "accepted": [
         "they've"
       ]
+    },
+    {
+      "id": "listen-line-3",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-3",
+      "listen": {
+        "lineIds": [
+          "line-3"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "نوستالژی می‌خواهد گمراهم کند",
+      "explanationEn": "Nostalgia tryin' to lead me astray",
+      "translationFa": "نوستالژی می‌خواهد گمراهم کند",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Nostalgia"
+        },
+        {
+          "id": "part-2",
+          "text": "tryin'"
+        },
+        {
+          "id": "part-3",
+          "text": "to"
+        },
+        {
+          "id": "part-4",
+          "text": "lead"
+        },
+        {
+          "id": "part-5",
+          "text": "me"
+        },
+        {
+          "id": "part-6",
+          "text": "astray"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "put"
+        },
+        {
+          "id": "extra-2",
+          "text": "sadness"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-9",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-9",
+      "listen": {
+        "lineIds": [
+          "line-9"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Conversations with my dead friends» یعنی «گفتگوها با دوستانِ درگذشته‌ام»",
+      "explanationEn": "\"Conversations with my dead friends\" means \"Conversations with my dead friends\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "گفتگوها"
+        },
+        {
+          "id": "part-2",
+          "text": "با"
+        },
+        {
+          "id": "part-3",
+          "text": "دوستانِ"
+        },
+        {
+          "id": "part-4",
+          "text": "درگذشته‌ام"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "دوری"
+        },
+        {
+          "id": "extra-2",
+          "text": "همان"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-15",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-15",
+      "listen": {
+        "lineIds": [
+          "line-15"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Seeing how my family has fractured — می‌بینم خانواده‌ام چطور از هم پاشیده",
+      "explanationEn": "Seeing how my family has fractured — Seeing how my family has fractured",
+      "context": "Seeing how my family has ____",
+      "translationFa": "می‌بینم خانواده‌ام چطور از هم پاشیده",
+      "accepted": [
+        "fractured"
+      ]
+    },
+    {
+      "id": "listen-line-20",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-20",
+      "listen": {
+        "lineIds": [
+          "line-20"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "نمی‌توانستم فرقشان را با زالوها بفهمم",
+      "explanationEn": "Couldn't tell the difference from the leeches",
+      "translationFa": "نمی‌توانستم فرقشان را با زالوها بفهمم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Couldn't"
+        },
+        {
+          "id": "part-2",
+          "text": "tell"
+        },
+        {
+          "id": "part-3",
+          "text": "the"
+        },
+        {
+          "id": "part-4",
+          "text": "difference"
+        },
+        {
+          "id": "part-5",
+          "text": "from"
+        },
+        {
+          "id": "part-6",
+          "text": "the"
+        },
+        {
+          "id": "part-7",
+          "text": "leeches"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "he"
+        },
+        {
+          "id": "extra-2",
+          "text": "Of"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-26",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-26",
+      "listen": {
+        "lineIds": [
+          "line-26"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Messages from all my exes» یعنی «پیام‌هایی از همهٔ عشق‌های سابقم»",
+      "explanationEn": "\"Messages from all my exes\" means \"Messages from all my exes\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "پیام‌هایی"
+        },
+        {
+          "id": "part-2",
+          "text": "از"
+        },
+        {
+          "id": "part-3",
+          "text": "همهٔ"
+        },
+        {
+          "id": "part-4",
+          "text": "عشق‌های"
+        },
+        {
+          "id": "part-5",
+          "text": "سابقم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "دستم"
+        },
+        {
+          "id": "extra-2",
+          "text": "پنهانش"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-31",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-31",
+      "listen": {
+        "lineIds": [
+          "line-31"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Seeing how my family has fractured — می‌بینم خانواده‌ام چطور از هم پاشیده",
+      "explanationEn": "Seeing how my family has fractured — Seeing how my family has fractured",
+      "context": "Seeing how my family has ____",
+      "translationFa": "می‌بینم خانواده‌ام چطور از هم پاشیده",
+      "accepted": [
+        "fractured"
+      ]
+    },
+    {
+      "id": "listen-line-41",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-41",
+      "listen": {
+        "lineIds": [
+          "line-41"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "گفتگوها با دوستانِ درگذشته‌ام",
+      "explanationEn": "Conversations with my dead friends",
+      "translationFa": "گفتگوها با دوستانِ درگذشته‌ام",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Conversations"
+        },
+        {
+          "id": "part-2",
+          "text": "with"
+        },
+        {
+          "id": "part-3",
+          "text": "my"
+        },
+        {
+          "id": "part-4",
+          "text": "dead"
+        },
+        {
+          "id": "part-5",
+          "text": "friends"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "more"
+        },
+        {
+          "id": "extra-2",
+          "text": "family"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-47",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-47",
+      "listen": {
+        "lineIds": [
+          "line-47"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Seeing how my family has fractured» یعنی «می‌بینم خانواده‌ام چطور از هم پاشیده»",
+      "explanationEn": "\"Seeing how my family has fractured\" means \"Seeing how my family has fractured\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "می‌بینم"
+        },
+        {
+          "id": "part-2",
+          "text": "خانواده‌ام"
+        },
+        {
+          "id": "part-3",
+          "text": "چطور"
+        },
+        {
+          "id": "part-4",
+          "text": "از"
+        },
+        {
+          "id": "part-5",
+          "text": "هم"
+        },
+        {
+          "id": "part-6",
+          "text": "پاشیده"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "بهتر"
+        },
+        {
+          "id": "extra-2",
+          "text": "می‌خواهد"
+        }
+      ]
     }
   ],
   "highlights": {

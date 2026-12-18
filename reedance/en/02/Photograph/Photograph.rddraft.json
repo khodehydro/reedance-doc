@@ -6807,6 +6807,350 @@
       "accepted": [
         "that's"
       ]
+    },
+    {
+      "id": "listen-line-4",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-4",
+      "listen": {
+        "lineIds": [
+          "line-4"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "من می‌شناسمش",
+      "explanationEn": "That I'm familiar with",
+      "translationFa": "من می‌شناسمش",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "That"
+        },
+        {
+          "id": "part-2",
+          "text": "I"
+        },
+        {
+          "id": "part-3",
+          "text": "know"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "hear"
+        },
+        {
+          "id": "extra-2",
+          "text": "Under"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-10",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-10",
+      "listen": {
+        "lineIds": [
+          "line-10"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Where our eyes are never closing» یعنی «جایی که چشم‌هامون هیچ‌وقت بسته نمی‌شه»",
+      "explanationEn": "\"Where our eyes are never closing\" means \"Where our eyes are never closing\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "جایی"
+        },
+        {
+          "id": "part-2",
+          "text": "که"
+        },
+        {
+          "id": "part-3",
+          "text": "چشم‌هامون"
+        },
+        {
+          "id": "part-4",
+          "text": "هیچ‌وقت"
+        },
+        {
+          "id": "part-5",
+          "text": "بسته"
+        },
+        {
+          "id": "part-6",
+          "text": "نمی‌شه"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "رو"
+        },
+        {
+          "id": "extra-2",
+          "text": "عمیق"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-17",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-17",
+      "listen": {
+        "lineIds": [
+          "line-17"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Wait for me to come home — منتظر باش تا به خونه برگردم",
+      "explanationEn": "Wait for me to come home — Wait for me to come home",
+      "context": "____ for me to come home",
+      "translationFa": "منتظر باش تا به خونه برگردم",
+      "accepted": [
+        "Wait"
+      ]
+    },
+    {
+      "id": "listen-line-25",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-25",
+      "listen": {
+        "lineIds": [
+          "line-25"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "این عشق رو توی یه عکس نگه می‌داریم",
+      "explanationEn": "We preserve this love inside a photograph",
+      "translationFa": "این عشق رو توی یه عکس نگه می‌داریم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "We"
+        },
+        {
+          "id": "part-2",
+          "text": "keep"
+        },
+        {
+          "id": "part-3",
+          "text": "this"
+        },
+        {
+          "id": "part-4",
+          "text": "love"
+        },
+        {
+          "id": "part-5",
+          "text": "in"
+        },
+        {
+          "id": "part-6",
+          "text": "a"
+        },
+        {
+          "id": "part-7",
+          "text": "photograph"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "Wait"
+        },
+        {
+          "id": "extra-2",
+          "text": "yes"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-31",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-31",
+      "listen": {
+        "lineIds": [
+          "line-31"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Inside the pocket of your ripped jeans» یعنی «توی جیبِ جین‌های پاره‌شده‌ت»",
+      "explanationEn": "\"Inside the pocket of your ripped jeans\" means \"Inside the pocket of your ripped jeans\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "توی"
+        },
+        {
+          "id": "part-2",
+          "text": "جیبِ"
+        },
+        {
+          "id": "part-3",
+          "text": "جین‌های"
+        },
+        {
+          "id": "part-4",
+          "text": "پاره‌شده‌ت"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "اشکالی"
+        },
+        {
+          "id": "extra-2",
+          "text": "زیر"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-38",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-38",
+      "listen": {
+        "lineIds": [
+          "line-38"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Wait for me to come home — منتظر باش تا به خونه برگردم",
+      "explanationEn": "Wait for me to come home — Wait for me to come home",
+      "context": "____ for me to come home",
+      "translationFa": "منتظر باش تا به خونه برگردم",
+      "accepted": [
+        "Wait"
+      ]
+    },
+    {
+      "id": "listen-line-45",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-45",
+      "listen": {
+        "lineIds": [
+          "line-45"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "عمیق توی روحت نگه‌ش دار",
+      "explanationEn": "Keep it deep within your soul",
+      "translationFa": "عمیق توی روحت نگه‌ش دار",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Keep"
+        },
+        {
+          "id": "part-2",
+          "text": "it"
+        },
+        {
+          "id": "part-3",
+          "text": "deep"
+        },
+        {
+          "id": "part-4",
+          "text": "within"
+        },
+        {
+          "id": "part-5",
+          "text": "your"
+        },
+        {
+          "id": "part-6",
+          "text": "soul"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "still"
+        },
+        {
+          "id": "extra-2",
+          "text": "find"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-51",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-51",
+      "listen": {
+        "lineIds": [
+          "line-51"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«I will remember how you kissed me» یعنی «یادم می‌مونه چطور بوسیدمی»",
+      "explanationEn": "\"I will remember how you kissed me\" means \"I will remember how you kissed me\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "یادم"
+        },
+        {
+          "id": "part-2",
+          "text": "می‌مونه"
+        },
+        {
+          "id": "part-3",
+          "text": "چطور"
+        },
+        {
+          "id": "part-4",
+          "text": "بوسیدمی"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "برگردم"
+        },
+        {
+          "id": "extra-2",
+          "text": "تو"
+        }
+      ]
     }
   ],
   "highlights": {

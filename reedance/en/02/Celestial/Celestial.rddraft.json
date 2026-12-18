@@ -6001,6 +6001,382 @@
       "accepted": [
         "Let's"
       ]
+    },
+    {
+      "id": "listen-line-3",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-3",
+      "listen": {
+        "lineIds": [
+          "line-3"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "ما طوری آفریده شده‌ایم که عشق بورزیم و بشکنیم",
+      "explanationEn": "We are designed to love and break",
+      "translationFa": "ما طوری آفریده شده‌ایم که عشق بورزیم و بشکنیم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "We"
+        },
+        {
+          "id": "part-2",
+          "text": "are"
+        },
+        {
+          "id": "part-3",
+          "text": "designed"
+        },
+        {
+          "id": "part-4",
+          "text": "to"
+        },
+        {
+          "id": "part-5",
+          "text": "love"
+        },
+        {
+          "id": "part-6",
+          "text": "and"
+        },
+        {
+          "id": "part-7",
+          "text": "break"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "stars"
+        },
+        {
+          "id": "extra-2",
+          "text": "hand"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-8",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-8",
+      "listen": {
+        "lineIds": [
+          "line-8"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«From somewhere beyond the clouds» یعنی «از جایی فراتر از ابرها»",
+      "explanationEn": "\"From somewhere beyond the clouds\" means \"From somewhere beyond the clouds\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "از"
+        },
+        {
+          "id": "part-2",
+          "text": "جایی"
+        },
+        {
+          "id": "part-3",
+          "text": "فراتر"
+        },
+        {
+          "id": "part-4",
+          "text": "از"
+        },
+        {
+          "id": "part-5",
+          "text": "ابرها"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "وقتی"
+        },
+        {
+          "id": "extra-2",
+          "text": "است"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-16",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-16",
+      "listen": {
+        "lineIds": [
+          "line-16"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "A thousand colours in the brighter shade — هزار رنگ در طیفی روشن‌تر",
+      "explanationEn": "A thousand colours in the brighter shade — A thousand colours in the brighter shade",
+      "context": "A ____ colours in the brighter shade",
+      "translationFa": "هزار رنگ در طیفی روشن‌تر",
+      "accepted": [
+        "thousand"
+      ]
+    },
+    {
+      "id": "listen-line-21",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-21",
+      "listen": {
+        "lineIds": [
+          "line-21"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "می‌دانم بازوانت به سویم دراز شده‌اند",
+      "explanationEn": "I know your arms, they are reaching out",
+      "translationFa": "می‌دانم بازوانت به سویم دراز شده‌اند",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "I"
+        },
+        {
+          "id": "part-2",
+          "text": "know"
+        },
+        {
+          "id": "part-3",
+          "text": "your"
+        },
+        {
+          "id": "part-4",
+          "text": "arms,"
+        },
+        {
+          "id": "part-5",
+          "text": "they"
+        },
+        {
+          "id": "part-6",
+          "text": "are"
+        },
+        {
+          "id": "part-7",
+          "text": "reaching"
+        },
+        {
+          "id": "part-8",
+          "text": "out"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "up"
+        },
+        {
+          "id": "extra-2",
+          "text": "still"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-26",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-26",
+      "listen": {
+        "lineIds": [
+          "line-26"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Like I'm drunk on stars, and we're dancing out into space» یعنی «انگار از ستاره‌ها مستم و با هم به دلِ فضا می‌رقصیم»",
+      "explanationEn": "\"Like I'm drunk on stars, and we're dancing out into space\" means \"Like I'm drunk on stars, and we're dancing out into space\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "انگار از"
+        },
+        {
+          "id": "part-2",
+          "text": "ستاره‌ها مستم"
+        },
+        {
+          "id": "part-3",
+          "text": "و با"
+        },
+        {
+          "id": "part-4",
+          "text": "هم به"
+        },
+        {
+          "id": "part-5",
+          "text": "دلِ فضا"
+        },
+        {
+          "id": "part-6",
+          "text": "می‌رقصیم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "بورزیم"
+        },
+        {
+          "id": "extra-2",
+          "text": "برای"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-32",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-32",
+      "listen": {
+        "lineIds": [
+          "line-32"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Let's make tonight go on and on and on — بیا بگذاریم امشب همین‌طور ادامه پیدا کند",
+      "explanationEn": "Let's make tonight go on and on and on — Let's make tonight go on and on and on",
+      "context": "Let's make ____ go on and on and on",
+      "translationFa": "بیا بگذاریم امشب همین‌طور ادامه پیدا کند",
+      "accepted": [
+        "tonight"
+      ]
+    },
+    {
+      "id": "listen-line-39",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-39",
+      "listen": {
+        "lineIds": [
+          "line-39"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "تو باعث می‌شوی حس کنم",
+      "explanationEn": "You make me feel",
+      "translationFa": "تو باعث می‌شوی حس کنم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "You"
+        },
+        {
+          "id": "part-2",
+          "text": "make"
+        },
+        {
+          "id": "part-3",
+          "text": "me"
+        },
+        {
+          "id": "part-4",
+          "text": "feel"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "surrounds"
+        },
+        {
+          "id": "extra-2",
+          "text": "also"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-45",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-45",
+      "listen": {
+        "lineIds": [
+          "line-45"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Finding magic in all the smallest things (celestial)» یعنی «جادو را در کوچک‌ترین چیزها پیدا می‌کنیم (آسمانی)»",
+      "explanationEn": "\"Finding magic in all the smallest things (celestial)\" means \"Finding magic in all the smallest things (celestial)\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "جادو"
+        },
+        {
+          "id": "part-2",
+          "text": "را"
+        },
+        {
+          "id": "part-3",
+          "text": "در"
+        },
+        {
+          "id": "part-4",
+          "text": "کوچک‌ترین"
+        },
+        {
+          "id": "part-5",
+          "text": "چیزها"
+        },
+        {
+          "id": "part-6",
+          "text": "پیدا"
+        },
+        {
+          "id": "part-7",
+          "text": "می‌کنیم"
+        },
+        {
+          "id": "part-8",
+          "text": "(آسمانی)"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "انگار"
+        },
+        {
+          "id": "extra-2",
+          "text": "باران"
+        }
+      ]
     }
   ],
   "highlights": {

@@ -8012,6 +8012,378 @@
       "accepted": [
         "I'll"
       ]
+    },
+    {
+      "id": "listen-line-5",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-5",
+      "listen": {
+        "lineIds": [
+          "line-5"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "و از سهمِ خودم دفاع می‌کنم",
+      "explanationEn": "And that I'll fight my corner,",
+      "translationFa": "و از سهمِ خودم دفاع می‌کنم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "And"
+        },
+        {
+          "id": "part-2",
+          "text": "that"
+        },
+        {
+          "id": "part-3",
+          "text": "I'll"
+        },
+        {
+          "id": "part-4",
+          "text": "fight"
+        },
+        {
+          "id": "part-5",
+          "text": "my"
+        },
+        {
+          "id": "part-6",
+          "text": "corner,"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "court"
+        },
+        {
+          "id": "extra-2",
+          "text": "Told"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-15",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-15",
+      "listen": {
+        "lineIds": [
+          "line-15"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«My, my, my, my, give me love,» یعنی «آه، عشق به من بده»",
+      "explanationEn": "\"My, my, my, my, give me love,\" means \"My, my, my, my, give me love,\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "آه،"
+        },
+        {
+          "id": "part-2",
+          "text": "عشق"
+        },
+        {
+          "id": "part-3",
+          "text": "به"
+        },
+        {
+          "id": "part-4",
+          "text": "من"
+        },
+        {
+          "id": "part-5",
+          "text": "بده"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "آن"
+        },
+        {
+          "id": "extra-2",
+          "text": "طعم"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-24",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-24",
+      "listen": {
+        "lineIds": [
+          "line-24"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Give a little time to me or burn this out, — کمی به من فرصت بده یا بگذار این رابطه تمام شود",
+      "explanationEn": "Give a little time to me or burn this out, — Give a little time to me or burn this out,",
+      "context": "Give a ____ time to me or burn this out,",
+      "translationFa": "کمی به من فرصت بده یا بگذار این رابطه تمام شود",
+      "accepted": [
+        "little"
+      ]
+    },
+    {
+      "id": "listen-line-34",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-34",
+      "listen": {
+        "lineIds": [
+          "line-34"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "آه، عشق به من بده",
+      "explanationEn": "My, my, my, my, oh give me love",
+      "translationFa": "آه، عشق به من بده",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "My,"
+        },
+        {
+          "id": "part-2",
+          "text": "my,"
+        },
+        {
+          "id": "part-3",
+          "text": "my,"
+        },
+        {
+          "id": "part-4",
+          "text": "my,"
+        },
+        {
+          "id": "part-5",
+          "text": "oh"
+        },
+        {
+          "id": "part-6",
+          "text": "give"
+        },
+        {
+          "id": "part-7",
+          "text": "me"
+        },
+        {
+          "id": "part-8",
+          "text": "love"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "too"
+        },
+        {
+          "id": "extra-2",
+          "text": "blood"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-48",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-48",
+      "listen": {
+        "lineIds": [
+          "line-48"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«My, my, my, my, oh give me love» یعنی «آه، عشق به من بده»",
+      "explanationEn": "\"My, my, my, my, oh give me love\" means \"My, my, my, my, oh give me love\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "آه،"
+        },
+        {
+          "id": "part-2",
+          "text": "عشق"
+        },
+        {
+          "id": "part-3",
+          "text": "به"
+        },
+        {
+          "id": "part-4",
+          "text": "من"
+        },
+        {
+          "id": "part-5",
+          "text": "بده"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "برایم"
+        },
+        {
+          "id": "extra-2",
+          "text": "هر"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-58",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-58",
+      "listen": {
+        "lineIds": [
+          "line-58"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "I've spent it in good company — آن را در جمعِ دوستان خوب خرج کردم",
+      "explanationEn": "I've spent it in good company — I've spent it in good company",
+      "context": "I've spent it in good ____",
+      "translationFa": "آن را در جمعِ دوستان خوب خرج کردم",
+      "accepted": [
+        "company"
+      ]
+    },
+    {
+      "id": "listen-line-67",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-67",
+      "listen": {
+        "lineIds": [
+          "line-67"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "و همهٔ دلدارانی که روزگاری داشتم",
+      "explanationEn": "And all the sweethearts that e'er I had",
+      "translationFa": "و همهٔ دلدارانی که روزگاری داشتم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "And"
+        },
+        {
+          "id": "part-2",
+          "text": "all"
+        },
+        {
+          "id": "part-3",
+          "text": "the"
+        },
+        {
+          "id": "part-4",
+          "text": "sweethearts"
+        },
+        {
+          "id": "part-5",
+          "text": "that"
+        },
+        {
+          "id": "part-6",
+          "text": "e'er"
+        },
+        {
+          "id": "part-7",
+          "text": "I"
+        },
+        {
+          "id": "part-8",
+          "text": "had"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "before"
+        },
+        {
+          "id": "extra-2",
+          "text": "world"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-77",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-77",
+      "listen": {
+        "lineIds": [
+          "line-77"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«But since it has so ought to be» یعنی «اما چون باید چنین باشد»",
+      "explanationEn": "\"But since it has so ought to be\" means \"But since it has so ought to be\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "اما"
+        },
+        {
+          "id": "part-2",
+          "text": "چون"
+        },
+        {
+          "id": "part-3",
+          "text": "باید"
+        },
+        {
+          "id": "part-4",
+          "text": "چنین"
+        },
+        {
+          "id": "part-5",
+          "text": "باشد"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "او"
+        },
+        {
+          "id": "extra-2",
+          "text": "آسیبی"
+        }
+      ]
     }
   ],
   "highlights": {

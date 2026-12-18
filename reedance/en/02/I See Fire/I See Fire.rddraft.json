@@ -6022,6 +6022,362 @@
       "accepted": [
         "I'll"
       ]
+    },
+    {
+      "id": "listen-line-5",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-5",
+      "listen": {
+        "lineIds": [
+          "line-5"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "اگر قرار است این پایان در آتش باشد",
+      "explanationEn": "If this is to end in fire",
+      "translationFa": "اگر قرار است این پایان در آتش باشد",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "If"
+        },
+        {
+          "id": "part-2",
+          "text": "this"
+        },
+        {
+          "id": "part-3",
+          "text": "is"
+        },
+        {
+          "id": "part-4",
+          "text": "to"
+        },
+        {
+          "id": "part-5",
+          "text": "end"
+        },
+        {
+          "id": "part-6",
+          "text": "in"
+        },
+        {
+          "id": "part-7",
+          "text": "fire"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "flame"
+        },
+        {
+          "id": "extra-2",
+          "text": "well"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-13",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-13",
+      "listen": {
+        "lineIds": [
+          "line-13"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Then we should all die together» یعنی «پس باید همه با هم بمیریم»",
+      "explanationEn": "\"Then we should all die together\" means \"Then we should all die together\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "پس"
+        },
+        {
+          "id": "part-2",
+          "text": "باید"
+        },
+        {
+          "id": "part-3",
+          "text": "همه"
+        },
+        {
+          "id": "part-4",
+          "text": "با"
+        },
+        {
+          "id": "part-5",
+          "text": "هم"
+        },
+        {
+          "id": "part-6",
+          "text": "بمیریم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "فرود"
+        },
+        {
+          "id": "extra-2",
+          "text": "ببریم"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-22",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-22",
+      "listen": {
+        "lineIds": [
+          "line-22"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "And I see fire — و آتش را می‌بینم",
+      "explanationEn": "And I see fire — And I see fire",
+      "context": "And I see ____",
+      "translationFa": "و آتش را می‌بینم",
+      "accepted": [
+        "fire"
+      ]
+    },
+    {
+      "id": "listen-line-30",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-30",
+      "listen": {
+        "lineIds": [
+          "line-30"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "من هم بی‌شک همان سرنوشت را خواهم داشت",
+      "explanationEn": "Then surely I'll do the same",
+      "translationFa": "من هم بی‌شک همان سرنوشت را خواهم داشت",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Then"
+        },
+        {
+          "id": "part-2",
+          "text": "surely"
+        },
+        {
+          "id": "part-3",
+          "text": "I'll"
+        },
+        {
+          "id": "part-4",
+          "text": "do"
+        },
+        {
+          "id": "part-5",
+          "text": "the"
+        },
+        {
+          "id": "part-6",
+          "text": "same"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "ways"
+        },
+        {
+          "id": "extra-2",
+          "text": "up"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-39",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-39",
+      "listen": {
+        "lineIds": [
+          "line-39"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Inside the mountain» یعنی «در دلِ کوه»",
+      "explanationEn": "\"Inside the mountain\" means \"Inside the mountain\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "در"
+        },
+        {
+          "id": "part-2",
+          "text": "دلِ"
+        },
+        {
+          "id": "part-3",
+          "text": "کوه"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "مرد"
+        },
+        {
+          "id": "extra-2",
+          "text": "می‌آید"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-47",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-47",
+      "listen": {
+        "lineIds": [
+          "line-47"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "And if the night is burning — و اگر شب در آتش می‌سوزد",
+      "explanationEn": "And if the night is burning — And if the night is burning",
+      "context": "And if the night is ____",
+      "translationFa": "و اگر شب در آتش می‌سوزد",
+      "accepted": [
+        "burning"
+      ]
+    },
+    {
+      "id": "listen-line-56",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-56",
+      "listen": {
+        "lineIds": [
+          "line-56"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "در دلِ کوه‌ها",
+      "explanationEn": "Inside the mountains",
+      "translationFa": "در دلِ کوه‌ها",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Inside"
+        },
+        {
+          "id": "part-2",
+          "text": "the"
+        },
+        {
+          "id": "part-3",
+          "text": "mountains"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "before"
+        },
+        {
+          "id": "extra-2",
+          "text": "them"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-64",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-64",
+      "listen": {
+        "lineIds": [
+          "line-64"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Oh you know I saw a city burning out (fire)» یعنی «می‌دانی، شهری را دیدم که در آتش می‌سوخت»",
+      "explanationEn": "\"Oh you know I saw a city burning out (fire)\" means \"Oh you know I saw a city burning out (fire)\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "می‌دانی،"
+        },
+        {
+          "id": "part-2",
+          "text": "شهری"
+        },
+        {
+          "id": "part-3",
+          "text": "را"
+        },
+        {
+          "id": "part-4",
+          "text": "دیدم"
+        },
+        {
+          "id": "part-5",
+          "text": "که"
+        },
+        {
+          "id": "part-6",
+          "text": "در"
+        },
+        {
+          "id": "part-7",
+          "text": "آتش"
+        },
+        {
+          "id": "part-8",
+          "text": "می‌سوخت"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "جان"
+        },
+        {
+          "id": "extra-2",
+          "text": "می‌زنیم"
+        }
+      ]
     }
   ],
   "highlights": {

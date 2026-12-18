@@ -6514,6 +6514,390 @@
       "accepted": [
         "I've"
       ]
+    },
+    {
+      "id": "listen-line-4",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-4",
+      "listen": {
+        "lineIds": [
+          "line-4"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "سه کلمهٔ من دو معنا دارند",
+      "explanationEn": "My three words have two meanings",
+      "translationFa": "سه کلمهٔ من دو معنا دارند",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "My"
+        },
+        {
+          "id": "part-2",
+          "text": "three"
+        },
+        {
+          "id": "part-3",
+          "text": "words"
+        },
+        {
+          "id": "part-4",
+          "text": "have"
+        },
+        {
+          "id": "part-5",
+          "text": "two"
+        },
+        {
+          "id": "part-6",
+          "text": "meanings"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "colour"
+        },
+        {
+          "id": "extra-2",
+          "text": "we"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-10",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-10",
+      "listen": {
+        "lineIds": [
+          "line-10"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«And keep you sheltered from the storm that's raging on now» یعنی «و از طوفانی که حالا می‌تازد پناهت می‌دهم»",
+      "explanationEn": "\"And keep you sheltered from the storm that's raging on now\" means \"And keep you sheltered from the storm that's raging on now\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "و"
+        },
+        {
+          "id": "part-2",
+          "text": "از"
+        },
+        {
+          "id": "part-3",
+          "text": "طوفانی"
+        },
+        {
+          "id": "part-4",
+          "text": "که"
+        },
+        {
+          "id": "part-5",
+          "text": "حالا"
+        },
+        {
+          "id": "part-6",
+          "text": "می‌تازد"
+        },
+        {
+          "id": "part-7",
+          "text": "پناهت"
+        },
+        {
+          "id": "part-8",
+          "text": "می‌دهم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "هم"
+        },
+        {
+          "id": "extra-2",
+          "text": "تو"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-17",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-17",
+      "listen": {
+        "lineIds": [
+          "line-17"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "And out of all these things I've done — و از میان تمام کارهایی که کرده‌ام",
+      "explanationEn": "And out of all these things I've done — And out of all these things I've done",
+      "context": "And out of all these ____ I've done",
+      "translationFa": "و از میان تمام کارهایی که کرده‌ام",
+      "accepted": [
+        "things"
+      ]
+    },
+    {
+      "id": "listen-line-25",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-25",
+      "listen": {
+        "lineIds": [
+          "line-25"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "اما قبلاً هم اینجا بوده‌ام",
+      "explanationEn": "But I've been here before",
+      "translationFa": "اما قبلاً هم اینجا بوده‌ام",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "But"
+        },
+        {
+          "id": "part-2",
+          "text": "I've"
+        },
+        {
+          "id": "part-3",
+          "text": "been"
+        },
+        {
+          "id": "part-4",
+          "text": "here"
+        },
+        {
+          "id": "part-5",
+          "text": "before"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "yes"
+        },
+        {
+          "id": "extra-2",
+          "text": "you"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-31",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-31",
+      "listen": {
+        "lineIds": [
+          "line-31"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«I think I love you better now» یعنی «فکر می‌کنم حالا بهتر دوستت دارم»",
+      "explanationEn": "\"I think I love you better now\" means \"I think I love you better now\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "فکر"
+        },
+        {
+          "id": "part-2",
+          "text": "می‌کنم"
+        },
+        {
+          "id": "part-3",
+          "text": "حالا"
+        },
+        {
+          "id": "part-4",
+          "text": "بهتر"
+        },
+        {
+          "id": "part-5",
+          "text": "دوستت"
+        },
+        {
+          "id": "part-6",
+          "text": "دارم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "دسامبر"
+        },
+        {
+          "id": "extra-2",
+          "text": "چشم"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-38",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-38",
+      "listen": {
+        "lineIds": [
+          "line-38"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "And it's more than I can take — و این بیش از توانِ من است",
+      "explanationEn": "And it's more than I can take — And it's more than I can take",
+      "context": "And ____ more than I can take",
+      "translationFa": "و این بیش از توانِ من است",
+      "accepted": [
+        "it's"
+      ]
+    },
+    {
+      "id": "listen-line-45",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-45",
+      "listen": {
+        "lineIds": [
+          "line-45"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "و از میان تمام کارهایی که کرده‌ام",
+      "explanationEn": "And out of all these things I've done",
+      "translationFa": "و از میان تمام کارهایی که کرده‌ام",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "And"
+        },
+        {
+          "id": "part-2",
+          "text": "out"
+        },
+        {
+          "id": "part-3",
+          "text": "of"
+        },
+        {
+          "id": "part-4",
+          "text": "all"
+        },
+        {
+          "id": "part-5",
+          "text": "these"
+        },
+        {
+          "id": "part-6",
+          "text": "things"
+        },
+        {
+          "id": "part-7",
+          "text": "I've"
+        },
+        {
+          "id": "part-8",
+          "text": "done"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "still"
+        },
+        {
+          "id": "extra-2",
+          "text": "house"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-51",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-51",
+      "listen": {
+        "lineIds": [
+          "line-51"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«I'm out of touch, I'm out of love» یعنی «از تو دورم، عشق را گم کرده‌ام»",
+      "explanationEn": "\"I'm out of touch, I'm out of love\" means \"I'm out of touch, I'm out of love\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "از"
+        },
+        {
+          "id": "part-2",
+          "text": "تو"
+        },
+        {
+          "id": "part-3",
+          "text": "دورم،"
+        },
+        {
+          "id": "part-4",
+          "text": "عشق"
+        },
+        {
+          "id": "part-5",
+          "text": "را"
+        },
+        {
+          "id": "part-6",
+          "text": "گم"
+        },
+        {
+          "id": "part-7",
+          "text": "کرده‌ام"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "طوفانی"
+        },
+        {
+          "id": "extra-2",
+          "text": "مرا"
+        }
+      ]
     }
   ],
   "highlights": {

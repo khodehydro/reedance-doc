@@ -7077,6 +7077,386 @@
       "accepted": [
         "We'll"
       ]
+    },
+    {
+      "id": "listen-line-4",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-4",
+      "listen": {
+        "lineIds": [
+          "line-4"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "و من دانستن آن",
+      "explanationEn": "And I know that",
+      "translationFa": "و من دانستن آن",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "And"
+        },
+        {
+          "id": "part-2",
+          "text": "I"
+        },
+        {
+          "id": "part-3",
+          "text": "know"
+        },
+        {
+          "id": "part-4",
+          "text": "that"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "ghatde"
+        },
+        {
+          "id": "extra-2",
+          "text": "colour"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-12",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-12",
+      "listen": {
+        "lineIds": [
+          "line-12"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«We'll be dancing till the morning, go to bed, we won't sleep» یعنی «تا صبح می‌رقصیم؛ به تخت می‌رویم اما نمی‌خوابیم»",
+      "explanationEn": "\"We'll be dancing till the morning, go to bed, we won't sleep\" means \"We'll be dancing till the morning, go to bed, we won't sleep\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "تا"
+        },
+        {
+          "id": "part-2",
+          "text": "صبح"
+        },
+        {
+          "id": "part-3",
+          "text": "می‌رقصیم؛"
+        },
+        {
+          "id": "part-4",
+          "text": "به"
+        },
+        {
+          "id": "part-5",
+          "text": "تخت"
+        },
+        {
+          "id": "part-6",
+          "text": "می‌رویم"
+        },
+        {
+          "id": "part-7",
+          "text": "اما"
+        },
+        {
+          "id": "part-8",
+          "text": "نمی‌خوابیم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "نکن"
+        },
+        {
+          "id": "extra-2",
+          "text": "کردیم"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-19",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-19",
+      "listen": {
+        "lineIds": [
+          "line-19"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Into our hearts and pulled us to our feet now — به قلب‌هایمان رسید و ما را به پا خیزاند",
+      "explanationEn": "Into our hearts and pulled us to our feet now — Into our hearts and pulled us to our feet now",
+      "context": "Into our ____ and pulled us to our feet now",
+      "translationFa": "به قلب‌هایمان رسید و ما را به پا خیزاند",
+      "accepted": [
+        "hearts"
+      ]
+    },
+    {
+      "id": "listen-line-26",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-26",
+      "listen": {
+        "lineIds": [
+          "line-26"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "چراغ‌ها، چهره‌ات، چشم‌هایت",
+      "explanationEn": "The lights, your face, your eyes",
+      "translationFa": "چراغ‌ها، چهره‌ات، چشم‌هایت",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "The"
+        },
+        {
+          "id": "part-2",
+          "text": "lights,"
+        },
+        {
+          "id": "part-3",
+          "text": "your"
+        },
+        {
+          "id": "part-4",
+          "text": "face,"
+        },
+        {
+          "id": "part-5",
+          "text": "your"
+        },
+        {
+          "id": "part-6",
+          "text": "eyes"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "time"
+        },
+        {
+          "id": "extra-2",
+          "text": "sun"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-34",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-34",
+      "listen": {
+        "lineIds": [
+          "line-34"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Don't you end the party, I could do this all week» یعنی «مهمانی را تمام نکن؛ می‌توانم تمام هفته همین‌طور ادامه بدهم»",
+      "explanationEn": "\"Don't you end the party, I could do this all week\" means \"Don't you end the party, I could do this all week\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "مهمانی"
+        },
+        {
+          "id": "part-2",
+          "text": "را"
+        },
+        {
+          "id": "part-3",
+          "text": "تمام"
+        },
+        {
+          "id": "part-4",
+          "text": "نکن؛"
+        },
+        {
+          "id": "part-5",
+          "text": "می‌توانم"
+        },
+        {
+          "id": "part-6",
+          "text": "تمام"
+        },
+        {
+          "id": "part-7",
+          "text": "هفته"
+        },
+        {
+          "id": "part-8",
+          "text": "همین‌طور"
+        },
+        {
+          "id": "part-9",
+          "text": "ادامه"
+        },
+        {
+          "id": "part-10",
+          "text": "بدهم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "روشن‌شدن"
+        },
+        {
+          "id": "extra-2",
+          "text": "بر"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-41",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-41",
+      "listen": {
+        "lineIds": [
+          "line-41"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "You're glowing (Ambaraan di tu jhalar paaye) — تو می‌درخشی (آسمان را با زیبایی می‌آرایی)",
+      "explanationEn": "You're glowing (Ambaraan di tu jhalar paaye) — You're glowing (Ambaraan di tu jhalar paaye)",
+      "context": "You're glowing (____ di tu jhalar paaye)",
+      "translationFa": "تو می‌درخشی (آسمان را با زیبایی می‌آرایی)",
+      "accepted": [
+        "Ambaraan"
+      ]
+    },
+    {
+      "id": "listen-line-48",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-48",
+      "listen": {
+        "lineIds": [
+          "line-48"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "مثل ستاره‌ای درخشان و چشم‌نواز (سفایر)",
+      "explanationEn": "Cham-cham chamke sitare wargi (Sapphire)",
+      "translationFa": "مثل ستاره‌ای درخشان و چشم‌نواز (سفایر)",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Cham-cham"
+        },
+        {
+          "id": "part-2",
+          "text": "chamke"
+        },
+        {
+          "id": "part-3",
+          "text": "sitare"
+        },
+        {
+          "id": "part-4",
+          "text": "wargi"
+        },
+        {
+          "id": "part-5",
+          "text": "(Sapphire)"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "about"
+        },
+        {
+          "id": "extra-2",
+          "text": "any"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-58",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-58",
+      "listen": {
+        "lineIds": [
+          "line-58"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Don't you end the party, I could do this all week (Exploding)» یعنی «مهمانی را تمام نکن؛ می‌توانم تمام هفته همین‌طور ادامه بدهم (درخشان)»",
+      "explanationEn": "\"Don't you end the party, I could do this all week (Exploding)\" means \"Don't you end the party, I could do this all week (Exploding)\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "مهمانی را"
+        },
+        {
+          "id": "part-2",
+          "text": "تمام نکن؛"
+        },
+        {
+          "id": "part-3",
+          "text": "می‌توانم تمام"
+        },
+        {
+          "id": "part-4",
+          "text": "هفته همین‌طور"
+        },
+        {
+          "id": "part-5",
+          "text": "ادامه بدهم"
+        },
+        {
+          "id": "part-6",
+          "text": "(درخشان)"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "رنگین‌کمان"
+        },
+        {
+          "id": "extra-2",
+          "text": "کبود"
+        }
+      ]
     }
   ],
   "highlights": {

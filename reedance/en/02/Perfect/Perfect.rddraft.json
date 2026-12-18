@@ -6896,6 +6896,382 @@
           "lexemeId": "en:all"
         }
       ]
+    },
+    {
+      "id": "listen-line-3",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-3",
+      "listen": {
+        "lineIds": [
+          "line-3"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "خب، دختری پیدا کردم زیبا و شیرین",
+      "explanationEn": "Well, I found a girl who is beautiful and sweet.",
+      "translationFa": "خب، دختری پیدا کردم زیبا و شیرین",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Well,"
+        },
+        {
+          "id": "part-2",
+          "text": "I"
+        },
+        {
+          "id": "part-3",
+          "text": "found"
+        },
+        {
+          "id": "part-4",
+          "text": "a"
+        },
+        {
+          "id": "part-5",
+          "text": "girl,"
+        },
+        {
+          "id": "part-6",
+          "text": "beautiful"
+        },
+        {
+          "id": "part-7",
+          "text": "and"
+        },
+        {
+          "id": "part-8",
+          "text": "sweet"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "perfect"
+        },
+        {
+          "id": "extra-2",
+          "text": "strong"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-9",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-9",
+      "listen": {
+        "lineIds": [
+          "line-9"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Your heart is all I own» یعنی «قلب تو تمام چیزیه که مالِ منه»",
+      "explanationEn": "\"Your heart is all I own\" means \"Your heart is the only thing I possess.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "قلب"
+        },
+        {
+          "id": "part-2",
+          "text": "تو"
+        },
+        {
+          "id": "part-3",
+          "text": "تمام"
+        },
+        {
+          "id": "part-4",
+          "text": "چیزیه"
+        },
+        {
+          "id": "part-5",
+          "text": "که"
+        },
+        {
+          "id": "part-6",
+          "text": "مالِ"
+        },
+        {
+          "id": "part-7",
+          "text": "منه"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "نمی‌کشم"
+        },
+        {
+          "id": "extra-2",
+          "text": "انگار"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-14",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-14",
+      "listen": {
+        "lineIds": [
+          "line-14"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Listening to our favourite song — دارم به آهنگ موردِ علاقه‌مون گوش می‌دم",
+      "explanationEn": "Listening to our favourite song — Listening to our favourite song.",
+      "context": "____ to our favourite song",
+      "translationFa": "دارم به آهنگ موردِ علاقه‌مون گوش می‌دم",
+      "accepted": [
+        "Listening"
+      ]
+    },
+    {
+      "id": "listen-line-20",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-20",
+      "listen": {
+        "lineIds": [
+          "line-20"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "رویاهای منو قسمت می‌کنه، امیدوارم یه روز خونه‌شو با هم داشته باشیم",
+      "explanationEn": "She shares my dreams; I hope that someday I will share her home.",
+      "translationFa": "رویاهای منو قسمت می‌کنه، امیدوارم یه روز خونه‌شو با هم داشته باشیم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "She shares"
+        },
+        {
+          "id": "part-2",
+          "text": "my dreams,"
+        },
+        {
+          "id": "part-3",
+          "text": "I hope"
+        },
+        {
+          "id": "part-4",
+          "text": "that someday"
+        },
+        {
+          "id": "part-5",
+          "text": "I'll share"
+        },
+        {
+          "id": "part-6",
+          "text": "her home"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "the"
+        },
+        {
+          "id": "extra-2",
+          "text": "he"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-25",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-25",
+      "listen": {
+        "lineIds": [
+          "line-25"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«I know we'll be alright this time» یعنی «می‌دونم این بار حالمون خوب می‌شه»",
+      "explanationEn": "\"I know we'll be alright this time\" means \"I know we will be fine this time.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "می‌دونم"
+        },
+        {
+          "id": "part-2",
+          "text": "این"
+        },
+        {
+          "id": "part-3",
+          "text": "بار"
+        },
+        {
+          "id": "part-4",
+          "text": "حالمون"
+        },
+        {
+          "id": "part-5",
+          "text": "خوب"
+        },
+        {
+          "id": "part-6",
+          "text": "می‌شه"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "در"
+        },
+        {
+          "id": "extra-2",
+          "text": "می‌شناسم"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-31",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-31",
+      "listen": {
+        "lineIds": [
+          "line-31"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Barefoot on the grass — پابرهنه روی چمن",
+      "explanationEn": "Barefoot on the grass — Barefoot on the grass.",
+      "context": "____ on the grass",
+      "translationFa": "پابرهنه روی چمن",
+      "accepted": [
+        "Barefoot"
+      ]
+    },
+    {
+      "id": "listen-line-37",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-37",
+      "listen": {
+        "lineIds": [
+          "line-37"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "عزیزم، توی تاریکی می‌رقصم",
+      "explanationEn": "Baby, I am dancing in the dark.",
+      "translationFa": "عزیزم، توی تاریکی می‌رقصم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Baby,"
+        },
+        {
+          "id": "part-2",
+          "text": "I'm"
+        },
+        {
+          "id": "part-3",
+          "text": "dancing"
+        },
+        {
+          "id": "part-4",
+          "text": "in"
+        },
+        {
+          "id": "part-5",
+          "text": "the"
+        },
+        {
+          "id": "part-6",
+          "text": "dark"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "we'll"
+        },
+        {
+          "id": "extra-2",
+          "text": "fight"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-43",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-43",
+      "listen": {
+        "lineIds": [
+          "line-43"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«And she looks perfect» یعنی «و اون عالی به‌نظر می‌رسه»",
+      "explanationEn": "\"And she looks perfect\" means \"And she looks perfect.\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "و"
+        },
+        {
+          "id": "part-2",
+          "text": "اون"
+        },
+        {
+          "id": "part-3",
+          "text": "عالی"
+        },
+        {
+          "id": "part-4",
+          "text": "به‌نظر"
+        },
+        {
+          "id": "part-5",
+          "text": "می‌رسه"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "می‌رسی"
+        },
+        {
+          "id": "extra-2",
+          "text": "می‌بینم"
+        }
+      ]
     }
   ],
   "highlights": {

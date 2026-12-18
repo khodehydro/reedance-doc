@@ -4623,6 +4623,354 @@
         "c-1"
       ],
       "translationFa": "حالا من با تو"
+    },
+    {
+      "id": "listen-line-2",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-2",
+      "listen": {
+        "lineIds": [
+          "line-2"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "نگاه‌ها قفل شد؛ تو هم آن حس را داشتی؟",
+      "explanationEn": "Eyes locked, like, did you feel that too?",
+      "translationFa": "نگاه‌ها قفل شد؛ تو هم آن حس را داشتی؟",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Eyes"
+        },
+        {
+          "id": "part-2",
+          "text": "locked,"
+        },
+        {
+          "id": "part-3",
+          "text": "like,"
+        },
+        {
+          "id": "part-4",
+          "text": "did"
+        },
+        {
+          "id": "part-5",
+          "text": "you"
+        },
+        {
+          "id": "part-6",
+          "text": "feel"
+        },
+        {
+          "id": "part-7",
+          "text": "that"
+        },
+        {
+          "id": "part-8",
+          "text": "too?"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "light"
+        },
+        {
+          "id": "extra-2",
+          "text": "home"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-6",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-6",
+      "listen": {
+        "lineIds": [
+          "line-6"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Is this how it feels to be in love?» یعنی «عاشق‌شدن همین حسی دارد؟»",
+      "explanationEn": "\"Is this how it feels to be in love?\" means \"Is this how it feels to be in love?\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "عاشق‌شدن"
+        },
+        {
+          "id": "part-2",
+          "text": "همین"
+        },
+        {
+          "id": "part-3",
+          "text": "حسی"
+        },
+        {
+          "id": "part-4",
+          "text": "دارد؟"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "می‌ساید"
+        },
+        {
+          "id": "extra-2",
+          "text": "شد"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-9",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-9",
+      "listen": {
+        "lineIds": [
+          "line-9"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "This is magical, this is magical — این جادویی است، واقعاً جادویی است",
+      "explanationEn": "This is magical, this is magical — This is magical, this is magical",
+      "context": "This is ____, this is magical",
+      "translationFa": "این جادویی است، واقعاً جادویی است",
+      "accepted": [
+        "magical"
+      ]
+    },
+    {
+      "id": "listen-line-12",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-12",
+      "listen": {
+        "lineIds": [
+          "line-12"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "صبح‌ها، مهِ سفید",
+      "explanationEn": "Mornings, white mist",
+      "translationFa": "صبح‌ها، مهِ سفید",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Mornings,"
+        },
+        {
+          "id": "part-2",
+          "text": "white"
+        },
+        {
+          "id": "part-3",
+          "text": "mist"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "magical"
+        },
+        {
+          "id": "extra-2",
+          "text": "she"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-16",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-16",
+      "listen": {
+        "lineIds": [
+          "line-16"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«This is magical, this is magical» یعنی «این جادویی است، واقعاً جادویی است»",
+      "explanationEn": "\"This is magical, this is magical\" means \"This is magical, this is magical\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "این"
+        },
+        {
+          "id": "part-2",
+          "text": "جادویی"
+        },
+        {
+          "id": "part-3",
+          "text": "است،"
+        },
+        {
+          "id": "part-4",
+          "text": "واقعاً"
+        },
+        {
+          "id": "part-5",
+          "text": "جادویی"
+        },
+        {
+          "id": "part-6",
+          "text": "است"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "دارند"
+        },
+        {
+          "id": "extra-2",
+          "text": "از"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-21",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-21",
+      "listen": {
+        "lineIds": [
+          "line-21"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Silence is filled as time stands still — سکوت پُر می‌شود و زمان از حرکت می‌ایستد",
+      "explanationEn": "Silence is filled as time stands still — Silence is filled as time stands still",
+      "context": "____ is filled as time stands still",
+      "translationFa": "سکوت پُر می‌شود و زمان از حرکت می‌ایستد",
+      "accepted": [
+        "Silence"
+      ]
+    },
+    {
+      "id": "listen-line-24",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-24",
+      "listen": {
+        "lineIds": [
+          "line-24"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "نورش را برای منظره‌ای بی‌نقص",
+      "explanationEn": "Its light for the perfect view",
+      "translationFa": "نورش را برای منظره‌ای بی‌نقص",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Its"
+        },
+        {
+          "id": "part-2",
+          "text": "light"
+        },
+        {
+          "id": "part-3",
+          "text": "for"
+        },
+        {
+          "id": "part-4",
+          "text": "the"
+        },
+        {
+          "id": "part-5",
+          "text": "perfect"
+        },
+        {
+          "id": "part-6",
+          "text": "view"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "darkness"
+        },
+        {
+          "id": "extra-2",
+          "text": "fingertips"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-28",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-28",
+      "listen": {
+        "lineIds": [
+          "line-28"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Is this how it feels to be in love?» یعنی «عاشق‌شدن همین حسی دارد؟»",
+      "explanationEn": "\"Is this how it feels to be in love?\" means \"Is this how it feels to be in love?\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "عاشق‌شدن"
+        },
+        {
+          "id": "part-2",
+          "text": "همین"
+        },
+        {
+          "id": "part-3",
+          "text": "حسی"
+        },
+        {
+          "id": "part-4",
+          "text": "دارد؟"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "آغاز"
+        },
+        {
+          "id": "extra-2",
+          "text": "واقعا"
+        }
+      ]
     }
   ],
   "highlights": {

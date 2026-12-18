@@ -5466,6 +5466,442 @@
       "accepted": [
         "you've"
       ]
+    },
+    {
+      "id": "listen-line-2",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-2",
+      "listen": {
+        "lineIds": [
+          "line-2"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "تا می‌توانستم سر بزنم و خبرها را برایت بیاورم",
+      "explanationEn": "So, I could just show up and bring the news",
+      "translationFa": "تا می‌توانستم سر بزنم و خبرها را برایت بیاورم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "So,"
+        },
+        {
+          "id": "part-2",
+          "text": "I"
+        },
+        {
+          "id": "part-3",
+          "text": "could"
+        },
+        {
+          "id": "part-4",
+          "text": "just"
+        },
+        {
+          "id": "part-5",
+          "text": "show"
+        },
+        {
+          "id": "part-6",
+          "text": "up"
+        },
+        {
+          "id": "part-7",
+          "text": "and"
+        },
+        {
+          "id": "part-8",
+          "text": "bring"
+        },
+        {
+          "id": "part-9",
+          "text": "the"
+        },
+        {
+          "id": "part-10",
+          "text": "news"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "light"
+        },
+        {
+          "id": "extra-2",
+          "text": "home"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-5",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-5",
+      "listen": {
+        "lineIds": [
+          "line-5"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«I got them all from you» یعنی «همه را از تو یاد گرفته‌ام»",
+      "explanationEn": "\"I got them all from you\" means \"I got them all from you\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "همه"
+        },
+        {
+          "id": "part-2",
+          "text": "را"
+        },
+        {
+          "id": "part-3",
+          "text": "از"
+        },
+        {
+          "id": "part-4",
+          "text": "تو"
+        },
+        {
+          "id": "part-5",
+          "text": "یاد"
+        },
+        {
+          "id": "part-6",
+          "text": "گرفته‌ام"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "در"
+        },
+        {
+          "id": "extra-2",
+          "text": "انجام"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-10",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-10",
+      "listen": {
+        "lineIds": [
+          "line-10"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "I wish that heaven had visiting hours — کاش بهشت ساعتِ ملاقات داشت",
+      "explanationEn": "I wish that heaven had visiting hours — I wish that heaven had visiting hours",
+      "context": "I wish that heaven had ____ hours",
+      "translationFa": "کاش بهشت ساعتِ ملاقات داشت",
+      "accepted": [
+        "visiting"
+      ]
+    },
+    {
+      "id": "listen-line-13",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-13",
+      "listen": {
+        "lineIds": [
+          "line-13"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "اصلاً نمی‌دانم چطور باید بزرگشان کنم",
+      "explanationEn": "I haven't a clue how I'd even raise them",
+      "translationFa": "اصلاً نمی‌دانم چطور باید بزرگشان کنم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "I"
+        },
+        {
+          "id": "part-2",
+          "text": "haven't"
+        },
+        {
+          "id": "part-3",
+          "text": "a"
+        },
+        {
+          "id": "part-4",
+          "text": "clue"
+        },
+        {
+          "id": "part-5",
+          "text": "how"
+        },
+        {
+          "id": "part-6",
+          "text": "I'd"
+        },
+        {
+          "id": "part-7",
+          "text": "even"
+        },
+        {
+          "id": "part-8",
+          "text": "raise"
+        },
+        {
+          "id": "part-9",
+          "text": "them"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "year"
+        },
+        {
+          "id": "extra-2",
+          "text": "he"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-16",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-16",
+      "listen": {
+        "lineIds": [
+          "line-16"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Can we just talk a while until my worries disappear» یعنی «می‌شود کمی حرف بزنیم تا نگرانی‌هایم از بین بروند؟»",
+      "explanationEn": "\"Can we just talk a while until my worries disappear\" means \"Can we just talk a while until my worries disappear\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "می‌شود"
+        },
+        {
+          "id": "part-2",
+          "text": "کمی"
+        },
+        {
+          "id": "part-3",
+          "text": "حرف"
+        },
+        {
+          "id": "part-4",
+          "text": "بزنیم"
+        },
+        {
+          "id": "part-5",
+          "text": "تا"
+        },
+        {
+          "id": "part-6",
+          "text": "نگرانی‌هایم"
+        },
+        {
+          "id": "part-7",
+          "text": "از"
+        },
+        {
+          "id": "part-8",
+          "text": "بین"
+        },
+        {
+          "id": "part-9",
+          "text": "بروند؟"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "شراب"
+        },
+        {
+          "id": "extra-2",
+          "text": "همان‌طور"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-19",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-19",
+      "listen": {
+        "lineIds": [
+          "line-19"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "So much has changed since you've been away — از وقتی رفته‌ای، خیلی چیزها عوض شده",
+      "explanationEn": "So much has changed since you've been away — So much has changed since you've been away",
+      "context": "So much has ____ since you've been away",
+      "translationFa": "از وقتی رفته‌ای، خیلی چیزها عوض شده",
+      "accepted": [
+        "changed"
+      ]
+    },
+    {
+      "id": "listen-line-23",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-23",
+      "listen": {
+        "lineIds": [
+          "line-23"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "پس همان‌طور که یادم دادی زندگی می‌کنم",
+      "explanationEn": "So, I will live life the way you taught me",
+      "translationFa": "پس همان‌طور که یادم دادی زندگی می‌کنم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "So,"
+        },
+        {
+          "id": "part-2",
+          "text": "I"
+        },
+        {
+          "id": "part-3",
+          "text": "will"
+        },
+        {
+          "id": "part-4",
+          "text": "live"
+        },
+        {
+          "id": "part-5",
+          "text": "life"
+        },
+        {
+          "id": "part-6",
+          "text": "the"
+        },
+        {
+          "id": "part-7",
+          "text": "way"
+        },
+        {
+          "id": "part-8",
+          "text": "you"
+        },
+        {
+          "id": "part-9",
+          "text": "taught"
+        },
+        {
+          "id": "part-10",
+          "text": "me"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "got"
+        },
+        {
+          "id": "extra-2",
+          "text": "them"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-27",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-27",
+      "listen": {
+        "lineIds": [
+          "line-27"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«'Cause this is not goodbye, it is just 'til we meet again» یعنی «چون این خداحافظی نیست؛ فقط تا دیدارِ دوباره است»",
+      "explanationEn": "\"'Cause this is not goodbye, it is just 'til we meet again\" means \"'Cause this is not goodbye, it is just 'til we meet again\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "چون"
+        },
+        {
+          "id": "part-2",
+          "text": "این"
+        },
+        {
+          "id": "part-3",
+          "text": "خداحافظی"
+        },
+        {
+          "id": "part-4",
+          "text": "نیست؛"
+        },
+        {
+          "id": "part-5",
+          "text": "فقط"
+        },
+        {
+          "id": "part-6",
+          "text": "تا"
+        },
+        {
+          "id": "part-7",
+          "text": "دیدارِ"
+        },
+        {
+          "id": "part-8",
+          "text": "دوباره"
+        },
+        {
+          "id": "part-9",
+          "text": "است"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "همین"
+        },
+        {
+          "id": "extra-2",
+          "text": "بیاورم"
+        }
+      ]
     }
   ],
   "highlights": {

@@ -6241,6 +6241,354 @@
       "accepted": [
         "let's"
       ]
+    },
+    {
+      "id": "listen-line-6",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-6",
+      "listen": {
+        "lineIds": [
+          "line-6"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "شک داشتم بتوانیم از هوای طوفانی بگذریم",
+      "explanationEn": "Doubted we could sail through stormy weather",
+      "translationFa": "شک داشتم بتوانیم از هوای طوفانی بگذریم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Doubted"
+        },
+        {
+          "id": "part-2",
+          "text": "we"
+        },
+        {
+          "id": "part-3",
+          "text": "could"
+        },
+        {
+          "id": "part-4",
+          "text": "sail"
+        },
+        {
+          "id": "part-5",
+          "text": "through"
+        },
+        {
+          "id": "part-6",
+          "text": "stormy"
+        },
+        {
+          "id": "part-7",
+          "text": "weather"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "day"
+        },
+        {
+          "id": "extra-2",
+          "text": "head"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-14",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-14",
+      "listen": {
+        "lineIds": [
+          "line-14"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«A beautiful day» یعنی «در روزی زیبا»",
+      "explanationEn": "\"A beautiful day\" means \"A beautiful day\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "در"
+        },
+        {
+          "id": "part-2",
+          "text": "روزی"
+        },
+        {
+          "id": "part-3",
+          "text": "زیبا"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "آغوشت"
+        },
+        {
+          "id": "extra-2",
+          "text": "بتوانیم"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-22",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-22",
+      "listen": {
+        "lineIds": [
+          "line-22"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "The energy I feel for you — انرژی‌ای که نسبت به تو حس می‌کنم",
+      "explanationEn": "The energy I feel for you — The energy I feel for you",
+      "context": "The ____ I feel for you",
+      "translationFa": "انرژی‌ای که نسبت به تو حس می‌کنم",
+      "accepted": [
+        "energy"
+      ]
+    },
+    {
+      "id": "listen-line-31",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-31",
+      "listen": {
+        "lineIds": [
+          "line-31"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "هم‌زمان با غروبِ خورشید",
+      "explanationEn": "As the sun closes on",
+      "translationFa": "هم‌زمان با غروبِ خورشید",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "As"
+        },
+        {
+          "id": "part-2",
+          "text": "the"
+        },
+        {
+          "id": "part-3",
+          "text": "sun"
+        },
+        {
+          "id": "part-4",
+          "text": "closes"
+        },
+        {
+          "id": "part-5",
+          "text": "on"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "time"
+        },
+        {
+          "id": "extra-2",
+          "text": "better"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-38",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-38",
+      "listen": {
+        "lineIds": [
+          "line-38"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Falling in love all over again» یعنی «دوباره و از نو عاشق می‌شوم»",
+      "explanationEn": "\"Falling in love all over again\" means \"Falling in love all over again\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "دوباره"
+        },
+        {
+          "id": "part-2",
+          "text": "و"
+        },
+        {
+          "id": "part-3",
+          "text": "از"
+        },
+        {
+          "id": "part-4",
+          "text": "نو"
+        },
+        {
+          "id": "part-5",
+          "text": "عاشق"
+        },
+        {
+          "id": "part-6",
+          "text": "می‌شوم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "خورشید"
+        },
+        {
+          "id": "extra-2",
+          "text": "ما"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-47",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-47",
+      "listen": {
+        "lineIds": [
+          "line-47"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Dance with me and sway — با من برقص و آرام تاب بخور",
+      "explanationEn": "Dance with me and sway — Dance with me and sway",
+      "context": "____ with me and sway",
+      "translationFa": "با من برقص و آرام تاب بخور",
+      "accepted": [
+        "Dance"
+      ]
+    },
+    {
+      "id": "listen-line-54",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-54",
+      "listen": {
+        "lineIds": [
+          "line-54"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "دوباره و از نو عاشق",
+      "explanationEn": "In love all over again",
+      "translationFa": "دوباره و از نو عاشق",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "In"
+        },
+        {
+          "id": "part-2",
+          "text": "love"
+        },
+        {
+          "id": "part-3",
+          "text": "all"
+        },
+        {
+          "id": "part-4",
+          "text": "over"
+        },
+        {
+          "id": "part-5",
+          "text": "again"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "only"
+        },
+        {
+          "id": "extra-2",
+          "text": "weather"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-65",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-65",
+      "listen": {
+        "lineIds": [
+          "line-65"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«In love all over again» یعنی «دوباره و از نو عاشق»",
+      "explanationEn": "\"In love all over again\" means \"In love all over again\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "دوباره"
+        },
+        {
+          "id": "part-2",
+          "text": "و"
+        },
+        {
+          "id": "part-3",
+          "text": "از"
+        },
+        {
+          "id": "part-4",
+          "text": "نو"
+        },
+        {
+          "id": "part-5",
+          "text": "عاشق"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "فقط"
+        },
+        {
+          "id": "extra-2",
+          "text": "دارم"
+        }
+      ]
     }
   ],
   "highlights": {

@@ -6882,6 +6882,410 @@
       "accepted": [
         "you'll"
       ]
+    },
+    {
+      "id": "listen-line-3",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-3",
+      "listen": {
+        "lineIds": [
+          "line-3"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "آیا دهنتم هنوز طعمِ عشقم رو یادش می‌مونه؟",
+      "explanationEn": "Will your mouth still remember the taste of my love?",
+      "translationFa": "آیا دهنتم هنوز طعمِ عشقم رو یادش می‌مونه؟",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Will"
+        },
+        {
+          "id": "part-2",
+          "text": "your"
+        },
+        {
+          "id": "part-3",
+          "text": "mouth"
+        },
+        {
+          "id": "part-4",
+          "text": "still"
+        },
+        {
+          "id": "part-5",
+          "text": "remember"
+        },
+        {
+          "id": "part-6",
+          "text": "the"
+        },
+        {
+          "id": "part-7",
+          "text": "taste"
+        },
+        {
+          "id": "part-8",
+          "text": "of"
+        },
+        {
+          "id": "part-9",
+          "text": "my"
+        },
+        {
+          "id": "part-10",
+          "text": "love?"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "Take"
+        },
+        {
+          "id": "extra-2",
+          "text": "stars"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-9",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-9",
+      "listen": {
+        "lineIds": [
+          "line-9"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«And I'm thinking 'bout how» یعنی «و دارم فکر می‌کنم چطور»",
+      "explanationEn": "\"And I'm thinking 'bout how\" means \"And I'm thinking 'bout how\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "و"
+        },
+        {
+          "id": "part-2",
+          "text": "دارم"
+        },
+        {
+          "id": "part-3",
+          "text": "فکر"
+        },
+        {
+          "id": "part-4",
+          "text": "می‌کنم"
+        },
+        {
+          "id": "part-5",
+          "text": "چطور"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "۷۰"
+        },
+        {
+          "id": "extra-2",
+          "text": "بذار"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-15",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-15",
+      "listen": {
+        "lineIds": [
+          "line-15"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Take me into your loving arms — ببر منو توی آغوشِ عاشقانه‌ت",
+      "explanationEn": "Take me into your loving arms — Take me into your loving arms",
+      "context": "Take me into your ____ arms",
+      "translationFa": "ببر منو توی آغوشِ عاشقانه‌ت",
+      "accepted": [
+        "loving"
+      ]
+    },
+    {
+      "id": "listen-line-21",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-21",
+      "listen": {
+        "lineIds": [
+          "line-21"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "و جمعیت دیگه اسمم رو یادشون نمی‌مونه",
+      "explanationEn": "And the crowds don't remember my name",
+      "translationFa": "و جمعیت دیگه اسمم رو یادشون نمی‌مونه",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "And"
+        },
+        {
+          "id": "part-2",
+          "text": "the"
+        },
+        {
+          "id": "part-3",
+          "text": "crowds"
+        },
+        {
+          "id": "part-4",
+          "text": "don't"
+        },
+        {
+          "id": "part-5",
+          "text": "remember"
+        },
+        {
+          "id": "part-6",
+          "text": "my"
+        },
+        {
+          "id": "part-7",
+          "text": "name"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "up"
+        },
+        {
+          "id": "extra-2",
+          "text": "still"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-26",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-26",
+      "listen": {
+        "lineIds": [
+          "line-26"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«And, baby, your smile's» یعنی «و عشقم، لبخندت»",
+      "explanationEn": "\"And, baby, your smile's\" means \"And, baby, your smile's\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "و"
+        },
+        {
+          "id": "part-2",
+          "text": "عشقم،"
+        },
+        {
+          "id": "part-3",
+          "text": "لبخندت"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "اوه‌اوه"
+        },
+        {
+          "id": "extra-2",
+          "text": "قلبم"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-32",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-32",
+      "listen": {
+        "lineIds": [
+          "line-32"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Hoping that you'll understand — امیدوارم که بفهمی",
+      "explanationEn": "Hoping that you'll understand — Hoping that you'll understand",
+      "context": "Hoping that you'll ____",
+      "translationFa": "امیدوارم که بفهمی",
+      "accepted": [
+        "understand"
+      ]
+    },
+    {
+      "id": "listen-line-38",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-38",
+      "listen": {
+        "lineIds": [
+          "line-38"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "و شاید عشق رو درست همون‌جایی که هستیم پیدا کردیم، اوه‌اوه",
+      "explanationEn": "And maybe we found love right where we are, oh-oh",
+      "translationFa": "و شاید عشق رو درست همون‌جایی که هستیم پیدا کردیم، اوه‌اوه",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "And"
+        },
+        {
+          "id": "part-2",
+          "text": "maybe"
+        },
+        {
+          "id": "part-3",
+          "text": "we"
+        },
+        {
+          "id": "part-4",
+          "text": "found"
+        },
+        {
+          "id": "part-5",
+          "text": "love"
+        },
+        {
+          "id": "part-6",
+          "text": "right"
+        },
+        {
+          "id": "part-7",
+          "text": "where"
+        },
+        {
+          "id": "part-8",
+          "text": "we"
+        },
+        {
+          "id": "part-9",
+          "text": "are,"
+        },
+        {
+          "id": "part-10",
+          "text": "oh-oh"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "smile"
+        },
+        {
+          "id": "extra-2",
+          "text": "into"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-44",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-44",
+      "listen": {
+        "lineIds": [
+          "line-44"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«That maybe we found love right where we are» یعنی «که شاید عشق رو درست همون‌جایی که هستیم پیدا کردیم»",
+      "explanationEn": "\"That maybe we found love right where we are\" means \"That maybe we found love right where we are\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "که"
+        },
+        {
+          "id": "part-2",
+          "text": "شاید"
+        },
+        {
+          "id": "part-3",
+          "text": "عشق"
+        },
+        {
+          "id": "part-4",
+          "text": "رو"
+        },
+        {
+          "id": "part-5",
+          "text": "درست"
+        },
+        {
+          "id": "part-6",
+          "text": "همون‌جایی"
+        },
+        {
+          "id": "part-7",
+          "text": "که"
+        },
+        {
+          "id": "part-8",
+          "text": "هستیم"
+        },
+        {
+          "id": "part-9",
+          "text": "پیدا"
+        },
+        {
+          "id": "part-10",
+          "text": "کردیم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "توی"
+        },
+        {
+          "id": "extra-2",
+          "text": "روش‌های"
+        }
+      ]
     }
   ],
   "highlights": {

@@ -6127,6 +6127,374 @@
       "accepted": [
         "what's"
       ]
+    },
+    {
+      "id": "listen-line-3",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-3",
+      "listen": {
+        "lineIds": [
+          "line-3"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "شش شات آدم را به عذرخواهی نمی‌رساند",
+      "explanationEn": "Six shots don't lead to sorry",
+      "translationFa": "شش شات آدم را به عذرخواهی نمی‌رساند",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Six"
+        },
+        {
+          "id": "part-2",
+          "text": "shots"
+        },
+        {
+          "id": "part-3",
+          "text": "don't"
+        },
+        {
+          "id": "part-4",
+          "text": "lead"
+        },
+        {
+          "id": "part-5",
+          "text": "to"
+        },
+        {
+          "id": "part-6",
+          "text": "sorry"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "hand"
+        },
+        {
+          "id": "extra-2",
+          "text": "kiss"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-10",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-10",
+      "listen": {
+        "lineIds": [
+          "line-10"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Put it off 'til the mornin', ah-ah» یعنی «بگذاریمش برای صبح»",
+      "explanationEn": "\"Put it off 'til the mornin', ah-ah\" means \"Put it off 'til the mornin', ah-ah\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "بگذاریمش"
+        },
+        {
+          "id": "part-2",
+          "text": "برای"
+        },
+        {
+          "id": "part-3",
+          "text": "صبح"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "و"
+        },
+        {
+          "id": "extra-2",
+          "text": "تو"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-16",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-16",
+      "listen": {
+        "lineIds": [
+          "line-16"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Put it off, put it off — عقبش بینداز، عقبش بینداز",
+      "explanationEn": "Put it off, put it off — Put it off, put it off",
+      "context": "Put it ____, put it off",
+      "translationFa": "عقبش بینداز، عقبش بینداز",
+      "accepted": [
+        "off"
+      ]
+    },
+    {
+      "id": "listen-line-21",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-21",
+      "listen": {
+        "lineIds": [
+          "line-21"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "بلدیم چطور خنجر بزنیم",
+      "explanationEn": "We know how to stick the knife in",
+      "translationFa": "بلدیم چطور خنجر بزنیم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "We"
+        },
+        {
+          "id": "part-2",
+          "text": "know"
+        },
+        {
+          "id": "part-3",
+          "text": "how"
+        },
+        {
+          "id": "part-4",
+          "text": "to"
+        },
+        {
+          "id": "part-5",
+          "text": "stick"
+        },
+        {
+          "id": "part-6",
+          "text": "the"
+        },
+        {
+          "id": "part-7",
+          "text": "knife"
+        },
+        {
+          "id": "part-8",
+          "text": "in"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "up"
+        },
+        {
+          "id": "extra-2",
+          "text": "distorted"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-28",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-28",
+      "listen": {
+        "lineIds": [
+          "line-28"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Put a pin in this tonight-ight-ight» یعنی «امشب این بحث را متوقف کنیم»",
+      "explanationEn": "\"Put a pin in this tonight-ight-ight\" means \"Put a pin in this tonight-ight-ight\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "امشب"
+        },
+        {
+          "id": "part-2",
+          "text": "این"
+        },
+        {
+          "id": "part-3",
+          "text": "بحث"
+        },
+        {
+          "id": "part-4",
+          "text": "را"
+        },
+        {
+          "id": "part-5",
+          "text": "متوقف"
+        },
+        {
+          "id": "part-6",
+          "text": "کنیم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "اگر"
+        },
+        {
+          "id": "extra-2",
+          "text": "خانه"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-33",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-33",
+      "listen": {
+        "lineIds": [
+          "line-33"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Put it off, put it off (put it off) — عقبش بینداز، عقبش بینداز",
+      "explanationEn": "Put it off, put it off (put it off) — Put it off, put it off (put it off)",
+      "context": "Put it ____, put it off (put it off)",
+      "translationFa": "عقبش بینداز، عقبش بینداز",
+      "accepted": [
+        "off"
+      ]
+    },
+    {
+      "id": "listen-line-39",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-39",
+      "listen": {
+        "lineIds": [
+          "line-39"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "عقبش بینداز، عقبش بینداز",
+      "explanationEn": "Put it off, put it off (put it off)",
+      "translationFa": "عقبش بینداز، عقبش بینداز",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Put"
+        },
+        {
+          "id": "part-2",
+          "text": "it"
+        },
+        {
+          "id": "part-3",
+          "text": "off,"
+        },
+        {
+          "id": "part-4",
+          "text": "put"
+        },
+        {
+          "id": "part-5",
+          "text": "it"
+        },
+        {
+          "id": "part-6",
+          "text": "off"
+        },
+        {
+          "id": "part-7",
+          "text": "(put"
+        },
+        {
+          "id": "part-8",
+          "text": "it"
+        },
+        {
+          "id": "part-9",
+          "text": "off)"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "When"
+        },
+        {
+          "id": "extra-2",
+          "text": "also"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-45",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-45",
+      "listen": {
+        "lineIds": [
+          "line-45"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Put it off, put it off (put it off)» یعنی «عقبش بینداز، عقبش بینداز»",
+      "explanationEn": "\"Put it off, put it off (put it off)\" means \"Put it off, put it off (put it off)\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "عقبش"
+        },
+        {
+          "id": "part-2",
+          "text": "بینداز،"
+        },
+        {
+          "id": "part-3",
+          "text": "عقبش"
+        },
+        {
+          "id": "part-4",
+          "text": "بینداز"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "وقتمان"
+        },
+        {
+          "id": "extra-2",
+          "text": "ساعت"
+        }
+      ]
     }
   ],
   "highlights": {

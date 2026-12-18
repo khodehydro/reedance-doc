@@ -8452,6 +8452,382 @@
       "accepted": [
         "It's"
       ]
+    },
+    {
+      "id": "listen-line-5",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-5",
+      "listen": {
+        "lineIds": [
+          "line-5"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "ولی اصلاً متوجه نشدم",
+      "explanationEn": "But I didn't notice at all",
+      "translationFa": "ولی اصلاً متوجه نشدم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "But"
+        },
+        {
+          "id": "part-2",
+          "text": "I"
+        },
+        {
+          "id": "part-3",
+          "text": "didn't"
+        },
+        {
+          "id": "part-4",
+          "text": "notice"
+        },
+        {
+          "id": "part-5",
+          "text": "at"
+        },
+        {
+          "id": "part-6",
+          "text": "all"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "well"
+        },
+        {
+          "id": "extra-2",
+          "text": "tell"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-14",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-14",
+      "listen": {
+        "lineIds": [
+          "line-14"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«English girl in an American town» یعنی «دخترِ انگلیسی تو شهری آمریکایی»",
+      "explanationEn": "\"English girl in an American town\" means \"English girl in an American town\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "دخترِ"
+        },
+        {
+          "id": "part-2",
+          "text": "انگلیسی"
+        },
+        {
+          "id": "part-3",
+          "text": "تو"
+        },
+        {
+          "id": "part-4",
+          "text": "شهری"
+        },
+        {
+          "id": "part-5",
+          "text": "آمریکایی"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "سپیده‌دم"
+        },
+        {
+          "id": "extra-2",
+          "text": "انگلیسی‌ام"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-23",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-23",
+      "listen": {
+        "lineIds": [
+          "line-23"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "In an American town — توی یه شهرِ آمریکایی",
+      "explanationEn": "In an American town — In an American town",
+      "context": "In an ____ town",
+      "translationFa": "توی یه شهرِ آمریکایی",
+      "accepted": [
+        "American"
+      ]
+    },
+    {
+      "id": "listen-line-32",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-32",
+      "listen": {
+        "lineIds": [
+          "line-32"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "هر تغییری توی جزر و مد، ما می‌ریم جلوش",
+      "explanationEn": "Any change in tide, we push against it",
+      "translationFa": "هر تغییری توی جزر و مد، ما می‌ریم جلوش",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Any"
+        },
+        {
+          "id": "part-2",
+          "text": "change"
+        },
+        {
+          "id": "part-3",
+          "text": "in"
+        },
+        {
+          "id": "part-4",
+          "text": "tide,"
+        },
+        {
+          "id": "part-5",
+          "text": "we"
+        },
+        {
+          "id": "part-6",
+          "text": "push"
+        },
+        {
+          "id": "part-7",
+          "text": "against"
+        },
+        {
+          "id": "part-8",
+          "text": "it"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "memory"
+        },
+        {
+          "id": "extra-2",
+          "text": "can't"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-42",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-42",
+      "listen": {
+        "lineIds": [
+          "line-42"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Feet are three feet off the ground» یعنی «پامون سه پا از زمین بالاتره»",
+      "explanationEn": "\"Feet are three feet off the ground\" means \"Feet are three feet off the ground\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "پامون"
+        },
+        {
+          "id": "part-2",
+          "text": "سه"
+        },
+        {
+          "id": "part-3",
+          "text": "پا"
+        },
+        {
+          "id": "part-4",
+          "text": "از"
+        },
+        {
+          "id": "part-5",
+          "text": "زمین"
+        },
+        {
+          "id": "part-6",
+          "text": "بالاتره"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "طبقه"
+        },
+        {
+          "id": "extra-2",
+          "text": "وقت"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-51",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-51",
+      "listen": {
+        "lineIds": [
+          "line-51"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "From, mostly, the Bowery Bar — بیشترش از بووری بار",
+      "explanationEn": "From, mostly, the Bowery Bar — From, mostly, the Bowery Bar",
+      "context": "From, ____, the Bowery Bar",
+      "translationFa": "بیشترش از بووری بار",
+      "accepted": [
+        "mostly"
+      ]
+    },
+    {
+      "id": "listen-line-60",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-60",
+      "listen": {
+        "lineIds": [
+          "line-60"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "کاش زمان یخ می‌زد",
+      "explanationEn": "I wish time would freeze",
+      "translationFa": "کاش زمان یخ می‌زد",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "I"
+        },
+        {
+          "id": "part-2",
+          "text": "wish"
+        },
+        {
+          "id": "part-3",
+          "text": "time"
+        },
+        {
+          "id": "part-4",
+          "text": "would"
+        },
+        {
+          "id": "part-5",
+          "text": "freeze"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "under"
+        },
+        {
+          "id": "extra-2",
+          "text": "perfect"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-69",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-69",
+      "listen": {
+        "lineIds": [
+          "line-69"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Dungarees over the hoodie, we're out» یعنی «شلوارِ جین رو روی هودی، داریم می‌ریم بیرون»",
+      "explanationEn": "\"Dungarees over the hoodie, we're out\" means \"Dungarees over the hoodie, we're out\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "شلوارِ"
+        },
+        {
+          "id": "part-2",
+          "text": "جین"
+        },
+        {
+          "id": "part-3",
+          "text": "رو"
+        },
+        {
+          "id": "part-4",
+          "text": "روی"
+        },
+        {
+          "id": "part-5",
+          "text": "هودی،"
+        },
+        {
+          "id": "part-6",
+          "text": "داریم"
+        },
+        {
+          "id": "part-7",
+          "text": "می‌ریم"
+        },
+        {
+          "id": "part-8",
+          "text": "بیرون"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "می‌دزدیم"
+        },
+        {
+          "id": "extra-2",
+          "text": "یخ"
+        }
+      ]
     }
   ],
   "highlights": {

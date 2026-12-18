@@ -5065,6 +5065,374 @@
       "accepted": [
         "could've"
       ]
+    },
+    {
+      "id": "listen-line-3",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-3",
+      "listen": {
+        "lineIds": [
+          "line-3"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "باید نیروهای طبیعت را حس کنم تا یادم بیاید",
+      "explanationEn": "I need to feel elements to remind me",
+      "translationFa": "باید نیروهای طبیعت را حس کنم تا یادم بیاید",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "I"
+        },
+        {
+          "id": "part-2",
+          "text": "need"
+        },
+        {
+          "id": "part-3",
+          "text": "to"
+        },
+        {
+          "id": "part-4",
+          "text": "feel"
+        },
+        {
+          "id": "part-5",
+          "text": "elements"
+        },
+        {
+          "id": "part-6",
+          "text": "to"
+        },
+        {
+          "id": "part-7",
+          "text": "remind"
+        },
+        {
+          "id": "part-8",
+          "text": "me"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "trees"
+        },
+        {
+          "id": "extra-2",
+          "text": "real"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-7",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-7",
+      "listen": {
+        "lineIds": [
+          "line-7"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Oh, I know» یعنی «اوه، می‌دانم»",
+      "explanationEn": "\"Oh, I know\" means \"Oh, I know\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "اوه،"
+        },
+        {
+          "id": "part-2",
+          "text": "می‌دانم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "می‌کنم"
+        },
+        {
+          "id": "extra-2",
+          "text": "پیاده‌روی"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-11",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-11",
+      "listen": {
+        "lineIds": [
+          "line-11"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Maybe I won't — شاید زخمِ من خوب نشود",
+      "explanationEn": "Maybe I won't — Maybe I won't",
+      "context": "____ I won't",
+      "translationFa": "شاید زخمِ من خوب نشود",
+      "accepted": [
+        "Maybe"
+      ]
+    },
+    {
+      "id": "listen-line-15",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-15",
+      "listen": {
+        "lineIds": [
+          "line-15"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "باد از میان درخت‌ها می‌وزد",
+      "explanationEn": "The wind rush through the trees",
+      "translationFa": "باد از میان درخت‌ها می‌وزد",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "The"
+        },
+        {
+          "id": "part-2",
+          "text": "wind"
+        },
+        {
+          "id": "part-3",
+          "text": "rush"
+        },
+        {
+          "id": "part-4",
+          "text": "through"
+        },
+        {
+          "id": "part-5",
+          "text": "the"
+        },
+        {
+          "id": "part-6",
+          "text": "trees"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "an"
+        },
+        {
+          "id": "extra-2",
+          "text": "her"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-20",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-20",
+      "listen": {
+        "lineIds": [
+          "line-20"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«What do I need?» یعنی «به چه چیزی نیاز دارم؟»",
+      "explanationEn": "\"What do I need?\" means \"What do I need?\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "به"
+        },
+        {
+          "id": "part-2",
+          "text": "چه"
+        },
+        {
+          "id": "part-3",
+          "text": "چیزی"
+        },
+        {
+          "id": "part-4",
+          "text": "نیاز"
+        },
+        {
+          "id": "part-5",
+          "text": "دارم؟"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "دوست"
+        },
+        {
+          "id": "extra-2",
+          "text": "درخت‌ها"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-24",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-24",
+      "listen": {
+        "lineIds": [
+          "line-24"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "They say that all scars will heal, but I know — می‌گویند همهٔ زخم‌ها خوب می‌شوند، اما من می‌دانم",
+      "explanationEn": "They say that all scars will heal, but I know — They say that all scars will heal, but I know",
+      "context": "They say that all ____ will heal, but I know",
+      "translationFa": "می‌گویند همهٔ زخم‌ها خوب می‌شوند، اما من می‌دانم",
+      "accepted": [
+        "scars"
+      ]
+    },
+    {
+      "id": "listen-line-28",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-28",
+      "listen": {
+        "lineIds": [
+          "line-28"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "اما موج‌ها قایقم را نمی‌شکنند",
+      "explanationEn": "But the waves won't break my boat",
+      "translationFa": "اما موج‌ها قایقم را نمی‌شکنند",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "But"
+        },
+        {
+          "id": "part-2",
+          "text": "the"
+        },
+        {
+          "id": "part-3",
+          "text": "waves"
+        },
+        {
+          "id": "part-4",
+          "text": "won't"
+        },
+        {
+          "id": "part-5",
+          "text": "break"
+        },
+        {
+          "id": "part-6",
+          "text": "my"
+        },
+        {
+          "id": "part-7",
+          "text": "boat"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "call"
+        },
+        {
+          "id": "extra-2",
+          "text": "play"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-32",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-32",
+      "listen": {
+        "lineIds": [
+          "line-32"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«They say that all scars will heal, but I know» یعنی «می‌گویند همهٔ زخم‌ها خوب می‌شوند، اما من می‌دانم»",
+      "explanationEn": "\"They say that all scars will heal, but I know\" means \"They say that all scars will heal, but I know\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "می‌گویند"
+        },
+        {
+          "id": "part-2",
+          "text": "همهٔ"
+        },
+        {
+          "id": "part-3",
+          "text": "زخم‌ها"
+        },
+        {
+          "id": "part-4",
+          "text": "خوب"
+        },
+        {
+          "id": "part-5",
+          "text": "می‌شوند،"
+        },
+        {
+          "id": "part-6",
+          "text": "اما"
+        },
+        {
+          "id": "part-7",
+          "text": "من"
+        },
+        {
+          "id": "part-8",
+          "text": "می‌دانم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "چیزی"
+        },
+        {
+          "id": "extra-2",
+          "text": "اوه"
+        }
+      ]
     }
   ],
   "highlights": {

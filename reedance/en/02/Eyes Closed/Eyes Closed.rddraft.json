@@ -6248,6 +6248,394 @@
       "accepted": [
         "I'll"
       ]
+    },
+    {
+      "id": "listen-line-3",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-3",
+      "listen": {
+        "lineIds": [
+          "line-3"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "بیشترِ امسال را در خانه مانده‌ام",
+      "explanationEn": "Been inside for most this year",
+      "translationFa": "بیشترِ امسال را در خانه مانده‌ام",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Been"
+        },
+        {
+          "id": "part-2",
+          "text": "inside"
+        },
+        {
+          "id": "part-3",
+          "text": "for"
+        },
+        {
+          "id": "part-4",
+          "text": "most"
+        },
+        {
+          "id": "part-5",
+          "text": "this"
+        },
+        {
+          "id": "part-6",
+          "text": "year"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "ever"
+        },
+        {
+          "id": "extra-2",
+          "text": "might"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-9",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-9",
+      "listen": {
+        "lineIds": [
+          "line-9"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«I pictured this year a little bit different, wedded in February» یعنی «امسال را کمی متفاوت تصور می‌کردم؛ قرار بود فوریه ازدواج کنیم»",
+      "explanationEn": "\"I pictured this year a little bit different, wedded in February\" means \"I pictured this year a little bit different, wedded in February\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "امسال را"
+        },
+        {
+          "id": "part-2",
+          "text": "کمی متفاوت"
+        },
+        {
+          "id": "part-3",
+          "text": "تصور می‌کردم؛"
+        },
+        {
+          "id": "part-4",
+          "text": "قرار بود"
+        },
+        {
+          "id": "part-5",
+          "text": "فوریه ازدواج"
+        },
+        {
+          "id": "part-6",
+          "text": "کنیم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "کنار"
+        },
+        {
+          "id": "extra-2",
+          "text": "هیچ‌کس"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-17",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-17",
+      "listen": {
+        "lineIds": [
+          "line-17"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "So I'll keep dancin' with my — پس با ... به رقصیدن ادامه می‌دهم",
+      "explanationEn": "So I'll keep dancin' with my — So I'll keep dancin' with my",
+      "context": "So I'll keep ____ with my",
+      "translationFa": "پس با ... به رقصیدن ادامه می‌دهم",
+      "accepted": [
+        "dancin'"
+      ]
+    },
+    {
+      "id": "listen-line-25",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-25",
+      "listen": {
+        "lineIds": [
+          "line-25"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "بعد می‌بینم فقط من در این اتاقم",
+      "explanationEn": "Then it's only me that's in this room",
+      "translationFa": "بعد می‌بینم فقط من در این اتاقم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Then"
+        },
+        {
+          "id": "part-2",
+          "text": "it's"
+        },
+        {
+          "id": "part-3",
+          "text": "only"
+        },
+        {
+          "id": "part-4",
+          "text": "me"
+        },
+        {
+          "id": "part-5",
+          "text": "that's"
+        },
+        {
+          "id": "part-6",
+          "text": "in"
+        },
+        {
+          "id": "part-7",
+          "text": "this"
+        },
+        {
+          "id": "part-8",
+          "text": "room"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "Eye-eye-eye-eyes"
+        },
+        {
+          "id": "extra-2",
+          "text": "month"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-32",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-32",
+      "listen": {
+        "lineIds": [
+          "line-32"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Everything changes, nothing's the same, except the truth is now you're gone» یعنی «همه‌چیز عوض می‌شود؛ هیچ‌چیز مثل قبل نیست، جز حقیقتِ نبودنت»",
+      "explanationEn": "\"Everything changes, nothing's the same, except the truth is now you're gone\" means \"Everything changes, nothing's the same, except the truth is now you're gone\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "همه‌چیز"
+        },
+        {
+          "id": "part-2",
+          "text": "عوض"
+        },
+        {
+          "id": "part-3",
+          "text": "می‌شود؛"
+        },
+        {
+          "id": "part-4",
+          "text": "هیچ‌چیز"
+        },
+        {
+          "id": "part-5",
+          "text": "مثل"
+        },
+        {
+          "id": "part-6",
+          "text": "قبل"
+        },
+        {
+          "id": "part-7",
+          "text": "نیست،"
+        },
+        {
+          "id": "part-8",
+          "text": "جز"
+        },
+        {
+          "id": "part-9",
+          "text": "حقیقتِ"
+        },
+        {
+          "id": "part-10",
+          "text": "نبودنت"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "می‌کند"
+        },
+        {
+          "id": "extra-2",
+          "text": "چیزی"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-38",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-38",
+      "listen": {
+        "lineIds": [
+          "line-38"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "So I'll keep dancin' with my — پس با ... به رقصیدن ادامه می‌دهم",
+      "explanationEn": "So I'll keep dancin' with my — So I'll keep dancin' with my",
+      "context": "So I'll keep ____ with my",
+      "translationFa": "پس با ... به رقصیدن ادامه می‌دهم",
+      "accepted": [
+        "dancin'"
+      ]
+    },
+    {
+      "id": "listen-line-49",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-49",
+      "listen": {
+        "lineIds": [
+          "line-49"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "هنوز با چشم‌های بسته می‌رقصم",
+      "explanationEn": "Still dancin' with my eyes closed",
+      "translationFa": "هنوز با چشم‌های بسته می‌رقصم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Still"
+        },
+        {
+          "id": "part-2",
+          "text": "dancin'"
+        },
+        {
+          "id": "part-3",
+          "text": "with"
+        },
+        {
+          "id": "part-4",
+          "text": "my"
+        },
+        {
+          "id": "part-5",
+          "text": "eyes"
+        },
+        {
+          "id": "part-6",
+          "text": "closed"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "the"
+        },
+        {
+          "id": "extra-2",
+          "text": "holdin'"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-57",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-57",
+      "listen": {
+        "lineIds": [
+          "line-57"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Oh, I keep dancin' with my» یعنی «اوه، به رقصیدن ادامه می‌دهم»",
+      "explanationEn": "\"Oh, I keep dancin' with my\" means \"Oh, I keep dancin' with my\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "اوه،"
+        },
+        {
+          "id": "part-2",
+          "text": "به"
+        },
+        {
+          "id": "part-3",
+          "text": "رقصیدن"
+        },
+        {
+          "id": "part-4",
+          "text": "ادامه"
+        },
+        {
+          "id": "part-5",
+          "text": "می‌دهم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "پا"
+        },
+        {
+          "id": "extra-2",
+          "text": "همان"
+        }
+      ]
     }
   ],
   "highlights": {

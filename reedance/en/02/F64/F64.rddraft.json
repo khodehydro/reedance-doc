@@ -8375,6 +8375,414 @@
       "accepted": [
         "'Cause"
       ]
+    },
+    {
+      "id": "listen-line-6",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-6",
+      "listen": {
+        "lineIds": [
+          "line-6"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "اما این اشک‌ها نمی‌گذارند درباره‌ات حرف بزنم",
+      "explanationEn": "But these tears won't let me talk about you",
+      "translationFa": "اما این اشک‌ها نمی‌گذارند درباره‌ات حرف بزنم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "But"
+        },
+        {
+          "id": "part-2",
+          "text": "these"
+        },
+        {
+          "id": "part-3",
+          "text": "tears"
+        },
+        {
+          "id": "part-4",
+          "text": "won't"
+        },
+        {
+          "id": "part-5",
+          "text": "let"
+        },
+        {
+          "id": "part-6",
+          "text": "me"
+        },
+        {
+          "id": "part-7",
+          "text": "talk"
+        },
+        {
+          "id": "part-8",
+          "text": "about"
+        },
+        {
+          "id": "part-9",
+          "text": "you"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "since"
+        },
+        {
+          "id": "extra-2",
+          "text": "day"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-16",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-16",
+      "listen": {
+        "lineIds": [
+          "line-16"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Before Lyra, I just stopped, I haven't even wanted one» یعنی «پیش از لیرا، مصرف را کنار گذاشتم؛ حتی دلم یکی هم نخواسته»",
+      "explanationEn": "\"Before Lyra, I just stopped, I haven't even wanted one\" means \"Before Lyra, I just stopped, I haven't even wanted one\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "پیش از"
+        },
+        {
+          "id": "part-2",
+          "text": "لیرا، مصرف"
+        },
+        {
+          "id": "part-3",
+          "text": "را کنار"
+        },
+        {
+          "id": "part-4",
+          "text": "گذاشتم؛ حتی"
+        },
+        {
+          "id": "part-5",
+          "text": "دلم یکی"
+        },
+        {
+          "id": "part-6",
+          "text": "هم نخواسته"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "میزان"
+        },
+        {
+          "id": "extra-2",
+          "text": "جدا"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-23",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-23",
+      "listen": {
+        "lineIds": [
+          "line-23"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "You know, for life, got your sis and mother — می‌دانی، تا ابد هوای خواهر و مادرت را دارم",
+      "explanationEn": "You know, for life, got your sis and mother — You know, for life, got your sis and mother",
+      "context": "You know, for life, got your sis and ____",
+      "translationFa": "می‌دانی، تا ابد هوای خواهر و مادرت را دارم",
+      "accepted": [
+        "mother"
+      ]
+    },
+    {
+      "id": "listen-line-29",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-29",
+      "listen": {
+        "lineIds": [
+          "line-29"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "اگر آن‌ها نبودند، با دنیا خداحافظی می‌کردم",
+      "explanationEn": "If not for them, I'd be done with the world",
+      "translationFa": "اگر آن‌ها نبودند، با دنیا خداحافظی می‌کردم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "If"
+        },
+        {
+          "id": "part-2",
+          "text": "not"
+        },
+        {
+          "id": "part-3",
+          "text": "for"
+        },
+        {
+          "id": "part-4",
+          "text": "them,"
+        },
+        {
+          "id": "part-5",
+          "text": "I'd"
+        },
+        {
+          "id": "part-6",
+          "text": "be"
+        },
+        {
+          "id": "part-7",
+          "text": "done"
+        },
+        {
+          "id": "part-8",
+          "text": "with"
+        },
+        {
+          "id": "part-9",
+          "text": "the"
+        },
+        {
+          "id": "part-10",
+          "text": "world"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "knew"
+        },
+        {
+          "id": "extra-2",
+          "text": "know"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-38",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-38",
+      "listen": {
+        "lineIds": [
+          "line-38"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«My God, ah, fuck's sake!» یعنی «خدای من، لعنت به این وضع!»",
+      "explanationEn": "\"My God, ah, fuck's sake!\" means \"My God, ah, fuck's sake!\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "خدای"
+        },
+        {
+          "id": "part-2",
+          "text": "من،"
+        },
+        {
+          "id": "part-3",
+          "text": "لعنت"
+        },
+        {
+          "id": "part-4",
+          "text": "به"
+        },
+        {
+          "id": "part-5",
+          "text": "این"
+        },
+        {
+          "id": "part-6",
+          "text": "وضع!"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "صندلی"
+        },
+        {
+          "id": "extra-2",
+          "text": "هنوز"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-46",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-46",
+      "listen": {
+        "lineIds": [
+          "line-46"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "No one saw the nights turn into day when we were battle-rappin' — هیچ‌کس شب‌هایی را ندید که با رپ‌خوانی به روز می‌رسیدند",
+      "explanationEn": "No one saw the nights turn into day when we were battle-rappin' — No one saw the nights turn into day when we were battle-rappin'",
+      "context": "No one saw the nights turn into day when we were ____",
+      "translationFa": "هیچ‌کس شب‌هایی را ندید که با رپ‌خوانی به روز می‌رسیدند",
+      "accepted": [
+        "battle-rappin'"
+      ]
+    },
+    {
+      "id": "listen-line-57",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-57",
+      "listen": {
+        "lineIds": [
+          "line-57"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "قلب طلایی‌ای که هنوز به یاد مانده، از یک تاج ارزشمندتر است",
+      "explanationEn": "A golden heart that's still remembered is worth more than a crown",
+      "translationFa": "قلب طلایی‌ای که هنوز به یاد مانده، از یک تاج ارزشمندتر است",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "A golden"
+        },
+        {
+          "id": "part-2",
+          "text": "heart that's"
+        },
+        {
+          "id": "part-3",
+          "text": "still remembered"
+        },
+        {
+          "id": "part-4",
+          "text": "is worth"
+        },
+        {
+          "id": "part-5",
+          "text": "more than"
+        },
+        {
+          "id": "part-6",
+          "text": "a crown"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "I've"
+        },
+        {
+          "id": "extra-2",
+          "text": "felt"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-64",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-64",
+      "listen": {
+        "lineIds": [
+          "line-64"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«The conversations at your grave's the only way to be close» یعنی «حرف زدن کنار قبرت تنها راهِ نزدیک ماندن است»",
+      "explanationEn": "\"The conversations at your grave's the only way to be close\" means \"The conversations at your grave's the only way to be close\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "حرف"
+        },
+        {
+          "id": "part-2",
+          "text": "زدن"
+        },
+        {
+          "id": "part-3",
+          "text": "کنار"
+        },
+        {
+          "id": "part-4",
+          "text": "قبرت"
+        },
+        {
+          "id": "part-5",
+          "text": "تنها"
+        },
+        {
+          "id": "part-6",
+          "text": "راهِ"
+        },
+        {
+          "id": "part-7",
+          "text": "نزدیک"
+        },
+        {
+          "id": "part-8",
+          "text": "ماندن"
+        },
+        {
+          "id": "part-9",
+          "text": "است"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "می‌دانستم"
+        },
+        {
+          "id": "extra-2",
+          "text": "یا"
+        }
+      ]
     }
   ],
   "highlights": {

@@ -8622,6 +8622,390 @@
       "accepted": [
         "people's"
       ]
+    },
+    {
+      "id": "listen-line-7",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-7",
+      "listen": {
+        "lineIds": [
+          "line-7"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "حالا این را می‌خوانم",
+      "explanationEn": "I'm gonna sing this now",
+      "translationFa": "حالا این را می‌خوانم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "I'm"
+        },
+        {
+          "id": "part-2",
+          "text": "gonna"
+        },
+        {
+          "id": "part-3",
+          "text": "sing"
+        },
+        {
+          "id": "part-4",
+          "text": "this"
+        },
+        {
+          "id": "part-5",
+          "text": "now"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "his"
+        },
+        {
+          "id": "extra-2",
+          "text": "words"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-18",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-18",
+      "listen": {
+        "lineIds": [
+          "line-18"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«You need me, man, I don't need you» یعنی «تو به من نیاز داری رفیق، من به تو نیازی ندارم»",
+      "explanationEn": "\"You need me, man, I don't need you\" means \"You need me, man, I don't need you\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "تو به"
+        },
+        {
+          "id": "part-2",
+          "text": "من نیاز"
+        },
+        {
+          "id": "part-3",
+          "text": "داری رفیق،"
+        },
+        {
+          "id": "part-4",
+          "text": "من به"
+        },
+        {
+          "id": "part-5",
+          "text": "تو نیازی"
+        },
+        {
+          "id": "part-6",
+          "text": "ندارم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "می‌کنم"
+        },
+        {
+          "id": "extra-2",
+          "text": "داستان‌هایی"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-29",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-29",
+      "listen": {
+        "lineIds": [
+          "line-29"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "I sing fast, I know that all my shit's cool — تند می‌خوانم و می‌دانم کارهایم محشرند",
+      "explanationEn": "I sing fast, I know that all my shit's cool — I sing fast, I know that all my shit's cool",
+      "context": "I sing fast, I know that all my ____ cool",
+      "translationFa": "تند می‌خوانم و می‌دانم کارهایم محشرند",
+      "accepted": [
+        "shit's"
+      ]
+    },
+    {
+      "id": "listen-line-40",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-40",
+      "listen": {
+        "lineIds": [
+          "line-40"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "«خواننده-ترانه‌سرایی جوان مثل گابریلا چیلْمی»",
+      "explanationEn": "\"A young singer-writer like a Gabriella Cilmi\"",
+      "translationFa": "«خواننده-ترانه‌سرایی جوان مثل گابریلا چیلْمی»",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "\"A"
+        },
+        {
+          "id": "part-2",
+          "text": "young"
+        },
+        {
+          "id": "part-3",
+          "text": "singer-writer"
+        },
+        {
+          "id": "part-4",
+          "text": "like"
+        },
+        {
+          "id": "part-5",
+          "text": "a"
+        },
+        {
+          "id": "part-6",
+          "text": "Gabriella"
+        },
+        {
+          "id": "part-7",
+          "text": "Cilmi\""
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "time"
+        },
+        {
+          "id": "extra-2",
+          "text": "only"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-51",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-51",
+      "listen": {
+        "lineIds": [
+          "line-51"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«On red carpets, now I'm on Arabian Nights» یعنی «روی فرش قرمز، انگار در شب‌های عربی‌ام»",
+      "explanationEn": "\"On red carpets, now I'm on Arabian Nights\" means \"On red carpets, now I'm on Arabian Nights\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "روی"
+        },
+        {
+          "id": "part-2",
+          "text": "فرش"
+        },
+        {
+          "id": "part-3",
+          "text": "قرمز،"
+        },
+        {
+          "id": "part-4",
+          "text": "انگار"
+        },
+        {
+          "id": "part-5",
+          "text": "در"
+        },
+        {
+          "id": "part-6",
+          "text": "شب‌های"
+        },
+        {
+          "id": "part-7",
+          "text": "عربی‌ام"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "ساختن"
+        },
+        {
+          "id": "extra-2",
+          "text": "برگردم"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-62",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-62",
+      "listen": {
+        "lineIds": [
+          "line-62"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "With VO5 wax for my ginger hair — با مومِ وی‌اُ۵ برای موهای سرخم",
+      "explanationEn": "With VO5 wax for my ginger hair — With VO5 wax for my ginger hair",
+      "context": "With VO5 wax for my ____ hair",
+      "translationFa": "با مومِ وی‌اُ۵ برای موهای سرخم",
+      "accepted": [
+        "ginger"
+      ]
+    },
+    {
+      "id": "listen-line-72",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-72",
+      "listen": {
+        "lineIds": [
+          "line-72"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "پسرِ مرتب و اصلاح‌کرده‌ای که حتی تیغی برای سبیلش ندارد",
+      "explanationEn": "Clean cut kid without a razor for the moustache",
+      "translationFa": "پسرِ مرتب و اصلاح‌کرده‌ای که حتی تیغی برای سبیلش ندارد",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Clean"
+        },
+        {
+          "id": "part-2",
+          "text": "cut"
+        },
+        {
+          "id": "part-3",
+          "text": "kid"
+        },
+        {
+          "id": "part-4",
+          "text": "without"
+        },
+        {
+          "id": "part-5",
+          "text": "a"
+        },
+        {
+          "id": "part-6",
+          "text": "razor"
+        },
+        {
+          "id": "part-7",
+          "text": "for"
+        },
+        {
+          "id": "part-8",
+          "text": "the"
+        },
+        {
+          "id": "part-9",
+          "text": "moustache"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "part"
+        },
+        {
+          "id": "extra-2",
+          "text": "last"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-83",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-83",
+      "listen": {
+        "lineIds": [
+          "line-83"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«You need me, man, I don't need you at all» یعنی «تو به من نیاز داری، رفیق؛ من اصلاً به تو نیازی ندارم»",
+      "explanationEn": "\"You need me, man, I don't need you at all\" means \"You need me, man, I don't need you at all\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "تو به"
+        },
+        {
+          "id": "part-2",
+          "text": "من نیاز"
+        },
+        {
+          "id": "part-3",
+          "text": "داری، رفیق؛"
+        },
+        {
+          "id": "part-4",
+          "text": "من اصلاً"
+        },
+        {
+          "id": "part-5",
+          "text": "به تو"
+        },
+        {
+          "id": "part-6",
+          "text": "نیازی ندارم"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "می‌کند"
+        },
+        {
+          "id": "extra-2",
+          "text": "فیل"
+        }
+      ]
     }
   ],
   "highlights": {

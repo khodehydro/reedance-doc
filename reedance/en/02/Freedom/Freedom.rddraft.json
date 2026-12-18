@@ -5875,6 +5875,386 @@
       "accepted": [
         "you're"
       ]
+    },
+    {
+      "id": "listen-line-4",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-4",
+      "listen": {
+        "lineIds": [
+          "line-4"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "هر کاری که بکنم",
+      "explanationEn": "Whatever I do",
+      "translationFa": "هر کاری که بکنم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "Whatever"
+        },
+        {
+          "id": "part-2",
+          "text": "I"
+        },
+        {
+          "id": "part-3",
+          "text": "do"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "we"
+        },
+        {
+          "id": "extra-2",
+          "text": "say"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-10",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-10",
+      "listen": {
+        "lineIds": [
+          "line-10"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«Is knowing there's somebody you can lean on» یعنی «بدانی کسی هست که بتوانی به او تکیه کنی»",
+      "explanationEn": "\"Is knowing there's somebody you can lean on\" means \"Is knowing there's somebody you can lean on\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "بدانی"
+        },
+        {
+          "id": "part-2",
+          "text": "کسی"
+        },
+        {
+          "id": "part-3",
+          "text": "هست"
+        },
+        {
+          "id": "part-4",
+          "text": "که"
+        },
+        {
+          "id": "part-5",
+          "text": "بتوانی"
+        },
+        {
+          "id": "part-6",
+          "text": "به"
+        },
+        {
+          "id": "part-7",
+          "text": "او"
+        },
+        {
+          "id": "part-8",
+          "text": "تکیه"
+        },
+        {
+          "id": "part-9",
+          "text": "کنی"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "تجربه‌اش"
+        },
+        {
+          "id": "extra-2",
+          "text": "و"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-16",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-16",
+      "listen": {
+        "lineIds": [
+          "line-16"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "I'll always be home — من همیشه خانه‌ات خواهم بود",
+      "explanationEn": "I'll always be home — I'll always be home",
+      "context": "I'll ____ be home",
+      "translationFa": "من همیشه خانه‌ات خواهم بود",
+      "accepted": [
+        "always"
+      ]
+    },
+    {
+      "id": "listen-line-22",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-22",
+      "listen": {
+        "lineIds": [
+          "line-22"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "وقتی در سفر مسیرم را گم می‌کنم",
+      "explanationEn": "When I lose my direction on the journey",
+      "translationFa": "وقتی در سفر مسیرم را گم می‌کنم",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "When"
+        },
+        {
+          "id": "part-2",
+          "text": "I"
+        },
+        {
+          "id": "part-3",
+          "text": "lose"
+        },
+        {
+          "id": "part-4",
+          "text": "my"
+        },
+        {
+          "id": "part-5",
+          "text": "direction"
+        },
+        {
+          "id": "part-6",
+          "text": "on"
+        },
+        {
+          "id": "part-7",
+          "text": "the"
+        },
+        {
+          "id": "part-8",
+          "text": "journey"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "here"
+        },
+        {
+          "id": "extra-2",
+          "text": "find"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-29",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-29",
+      "listen": {
+        "lineIds": [
+          "line-29"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«That is freedom» یعنی «این یعنی آزادی»",
+      "explanationEn": "\"That is freedom\" means \"That is freedom\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "این"
+        },
+        {
+          "id": "part-2",
+          "text": "یعنی"
+        },
+        {
+          "id": "part-3",
+          "text": "آزادی"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "فرشته‌هایت"
+        },
+        {
+          "id": "extra-2",
+          "text": "عشق"
+        }
+      ]
+    },
+    {
+      "id": "dictation-line-35",
+      "type": "typing",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-35",
+      "listen": {
+        "lineIds": [
+          "line-35"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
+      "promptEn": "Listen and write the missing word.",
+      "explanationFa": "Loving you is freedom — دوست‌داشتنت یعنی آزادی",
+      "explanationEn": "Loving you is freedom — Loving you is freedom",
+      "context": "Loving you is ____",
+      "translationFa": "دوست‌داشتنت یعنی آزادی",
+      "accepted": [
+        "freedom"
+      ]
+    },
+    {
+      "id": "listen-line-41",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-41",
+      "listen": {
+        "lineIds": [
+          "line-41"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the sentence with the right pieces.",
+      "explanationFa": "امنیت یعنی هر احساسی داری، بتوانی تجربه‌اش کنی",
+      "explanationEn": "It's safe to feel whatever you are feeling",
+      "translationFa": "امنیت یعنی هر احساسی داری، بتوانی تجربه‌اش کنی",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "It's"
+        },
+        {
+          "id": "part-2",
+          "text": "safe"
+        },
+        {
+          "id": "part-3",
+          "text": "to"
+        },
+        {
+          "id": "part-4",
+          "text": "feel"
+        },
+        {
+          "id": "part-5",
+          "text": "whatever"
+        },
+        {
+          "id": "part-6",
+          "text": "you"
+        },
+        {
+          "id": "part-7",
+          "text": "are"
+        },
+        {
+          "id": "part-8",
+          "text": "feeling"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "alone"
+        },
+        {
+          "id": "extra-2",
+          "text": "more"
+        }
+      ]
+    },
+    {
+      "id": "listen-fa-line-47",
+      "type": "order",
+      "skillFa": "شنیداری",
+      "skillEn": "Listening",
+      "lineId": "line-47",
+      "listen": {
+        "lineIds": [
+          "line-47"
+        ]
+      },
+      "relatedLexemeIds": [],
+      "chunksLanguage": "fa",
+      "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
+      "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
+      "explanationFa": "«It's knowing when there's hurt there is healing» یعنی «یعنی بدانی هرجا دردی هست، درمان هم هست»",
+      "explanationEn": "\"It's knowing when there's hurt there is healing\" means \"It's knowing when there's hurt there is healing\"",
+      "chunks": [
+        {
+          "id": "part-1",
+          "text": "یعنی"
+        },
+        {
+          "id": "part-2",
+          "text": "بدانی"
+        },
+        {
+          "id": "part-3",
+          "text": "هرجا"
+        },
+        {
+          "id": "part-4",
+          "text": "دردی"
+        },
+        {
+          "id": "part-5",
+          "text": "هست،"
+        },
+        {
+          "id": "part-6",
+          "text": "درمان"
+        },
+        {
+          "id": "part-7",
+          "text": "هم"
+        },
+        {
+          "id": "part-8",
+          "text": "هست"
+        }
+      ],
+      "extraChunks": [
+        {
+          "id": "extra-1",
+          "text": "هرگز"
+        },
+        {
+          "id": "extra-2",
+          "text": "هستی"
+        }
+      ]
     }
   ],
   "highlights": {
