@@ -4996,15 +4996,16 @@
       "normalizedKey": "love",
       "translationFa": "دوست داشتن",
       "translationEn": "love",
-      "faReading": "love",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "لاو",
+      "partFa": "اسم / فعل",
+      "partEn": "noun / verb",
+      "tone": "rose",
       "example": {
         "text": "Ooh, I love it when you do it like that",
         "translationFa": "Ooh , من دوست داشتن آن وقتی تو انجام دادن آن like آن",
         "translationEn": "Ooh, I love it when you do it like that"
-      }
+      },
+      "ipa": "/lʌv/"
     },
     {
       "lexemeId": "en:heart",
@@ -5012,15 +5013,16 @@
       "normalizedKey": "heart",
       "translationFa": "قلب",
       "translationEn": "heart",
-      "faReading": "heart",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "هارت",
+      "partFa": "اسم",
+      "partEn": "noun",
+      "tone": "amber",
       "example": {
         "text": "I took an arrow to the heart",
         "translationFa": "من گرفت یک arrow به قلب",
         "translationEn": "I took an arrow to the heart"
-      }
+      },
+      "ipa": "/hɑːrt/"
     },
     {
       "lexemeId": "en:eyes",
@@ -5028,15 +5030,16 @@
       "normalizedKey": "eyes",
       "translationFa": "چشم‌ها",
       "translationEn": "eyes",
-      "faReading": "eyes",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "آیز",
+      "partFa": "اسم (جمع)",
+      "partEn": "noun (plural)",
+      "tone": "amber",
       "example": {
         "text": "I wanna kiss your eyes",
         "translationFa": "من wanna kiss ـت چشم‌ها",
         "translationEn": "I wanna kiss your eyes"
-      }
+      },
+      "ipa": "/aɪz/"
     },
     {
       "lexemeId": "en:home",
@@ -5078,15 +5081,16 @@
       "normalizedKey": "day",
       "translationFa": "روز",
       "translationEn": "day",
-      "faReading": "day",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "دِی",
+      "partFa": "اسم",
+      "partEn": "noun",
+      "tone": "amber",
       "example": {
         "text": "I wanna stay up all day and all night",
         "translationFa": "من wanna stay بالا همه روز و همه شب",
         "translationEn": "I wanna stay up all day and all night"
-      }
+      },
+      "ipa": "/deɪ/"
     },
     {
       "lexemeId": "en:way",
@@ -5109,7 +5113,7 @@
       "lexemeId": "en:ways",
       "lemma": "ways",
       "normalizedKey": "ways",
-      "translationFa": "راه‌ها (جمع way)",
+      "translationFa": "راه‌ها",
       "translationEn": "ways",
       "ipa": "/weɪz/",
       "faReading": "وِیز",
@@ -5160,7 +5164,7 @@
       "lexemeId": "en:years",
       "lemma": "years",
       "normalizedKey": "years",
-      "translationFa": "سال‌ها (جمع year)",
+      "translationFa": "سال‌ها",
       "translationEn": "years",
       "ipa": "/jɪərz/",
       "faReading": "ییرز",
@@ -5245,7 +5249,7 @@
       "lexemeId": "en:friends",
       "lemma": "friends",
       "normalizedKey": "friends",
-      "translationFa": "دوستان (جمع friend)",
+      "translationFa": "دوستان",
       "translationEn": "friends",
       "ipa": "/frɛndz/",
       "faReading": "فرِندز",
@@ -5313,7 +5317,7 @@
       "lexemeId": "en:hands",
       "lemma": "hands",
       "normalizedKey": "hands",
-      "translationFa": "دست‌ها (جمع hand)",
+      "translationFa": "دست‌ها",
       "translationEn": "hands",
       "ipa": "/hændz/",
       "faReading": "هَندز",
@@ -5400,31 +5404,33 @@
       "normalizedKey": "arms",
       "translationFa": "بازوها",
       "translationEn": "arms",
-      "faReading": "arms",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "آرمز",
+      "partFa": "اسم (جمع)",
+      "partEn": "noun (plural)",
+      "tone": "amber",
       "example": {
         "text": "Wrap me up between your legs and arms",
         "translationFa": "Wrap me بالا between ـت legs و بازوها",
         "translationEn": "Wrap me up between your legs and arms"
-      }
+      },
+      "ipa": "/ɑːrmz/"
     },
     {
       "lexemeId": "en:kiss",
       "lemma": "kiss",
       "normalizedKey": "kiss",
-      "translationFa": "kiss",
+      "translationFa": "بوسیدن / بوسه",
       "translationEn": "kiss",
-      "faReading": "kiss",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "کیس",
+      "partFa": "فعل / اسم",
+      "partEn": "verb / noun",
+      "tone": "verb",
       "example": {
         "text": "I wanna kiss your eyes",
         "translationFa": "من wanna kiss ـت چشم‌ها",
         "translationEn": "I wanna kiss your eyes"
-      }
+      },
+      "ipa": "/kɪs/"
     },
     {
       "lexemeId": "en:head",
@@ -5483,15 +5489,16 @@
       "normalizedKey": "back",
       "translationFa": "بازگشت",
       "translationEn": "back",
-      "faReading": "back",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "بَک",
+      "partFa": "اسم / قید / فعل",
+      "partEn": "noun / adverb / verb",
+      "tone": "apricot",
       "example": {
         "text": "And when they say the party's over, then we bring it right back",
         "translationFa": "و وقتی آن‌ها گفتن party's تمام‌شده/روی , then ما bring آن right بازگشت",
         "translationEn": "And when they say the party's over, then we bring it right back"
-      }
+      },
+      "ipa": "/bæk/"
     },
     {
       "lexemeId": "en:work",
@@ -5633,17 +5640,18 @@
       "lexemeId": "en:make",
       "lemma": "make",
       "normalizedKey": "make",
-      "translationFa": "make",
+      "translationFa": "ساختن، کردن",
       "translationEn": "make",
-      "faReading": "make",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "مِیک",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "Baby, you burn so hot, you make me shiver",
         "translationFa": "Baby , تو burn so hot , تو make me shiver",
         "translationEn": "Baby, you burn so hot, you make me shiver"
-      }
+      },
+      "ipa": "/meɪk/"
     },
     {
       "lexemeId": "en:hope",
@@ -5683,17 +5691,18 @@
       "lexemeId": "en:right",
       "lemma": "right",
       "normalizedKey": "right",
-      "translationFa": "right",
+      "translationFa": "درست، راست",
       "translationEn": "right",
-      "faReading": "right",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "رایت",
+      "partFa": "صفت / قید",
+      "partEn": "adjective / adverb",
+      "tone": "mint",
       "example": {
         "text": "And when they say the party's over, then we bring it right back",
         "translationFa": "و وقتی آن‌ها گفتن party's تمام‌شده/روی , then ما bring آن right بازگشت",
         "translationEn": "And when they say the party's over, then we bring it right back"
-      }
+      },
+      "ipa": "/raɪt/"
     },
     {
       "lexemeId": "en:hard",
@@ -5733,17 +5742,18 @@
       "lexemeId": "en:baby",
       "lemma": "baby",
       "normalizedKey": "baby",
-      "translationFa": "baby",
+      "translationFa": "عشقم، نوزاد",
       "translationEn": "baby",
-      "faReading": "baby",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "بِیبی",
+      "partFa": "صداواژه / اسم",
+      "partEn": "term of endearment / noun",
+      "tone": "apricot",
       "example": {
         "text": "Oh, baby, you wanna dance 'til the sunlight cracks",
         "translationFa": "Oh , baby , تو wanna dance ' til نور خورشید cracks",
         "translationEn": "Oh, baby, you wanna dance 'til the sunlight cracks"
-      }
+      },
+      "ipa": "/ˈbeɪbi/"
     },
     {
       "lexemeId": "en:honey",
@@ -5766,65 +5776,69 @@
       "lexemeId": "en:shivers",
       "lemma": "shivers",
       "normalizedKey": "shivers",
-      "translationFa": "shivers",
+      "translationFa": "لرزها",
       "translationEn": "shivers",
-      "faReading": "shivers",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "شاِvاِرz",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "And when you're close up, give me the shivers",
         "translationFa": "و وقتی تو بستن بالا , give me shivers",
         "translationEn": "And when you're close up, give me the shivers"
-      }
+      },
+      "ipa": "/ʃɪvɝz/"
     },
     {
       "lexemeId": "en:like",
       "lemma": "like",
       "normalizedKey": "like",
-      "translationFa": "like",
+      "translationFa": "پسندیدن؛ مثل",
       "translationEn": "like",
-      "faReading": "like",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "lآیk",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "I never kissed a mouth that taste like yours",
         "translationFa": "من هرگز kissed یک mouth آن taste like ـت",
         "translationEn": "I never kissed a mouth that taste like yours"
-      }
+      },
+      "ipa": "/laɪk/"
     },
     {
       "lexemeId": "en:wanna",
       "lemma": "wanna",
       "normalizedKey": "wanna",
-      "translationFa": "wanna",
+      "translationFa": "می‌خواهم",
       "translationEn": "wanna",
-      "faReading": "wanna",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "wآnاَ",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "I wanna be that guy",
         "translationFa": "من wanna بودن آن guy",
         "translationEn": "I wanna be that guy"
-      }
+      },
+      "ipa": "/wɑːnʌ/"
     },
     {
       "lexemeId": "en:ooh",
       "lemma": "ooh",
       "normalizedKey": "ooh",
-      "translationFa": "ooh",
+      "translationFa": "اوه",
       "translationEn": "ooh",
-      "faReading": "ooh",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "او",
+      "partFa": "واژهٔ ندایی",
+      "partEn": "interjection",
       "tone": "blue",
       "example": {
         "text": "Ooh, yeah, I want it all",
         "translationFa": "Ooh , yeah , من want آن همه",
         "translationEn": "Ooh, yeah, I want it all"
-      }
+      },
+      "ipa": "/uː/"
     },
     {
       "lexemeId": "en:say",
@@ -5832,63 +5846,67 @@
       "normalizedKey": "say",
       "translationFa": "گفتن",
       "translationEn": "say",
-      "faReading": "say",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "sاِی",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "And when they say the party's over, then we bring it right back",
         "translationFa": "و وقتی آن‌ها گفتن party's تمام‌شده/روی , then ما bring آن right بازگشت",
         "translationEn": "And when they say the party's over, then we bring it right back"
-      }
+      },
+      "ipa": "/seɪ/"
     },
     {
       "lexemeId": "en:got",
       "lemma": "got",
       "normalizedKey": "got",
-      "translationFa": "got",
+      "translationFa": "گرفت؛ دارد",
       "translationEn": "got",
-      "faReading": "got",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "ɡآt",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Hmm, you got me feeling like",
         "translationFa": "Hmm , تو got me احساس like",
         "translationEn": "Hmm, you got me feeling like"
-      }
+      },
+      "ipa": "/ɡɑːt/"
     },
     {
       "lexemeId": "en:we-ll",
       "lemma": "we'll",
       "normalizedKey": "we'll",
-      "translationFa": "we'll",
+      "translationFa": "ما خواهیم",
       "translationEn": "we'll",
-      "faReading": "we'll",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "wاِl",
+      "partFa": "ترکیب ضمیر و فعل وجهی",
+      "partEn": "pronoun + modal contraction",
       "tone": "blue",
       "example": {
         "text": "And we'll say",
         "translationFa": "و ما گفتن",
         "translationEn": "And we'll say"
-      }
+      },
+      "ipa": "/wɛl/"
     },
     {
       "lexemeId": "en:bring",
       "lemma": "bring",
       "normalizedKey": "bring",
-      "translationFa": "bring",
+      "translationFa": "آوردن",
       "translationEn": "bring",
-      "faReading": "bring",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bراِنگ",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "And when they say the party's over, then we bring it right back",
         "translationFa": "و وقتی آن‌ها گفتن party's تمام‌شده/روی , then ما bring آن right بازگشت",
         "translationEn": "And when they say the party's over, then we bring it right back"
-      }
+      },
+      "ipa": "/bɹɪŋ/"
     },
     {
       "lexemeId": "en:close",
@@ -5896,79 +5914,84 @@
       "normalizedKey": "close",
       "translationFa": "بستن",
       "translationEn": "close",
-      "faReading": "close",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "klاُوs",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "And when you're close up, give me the shivers",
         "translationFa": "و وقتی تو بستن بالا , give me shivers",
         "translationEn": "And when you're close up, give me the shivers"
-      }
+      },
+      "ipa": "/kloʊs/"
     },
     {
       "lexemeId": "en:cracks",
       "lemma": "cracks",
       "normalizedKey": "cracks",
-      "translationFa": "cracks",
+      "translationFa": "ترک‌ها",
       "translationEn": "cracks",
-      "faReading": "cracks",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kراَks",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Oh, baby, you wanna dance 'til the sunlight cracks",
         "translationFa": "Oh , baby , تو wanna dance ' til نور خورشید cracks",
         "translationEn": "Oh, baby, you wanna dance 'til the sunlight cracks"
-      }
+      },
+      "ipa": "/kɹæks/"
     },
     {
       "lexemeId": "en:dance",
       "lemma": "dance",
       "normalizedKey": "dance",
-      "translationFa": "dance",
+      "translationFa": "رقص",
       "translationEn": "dance",
-      "faReading": "dance",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "dاَns",
+      "partFa": "چندکارکردی",
+      "partEn": "noun/verb",
       "tone": "blue",
       "example": {
         "text": "Oh, baby, you wanna dance 'til the sunlight cracks",
         "translationFa": "Oh , baby , تو wanna dance ' til نور خورشید cracks",
         "translationEn": "Oh, baby, you wanna dance 'til the sunlight cracks"
-      }
+      },
+      "ipa": "/dæns/"
     },
     {
       "lexemeId": "en:give",
       "lemma": "give",
       "normalizedKey": "give",
-      "translationFa": "give",
+      "translationFa": "دادن",
       "translationEn": "give",
-      "faReading": "give",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "ɡاِv",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "And when you're close up, give me the shivers",
         "translationFa": "و وقتی تو بستن بالا , give me shivers",
         "translationEn": "And when you're close up, give me the shivers"
-      }
+      },
+      "ipa": "/ɡɪv/"
     },
     {
       "lexemeId": "en:party-s",
       "lemma": "party's",
       "normalizedKey": "party's",
-      "translationFa": "party's",
+      "translationFa": "مهمانی؛ مهمانیِ متعلق به آن",
       "translationEn": "party's",
       "faReading": "party's",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "And when they say the party's over, then we bring it right back",
         "translationFa": "و وقتی آن‌ها گفتن party's تمام‌شده/روی , then ما bring آن right بازگشت",
         "translationEn": "And when they say the party's over, then we bring it right back"
-      }
+      },
+      "ipa": "/ˈpɑrtiz/"
     },
     {
       "lexemeId": "en:sunlight",
@@ -5976,111 +5999,118 @@
       "normalizedKey": "sunlight",
       "translationFa": "نور خورشید",
       "translationEn": "sunlight",
-      "faReading": "sunlight",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "sاَnlآیt",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "Oh, baby, you wanna dance 'til the sunlight cracks",
         "translationFa": "Oh , baby , تو wanna dance ' til نور خورشید cracks",
         "translationEn": "Oh, baby, you wanna dance 'til the sunlight cracks"
-      }
+      },
+      "ipa": "/sʌnlaɪt/"
     },
     {
       "lexemeId": "en:til",
       "lemma": "til",
       "normalizedKey": "til",
-      "translationFa": "til",
+      "translationFa": "تا",
       "translationEn": "til",
-      "faReading": "til",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "tاِl",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Oh, baby, you wanna dance 'til the sunlight cracks",
         "translationFa": "Oh , baby , تو wanna dance ' til نور خورشید cracks",
         "translationEn": "Oh, baby, you wanna dance 'til the sunlight cracks"
-      }
+      },
+      "ipa": "/tɪl/"
     },
     {
       "lexemeId": "en:you-re",
       "lemma": "you're",
       "normalizedKey": "you're",
-      "translationFa": "you're",
+      "translationFa": "تو هستی / تو داری (بسته به بافت)",
       "translationEn": "you're",
       "faReading": "you're",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "ترکیب ضمیر و فعل",
+      "partEn": "pronoun + verb contraction",
       "tone": "blue",
       "example": {
         "text": "And when you're close up, give me the shivers",
         "translationFa": "و وقتی تو بستن بالا , give me shivers",
         "translationEn": "And when you're close up, give me the shivers"
-      }
+      },
+      "ipa": "/jʊr/"
     },
     {
       "lexemeId": "en:yeah",
       "lemma": "yeah",
       "normalizedKey": "yeah",
-      "translationFa": "yeah",
+      "translationFa": "آره",
       "translationEn": "yeah",
-      "faReading": "yeah",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "یاَ",
+      "partFa": "واژهٔ ندایی",
+      "partEn": "interjection",
       "tone": "blue",
       "example": {
         "text": "Ooh, yeah, I want it all",
         "translationFa": "Ooh , yeah , من want آن همه",
         "translationEn": "Ooh, yeah, I want it all"
-      }
+      },
+      "ipa": "/jæ/"
     },
     {
       "lexemeId": "en:fire",
       "lemma": "fire",
       "normalizedKey": "fire",
-      "translationFa": "fire",
+      "translationFa": "آتش",
       "translationEn": "fire",
-      "faReading": "fire",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fآیاِر",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "Like my soul's on fire",
         "translationFa": "Like ـم روح ادامه fire",
         "translationEn": "Like my soul's on fire"
-      }
+      },
+      "ipa": "/faɪɝ/"
     },
     {
       "lexemeId": "en:shiver",
       "lemma": "shiver",
       "normalizedKey": "shiver",
-      "translationFa": "shiver",
+      "translationFa": "لرز",
       "translationEn": "shiver",
-      "faReading": "shiver",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "شاِvاِر",
+      "partFa": "چندکارکردی",
+      "partEn": "noun/verb",
       "tone": "blue",
       "example": {
         "text": "Baby, you burn so hot, you make me shiver",
         "translationFa": "Baby , تو burn so hot , تو make me shiver",
         "translationEn": "Baby, you burn so hot, you make me shiver"
-      }
+      },
+      "ipa": "/ʃɪvɝ/"
     },
     {
       "lexemeId": "en:want",
       "lemma": "want",
       "normalizedKey": "want",
-      "translationFa": "want",
+      "translationFa": "خواستن",
       "translationEn": "want",
-      "faReading": "want",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "wآnt",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "Ooh, yeah, I want it all",
         "translationFa": "Ooh , yeah , من want آن همه",
         "translationEn": "Ooh, yeah, I want it all"
-      }
+      },
+      "ipa": "/wɑːnt/"
     },
     {
       "lexemeId": "en:know",
@@ -6088,111 +6118,118 @@
       "normalizedKey": "know",
       "translationFa": "دانستن",
       "translationEn": "know",
-      "faReading": "know",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "nاُو",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "You know you could tear me apart (ooh)",
         "translationFa": "تو دانستن تو می‌توانستم tear me apart ( ooh )",
         "translationEn": "You know you could tear me apart (ooh)"
-      }
+      },
+      "ipa": "/noʊ/"
     },
     {
       "lexemeId": "en:singing",
       "lemma": "singing",
       "normalizedKey": "singing",
-      "translationFa": "singing",
+      "translationFa": "آوازخواندن",
       "translationEn": "singing",
-      "faReading": "singing",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "sاِنگاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "Yeah, you got me singing like",
         "translationFa": "Yeah , تو got me singing like",
         "translationEn": "Yeah, you got me singing like"
-      }
+      },
+      "ipa": "/sɪŋɪŋ/"
     },
     {
       "lexemeId": "en:burn",
       "lemma": "burn",
       "normalizedKey": "burn",
-      "translationFa": "burn",
+      "translationFa": "سوختن؛ سوزاندن",
       "translationEn": "burn",
-      "faReading": "burn",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bاِرn",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "Baby, you burn so hot, you make me shiver",
         "translationFa": "Baby , تو burn so hot , تو make me shiver",
         "translationEn": "Baby, you burn so hot, you make me shiver"
-      }
+      },
+      "ipa": "/bɝn/"
     },
     {
       "lexemeId": "en:can-t",
       "lemma": "can't",
       "normalizedKey": "can't",
-      "translationFa": "can't",
+      "translationFa": "نمی‌توانم",
       "translationEn": "can't",
-      "faReading": "can't",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kاَnt",
+      "partFa": "فعل کمکی / منفی‌ساز",
+      "partEn": "auxiliary verb / negation",
       "tone": "blue",
       "example": {
         "text": "Ooh, I can't get enough",
         "translationFa": "Ooh , من can't get enough",
         "translationEn": "Ooh, I can't get enough"
-      }
+      },
+      "ipa": "/kænt/"
     },
     {
       "lexemeId": "en:don-t",
       "lemma": "don't",
       "normalizedKey": "don't",
-      "translationFa": "don't",
+      "translationFa": "نکن؛ نمی‌ (بسته به بافت)",
       "translationEn": "don't",
       "faReading": "don't",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "فعل کمکی / منفی‌ساز",
+      "partEn": "auxiliary verb / negation",
       "tone": "blue",
       "example": {
         "text": "I don't want it to stop, you know you make me shiver, ah, ah-ah",
         "translationFa": "من don't want آن به stop , تو دانستن تو make me shiver , ah , ah - ah",
         "translationEn": "I don't want it to stop, you know you make me shiver, ah, ah-ah"
-      }
+      },
+      "ipa": "/doʊnt/"
     },
     {
       "lexemeId": "en:drink",
       "lemma": "drink",
       "normalizedKey": "drink",
-      "translationFa": "drink",
+      "translationFa": "نوشیدنی",
       "translationEn": "drink",
-      "faReading": "drink",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "dراِنگk",
+      "partFa": "چندکارکردی",
+      "partEn": "noun/verb",
       "tone": "blue",
       "example": {
         "text": "I wanna drink that smile",
         "translationFa": "من wanna drink آن smile",
         "translationEn": "I wanna drink that smile"
-      }
+      },
+      "ipa": "/dɹɪŋk/"
     },
     {
       "lexemeId": "en:enough",
       "lemma": "enough",
       "normalizedKey": "enough",
-      "translationFa": "enough",
+      "translationFa": "کافی",
       "translationEn": "enough",
-      "faReading": "enough",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِnاَf",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "Ooh, I can't get enough",
         "translationFa": "Ooh , من can't get enough",
         "translationEn": "Ooh, I can't get enough"
-      }
+      },
+      "ipa": "/ɪnʌf/"
     },
     {
       "lexemeId": "en:feel",
@@ -6200,15 +6237,16 @@
       "normalizedKey": "feel",
       "translationFa": "احساس کردن",
       "translationEn": "feel",
-      "faReading": "feel",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fایl",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "I wanna feel like I'm",
         "translationFa": "من wanna احساس کردن like من",
         "translationEn": "I wanna feel like I'm"
-      }
+      },
+      "ipa": "/fiːl/"
     },
     {
       "lexemeId": "en:feeling",
@@ -6216,95 +6254,101 @@
       "normalizedKey": "feeling",
       "translationFa": "احساس",
       "translationEn": "feeling",
-      "faReading": "feeling",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fایlاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "Hmm, you got me feeling like",
         "translationFa": "Hmm , تو got me احساس like",
         "translationEn": "Hmm, you got me feeling like"
-      }
+      },
+      "ipa": "/fiːlɪŋ/"
     },
     {
       "lexemeId": "en:get",
       "lemma": "get",
       "normalizedKey": "get",
-      "translationFa": "get",
+      "translationFa": "گرفتن؛ شدن",
       "translationEn": "get",
-      "faReading": "get",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "ɡاِt",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "Ooh, I can't get enough",
         "translationFa": "Ooh , من can't get enough",
         "translationEn": "Ooh, I can't get enough"
-      }
+      },
+      "ipa": "/ɡɛt/"
     },
     {
       "lexemeId": "en:guy",
       "lemma": "guy",
       "normalizedKey": "guy",
-      "translationFa": "guy",
+      "translationFa": "مرد؛ رفیق",
       "translationEn": "guy",
-      "faReading": "guy",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "ɡآی",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "I wanna be that guy",
         "translationFa": "من wanna بودن آن guy",
         "translationEn": "I wanna be that guy"
-      }
+      },
+      "ipa": "/ɡaɪ/"
     },
     {
       "lexemeId": "en:hmm",
       "lemma": "hmm",
       "normalizedKey": "hmm",
-      "translationFa": "hmm",
+      "translationFa": "آوا/مکث؛ ترجمهٔ واژگانی ندارد",
       "translationEn": "hmm",
-      "faReading": "hmm",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "hm",
+      "partFa": "واژهٔ ندایی / ذرهٔ گفتاری",
+      "partEn": "interjection / discourse particle",
       "tone": "blue",
       "example": {
         "text": "Hmm, you got me feeling like",
         "translationFa": "Hmm , تو got me احساس like",
         "translationEn": "Hmm, you got me feeling like"
-      }
+      },
+      "ipa": "/hm/"
     },
     {
       "lexemeId": "en:hot",
       "lemma": "hot",
       "normalizedKey": "hot",
-      "translationFa": "hot",
+      "translationFa": "داغ",
       "translationEn": "hot",
-      "faReading": "hot",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "hآt",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "Baby, you burn so hot, you make me shiver",
         "translationFa": "Baby , تو burn so hot , تو make me shiver",
         "translationEn": "Baby, you burn so hot, you make me shiver"
-      }
+      },
+      "ipa": "/hɑːt/"
     },
     {
       "lexemeId": "en:i-m",
       "lemma": "i'm",
       "normalizedKey": "i'm",
-      "translationFa": "i'm",
+      "translationFa": "من هستم",
       "translationEn": "i'm",
-      "faReading": "i'm",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِm",
+      "partFa": "ترکیب ضمیر و فعل",
+      "partEn": "pronoun + verb contraction",
       "tone": "blue",
       "example": {
         "text": "I wanna feel like I'm",
         "translationFa": "من wanna احساس کردن like من",
         "translationEn": "I wanna feel like I'm"
-      }
+      },
+      "ipa": "/ɪm/"
     },
     {
       "lexemeId": "en:never",
@@ -6312,15 +6356,16 @@
       "normalizedKey": "never",
       "translationFa": "هرگز",
       "translationEn": "never",
-      "faReading": "never",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "nاِvاِر",
+      "partFa": "قید",
+      "partEn": "adverb",
       "tone": "blue",
       "example": {
         "text": "I never kissed a mouth that taste like yours",
         "translationFa": "من هرگز kissed یک mouth آن taste like ـت",
         "translationEn": "I never kissed a mouth that taste like yours"
-      }
+      },
+      "ipa": "/nɛvɝ/"
     },
     {
       "lexemeId": "en:night",
@@ -6328,47 +6373,50 @@
       "normalizedKey": "night",
       "translationFa": "شب",
       "translationEn": "night",
-      "faReading": "night",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "nآیt",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "I wanna stay up all day and all night",
         "translationFa": "من wanna stay بالا همه روز و همه شب",
         "translationEn": "I wanna stay up all day and all night"
-      }
+      },
+      "ipa": "/naɪt/"
     },
     {
       "lexemeId": "en:smile",
       "lemma": "smile",
       "normalizedKey": "smile",
-      "translationFa": "smile",
+      "translationFa": "لبخند",
       "translationEn": "smile",
-      "faReading": "smile",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "smآیl",
+      "partFa": "چندکارکردی",
+      "partEn": "noun/verb",
       "tone": "blue",
       "example": {
         "text": "I wanna drink that smile",
         "translationFa": "من wanna drink آن smile",
         "translationEn": "I wanna drink that smile"
-      }
+      },
+      "ipa": "/smaɪl/"
     },
     {
       "lexemeId": "en:soul-s",
       "lemma": "soul's",
       "normalizedKey": "soul's",
-      "translationFa": "soul's",
+      "translationFa": "روحها",
       "translationEn": "soul's",
-      "faReading": "soul's",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "sاُوlz",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Like my soul's on fire",
         "translationFa": "Like ـم روح ادامه fire",
         "translationEn": "Like my soul's on fire"
-      }
+      },
+      "ipa": "/soʊlz/"
     },
     {
       "lexemeId": "en:started",
@@ -6376,122 +6424,129 @@
       "normalizedKey": "started",
       "translationFa": "شروع کردیم",
       "translationEn": "started",
-      "faReading": "started",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "stآرtاِd",
+      "partFa": "چندکارکردی",
+      "partEn": "verb (past)/adjective",
       "tone": "blue",
       "example": {
         "text": "With the fire you got, this thing we started",
         "translationFa": "با fire تو got , این thing ما شروع کردیم",
         "translationEn": "With the fire you got, this thing we started"
-      }
+      },
+      "ipa": "/stɑːɹtɪd/"
     },
     {
       "lexemeId": "en:stay",
       "lemma": "stay",
       "normalizedKey": "stay",
-      "translationFa": "stay",
+      "translationFa": "ماندن",
       "translationEn": "stay",
-      "faReading": "stay",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "stاِی",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "I wanna stay up all day and all night",
         "translationFa": "من wanna stay بالا همه روز و همه شب",
         "translationEn": "I wanna stay up all day and all night"
-      }
+      },
+      "ipa": "/steɪ/"
     },
     {
       "lexemeId": "en:stop",
       "lemma": "stop",
       "normalizedKey": "stop",
-      "translationFa": "stop",
+      "translationFa": "ایستادن؛ متوقف‌کردن",
       "translationEn": "stop",
-      "faReading": "stop",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "stآp",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "I don't want it to stop, you know you make me shiver, ah, ah-ah",
         "translationFa": "من don't want آن به stop , تو دانستن تو make me shiver , ah , ah - ah",
         "translationEn": "I don't want it to stop, you know you make me shiver, ah, ah-ah"
-      }
+      },
+      "ipa": "/stɑːp/"
     },
     {
       "lexemeId": "en:thing",
       "lemma": "thing",
       "normalizedKey": "thing",
-      "translationFa": "thing",
+      "translationFa": "چیز",
       "translationEn": "thing",
-      "faReading": "thing",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "ثاِنگ",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "With the fire you got, this thing we started",
         "translationFa": "با fire تو got , این thing ما شروع کردیم",
         "translationEn": "With the fire you got, this thing we started"
-      }
+      },
+      "ipa": "/θɪŋ/"
     },
     {
       "lexemeId": "en:apart",
       "lemma": "apart",
       "normalizedKey": "apart",
-      "translationFa": "apart",
+      "translationFa": "جدا",
       "translationEn": "apart",
-      "faReading": "apart",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اَpآرt",
+      "partFa": "قید",
+      "partEn": "adverb",
       "tone": "blue",
       "example": {
         "text": "You know you could tear me apart (ooh)",
         "translationFa": "تو دانستن تو می‌توانستم tear me apart ( ooh )",
         "translationEn": "You know you could tear me apart (ooh)"
-      }
+      },
+      "ipa": "/ʌpɑːɹt/"
     },
     {
       "lexemeId": "en:arrow",
       "lemma": "arrow",
       "normalizedKey": "arrow",
-      "translationFa": "arrow",
+      "translationFa": "تیر",
       "translationEn": "arrow",
-      "faReading": "arrow",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اَراُو",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "I took an arrow to the heart",
         "translationFa": "من گرفت یک arrow به قلب",
         "translationEn": "I took an arrow to the heart"
-      }
+      },
+      "ipa": "/æɹoʊ/"
     },
     {
       "lexemeId": "en:between",
       "lemma": "between",
       "normalizedKey": "between",
-      "translationFa": "between",
+      "translationFa": "میان",
       "translationEn": "between",
-      "faReading": "between",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bاِtwایn",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Wrap me up between your legs and arms",
         "translationFa": "Wrap me بالا between ـت legs و بازوها",
         "translationEn": "Wrap me up between your legs and arms"
-      }
+      },
+      "ipa": "/bɪtwiːn/"
     }
   ],
   "grammar": [
     {
       "id": "g-shivers",
       "conceptId": "en:main-theme",
-      "tagFa": "معنا و کاربرد",
+      "tagFa": "مضمون و معنا",
       "tagEn": "Meaning & use",
-      "titleFa": "Theme & metaphor",
+      "titleFa": "مضمون و استعاره",
       "titleEn": "Theme and metaphor",
-      "bodyFa": "The song uses physical shivers to express excitement and attraction in a passionate new relationship.",
+      "bodyFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "bodyEn": "The song uses physical shivers to express excitement and attraction in a passionate new relationship.",
       "example": {
         "text": "I took an arrow to the heart",
@@ -6508,23 +6563,23 @@
         "line-7",
         "line-8"
       ],
-      "takeawayFa": "Theme & metaphor",
+      "takeawayFa": "به مضمون و تصویرهای اصلی ترانه توجه کن.",
       "takeawayEn": "Theme and metaphor",
       "check": {
-        "promptFa": "Theme & metaphor چه نقشی دارد؟",
+        "promptFa": "مضمون اصلی این بخش چیست؟",
         "promptEn": "What role does Theme and metaphor play?",
-        "answerFa": "کششِ شدید و هیجانِ عاشقانه",
+        "answerFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
         "answerEn": "intense attraction and excitement"
       }
     },
     {
       "id": "g-phrase",
       "conceptId": "en:key-phrase",
-      "tagFa": "معنا و کاربرد",
+      "tagFa": "عبارت و کاربرد",
       "tagEn": "Meaning & use",
-      "titleFa": "Key phrase",
+      "titleFa": "عبارتِ کلیدی در بافت",
       "titleEn": "Key phrase",
-      "bodyFa": "The phrase “Give me the shivers” is central to this song and repeats its central idea.",
+      "bodyFa": "عبارت «Ooh, I love it when you do it like that» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود.",
       "bodyEn": "The song’s recurring phrase “Give me the shivers” carries the central idea.",
       "example": {
         "text": "Ooh, I love it when you do it like that",
@@ -6541,23 +6596,23 @@
         "line-28",
         "line-29"
       ],
-      "takeawayFa": "Key phrase",
+      "takeawayFa": "عبارت را همراه با بافت و ترجیع‌بند یاد بگیر.",
       "takeawayEn": "Key phrase",
       "check": {
-        "promptFa": "Key phrase چه نقشی دارد؟",
+        "promptFa": "برای فهم این عبارت به چه چیزی توجه می‌کنیم؟",
         "promptEn": "What role does Key phrase play?",
-        "answerFa": "کششِ شدید و هیجانِ عاشقانه",
+        "answerFa": "به بافت و مضمون ترانه",
         "answerEn": "intense attraction and excitement"
       }
     },
     {
       "id": "g-imagery",
       "conceptId": "en:imagery",
-      "tagFa": "معنا و کاربرد",
+      "tagFa": "تصویرسازی",
       "tagEn": "Meaning & use",
-      "titleFa": "Imagery and mood",
+      "titleFa": "تصویرسازی و حال‌وهوا",
       "titleEn": "Imagery and mood",
-      "bodyFa": "The song builds its mood through concrete images connected to intense attraction and excitement.",
+      "bodyFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند.",
       "bodyEn": "Notice how the imagery supports the theme of intense attraction and excitement.",
       "example": {
         "text": "Oh, baby, you wanna dance 'til the sunlight cracks",
@@ -6574,12 +6629,12 @@
         "line-66",
         "line-67"
       ],
-      "takeawayFa": "Imagery and mood",
+      "takeawayFa": "تصویرها را به احساس و مضمون پیوند بده.",
       "takeawayEn": "Imagery and mood",
       "check": {
-        "promptFa": "Imagery and mood چه نقشی دارد؟",
+        "promptFa": "تصویرهای ترانه چه چیزی می‌سازند؟",
         "promptEn": "What role does Imagery and mood play?",
-        "answerFa": "کششِ شدید و هیجانِ عاشقانه",
+        "answerFa": "حال‌وهوا و مضمون ترانه",
         "answerEn": "intense attraction and excitement"
       }
     }
@@ -6850,12 +6905,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«I took an arrow to the heart» یعنی چه؟",
       "promptEn": "What does “I took an arrow to the heart” mean?",
-      "explanationFa": "این سطر تصویری از کششِ شدید و هیجانِ عاشقانه می‌سازد.",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of intense attraction and excitement.",
       "options": [
         {
           "id": "o-1",
-          "fa": "من گرفت یک arrow به قلب",
+          "fa": "تیرِ عشق به قلبم خورد",
           "en": "I took an arrow to the heart"
         },
         {
@@ -6885,12 +6940,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«I wanna kiss your eyes» یعنی چه؟",
       "promptEn": "What does “I wanna kiss your eyes” mean?",
-      "explanationFa": "این سطر تصویری از کششِ شدید و هیجانِ عاشقانه می‌سازد.",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of intense attraction and excitement.",
       "options": [
         {
           "id": "o-1",
-          "fa": "من wanna kiss ـت چشم‌ها",
+          "fa": "می‌خواهم چشم‌هایت را ببوسم",
           "en": "I wanna kiss your eyes"
         },
         {
@@ -6920,12 +6975,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Ooh, I love it when you do it like that» یعنی چه؟",
       "promptEn": "What does “Ooh, I love it when you do it like that” mean?",
-      "explanationFa": "این سطر تصویری از کششِ شدید و هیجانِ عاشقانه می‌سازد.",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of intense attraction and excitement.",
       "options": [
         {
           "id": "o-1",
-          "fa": "Ooh , من دوست داشتن آن وقتی تو انجام دادن آن like آن",
+          "fa": "اوه، وقتی این‌طور انجامش می‌دهی دوستش دارم",
           "en": "Ooh, I love it when you do it like that"
         },
         {
@@ -6955,12 +7010,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Ooh, I can't get enough» یعنی چه؟",
       "promptEn": "What does “Ooh, I can't get enough” mean?",
-      "explanationFa": "این سطر تصویری از کششِ شدید و هیجانِ عاشقانه می‌سازد.",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of intense attraction and excitement.",
       "options": [
         {
           "id": "o-1",
-          "fa": "Ooh , من can't get enough",
+          "fa": "اوه، از تو سیر نمی‌شوم",
           "en": "Ooh, I can't get enough"
         },
         {
@@ -6990,12 +7045,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Oh, baby, you wanna dance 'til the sunlight cracks?» یعنی چه؟",
       "promptEn": "What does “Oh, baby, you wanna dance 'til the sunlight cracks?” mean?",
-      "explanationFa": "این سطر تصویری از کششِ شدید و هیجانِ عاشقانه می‌سازد.",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of intense attraction and excitement.",
       "options": [
         {
           "id": "o-1",
-          "fa": "Oh , baby , تو wanna dance ' til نور خورشید cracks ?",
+          "fa": "عزیزم، می‌خواهی تا شکافتنِ نورِ صبح برقصی؟",
           "en": "Oh, baby, you wanna dance 'til the sunlight cracks?"
         },
         {
@@ -7025,12 +7080,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«With the fire you got, this thing we started» یعنی چه؟",
       "promptEn": "What does “With the fire you got, this thing we started” mean?",
-      "explanationFa": "این سطر تصویری از کششِ شدید و هیجانِ عاشقانه می‌سازد.",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of intense attraction and excitement.",
       "options": [
         {
           "id": "o-1",
-          "fa": "با fire تو got , این thing ما شروع کردیم",
+          "fa": "با آتشی که داری، این چیزی که آغاز کردیم",
           "en": "With the fire you got, this thing we started"
         },
         {
@@ -7060,12 +7115,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Hey» یعنی چه؟",
       "promptEn": "What does “Hey” mean?",
-      "explanationFa": "این سطر تصویری از کششِ شدید و هیجانِ عاشقانه می‌سازد.",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of intense attraction and excitement.",
       "options": [
         {
           "id": "o-1",
-          "fa": "Hey",
+          "fa": "هی",
           "en": "Hey"
         },
         {
@@ -7090,7 +7145,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: I took an arrow + to the heart",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: I took an arrow + to the heart",
       "lineId": "line-1",
       "chunks": [
@@ -7116,7 +7171,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Ooh, yeah, I + want it all",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Ooh, yeah, I + want it all",
       "lineId": "line-8",
       "chunks": [
@@ -7142,7 +7197,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: I wanna stay + up all day + and all night",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: I wanna stay + up all day + and all night",
       "lineId": "line-15",
       "chunks": [
@@ -7173,7 +7228,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Ooh, I love + it when you do + it like that",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Ooh, I love + it when you do + it like that",
       "lineId": "line-22",
       "chunks": [
@@ -7204,7 +7259,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Ooh, I + can't get enough",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Ooh, I + can't get enough",
       "lineId": "line-29",
       "chunks": [
@@ -7230,7 +7285,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: I wanna + kiss your eyes",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: I wanna + kiss your eyes",
       "lineId": "line-36",
       "chunks": [
@@ -7256,7 +7311,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: And when you're + close up, give + me the shivers",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: And when you're + close up, give + me the shivers",
       "lineId": "line-43",
       "chunks": [
@@ -7287,7 +7342,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: And when they + say the party's + over, then we'll bring + it right back",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: And when they + say the party's + over, then we'll bring + it right back",
       "lineId": "line-50",
       "chunks": [
@@ -7323,7 +7378,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Yeah, you got + me singing like",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Yeah, you got + me singing like",
       "lineId": "line-57",
       "chunks": [
@@ -7349,7 +7404,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «soul's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “soul's”.",
       "lineId": "line-14",
       "relatedLexemeIds": [
@@ -7367,7 +7422,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «you're» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “you're”.",
       "lineId": "line-18",
       "relatedLexemeIds": [
@@ -7385,7 +7440,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «party's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “party's”.",
       "lineId": "line-20",
       "relatedLexemeIds": [
@@ -7403,7 +7458,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «we'll» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “we'll”.",
       "lineId": "line-21",
       "relatedLexemeIds": [
@@ -7421,7 +7476,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «you're» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “you're”.",
       "lineId": "line-23",
       "relatedLexemeIds": [
@@ -7439,7 +7494,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «party's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “party's”.",
       "lineId": "line-25",
       "relatedLexemeIds": [
@@ -7457,7 +7512,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «soul's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “soul's”.",
       "lineId": "line-39",
       "relatedLexemeIds": [
@@ -7475,7 +7530,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «you're» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “you're”.",
       "lineId": "line-43",
       "relatedLexemeIds": [
@@ -7493,7 +7548,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «party's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “party's”.",
       "lineId": "line-45",
       "relatedLexemeIds": [
@@ -7511,7 +7566,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «we'll» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “we'll”.",
       "lineId": "line-46",
       "relatedLexemeIds": [
@@ -7529,7 +7584,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «you're» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “you're”.",
       "lineId": "line-48",
       "relatedLexemeIds": [
@@ -7547,7 +7602,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «party's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “party's”.",
       "lineId": "line-50",
       "relatedLexemeIds": [
@@ -7565,7 +7620,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «you're» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “you're”.",
       "lineId": "line-59",
       "relatedLexemeIds": [
@@ -7583,7 +7638,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «party's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “party's”.",
       "lineId": "line-61",
       "relatedLexemeIds": [
@@ -7601,7 +7656,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «we'll» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “we'll”.",
       "lineId": "line-62",
       "relatedLexemeIds": [
@@ -7619,7 +7674,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «you're» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “you're”.",
       "lineId": "line-64",
       "relatedLexemeIds": [
@@ -7637,7 +7692,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «party's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “party's”.",
       "lineId": "line-66",
       "relatedLexemeIds": [
@@ -7775,150 +7830,6 @@
                 "translationEn": ""
               }
             ]
-          },
-          {
-            "id": "p1l2",
-            "text": "راوی از همان لحظهٔ اول جذبِ محبوبش می‌شود.",
-            "translationFa": "The narrator is drawn to the beloved from the very first moment.",
-            "translationEn": "The narrator is drawn to the beloved from the very first moment.",
-            "tokens": [
-              {
-                "surface": "راوی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "همان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "لحظهٔ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "اول",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "جذبِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "محبوبش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌شود.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p1l3",
-            "text": "راوی از همان لحظهٔ اول جذبِ محبوبش می‌شود.",
-            "translationFa": "The narrator is drawn to the beloved from the very first moment.",
-            "translationEn": "The narrator is drawn to the beloved from the very first moment.",
-            "tokens": [
-              {
-                "surface": "راوی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "همان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "لحظهٔ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "اول",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "جذبِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "محبوبش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌شود.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p1l4",
-            "text": "راوی از همان لحظهٔ اول جذبِ محبوبش می‌شود.",
-            "translationFa": "The narrator is drawn to the beloved from the very first moment.",
-            "translationEn": "The narrator is drawn to the beloved from the very first moment.",
-            "tokens": [
-              {
-                "surface": "راوی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "همان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "لحظهٔ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "اول",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "جذبِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "محبوبش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌شود.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
           }
         ]
       },
@@ -7987,195 +7898,6 @@
                 "translationEn": ""
               }
             ]
-          },
-          {
-            "id": "p2l2",
-            "text": "بوسه، لبخند و رقص زیرِ ستاره‌ها او را به هیجان می‌آورد.",
-            "translationFa": "Kisses, smiles, and dancing under the stars excite him.",
-            "translationEn": "Kisses, smiles, and dancing under the stars excite him.",
-            "tokens": [
-              {
-                "surface": "بوسه،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "لبخند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "رقص",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "زیرِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "ستاره‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "او",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "به",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "هیجان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌آورد.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p2l3",
-            "text": "بوسه، لبخند و رقص زیرِ ستاره‌ها او را به هیجان می‌آورد.",
-            "translationFa": "Kisses, smiles, and dancing under the stars excite him.",
-            "translationEn": "Kisses, smiles, and dancing under the stars excite him.",
-            "tokens": [
-              {
-                "surface": "بوسه،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "لبخند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "رقص",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "زیرِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "ستاره‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "او",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "به",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "هیجان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌آورد.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p2l4",
-            "text": "بوسه، لبخند و رقص زیرِ ستاره‌ها او را به هیجان می‌آورد.",
-            "translationFa": "Kisses, smiles, and dancing under the stars excite him.",
-            "translationEn": "Kisses, smiles, and dancing under the stars excite him.",
-            "tokens": [
-              {
-                "surface": "بوسه،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "لبخند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "رقص",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "زیرِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "ستاره‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "او",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "به",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "هیجان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌آورد.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
           }
         ]
       },
@@ -8184,165 +7906,6 @@
         "lines": [
           {
             "id": "p3l1",
-            "text": "او می‌خواهد تمام شب را کنار محبوبش بیدار بماند.",
-            "translationFa": "He wants to stay awake beside the beloved all night.",
-            "translationEn": "He wants to stay awake beside the beloved all night.",
-            "tokens": [
-              {
-                "surface": "او",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌خواهد",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تمام",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شب",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کنار",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "محبوبش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بیدار",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بماند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p3l2",
-            "text": "او می‌خواهد تمام شب را کنار محبوبش بیدار بماند.",
-            "translationFa": "He wants to stay awake beside the beloved all night.",
-            "translationEn": "He wants to stay awake beside the beloved all night.",
-            "tokens": [
-              {
-                "surface": "او",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌خواهد",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تمام",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شب",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کنار",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "محبوبش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بیدار",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بماند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p3l3",
-            "text": "او می‌خواهد تمام شب را کنار محبوبش بیدار بماند.",
-            "translationFa": "He wants to stay awake beside the beloved all night.",
-            "translationEn": "He wants to stay awake beside the beloved all night.",
-            "tokens": [
-              {
-                "surface": "او",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌خواهد",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تمام",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شب",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کنار",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "محبوبش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بیدار",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بماند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p3l4",
             "text": "او می‌خواهد تمام شب را کنار محبوبش بیدار بماند.",
             "translationFa": "He wants to stay awake beside the beloved all night.",
             "translationEn": "He wants to stay awake beside the beloved all night.",
@@ -8466,210 +8029,6 @@
                 "translationEn": ""
               }
             ]
-          },
-          {
-            "id": "p4l2",
-            "text": "وقتی مهمانی تمام می‌شود، آن‌ها دوباره شور و هیجان را زنده می‌کنند.",
-            "translationFa": "When the party ends, they bring the excitement back.",
-            "translationEn": "When the party ends, they bring the excitement back.",
-            "tokens": [
-              {
-                "surface": "وقتی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "مهمانی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تمام",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌شود،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "آن‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "دوباره",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شور",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "هیجان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "زنده",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کنند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p4l3",
-            "text": "وقتی مهمانی تمام می‌شود، آن‌ها دوباره شور و هیجان را زنده می‌کنند.",
-            "translationFa": "When the party ends, they bring the excitement back.",
-            "translationEn": "When the party ends, they bring the excitement back.",
-            "tokens": [
-              {
-                "surface": "وقتی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "مهمانی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تمام",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌شود،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "آن‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "دوباره",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شور",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "هیجان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "زنده",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کنند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p4l4",
-            "text": "وقتی مهمانی تمام می‌شود، آن‌ها دوباره شور و هیجان را زنده می‌کنند.",
-            "translationFa": "When the party ends, they bring the excitement back.",
-            "translationEn": "When the party ends, they bring the excitement back.",
-            "tokens": [
-              {
-                "surface": "وقتی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "مهمانی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تمام",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌شود،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "آن‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "دوباره",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شور",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "هیجان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "زنده",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کنند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
           }
         ]
       },
@@ -8678,165 +8037,6 @@
         "lines": [
           {
             "id": "p5l1",
-            "text": "لرزشِ بدن استعاره‌ای از شدتِ عشق و کشش است.",
-            "translationFa": "The shiver becomes a metaphor for the intensity of desire and love.",
-            "translationEn": "The shiver becomes a metaphor for the intensity of desire and love.",
-            "tokens": [
-              {
-                "surface": "لرزشِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بدن",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "استعاره‌ای",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شدتِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "عشق",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کشش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "است.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p5l2",
-            "text": "لرزشِ بدن استعاره‌ای از شدتِ عشق و کشش است.",
-            "translationFa": "The shiver becomes a metaphor for the intensity of desire and love.",
-            "translationEn": "The shiver becomes a metaphor for the intensity of desire and love.",
-            "tokens": [
-              {
-                "surface": "لرزشِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بدن",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "استعاره‌ای",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شدتِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "عشق",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کشش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "است.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p5l3",
-            "text": "لرزشِ بدن استعاره‌ای از شدتِ عشق و کشش است.",
-            "translationFa": "The shiver becomes a metaphor for the intensity of desire and love.",
-            "translationEn": "The shiver becomes a metaphor for the intensity of desire and love.",
-            "tokens": [
-              {
-                "surface": "لرزشِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بدن",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "استعاره‌ای",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شدتِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "عشق",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کشش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "است.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p5l4",
             "text": "لرزشِ بدن استعاره‌ای از شدتِ عشق و کشش است.",
             "translationFa": "The shiver becomes a metaphor for the intensity of desire and love.",
             "translationEn": "The shiver becomes a metaphor for the intensity of desire and love.",
@@ -8913,7 +8113,7 @@
           "line-7",
           "line-8"
         ],
-        "noteFa": "The song uses physical shivers to express excitement and attraction in a passionate new relationship.",
+        "noteFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
         "examples": [
           {
             "text": "I took an arrow to the heart",
@@ -8964,7 +8164,7 @@
             "answer": true
           }
         ],
-        "scriptFa": "The song uses physical shivers to express excitement and attraction in a passionate new relationship."
+        "scriptFa": "کششِ شدید و هیجانِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد."
       },
       {
         "id": "v2",
@@ -8980,7 +8180,7 @@
           "line-28",
           "line-29"
         ],
-        "noteFa": "The phrase “Give me the shivers” is central to this song and repeats its central idea.",
+        "noteFa": "عبارت «Ooh, I love it when you do it like that» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود.",
         "examples": [
           {
             "text": "Ooh, I love it when you do it like that",
@@ -9031,7 +8231,7 @@
             "answer": true
           }
         ],
-        "scriptFa": "The phrase “Give me the shivers” is central to this song and repeats its central idea."
+        "scriptFa": "عبارت «Ooh, I love it when you do it like that» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود."
       },
       {
         "id": "v3",
@@ -9047,7 +8247,7 @@
           "line-66",
           "line-67"
         ],
-        "noteFa": "The song builds its mood through concrete images connected to intense attraction and excitement.",
+        "noteFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند.",
         "examples": [
           {
             "text": "Oh, baby, you wanna dance 'til the sunlight cracks",
@@ -9098,7 +8298,7 @@
             "answer": true
           }
         ],
-        "scriptFa": "The song builds its mood through concrete images connected to intense attraction and excitement."
+        "scriptFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند."
       }
     ]
   },

@@ -3270,15 +3270,16 @@
       "normalizedKey": "some",
       "translationFa": "چند",
       "translationEn": "some",
-      "faReading": "some",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "سام",
+      "partFa": "صفت / ضمیر",
+      "partEn": "determiner / pronoun",
+      "tone": "apricot",
       "example": {
         "text": "Maybe I'll unwrite some wrongs",
         "translationFa": "شاید من unwrite چند wrongs",
         "translationEn": "Maybe I'll unwrite some wrongs"
-      }
+      },
+      "ipa": "/sʌm/"
     },
     {
       "lexemeId": "en:one",
@@ -3607,7 +3608,7 @@
       "lexemeId": "en:eyes",
       "lemma": "eyes",
       "normalizedKey": "eyes",
-      "translationFa": "چشم‌ها (جمع eye)",
+      "translationFa": "چشم‌ها",
       "translationEn": "eyes",
       "ipa": "/aɪz/",
       "faReading": "آیز",
@@ -3660,15 +3661,16 @@
       "normalizedKey": "day",
       "translationFa": "روز",
       "translationEn": "day",
-      "faReading": "day",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "دِی",
+      "partFa": "اسم",
+      "partEn": "noun",
+      "tone": "amber",
       "example": {
         "text": "But if I'm open, it gets smaller day by day",
         "translationFa": "اما if من open , آن gets smaller روز by روز",
         "translationEn": "But if I'm open, it gets smaller day by day"
-      }
+      },
+      "ipa": "/deɪ/"
     },
     {
       "lexemeId": "en:way",
@@ -3691,7 +3693,7 @@
       "lexemeId": "en:ways",
       "lemma": "ways",
       "normalizedKey": "ways",
-      "translationFa": "راه‌ها (جمع way)",
+      "translationFa": "راه‌ها",
       "translationEn": "ways",
       "ipa": "/weɪz/",
       "faReading": "وِیز",
@@ -3742,7 +3744,7 @@
       "lexemeId": "en:years",
       "lemma": "years",
       "normalizedKey": "years",
-      "translationFa": "سال‌ها (جمع year)",
+      "translationFa": "سال‌ها",
       "translationEn": "years",
       "ipa": "/jɪərz/",
       "faReading": "ییرز",
@@ -3827,33 +3829,35 @@
       "lexemeId": "en:friends",
       "lemma": "friends",
       "normalizedKey": "friends",
-      "translationFa": "friends",
+      "translationFa": "دوستان",
       "translationEn": "friends",
-      "faReading": "friends",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "فرِندز",
+      "partFa": "اسم (جمع)",
+      "partEn": "noun (plural)",
+      "tone": "amber",
       "example": {
         "text": "Conversations with my dead friends",
         "translationFa": "Conversations با ـم dead دوست",
         "translationEn": "Conversations with my dead friends"
-      }
+      },
+      "ipa": "/frɛndz/"
     },
     {
       "lexemeId": "en:old",
       "lemma": "old",
       "normalizedKey": "old",
-      "translationFa": "old",
+      "translationFa": "پیر، قدیمی",
       "translationEn": "old",
-      "faReading": "old",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "اولد",
+      "partFa": "صفت",
+      "partEn": "adjective",
+      "tone": "mint",
       "example": {
         "text": "I found my old phone today",
         "translationFa": "من پیدا کردی ـم old phone today",
         "translationEn": "I found my old phone today"
-      }
+      },
+      "ipa": "/oʊld/"
     },
     {
       "lexemeId": "en:man",
@@ -3876,23 +3880,24 @@
       "lexemeId": "en:hand",
       "lemma": "hand",
       "normalizedKey": "hand",
-      "translationFa": "hand",
+      "translationFa": "دست",
       "translationEn": "hand",
-      "faReading": "hand",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "هَند",
+      "partFa": "اسم",
+      "partEn": "noun",
+      "tone": "amber",
       "example": {
         "text": "My closed hand still holds some mates",
         "translationFa": "ـم بسته hand still نگه داشتن چند mates",
         "translationEn": "My closed hand still holds some mates"
-      }
+      },
+      "ipa": "/hænd/"
     },
     {
       "lexemeId": "en:hands",
       "lemma": "hands",
       "normalizedKey": "hands",
-      "translationFa": "دست‌ها (جمع hand)",
+      "translationFa": "دست‌ها",
       "translationEn": "hands",
       "ipa": "/hændz/",
       "faReading": "هَندز",
@@ -3977,7 +3982,7 @@
       "lexemeId": "en:arms",
       "lemma": "arms",
       "normalizedKey": "arms",
-      "translationFa": "بازوها (جمع arm)",
+      "translationFa": "بازوها",
       "translationEn": "arms",
       "ipa": "/ɑːrmz/",
       "faReading": "آرمز",
@@ -4064,15 +4069,16 @@
       "normalizedKey": "back",
       "translationFa": "بازگشت",
       "translationEn": "back",
-      "faReading": "back",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "بَک",
+      "partFa": "اسم / قید / فعل",
+      "partEn": "noun / adverb / verb",
+      "tone": "apricot",
       "example": {
         "text": "I put it back inside there from whence it came",
         "translationFa": "من put آن بازگشت درون there از whence آن came",
         "translationEn": "I put it back inside there from whence it came"
-      }
+      },
+      "ipa": "/bæk/"
     },
     {
       "lexemeId": "en:work",
@@ -4146,17 +4152,18 @@
       "lexemeId": "en:tell",
       "lemma": "tell",
       "normalizedKey": "tell",
-      "translationFa": "tell",
+      "translationFa": "گفتن، خبر دادن",
       "translationEn": "tell",
-      "faReading": "tell",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "تِل",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "Couldn't tell the difference from the leeches",
         "translationFa": "Couldn't tell difference از leeches",
         "translationEn": "Couldn't tell the difference from the leeches"
-      }
+      },
+      "ipa": "/tɛl/"
     },
     {
       "lexemeId": "en:same",
@@ -4198,15 +4205,16 @@
       "normalizedKey": "keep",
       "translationFa": "نگه داشتن",
       "translationEn": "keep",
-      "faReading": "keep",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "کیپ",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "Arguments that I tried to keep at bay",
         "translationFa": "Arguments آن من تلاش کردم به نگه داشتن at bay",
         "translationEn": "Arguments that I tried to keep at bay"
-      }
+      },
+      "ipa": "/kiːp/"
     },
     {
       "lexemeId": "en:make",
@@ -4248,15 +4256,16 @@
       "normalizedKey": "think",
       "translationFa": "فکر کردن",
       "translationEn": "think",
-      "faReading": "think",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "ثینک",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "I kinda think that this was best left",
         "translationFa": "من kinda فکر کردن آن این بود best ترک کرد",
         "translationEn": "I kinda think that this was best left"
-      }
+      },
+      "ipa": "/θɪŋk/"
     },
     {
       "lexemeId": "en:right",
@@ -4347,33 +4356,35 @@
       "lexemeId": "en:phone",
       "lemma": "phone",
       "normalizedKey": "phone",
-      "translationFa": "phone",
+      "translationFa": "تلفن",
       "translationEn": "phone",
-      "faReading": "phone",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fاُوn",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "I found my old phone today",
         "translationFa": "من پیدا کردی ـم old phone today",
         "translationEn": "I found my old phone today"
-      }
+      },
+      "ipa": "/foʊn/"
     },
     {
       "lexemeId": "en:ooh",
       "lemma": "ooh",
       "normalizedKey": "ooh",
-      "translationFa": "ooh",
+      "translationFa": "اوه",
       "translationEn": "ooh",
-      "faReading": "ooh",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "او",
+      "partFa": "واژهٔ ندایی",
+      "partEn": "interjection",
       "tone": "blue",
       "example": {
         "text": "Ooh-ooh, ooh, ooh",
         "translationFa": "Ooh - ooh , ooh , ooh",
         "translationEn": "Ooh-ooh, ooh, ooh"
-      }
+      },
+      "ipa": "/uː/"
     },
     {
       "lexemeId": "en:left",
@@ -4381,15 +4392,16 @@
       "normalizedKey": "left",
       "translationFa": "ترک کرد",
       "translationEn": "left",
-      "faReading": "left",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "lاِft",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "I kinda think that this was best left",
         "translationFa": "من kinda فکر کردن آن این بود best ترک کرد",
         "translationEn": "I kinda think that this was best left"
-      }
+      },
+      "ipa": "/lɛft/"
     },
     {
       "lexemeId": "en:found",
@@ -4397,31 +4409,33 @@
       "normalizedKey": "found",
       "translationFa": "پیدا کردی",
       "translationEn": "found",
-      "faReading": "found",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fاَوnd",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "I found my old phone today",
         "translationFa": "من پیدا کردی ـم old phone today",
         "translationEn": "I found my old phone today"
-      }
+      },
+      "ipa": "/faʊnd/"
     },
     {
       "lexemeId": "en:today",
       "lemma": "today",
       "normalizedKey": "today",
-      "translationFa": "today",
+      "translationFa": "امروز",
       "translationEn": "today",
-      "faReading": "today",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "tاَdاِی",
+      "partFa": "قید",
+      "partEn": "adverb",
       "tone": "blue",
       "example": {
         "text": "I found my old phone today",
         "translationFa": "من پیدا کردی ـم old phone today",
         "translationEn": "I found my old phone today"
-      }
+      },
+      "ipa": "/tʌdeɪ/"
     },
     {
       "lexemeId": "en:where",
@@ -4429,111 +4443,118 @@
       "normalizedKey": "where",
       "translationFa": "کجا",
       "translationEn": "where",
-      "faReading": "where",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "wاِر",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Now I wonder where they've gone",
         "translationFa": "حالا من wonder کجا آن‌ها gone",
         "translationEn": "Now I wonder where they've gone"
-      }
+      },
+      "ipa": "/wɛɹ/"
     },
     {
       "lexemeId": "en:belongs",
       "lemma": "belongs",
       "normalizedKey": "belongs",
-      "translationFa": "belongs",
+      "translationFa": "تعلق دارد",
       "translationEn": "belongs",
-      "faReading": "belongs",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bاِlآنگz",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "In the past where it belongs",
         "translationFa": "در گذشته کجا آن belongs",
         "translationEn": "In the past where it belongs"
-      }
+      },
+      "ipa": "/bɪlɔːŋz/"
     },
     {
       "lexemeId": "en:best",
       "lemma": "best",
       "normalizedKey": "best",
-      "translationFa": "best",
+      "translationFa": "بهترین",
       "translationEn": "best",
-      "faReading": "best",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bاِst",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "I kinda think that this was best left",
         "translationFa": "من kinda فکر کردن آن این بود best ترک کرد",
         "translationEn": "I kinda think that this was best left"
-      }
+      },
+      "ipa": "/bɛst/"
     },
     {
       "lexemeId": "en:conversations",
       "lemma": "conversations",
       "normalizedKey": "conversations",
-      "translationFa": "conversations",
+      "translationFa": "گفتگوها",
       "translationEn": "conversations",
-      "faReading": "conversations",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kآnvاِرsاِیشاَnz",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Conversations with my dead friends",
         "translationFa": "Conversations با ـم dead دوست",
         "translationEn": "Conversations with my dead friends"
-      }
+      },
+      "ipa": "/kɑːnvɝseɪʃʌnz/"
     },
     {
       "lexemeId": "en:dead",
       "lemma": "dead",
       "normalizedKey": "dead",
-      "translationFa": "dead",
+      "translationFa": "درگذشته؛ مرده",
       "translationEn": "dead",
-      "faReading": "dead",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "dاِd",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "Conversations with my dead friends",
         "translationFa": "Conversations با ـم dead دوست",
         "translationEn": "Conversations with my dead friends"
-      }
+      },
+      "ipa": "/dɛd/"
     },
     {
       "lexemeId": "en:exes",
       "lemma": "exes",
       "normalizedKey": "exes",
-      "translationFa": "exes",
+      "translationFa": "عشق‌های سابق",
       "translationEn": "exes",
-      "faReading": "exes",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِksاِz",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "Messages from all my exes",
         "translationFa": "پیام از همه ـم exes",
         "translationEn": "Messages from all my exes"
-      }
+      },
+      "ipa": "/ɛksɪz/"
     },
     {
       "lexemeId": "en:family",
       "lemma": "family",
       "normalizedKey": "family",
-      "translationFa": "family",
+      "translationFa": "خانواده",
       "translationEn": "family",
-      "faReading": "family",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fاَmاَlای",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "Seeing how my family has fractured",
         "translationFa": "دیدن چطور ـم family دارد fractured",
         "translationEn": "Seeing how my family has fractured"
-      }
+      },
+      "ipa": "/fæmʌliː/"
     },
     {
       "lexemeId": "en:feel",
@@ -4541,111 +4562,118 @@
       "normalizedKey": "feel",
       "translationFa": "احساس کردن",
       "translationEn": "feel",
-      "faReading": "feel",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fایl",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "I feel an overwhelming sadness",
         "translationFa": "من احساس کردن یک overwhelming اندوه",
         "translationEn": "I feel an overwhelming sadness"
-      }
+      },
+      "ipa": "/fiːl/"
     },
     {
       "lexemeId": "en:fractured",
       "lemma": "fractured",
       "normalizedKey": "fractured",
-      "translationFa": "fractured",
+      "translationFa": "شکسته",
       "translationEn": "fractured",
-      "faReading": "fractured",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fراَkچاِرd",
+      "partFa": "چندکارکردی",
+      "partEn": "verb (past)/adjective",
       "tone": "blue",
       "example": {
         "text": "Seeing how my family has fractured",
         "translationFa": "دیدن چطور ـم family دارد fractured",
         "translationEn": "Seeing how my family has fractured"
-      }
+      },
+      "ipa": "/fɹæktʃɝd/"
     },
     {
       "lexemeId": "en:growin",
       "lemma": "growin",
       "normalizedKey": "growin",
-      "translationFa": "growin",
+      "translationFa": "بزرگ‌شدن",
       "translationEn": "growin",
       "faReading": "growin",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "فعل؛ مصدر -ing / صفت مفعولی",
+      "partEn": "verb (gerund/participle)",
       "tone": "blue",
       "example": {
         "text": "Growin' up and movin' on",
         "translationFa": "Growin ' بالا و movin ' ادامه",
         "translationEn": "Growin' up and movin' on"
-      }
+      },
+      "ipa": "/ˈɡroʊɪn/"
     },
     {
       "lexemeId": "en:kinda",
       "lemma": "kinda",
       "normalizedKey": "kinda",
-      "translationFa": "kinda",
+      "translationFa": "تاحدی؛ جورِ",
       "translationEn": "kinda",
-      "faReading": "kinda",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kاِndاَ",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "I kinda think that this was best left",
         "translationFa": "من kinda فکر کردن آن این بود best ترک کرد",
         "translationEn": "I kinda think that this was best left"
-      }
+      },
+      "ipa": "/kɪndʌ/"
     },
     {
       "lexemeId": "en:messages",
       "lemma": "messages",
       "normalizedKey": "messages",
-      "translationFa": "messages",
+      "translationFa": "پیامها",
       "translationEn": "messages",
-      "faReading": "messages",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "mاِsاَجاَz",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Messages from all my exes",
         "translationFa": "پیام از همه ـم exes",
         "translationEn": "Messages from all my exes"
-      }
+      },
+      "ipa": "/mɛsʌdʒʌz/"
     },
     {
       "lexemeId": "en:movin",
       "lemma": "movin",
       "normalizedKey": "movin",
-      "translationFa": "movin",
+      "translationFa": "حرکت‌کردن",
       "translationEn": "movin",
       "faReading": "movin",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "فعل؛ مصدر -ing / صفت مفعولی",
+      "partEn": "verb (gerund/participle)",
       "tone": "blue",
       "example": {
         "text": "Growin' up and movin' on",
         "translationFa": "Growin ' بالا و movin ' ادامه",
         "translationEn": "Growin' up and movin' on"
-      }
+      },
+      "ipa": "/ˈmuvɪn/"
     },
     {
       "lexemeId": "en:overwhelming",
       "lemma": "overwhelming",
       "normalizedKey": "overwhelming",
-      "translationFa": "overwhelming",
+      "translationFa": "سنگین؛ طاقت‌فرسا",
       "translationEn": "overwhelming",
-      "faReading": "overwhelming",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اُوvاِرwاِlmاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "I feel an overwhelming sadness",
         "translationFa": "من احساس کردن یک overwhelming اندوه",
         "translationEn": "I feel an overwhelming sadness"
-      }
+      },
+      "ipa": "/oʊvɝwɛlmɪŋ/"
     },
     {
       "lexemeId": "en:past",
@@ -4653,15 +4681,16 @@
       "normalizedKey": "past",
       "translationFa": "گذشته",
       "translationEn": "past",
-      "faReading": "past",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "pاَst",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "In the past where it belongs",
         "translationFa": "در گذشته کجا آن belongs",
         "translationEn": "In the past where it belongs"
-      }
+      },
+      "ipa": "/pæst/"
     },
     {
       "lexemeId": "en:sadness",
@@ -4669,31 +4698,33 @@
       "normalizedKey": "sadness",
       "translationFa": "اندوه",
       "translationEn": "sadness",
-      "faReading": "sadness",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "sاَdnاَs",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "I feel an overwhelming sadness",
         "translationFa": "من احساس کردن یک overwhelming اندوه",
         "translationEn": "I feel an overwhelming sadness"
-      }
+      },
+      "ipa": "/sædnʌs/"
     },
     {
       "lexemeId": "en:seeing",
       "lemma": "seeing",
       "normalizedKey": "seeing",
-      "translationFa": "seeing",
+      "translationFa": "دیدن",
       "translationEn": "seeing",
-      "faReading": "seeing",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "sایاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "Seeing how my family has fractured",
         "translationFa": "دیدن چطور ـم family دارد fractured",
         "translationEn": "Seeing how my family has fractured"
-      }
+      },
+      "ipa": "/siːɪŋ/"
     },
     {
       "lexemeId": "en:away",
@@ -4701,31 +4732,33 @@
       "normalizedKey": "away",
       "translationFa": "دور",
       "translationEn": "away",
-      "faReading": "away",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اَwاِی",
+      "partFa": "قید",
+      "partEn": "adverb",
       "tone": "blue",
       "example": {
         "text": "In a box that I had hidden away",
         "translationFa": "در یک box آن من داشت hidden دور",
         "translationEn": "In a box that I had hidden away"
-      }
+      },
+      "ipa": "/ʌweɪ/"
     },
     {
       "lexemeId": "en:full",
       "lemma": "full",
       "normalizedKey": "full",
-      "translationFa": "full",
+      "translationFa": "پُر؛ کامل",
       "translationEn": "full",
-      "faReading": "full",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fاُl",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "So full of love, yet so full of hate",
         "translationFa": "So full از دوست داشتن , yet so full از hate",
         "translationEn": "So full of love, yet so full of hate"
-      }
+      },
+      "ipa": "/fʊl/"
     },
     {
       "lexemeId": "en:again",
@@ -4733,175 +4766,186 @@
       "normalizedKey": "again",
       "translationFa": "دوباره",
       "translationEn": "again",
-      "faReading": "again",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اَɡاِn",
+      "partFa": "قید",
+      "partEn": "adverb",
       "tone": "blue",
       "example": {
         "text": "I charged the battery again",
         "translationFa": "من charged battery دوباره",
         "translationEn": "I charged the battery again"
-      }
+      },
+      "ipa": "/ʌɡɛn/"
     },
     {
       "lexemeId": "en:arguments",
       "lemma": "arguments",
       "normalizedKey": "arguments",
-      "translationFa": "arguments",
+      "translationFa": "بحث‌ها",
       "translationEn": "arguments",
-      "faReading": "arguments",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "آرɡیاَmاَnts",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Arguments that I tried to keep at bay",
         "translationFa": "Arguments آن من تلاش کردم به نگه داشتن at bay",
         "translationEn": "Arguments that I tried to keep at bay"
-      }
+      },
+      "ipa": "/ɑːɹɡjʌmʌnts/"
     },
     {
       "lexemeId": "en:astray",
       "lemma": "astray",
       "normalizedKey": "astray",
-      "translationFa": "astray",
+      "translationFa": "به بیراهه",
       "translationEn": "astray",
-      "faReading": "astray",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اَstراِی",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Nostalgia tryin' to lead me astray",
         "translationFa": "Nostalgia tryin ' به lead me astray",
         "translationEn": "Nostalgia tryin' to lead me astray"
-      }
+      },
+      "ipa": "/ʌstɹeɪ/"
     },
     {
       "lexemeId": "en:battery",
       "lemma": "battery",
       "normalizedKey": "battery",
-      "translationFa": "battery",
+      "translationFa": "باتری",
       "translationEn": "battery",
-      "faReading": "battery",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bاَtاِرای",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "I charged the battery again",
         "translationFa": "من charged battery دوباره",
         "translationEn": "I charged the battery again"
-      }
+      },
+      "ipa": "/bætɝiː/"
     },
     {
       "lexemeId": "en:bay",
       "lemma": "bay",
       "normalizedKey": "bay",
-      "translationFa": "bay",
+      "translationFa": "خلیج",
       "translationEn": "bay",
-      "faReading": "bay",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bاِی",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Arguments that I tried to keep at bay",
         "translationFa": "Arguments آن من تلاش کردم به نگه داشتن at bay",
         "translationEn": "Arguments that I tried to keep at bay"
-      }
+      },
+      "ipa": "/beɪ/"
     },
     {
       "lexemeId": "en:box",
       "lemma": "box",
       "normalizedKey": "box",
-      "translationFa": "box",
+      "translationFa": "جعبه",
       "translationEn": "box",
-      "faReading": "box",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bآks",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "In a box that I had hidden away",
         "translationFa": "در یک box آن من داشت hidden دور",
         "translationEn": "In a box that I had hidden away"
-      }
+      },
+      "ipa": "/bɑːks/"
     },
     {
       "lexemeId": "en:came",
       "lemma": "came",
       "normalizedKey": "came",
-      "translationFa": "came",
+      "translationFa": "آمد",
       "translationEn": "came",
-      "faReading": "came",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kاِیm",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "I put it back inside there from whence it came",
         "translationFa": "من put آن بازگشت درون there از whence آن came",
         "translationEn": "I put it back inside there from whence it came"
-      }
+      },
+      "ipa": "/keɪm/"
     },
     {
       "lexemeId": "en:can-t",
       "lemma": "can't",
       "normalizedKey": "can't",
-      "translationFa": "can't",
+      "translationFa": "نمی‌توانم",
       "translationEn": "can't",
-      "faReading": "can't",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kاَnt",
+      "partFa": "فعل کمکی / منفی‌ساز",
+      "partEn": "auxiliary verb / negation",
       "tone": "blue",
       "example": {
         "text": "I can't tell if it is pleasure or pain",
         "translationFa": "من can't tell if آن است pleasure یا pain",
         "translationEn": "I can't tell if it is pleasure or pain"
-      }
+      },
+      "ipa": "/kænt/"
     },
     {
       "lexemeId": "en:cause",
       "lemma": "cause",
       "normalizedKey": "cause",
-      "translationFa": "cause",
+      "translationFa": "چون",
       "translationEn": "cause",
-      "faReading": "cause",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kآz",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Combinations 'cause my passcode had changed",
         "translationFa": "Combinations ' cause ـم passcode داشت changed",
         "translationEn": "Combinations 'cause my passcode had changed"
-      }
+      },
+      "ipa": "/kɑːz/"
     },
     {
       "lexemeId": "en:changed",
       "lemma": "changed",
       "normalizedKey": "changed",
-      "translationFa": "changed",
+      "translationFa": "تغییرکرد",
       "translationEn": "changed",
-      "faReading": "changed",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "چاِیnجd",
+      "partFa": "چندکارکردی",
+      "partEn": "verb (past)/adjective",
       "tone": "blue",
       "example": {
         "text": "Combinations 'cause my passcode had changed",
         "translationFa": "Combinations ' cause ـم passcode داشت changed",
         "translationEn": "Combinations 'cause my passcode had changed"
-      }
+      },
+      "ipa": "/tʃeɪndʒd/"
     },
     {
       "lexemeId": "en:charged",
       "lemma": "charged",
       "normalizedKey": "charged",
-      "translationFa": "charged",
+      "translationFa": "شارژشده؛ متهم‌شده",
       "translationEn": "charged",
-      "faReading": "charged",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "چآرجd",
+      "partFa": "چندکارکردی",
+      "partEn": "verb (past)/adjective",
       "tone": "blue",
       "example": {
         "text": "I charged the battery again",
         "translationFa": "من charged battery دوباره",
         "translationEn": "I charged the battery again"
-      }
+      },
+      "ipa": "/tʃɑːɹdʒd/"
     },
     {
       "lexemeId": "en:closed",
@@ -4909,31 +4953,33 @@
       "normalizedKey": "closed",
       "translationFa": "بسته",
       "translationEn": "closed",
-      "faReading": "closed",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "klاُوzd",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "My closed hand still holds some mates",
         "translationFa": "ـم بسته hand still نگه داشتن چند mates",
         "translationEn": "My closed hand still holds some mates"
-      }
+      },
+      "ipa": "/kloʊzd/"
     },
     {
       "lexemeId": "en:combinations",
       "lemma": "combinations",
       "normalizedKey": "combinations",
-      "translationFa": "combinations",
+      "translationFa": "ترکیب‌ها",
       "translationEn": "combinations",
-      "faReading": "combinations",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kآmbاَnاِیشاَnz",
+      "partFa": "اسم جمع",
+      "partEn": "noun (plural)",
       "tone": "blue",
       "example": {
         "text": "Combinations 'cause my passcode had changed",
         "translationFa": "Combinations ' cause ـم passcode داشت changed",
         "translationEn": "Combinations 'cause my passcode had changed"
-      }
+      },
+      "ipa": "/kɑːmbʌneɪʃʌnz/"
     },
     {
       "lexemeId": "en:come",
@@ -4941,95 +4987,101 @@
       "normalizedKey": "come",
       "translationFa": "آمدن",
       "translationEn": "come",
-      "faReading": "come",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kاَm",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "Nothing good will come from regretting",
         "translationFa": "هیچ‌چیز خوب خواهد آمدن از regretting",
         "translationEn": "Nothing good will come from regretting"
-      }
+      },
+      "ipa": "/kʌm/"
     },
     {
       "lexemeId": "en:couldn-t",
       "lemma": "couldn't",
       "normalizedKey": "couldn't",
-      "translationFa": "couldn't",
+      "translationFa": "نمی‌توانست",
       "translationEn": "couldn't",
       "faReading": "couldn't",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "فعل کمکی / منفی‌ساز",
+      "partEn": "auxiliary verb / negation",
       "tone": "blue",
       "example": {
         "text": "Couldn't tell the difference from the leeches",
         "translationFa": "Couldn't tell difference از leeches",
         "translationEn": "Couldn't tell the difference from the leeches"
-      }
+      },
+      "ipa": "/ˈkʊdənt/"
     },
     {
       "lexemeId": "en:difference",
       "lemma": "difference",
       "normalizedKey": "difference",
-      "translationFa": "difference",
+      "translationFa": "تفاوت",
       "translationEn": "difference",
-      "faReading": "difference",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "dاِfاِراَns",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "Couldn't tell the difference from the leeches",
         "translationFa": "Couldn't tell difference از leeches",
         "translationEn": "Couldn't tell the difference from the leeches"
-      }
+      },
+      "ipa": "/dɪfɝʌns/"
     },
     {
       "lexemeId": "en:familiar",
       "lemma": "familiar",
       "normalizedKey": "familiar",
-      "translationFa": "familiar",
+      "translationFa": "آشنا",
       "translationEn": "familiar",
-      "faReading": "familiar",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fاَmاِlیاِر",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "Opened up and saw familiar names",
         "translationFa": "Opened بالا و saw familiar names",
         "translationEn": "Opened up and saw familiar names"
-      }
+      },
+      "ipa": "/fʌmɪljɝ/"
     },
     {
       "lexemeId": "en:gets",
       "lemma": "gets",
       "normalizedKey": "gets",
-      "translationFa": "gets",
+      "translationFa": "می‌شود / به‌دست می‌آورد",
       "translationEn": "gets",
-      "faReading": "gets",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "ɡاِts",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "But if I'm open, it gets smaller day by day",
         "translationFa": "اما if من open , آن gets smaller روز by روز",
         "translationEn": "But if I'm open, it gets smaller day by day"
-      }
+      },
+      "ipa": "/ɡɛts/"
     },
     {
       "lexemeId": "en:gone",
       "lemma": "gone",
       "normalizedKey": "gone",
-      "translationFa": "gone",
+      "translationFa": "رفته",
       "translationEn": "gone",
-      "faReading": "gone",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "ɡآn",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Now I wonder where they've gone",
         "translationFa": "حالا من wonder کجا آن‌ها gone",
         "translationEn": "Now I wonder where they've gone"
-      }
+      },
+      "ipa": "/ɡɔːn/"
     },
     {
       "lexemeId": "en:good",
@@ -5037,58 +5089,61 @@
       "normalizedKey": "good",
       "translationFa": "خوب",
       "translationEn": "good",
-      "faReading": "good",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "ɡاُd",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "Nothing good will come from regretting",
         "translationFa": "هیچ‌چیز خوب خواهد آمدن از regretting",
         "translationEn": "Nothing good will come from regretting"
-      }
+      },
+      "ipa": "/ɡʊd/"
     },
     {
       "lexemeId": "en:hate",
       "lemma": "hate",
       "normalizedKey": "hate",
-      "translationFa": "hate",
+      "translationFa": "متنفر‌بودن",
       "translationEn": "hate",
-      "faReading": "hate",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "hاِیt",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "So full of love, yet so full of hate",
         "translationFa": "So full از دوست داشتن , yet so full از hate",
         "translationEn": "So full of love, yet so full of hate"
-      }
+      },
+      "ipa": "/heɪt/"
     },
     {
       "lexemeId": "en:hidden",
       "lemma": "hidden",
       "normalizedKey": "hidden",
-      "translationFa": "hidden",
+      "translationFa": "پنهان",
       "translationEn": "hidden",
-      "faReading": "hidden",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "hاِdاَn",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "In a box that I had hidden away",
         "translationFa": "در یک box آن من داشت hidden دور",
         "translationEn": "In a box that I had hidden away"
-      }
+      },
+      "ipa": "/hɪdʌn/"
     }
   ],
   "grammar": [
     {
       "id": "g-oldphone",
       "conceptId": "en:main-theme",
-      "tagFa": "معنا و کاربرد",
+      "tagFa": "مضمون و معنا",
       "tagEn": "Meaning & use",
-      "titleFa": "Theme & metaphor",
+      "titleFa": "مضمون و استعاره",
       "titleEn": "Theme and metaphor",
-      "bodyFa": "An old phone resurfaces memories, fractured relationships, and grief for friends who have died.",
+      "bodyFa": "نوستالژی، پشیمانی و سوگ؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "bodyEn": "An old phone resurfaces memories, fractured relationships, and grief for friends who have died.",
       "example": {
         "text": "I found my old phone today",
@@ -5105,23 +5160,23 @@
         "line-7",
         "line-8"
       ],
-      "takeawayFa": "Theme & metaphor",
+      "takeawayFa": "به مضمون و تصویرهای اصلی ترانه توجه کن.",
       "takeawayEn": "Theme and metaphor",
       "check": {
-        "promptFa": "Theme & metaphor چه نقشی دارد؟",
+        "promptFa": "مضمون اصلی این بخش چیست؟",
         "promptEn": "What role does Theme and metaphor play?",
-        "answerFa": "نوستالژی، پشیمانی و سوگ",
+        "answerFa": "نوستالژی، پشیمانی و سوگ؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
         "answerEn": "nostalgia and grief"
       }
     },
     {
       "id": "g-phrase",
       "conceptId": "en:key-phrase",
-      "tagFa": "معنا و کاربرد",
+      "tagFa": "عبارت و کاربرد",
       "tagEn": "Meaning & use",
-      "titleFa": "Key phrase",
+      "titleFa": "عبارتِ کلیدی در بافت",
       "titleEn": "Key phrase",
-      "bodyFa": "The phrase “I found my old phone today” is central to this song and repeats its central idea.",
+      "bodyFa": "عبارت «Growin' up and movin' on» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود.",
       "bodyEn": "The song’s recurring phrase “I found my old phone today” carries the central idea.",
       "example": {
         "text": "Growin' up and movin' on",
@@ -5138,23 +5193,23 @@
         "line-22",
         "line-23"
       ],
-      "takeawayFa": "Key phrase",
+      "takeawayFa": "عبارت را همراه با بافت و ترجیع‌بند یاد بگیر.",
       "takeawayEn": "Key phrase",
       "check": {
-        "promptFa": "Key phrase چه نقشی دارد؟",
+        "promptFa": "برای فهم این عبارت به چه چیزی توجه می‌کنیم؟",
         "promptEn": "What role does Key phrase play?",
-        "answerFa": "نوستالژی، پشیمانی و سوگ",
+        "answerFa": "به بافت و مضمون ترانه",
         "answerEn": "nostalgia and grief"
       }
     },
     {
       "id": "g-imagery",
       "conceptId": "en:imagery",
-      "tagFa": "معنا و کاربرد",
+      "tagFa": "تصویرسازی",
       "tagEn": "Meaning & use",
-      "titleFa": "Imagery and mood",
+      "titleFa": "تصویرسازی و حال‌وهوا",
       "titleEn": "Imagery and mood",
-      "bodyFa": "The song builds its mood through concrete images connected to nostalgia and grief.",
+      "bodyFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند.",
       "bodyEn": "Notice how the imagery supports the theme of nostalgia and grief.",
       "example": {
         "text": "Messages from all my exes",
@@ -5171,12 +5226,12 @@
         "line-48",
         "line-49"
       ],
-      "takeawayFa": "Imagery and mood",
+      "takeawayFa": "تصویرها را به احساس و مضمون پیوند بده.",
       "takeawayEn": "Imagery and mood",
       "check": {
-        "promptFa": "Imagery and mood چه نقشی دارد؟",
+        "promptFa": "تصویرهای ترانه چه چیزی می‌سازند؟",
         "promptEn": "What role does Imagery and mood play?",
-        "answerFa": "نوستالژی، پشیمانی و سوگ",
+        "answerFa": "حال‌وهوا و مضمون ترانه",
         "answerEn": "nostalgia and grief"
       }
     }
@@ -5429,12 +5484,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«I found my old phone today» یعنی چه؟",
       "promptEn": "What does “I found my old phone today” mean?",
-      "explanationFa": "این سطر تصویری از نوستالژی، پشیمانی و سوگ می‌سازد.",
+      "explanationFa": "نوستالژی، پشیمانی و سوگ؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of nostalgia and grief.",
       "options": [
         {
           "id": "o-1",
-          "fa": "من پیدا کردی ـم old phone today",
+          "fa": "امروز گوشی قدیمی‌ام را پیدا کردم",
           "en": "I found my old phone today"
         },
         {
@@ -5464,12 +5519,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Now I wonder where they've gone» یعنی چه؟",
       "promptEn": "What does “Now I wonder where they've gone” mean?",
-      "explanationFa": "این سطر تصویری از نوستالژی، پشیمانی و سوگ می‌سازد.",
+      "explanationFa": "نوستالژی، پشیمانی و سوگ؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of nostalgia and grief.",
       "options": [
         {
           "id": "o-1",
-          "fa": "حالا من wonder کجا آن‌ها gone",
+          "fa": "حالا با خودم فکر می‌کنم کجا رفته‌اند",
           "en": "Now I wonder where they've gone"
         },
         {
@@ -5499,12 +5554,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Growin' up and movin' on» یعنی چه؟",
       "promptEn": "What does “Growin' up and movin' on” mean?",
-      "explanationFa": "این سطر تصویری از نوستالژی، پشیمانی و سوگ می‌سازد.",
+      "explanationFa": "نوستالژی، پشیمانی و سوگ؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of nostalgia and grief.",
       "options": [
         {
           "id": "o-1",
-          "fa": "Growin ' بالا و movin ' ادامه",
+          "fa": "بزرگ می‌شویم و به زندگی ادامه می‌دهیم",
           "en": "Growin' up and movin' on"
         },
         {
@@ -5533,12 +5588,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Trying to keep within my remain» یعنی چه؟",
       "promptEn": "What does “Trying to keep within my remain” mean?",
-      "explanationFa": "این سطر تصویری از نوستالژی، پشیمانی و سوگ می‌سازد.",
+      "explanationFa": "نوستالژی، پشیمانی و سوگ؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of nostalgia and grief.",
       "options": [
         {
           "id": "o-1",
-          "fa": "تلاش کردن به نگه داشتن within ـم remain",
+          "fa": "تلاش می‌کنم آنچه از من باقی مانده حفظ کنم",
           "en": "Trying to keep within my remain"
         },
         {
@@ -5567,12 +5622,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Growin' up and movin' on» یعنی چه؟",
       "promptEn": "What does “Growin' up and movin' on” mean?",
-      "explanationFa": "این سطر تصویری از نوستالژی، پشیمانی و سوگ می‌سازد.",
+      "explanationFa": "نوستالژی، پشیمانی و سوگ؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of nostalgia and grief.",
       "options": [
         {
           "id": "o-1",
-          "fa": "Growin ' بالا و movin ' ادامه",
+          "fa": "بزرگ می‌شویم و به زندگی ادامه می‌دهیم",
           "en": "Growin' up and movin' on"
         },
         {
@@ -5601,12 +5656,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Nothing good will come from regretting» یعنی چه؟",
       "promptEn": "What does “Nothing good will come from regretting” mean?",
-      "explanationFa": "این سطر تصویری از نوستالژی، پشیمانی و سوگ می‌سازد.",
+      "explanationFa": "نوستالژی، پشیمانی و سوگ؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of nostalgia and grief.",
       "options": [
         {
           "id": "o-1",
-          "fa": "هیچ‌چیز خوب خواهد آمدن از regretting",
+          "fa": "از پشیمانی چیزی خوب به دست نمی‌آید",
           "en": "Nothing good will come from regretting"
         },
         {
@@ -5636,12 +5691,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«I found my old phone today» یعنی چه؟",
       "promptEn": "What does “I found my old phone today” mean?",
-      "explanationFa": "این سطر تصویری از نوستالژی، پشیمانی و سوگ می‌سازد.",
+      "explanationFa": "نوستالژی، پشیمانی و سوگ؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of nostalgia and grief.",
       "options": [
         {
           "id": "o-1",
-          "fa": "من پیدا کردی ـم old phone today",
+          "fa": "امروز گوشی قدیمی‌ام را پیدا کردم",
           "en": "I found my old phone today"
         },
         {
@@ -5671,7 +5726,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: I found my + old phone today",
+      "explanationFa": "نوستالژی، پشیمانی و سوگ؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: I found my + old phone today",
       "lineId": "line-1",
       "chunks": [
@@ -5697,7 +5752,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Combinations 'cause my + passcode had changed",
+      "explanationFa": "نوستالژی، پشیمانی و سوگ؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Combinations 'cause my + passcode had changed",
       "lineId": "line-6",
       "chunks": [
@@ -5723,7 +5778,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: I kinda think that + this was best left",
+      "explanationFa": "نوستالژی، پشیمانی و سوگ؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: I kinda think that + this was best left",
       "lineId": "line-11",
       "chunks": [
@@ -5749,7 +5804,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Growin' up + and movin' on",
+      "explanationFa": "نوستالژی، پشیمانی و سوگ؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Growin' up + and movin' on",
       "lineId": "line-16",
       "chunks": [
@@ -5775,7 +5830,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: My closed hand still + holds some mates",
+      "explanationFa": "نوستالژی، پشیمانی و سوگ؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: My closed hand still + holds some mates",
       "lineId": "line-21",
       "chunks": [
@@ -5801,7 +5856,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Messages from + all my exes",
+      "explanationFa": "نوستالژی، پشیمانی و سوگ؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Messages from + all my exes",
       "lineId": "line-26",
       "chunks": [
@@ -5827,7 +5882,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Seeing how my + family has fractured",
+      "explanationFa": "نوستالژی، پشیمانی و سوگ؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Seeing how my + family has fractured",
       "lineId": "line-31",
       "chunks": [
@@ -5853,7 +5908,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Conversations with + my dead friends",
+      "explanationFa": "نوستالژی، پشیمانی و سوگ؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Conversations with + my dead friends",
       "lineId": "line-41",
       "chunks": [
@@ -5879,7 +5934,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «I'll» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "نوستالژی، پشیمانی و سوگ؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “I'll”.",
       "lineId": "line-4",
       "relatedLexemeIds": [
@@ -5897,7 +5952,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «they've» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "نوستالژی، پشیمانی و سوگ؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “they've”.",
       "lineId": "line-8",
       "relatedLexemeIds": [
@@ -6040,165 +6095,6 @@
                 "translationEn": ""
               }
             ]
-          },
-          {
-            "id": "p1l2",
-            "text": "راوی گوشی قدیمی‌اش را در جعبه‌ای پنهان‌شده پیدا می‌کند.",
-            "translationFa": "The narrator finds an old phone in a box that had been hidden away.",
-            "translationEn": "The narrator finds an old phone in a box that had been hidden away.",
-            "tokens": [
-              {
-                "surface": "راوی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "گوشی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "قدیمی‌اش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "در",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "جعبه‌ای",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "پنهان‌شده",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "پیدا",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p1l3",
-            "text": "راوی گوشی قدیمی‌اش را در جعبه‌ای پنهان‌شده پیدا می‌کند.",
-            "translationFa": "The narrator finds an old phone in a box that had been hidden away.",
-            "translationEn": "The narrator finds an old phone in a box that had been hidden away.",
-            "tokens": [
-              {
-                "surface": "راوی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "گوشی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "قدیمی‌اش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "در",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "جعبه‌ای",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "پنهان‌شده",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "پیدا",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p1l4",
-            "text": "راوی گوشی قدیمی‌اش را در جعبه‌ای پنهان‌شده پیدا می‌کند.",
-            "translationFa": "The narrator finds an old phone in a box that had been hidden away.",
-            "translationEn": "The narrator finds an old phone in a box that had been hidden away.",
-            "tokens": [
-              {
-                "surface": "راوی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "گوشی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "قدیمی‌اش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "در",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "جعبه‌ای",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "پنهان‌شده",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "پیدا",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
           }
         ]
       },
@@ -6252,150 +6148,6 @@
                 "translationEn": ""
               }
             ]
-          },
-          {
-            "id": "p2l2",
-            "text": "شارژش می‌کند و نام‌های آشنای گذشته را می‌بیند.",
-            "translationFa": "He charges it and sees familiar names from the past.",
-            "translationEn": "He charges it and sees familiar names from the past.",
-            "tokens": [
-              {
-                "surface": "شارژش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نام‌های",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "آشنای",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "گذشته",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌بیند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p2l3",
-            "text": "شارژش می‌کند و نام‌های آشنای گذشته را می‌بیند.",
-            "translationFa": "He charges it and sees familiar names from the past.",
-            "translationEn": "He charges it and sees familiar names from the past.",
-            "tokens": [
-              {
-                "surface": "شارژش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نام‌های",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "آشنای",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "گذشته",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌بیند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p2l4",
-            "text": "شارژش می‌کند و نام‌های آشنای گذشته را می‌بیند.",
-            "translationFa": "He charges it and sees familiar names from the past.",
-            "translationEn": "He charges it and sees familiar names from the past.",
-            "tokens": [
-              {
-                "surface": "شارژش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نام‌های",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "آشنای",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "گذشته",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌بیند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
           }
         ]
       },
@@ -6404,210 +6156,6 @@
         "lines": [
           {
             "id": "p3l1",
-            "text": "پیام‌ها و گفتگوها یادِ دوستانِ ازدست‌رفته و رابطه‌های شکسته را زنده می‌کنند.",
-            "translationFa": "Messages and conversations recall lost friends and fractured relationships.",
-            "translationEn": "Messages and conversations recall lost friends and fractured relationships.",
-            "tokens": [
-              {
-                "surface": "پیام‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "گفتگوها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "یادِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "دوستانِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "ازدست‌رفته",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "رابطه‌های",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شکسته",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "زنده",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کنند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p3l2",
-            "text": "پیام‌ها و گفتگوها یادِ دوستانِ ازدست‌رفته و رابطه‌های شکسته را زنده می‌کنند.",
-            "translationFa": "Messages and conversations recall lost friends and fractured relationships.",
-            "translationEn": "Messages and conversations recall lost friends and fractured relationships.",
-            "tokens": [
-              {
-                "surface": "پیام‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "گفتگوها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "یادِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "دوستانِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "ازدست‌رفته",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "رابطه‌های",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شکسته",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "زنده",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کنند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p3l3",
-            "text": "پیام‌ها و گفتگوها یادِ دوستانِ ازدست‌رفته و رابطه‌های شکسته را زنده می‌کنند.",
-            "translationFa": "Messages and conversations recall lost friends and fractured relationships.",
-            "translationEn": "Messages and conversations recall lost friends and fractured relationships.",
-            "tokens": [
-              {
-                "surface": "پیام‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "گفتگوها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "یادِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "دوستانِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "ازدست‌رفته",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "رابطه‌های",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شکسته",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "زنده",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کنند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p3l4",
             "text": "پیام‌ها و گفتگوها یادِ دوستانِ ازدست‌رفته و رابطه‌های شکسته را زنده می‌کنند.",
             "translationFa": "Messages and conversations recall lost friends and fractured relationships.",
             "translationEn": "Messages and conversations recall lost friends and fractured relationships.",
@@ -6751,225 +6299,6 @@
                 "translationEn": ""
               }
             ]
-          },
-          {
-            "id": "p4l2",
-            "text": "او از اشتباه‌ها و کسانی می‌گوید که ناخواسته از خود دور کرده است.",
-            "translationFa": "He reflects on mistakes and people he pushed away.",
-            "translationEn": "He reflects on mistakes and people he pushed away.",
-            "tokens": [
-              {
-                "surface": "او",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "اشتباه‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کسانی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌گوید",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "که",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "ناخواسته",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "خود",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "دور",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کرده",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "است.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p4l3",
-            "text": "او از اشتباه‌ها و کسانی می‌گوید که ناخواسته از خود دور کرده است.",
-            "translationFa": "He reflects on mistakes and people he pushed away.",
-            "translationEn": "He reflects on mistakes and people he pushed away.",
-            "tokens": [
-              {
-                "surface": "او",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "اشتباه‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کسانی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌گوید",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "که",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "ناخواسته",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "خود",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "دور",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کرده",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "است.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p4l4",
-            "text": "او از اشتباه‌ها و کسانی می‌گوید که ناخواسته از خود دور کرده است.",
-            "translationFa": "He reflects on mistakes and people he pushed away.",
-            "translationEn": "He reflects on mistakes and people he pushed away.",
-            "tokens": [
-              {
-                "surface": "او",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "اشتباه‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کسانی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌گوید",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "که",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "ناخواسته",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "خود",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "دور",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کرده",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "است.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
           }
         ]
       },
@@ -6978,210 +6307,6 @@
         "lines": [
           {
             "id": "p5l1",
-            "text": "در پایان گوشی را کنار می‌گذارد، چون پشیمانی چیزی را عوض نمی‌کند.",
-            "translationFa": "In the end, he puts the phone away because regret cannot change the past.",
-            "translationEn": "In the end, he puts the phone away because regret cannot change the past.",
-            "tokens": [
-              {
-                "surface": "در",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "پایان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "گوشی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کنار",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌گذارد،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "چون",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "پشیمانی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "چیزی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "عوض",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نمی‌کند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p5l2",
-            "text": "در پایان گوشی را کنار می‌گذارد، چون پشیمانی چیزی را عوض نمی‌کند.",
-            "translationFa": "In the end, he puts the phone away because regret cannot change the past.",
-            "translationEn": "In the end, he puts the phone away because regret cannot change the past.",
-            "tokens": [
-              {
-                "surface": "در",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "پایان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "گوشی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کنار",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌گذارد،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "چون",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "پشیمانی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "چیزی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "عوض",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نمی‌کند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p5l3",
-            "text": "در پایان گوشی را کنار می‌گذارد، چون پشیمانی چیزی را عوض نمی‌کند.",
-            "translationFa": "In the end, he puts the phone away because regret cannot change the past.",
-            "translationEn": "In the end, he puts the phone away because regret cannot change the past.",
-            "tokens": [
-              {
-                "surface": "در",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "پایان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "گوشی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کنار",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌گذارد،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "چون",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "پشیمانی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "چیزی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "عوض",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نمی‌کند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p5l4",
             "text": "در پایان گوشی را کنار می‌گذارد، چون پشیمانی چیزی را عوض نمی‌کند.",
             "translationFa": "In the end, he puts the phone away because regret cannot change the past.",
             "translationEn": "In the end, he puts the phone away because regret cannot change the past.",
@@ -7273,7 +6398,7 @@
           "line-7",
           "line-8"
         ],
-        "noteFa": "An old phone resurfaces memories, fractured relationships, and grief for friends who have died.",
+        "noteFa": "نوستالژی، پشیمانی و سوگ؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
         "examples": [
           {
             "text": "I found my old phone today",
@@ -7324,7 +6449,7 @@
             "answer": true
           }
         ],
-        "scriptFa": "An old phone resurfaces memories, fractured relationships, and grief for friends who have died."
+        "scriptFa": "نوستالژی، پشیمانی و سوگ؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد."
       },
       {
         "id": "v2",
@@ -7340,7 +6465,7 @@
           "line-22",
           "line-23"
         ],
-        "noteFa": "The phrase “I found my old phone today” is central to this song and repeats its central idea.",
+        "noteFa": "عبارت «Growin' up and movin' on» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود.",
         "examples": [
           {
             "text": "Growin' up and movin' on",
@@ -7391,7 +6516,7 @@
             "answer": true
           }
         ],
-        "scriptFa": "The phrase “I found my old phone today” is central to this song and repeats its central idea."
+        "scriptFa": "عبارت «Growin' up and movin' on» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود."
       },
       {
         "id": "v3",
@@ -7407,7 +6532,7 @@
           "line-48",
           "line-49"
         ],
-        "noteFa": "The song builds its mood through concrete images connected to nostalgia and grief.",
+        "noteFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند.",
         "examples": [
           {
             "text": "Messages from all my exes",
@@ -7458,7 +6583,7 @@
             "answer": true
           }
         ],
-        "scriptFa": "The song builds its mood through concrete images connected to nostalgia and grief."
+        "scriptFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند."
       }
     ]
   },

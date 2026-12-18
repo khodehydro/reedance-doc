@@ -3661,17 +3661,18 @@
       "lexemeId": "en:just",
       "lemma": "just",
       "normalizedKey": "just",
-      "translationFa": "just",
+      "translationFa": "فقط، همین‌الآن",
       "translationEn": "just",
-      "faReading": "just",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "جاست",
+      "partFa": "قید",
+      "partEn": "adverb",
       "tone": "blue",
       "example": {
         "text": "Just hold me in your arms",
         "translationFa": "Just نگه داشتن me در ـت بازوها",
         "translationEn": "Just hold me in your arms"
-      }
+      },
+      "ipa": "/dʒʌst/"
     },
     {
       "lexemeId": "en:now",
@@ -4155,15 +4156,16 @@
       "normalizedKey": "love",
       "translationFa": "دوست داشتن",
       "translationEn": "love",
-      "faReading": "love",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "لاو",
+      "partFa": "اسم / فعل",
+      "partEn": "noun / verb",
+      "tone": "rose",
       "example": {
         "text": "I'm falling in love",
         "translationFa": "من افتادن در دوست داشتن",
         "translationEn": "I'm falling in love"
-      }
+      },
+      "ipa": "/lʌv/"
     },
     {
       "lexemeId": "en:heart",
@@ -4186,7 +4188,7 @@
       "lexemeId": "en:eyes",
       "lemma": "eyes",
       "normalizedKey": "eyes",
-      "translationFa": "چشم‌ها (جمع eye)",
+      "translationFa": "چشم‌ها",
       "translationEn": "eyes",
       "ipa": "/aɪz/",
       "faReading": "آیز",
@@ -4239,15 +4241,16 @@
       "normalizedKey": "day",
       "translationFa": "روز",
       "translationEn": "day",
-      "faReading": "day",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "دِی",
+      "partFa": "اسم",
+      "partEn": "noun",
+      "tone": "amber",
       "example": {
         "text": "A beautiful day",
         "translationFa": "یک زیبا روز",
         "translationEn": "A beautiful day"
-      }
+      },
+      "ipa": "/deɪ/"
     },
     {
       "lexemeId": "en:way",
@@ -4270,7 +4273,7 @@
       "lexemeId": "en:ways",
       "lemma": "ways",
       "normalizedKey": "ways",
-      "translationFa": "راه‌ها (جمع way)",
+      "translationFa": "راه‌ها",
       "translationEn": "ways",
       "ipa": "/weɪz/",
       "faReading": "وِیز",
@@ -4321,7 +4324,7 @@
       "lexemeId": "en:years",
       "lemma": "years",
       "normalizedKey": "years",
-      "translationFa": "سال‌ها (جمع year)",
+      "translationFa": "سال‌ها",
       "translationEn": "years",
       "ipa": "/jɪərz/",
       "faReading": "ییرز",
@@ -4406,7 +4409,7 @@
       "lexemeId": "en:friends",
       "lemma": "friends",
       "normalizedKey": "friends",
-      "translationFa": "دوستان (جمع friend)",
+      "translationFa": "دوستان",
       "translationEn": "friends",
       "ipa": "/frɛndz/",
       "faReading": "فرِندز",
@@ -4474,7 +4477,7 @@
       "lexemeId": "en:hands",
       "lemma": "hands",
       "normalizedKey": "hands",
-      "translationFa": "دست‌ها (جمع hand)",
+      "translationFa": "دست‌ها",
       "translationEn": "hands",
       "ipa": "/hændz/",
       "faReading": "هَندز",
@@ -4561,15 +4564,16 @@
       "normalizedKey": "arms",
       "translationFa": "بازوها",
       "translationEn": "arms",
-      "faReading": "arms",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "آرمز",
+      "partFa": "اسم (جمع)",
+      "partEn": "noun (plural)",
+      "tone": "amber",
       "example": {
         "text": "Just hold me in your arms",
         "translationFa": "Just نگه داشتن me در ـت بازوها",
         "translationEn": "Just hold me in your arms"
-      }
+      },
+      "ipa": "/ɑːrmz/"
     },
     {
       "lexemeId": "en:kiss",
@@ -4932,17 +4936,18 @@
       "lexemeId": "en:heaven",
       "lemma": "heaven",
       "normalizedKey": "heaven",
-      "translationFa": "heaven",
+      "translationFa": "بهشت",
       "translationEn": "heaven",
-      "faReading": "heaven",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "hاِvاَn",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "Heaven",
         "translationFa": "Heaven",
         "translationEn": "Heaven"
-      }
+      },
+      "ipa": "/hɛvʌn/"
     },
     {
       "lexemeId": "en:again",
@@ -4950,63 +4955,67 @@
       "normalizedKey": "again",
       "translationFa": "دوباره",
       "translationEn": "again",
-      "faReading": "again",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اَɡاِn",
+      "partFa": "قید",
+      "partEn": "adverb",
       "tone": "blue",
       "example": {
         "text": "All over again",
         "translationFa": "همه تمام‌شده/روی دوباره",
         "translationEn": "All over again"
-      }
+      },
+      "ipa": "/ʌɡɛn/"
     },
     {
       "lexemeId": "en:falling",
       "lemma": "falling",
       "normalizedKey": "falling",
-      "translationFa": "falling",
+      "translationFa": "افتادن",
       "translationEn": "falling",
-      "faReading": "falling",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fآlاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "I'm falling in love",
         "translationFa": "من افتادن در دوست داشتن",
         "translationEn": "I'm falling in love"
-      }
+      },
+      "ipa": "/fɑːlɪŋ/"
     },
     {
       "lexemeId": "en:i-m",
       "lemma": "i'm",
       "normalizedKey": "i'm",
-      "translationFa": "i'm",
+      "translationFa": "من هستم",
       "translationEn": "i'm",
-      "faReading": "i'm",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِm",
+      "partFa": "ترکیب ضمیر و فعل",
+      "partEn": "pronoun + verb contraction",
       "tone": "blue",
       "example": {
         "text": "Whenever I'm near you, I'm in heaven",
         "translationFa": "Whenever من near تو , من در heaven",
         "translationEn": "Whenever I'm near you, I'm in heaven"
-      }
+      },
+      "ipa": "/ɪm/"
     },
     {
       "lexemeId": "en:much",
       "lemma": "much",
       "normalizedKey": "much",
-      "translationFa": "much",
+      "translationFa": "زیاد",
       "translationEn": "much",
-      "faReading": "much",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "mاَچ",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Though so much has changed",
         "translationFa": "Though so much دارد changed",
         "translationEn": "Though so much has changed"
-      }
+      },
+      "ipa": "/mʌtʃ/"
     },
     {
       "lexemeId": "en:beautiful",
@@ -5014,63 +5023,67 @@
       "normalizedKey": "beautiful",
       "translationFa": "زیبا",
       "translationEn": "beautiful",
-      "faReading": "beautiful",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bیاوtاَfاَl",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "A beautiful day",
         "translationFa": "یک زیبا روز",
         "translationEn": "A beautiful day"
-      }
+      },
+      "ipa": "/bjuːtʌfʌl/"
     },
     {
       "lexemeId": "en:changed",
       "lemma": "changed",
       "normalizedKey": "changed",
-      "translationFa": "changed",
+      "translationFa": "تغییرکرد",
       "translationEn": "changed",
-      "faReading": "changed",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "چاِیnجd",
+      "partFa": "چندکارکردی",
+      "partEn": "verb (past)/adjective",
       "tone": "blue",
       "example": {
         "text": "Though so much has changed",
         "translationFa": "Though so much دارد changed",
         "translationEn": "Though so much has changed"
-      }
+      },
+      "ipa": "/tʃeɪndʒd/"
     },
     {
       "lexemeId": "en:closes",
       "lemma": "closes",
       "normalizedKey": "closes",
-      "translationFa": "closes",
+      "translationFa": "بستنها",
       "translationEn": "closes",
-      "faReading": "closes",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "klاُوzاِz",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "As the sun closes on",
         "translationFa": "یک خورشید بستن ادامه",
         "translationEn": "As the sun closes on"
-      }
+      },
+      "ipa": "/kloʊzɪz/"
     },
     {
       "lexemeId": "en:dance",
       "lemma": "dance",
       "normalizedKey": "dance",
-      "translationFa": "dance",
+      "translationFa": "رقص",
       "translationEn": "dance",
-      "faReading": "dance",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "dاَns",
+      "partFa": "چندکارکردی",
+      "partEn": "noun/verb",
       "tone": "blue",
       "example": {
         "text": "Dance with me and sway",
         "translationFa": "Dance با me و sway",
         "translationEn": "Dance with me and sway"
-      }
+      },
+      "ipa": "/dæns/"
     },
     {
       "lexemeId": "en:hold",
@@ -5078,15 +5091,16 @@
       "normalizedKey": "hold",
       "translationFa": "نگه داشتن",
       "translationEn": "hold",
-      "faReading": "hold",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "hاُوld",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "Just hold me in your arms",
         "translationFa": "Just نگه داشتن me در ـت بازوها",
         "translationEn": "Just hold me in your arms"
-      }
+      },
+      "ipa": "/hoʊld/"
     },
     {
       "lexemeId": "en:see",
@@ -5094,15 +5108,16 @@
       "normalizedKey": "see",
       "translationFa": "دیدن",
       "translationEn": "see",
-      "faReading": "see",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "sای",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "I can see you now",
         "translationFa": "من می‌توانم دیدن تو حالا",
         "translationEn": "I can see you now"
-      }
+      },
+      "ipa": "/siː/"
     },
     {
       "lexemeId": "en:sun",
@@ -5110,47 +5125,50 @@
       "normalizedKey": "sun",
       "translationFa": "خورشید",
       "translationEn": "sun",
-      "faReading": "sun",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "sاَn",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "As the sun closes on",
         "translationFa": "یک خورشید بستن ادامه",
         "translationEn": "As the sun closes on"
-      }
+      },
+      "ipa": "/sʌn/"
     },
     {
       "lexemeId": "en:sway",
       "lemma": "sway",
       "normalizedKey": "sway",
-      "translationFa": "sway",
+      "translationFa": "تاب‌خوردن",
       "translationEn": "sway",
-      "faReading": "sway",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "swاِی",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Dance with me and sway",
         "translationFa": "Dance با me و sway",
         "translationEn": "Dance with me and sway"
-      }
+      },
+      "ipa": "/sweɪ/"
     },
     {
       "lexemeId": "en:though",
       "lemma": "though",
       "normalizedKey": "though",
-      "translationFa": "though",
+      "translationFa": "اگرچه",
       "translationEn": "though",
-      "faReading": "though",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "ذاُو",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Though so much has changed",
         "translationFa": "Though so much دارد changed",
         "translationEn": "Though so much has changed"
-      }
+      },
+      "ipa": "/ðoʊ/"
     },
     {
       "lexemeId": "en:every",
@@ -5158,31 +5176,33 @@
       "normalizedKey": "every",
       "translationFa": "هر",
       "translationEn": "every",
-      "faReading": "every",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِvاِرای",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Every peak we reach, we just climb higher",
         "translationFa": "هر peak ما دسترس , ما just climb higher",
         "translationEn": "Every peak we reach, we just climb higher"
-      }
+      },
+      "ipa": "/ɛvɝiː/"
     },
     {
       "lexemeId": "en:higher",
       "lemma": "higher",
       "normalizedKey": "higher",
-      "translationFa": "higher",
+      "translationFa": "بالاتر",
       "translationEn": "higher",
-      "faReading": "higher",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "hآیاِر",
+      "partFa": "چندکارکردی",
+      "partEn": "noun/verb (agent/comparative)",
       "tone": "blue",
       "example": {
         "text": "Higher",
         "translationFa": "Higher",
         "translationEn": "Higher"
-      }
+      },
+      "ipa": "/haɪɝ/"
     },
     {
       "lexemeId": "en:silence",
@@ -5190,255 +5210,271 @@
       "normalizedKey": "silence",
       "translationFa": "سکوت",
       "translationEn": "silence",
-      "faReading": "silence",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "sآیlاَns",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "Silence",
         "translationFa": "سکوت",
         "translationEn": "Silence"
-      }
+      },
+      "ipa": "/saɪlʌns/"
     },
     {
       "lexemeId": "en:through",
       "lemma": "through",
       "normalizedKey": "through",
-      "translationFa": "through",
+      "translationFa": "از میان",
       "translationEn": "through",
-      "faReading": "through",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "ثراو",
+      "partFa": "حرف اضافه",
+      "partEn": "preposition",
       "tone": "blue",
       "example": {
         "text": "Doubted we could sail through stormy weather",
         "translationFa": "Doubted ما می‌توانستم sail through stormy weather",
         "translationEn": "Doubted we could sail through stormy weather"
-      }
+      },
+      "ipa": "/θɹuː/"
     },
     {
       "lexemeId": "en:better",
       "lemma": "better",
       "normalizedKey": "better",
-      "translationFa": "better",
+      "translationFa": "بهتر",
       "translationEn": "better",
-      "faReading": "better",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bاِtاِر",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "But we're better than we've ever been",
         "translationFa": "اما ما better than ما ever بوده",
         "translationEn": "But we're better than we've ever been"
-      }
+      },
+      "ipa": "/bɛtɝ/"
     },
     {
       "lexemeId": "en:burned",
       "lemma": "burned",
       "normalizedKey": "burned",
-      "translationFa": "burned",
+      "translationFa": "سوخت",
       "translationEn": "burned",
-      "faReading": "burned",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bاِرnd",
+      "partFa": "چندکارکردی",
+      "partEn": "verb (past)/adjective",
       "tone": "blue",
       "example": {
         "text": "We went through the furnace, burned together",
         "translationFa": "ما went through furnace , burned together",
         "translationEn": "We went through the furnace, burned together"
-      }
+      },
+      "ipa": "/bɝnd/"
     },
     {
       "lexemeId": "en:bursting",
       "lemma": "bursting",
       "normalizedKey": "bursting",
-      "translationFa": "bursting",
+      "translationFa": "فوران‌کردن",
       "translationEn": "bursting",
-      "faReading": "bursting",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bاِرstاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "Chemicals bursting, exploding",
         "translationFa": "Chemicals bursting , منفجرشونده",
         "translationEn": "Chemicals bursting, exploding"
-      }
+      },
+      "ipa": "/bɝstɪŋ/"
     },
     {
       "lexemeId": "en:can-t",
       "lemma": "can't",
       "normalizedKey": "can't",
-      "translationFa": "can't",
+      "translationFa": "نمی‌توانم",
       "translationEn": "can't",
-      "faReading": "can't",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kاَnt",
+      "partFa": "فعل کمکی / منفی‌ساز",
+      "partEn": "auxiliary verb / negation",
       "tone": "blue",
       "example": {
         "text": "Some things just can't be explained by science",
         "translationFa": "چند چیزها just can't بودن explained by science",
         "translationEn": "Some things just can't be explained by science"
-      }
+      },
+      "ipa": "/kænt/"
     },
     {
       "lexemeId": "en:caught",
       "lemma": "caught",
       "normalizedKey": "caught",
-      "translationFa": "caught",
+      "translationFa": "گرفتارشد",
       "translationEn": "caught",
-      "faReading": "caught",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kآt",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Caught in the spell of this moment",
         "translationFa": "Caught در spell از این لحظه",
         "translationEn": "Caught in the spell of this moment"
-      }
+      },
+      "ipa": "/kɑːt/"
     },
     {
       "lexemeId": "en:chemicals",
       "lemma": "chemicals",
       "normalizedKey": "chemicals",
-      "translationFa": "chemicals",
+      "translationFa": "مواد شیمیایی",
       "translationEn": "chemicals",
-      "faReading": "chemicals",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kاِmاِkاَlz",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Chemicals bursting, exploding",
         "translationFa": "Chemicals bursting , منفجرشونده",
         "translationEn": "Chemicals bursting, exploding"
-      }
+      },
+      "ipa": "/kɛmɪkʌlz/"
     },
     {
       "lexemeId": "en:clay",
       "lemma": "clay",
       "normalizedKey": "clay",
-      "translationFa": "clay",
+      "translationFa": "گل رس",
       "translationEn": "clay",
-      "faReading": "clay",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "klاِی",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "And clay turned into porcelain",
         "translationFa": "و clay turned into porcelain",
         "translationEn": "And clay turned into porcelain"
-      }
+      },
+      "ipa": "/kleɪ/"
     },
     {
       "lexemeId": "en:climb",
       "lemma": "climb",
       "normalizedKey": "climb",
-      "translationFa": "climb",
+      "translationFa": "بالارفتن",
       "translationEn": "climb",
-      "faReading": "climb",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "klآیm",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Every peak we reach, we just climb higher",
         "translationFa": "هر peak ما دسترس , ما just climb higher",
         "translationEn": "Every peak we reach, we just climb higher"
-      }
+      },
+      "ipa": "/klaɪm/"
     },
     {
       "lexemeId": "en:desire",
       "lemma": "desire",
       "normalizedKey": "desire",
-      "translationFa": "desire",
+      "translationFa": "میل",
       "translationEn": "desire",
-      "faReading": "desire",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "dاِzآیاِر",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Held up by the force of our desire",
         "translationFa": "Held بالا by force از our desire",
         "translationEn": "Held up by the force of our desire"
-      }
+      },
+      "ipa": "/dɪzaɪɝ/"
     },
     {
       "lexemeId": "en:doubted",
       "lemma": "doubted",
       "normalizedKey": "doubted",
-      "translationFa": "doubted",
+      "translationFa": "شک کرد",
       "translationEn": "doubted",
-      "faReading": "doubted",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "dاَوtاِd",
+      "partFa": "چندکارکردی",
+      "partEn": "verb (past)/adjective",
       "tone": "blue",
       "example": {
         "text": "Doubted we could sail through stormy weather",
         "translationFa": "Doubted ما می‌توانستم sail through stormy weather",
         "translationEn": "Doubted we could sail through stormy weather"
-      }
+      },
+      "ipa": "/daʊtɪd/"
     },
     {
       "lexemeId": "en:energy",
       "lemma": "energy",
       "normalizedKey": "energy",
-      "translationFa": "energy",
+      "translationFa": "انرژی",
       "translationEn": "energy",
-      "faReading": "energy",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِnاِرجای",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "The energy I feel for you",
         "translationFa": "energy من احساس کردن برای تو",
         "translationEn": "The energy I feel for you"
-      }
+      },
+      "ipa": "/ɛnɝdʒiː/"
     },
     {
       "lexemeId": "en:ever",
       "lemma": "ever",
       "normalizedKey": "ever",
-      "translationFa": "ever",
+      "translationFa": "تا به حال",
       "translationEn": "ever",
-      "faReading": "ever",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِvاِر",
+      "partFa": "چندکارکردی",
+      "partEn": "noun/verb (agent/comparative)",
       "tone": "blue",
       "example": {
         "text": "But we're better than we've ever been",
         "translationFa": "اما ما better than ما ever بوده",
         "translationEn": "But we're better than we've ever been"
-      }
+      },
+      "ipa": "/ɛvɝ/"
     },
     {
       "lexemeId": "en:everything-s",
       "lemma": "everything's",
       "normalizedKey": "everything's",
-      "translationFa": "everything's",
+      "translationFa": "همه‌چیزها",
       "translationEn": "everything's",
-      "faReading": "everything's",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِvرایثاِنگz",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Suddenly everything's frozen",
         "translationFa": "Suddenly everything's frozen",
         "translationEn": "Suddenly everything's frozen"
-      }
+      },
+      "ipa": "/ɛvɹiːθɪŋz/"
     },
     {
       "lexemeId": "en:explained",
       "lemma": "explained",
       "normalizedKey": "explained",
-      "translationFa": "explained",
+      "translationFa": "توضیح‌داده‌شده",
       "translationEn": "explained",
-      "faReading": "explained",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِksplاِیnd",
+      "partFa": "چندکارکردی",
+      "partEn": "verb (past)/adjective",
       "tone": "blue",
       "example": {
         "text": "Some things just can't be explained by science",
         "translationFa": "چند چیزها just can't بودن explained by science",
         "translationEn": "Some things just can't be explained by science"
-      }
+      },
+      "ipa": "/ɪkspleɪnd/"
     },
     {
       "lexemeId": "en:exploding",
@@ -5446,15 +5482,16 @@
       "normalizedKey": "exploding",
       "translationFa": "منفجرشونده",
       "translationEn": "exploding",
-      "faReading": "exploding",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِksplاُوdاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "Chemicals bursting, exploding",
         "translationFa": "Chemicals bursting , منفجرشونده",
         "translationEn": "Chemicals bursting, exploding"
-      }
+      },
+      "ipa": "/ɪksploʊdɪŋ/"
     },
     {
       "lexemeId": "en:fall",
@@ -5462,15 +5499,16 @@
       "normalizedKey": "fall",
       "translationFa": "افتادن",
       "translationEn": "fall",
-      "faReading": "fall",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fآl",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "In love all over again (and I fall in love all over again)",
         "translationFa": "در دوست داشتن همه تمام‌شده/روی دوباره ( و من افتادن در دوست داشتن همه تمام‌شده/روی دوباره )",
         "translationEn": "In love all over again (and I fall in love all over again)"
-      }
+      },
+      "ipa": "/fɔːl/"
     },
     {
       "lexemeId": "en:feel",
@@ -5478,79 +5516,84 @@
       "normalizedKey": "feel",
       "translationFa": "احساس کردن",
       "translationEn": "feel",
-      "faReading": "feel",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fایl",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "The energy I feel for you",
         "translationFa": "energy من احساس کردن برای تو",
         "translationEn": "The energy I feel for you"
-      }
+      },
+      "ipa": "/fiːl/"
     },
     {
       "lexemeId": "en:force",
       "lemma": "force",
       "normalizedKey": "force",
-      "translationFa": "force",
+      "translationFa": "نیرو",
       "translationEn": "force",
-      "faReading": "force",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fآرs",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Held up by the force of our desire",
         "translationFa": "Held بالا by force از our desire",
         "translationEn": "Held up by the force of our desire"
-      }
+      },
+      "ipa": "/fɔːɹs/"
     },
     {
       "lexemeId": "en:frozen",
       "lemma": "frozen",
       "normalizedKey": "frozen",
-      "translationFa": "frozen",
+      "translationFa": "منجمد",
       "translationEn": "frozen",
-      "faReading": "frozen",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fراُوzاَn",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "Suddenly everything's frozen",
         "translationFa": "Suddenly everything's frozen",
         "translationEn": "Suddenly everything's frozen"
-      }
+      },
+      "ipa": "/fɹoʊzʌn/"
     },
     {
       "lexemeId": "en:furnace",
       "lemma": "furnace",
       "normalizedKey": "furnace",
-      "translationFa": "furnace",
+      "translationFa": "کوره",
       "translationEn": "furnace",
-      "faReading": "furnace",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fاِرnاَs",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "We went through the furnace, burned together",
         "translationFa": "ما went through furnace , burned together",
         "translationEn": "We went through the furnace, burned together"
-      }
+      },
+      "ipa": "/fɝnʌs/"
     },
     {
       "lexemeId": "en:held",
       "lemma": "held",
       "normalizedKey": "held",
-      "translationFa": "held",
+      "translationFa": "نگه‌داشت",
       "translationEn": "held",
-      "faReading": "held",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "hاِld",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Held up by the force of our desire",
         "translationFa": "Held بالا by force از our desire",
         "translationEn": "Held up by the force of our desire"
-      }
+      },
+      "ipa": "/hɛld/"
     },
     {
       "lexemeId": "en:inside",
@@ -5558,31 +5601,33 @@
       "normalizedKey": "inside",
       "translationFa": "درون",
       "translationEn": "inside",
-      "faReading": "inside",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِnsآیd",
+      "partFa": "قید",
+      "partEn": "adverb",
       "tone": "blue",
       "example": {
         "text": "There is so much said inside this silence",
         "translationFa": "There است so much said درون این سکوت",
         "translationEn": "There is so much said inside this silence"
-      }
+      },
+      "ipa": "/ɪnsaɪd/"
     },
     {
       "lexemeId": "en:let-s",
       "lemma": "let's",
       "normalizedKey": "let's",
-      "translationFa": "let's",
+      "translationFa": "بیا",
       "translationEn": "let's",
-      "faReading": "let's",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "lاِts",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "So let's pause and just take in this view",
         "translationFa": "So اجازه دادن pause و just گرفتن در این view",
         "translationEn": "So let's pause and just take in this view"
-      }
+      },
+      "ipa": "/lɛts/"
     },
     {
       "lexemeId": "en:moment",
@@ -5590,31 +5635,33 @@
       "normalizedKey": "moment",
       "translationFa": "لحظه",
       "translationEn": "moment",
-      "faReading": "moment",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "mاُوmاَnt",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "Caught in the spell of this moment",
         "translationFa": "Caught در spell از این لحظه",
         "translationEn": "Caught in the spell of this moment"
-      }
+      },
+      "ipa": "/moʊmʌnt/"
     },
     {
       "lexemeId": "en:near",
       "lemma": "near",
       "normalizedKey": "near",
-      "translationFa": "near",
+      "translationFa": "نزدیک",
       "translationEn": "near",
-      "faReading": "near",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "nاِر",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "Whenever I'm near you, I'm in heaven",
         "translationFa": "Whenever من near تو , من در heaven",
         "translationEn": "Whenever I'm near you, I'm in heaven"
-      }
+      },
+      "ipa": "/nɪɹ/"
     },
     {
       "lexemeId": "en:never",
@@ -5622,63 +5669,67 @@
       "normalizedKey": "never",
       "translationFa": "هرگز",
       "translationEn": "never",
-      "faReading": "never",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "nاِvاِر",
+      "partFa": "قید",
+      "partEn": "adverb",
       "tone": "blue",
       "example": {
         "text": "Never",
         "translationFa": "هرگز",
         "translationEn": "Never"
-      }
+      },
+      "ipa": "/nɛvɝ/"
     },
     {
       "lexemeId": "en:pause",
       "lemma": "pause",
       "normalizedKey": "pause",
-      "translationFa": "pause",
+      "translationFa": "مکث",
       "translationEn": "pause",
-      "faReading": "pause",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "pآz",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "So let's pause and just take in this view",
         "translationFa": "So اجازه دادن pause و just گرفتن در این view",
         "translationEn": "So let's pause and just take in this view"
-      }
+      },
+      "ipa": "/pɔːz/"
     },
     {
       "lexemeId": "en:peak",
       "lemma": "peak",
       "normalizedKey": "peak",
-      "translationFa": "peak",
+      "translationFa": "قله",
       "translationEn": "peak",
-      "faReading": "peak",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "pایk",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Every peak we reach, we just climb higher",
         "translationFa": "هر peak ما دسترس , ما just climb higher",
         "translationEn": "Every peak we reach, we just climb higher"
-      }
+      },
+      "ipa": "/piːk/"
     },
     {
       "lexemeId": "en:porcelain",
       "lemma": "porcelain",
       "normalizedKey": "porcelain",
-      "translationFa": "porcelain",
+      "translationFa": "چینی",
       "translationEn": "porcelain",
-      "faReading": "porcelain",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "pآرsاَlاَn",
+      "partFa": "فعل؛ مصدر -ing / صفت مفعولی",
+      "partEn": "verb (gerund/participle)",
       "tone": "blue",
       "example": {
         "text": "And clay turned into porcelain",
         "translationFa": "و clay turned into porcelain",
         "translationEn": "And clay turned into porcelain"
-      }
+      },
+      "ipa": "/pɔːɹsʌlʌn/"
     },
     {
       "lexemeId": "en:reach",
@@ -5686,74 +5737,78 @@
       "normalizedKey": "reach",
       "translationFa": "دسترس",
       "translationEn": "reach",
-      "faReading": "reach",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "رایچ",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "Every peak we reach, we just climb higher",
         "translationFa": "هر peak ما دسترس , ما just climb higher",
         "translationEn": "Every peak we reach, we just climb higher"
-      }
+      },
+      "ipa": "/ɹiːtʃ/"
     },
     {
       "lexemeId": "en:said",
       "lemma": "said",
       "normalizedKey": "said",
-      "translationFa": "said",
+      "translationFa": "گفت",
       "translationEn": "said",
-      "faReading": "said",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "sاِd",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "There is so much said inside this silence",
         "translationFa": "There است so much said درون این سکوت",
         "translationEn": "There is so much said inside this silence"
-      }
+      },
+      "ipa": "/sɛd/"
     },
     {
       "lexemeId": "en:sail",
       "lemma": "sail",
       "normalizedKey": "sail",
-      "translationFa": "sail",
+      "translationFa": "بادبانی‌رفتن",
       "translationEn": "sail",
-      "faReading": "sail",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "sاِیl",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "Doubted we could sail through stormy weather",
         "translationFa": "Doubted ما می‌توانستم sail through stormy weather",
         "translationEn": "Doubted we could sail through stormy weather"
-      }
+      },
+      "ipa": "/seɪl/"
     },
     {
       "lexemeId": "en:science",
       "lemma": "science",
       "normalizedKey": "science",
-      "translationFa": "science",
+      "translationFa": "علم",
       "translationEn": "science",
-      "faReading": "science",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "sآیاَns",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "Some things just can't be explained by science",
         "translationFa": "چند چیزها just can't بودن explained by science",
         "translationEn": "Some things just can't be explained by science"
-      }
+      },
+      "ipa": "/saɪʌns/"
     }
   ],
   "grammar": [
     {
       "id": "g-heaven",
       "conceptId": "en:main-theme",
-      "tagFa": "معنا و کاربرد",
+      "tagFa": "مضمون و معنا",
       "tagEn": "Meaning & use",
-      "titleFa": "Theme & metaphor",
+      "titleFa": "مضمون و استعاره",
       "titleEn": "Theme and metaphor",
-      "bodyFa": "The song celebrates enduring love, closeness, and falling in love again.",
+      "bodyFa": "عشق پایدار و صمیمیتی که دوباره جان می‌گیرد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "bodyEn": "The song celebrates enduring love, closeness, and falling in love again.",
       "example": {
         "text": "Heaven",
@@ -5770,23 +5825,23 @@
         "line-7",
         "line-8"
       ],
-      "takeawayFa": "Theme & metaphor",
+      "takeawayFa": "به مضمون و تصویرهای اصلی ترانه توجه کن.",
       "takeawayEn": "Theme and metaphor",
       "check": {
-        "promptFa": "Theme & metaphor چه نقشی دارد؟",
+        "promptFa": "مضمون اصلی این بخش چیست؟",
         "promptEn": "What role does Theme and metaphor play?",
-        "answerFa": "عشق پایدار و صمیمیتی که دوباره جان می‌گیرد",
+        "answerFa": "عشق پایدار و صمیمیتی که دوباره جان می‌گیرد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
         "answerEn": "lasting love and renewed closeness"
       }
     },
     {
       "id": "g-phrase",
       "conceptId": "en:key-phrase",
-      "tagFa": "معنا و کاربرد",
+      "tagFa": "عبارت و کاربرد",
       "tagEn": "Meaning & use",
-      "titleFa": "Key phrase",
+      "titleFa": "عبارتِ کلیدی در بافت",
       "titleEn": "Key phrase",
-      "bodyFa": "The phrase “I'm falling in love all over again” is central to this song and repeats its central idea.",
+      "bodyFa": "عبارت «The energy I feel for you» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود.",
       "bodyEn": "The song’s recurring phrase “I'm falling in love all over again” carries the central idea.",
       "example": {
         "text": "The energy I feel for you",
@@ -5803,23 +5858,23 @@
         "line-28",
         "line-29"
       ],
-      "takeawayFa": "Key phrase",
+      "takeawayFa": "عبارت را همراه با بافت و ترجیع‌بند یاد بگیر.",
       "takeawayEn": "Key phrase",
       "check": {
-        "promptFa": "Key phrase چه نقشی دارد؟",
+        "promptFa": "برای فهم این عبارت به چه چیزی توجه می‌کنیم؟",
         "promptEn": "What role does Key phrase play?",
-        "answerFa": "عشق پایدار و صمیمیتی که دوباره جان می‌گیرد",
+        "answerFa": "به بافت و مضمون ترانه",
         "answerEn": "lasting love and renewed closeness"
       }
     },
     {
       "id": "g-imagery",
       "conceptId": "en:imagery",
-      "tagFa": "معنا و کاربرد",
+      "tagFa": "تصویرسازی",
       "tagEn": "Meaning & use",
-      "titleFa": "Imagery and mood",
+      "titleFa": "تصویرسازی و حال‌وهوا",
       "titleEn": "Imagery and mood",
-      "bodyFa": "The song builds its mood through concrete images connected to lasting love and renewed closeness.",
+      "bodyFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند.",
       "bodyEn": "Notice how the imagery supports the theme of lasting love and renewed closeness.",
       "example": {
         "text": "Falling in love all over again (all over again)",
@@ -5836,12 +5891,12 @@
         "line-67",
         "line-68"
       ],
-      "takeawayFa": "Imagery and mood",
+      "takeawayFa": "تصویرها را به احساس و مضمون پیوند بده.",
       "takeawayEn": "Imagery and mood",
       "check": {
-        "promptFa": "Imagery and mood چه نقشی دارد؟",
+        "promptFa": "تصویرهای ترانه چه چیزی می‌سازند؟",
         "promptEn": "What role does Imagery and mood play?",
-        "answerFa": "عشق پایدار و صمیمیتی که دوباره جان می‌گیرد",
+        "answerFa": "حال‌وهوا و مضمون ترانه",
         "answerEn": "lasting love and renewed closeness"
       }
     }
@@ -6113,12 +6168,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Heaven» یعنی چه؟",
       "promptEn": "What does “Heaven” mean?",
-      "explanationFa": "این سطر تصویری از عشق پایدار و صمیمیتی که دوباره جان می‌گیرد می‌سازد.",
+      "explanationFa": "عشق پایدار و صمیمیتی که دوباره جان می‌گیرد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of lasting love and renewed closeness.",
       "options": [
         {
           "id": "o-1",
-          "fa": "Heaven",
+          "fa": "بهشت",
           "en": "Heaven"
         },
         {
@@ -6145,12 +6200,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Just hold me in your arms» یعنی چه؟",
       "promptEn": "What does “Just hold me in your arms” mean?",
-      "explanationFa": "این سطر تصویری از عشق پایدار و صمیمیتی که دوباره جان می‌گیرد می‌سازد.",
+      "explanationFa": "عشق پایدار و صمیمیتی که دوباره جان می‌گیرد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of lasting love and renewed closeness.",
       "options": [
         {
           "id": "o-1",
-          "fa": "Just نگه داشتن me در ـت بازوها",
+          "fa": "فقط مرا در آغوشت بگیر",
           "en": "Just hold me in your arms"
         },
         {
@@ -6180,12 +6235,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«The energy I feel for you» یعنی چه؟",
       "promptEn": "What does “The energy I feel for you” mean?",
-      "explanationFa": "این سطر تصویری از عشق پایدار و صمیمیتی که دوباره جان می‌گیرد می‌سازد.",
+      "explanationFa": "عشق پایدار و صمیمیتی که دوباره جان می‌گیرد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of lasting love and renewed closeness.",
       "options": [
         {
           "id": "o-1",
-          "fa": "energy من احساس کردن برای تو",
+          "fa": "انرژی‌ای که نسبت به تو حس می‌کنم",
           "en": "The energy I feel for you"
         },
         {
@@ -6215,12 +6270,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Though so much has changed» یعنی چه؟",
       "promptEn": "What does “Though so much has changed” mean?",
-      "explanationFa": "این سطر تصویری از عشق پایدار و صمیمیتی که دوباره جان می‌گیرد می‌سازد.",
+      "explanationFa": "عشق پایدار و صمیمیتی که دوباره جان می‌گیرد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of lasting love and renewed closeness.",
       "options": [
         {
           "id": "o-1",
-          "fa": "Though so much دارد changed",
+          "fa": "با اینکه خیلی چیزها عوض شده",
           "en": "Though so much has changed"
         },
         {
@@ -6250,7 +6305,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Falling» یعنی چه؟",
       "promptEn": "What does “Falling” mean?",
-      "explanationFa": "این سطر تصویری از عشق پایدار و صمیمیتی که دوباره جان می‌گیرد می‌سازد.",
+      "explanationFa": "عشق پایدار و صمیمیتی که دوباره جان می‌گیرد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of lasting love and renewed closeness.",
       "options": [
         {
@@ -6282,7 +6337,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Falling in love all over again (and I'm falling in love all over again)» یعنی چه؟",
       "promptEn": "What does “Falling in love all over again (and I'm falling in love all over again)” mean?",
-      "explanationFa": "این سطر تصویری از عشق پایدار و صمیمیتی که دوباره جان می‌گیرد می‌سازد.",
+      "explanationFa": "عشق پایدار و صمیمیتی که دوباره جان می‌گیرد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of lasting love and renewed closeness.",
       "options": [
         {
@@ -6317,12 +6372,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«In love all over again» یعنی چه؟",
       "promptEn": "What does “In love all over again” mean?",
-      "explanationFa": "این سطر تصویری از عشق پایدار و صمیمیتی که دوباره جان می‌گیرد می‌سازد.",
+      "explanationFa": "عشق پایدار و صمیمیتی که دوباره جان می‌گیرد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of lasting love and renewed closeness.",
       "options": [
         {
           "id": "o-1",
-          "fa": "در دوست داشتن همه تمام‌شده/روی دوباره",
+          "fa": "دوباره و از نو عاشق",
           "en": "In love all over again"
         },
         {
@@ -6352,7 +6407,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: And clay + turned into porcelain",
+      "explanationFa": "عشق پایدار و صمیمیتی که دوباره جان می‌گیرد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: And clay + turned into porcelain",
       "lineId": "line-8",
       "chunks": [
@@ -6378,7 +6433,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: I can + see you now",
+      "explanationFa": "عشق پایدار و صمیمیتی که دوباره جان می‌گیرد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: I can + see you now",
       "lineId": "line-15",
       "chunks": [
@@ -6404,7 +6459,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: The energy I + feel for you",
+      "explanationFa": "عشق پایدار و صمیمیتی که دوباره جان می‌گیرد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: The energy I + feel for you",
       "lineId": "line-22",
       "chunks": [
@@ -6430,7 +6485,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Just hold me + in your arms",
+      "explanationFa": "عشق پایدار و صمیمیتی که دوباره جان می‌گیرد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Just hold me + in your arms",
       "lineId": "line-29",
       "chunks": [
@@ -6456,7 +6511,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Falling in love + all over again",
+      "explanationFa": "عشق پایدار و صمیمیتی که دوباره جان می‌گیرد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Falling in love + all over again",
       "lineId": "line-43",
       "chunks": [
@@ -6482,7 +6537,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: I can + see you now",
+      "explanationFa": "عشق پایدار و صمیمیتی که دوباره جان می‌گیرد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: I can + see you now",
       "lineId": "line-50",
       "chunks": [
@@ -6508,7 +6563,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Falling in love + all over again",
+      "explanationFa": "عشق پایدار و صمیمیتی که دوباره جان می‌گیرد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Falling in love + all over again",
       "lineId": "line-57",
       "chunks": [
@@ -6534,7 +6589,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «we're» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "عشق پایدار و صمیمیتی که دوباره جان می‌گیرد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “we're”.",
       "lineId": "line-4",
       "relatedLexemeIds": [
@@ -6552,7 +6607,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «everything's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "عشق پایدار و صمیمیتی که دوباره جان می‌گیرد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “everything's”.",
       "lineId": "line-9",
       "relatedLexemeIds": [
@@ -6570,7 +6625,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «let's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "عشق پایدار و صمیمیتی که دوباره جان می‌گیرد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “let's”.",
       "lineId": "line-26",
       "relatedLexemeIds": [
@@ -6708,150 +6763,6 @@
                 "translationEn": ""
               }
             ]
-          },
-          {
-            "id": "p1l2",
-            "text": "نزدیک محبوبش، راوی حس می‌کند در بهشت است.",
-            "translationFa": "Near the beloved, the narrator feels in heaven.",
-            "translationEn": "Near the beloved, the narrator feels in heaven.",
-            "tokens": [
-              {
-                "surface": "نزدیک",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "محبوبش،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "راوی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "حس",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "در",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بهشت",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "است.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p1l3",
-            "text": "نزدیک محبوبش، راوی حس می‌کند در بهشت است.",
-            "translationFa": "Near the beloved, the narrator feels in heaven.",
-            "translationEn": "Near the beloved, the narrator feels in heaven.",
-            "tokens": [
-              {
-                "surface": "نزدیک",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "محبوبش،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "راوی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "حس",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "در",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بهشت",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "است.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p1l4",
-            "text": "نزدیک محبوبش، راوی حس می‌کند در بهشت است.",
-            "translationFa": "Near the beloved, the narrator feels in heaven.",
-            "translationEn": "Near the beloved, the narrator feels in heaven.",
-            "tokens": [
-              {
-                "surface": "نزدیک",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "محبوبش،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "راوی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "حس",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "در",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بهشت",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "است.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
           }
         ]
       },
@@ -6860,165 +6771,6 @@
         "lines": [
           {
             "id": "p2l1",
-            "text": "آن‌ها از طوفان‌ها و سختی‌ها کنار هم عبور کرده‌اند.",
-            "translationFa": "They have come through storms and hardship together.",
-            "translationEn": "They have come through storms and hardship together.",
-            "tokens": [
-              {
-                "surface": "آن‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "طوفان‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "سختی‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کنار",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "هم",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "عبور",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کرده‌اند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p2l2",
-            "text": "آن‌ها از طوفان‌ها و سختی‌ها کنار هم عبور کرده‌اند.",
-            "translationFa": "They have come through storms and hardship together.",
-            "translationEn": "They have come through storms and hardship together.",
-            "tokens": [
-              {
-                "surface": "آن‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "طوفان‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "سختی‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کنار",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "هم",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "عبور",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کرده‌اند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p2l3",
-            "text": "آن‌ها از طوفان‌ها و سختی‌ها کنار هم عبور کرده‌اند.",
-            "translationFa": "They have come through storms and hardship together.",
-            "translationEn": "They have come through storms and hardship together.",
-            "tokens": [
-              {
-                "surface": "آن‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "طوفان‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "سختی‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کنار",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "هم",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "عبور",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کرده‌اند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p2l4",
             "text": "آن‌ها از طوفان‌ها و سختی‌ها کنار هم عبور کرده‌اند.",
             "translationFa": "They have come through storms and hardship together.",
             "translationEn": "They have come through storms and hardship together.",
@@ -7112,120 +6864,6 @@
                 "translationEn": ""
               }
             ]
-          },
-          {
-            "id": "p3l2",
-            "text": "لحظه‌ای همه‌چیز انگار از حرکت می‌ایستد.",
-            "translationFa": "For a moment, everything seems to freeze.",
-            "translationEn": "For a moment, everything seems to freeze.",
-            "tokens": [
-              {
-                "surface": "لحظه‌ای",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "همه‌چیز",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "انگار",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "حرکت",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌ایستد.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p3l3",
-            "text": "لحظه‌ای همه‌چیز انگار از حرکت می‌ایستد.",
-            "translationFa": "For a moment, everything seems to freeze.",
-            "translationEn": "For a moment, everything seems to freeze.",
-            "tokens": [
-              {
-                "surface": "لحظه‌ای",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "همه‌چیز",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "انگار",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "حرکت",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌ایستد.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p3l4",
-            "text": "لحظه‌ای همه‌چیز انگار از حرکت می‌ایستد.",
-            "translationFa": "For a moment, everything seems to freeze.",
-            "translationEn": "For a moment, everything seems to freeze.",
-            "tokens": [
-              {
-                "surface": "لحظه‌ای",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "همه‌چیز",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "انگار",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "حرکت",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌ایستد.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
           }
         ]
       },
@@ -7234,195 +6872,6 @@
         "lines": [
           {
             "id": "p4l1",
-            "text": "آن‌ها در آغوش هم می‌رقصند و روزی زیبا را تماشا می‌کنند.",
-            "translationFa": "They dance in each other’s arms and watch a beautiful day.",
-            "translationEn": "They dance in each other’s arms and watch a beautiful day.",
-            "tokens": [
-              {
-                "surface": "آن‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "در",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "آغوش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "هم",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌رقصند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "روزی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "زیبا",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تماشا",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کنند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p4l2",
-            "text": "آن‌ها در آغوش هم می‌رقصند و روزی زیبا را تماشا می‌کنند.",
-            "translationFa": "They dance in each other’s arms and watch a beautiful day.",
-            "translationEn": "They dance in each other’s arms and watch a beautiful day.",
-            "tokens": [
-              {
-                "surface": "آن‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "در",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "آغوش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "هم",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌رقصند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "روزی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "زیبا",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تماشا",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کنند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p4l3",
-            "text": "آن‌ها در آغوش هم می‌رقصند و روزی زیبا را تماشا می‌کنند.",
-            "translationFa": "They dance in each other’s arms and watch a beautiful day.",
-            "translationEn": "They dance in each other’s arms and watch a beautiful day.",
-            "tokens": [
-              {
-                "surface": "آن‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "در",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "آغوش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "هم",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌رقصند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "روزی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "زیبا",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تماشا",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کنند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p4l4",
             "text": "آن‌ها در آغوش هم می‌رقصند و روزی زیبا را تماشا می‌کنند.",
             "translationFa": "They dance in each other’s arms and watch a beautiful day.",
             "translationEn": "They dance in each other’s arms and watch a beautiful day.",
@@ -7536,150 +6985,6 @@
                 "translationEn": ""
               }
             ]
-          },
-          {
-            "id": "p5l2",
-            "text": "پس از تغییرات بسیار، راوی دوباره عاشق می‌شود.",
-            "translationFa": "After many changes, the narrator falls in love again.",
-            "translationEn": "After many changes, the narrator falls in love again.",
-            "tokens": [
-              {
-                "surface": "پس",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تغییرات",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بسیار،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "راوی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "دوباره",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "عاشق",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌شود.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p5l3",
-            "text": "پس از تغییرات بسیار، راوی دوباره عاشق می‌شود.",
-            "translationFa": "After many changes, the narrator falls in love again.",
-            "translationEn": "After many changes, the narrator falls in love again.",
-            "tokens": [
-              {
-                "surface": "پس",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تغییرات",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بسیار،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "راوی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "دوباره",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "عاشق",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌شود.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p5l4",
-            "text": "پس از تغییرات بسیار، راوی دوباره عاشق می‌شود.",
-            "translationFa": "After many changes, the narrator falls in love again.",
-            "translationEn": "After many changes, the narrator falls in love again.",
-            "tokens": [
-              {
-                "surface": "پس",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تغییرات",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بسیار،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "راوی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "دوباره",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "عاشق",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌شود.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
           }
         ]
       }
@@ -7706,7 +7011,7 @@
           "line-7",
           "line-8"
         ],
-        "noteFa": "The song celebrates enduring love, closeness, and falling in love again.",
+        "noteFa": "عشق پایدار و صمیمیتی که دوباره جان می‌گیرد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
         "examples": [
           {
             "text": "Heaven",
@@ -7757,7 +7062,7 @@
             "answer": true
           }
         ],
-        "scriptFa": "The song celebrates enduring love, closeness, and falling in love again."
+        "scriptFa": "عشق پایدار و صمیمیتی که دوباره جان می‌گیرد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد."
       },
       {
         "id": "v2",
@@ -7773,7 +7078,7 @@
           "line-28",
           "line-29"
         ],
-        "noteFa": "The phrase “I'm falling in love all over again” is central to this song and repeats its central idea.",
+        "noteFa": "عبارت «The energy I feel for you» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود.",
         "examples": [
           {
             "text": "The energy I feel for you",
@@ -7824,7 +7129,7 @@
             "answer": true
           }
         ],
-        "scriptFa": "The phrase “I'm falling in love all over again” is central to this song and repeats its central idea."
+        "scriptFa": "عبارت «The energy I feel for you» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود."
       },
       {
         "id": "v3",
@@ -7840,7 +7145,7 @@
           "line-67",
           "line-68"
         ],
-        "noteFa": "The song builds its mood through concrete images connected to lasting love and renewed closeness.",
+        "noteFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند.",
         "examples": [
           {
             "text": "Falling in love all over again (all over again)",
@@ -7891,7 +7196,7 @@
             "answer": true
           }
         ],
-        "scriptFa": "The song builds its mood through concrete images connected to lasting love and renewed closeness."
+        "scriptFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند."
       }
     ]
   },

@@ -3494,17 +3494,18 @@
       "lexemeId": "en:just",
       "lemma": "just",
       "normalizedKey": "just",
-      "translationFa": "just",
+      "translationFa": "فقط، همین‌الآن",
       "translationEn": "just",
-      "faReading": "just",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "جاست",
+      "partFa": "قید",
+      "partEn": "adverb",
       "tone": "blue",
       "example": {
         "text": "'Cause we're just under the upper hand",
         "translationFa": "' Cause ما just under upper hand",
         "translationEn": "'Cause we're just under the upper hand"
-      }
+      },
+      "ipa": "/dʒʌst/"
     },
     {
       "lexemeId": "en:now",
@@ -3918,17 +3919,18 @@
       "lexemeId": "en:under",
       "lemma": "under",
       "normalizedKey": "under",
-      "translationFa": "under",
+      "translationFa": "زیر",
       "translationEn": "under",
-      "faReading": "under",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "آندِر",
+      "partFa": "حرف اضافه",
+      "partEn": "preposition",
+      "tone": "apricot",
       "example": {
         "text": "'Cause we're just under the upper hand",
         "translationFa": "' Cause ما just under upper hand",
         "translationEn": "'Cause we're just under the upper hand"
-      }
+      },
+      "ipa": "/ˈʌndər/"
     },
     {
       "lexemeId": "en:then",
@@ -3987,15 +3989,16 @@
       "normalizedKey": "love",
       "translationFa": "دوست داشتن",
       "translationEn": "love",
-      "faReading": "love",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "لاو",
+      "partFa": "اسم / فعل",
+      "partEn": "noun / verb",
+      "tone": "rose",
       "example": {
         "text": "Or sells love to another man",
         "translationFa": "یا sells دوست داشتن به دیگر man",
         "translationEn": "Or sells love to another man"
-      }
+      },
+      "ipa": "/lʌv/"
     },
     {
       "lexemeId": "en:heart",
@@ -4018,7 +4021,7 @@
       "lexemeId": "en:eyes",
       "lemma": "eyes",
       "normalizedKey": "eyes",
-      "translationFa": "چشم‌ها (جمع eye)",
+      "translationFa": "چشم‌ها",
       "translationEn": "eyes",
       "ipa": "/aɪz/",
       "faReading": "آیز",
@@ -4086,23 +4089,24 @@
       "lexemeId": "en:way",
       "lemma": "way",
       "normalizedKey": "way",
-      "translationFa": "way",
+      "translationFa": "راه، طریق",
       "translationEn": "way",
-      "faReading": "way",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "وِی",
+      "partFa": "اسم",
+      "partEn": "noun",
+      "tone": "amber",
       "example": {
         "text": "Been this way since eighteen",
         "translationFa": "بوده این way since eighteen",
         "translationEn": "Been this way since eighteen"
-      }
+      },
+      "ipa": "/weɪ/"
     },
     {
       "lexemeId": "en:ways",
       "lemma": "ways",
       "normalizedKey": "ways",
-      "translationFa": "راه‌ها (جمع way)",
+      "translationFa": "راه‌ها",
       "translationEn": "ways",
       "ipa": "/weɪz/",
       "faReading": "وِیز",
@@ -4153,7 +4157,7 @@
       "lexemeId": "en:years",
       "lemma": "years",
       "normalizedKey": "years",
-      "translationFa": "سال‌ها (جمع year)",
+      "translationFa": "سال‌ها",
       "translationEn": "years",
       "ipa": "/jɪərz/",
       "faReading": "ییرز",
@@ -4172,15 +4176,16 @@
       "normalizedKey": "life",
       "translationFa": "زندگی",
       "translationEn": "life",
-      "faReading": "life",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "لایف",
+      "partFa": "اسم",
+      "partEn": "noun",
+      "tone": "amber",
       "example": {
         "text": "The worst things in life come free to us",
         "translationFa": "worst چیزها در زندگی آمدن free به us",
         "translationEn": "The worst things in life come free to us"
-      }
+      },
+      "ipa": "/laɪf/"
     },
     {
       "lexemeId": "en:live",
@@ -4237,7 +4242,7 @@
       "lexemeId": "en:friends",
       "lemma": "friends",
       "normalizedKey": "friends",
-      "translationFa": "دوستان (جمع friend)",
+      "translationFa": "دوستان",
       "translationEn": "friends",
       "ipa": "/frɛndz/",
       "faReading": "فرِندز",
@@ -4271,39 +4276,41 @@
       "lexemeId": "en:man",
       "lemma": "man",
       "normalizedKey": "man",
-      "translationFa": "man",
+      "translationFa": "مرد",
       "translationEn": "man",
-      "faReading": "man",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "مَن",
+      "partFa": "اسم",
+      "partEn": "noun",
+      "tone": "amber",
       "example": {
         "text": "Or sells love to another man",
         "translationFa": "یا sells دوست داشتن به دیگر man",
         "translationEn": "Or sells love to another man"
-      }
+      },
+      "ipa": "/mæn/"
     },
     {
       "lexemeId": "en:hand",
       "lemma": "hand",
       "normalizedKey": "hand",
-      "translationFa": "hand",
+      "translationFa": "دست",
       "translationEn": "hand",
-      "faReading": "hand",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "هَند",
+      "partFa": "اسم",
+      "partEn": "noun",
+      "tone": "amber",
       "example": {
         "text": "'Cause we're just under the upper hand",
         "translationFa": "' Cause ما just under upper hand",
         "translationEn": "'Cause we're just under the upper hand"
-      }
+      },
+      "ipa": "/hænd/"
     },
     {
       "lexemeId": "en:hands",
       "lemma": "hands",
       "normalizedKey": "hands",
-      "translationFa": "دست‌ها (جمع hand)",
+      "translationFa": "دست‌ها",
       "translationEn": "hands",
       "ipa": "/hændz/",
       "faReading": "هَندز",
@@ -4388,7 +4395,7 @@
       "lexemeId": "en:arms",
       "lemma": "arms",
       "normalizedKey": "arms",
-      "translationFa": "بازوها (جمع arm)",
+      "translationFa": "بازوها",
       "translationEn": "arms",
       "ipa": "/ɑːrmz/",
       "faReading": "آرمز",
@@ -4762,49 +4769,52 @@
       "lexemeId": "en:team",
       "lemma": "team",
       "normalizedKey": "team",
-      "translationFa": "team",
+      "translationFa": "گروه",
       "translationEn": "team",
-      "faReading": "team",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "tایm",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "She's in the Class A Team",
         "translationFa": "She's در Class یک Team",
         "translationEn": "She's in the Class A Team"
-      }
+      },
+      "ipa": "/tiːm/"
     },
     {
       "lexemeId": "en:fly",
       "lemma": "fly",
       "normalizedKey": "fly",
-      "translationFa": "fly",
+      "translationFa": "پروازکردن",
       "translationEn": "fly",
-      "faReading": "fly",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "flآی",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "For angels to fly",
         "translationFa": "برای angels به fly",
         "translationEn": "For angels to fly"
-      }
+      },
+      "ipa": "/flaɪ/"
     },
     {
       "lexemeId": "en:angels",
       "lemma": "angels",
       "normalizedKey": "angels",
-      "translationFa": "angels",
+      "translationFa": "فرشته‌ها",
       "translationEn": "angels",
-      "faReading": "angels",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِیnجاَlz",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "For angels to fly",
         "translationFa": "برای angels به fly",
         "translationEn": "For angels to fly"
-      }
+      },
+      "ipa": "/eɪndʒʌlz/"
     },
     {
       "lexemeId": "en:outside",
@@ -4812,31 +4822,33 @@
       "normalizedKey": "outside",
       "translationFa": "بیرون",
       "translationEn": "outside",
-      "faReading": "outside",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اَوtsآیd",
+      "partFa": "قید",
+      "partEn": "adverb",
       "tone": "blue",
       "example": {
         "text": "And she don't want to go outside tonight",
         "translationFa": "و she don't want به رفتن بیرون امشب",
         "translationEn": "And she don't want to go outside tonight"
-      }
+      },
+      "ipa": "/aʊtsaɪd/"
     },
     {
       "lexemeId": "en:face",
       "lemma": "face",
       "normalizedKey": "face",
-      "translationFa": "face",
+      "translationFa": "چهره",
       "translationEn": "face",
-      "faReading": "face",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fاِیs",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "White lips, pale face",
         "translationFa": "White lips , pale face",
         "translationEn": "White lips, pale face"
-      }
+      },
+      "ipa": "/feɪs/"
     },
     {
       "lexemeId": "en:tonight",
@@ -4844,15 +4856,16 @@
       "normalizedKey": "tonight",
       "translationFa": "امشب",
       "translationEn": "tonight",
-      "faReading": "tonight",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "tاَnآیt",
+      "partFa": "قید",
+      "partEn": "adverb",
       "tone": "blue",
       "example": {
         "text": "And she don't want to go outside tonight",
         "translationFa": "و she don't want به رفتن بیرون امشب",
         "translationEn": "And she don't want to go outside tonight"
-      }
+      },
+      "ipa": "/tʌnaɪt/"
     },
     {
       "lexemeId": "en:another",
@@ -4860,31 +4873,33 @@
       "normalizedKey": "another",
       "translationFa": "دیگر",
       "translationEn": "another",
-      "faReading": "another",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اَnاَذاِر",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "Or sells love to another man",
         "translationFa": "یا sells دوست داشتن به دیگر man",
         "translationEn": "Or sells love to another man"
-      }
+      },
+      "ipa": "/ʌnʌðɝ/"
     },
     {
       "lexemeId": "en:class",
       "lemma": "class",
       "normalizedKey": "class",
-      "translationFa": "class",
+      "translationFa": "رده؛ کلاس",
       "translationEn": "class",
-      "faReading": "class",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "klاَs",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "She's in the Class A Team",
         "translationFa": "She's در Class یک Team",
         "translationEn": "She's in the Class A Team"
-      }
+      },
+      "ipa": "/klæs/"
     },
     {
       "lexemeId": "en:cold",
@@ -4892,15 +4907,16 @@
       "normalizedKey": "cold",
       "translationFa": "سرد",
       "translationEn": "cold",
-      "faReading": "cold",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kاُوld",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "It's too cold outside",
         "translationFa": "آن too سرد بیرون",
         "translationEn": "It's too cold outside"
-      }
+      },
+      "ipa": "/koʊld/"
     },
     {
       "lexemeId": "en:come",
@@ -4908,239 +4924,254 @@
       "normalizedKey": "come",
       "translationFa": "آمدن",
       "translationEn": "come",
-      "faReading": "come",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kاَm",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "The worst things in life come free to us",
         "translationFa": "worst چیزها در زندگی آمدن free به us",
         "translationEn": "The worst things in life come free to us"
-      }
+      },
+      "ipa": "/kʌm/"
     },
     {
       "lexemeId": "en:couple",
       "lemma": "couple",
       "normalizedKey": "couple",
-      "translationFa": "couple",
+      "translationFa": "چند؛ زوج",
       "translationEn": "couple",
-      "faReading": "couple",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kاَpاَl",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "And go mad for a couple grams",
         "translationFa": "و رفتن mad برای یک couple grams",
         "translationEn": "And go mad for a couple grams"
-      }
+      },
+      "ipa": "/kʌpʌl/"
     },
     {
       "lexemeId": "en:crumbling",
       "lemma": "crumbling",
       "normalizedKey": "crumbling",
-      "translationFa": "crumbling",
+      "translationFa": "در حال فروپاشی",
       "translationEn": "crumbling",
-      "faReading": "crumbling",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kراَmbاَlاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "Crumbling like pastries",
         "translationFa": "Crumbling like pastries",
         "translationEn": "Crumbling like pastries"
-      }
+      },
+      "ipa": "/kɹʌmbʌlɪŋ/"
     },
     {
       "lexemeId": "en:daydream",
       "lemma": "daydream",
       "normalizedKey": "daydream",
-      "translationFa": "daydream",
+      "translationFa": "خیال‌پردازی",
       "translationEn": "daydream",
-      "faReading": "daydream",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "dاِیdرایm",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Stuck in her daydream",
         "translationFa": "گیر در her daydream",
         "translationEn": "Stuck in her daydream"
-      }
+      },
+      "ipa": "/deɪdɹiːm/"
     },
     {
       "lexemeId": "en:don-t",
       "lemma": "don't",
       "normalizedKey": "don't",
-      "translationFa": "don't",
+      "translationFa": "نکن؛ نمی‌ (بسته به بافت)",
       "translationEn": "don't",
       "faReading": "don't",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "فعل کمکی / منفی‌ساز",
+      "partEn": "auxiliary verb / negation",
       "tone": "blue",
       "example": {
         "text": "And she don't want to go outside tonight",
         "translationFa": "و she don't want به رفتن بیرون امشب",
         "translationEn": "And she don't want to go outside tonight"
-      }
+      },
+      "ipa": "/doʊnt/"
     },
     {
       "lexemeId": "en:eighteen",
       "lemma": "eighteen",
       "normalizedKey": "eighteen",
-      "translationFa": "eighteen",
+      "translationFa": "هجده",
       "translationEn": "eighteen",
-      "faReading": "eighteen",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِیtایn",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Been this way since eighteen",
         "translationFa": "بوده این way since eighteen",
         "translationEn": "Been this way since eighteen"
-      }
+      },
+      "ipa": "/eɪtiːn/"
     },
     {
       "lexemeId": "en:free",
       "lemma": "free",
       "normalizedKey": "free",
-      "translationFa": "free",
+      "translationFa": "آزاد؛ رایگان",
       "translationEn": "free",
-      "faReading": "free",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fرای",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "The worst things in life come free to us",
         "translationFa": "worst چیزها در زندگی آمدن free به us",
         "translationEn": "The worst things in life come free to us"
-      }
+      },
+      "ipa": "/fɹiː/"
     },
     {
       "lexemeId": "en:grams",
       "lemma": "grams",
       "normalizedKey": "grams",
-      "translationFa": "grams",
+      "translationFa": "گرم‌ها",
       "translationEn": "grams",
-      "faReading": "grams",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "ɡراَmz",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "And go mad for a couple grams",
         "translationFa": "و رفتن mad برای یک couple grams",
         "translationEn": "And go mad for a couple grams"
-      }
+      },
+      "ipa": "/ɡɹæmz/"
     },
     {
       "lexemeId": "en:it-s",
       "lemma": "it's",
       "normalizedKey": "it's",
-      "translationFa": "it's",
+      "translationFa": "آن است",
       "translationEn": "it's",
-      "faReading": "it's",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِts",
+      "partFa": "ترکیب ضمیر و فعل",
+      "partEn": "pronoun + verb contraction",
       "tone": "blue",
       "example": {
         "text": "It's too cold outside",
         "translationFa": "آن too سرد بیرون",
         "translationEn": "It's too cold outside"
-      }
+      },
+      "ipa": "/ɪts/"
     },
     {
       "lexemeId": "en:lately",
       "lemma": "lately",
       "normalizedKey": "lately",
-      "translationFa": "lately",
+      "translationFa": "اخیراً",
       "translationEn": "lately",
-      "faReading": "lately",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "lاِیtlای",
+      "partFa": "قید",
+      "partEn": "adverb",
       "tone": "blue",
       "example": {
         "text": "But lately her face seems",
         "translationFa": "اما lately her face seems",
         "translationEn": "But lately her face seems"
-      }
+      },
+      "ipa": "/leɪtliː/"
     },
     {
       "lexemeId": "en:like",
       "lemma": "like",
       "normalizedKey": "like",
-      "translationFa": "like",
+      "translationFa": "پسندیدن؛ مثل",
       "translationEn": "like",
-      "faReading": "like",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "lآیk",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "Crumbling like pastries",
         "translationFa": "Crumbling like pastries",
         "translationEn": "Crumbling like pastries"
-      }
+      },
+      "ipa": "/laɪk/"
     },
     {
       "lexemeId": "en:mad",
       "lemma": "mad",
       "normalizedKey": "mad",
-      "translationFa": "mad",
+      "translationFa": "دیوانه",
       "translationEn": "mad",
-      "faReading": "mad",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "mاَd",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "And go mad for a couple grams",
         "translationFa": "و رفتن mad برای یک couple grams",
         "translationEn": "And go mad for a couple grams"
-      }
+      },
+      "ipa": "/mæd/"
     },
     {
       "lexemeId": "en:motherland",
       "lemma": "motherland",
       "normalizedKey": "motherland",
-      "translationFa": "motherland",
+      "translationFa": "میهن",
       "translationEn": "motherland",
-      "faReading": "motherland",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "mاَذاِرlاَnd",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "And in a pipe she flies to the Motherland",
         "translationFa": "و در یک pipe she flies به Motherland",
         "translationEn": "And in a pipe she flies to the Motherland"
-      }
+      },
+      "ipa": "/mʌðɝlænd/"
     },
     {
       "lexemeId": "en:pastries",
       "lemma": "pastries",
       "normalizedKey": "pastries",
-      "translationFa": "pastries",
+      "translationFa": "شیرینی‌ها",
       "translationEn": "pastries",
-      "faReading": "pastries",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "pاِیstرایz",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Crumbling like pastries",
         "translationFa": "Crumbling like pastries",
         "translationEn": "Crumbling like pastries"
-      }
+      },
+      "ipa": "/peɪstɹiːz/"
     },
     {
       "lexemeId": "en:pipe",
       "lemma": "pipe",
       "normalizedKey": "pipe",
-      "translationFa": "pipe",
+      "translationFa": "پیپ؛ لوله",
       "translationEn": "pipe",
-      "faReading": "pipe",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "pآیp",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "And in a pipe she flies to the Motherland",
         "translationFa": "و در یک pipe she flies به Motherland",
         "translationEn": "And in a pipe she flies to the Motherland"
-      }
+      },
+      "ipa": "/paɪp/"
     },
     {
       "lexemeId": "en:say",
@@ -5148,95 +5179,101 @@
       "normalizedKey": "say",
       "translationFa": "گفتن",
       "translationEn": "say",
-      "faReading": "say",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "sاِی",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "And they say",
         "translationFa": "و آن‌ها گفتن",
         "translationEn": "And they say"
-      }
+      },
+      "ipa": "/seɪ/"
     },
     {
       "lexemeId": "en:scream",
       "lemma": "scream",
       "normalizedKey": "scream",
-      "translationFa": "scream",
+      "translationFa": "فریادزدن",
       "translationEn": "scream",
-      "faReading": "scream",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "skرایm",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "And they scream",
         "translationFa": "و آن‌ها scream",
         "translationEn": "And they scream"
-      }
+      },
+      "ipa": "/skɹiːm/"
     },
     {
       "lexemeId": "en:seems",
       "lemma": "seems",
       "normalizedKey": "seems",
-      "translationFa": "seems",
+      "translationFa": "به‌نظر می‌رسد",
       "translationEn": "seems",
-      "faReading": "seems",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "sایmz",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "But lately her face seems",
         "translationFa": "اما lately her face seems",
         "translationEn": "But lately her face seems"
-      }
+      },
+      "ipa": "/siːmz/"
     },
     {
       "lexemeId": "en:she-s",
       "lemma": "she's",
       "normalizedKey": "she's",
-      "translationFa": "she's",
+      "translationFa": "او است / او دارد (بسته به بافت)",
       "translationEn": "she's",
       "faReading": "she's",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "ترکیب ضمیر و فعل",
+      "partEn": "pronoun + verb contraction",
       "tone": "blue",
       "example": {
         "text": "She's in the Class A Team",
         "translationFa": "She's در Class یک Team",
         "translationEn": "She's in the Class A Team"
-      }
+      },
+      "ipa": "/ʃiz/"
     },
     {
       "lexemeId": "en:since",
       "lemma": "since",
       "normalizedKey": "since",
-      "translationFa": "since",
+      "translationFa": "از وقتی",
       "translationEn": "since",
-      "faReading": "since",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "sاِns",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Been this way since eighteen",
         "translationFa": "بوده این way since eighteen",
         "translationEn": "Been this way since eighteen"
-      }
+      },
+      "ipa": "/sɪns/"
     },
     {
       "lexemeId": "en:sinking",
       "lemma": "sinking",
       "normalizedKey": "sinking",
-      "translationFa": "sinking",
+      "translationFa": "فرورفتن",
       "translationEn": "sinking",
-      "faReading": "sinking",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "sاِنگkاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "Slowly sinking, wasting",
         "translationFa": "آهسته sinking , wasting",
         "translationEn": "Slowly sinking, wasting"
-      }
+      },
+      "ipa": "/sɪŋkɪŋ/"
     },
     {
       "lexemeId": "en:slowly",
@@ -5244,15 +5281,16 @@
       "normalizedKey": "slowly",
       "translationFa": "آهسته",
       "translationEn": "slowly",
-      "faReading": "slowly",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "slاُوlای",
+      "partFa": "قید",
+      "partEn": "adverb",
       "tone": "blue",
       "example": {
         "text": "Slowly sinking, wasting",
         "translationFa": "آهسته sinking , wasting",
         "translationEn": "Slowly sinking, wasting"
-      }
+      },
+      "ipa": "/sloʊliː/"
     },
     {
       "lexemeId": "en:stuck",
@@ -5260,15 +5298,16 @@
       "normalizedKey": "stuck",
       "translationFa": "گیر",
       "translationEn": "stuck",
-      "faReading": "stuck",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "stاَk",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "Stuck in her daydream",
         "translationFa": "گیر در her daydream",
         "translationEn": "Stuck in her daydream"
-      }
+      },
+      "ipa": "/stʌk/"
     },
     {
       "lexemeId": "en:things",
@@ -5276,127 +5315,135 @@
       "normalizedKey": "things",
       "translationFa": "چیزها",
       "translationEn": "things",
-      "faReading": "things",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "ثاِنگz",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "The worst things in life come free to us",
         "translationFa": "worst چیزها در زندگی آمدن free به us",
         "translationEn": "The worst things in life come free to us"
-      }
+      },
+      "ipa": "/θɪŋz/"
     },
     {
       "lexemeId": "en:upper",
       "lemma": "upper",
       "normalizedKey": "upper",
-      "translationFa": "upper",
+      "translationFa": "بالاتر",
       "translationEn": "upper",
-      "faReading": "upper",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اَpاِر",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "'Cause we're just under the upper hand",
         "translationFa": "' Cause ما just under upper hand",
         "translationEn": "'Cause we're just under the upper hand"
-      }
+      },
+      "ipa": "/ʌpɝ/"
     },
     {
       "lexemeId": "en:want",
       "lemma": "want",
       "normalizedKey": "want",
-      "translationFa": "want",
+      "translationFa": "خواستن",
       "translationEn": "want",
-      "faReading": "want",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "wآnt",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "And she don't want to go outside tonight",
         "translationFa": "و she don't want به رفتن بیرون امشب",
         "translationEn": "And she don't want to go outside tonight"
-      }
+      },
+      "ipa": "/wɑːnt/"
     },
     {
       "lexemeId": "en:wasting",
       "lemma": "wasting",
       "normalizedKey": "wasting",
-      "translationFa": "wasting",
+      "translationFa": "تحلیل‌رفتن",
       "translationEn": "wasting",
-      "faReading": "wasting",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "wاِیstاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "Slowly sinking, wasting",
         "translationFa": "آهسته sinking , wasting",
         "translationEn": "Slowly sinking, wasting"
-      }
+      },
+      "ipa": "/weɪstɪŋ/"
     },
     {
       "lexemeId": "en:we-re",
       "lemma": "we're",
       "normalizedKey": "we're",
-      "translationFa": "we're",
+      "translationFa": "ما هستیم",
       "translationEn": "we're",
-      "faReading": "we're",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "wاِر",
+      "partFa": "ترکیب ضمیر و فعل",
+      "partEn": "pronoun + verb contraction",
       "tone": "blue",
       "example": {
         "text": "'Cause we're just under the upper hand",
         "translationFa": "' Cause ما just under upper hand",
         "translationEn": "'Cause we're just under the upper hand"
-      }
+      },
+      "ipa": "/wɝ/"
     },
     {
       "lexemeId": "en:worst",
       "lemma": "worst",
       "normalizedKey": "worst",
-      "translationFa": "worst",
+      "translationFa": "بدترین",
       "translationEn": "worst",
-      "faReading": "worst",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "wاِرst",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "The worst things in life come free to us",
         "translationFa": "worst چیزها در زندگی آمدن free به us",
         "translationEn": "The worst things in life come free to us"
-      }
+      },
+      "ipa": "/wɝst/"
     },
     {
       "lexemeId": "en:cause",
       "lemma": "cause",
       "normalizedKey": "cause",
-      "translationFa": "cause",
+      "translationFa": "چون",
       "translationEn": "cause",
-      "faReading": "cause",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kآz",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "'Cause we're just under the upper hand",
         "translationFa": "' Cause ما just under upper hand",
         "translationEn": "'Cause we're just under the upper hand"
-      }
+      },
+      "ipa": "/kɑːz/"
     },
     {
       "lexemeId": "en:die",
       "lemma": "die",
       "normalizedKey": "die",
-      "translationFa": "die",
+      "translationFa": "مردن",
       "translationEn": "die",
-      "faReading": "die",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "dآی",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "An angel will die",
         "translationFa": "یک angel خواهد die",
         "translationEn": "An angel will die"
-      }
+      },
+      "ipa": "/daɪ/"
     },
     {
       "lexemeId": "en:dry",
@@ -5404,138 +5451,146 @@
       "normalizedKey": "dry",
       "translationFa": "خشک",
       "translationEn": "dry",
-      "faReading": "dry",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "dرآی",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "Dry house, wet clothes",
         "translationFa": "خشک house , wet clothes",
         "translationEn": "Dry house, wet clothes"
-      }
+      },
+      "ipa": "/dɹaɪ/"
     },
     {
       "lexemeId": "en:flies",
       "lemma": "flies",
       "normalizedKey": "flies",
-      "translationFa": "flies",
+      "translationFa": "پرواز می‌کند",
       "translationEn": "flies",
-      "faReading": "flies",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "flآیz",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "And in a pipe she flies to the Motherland",
         "translationFa": "و در یک pipe she flies به Motherland",
         "translationEn": "And in a pipe she flies to the Motherland"
-      }
+      },
+      "ipa": "/flaɪz/"
     },
     {
       "lexemeId": "en:sells",
       "lemma": "sells",
       "normalizedKey": "sells",
-      "translationFa": "sells",
+      "translationFa": "می‌فروشد",
       "translationEn": "sells",
-      "faReading": "sells",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "sاِlz",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Or sells love to another man",
         "translationFa": "یا sells دوست داشتن به دیگر man",
         "translationEn": "Or sells love to another man"
-      }
+      },
+      "ipa": "/sɛlz/"
     },
     {
       "lexemeId": "en:white",
       "lemma": "white",
       "normalizedKey": "white",
-      "translationFa": "white",
+      "translationFa": "سفید",
       "translationEn": "white",
-      "faReading": "white",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "wآیt",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "White lips, pale face",
         "translationFa": "White lips , pale face",
         "translationEn": "White lips, pale face"
-      }
+      },
+      "ipa": "/waɪt/"
     },
     {
       "lexemeId": "en:afloat",
       "lemma": "afloat",
       "normalizedKey": "afloat",
-      "translationFa": "afloat",
+      "translationFa": "روی آب؛ شناور",
       "translationEn": "afloat",
-      "faReading": "afloat",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اَflاُوt",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Tried to swim and stay afloat",
         "translationFa": "تلاش کردم به swim و stay afloat",
         "translationEn": "Tried to swim and stay afloat"
-      }
+      },
+      "ipa": "/ʌfloʊt/"
     },
     {
       "lexemeId": "en:angel",
       "lemma": "angel",
       "normalizedKey": "angel",
-      "translationFa": "angel",
+      "translationFa": "فرشته",
       "translationEn": "angel",
-      "faReading": "angel",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِیnجاَl",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "An angel will die",
         "translationFa": "یک angel خواهد die",
         "translationEn": "An angel will die"
-      }
+      },
+      "ipa": "/eɪndʒʌl/"
     },
     {
       "lexemeId": "en:bank",
       "lemma": "bank",
       "normalizedKey": "bank",
-      "translationFa": "bank",
+      "translationFa": "بانک؛ کناره",
       "translationEn": "bank",
-      "faReading": "bank",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bاَنگk",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Loose change, bank notes",
         "translationFa": "Loose تغییر دادن , bank notes",
         "translationEn": "Loose change, bank notes"
-      }
+      },
+      "ipa": "/bæŋk/"
     },
     {
       "lexemeId": "en:better",
       "lemma": "better",
       "normalizedKey": "better",
-      "translationFa": "better",
+      "translationFa": "بهتر",
       "translationEn": "better",
-      "faReading": "better",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bاِtاِر",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "And hoping for a better life",
         "translationFa": "و hoping برای یک better زندگی",
         "translationEn": "And hoping for a better life"
-      }
+      },
+      "ipa": "/bɛtɝ/"
     }
   ],
   "grammar": [
     {
       "id": "g-ateam",
       "conceptId": "en:main-theme",
-      "tagFa": "معنا و کاربرد",
+      "tagFa": "مضمون و معنا",
       "tagEn": "Meaning & use",
-      "titleFa": "Theme & metaphor",
+      "titleFa": "مضمون و استعاره",
       "titleEn": "Theme and metaphor",
-      "bodyFa": "The song portrays a young woman facing addiction and hardship, encouraging compassion rather than judgment.",
+      "bodyFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "bodyEn": "The song portrays a young woman facing addiction and hardship, encouraging compassion rather than judgment.",
       "example": {
         "text": "White lips, pale face",
@@ -5552,23 +5607,23 @@
         "line-7",
         "line-8"
       ],
-      "takeawayFa": "Theme & metaphor",
+      "takeawayFa": "به مضمون و تصویرهای اصلی ترانه توجه کن.",
       "takeawayEn": "Theme and metaphor",
       "check": {
-        "promptFa": "Theme & metaphor چه نقشی دارد؟",
+        "promptFa": "مضمون اصلی این بخش چیست؟",
         "promptEn": "What role does Theme and metaphor play?",
-        "answerFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر",
+        "answerFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
         "answerEn": "addiction, poverty and compassion"
       }
     },
     {
       "id": "g-phrase",
       "conceptId": "en:key-phrase",
-      "tagFa": "معنا و کاربرد",
+      "tagFa": "عبارت و کاربرد",
       "tagEn": "Meaning & use",
-      "titleFa": "Key phrase",
+      "titleFa": "عبارتِ کلیدی در بافت",
       "titleEn": "Key phrase",
-      "bodyFa": "The phrase “The worst things in life come free to us” is central to this song and repeats its central idea.",
+      "bodyFa": "عبارت «Angels to fly» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود.",
       "bodyEn": "The song’s recurring phrase “The worst things in life come free to us” carries the central idea.",
       "example": {
         "text": "Angels to fly",
@@ -5585,23 +5640,23 @@
         "line-29",
         "line-30"
       ],
-      "takeawayFa": "Key phrase",
+      "takeawayFa": "عبارت را همراه با بافت و ترجیع‌بند یاد بگیر.",
       "takeawayEn": "Key phrase",
       "check": {
-        "promptFa": "Key phrase چه نقشی دارد؟",
+        "promptFa": "برای فهم این عبارت به چه چیزی توجه می‌کنیم؟",
         "promptEn": "What role does Key phrase play?",
-        "answerFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر",
+        "answerFa": "به بافت و مضمون ترانه",
         "answerEn": "addiction, poverty and compassion"
       }
     },
     {
       "id": "g-imagery",
       "conceptId": "en:imagery",
-      "tagFa": "معنا و کاربرد",
+      "tagFa": "تصویرسازی",
       "tagEn": "Meaning & use",
-      "titleFa": "Imagery and mood",
+      "titleFa": "تصویرسازی و حال‌وهوا",
       "titleEn": "Imagery and mood",
-      "bodyFa": "The song builds its mood through concrete images connected to addiction, poverty and compassion.",
+      "bodyFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند.",
       "bodyEn": "Notice how the imagery supports the theme of addiction, poverty and compassion.",
       "example": {
         "text": "And in a pipe we fly to the Motherland",
@@ -5618,12 +5673,12 @@
         "line-70",
         "line-71"
       ],
-      "takeawayFa": "Imagery and mood",
+      "takeawayFa": "تصویرها را به احساس و مضمون پیوند بده.",
       "takeawayEn": "Imagery and mood",
       "check": {
-        "promptFa": "Imagery and mood چه نقشی دارد؟",
+        "promptFa": "تصویرهای ترانه چه چیزی می‌سازند؟",
         "promptEn": "What role does Imagery and mood play?",
-        "answerFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر",
+        "answerFa": "حال‌وهوا و مضمون ترانه",
         "answerEn": "addiction, poverty and compassion"
       }
     }
@@ -5898,12 +5953,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«White lips, pale face» یعنی چه؟",
       "promptEn": "What does “White lips, pale face” mean?",
-      "explanationFa": "این سطر تصویری از اعتیاد، فقر و همدلی با زنی آسیب‌پذیر می‌سازد.",
+      "explanationFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of addiction, poverty and compassion.",
       "options": [
         {
           "id": "o-1",
-          "fa": "White lips , pale face",
+          "fa": "لب‌های سفید، صورتی رنگ‌پریده",
           "en": "White lips, pale face"
         },
         {
@@ -5931,12 +5986,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«But lately her face seems» یعنی چه؟",
       "promptEn": "What does “But lately her face seems” mean?",
-      "explanationFa": "این سطر تصویری از اعتیاد، فقر و همدلی با زنی آسیب‌پذیر می‌سازد.",
+      "explanationFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of addiction, poverty and compassion.",
       "options": [
         {
           "id": "o-1",
-          "fa": "اما lately her face seems",
+          "fa": "اما اخیراً چهره‌اش انگار",
           "en": "But lately her face seems"
         },
         {
@@ -5966,12 +6021,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Angels to fly» یعنی چه؟",
       "promptEn": "What does “Angels to fly” mean?",
-      "explanationFa": "این سطر تصویری از اعتیاد، فقر و همدلی با زنی آسیب‌پذیر می‌سازد.",
+      "explanationFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of addiction, poverty and compassion.",
       "options": [
         {
           "id": "o-1",
-          "fa": "Angels به fly",
+          "fa": "فرشته‌ها پرواز کنند",
           "en": "Angels to fly"
         },
         {
@@ -6000,12 +6055,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Slowly sinking, wasting» یعنی چه؟",
       "promptEn": "What does “Slowly sinking, wasting” mean?",
-      "explanationFa": "این سطر تصویری از اعتیاد، فقر و همدلی با زنی آسیب‌پذیر می‌سازد.",
+      "explanationFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of addiction, poverty and compassion.",
       "options": [
         {
           "id": "o-1",
-          "fa": "آهسته sinking , wasting",
+          "fa": "آرام‌آرام فرومی‌رود و تحلیل می‌رود",
           "en": "Slowly sinking, wasting"
         },
         {
@@ -6034,12 +6089,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Covered in white» یعنی چه؟",
       "promptEn": "What does “Covered in white” mean?",
-      "explanationFa": "این سطر تصویری از اعتیاد، فقر و همدلی با زنی آسیب‌پذیر می‌سازد.",
+      "explanationFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of addiction, poverty and compassion.",
       "options": [
         {
           "id": "o-1",
-          "fa": "Covered در white",
+          "fa": "پوشیده در سپیدی",
           "en": "Covered in white"
         },
         {
@@ -6067,12 +6122,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«They scream» یعنی چه؟",
       "promptEn": "What does “They scream” mean?",
-      "explanationFa": "این سطر تصویری از اعتیاد، فقر و همدلی با زنی آسیب‌پذیر می‌سازد.",
+      "explanationFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of addiction, poverty and compassion.",
       "options": [
         {
           "id": "o-1",
-          "fa": "آن‌ها scream",
+          "fa": "آن‌ها فریاد می‌زنند",
           "en": "They scream"
         },
         {
@@ -6100,12 +6155,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«For angels to die» یعنی چه؟",
       "promptEn": "What does “For angels to die” mean?",
-      "explanationFa": "این سطر تصویری از اعتیاد، فقر و همدلی با زنی آسیب‌پذیر می‌سازد.",
+      "explanationFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of addiction, poverty and compassion.",
       "options": [
         {
           "id": "o-1",
-          "fa": "برای angels به die",
+          "fa": "برای آنکه فرشته‌ها بمیرند",
           "en": "For angels to die"
         },
         {
@@ -6135,7 +6190,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: White lips, + pale face",
+      "explanationFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: White lips, + pale face",
       "lineId": "line-1",
       "chunks": [
@@ -6161,7 +6216,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: She's in the + Class A Team",
+      "explanationFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: She's in the + Class A Team",
       "lineId": "line-8",
       "chunks": [
@@ -6187,7 +6242,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: The worst things + in life come + free to us",
+      "explanationFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: The worst things + in life come + free to us",
       "lineId": "line-15",
       "chunks": [
@@ -6218,7 +6273,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: For angels + to fly",
+      "explanationFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: For angels + to fly",
       "lineId": "line-22",
       "chunks": [
@@ -6244,7 +6299,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Call girl, + no phone",
+      "explanationFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Call girl, + no phone",
       "lineId": "line-29",
       "chunks": [
@@ -6270,7 +6325,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Or sells love + to another man",
+      "explanationFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Or sells love + to another man",
       "lineId": "line-43",
       "chunks": [
@@ -6296,7 +6351,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: This time, we'll + fade out tonight",
+      "explanationFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: This time, we'll + fade out tonight",
       "lineId": "line-50",
       "chunks": [
@@ -6322,7 +6377,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «Light's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “Light's”.",
       "lineId": "line-4",
       "relatedLexemeIds": [
@@ -6340,7 +6395,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «She's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “She's”.",
       "lineId": "line-8",
       "relatedLexemeIds": [
@@ -6358,7 +6413,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «'Cause» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “'Cause”.",
       "lineId": "line-16",
       "relatedLexemeIds": [
@@ -6376,7 +6431,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «It's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “It's”.",
       "lineId": "line-21",
       "relatedLexemeIds": [
@@ -6394,7 +6449,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «She's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “She's”.",
       "lineId": "line-31",
       "relatedLexemeIds": [
@@ -6412,7 +6467,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «'Cause» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “'Cause”.",
       "lineId": "line-39",
       "relatedLexemeIds": [
@@ -6430,7 +6485,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «It's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “It's”.",
       "lineId": "line-44",
       "relatedLexemeIds": [
@@ -6448,7 +6503,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «we'll» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “we'll”.",
       "lineId": "line-50",
       "relatedLexemeIds": [
@@ -6466,7 +6521,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «She's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “She's”.",
       "lineId": "line-53",
       "relatedLexemeIds": [
@@ -6484,7 +6539,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «we're» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “we're”.",
       "lineId": "line-61",
       "relatedLexemeIds": [
@@ -6502,7 +6557,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «It's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “It's”.",
       "lineId": "line-66",
       "relatedLexemeIds": [
@@ -6655,195 +6710,6 @@
                 "translationEn": ""
               }
             ]
-          },
-          {
-            "id": "p1l2",
-            "text": "راوی زنی جوان را می‌بیند که در سرمای خیابان زندگی می‌کند.",
-            "translationFa": "The narrator sees a young woman surviving in the cold.",
-            "translationEn": "The narrator sees a young woman surviving in the cold.",
-            "tokens": [
-              {
-                "surface": "راوی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "زنی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "جوان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌بیند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "که",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "در",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "سرمای",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "خیابان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "زندگی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p1l3",
-            "text": "راوی زنی جوان را می‌بیند که در سرمای خیابان زندگی می‌کند.",
-            "translationFa": "The narrator sees a young woman surviving in the cold.",
-            "translationEn": "The narrator sees a young woman surviving in the cold.",
-            "tokens": [
-              {
-                "surface": "راوی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "زنی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "جوان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌بیند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "که",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "در",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "سرمای",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "خیابان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "زندگی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p1l4",
-            "text": "راوی زنی جوان را می‌بیند که در سرمای خیابان زندگی می‌کند.",
-            "translationFa": "The narrator sees a young woman surviving in the cold.",
-            "translationEn": "The narrator sees a young woman surviving in the cold.",
-            "tokens": [
-              {
-                "surface": "راوی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "زنی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "جوان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌بیند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "که",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "در",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "سرمای",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "خیابان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "زندگی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
           }
         ]
       },
@@ -6852,150 +6718,6 @@
         "lines": [
           {
             "id": "p2l1",
-            "text": "او با اعتیاد، فقر و شب‌های دشوار روبه‌روست.",
-            "translationFa": "She faces addiction, poverty, and difficult nights.",
-            "translationEn": "She faces addiction, poverty, and difficult nights.",
-            "tokens": [
-              {
-                "surface": "او",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "با",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "اعتیاد،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "فقر",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شب‌های",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "دشوار",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "روبه‌روست.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p2l2",
-            "text": "او با اعتیاد، فقر و شب‌های دشوار روبه‌روست.",
-            "translationFa": "She faces addiction, poverty, and difficult nights.",
-            "translationEn": "She faces addiction, poverty, and difficult nights.",
-            "tokens": [
-              {
-                "surface": "او",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "با",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "اعتیاد،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "فقر",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شب‌های",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "دشوار",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "روبه‌روست.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p2l3",
-            "text": "او با اعتیاد، فقر و شب‌های دشوار روبه‌روست.",
-            "translationFa": "She faces addiction, poverty, and difficult nights.",
-            "translationEn": "She faces addiction, poverty, and difficult nights.",
-            "tokens": [
-              {
-                "surface": "او",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "با",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "اعتیاد،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "فقر",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شب‌های",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "دشوار",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "روبه‌روست.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p2l4",
             "text": "او با اعتیاد، فقر و شب‌های دشوار روبه‌روست.",
             "translationFa": "She faces addiction, poverty, and difficult nights.",
             "translationEn": "She faces addiction, poverty, and difficult nights.",
@@ -7109,195 +6831,6 @@
                 "translationEn": ""
               }
             ]
-          },
-          {
-            "id": "p3l2",
-            "text": "دیگران او را قضاوت می‌کنند، اما ترانه از رنج پنهانش می‌گوید.",
-            "translationFa": "Others judge her, but the song reveals her hidden suffering.",
-            "translationEn": "Others judge her, but the song reveals her hidden suffering.",
-            "tokens": [
-              {
-                "surface": "دیگران",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "او",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "قضاوت",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کنند،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "اما",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "ترانه",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "رنج",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "پنهانش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌گوید.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p3l3",
-            "text": "دیگران او را قضاوت می‌کنند، اما ترانه از رنج پنهانش می‌گوید.",
-            "translationFa": "Others judge her, but the song reveals her hidden suffering.",
-            "translationEn": "Others judge her, but the song reveals her hidden suffering.",
-            "tokens": [
-              {
-                "surface": "دیگران",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "او",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "قضاوت",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کنند،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "اما",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "ترانه",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "رنج",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "پنهانش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌گوید.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p3l4",
-            "text": "دیگران او را قضاوت می‌کنند، اما ترانه از رنج پنهانش می‌گوید.",
-            "translationFa": "Others judge her, but the song reveals her hidden suffering.",
-            "translationEn": "Others judge her, but the song reveals her hidden suffering.",
-            "tokens": [
-              {
-                "surface": "دیگران",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "او",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "قضاوت",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کنند،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "اما",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "ترانه",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "رنج",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "پنهانش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌گوید.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
           }
         ]
       },
@@ -7306,195 +6839,6 @@
         "lines": [
           {
             "id": "p4l1",
-            "text": "تصویر فرشته‌ای که توان پرواز ندارد، شکنندگیِ او را نشان می‌دهد.",
-            "translationFa": "The image of an angel unable to fly expresses her vulnerability.",
-            "translationEn": "The image of an angel unable to fly expresses her vulnerability.",
-            "tokens": [
-              {
-                "surface": "تصویر",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "فرشته‌ای",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "که",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "توان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "پرواز",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "ندارد،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شکنندگیِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "او",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نشان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌دهد.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p4l2",
-            "text": "تصویر فرشته‌ای که توان پرواز ندارد، شکنندگیِ او را نشان می‌دهد.",
-            "translationFa": "The image of an angel unable to fly expresses her vulnerability.",
-            "translationEn": "The image of an angel unable to fly expresses her vulnerability.",
-            "tokens": [
-              {
-                "surface": "تصویر",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "فرشته‌ای",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "که",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "توان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "پرواز",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "ندارد،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شکنندگیِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "او",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نشان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌دهد.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p4l3",
-            "text": "تصویر فرشته‌ای که توان پرواز ندارد، شکنندگیِ او را نشان می‌دهد.",
-            "translationFa": "The image of an angel unable to fly expresses her vulnerability.",
-            "translationEn": "The image of an angel unable to fly expresses her vulnerability.",
-            "tokens": [
-              {
-                "surface": "تصویر",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "فرشته‌ای",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "که",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "توان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "پرواز",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "ندارد،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شکنندگیِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "او",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نشان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌دهد.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p4l4",
             "text": "تصویر فرشته‌ای که توان پرواز ندارد، شکنندگیِ او را نشان می‌دهد.",
             "translationFa": "The image of an angel unable to fly expresses her vulnerability.",
             "translationEn": "The image of an angel unable to fly expresses her vulnerability.",
@@ -7643,255 +6987,6 @@
                 "translationEn": ""
               }
             ]
-          },
-          {
-            "id": "p5l2",
-            "text": "ترانه با همدلی، توجه را به شرایطی جلب می‌کند که او را در تنگنا گذاشته‌اند.",
-            "translationFa": "The song invites empathy and attention to the conditions trapping her.",
-            "translationEn": "The song invites empathy and attention to the conditions trapping her.",
-            "tokens": [
-              {
-                "surface": "ترانه",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "با",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "همدلی،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "توجه",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "به",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شرایطی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "جلب",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "که",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "او",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "در",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تنگنا",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "گذاشته‌اند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p5l3",
-            "text": "ترانه با همدلی، توجه را به شرایطی جلب می‌کند که او را در تنگنا گذاشته‌اند.",
-            "translationFa": "The song invites empathy and attention to the conditions trapping her.",
-            "translationEn": "The song invites empathy and attention to the conditions trapping her.",
-            "tokens": [
-              {
-                "surface": "ترانه",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "با",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "همدلی،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "توجه",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "به",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شرایطی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "جلب",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "که",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "او",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "در",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تنگنا",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "گذاشته‌اند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p5l4",
-            "text": "ترانه با همدلی، توجه را به شرایطی جلب می‌کند که او را در تنگنا گذاشته‌اند.",
-            "translationFa": "The song invites empathy and attention to the conditions trapping her.",
-            "translationEn": "The song invites empathy and attention to the conditions trapping her.",
-            "tokens": [
-              {
-                "surface": "ترانه",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "با",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "همدلی،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "توجه",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "به",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شرایطی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "جلب",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "که",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "او",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "در",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تنگنا",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "گذاشته‌اند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
           }
         ]
       }
@@ -7918,7 +7013,7 @@
           "line-7",
           "line-8"
         ],
-        "noteFa": "The song portrays a young woman facing addiction and hardship, encouraging compassion rather than judgment.",
+        "noteFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
         "examples": [
           {
             "text": "White lips, pale face",
@@ -7969,7 +7064,7 @@
             "answer": true
           }
         ],
-        "scriptFa": "The song portrays a young woman facing addiction and hardship, encouraging compassion rather than judgment."
+        "scriptFa": "اعتیاد، فقر و همدلی با زنی آسیب‌پذیر؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد."
       },
       {
         "id": "v2",
@@ -7985,7 +7080,7 @@
           "line-29",
           "line-30"
         ],
-        "noteFa": "The phrase “The worst things in life come free to us” is central to this song and repeats its central idea.",
+        "noteFa": "عبارت «Angels to fly» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود.",
         "examples": [
           {
             "text": "Angels to fly",
@@ -8036,7 +7131,7 @@
             "answer": true
           }
         ],
-        "scriptFa": "The phrase “The worst things in life come free to us” is central to this song and repeats its central idea."
+        "scriptFa": "عبارت «Angels to fly» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود."
       },
       {
         "id": "v3",
@@ -8052,7 +7147,7 @@
           "line-70",
           "line-71"
         ],
-        "noteFa": "The song builds its mood through concrete images connected to addiction, poverty and compassion.",
+        "noteFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند.",
         "examples": [
           {
             "text": "And in a pipe we fly to the Motherland",
@@ -8103,7 +7198,7 @@
             "answer": true
           }
         ],
-        "scriptFa": "The song builds its mood through concrete images connected to addiction, poverty and compassion."
+        "scriptFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند."
       }
     ]
   },

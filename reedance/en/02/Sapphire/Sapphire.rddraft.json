@@ -4755,15 +4755,16 @@
       "normalizedKey": "eyes",
       "translationFa": "چشم‌ها",
       "translationEn": "eyes",
-      "faReading": "eyes",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "آیز",
+      "partFa": "اسم (جمع)",
+      "partEn": "noun (plural)",
+      "tone": "amber",
       "example": {
         "text": "The lights, your face, your eyes",
         "translationFa": "چراغ‌ها , ـت face , ـت چشم‌ها",
         "translationEn": "The lights, your face, your eyes"
-      }
+      },
+      "ipa": "/aɪz/"
     },
     {
       "lexemeId": "en:home",
@@ -4788,15 +4789,16 @@
       "normalizedKey": "light",
       "translationFa": "نور",
       "translationEn": "light",
-      "faReading": "light",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "لایت",
+      "partFa": "اسم / صفت",
+      "partEn": "noun / adjective",
+      "tone": "amber",
       "example": {
         "text": "You colour and fracture the light",
         "translationFa": "تو رنگ و fracture نور",
         "translationEn": "You colour and fracture the light"
-      }
+      },
+      "ipa": "/laɪt/"
     },
     {
       "lexemeId": "en:day",
@@ -4804,15 +4806,16 @@
       "normalizedKey": "day",
       "translationFa": "روز",
       "translationEn": "day",
-      "faReading": "day",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "دِی",
+      "partFa": "اسم",
+      "partEn": "noun",
+      "tone": "amber",
       "example": {
         "text": "When the sun dies, till the day shines",
         "translationFa": "وقتی خورشید dies , till روز درخشیدن",
         "translationEn": "When the sun dies, till the day shines"
-      }
+      },
+      "ipa": "/deɪ/"
     },
     {
       "lexemeId": "en:way",
@@ -4835,7 +4838,7 @@
       "lexemeId": "en:ways",
       "lemma": "ways",
       "normalizedKey": "ways",
-      "translationFa": "راه‌ها (جمع way)",
+      "translationFa": "راه‌ها",
       "translationEn": "ways",
       "ipa": "/weɪz/",
       "faReading": "وِیز",
@@ -4886,7 +4889,7 @@
       "lexemeId": "en:years",
       "lemma": "years",
       "normalizedKey": "years",
-      "translationFa": "سال‌ها (جمع year)",
+      "translationFa": "سال‌ها",
       "translationEn": "years",
       "ipa": "/jɪərz/",
       "faReading": "ییرز",
@@ -4971,7 +4974,7 @@
       "lexemeId": "en:friends",
       "lemma": "friends",
       "normalizedKey": "friends",
-      "translationFa": "دوستان (جمع friend)",
+      "translationFa": "دوستان",
       "translationEn": "friends",
       "ipa": "/frɛndz/",
       "faReading": "فرِندز",
@@ -5039,7 +5042,7 @@
       "lexemeId": "en:hands",
       "lemma": "hands",
       "normalizedKey": "hands",
-      "translationFa": "دست‌ها (جمع hand)",
+      "translationFa": "دست‌ها",
       "translationEn": "hands",
       "ipa": "/hændz/",
       "faReading": "هَندز",
@@ -5124,7 +5127,7 @@
       "lexemeId": "en:arms",
       "lemma": "arms",
       "normalizedKey": "arms",
-      "translationFa": "بازوها (جمع arm)",
+      "translationFa": "بازوها",
       "translationEn": "arms",
       "ipa": "/ɑːrmz/",
       "faReading": "آرمز",
@@ -5211,15 +5214,16 @@
       "normalizedKey": "back",
       "translationFa": "بازگشت",
       "translationEn": "back",
-      "faReading": "back",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "بَک",
+      "partFa": "اسم / قید / فعل",
+      "partEn": "noun / adverb / verb",
+      "tone": "apricot",
       "example": {
         "text": "You carry the world on your back",
         "translationFa": "تو حمل کردن world ادامه ـت بازگشت",
         "translationEn": "You carry the world on your back"
-      }
+      },
+      "ipa": "/bæk/"
     },
     {
       "lexemeId": "en:work",
@@ -5497,145 +5501,154 @@
       "lexemeId": "en:sapphire",
       "lemma": "sapphire",
       "normalizedKey": "sapphire",
-      "translationFa": "sapphire",
+      "translationFa": "یاقوت کبود",
       "translationEn": "sapphire",
-      "faReading": "sapphire",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "sاَfآیاِر",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "Sapphire!",
         "translationFa": "Sapphire !",
         "translationEn": "Sapphire!"
-      }
+      },
+      "ipa": "/sæfaɪɝ/"
     },
     {
       "lexemeId": "en:cham",
       "lemma": "cham",
       "normalizedKey": "cham",
-      "translationFa": "cham",
+      "translationFa": "درخشان (پنجابی)",
       "translationEn": "cham",
-      "faReading": "cham",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "چاَm",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Cham-cham chamke sitare wargi (Sapphire)",
         "translationFa": "Cham - cham chamke sitare wargi ( Sapphire )",
         "translationEn": "Cham-cham chamke sitare wargi (Sapphire)"
-      }
+      },
+      "ipa": "/tʃæm/"
     },
     {
       "lexemeId": "en:you-re",
       "lemma": "you're",
       "normalizedKey": "you're",
-      "translationFa": "you're",
+      "translationFa": "تو هستی / تو داری (بسته به بافت)",
       "translationEn": "you're",
       "faReading": "you're",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "ترکیب ضمیر و فعل",
+      "partEn": "pronoun + verb contraction",
       "tone": "blue",
       "example": {
         "text": "You're glowing",
         "translationFa": "تو glowing",
         "translationEn": "You're glowing"
-      }
+      },
+      "ipa": "/jʊr/"
     },
     {
       "lexemeId": "en:chamke",
       "lemma": "chamke",
       "normalizedKey": "chamke",
-      "translationFa": "chamke",
+      "translationFa": "درخشیدن (پنجابی)",
       "translationEn": "chamke",
       "faReading": "chamke",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Cham-cham chamke sitare wargi (Sapphire)",
         "translationFa": "Cham - cham chamke sitare wargi ( Sapphire )",
         "translationEn": "Cham-cham chamke sitare wargi (Sapphire)"
-      }
+      },
+      "ipa": "/tʃəmkeː/"
     },
     {
       "lexemeId": "en:sitare",
       "lemma": "sitare",
       "normalizedKey": "sitare",
-      "translationFa": "sitare",
+      "translationFa": "ستاره‌ها (پنجابی)",
       "translationEn": "sitare",
       "faReading": "sitare",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Cham-cham chamke sitare wargi (Sapphire)",
         "translationFa": "Cham - cham chamke sitare wargi ( Sapphire )",
         "translationEn": "Cham-cham chamke sitare wargi (Sapphire)"
-      }
+      },
+      "ipa": "/sɪˈtaːreː/"
     },
     {
       "lexemeId": "en:till",
       "lemma": "till",
       "normalizedKey": "till",
-      "translationFa": "till",
+      "translationFa": "تا",
       "translationEn": "till",
-      "faReading": "till",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "tاِl",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "We'll be dancing till the morning, go to bed, we won't sleep",
         "translationFa": "ما بودن رقصیدن till morning , رفتن به bed , ما won't sleep",
         "translationEn": "We'll be dancing till the morning, go to bed, we won't sleep"
-      }
+      },
+      "ipa": "/tɪl/"
     },
     {
       "lexemeId": "en:wargi",
       "lemma": "wargi",
       "normalizedKey": "wargi",
-      "translationFa": "wargi",
+      "translationFa": "مانندِ (پنجابی)",
       "translationEn": "wargi",
       "faReading": "wargi",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Cham-cham chamke sitare wargi (Sapphire)",
         "translationFa": "Cham - cham chamke sitare wargi ( Sapphire )",
         "translationEn": "Cham-cham chamke sitare wargi (Sapphire)"
-      }
+      },
+      "ipa": "/ʋərɡiː/"
     },
     {
       "lexemeId": "en:bed",
       "lemma": "bed",
       "normalizedKey": "bed",
-      "translationFa": "bed",
+      "translationFa": "تخت",
       "translationEn": "bed",
-      "faReading": "bed",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bاِd",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "We'll be dancing till the morning, go to bed, we won't sleep",
         "translationFa": "ما بودن رقصیدن till morning , رفتن به bed , ما won't sleep",
         "translationEn": "We'll be dancing till the morning, go to bed, we won't sleep"
-      }
+      },
+      "ipa": "/bɛd/"
     },
     {
       "lexemeId": "en:body",
       "lemma": "body",
       "normalizedKey": "body",
-      "translationFa": "body",
+      "translationFa": "بدن",
       "translationEn": "body",
-      "faReading": "body",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bآdای",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "Touching on your body while you're pushing on me",
         "translationFa": "Touching ادامه ـت body مدتی تو pushing ادامه me",
         "translationEn": "Touching on your body while you're pushing on me"
-      }
+      },
+      "ipa": "/bɑːdiː/"
     },
     {
       "lexemeId": "en:dancing",
@@ -5643,159 +5656,169 @@
       "normalizedKey": "dancing",
       "translationFa": "رقصیدن",
       "translationEn": "dancing",
-      "faReading": "dancing",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "dاَnsاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "We'll be dancing till the morning, go to bed, we won't sleep",
         "translationFa": "ما بودن رقصیدن till morning , رفتن به bed , ما won't sleep",
         "translationEn": "We'll be dancing till the morning, go to bed, we won't sleep"
-      }
+      },
+      "ipa": "/dænsɪŋ/"
     },
     {
       "lexemeId": "en:don-t",
       "lemma": "don't",
       "normalizedKey": "don't",
-      "translationFa": "don't",
+      "translationFa": "نکن؛ نمی‌ (بسته به بافت)",
       "translationEn": "don't",
       "faReading": "don't",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "فعل کمکی / منفی‌ساز",
+      "partEn": "auxiliary verb / negation",
       "tone": "blue",
       "example": {
         "text": "Don't you end the party, I could do this all week",
         "translationFa": "Don't تو end party , من می‌توانستم انجام دادن این همه week",
         "translationEn": "Don't you end the party, I could do this all week"
-      }
+      },
+      "ipa": "/doʊnt/"
     },
     {
       "lexemeId": "en:end",
       "lemma": "end",
       "normalizedKey": "end",
-      "translationFa": "end",
+      "translationFa": "پایان",
       "translationEn": "end",
-      "faReading": "end",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِnd",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "Don't you end the party, I could do this all week",
         "translationFa": "Don't تو end party , من می‌توانستم انجام دادن این همه week",
         "translationEn": "Don't you end the party, I could do this all week"
-      }
+      },
+      "ipa": "/ɛnd/"
     },
     {
       "lexemeId": "en:morning",
       "lemma": "morning",
       "normalizedKey": "morning",
-      "translationFa": "morning",
+      "translationFa": "صبح",
       "translationEn": "morning",
-      "faReading": "morning",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "mآرnاِنگ",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "We'll be dancing till the morning, go to bed, we won't sleep",
         "translationFa": "ما بودن رقصیدن till morning , رفتن به bed , ما won't sleep",
         "translationEn": "We'll be dancing till the morning, go to bed, we won't sleep"
-      }
+      },
+      "ipa": "/mɔːɹnɪŋ/"
     },
     {
       "lexemeId": "en:party",
       "lemma": "party",
       "normalizedKey": "party",
-      "translationFa": "party",
+      "translationFa": "مهمانی",
       "translationEn": "party",
-      "faReading": "party",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "pآرtای",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "Don't you end the party, I could do this all week",
         "translationFa": "Don't تو end party , من می‌توانستم انجام دادن این همه week",
         "translationEn": "Don't you end the party, I could do this all week"
-      }
+      },
+      "ipa": "/pɑːɹtiː/"
     },
     {
       "lexemeId": "en:pushing",
       "lemma": "pushing",
       "normalizedKey": "pushing",
-      "translationFa": "pushing",
+      "translationFa": "فشارآوردن",
       "translationEn": "pushing",
-      "faReading": "pushing",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "pاُشاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "Touching on your body while you're pushing on me",
         "translationFa": "Touching ادامه ـت body مدتی تو pushing ادامه me",
         "translationEn": "Touching on your body while you're pushing on me"
-      }
+      },
+      "ipa": "/pʊʃɪŋ/"
     },
     {
       "lexemeId": "en:sleep",
       "lemma": "sleep",
       "normalizedKey": "sleep",
-      "translationFa": "sleep",
+      "translationFa": "خوابیدن",
       "translationEn": "sleep",
-      "faReading": "sleep",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "slایp",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "We'll be dancing till the morning, go to bed, we won't sleep",
         "translationFa": "ما بودن رقصیدن till morning , رفتن به bed , ما won't sleep",
         "translationEn": "We'll be dancing till the morning, go to bed, we won't sleep"
-      }
+      },
+      "ipa": "/sliːp/"
     },
     {
       "lexemeId": "en:touching",
       "lemma": "touching",
       "normalizedKey": "touching",
-      "translationFa": "touching",
+      "translationFa": "لمس‌کردن",
       "translationEn": "touching",
-      "faReading": "touching",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "tاَچاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "Touching on your body while you're pushing on me",
         "translationFa": "Touching ادامه ـت body مدتی تو pushing ادامه me",
         "translationEn": "Touching on your body while you're pushing on me"
-      }
+      },
+      "ipa": "/tʌtʃɪŋ/"
     },
     {
       "lexemeId": "en:we-ll",
       "lemma": "we'll",
       "normalizedKey": "we'll",
-      "translationFa": "we'll",
+      "translationFa": "ما خواهیم",
       "translationEn": "we'll",
-      "faReading": "we'll",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "wاِl",
+      "partFa": "ترکیب ضمیر و فعل وجهی",
+      "partEn": "pronoun + modal contraction",
       "tone": "blue",
       "example": {
         "text": "We'll be dancing till the morning, go to bed, we won't sleep",
         "translationFa": "ما بودن رقصیدن till morning , رفتن به bed , ما won't sleep",
         "translationEn": "We'll be dancing till the morning, go to bed, we won't sleep"
-      }
+      },
+      "ipa": "/wɛl/"
     },
     {
       "lexemeId": "en:week",
       "lemma": "week",
       "normalizedKey": "week",
-      "translationFa": "week",
+      "translationFa": "هفته",
       "translationEn": "week",
-      "faReading": "week",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "wایk",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Don't you end the party, I could do this all week",
         "translationFa": "Don't تو end party , من می‌توانستم انجام دادن این همه week",
         "translationEn": "Don't you end the party, I could do this all week"
-      }
+      },
+      "ipa": "/wiːk/"
     },
     {
       "lexemeId": "en:while",
@@ -5803,31 +5826,33 @@
       "normalizedKey": "while",
       "translationFa": "مدتی",
       "translationEn": "while",
-      "faReading": "while",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "wآیl",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Touching on your body while you're pushing on me",
         "translationFa": "Touching ادامه ـت body مدتی تو pushing ادامه me",
         "translationEn": "Touching on your body while you're pushing on me"
-      }
+      },
+      "ipa": "/waɪl/"
     },
     {
       "lexemeId": "en:won-t",
       "lemma": "won't",
       "normalizedKey": "won't",
-      "translationFa": "won't",
+      "translationFa": "نخواهد",
       "translationEn": "won't",
-      "faReading": "won't",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "wاُوnt",
+      "partFa": "فعل کمکی / منفی‌ساز",
+      "partEn": "auxiliary verb / negation",
       "tone": "blue",
       "example": {
         "text": "We'll be dancing till the morning, go to bed, we won't sleep",
         "translationFa": "ما بودن رقصیدن till morning , رفتن به bed , ما won't sleep",
         "translationEn": "We'll be dancing till the morning, go to bed, we won't sleep"
-      }
+      },
+      "ipa": "/woʊnt/"
     },
     {
       "lexemeId": "en:exploding",
@@ -5835,47 +5860,50 @@
       "normalizedKey": "exploding",
       "translationFa": "منفجرشونده",
       "translationEn": "exploding",
-      "faReading": "exploding",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِksplاُوdاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "Exploding like fireworks in the sky",
         "translationFa": "منفجرشونده like fireworks در sky",
         "translationEn": "Exploding like fireworks in the sky"
-      }
+      },
+      "ipa": "/ɪksploʊdɪŋ/"
     },
     {
       "lexemeId": "en:face",
       "lemma": "face",
       "normalizedKey": "face",
-      "translationFa": "face",
+      "translationFa": "چهره",
       "translationEn": "face",
-      "faReading": "face",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fاِیs",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "The lights, your face, your eyes",
         "translationFa": "چراغ‌ها , ـت face , ـت چشم‌ها",
         "translationEn": "The lights, your face, your eyes"
-      }
+      },
+      "ipa": "/feɪs/"
     },
     {
       "lexemeId": "en:fireworks",
       "lemma": "fireworks",
       "normalizedKey": "fireworks",
-      "translationFa": "fireworks",
+      "translationFa": "آتش‌بازی",
       "translationEn": "fireworks",
-      "faReading": "fireworks",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fآیرwاِرks",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "Exploding like fireworks in the sky",
         "translationFa": "منفجرشونده like fireworks در sky",
         "translationEn": "Exploding like fireworks in the sky"
-      }
+      },
+      "ipa": "/faɪɹwɝks/"
     },
     {
       "lexemeId": "en:lights",
@@ -5883,63 +5911,67 @@
       "normalizedKey": "lights",
       "translationFa": "چراغ‌ها",
       "translationEn": "lights",
-      "faReading": "lights",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "lآیts",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "The lights, your face, your eyes",
         "translationFa": "چراغ‌ها , ـت face , ـت چشم‌ها",
         "translationEn": "The lights, your face, your eyes"
-      }
+      },
+      "ipa": "/laɪts/"
     },
     {
       "lexemeId": "en:like",
       "lemma": "like",
       "normalizedKey": "like",
-      "translationFa": "like",
+      "translationFa": "پسندیدن؛ مثل",
       "translationEn": "like",
-      "faReading": "like",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "lآیk",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "Exploding like fireworks in the sky",
         "translationFa": "منفجرشونده like fireworks در sky",
         "translationEn": "Exploding like fireworks in the sky"
-      }
+      },
+      "ipa": "/laɪk/"
     },
     {
       "lexemeId": "en:sky",
       "lemma": "sky",
       "normalizedKey": "sky",
-      "translationFa": "sky",
+      "translationFa": "آسمان",
       "translationEn": "sky",
-      "faReading": "sky",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "skآی",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "Exploding like fireworks in the sky",
         "translationFa": "منفجرشونده like fireworks در sky",
         "translationEn": "Exploding like fireworks in the sky"
-      }
+      },
+      "ipa": "/skaɪ/"
     },
     {
       "lexemeId": "en:glowing",
       "lemma": "glowing",
       "normalizedKey": "glowing",
-      "translationFa": "glowing",
+      "translationFa": "درخشان",
       "translationEn": "glowing",
-      "faReading": "glowing",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "ɡlاُواِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "You're glowing",
         "translationFa": "تو glowing",
         "translationEn": "You're glowing"
-      }
+      },
+      "ipa": "/ɡloʊɪŋ/"
     },
     {
       "lexemeId": "en:look",
@@ -5947,31 +5979,33 @@
       "normalizedKey": "look",
       "translationFa": "به‌نظر رسیدن",
       "translationEn": "look",
-      "faReading": "look",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "lاُk",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "But look at you tonight",
         "translationFa": "اما به‌نظر رسیدن at تو امشب",
         "translationEn": "But look at you tonight"
-      }
+      },
+      "ipa": "/lʊk/"
     },
     {
       "lexemeId": "en:ban",
       "lemma": "ban",
       "normalizedKey": "ban",
-      "translationFa": "ban",
+      "translationFa": "شدن (پنجابی)",
       "translationEn": "ban",
-      "faReading": "ban",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bاَn",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "(Jindri ban jaaye)",
         "translationFa": "( Jindri ban jaaye )",
         "translationEn": "(Jindri ban jaaye)"
-      }
+      },
+      "ipa": "/bæn/"
     },
     {
       "lexemeId": "en:colour",
@@ -5979,47 +6013,50 @@
       "normalizedKey": "colour",
       "translationFa": "رنگ",
       "translationEn": "colour",
-      "faReading": "colour",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kاَlاِر",
+      "partFa": "چندکارکردی",
+      "partEn": "noun/verb",
       "tone": "blue",
       "example": {
         "text": "You colour and fracture the light",
         "translationFa": "تو رنگ و fracture نور",
         "translationEn": "You colour and fracture the light"
-      }
+      },
+      "ipa": "/kʌlɝ/"
     },
     {
       "lexemeId": "en:fracture",
       "lemma": "fracture",
       "normalizedKey": "fracture",
-      "translationFa": "fracture",
+      "translationFa": "شکستن؛ شکستگی",
       "translationEn": "fracture",
-      "faReading": "fracture",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fراَkچاِر",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "You colour and fracture the light",
         "translationFa": "تو رنگ و fracture نور",
         "translationEn": "You colour and fracture the light"
-      }
+      },
+      "ipa": "/fɹæktʃɝ/"
     },
     {
       "lexemeId": "en:jaaye",
       "lemma": "jaaye",
       "normalizedKey": "jaaye",
-      "translationFa": "jaaye",
+      "translationFa": "برود / بشود (پنجابی)",
       "translationEn": "jaaye",
       "faReading": "jaaye",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "(Jindri ban jaaye)",
         "translationFa": "( Jindri ban jaaye )",
         "translationEn": "(Jindri ban jaaye)"
-      }
+      },
+      "ipa": "/dʒaːeː/"
     },
     {
       "lexemeId": "en:know",
@@ -6027,15 +6064,16 @@
       "normalizedKey": "know",
       "translationFa": "دانستن",
       "translationEn": "know",
-      "faReading": "know",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "nاُو",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "And I know that",
         "translationFa": "و من دانستن آن",
         "translationEn": "And I know that"
-      }
+      },
+      "ipa": "/noʊ/"
     },
     {
       "lexemeId": "en:tonight",
@@ -6043,111 +6081,118 @@
       "normalizedKey": "tonight",
       "translationFa": "امشب",
       "translationEn": "tonight",
-      "faReading": "tonight",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "tاَnآیt",
+      "partFa": "قید",
+      "partEn": "adverb",
       "tone": "blue",
       "example": {
         "text": "But look at you tonight",
         "translationFa": "اما به‌نظر رسیدن at تو امشب",
         "translationEn": "But look at you tonight"
-      }
+      },
+      "ipa": "/tʌnaɪt/"
     },
     {
       "lexemeId": "en:ambaraan",
       "lemma": "ambaraan",
       "normalizedKey": "ambaraan",
-      "translationFa": "ambaraan",
+      "translationFa": "آسمان‌ها (پنجابی)",
       "translationEn": "ambaraan",
       "faReading": "ambaraan",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "You're glowing (Ambaraan di tu jhalar paaye)",
         "translationFa": "تو glowing ( Ambaraan di tu jhalar paaye )",
         "translationEn": "You're glowing (Ambaraan di tu jhalar paaye)"
-      }
+      },
+      "ipa": "/əmˈbaːraːn/"
     },
     {
       "lexemeId": "en:anywhere",
       "lemma": "anywhere",
       "normalizedKey": "anywhere",
-      "translationFa": "anywhere",
+      "translationFa": "هرجا",
       "translationEn": "anywhere",
-      "faReading": "anywhere",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِnایwاِر",
+      "partFa": "قید",
+      "partEn": "adverb",
       "tone": "blue",
       "example": {
         "text": "Anywhere, as long as I got you there",
         "translationFa": "Anywhere , یک بلند یک من got تو there",
         "translationEn": "Anywhere, as long as I got you there"
-      }
+      },
+      "ipa": "/ɛniːwɛɹ/"
     },
     {
       "lexemeId": "en:badlaan",
       "lemma": "badlaan",
       "normalizedKey": "badlaan",
-      "translationFa": "badlaan",
+      "translationFa": "ابرها (پنجابی)",
       "translationEn": "badlaan",
       "faReading": "badlaan",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "You colour and fracture the light (Badlaan de latthe suit banaaye)",
         "translationFa": "تو رنگ و fracture نور ( Badlaan de latthe suit banaaye )",
         "translationEn": "You colour and fracture the light (Badlaan de latthe suit banaaye)"
-      }
+      },
+      "ipa": "/bədˈlaːn/"
     },
     {
       "lexemeId": "en:banaaye",
       "lemma": "banaaye",
       "normalizedKey": "banaaye",
-      "translationFa": "banaaye",
+      "translationFa": "ساختن (پنجابی)",
       "translationEn": "banaaye",
       "faReading": "banaaye",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "You colour and fracture the light (Badlaan de latthe suit banaaye)",
         "translationFa": "تو رنگ و fracture نور ( Badlaan de latthe suit banaaye )",
         "translationEn": "You colour and fracture the light (Badlaan de latthe suit banaaye)"
-      }
+      },
+      "ipa": "/bəˈnaːeː/"
     },
     {
       "lexemeId": "en:bloom",
       "lemma": "bloom",
       "normalizedKey": "bloom",
-      "translationFa": "bloom",
+      "translationFa": "شکفتن",
       "translationEn": "bloom",
-      "faReading": "bloom",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "blاوm",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "You are my spring flower, watching you bloom, wow",
         "translationFa": "تو هستند ـم spring flower , watching تو bloom , wow",
         "translationEn": "You are my spring flower, watching you bloom, wow"
-      }
+      },
+      "ipa": "/bluːm/"
     },
     {
       "lexemeId": "en:can-t",
       "lemma": "can't",
       "normalizedKey": "can't",
-      "translationFa": "can't",
+      "translationFa": "نمی‌توانم",
       "translationEn": "can't",
-      "faReading": "can't",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kاَnt",
+      "partFa": "فعل کمکی / منفی‌ساز",
+      "partEn": "auxiliary verb / negation",
       "tone": "blue",
       "example": {
         "text": "You can't help but shine",
         "translationFa": "تو can't کمک کردن اما درخشیدن",
         "translationEn": "You can't help but shine"
-      }
+      },
+      "ipa": "/kænt/"
     },
     {
       "lexemeId": "en:carry",
@@ -6155,170 +6200,180 @@
       "normalizedKey": "carry",
       "translationFa": "حمل کردن",
       "translationEn": "carry",
-      "faReading": "carry",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kاَرای",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "You carry the world on your back",
         "translationFa": "تو حمل کردن world ادامه ـت بازگشت",
         "translationEn": "You carry the world on your back"
-      }
+      },
+      "ipa": "/kæɹiː/"
     },
     {
       "lexemeId": "en:chaandni",
       "lemma": "chaandni",
       "normalizedKey": "chaandni",
-      "translationFa": "chaandni",
+      "translationFa": "مهتاب (پنجابی)",
       "translationEn": "chaandni",
       "faReading": "chaandni",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "(Chaandni cham-cham chamkaaye) You're glowing",
         "translationFa": "( Chaandni cham - cham chamkaaye ) تو glowing",
         "translationEn": "(Chaandni cham-cham chamkaaye) You're glowing"
-      }
+      },
+      "ipa": "/tʃaːndniː/"
     },
     {
       "lexemeId": "en:chamkaaye",
       "lemma": "chamkaaye",
       "normalizedKey": "chamkaaye",
-      "translationFa": "chamkaaye",
+      "translationFa": "درخشاندن (پنجابی)",
       "translationEn": "chamkaaye",
       "faReading": "chamkaaye",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "(Chaandni cham-cham chamkaaye) You're glowing",
         "translationFa": "( Chaandni cham - cham chamkaaye ) تو glowing",
         "translationEn": "(Chaandni cham-cham chamkaaye) You're glowing"
-      }
+      },
+      "ipa": "/tʃəmˈkaːeː/"
     },
     {
       "lexemeId": "en:chhadaaye",
       "lemma": "chhadaaye",
       "normalizedKey": "chhadaaye",
-      "translationFa": "chhadaaye",
+      "translationFa": "پاشیدن؛ افشاندن (پنجابی)",
       "translationEn": "chhadaaye",
       "faReading": "chhadaaye",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "But look at you tonight (Kiranan nu rang-roop chhadaaye)",
         "translationFa": "اما به‌نظر رسیدن at تو امشب ( Kiranan nu rang - roop chhadaaye )",
         "translationEn": "But look at you tonight (Kiranan nu rang-roop chhadaaye)"
-      }
+      },
+      "ipa": "/tʃʰəˈdaːeː/"
     },
     {
       "lexemeId": "en:dhanak",
       "lemma": "dhanak",
       "normalizedKey": "dhanak",
-      "translationFa": "dhanak",
+      "translationFa": "رنگین‌کمان (پنجابی)",
       "translationEn": "dhanak",
       "faReading": "dhanak",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Ungla'ch paake tu dhanak phirdi",
         "translationFa": "Ungla'ch paake tu dhanak phirdi",
         "translationEn": "Ungla'ch paake tu dhanak phirdi"
-      }
+      },
+      "ipa": "/d̪ʰənək/"
     },
     {
       "lexemeId": "en:dies",
       "lemma": "dies",
       "normalizedKey": "dies",
-      "translationFa": "dies",
+      "translationFa": "مردنها",
       "translationEn": "dies",
-      "faReading": "dies",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "dآیz",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "When the sun dies, till the day shines",
         "translationFa": "وقتی خورشید dies , till روز درخشیدن",
         "translationEn": "When the sun dies, till the day shines"
-      }
+      },
+      "ipa": "/daɪz/"
     },
     {
       "lexemeId": "en:disappear",
       "lemma": "disappear",
       "normalizedKey": "disappear",
-      "translationFa": "disappear",
+      "translationFa": "ناپدیدشدن",
       "translationEn": "disappear",
-      "faReading": "disappear",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "dاِsاَpاِر",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "You know, the truth is we could disappear",
         "translationFa": "تو دانستن , truth است ما می‌توانستم disappear",
         "translationEn": "You know, the truth is we could disappear"
-      }
+      },
+      "ipa": "/dɪsʌpɪɹ/"
     },
     {
       "lexemeId": "en:enough",
       "lemma": "enough",
       "normalizedKey": "enough",
-      "translationFa": "enough",
+      "translationFa": "کافی",
       "translationEn": "enough",
-      "faReading": "enough",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِnاَf",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "When I'm with you, there's not enough time",
         "translationFa": "وقتی من با تو , there's نه enough زمان",
         "translationEn": "When I'm with you, there's not enough time"
-      }
+      },
+      "ipa": "/ɪnʌf/"
     },
     {
       "lexemeId": "en:feet",
       "lemma": "feet",
       "normalizedKey": "feet",
-      "translationFa": "feet",
+      "translationFa": "پاها",
       "translationEn": "feet",
-      "faReading": "feet",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fایt",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "Into our hearts and pulled us to our feet now",
         "translationFa": "Into our قلب و کشیدن us به our feet حالا",
         "translationEn": "Into our hearts and pulled us to our feet now"
-      }
+      },
+      "ipa": "/fiːt/"
     },
     {
       "lexemeId": "en:flower",
       "lemma": "flower",
       "normalizedKey": "flower",
-      "translationFa": "flower",
+      "translationFa": "گل",
       "translationEn": "flower",
-      "faReading": "flower",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "flاَواِر",
+      "partFa": "چندکارکردی",
+      "partEn": "noun/verb (agent/comparative)",
       "tone": "blue",
       "example": {
         "text": "You are my spring flower, watching you bloom, wow",
         "translationFa": "تو هستند ـم spring flower , watching تو bloom , wow",
         "translationEn": "You are my spring flower, watching you bloom, wow"
-      }
+      },
+      "ipa": "/flaʊɝ/"
     }
   ],
   "grammar": [
     {
       "id": "g-sapphire",
       "conceptId": "en:main-theme",
-      "tagFa": "معنا و کاربرد",
+      "tagFa": "مضمون و معنا",
       "tagEn": "Meaning & use",
-      "titleFa": "Theme & metaphor",
+      "titleFa": "مضمون و استعاره",
       "titleEn": "Theme and metaphor",
-      "bodyFa": "The beloved is compared to a sapphire and fireworks, with dance and colour expressing admiration.",
+      "bodyFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "bodyEn": "The beloved is compared to a sapphire and fireworks, with dance and colour expressing admiration.",
       "example": {
         "text": "You're glowing",
@@ -6335,23 +6390,23 @@
         "line-7",
         "line-8"
       ],
-      "takeawayFa": "Theme & metaphor",
+      "takeawayFa": "به مضمون و تصویرهای اصلی ترانه توجه کن.",
       "takeawayEn": "Theme and metaphor",
       "check": {
-        "promptFa": "Theme & metaphor چه نقشی دارد؟",
+        "promptFa": "مضمون اصلی این بخش چیست؟",
         "promptEn": "What role does Theme and metaphor play?",
-        "answerFa": "تحسینِ محبوب و جشنِ عاشقانه",
+        "answerFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
         "answerEn": "admiration and celebration"
       }
     },
     {
       "id": "g-phrase",
       "conceptId": "en:key-phrase",
-      "tagFa": "معنا و کاربرد",
+      "tagFa": "عبارت و کاربرد",
       "tagEn": "Meaning & use",
-      "titleFa": "Key phrase",
+      "titleFa": "عبارتِ کلیدی در بافت",
       "titleEn": "Key phrase",
-      "bodyFa": "The phrase “Sapphire!” is central to this song and repeats its central idea.",
+      "bodyFa": "عبارت «Anywhere, as long as I got you there» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود.",
       "bodyEn": "The song’s recurring phrase “Sapphire!” carries the central idea.",
       "example": {
         "text": "Anywhere, as long as I got you there",
@@ -6368,23 +6423,23 @@
         "line-27",
         "line-28"
       ],
-      "takeawayFa": "Key phrase",
+      "takeawayFa": "عبارت را همراه با بافت و ترجیع‌بند یاد بگیر.",
       "takeawayEn": "Key phrase",
       "check": {
-        "promptFa": "Key phrase چه نقشی دارد؟",
+        "promptFa": "برای فهم این عبارت به چه چیزی توجه می‌کنیم؟",
         "promptEn": "What role does Key phrase play?",
-        "answerFa": "تحسینِ محبوب و جشنِ عاشقانه",
+        "answerFa": "به بافت و مضمون ترانه",
         "answerEn": "admiration and celebration"
       }
     },
     {
       "id": "g-imagery",
       "conceptId": "en:imagery",
-      "tagFa": "معنا و کاربرد",
+      "tagFa": "تصویرسازی",
       "tagEn": "Meaning & use",
-      "titleFa": "Imagery and mood",
+      "titleFa": "تصویرسازی و حال‌وهوا",
       "titleEn": "Imagery and mood",
-      "bodyFa": "The song builds its mood through concrete images connected to admiration and celebration.",
+      "bodyFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند.",
       "bodyEn": "Notice how the imagery supports the theme of admiration and celebration.",
       "example": {
         "text": "Cham-cham chamke sitare wargi (Sapphire)",
@@ -6401,12 +6456,12 @@
         "line-62",
         "line-63"
       ],
-      "takeawayFa": "Imagery and mood",
+      "takeawayFa": "تصویرها را به احساس و مضمون پیوند بده.",
       "takeawayEn": "Imagery and mood",
       "check": {
-        "promptFa": "Imagery and mood چه نقشی دارد؟",
+        "promptFa": "تصویرهای ترانه چه چیزی می‌سازند؟",
         "promptEn": "What role does Imagery and mood play?",
-        "answerFa": "تحسینِ محبوب و جشنِ عاشقانه",
+        "answerFa": "حال‌وهوا و مضمون ترانه",
         "answerEn": "admiration and celebration"
       }
     }
@@ -6673,12 +6728,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«You're glowing» یعنی چه؟",
       "promptEn": "What does “You're glowing” mean?",
-      "explanationFa": "این سطر تصویری از تحسینِ محبوب و جشنِ عاشقانه می‌سازد.",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of admiration and celebration.",
       "options": [
         {
           "id": "o-1",
-          "fa": "تو glowing",
+          "fa": "داری می‌درخشی",
           "en": "You're glowing"
         },
         {
@@ -6706,12 +6761,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Touching on your body while you're pushing on me» یعنی چه؟",
       "promptEn": "What does “Touching on your body while you're pushing on me” mean?",
-      "explanationFa": "این سطر تصویری از تحسینِ محبوب و جشنِ عاشقانه می‌سازد.",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of admiration and celebration.",
       "options": [
         {
           "id": "o-1",
-          "fa": "Touching ادامه ـت body مدتی تو pushing ادامه me",
+          "fa": "بدنت را لمس می‌کنم و تو به من نزدیک می‌شوی",
           "en": "Touching on your body while you're pushing on me"
         },
         {
@@ -6741,12 +6796,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Anywhere, as long as I got you there» یعنی چه؟",
       "promptEn": "What does “Anywhere, as long as I got you there” mean?",
-      "explanationFa": "این سطر تصویری از تحسینِ محبوب و جشنِ عاشقانه می‌سازد.",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of admiration and celebration.",
       "options": [
         {
           "id": "o-1",
-          "fa": "Anywhere , یک بلند یک من got تو there",
+          "fa": "هرجا، تا وقتی تو را کنارم داشته باشم",
           "en": "Anywhere, as long as I got you there"
         },
         {
@@ -6776,12 +6831,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«We'll be dancing till the morning, go to bed, we won't sleep» یعنی چه؟",
       "promptEn": "What does “We'll be dancing till the morning, go to bed, we won't sleep” mean?",
-      "explanationFa": "این سطر تصویری از تحسینِ محبوب و جشنِ عاشقانه می‌سازد.",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of admiration and celebration.",
       "options": [
         {
           "id": "o-1",
-          "fa": "ما بودن رقصیدن till morning , رفتن به bed , ما won't sleep",
+          "fa": "تا صبح می‌رقصیم؛ به تخت می‌رویم اما نمی‌خوابیم",
           "en": "We'll be dancing till the morning, go to bed, we won't sleep"
         },
         {
@@ -6811,12 +6866,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«You colour and fracture the light (Badlaan de latthe suit banaaye)» یعنی چه؟",
       "promptEn": "What does “You colour and fracture the light (Badlaan de latthe suit banaaye)” mean?",
-      "explanationFa": "این سطر تصویری از تحسینِ محبوب و جشنِ عاشقانه می‌سازد.",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of admiration and celebration.",
       "options": [
         {
           "id": "o-1",
-          "fa": "تو رنگ و fracture نور ( Badlaan de latthe suit banaaye )",
+          "fa": "به نور رنگ می‌دهی و آن را می‌شکنی (از ابرها لباسی می‌دوزی)",
           "en": "You colour and fracture the light (Badlaan de latthe suit banaaye)"
         },
         {
@@ -6846,12 +6901,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Cham-cham chamke sitare wargi (Sapphire)» یعنی چه؟",
       "promptEn": "What does “Cham-cham chamke sitare wargi (Sapphire)” mean?",
-      "explanationFa": "این سطر تصویری از تحسینِ محبوب و جشنِ عاشقانه می‌سازد.",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of admiration and celebration.",
       "options": [
         {
           "id": "o-1",
-          "fa": "Cham - cham chamke sitare wargi ( Sapphire )",
+          "fa": "مثل ستاره‌ای درخشان و چشم‌نواز (سفایر)",
           "en": "Cham-cham chamke sitare wargi (Sapphire)"
         },
         {
@@ -6881,12 +6936,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Sapphire!» یعنی چه؟",
       "promptEn": "What does “Sapphire!” mean?",
-      "explanationFa": "این سطر تصویری از تحسینِ محبوب و جشنِ عاشقانه می‌سازد.",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of admiration and celebration.",
       "options": [
         {
           "id": "o-1",
-          "fa": "Sapphire !",
+          "fa": "سفایر!",
           "en": "Sapphire!"
         },
         {
@@ -6913,7 +6968,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Exploding like fireworks + in the sky",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Exploding like fireworks + in the sky",
       "lineId": "line-8",
       "chunks": [
@@ -6939,7 +6994,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Don't you end the + party, I could + do this all week",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Don't you end the + party, I could + do this all week",
       "lineId": "line-15",
       "chunks": [
@@ -6970,7 +7025,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: When the sun dies, + till the day shines",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: When the sun dies, + till the day shines",
       "lineId": "line-22",
       "chunks": [
@@ -6996,7 +7051,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Touching on your + body while you're + pushing on me",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Touching on your + body while you're + pushing on me",
       "lineId": "line-29",
       "chunks": [
@@ -7027,7 +7082,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Cham-cham chamke + sitare wargi (Sapphire)",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Cham-cham chamke + sitare wargi (Sapphire)",
       "lineId": "line-36",
       "chunks": [
@@ -7053,7 +7108,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: But look at + you tonight (Kiranan + nu rang-roop chhadaaye)",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: But look at + you tonight (Kiranan + nu rang-roop chhadaaye)",
       "lineId": "line-43",
       "chunks": [
@@ -7084,7 +7139,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Don't you end the + party, I could + do this all week",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Don't you end the + party, I could + do this all week",
       "lineId": "line-50",
       "chunks": [
@@ -7115,7 +7170,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Touching on your body + while you're pushing on + me (The lights, + your face, your eyes)",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Touching on your body + while you're pushing on + me (The lights, + your face, your eyes)",
       "lineId": "line-57",
       "chunks": [
@@ -7151,7 +7206,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «You're» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “You're”.",
       "lineId": "line-1",
       "relatedLexemeIds": [
@@ -7169,7 +7224,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «you're» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “you're”.",
       "lineId": "line-10",
       "relatedLexemeIds": [
@@ -7187,7 +7242,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «We'll» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “We'll”.",
       "lineId": "line-12",
       "relatedLexemeIds": [
@@ -7205,7 +7260,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «you're» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “you're”.",
       "lineId": "line-14",
       "relatedLexemeIds": [
@@ -7223,7 +7278,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «We'll» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “We'll”.",
       "lineId": "line-16",
       "relatedLexemeIds": [
@@ -7241,7 +7296,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «there's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “there's”.",
       "lineId": "line-23",
       "relatedLexemeIds": [
@@ -7259,7 +7314,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «you're» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “you're”.",
       "lineId": "line-29",
       "relatedLexemeIds": [
@@ -7277,7 +7332,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «We'll» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “We'll”.",
       "lineId": "line-31",
       "relatedLexemeIds": [
@@ -7295,7 +7350,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «you're» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “you're”.",
       "lineId": "line-33",
       "relatedLexemeIds": [
@@ -7313,7 +7368,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «We'll» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “We'll”.",
       "lineId": "line-35",
       "relatedLexemeIds": [
@@ -7331,7 +7386,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «You're» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “You're”.",
       "lineId": "line-38",
       "relatedLexemeIds": [
@@ -7349,7 +7404,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «You're» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “You're”.",
       "lineId": "line-41",
       "relatedLexemeIds": [
@@ -7367,7 +7422,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «you're» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “you're”.",
       "lineId": "line-49",
       "relatedLexemeIds": [
@@ -7385,7 +7440,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «We'll» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “We'll”.",
       "lineId": "line-51",
       "relatedLexemeIds": [
@@ -7403,7 +7458,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «you're» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “you're”.",
       "lineId": "line-53",
       "relatedLexemeIds": [
@@ -7421,7 +7476,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «We'll» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “We'll”.",
       "lineId": "line-55",
       "relatedLexemeIds": [
@@ -7439,7 +7494,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «you're» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “you're”.",
       "lineId": "line-57",
       "relatedLexemeIds": [
@@ -7457,7 +7512,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «We'll» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “We'll”.",
       "lineId": "line-59",
       "relatedLexemeIds": [
@@ -7600,165 +7655,6 @@
                 "translationEn": ""
               }
             ]
-          },
-          {
-            "id": "p1l2",
-            "text": "محبوبِ راوی نور را می‌شکند و در تاریکی می‌درخشد.",
-            "translationFa": "The beloved fractures the light and glows in the darkness.",
-            "translationEn": "The beloved fractures the light and glows in the darkness.",
-            "tokens": [
-              {
-                "surface": "محبوبِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "راوی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نور",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌شکند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "در",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تاریکی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌درخشد.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p1l3",
-            "text": "محبوبِ راوی نور را می‌شکند و در تاریکی می‌درخشد.",
-            "translationFa": "The beloved fractures the light and glows in the darkness.",
-            "translationEn": "The beloved fractures the light and glows in the darkness.",
-            "tokens": [
-              {
-                "surface": "محبوبِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "راوی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نور",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌شکند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "در",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تاریکی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌درخشد.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p1l4",
-            "text": "محبوبِ راوی نور را می‌شکند و در تاریکی می‌درخشد.",
-            "translationFa": "The beloved fractures the light and glows in the darkness.",
-            "translationEn": "The beloved fractures the light and glows in the darkness.",
-            "tokens": [
-              {
-                "surface": "محبوبِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "راوی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نور",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌شکند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "در",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تاریکی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌درخشد.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
           }
         ]
       },
@@ -7767,150 +7663,6 @@
         "lines": [
           {
             "id": "p2l1",
-            "text": "چشم‌ها و چهره‌اش مثل آتش‌بازی در آسمان می‌درخشند.",
-            "translationFa": "Their eyes and face shine like fireworks in the sky.",
-            "translationEn": "Their eyes and face shine like fireworks in the sky.",
-            "tokens": [
-              {
-                "surface": "چشم‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "چهره‌اش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "مثل",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "آتش‌بازی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "در",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "آسمان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌درخشند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p2l2",
-            "text": "چشم‌ها و چهره‌اش مثل آتش‌بازی در آسمان می‌درخشند.",
-            "translationFa": "Their eyes and face shine like fireworks in the sky.",
-            "translationEn": "Their eyes and face shine like fireworks in the sky.",
-            "tokens": [
-              {
-                "surface": "چشم‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "چهره‌اش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "مثل",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "آتش‌بازی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "در",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "آسمان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌درخشند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p2l3",
-            "text": "چشم‌ها و چهره‌اش مثل آتش‌بازی در آسمان می‌درخشند.",
-            "translationFa": "Their eyes and face shine like fireworks in the sky.",
-            "translationEn": "Their eyes and face shine like fireworks in the sky.",
-            "tokens": [
-              {
-                "surface": "چشم‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "چهره‌اش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "مثل",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "آتش‌بازی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "در",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "آسمان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌درخشند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p2l4",
             "text": "چشم‌ها و چهره‌اش مثل آتش‌بازی در آسمان می‌درخشند.",
             "translationFa": "Their eyes and face shine like fireworks in the sky.",
             "translationEn": "Their eyes and face shine like fireworks in the sky.",
@@ -8014,165 +7766,6 @@
                 "translationEn": ""
               }
             ]
-          },
-          {
-            "id": "p3l2",
-            "text": "آن‌ها تمام شب می‌رقصند و نمی‌خواهند مهمانی تمام شود.",
-            "translationFa": "They dance all night and do not want the party to end.",
-            "translationEn": "They dance all night and do not want the party to end.",
-            "tokens": [
-              {
-                "surface": "آن‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تمام",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شب",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌رقصند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نمی‌خواهند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "مهمانی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تمام",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شود.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p3l3",
-            "text": "آن‌ها تمام شب می‌رقصند و نمی‌خواهند مهمانی تمام شود.",
-            "translationFa": "They dance all night and do not want the party to end.",
-            "translationEn": "They dance all night and do not want the party to end.",
-            "tokens": [
-              {
-                "surface": "آن‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تمام",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شب",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌رقصند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نمی‌خواهند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "مهمانی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تمام",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شود.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p3l4",
-            "text": "آن‌ها تمام شب می‌رقصند و نمی‌خواهند مهمانی تمام شود.",
-            "translationFa": "They dance all night and do not want the party to end.",
-            "translationEn": "They dance all night and do not want the party to end.",
-            "tokens": [
-              {
-                "surface": "آن‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تمام",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شب",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌رقصند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نمی‌خواهند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "مهمانی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تمام",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شود.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
           }
         ]
       },
@@ -8181,165 +7774,6 @@
         "lines": [
           {
             "id": "p4l1",
-            "text": "راوی می‌گوید می‌توانند هرجا بروند، اگر کنار هم باشند.",
-            "translationFa": "The narrator says they can disappear anywhere as long as they are together.",
-            "translationEn": "The narrator says they can disappear anywhere as long as they are together.",
-            "tokens": [
-              {
-                "surface": "راوی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌گوید",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌توانند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "هرجا",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بروند،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "اگر",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کنار",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "هم",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "باشند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p4l2",
-            "text": "راوی می‌گوید می‌توانند هرجا بروند، اگر کنار هم باشند.",
-            "translationFa": "The narrator says they can disappear anywhere as long as they are together.",
-            "translationEn": "The narrator says they can disappear anywhere as long as they are together.",
-            "tokens": [
-              {
-                "surface": "راوی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌گوید",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌توانند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "هرجا",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بروند،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "اگر",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کنار",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "هم",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "باشند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p4l3",
-            "text": "راوی می‌گوید می‌توانند هرجا بروند، اگر کنار هم باشند.",
-            "translationFa": "The narrator says they can disappear anywhere as long as they are together.",
-            "translationEn": "The narrator says they can disappear anywhere as long as they are together.",
-            "tokens": [
-              {
-                "surface": "راوی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌گوید",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌توانند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "هرجا",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بروند،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "اگر",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کنار",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "هم",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "باشند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p4l4",
             "text": "راوی می‌گوید می‌توانند هرجا بروند، اگر کنار هم باشند.",
             "translationFa": "The narrator says they can disappear anywhere as long as they are together.",
             "translationEn": "The narrator says they can disappear anywhere as long as they are together.",
@@ -8453,180 +7887,6 @@
                 "translationEn": ""
               }
             ]
-          },
-          {
-            "id": "p5l2",
-            "text": "سَفایر، سنگی آبی و درخشان، نامی برای زیباییِ محبوب می‌شود.",
-            "translationFa": "Sapphire, a brilliant blue gemstone, becomes an image for the beloved’s beauty.",
-            "translationEn": "Sapphire, a brilliant blue gemstone, becomes an image for the beloved’s beauty.",
-            "tokens": [
-              {
-                "surface": "سَفایر،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "سنگی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "آبی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "درخشان،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نامی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "برای",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "زیباییِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "محبوب",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌شود.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p5l3",
-            "text": "سَفایر، سنگی آبی و درخشان، نامی برای زیباییِ محبوب می‌شود.",
-            "translationFa": "Sapphire, a brilliant blue gemstone, becomes an image for the beloved’s beauty.",
-            "translationEn": "Sapphire, a brilliant blue gemstone, becomes an image for the beloved’s beauty.",
-            "tokens": [
-              {
-                "surface": "سَفایر،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "سنگی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "آبی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "درخشان،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نامی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "برای",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "زیباییِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "محبوب",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌شود.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p5l4",
-            "text": "سَفایر، سنگی آبی و درخشان، نامی برای زیباییِ محبوب می‌شود.",
-            "translationFa": "Sapphire, a brilliant blue gemstone, becomes an image for the beloved’s beauty.",
-            "translationEn": "Sapphire, a brilliant blue gemstone, becomes an image for the beloved’s beauty.",
-            "tokens": [
-              {
-                "surface": "سَفایر،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "سنگی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "آبی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "درخشان،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نامی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "برای",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "زیباییِ",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "محبوب",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌شود.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
           }
         ]
       }
@@ -8653,7 +7913,7 @@
           "line-7",
           "line-8"
         ],
-        "noteFa": "The beloved is compared to a sapphire and fireworks, with dance and colour expressing admiration.",
+        "noteFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
         "examples": [
           {
             "text": "You're glowing",
@@ -8704,7 +7964,7 @@
             "answer": true
           }
         ],
-        "scriptFa": "The beloved is compared to a sapphire and fireworks, with dance and colour expressing admiration."
+        "scriptFa": "تحسینِ محبوب و جشنِ عاشقانه؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد."
       },
       {
         "id": "v2",
@@ -8720,7 +7980,7 @@
           "line-27",
           "line-28"
         ],
-        "noteFa": "The phrase “Sapphire!” is central to this song and repeats its central idea.",
+        "noteFa": "عبارت «Anywhere, as long as I got you there» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود.",
         "examples": [
           {
             "text": "Anywhere, as long as I got you there",
@@ -8771,7 +8031,7 @@
             "answer": true
           }
         ],
-        "scriptFa": "The phrase “Sapphire!” is central to this song and repeats its central idea."
+        "scriptFa": "عبارت «Anywhere, as long as I got you there» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود."
       },
       {
         "id": "v3",
@@ -8787,7 +8047,7 @@
           "line-62",
           "line-63"
         ],
-        "noteFa": "The song builds its mood through concrete images connected to admiration and celebration.",
+        "noteFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند.",
         "examples": [
           {
             "text": "Cham-cham chamke sitare wargi (Sapphire)",
@@ -8838,7 +8098,7 @@
             "answer": true
           }
         ],
-        "scriptFa": "The song builds its mood through concrete images connected to admiration and celebration."
+        "scriptFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند."
       }
     ]
   },

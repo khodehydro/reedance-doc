@@ -3855,7 +3855,7 @@
       "lexemeId": "en:eyes",
       "lemma": "eyes",
       "normalizedKey": "eyes",
-      "translationFa": "چشم‌ها (جمع eye)",
+      "translationFa": "چشم‌ها",
       "translationEn": "eyes",
       "ipa": "/aɪz/",
       "faReading": "آیز",
@@ -3940,7 +3940,7 @@
       "lexemeId": "en:ways",
       "lemma": "ways",
       "normalizedKey": "ways",
-      "translationFa": "راه‌ها (جمع way)",
+      "translationFa": "راه‌ها",
       "translationEn": "ways",
       "ipa": "/weɪz/",
       "faReading": "وِیز",
@@ -3991,7 +3991,7 @@
       "lexemeId": "en:years",
       "lemma": "years",
       "normalizedKey": "years",
-      "translationFa": "سال‌ها (جمع year)",
+      "translationFa": "سال‌ها",
       "translationEn": "years",
       "ipa": "/jɪərz/",
       "faReading": "ییرز",
@@ -4076,7 +4076,7 @@
       "lexemeId": "en:friends",
       "lemma": "friends",
       "normalizedKey": "friends",
-      "translationFa": "دوستان (جمع friend)",
+      "translationFa": "دوستان",
       "translationEn": "friends",
       "ipa": "/frɛndz/",
       "faReading": "فرِندز",
@@ -4144,7 +4144,7 @@
       "lexemeId": "en:hands",
       "lemma": "hands",
       "normalizedKey": "hands",
-      "translationFa": "دست‌ها (جمع hand)",
+      "translationFa": "دست‌ها",
       "translationEn": "hands",
       "ipa": "/hændz/",
       "faReading": "هَندز",
@@ -4229,7 +4229,7 @@
       "lexemeId": "en:arms",
       "lemma": "arms",
       "normalizedKey": "arms",
-      "translationFa": "بازوها (جمع arm)",
+      "translationFa": "بازوها",
       "translationEn": "arms",
       "ipa": "/ɑːrmz/",
       "faReading": "آرمز",
@@ -6617,13 +6617,13 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«When I was six years old, I broke my leg» یعنی چه؟",
       "promptEn": "What does “When I was six years old, I broke my leg” mean?",
-      "explanationFa": "شروعِ خودزندگی‌نامه‌وار ترانه.",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "The song opens with a childhood memory.",
       "options": [
         {
           "id": "o-1",
           "fa": "وقتی ۶ ساله بودم، پام رو شکستم",
-          "en": "When I was six, I broke my leg"
+          "en": "When I was six years old, I broke my leg"
         },
         {
           "id": "o-2",
@@ -6652,12 +6652,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«I was younger then, take me back to when I» یعنی چه؟",
       "promptEn": "What does “I was younger then, take me back to when I” mean?",
-      "explanationFa": "تمِ نوستالژی و بازگشت به گذشته.",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "The nostalgia theme — wanting to return to the past.",
       "options": [
         {
           "id": "o-1",
-          "fa": "اون موقع جوون‌تر بودم، ببرم برگردون به وقتی که",
+          "fa": "اون موقع‌ها جوون‌تر بودم، ببرم برگردون به وقتی که",
           "en": "I was younger then, take me back to when I"
         },
         {
@@ -6687,12 +6687,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Made friends and lost them through the years» یعنی چه؟",
       "promptEn": "What does “Made friends and lost them through the years” mean?",
-      "explanationFa": "دوستی‌های دوران کودکی که رفته‌ان.",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "Childhood friendships now gone.",
       "options": [
         {
           "id": "o-1",
-          "fa": "دوست پیدا کردم و در این سال‌ها گم‌شون کردم",
+          "fa": "دوست پیدا کردم و تو این سال‌ها گم‌شون کردم",
           "en": "Made friends and lost them through the years"
         },
         {
@@ -6722,13 +6722,13 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«I can't wait to go home» یعنی چه؟",
       "promptEn": "What does “I can't wait to go home” mean?",
-      "explanationFa": "قلابِ تکرارشوندهٔ ترانه.",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "The song's repeated hook.",
       "options": [
         {
           "id": "o-1",
-          "fa": "نمی‌تونم صبر کنم برای برگشتن به خونه",
-          "en": "I can't wait to go home"
+          "fa": "می‌دونم بزرگ شدم، ولی نمی‌تونم صبر کنم برای برگشتن به خونه",
+          "en": "I know I've grown, but I can't wait to go home"
         },
         {
           "id": "o-2",
@@ -6757,7 +6757,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Driving at 90 down those country lanes» یعنی چه؟",
       "promptEn": "What does “Driving at 90 down those country lanes” mean?",
-      "explanationFa": "تصویرِ رانندگی به سمت زادگاه.",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "Driving toward hometown imagery.",
       "options": [
         {
@@ -6792,7 +6792,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«And I miss the way you make me feel, and it's real» یعنی چه؟",
       "promptEn": "What does “And I miss the way you make me feel, and it's real” mean?",
-      "explanationFa": "حسِ دلتنگی برای حسِ خوبِ گذشته.",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "Longing for a genuine past feeling.",
       "options": [
         {
@@ -6827,12 +6827,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«When we watched the sunset over the castle on the hill» یعنی چه؟",
       "promptEn": "What does “When we watched the sunset over the castle on the hill” mean?",
-      "explanationFa": "تصویرِ نمادینِ قلعه.",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "The symbolic castle image.",
       "options": [
         {
           "id": "o-1",
-          "fa": "وقتی غروب رو روی قلعهٔ توی تپه تماشا کردیم",
+          "fa": "وقتی غروب رو روی قلعهٔ توی تپه نگاه کردیم",
           "en": "When we watched the sunset over the castle on the hill"
         },
         {
@@ -6862,7 +6862,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Had my first kiss on a Friday night» یعنی چه؟",
       "promptEn": "What does “Had my first kiss on a Friday night” mean?",
-      "explanationFa": "خاطرهٔ نوجوانی.",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "A teenage memory.",
       "options": [
         {
@@ -6897,7 +6897,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«We'd buy cheap spirits and drink them straight» یعنی چه؟",
       "promptEn": "What does “We'd buy cheap spirits and drink them straight” mean?",
-      "explanationFa": "رفتارهای دوران نوجوانی.",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "Teenage behaviour.",
       "options": [
         {
@@ -6932,7 +6932,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«One's brother overdosed» یعنی چه؟",
       "promptEn": "What does “One's brother overdosed” mean?",
-      "explanationFa": "سرنوشتِ تلخِ یکی از دوست‌ها.",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "A friend's tragic fate.",
       "options": [
         {
@@ -6966,7 +6966,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«These people raised me» یعنی چه؟",
       "promptEn": "What does “These people raised me” mean?",
-      "explanationFa": "قهرمانانِ واقعیِ زندگی‌اش.",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "The real heroes of his life.",
       "options": [
         {
@@ -7000,7 +7000,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«I still remember these old country lanes» یعنی چه؟",
       "promptEn": "What does “I still remember these old country lanes” mean?",
-      "explanationFa": "نوستالژی در انتهای ترانه.",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "Nostalgia at the song's close.",
       "options": [
         {
@@ -7035,7 +7035,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«When we did not know the answers» یعنی چه؟",
       "promptEn": "What does “When we did not know the answers” mean?",
-      "explanationFa": "بی‌خبریِ شیرینِ دوران جوونی.",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "The sweet ignorance of youth.",
       "options": [
         {
@@ -7070,7 +7070,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Over the castle on the hill (hill)» یعنی چه؟",
       "promptEn": "What does “Over the castle on the hill (hill)” mean?",
-      "explanationFa": "هم‌خوانی (hook) با تکرارِ کلمهٔ hill.",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "The hook, repeating 'hill'.",
       "options": [
         {
@@ -7105,7 +7105,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: When I was + six years old, I + broke my leg",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "Correct order: When I was + six years old, I + broke my leg",
       "lineId": "line-1",
       "chunks": [
@@ -7136,7 +7136,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Made friends and lost + them through the years",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "Correct order: Made friends and lost + them through the years",
       "lineId": "line-6",
       "chunks": [
@@ -7162,7 +7162,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Singing to + Tiny Dancer",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "Correct order: Singing to + Tiny Dancer",
       "lineId": "line-11",
       "chunks": [
@@ -7188,7 +7188,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Getting drunk + with my friends",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "Correct order: Getting drunk + with my friends",
       "lineId": "line-16",
       "chunks": [
@@ -7214,7 +7214,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: We'd buy cheap spirits + and drink them straight",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "Correct order: We'd buy cheap spirits + and drink them straight",
       "lineId": "line-21",
       "chunks": [
@@ -7240,7 +7240,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Singing to + Tiny Dancer",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "Correct order: Singing to + Tiny Dancer",
       "lineId": "line-26",
       "chunks": [
@@ -7266,7 +7266,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: One friend left + to sell clothes",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "Correct order: One friend left + to sell clothes",
       "lineId": "line-31",
       "chunks": [
@@ -7292,7 +7292,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: One's just barely + getting by, but",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "Correct order: One's just barely + getting by, but",
       "lineId": "line-36",
       "chunks": [
@@ -7318,7 +7318,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: When we did not + know the answers",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "Correct order: When we did not + know the answers",
       "lineId": "line-41",
       "chunks": [
@@ -7344,7 +7344,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «I've» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "The sung text uses the spoken form “I've”.",
       "lineId": "line-7",
       "relatedLexemeIds": [
@@ -7362,7 +7362,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «I've» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "The sung text uses the spoken form “I've”.",
       "lineId": "line-8",
       "relatedLexemeIds": [
@@ -7380,7 +7380,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «it's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "The sung text uses the spoken form “it's”.",
       "lineId": "line-12",
       "relatedLexemeIds": [
@@ -7398,7 +7398,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «we've» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "The sung text uses the spoken form “we've”.",
       "lineId": "line-23",
       "relatedLexemeIds": [
@@ -7416,7 +7416,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «it's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "The sung text uses the spoken form “it's”.",
       "lineId": "line-27",
       "relatedLexemeIds": [
@@ -7434,7 +7434,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «One's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "The sung text uses the spoken form “One's”.",
       "lineId": "line-34",
       "relatedLexemeIds": [
@@ -7452,7 +7452,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «One's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "The sung text uses the spoken form “One's”.",
       "lineId": "line-35",
       "relatedLexemeIds": [
@@ -7470,7 +7470,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «One's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "The sung text uses the spoken form “One's”.",
       "lineId": "line-36",
       "relatedLexemeIds": [
@@ -7488,7 +7488,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «it's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "قلعهٔ روی تپه اشاره به قلعهٔ فرامینگهام (Framlingham) توی سافک داره — زادگاه اد شیرن. استعاره‌ای از خونه و ریشه‌ست، نه فقط یک بنای تاریخی.",
       "explanationEn": "The sung text uses the spoken form “it's”.",
       "lineId": "line-42",
       "relatedLexemeIds": [

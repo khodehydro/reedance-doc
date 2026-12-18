@@ -3079,15 +3079,16 @@
       "normalizedKey": "down",
       "translationFa": "پایین",
       "translationEn": "down",
-      "faReading": "down",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "داون",
+      "partFa": "قید / حرف اضافه",
+      "partEn": "adverb / preposition",
+      "tone": "apricot",
       "example": {
         "text": "It's almost over, don't look down",
         "translationFa": "آن almost تمام‌شده/روی , don't به‌نظر رسیدن پایین",
         "translationEn": "It's almost over, don't look down"
-      }
+      },
+      "ipa": "/daʊn/"
     },
     {
       "lexemeId": "en:out",
@@ -3231,15 +3232,16 @@
       "normalizedKey": "love",
       "translationFa": "دوست داشتن",
       "translationEn": "love",
-      "faReading": "love",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "لاو",
+      "partFa": "اسم / فعل",
+      "partEn": "noun / verb",
+      "tone": "rose",
       "example": {
         "text": "Of all the love and what it cost?",
         "translationFa": "از همه دوست داشتن و چه آن cost ?",
         "translationEn": "Of all the love and what it cost?"
-      }
+      },
+      "ipa": "/lʌv/"
     },
     {
       "lexemeId": "en:heart",
@@ -3262,7 +3264,7 @@
       "lexemeId": "en:eyes",
       "lemma": "eyes",
       "normalizedKey": "eyes",
-      "translationFa": "چشم‌ها (جمع eye)",
+      "translationFa": "چشم‌ها",
       "translationEn": "eyes",
       "ipa": "/aɪz/",
       "faReading": "آیز",
@@ -3347,7 +3349,7 @@
       "lexemeId": "en:ways",
       "lemma": "ways",
       "normalizedKey": "ways",
-      "translationFa": "راه‌ها (جمع way)",
+      "translationFa": "راه‌ها",
       "translationEn": "ways",
       "ipa": "/weɪz/",
       "faReading": "وِیز",
@@ -3398,7 +3400,7 @@
       "lexemeId": "en:years",
       "lemma": "years",
       "normalizedKey": "years",
-      "translationFa": "سال‌ها (جمع year)",
+      "translationFa": "سال‌ها",
       "translationEn": "years",
       "ipa": "/jɪərz/",
       "faReading": "ییرز",
@@ -3483,7 +3485,7 @@
       "lexemeId": "en:friends",
       "lemma": "friends",
       "normalizedKey": "friends",
-      "translationFa": "دوستان (جمع friend)",
+      "translationFa": "دوستان",
       "translationEn": "friends",
       "ipa": "/frɛndz/",
       "faReading": "فرِندز",
@@ -3551,7 +3553,7 @@
       "lexemeId": "en:hands",
       "lemma": "hands",
       "normalizedKey": "hands",
-      "translationFa": "دست‌ها (جمع hand)",
+      "translationFa": "دست‌ها",
       "translationEn": "hands",
       "ipa": "/hændz/",
       "faReading": "هَندز",
@@ -3621,21 +3623,22 @@
       "normalizedKey": "take",
       "translationFa": "گرفتن",
       "translationEn": "take",
-      "faReading": "take",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "تِیک",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "To take a breath and take a pause",
         "translationFa": "به گرفتن یک breath و گرفتن یک pause",
         "translationEn": "To take a breath and take a pause"
-      }
+      },
+      "ipa": "/teɪk/"
     },
     {
       "lexemeId": "en:arms",
       "lemma": "arms",
       "normalizedKey": "arms",
-      "translationFa": "بازوها (جمع arm)",
+      "translationFa": "بازوها",
       "translationEn": "arms",
       "ipa": "/ɑːrmz/",
       "faReading": "آرمز",
@@ -3873,17 +3876,18 @@
       "lexemeId": "en:make",
       "lemma": "make",
       "normalizedKey": "make",
-      "translationFa": "make",
+      "translationFa": "ساختن، کردن",
       "translationEn": "make",
-      "faReading": "make",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "مِیک",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "And I don't know how to make it stop",
         "translationFa": "و من don't دانستن چطور به make آن stop",
         "translationEn": "And I don't know how to make it stop"
-      }
+      },
+      "ipa": "/meɪk/"
     },
     {
       "lexemeId": "en:hope",
@@ -4008,49 +4012,52 @@
       "lexemeId": "en:don-t",
       "lemma": "don't",
       "normalizedKey": "don't",
-      "translationFa": "don't",
+      "translationFa": "نکن؛ نمی‌ (بسته به بافت)",
       "translationEn": "don't",
       "faReading": "don't",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "فعل کمکی / منفی‌ساز",
+      "partEn": "auxiliary verb / negation",
       "tone": "blue",
       "example": {
         "text": "It's almost over, don't look down",
         "translationFa": "آن almost تمام‌شده/روی , don't به‌نظر رسیدن پایین",
         "translationEn": "It's almost over, don't look down"
-      }
+      },
+      "ipa": "/doʊnt/"
     },
     {
       "lexemeId": "en:almost",
       "lemma": "almost",
       "normalizedKey": "almost",
-      "translationFa": "almost",
+      "translationFa": "تقریباً",
       "translationEn": "almost",
-      "faReading": "almost",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "آlmاُوst",
+      "partFa": "قید",
+      "partEn": "adverb",
       "tone": "blue",
       "example": {
         "text": "It's almost over, don't look down",
         "translationFa": "آن almost تمام‌شده/روی , don't به‌نظر رسیدن پایین",
         "translationEn": "It's almost over, don't look down"
-      }
+      },
+      "ipa": "/ɔːlmoʊst/"
     },
     {
       "lexemeId": "en:it-s",
       "lemma": "it's",
       "normalizedKey": "it's",
-      "translationFa": "it's",
+      "translationFa": "آن است",
       "translationEn": "it's",
-      "faReading": "it's",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِts",
+      "partFa": "ترکیب ضمیر و فعل",
+      "partEn": "pronoun + verb contraction",
       "tone": "blue",
       "example": {
         "text": "It's almost over, don't look down",
         "translationFa": "آن almost تمام‌شده/روی , don't به‌نظر رسیدن پایین",
         "translationEn": "It's almost over, don't look down"
-      }
+      },
+      "ipa": "/ɪts/"
     },
     {
       "lexemeId": "en:look",
@@ -4058,15 +4065,16 @@
       "normalizedKey": "look",
       "translationFa": "به‌نظر رسیدن",
       "translationEn": "look",
-      "faReading": "look",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "lاُk",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "It's almost over, don't look down",
         "translationFa": "آن almost تمام‌شده/روی , don't به‌نظر رسیدن پایین",
         "translationEn": "It's almost over, don't look down"
-      }
+      },
+      "ipa": "/lʊk/"
     },
     {
       "lexemeId": "en:away",
@@ -4074,15 +4082,16 @@
       "normalizedKey": "away",
       "translationFa": "دور",
       "translationEn": "away",
-      "faReading": "away",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اَwاِی",
+      "partFa": "قید",
+      "partEn": "adverb",
       "tone": "blue",
       "example": {
         "text": "Let it fade away",
         "translationFa": "اجازه دادن آن محو شدن دور",
         "translationEn": "Let it fade away"
-      }
+      },
+      "ipa": "/ʌweɪ/"
     },
     {
       "lexemeId": "en:fade",
@@ -4090,15 +4099,16 @@
       "normalizedKey": "fade",
       "translationFa": "محو شدن",
       "translationEn": "fade",
-      "faReading": "fade",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fاِیd",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Let it fade away",
         "translationFa": "اجازه دادن آن محو شدن دور",
         "translationEn": "Let it fade away"
-      }
+      },
+      "ipa": "/feɪd/"
     },
     {
       "lexemeId": "en:nothing",
@@ -4106,47 +4116,50 @@
       "normalizedKey": "nothing",
       "translationFa": "هیچ‌چیز",
       "translationEn": "nothing",
-      "faReading": "nothing",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "nاَثاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "Will it get better? There's nothing left",
         "translationFa": "خواهد آن get better ? There's هیچ‌چیز ترک کرد",
         "translationEn": "Will it get better? There's nothing left"
-      }
+      },
+      "ipa": "/nʌθɪŋ/"
     },
     {
       "lexemeId": "en:we-re",
       "lemma": "we're",
       "normalizedKey": "we're",
-      "translationFa": "we're",
+      "translationFa": "ما هستیم",
       "translationEn": "we're",
-      "faReading": "we're",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "wاِر",
+      "partFa": "ترکیب ضمیر و فعل",
+      "partEn": "pronoun + verb contraction",
       "tone": "blue",
       "example": {
         "text": "We're unfolding, holding on now",
         "translationFa": "ما unfolding , نگه داشتن ادامه حالا",
         "translationEn": "We're unfolding, holding on now"
-      }
+      },
+      "ipa": "/wɝ/"
     },
     {
       "lexemeId": "en:get",
       "lemma": "get",
       "normalizedKey": "get",
-      "translationFa": "get",
+      "translationFa": "گرفتن؛ شدن",
       "translationEn": "get",
-      "faReading": "get",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "ɡاِt",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "Did we get the message, mm-mm",
         "translationFa": "کرد ما get پیام , mm - mm",
         "translationEn": "Did we get the message, mm-mm"
-      }
+      },
+      "ipa": "/ɡɛt/"
     },
     {
       "lexemeId": "en:lost",
@@ -4154,31 +4167,33 @@
       "normalizedKey": "lost",
       "translationFa": "گم‌شده",
       "translationEn": "lost",
-      "faReading": "lost",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "lآst",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Of all we had and all we lost?",
         "translationFa": "از همه ما داشت و همه ما گم‌شده ?",
         "translationEn": "Of all we had and all we lost?"
-      }
+      },
+      "ipa": "/lɔːst/"
     },
     {
       "lexemeId": "en:better",
       "lemma": "better",
       "normalizedKey": "better",
-      "translationFa": "better",
+      "translationFa": "بهتر",
       "translationEn": "better",
-      "faReading": "better",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bاِtاِر",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "Will it get better? There's nothing left",
         "translationFa": "خواهد آن get better ? There's هیچ‌چیز ترک کرد",
         "translationEn": "Will it get better? There's nothing left"
-      }
+      },
+      "ipa": "/bɛtɝ/"
     },
     {
       "lexemeId": "en:feel",
@@ -4186,15 +4201,16 @@
       "normalizedKey": "feel",
       "translationFa": "احساس کردن",
       "translationEn": "feel",
-      "faReading": "feel",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fایl",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "'Til we feel nothing",
         "translationFa": "' Til ما احساس کردن هیچ‌چیز",
         "translationEn": "'Til we feel nothing"
-      }
+      },
+      "ipa": "/fiːl/"
     },
     {
       "lexemeId": "en:fell",
@@ -4202,15 +4218,16 @@
       "normalizedKey": "fell",
       "translationFa": "افتاد",
       "translationEn": "fell",
-      "faReading": "fell",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fاِl",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Used to be Heaven, lost grip, then fell",
         "translationFa": "عادت داشت به بودن Heaven , گم‌شده grip , then افتاد",
         "translationEn": "Used to be Heaven, lost grip, then fell"
-      }
+      },
+      "ipa": "/fɛl/"
     },
     {
       "lexemeId": "en:forever",
@@ -4218,63 +4235,67 @@
       "normalizedKey": "forever",
       "translationFa": "همیشه",
       "translationEn": "forever",
-      "faReading": "forever",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fاِراِvاِر",
+      "partFa": "قید",
+      "partEn": "adverb",
       "tone": "blue",
       "example": {
         "text": "It was forever, so what is next?",
         "translationFa": "آن بود همیشه , so چه است next ?",
         "translationEn": "It was forever, so what is next?"
-      }
+      },
+      "ipa": "/fɝɛvɝ/"
     },
     {
       "lexemeId": "en:grip",
       "lemma": "grip",
       "normalizedKey": "grip",
-      "translationFa": "grip",
+      "translationFa": "چنگ؛ گرفتن محکم",
       "translationEn": "grip",
-      "faReading": "grip",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "ɡراِp",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Used to be Heaven, lost grip, then fell",
         "translationFa": "عادت داشت به بودن Heaven , گم‌شده grip , then افتاد",
         "translationEn": "Used to be Heaven, lost grip, then fell"
-      }
+      },
+      "ipa": "/ɡɹɪp/"
     },
     {
       "lexemeId": "en:ground",
       "lemma": "ground",
       "normalizedKey": "ground",
-      "translationFa": "ground",
+      "translationFa": "زمین",
       "translationEn": "ground",
-      "faReading": "ground",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "ɡراَوnd",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "Now we're speeding to the ground",
         "translationFa": "حالا ما speeding به ground",
         "translationEn": "Now we're speeding to the ground"
-      }
+      },
+      "ipa": "/ɡɹaʊnd/"
     },
     {
       "lexemeId": "en:heaven",
       "lemma": "heaven",
       "normalizedKey": "heaven",
-      "translationFa": "heaven",
+      "translationFa": "بهشت",
       "translationEn": "heaven",
-      "faReading": "heaven",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "hاِvاَn",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "Used to be Heaven, lost grip, then fell",
         "translationFa": "عادت داشت به بودن Heaven , گم‌شده grip , then افتاد",
         "translationEn": "Used to be Heaven, lost grip, then fell"
-      }
+      },
+      "ipa": "/hɛvʌn/"
     },
     {
       "lexemeId": "en:left",
@@ -4282,79 +4303,84 @@
       "normalizedKey": "left",
       "translationFa": "ترک کرد",
       "translationEn": "left",
-      "faReading": "left",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "lاِft",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Will it get better? There's nothing left",
         "translationFa": "خواهد آن get better ? There's هیچ‌چیز ترک کرد",
         "translationEn": "Will it get better? There's nothing left"
-      }
+      },
+      "ipa": "/lɛft/"
     },
     {
       "lexemeId": "en:next",
       "lemma": "next",
       "normalizedKey": "next",
-      "translationFa": "next",
+      "translationFa": "بعدی؛ کنار",
       "translationEn": "next",
-      "faReading": "next",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "nاِkst",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "It was forever, so what is next?",
         "translationFa": "آن بود همیشه , so چه است next ?",
         "translationEn": "It was forever, so what is next?"
-      }
+      },
+      "ipa": "/nɛkst/"
     },
     {
       "lexemeId": "en:speeding",
       "lemma": "speeding",
       "normalizedKey": "speeding",
-      "translationFa": "speeding",
+      "translationFa": "شتاب‌گرفتن",
       "translationEn": "speeding",
-      "faReading": "speeding",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "spایdاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "Now we're speeding to the ground",
         "translationFa": "حالا ما speeding به ground",
         "translationEn": "Now we're speeding to the ground"
-      }
+      },
+      "ipa": "/spiːdɪŋ/"
     },
     {
       "lexemeId": "en:there-s",
       "lemma": "there's",
       "normalizedKey": "there's",
-      "translationFa": "there's",
+      "translationFa": "وجود دارد",
       "translationEn": "there's",
       "faReading": "there's",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "ترکیب ضمیر و فعل",
+      "partEn": "pronoun + verb contraction",
       "tone": "blue",
       "example": {
         "text": "Will it get better? There's nothing left",
         "translationFa": "خواهد آن get better ? There's هیچ‌چیز ترک کرد",
         "translationEn": "Will it get better? There's nothing left"
-      }
+      },
+      "ipa": "/ðɛrz/"
     },
     {
       "lexemeId": "en:til",
       "lemma": "til",
       "normalizedKey": "til",
-      "translationFa": "til",
+      "translationFa": "تا",
       "translationEn": "til",
-      "faReading": "til",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "tاِl",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "'Til we feel nothing",
         "translationFa": "' Til ما احساس کردن هیچ‌چیز",
         "translationEn": "'Til we feel nothing"
-      }
+      },
+      "ipa": "/tɪl/"
     },
     {
       "lexemeId": "en:used",
@@ -4362,175 +4388,186 @@
       "normalizedKey": "used",
       "translationFa": "عادت داشت",
       "translationEn": "used",
-      "faReading": "used",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "یاوzd",
+      "partFa": "چندکارکردی",
+      "partEn": "verb (past)/adjective",
       "tone": "blue",
       "example": {
         "text": "Used to be Heaven, lost grip, then fell",
         "translationFa": "عادت داشت به بودن Heaven , گم‌شده grip , then افتاد",
         "translationEn": "Used to be Heaven, lost grip, then fell"
-      }
+      },
+      "ipa": "/juːzd/"
     },
     {
       "lexemeId": "en:breath",
       "lemma": "breath",
       "normalizedKey": "breath",
-      "translationFa": "breath",
+      "translationFa": "نفس",
       "translationEn": "breath",
-      "faReading": "breath",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bراِث",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "To take a breath and take a pause",
         "translationFa": "به گرفتن یک breath و گرفتن یک pause",
         "translationEn": "To take a breath and take a pause"
-      }
+      },
+      "ipa": "/bɹɛθ/"
     },
     {
       "lexemeId": "en:broken",
       "lemma": "broken",
       "normalizedKey": "broken",
-      "translationFa": "broken",
+      "translationFa": "شکسته",
       "translationEn": "broken",
-      "faReading": "broken",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bراُوkاَn",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "The smell of roses, broken glass",
         "translationFa": "smell از roses , broken glass",
         "translationEn": "The smell of roses, broken glass"
-      }
+      },
+      "ipa": "/bɹoʊkʌn/"
     },
     {
       "lexemeId": "en:burning",
       "lemma": "burning",
       "normalizedKey": "burning",
-      "translationFa": "burning",
+      "translationFa": "در حال سوختن",
       "translationEn": "burning",
-      "faReading": "burning",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bاِرnاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "Turning pages, burning out now",
         "translationFa": "Turning pages , burning بیرون حالا",
         "translationEn": "Turning pages, burning out now"
-      }
+      },
+      "ipa": "/bɝnɪŋ/"
     },
     {
       "lexemeId": "en:calm",
       "lemma": "calm",
       "normalizedKey": "calm",
-      "translationFa": "calm",
+      "translationFa": "آرامش؛ آرام",
       "translationEn": "calm",
-      "faReading": "calm",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kآm",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "To turn this storm into a calm",
         "translationFa": "به turn این storm into یک calm",
         "translationEn": "To turn this storm into a calm"
-      }
+      },
+      "ipa": "/kɑːm/"
     },
     {
       "lexemeId": "en:cost",
       "lemma": "cost",
       "normalizedKey": "cost",
-      "translationFa": "cost",
+      "translationFa": "هزینه",
       "translationEn": "cost",
-      "faReading": "cost",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kآst",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Of all the love and what it cost?",
         "translationFa": "از همه دوست داشتن و چه آن cost ?",
         "translationEn": "Of all the love and what it cost?"
-      }
+      },
+      "ipa": "/kɑːst/"
     },
     {
       "lexemeId": "en:different",
       "lemma": "different",
       "normalizedKey": "different",
-      "translationFa": "different",
+      "translationFa": "متفاوت",
       "translationEn": "different",
-      "faReading": "different",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "dاِfاِراَnt",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "Write a different ending now",
         "translationFa": "Write یک different ending حالا",
         "translationEn": "Write a different ending now"
-      }
+      },
+      "ipa": "/dɪfɝʌnt/"
     },
     {
       "lexemeId": "en:dust",
       "lemma": "dust",
       "normalizedKey": "dust",
-      "translationFa": "dust",
+      "translationFa": "غبار",
       "translationEn": "dust",
-      "faReading": "dust",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "dاَst",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "We're imploding into dust",
         "translationFa": "ما imploding into dust",
         "translationEn": "We're imploding into dust"
-      }
+      },
+      "ipa": "/dʌst/"
     },
     {
       "lexemeId": "en:ending",
       "lemma": "ending",
       "normalizedKey": "ending",
-      "translationFa": "ending",
+      "translationFa": "پایان",
       "translationEn": "ending",
-      "faReading": "ending",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِndاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "Write a different ending now",
         "translationFa": "Write یک different ending حالا",
         "translationEn": "Write a different ending now"
-      }
+      },
+      "ipa": "/ɛndɪŋ/"
     },
     {
       "lexemeId": "en:give",
       "lemma": "give",
       "normalizedKey": "give",
-      "translationFa": "give",
+      "translationFa": "دادن",
       "translationEn": "give",
-      "faReading": "give",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "ɡاِv",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "Give ourselves a second now",
         "translationFa": "Give ourselves یک second حالا",
         "translationEn": "Give ourselves a second now"
-      }
+      },
+      "ipa": "/ɡɪv/"
     },
     {
       "lexemeId": "en:glass",
       "lemma": "glass",
       "normalizedKey": "glass",
-      "translationFa": "glass",
+      "translationFa": "لیوان؛ شیشه",
       "translationEn": "glass",
-      "faReading": "glass",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "ɡlاَs",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "The smell of roses, broken glass",
         "translationFa": "smell از roses , broken glass",
         "translationEn": "The smell of roses, broken glass"
-      }
+      },
+      "ipa": "/ɡlæs/"
     },
     {
       "lexemeId": "en:holding",
@@ -4538,31 +4575,33 @@
       "normalizedKey": "holding",
       "translationFa": "نگه داشتن",
       "translationEn": "holding",
-      "faReading": "holding",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "hاُوldاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "We're unfolding, holding on now",
         "translationFa": "ما unfolding , نگه داشتن ادامه حالا",
         "translationEn": "We're unfolding, holding on now"
-      }
+      },
+      "ipa": "/hoʊldɪŋ/"
     },
     {
       "lexemeId": "en:imploding",
       "lemma": "imploding",
       "normalizedKey": "imploding",
-      "translationFa": "imploding",
+      "translationFa": "فروپاشیدن",
       "translationEn": "imploding",
-      "faReading": "imploding",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِmplاُوdاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "We're imploding into dust",
         "translationFa": "ما imploding into dust",
         "translationEn": "We're imploding into dust"
-      }
+      },
+      "ipa": "/ɪmploʊdɪŋ/"
     },
     {
       "lexemeId": "en:know",
@@ -4570,15 +4609,16 @@
       "normalizedKey": "know",
       "translationFa": "دانستن",
       "translationEn": "know",
-      "faReading": "know",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "nاُو",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "And I don't know how to make it stop",
         "translationFa": "و من don't دانستن چطور به make آن stop",
         "translationEn": "And I don't know how to make it stop"
-      }
+      },
+      "ipa": "/noʊ/"
     },
     {
       "lexemeId": "en:message",
@@ -4586,79 +4626,84 @@
       "normalizedKey": "message",
       "translationFa": "پیام",
       "translationEn": "message",
-      "faReading": "message",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "mاِsاَج",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "Did we get the message, mm-mm",
         "translationFa": "کرد ما get پیام , mm - mm",
         "translationEn": "Did we get the message, mm-mm"
-      }
+      },
+      "ipa": "/mɛsʌdʒ/"
     },
     {
       "lexemeId": "en:ourselves",
       "lemma": "ourselves",
       "normalizedKey": "ourselves",
-      "translationFa": "ourselves",
+      "translationFa": "خودمان",
       "translationEn": "ourselves",
-      "faReading": "ourselves",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اَواِرsاِlvz",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Give ourselves a second now",
         "translationFa": "Give ourselves یک second حالا",
         "translationEn": "Give ourselves a second now"
-      }
+      },
+      "ipa": "/aʊɝsɛlvz/"
     },
     {
       "lexemeId": "en:pages",
       "lemma": "pages",
       "normalizedKey": "pages",
-      "translationFa": "pages",
+      "translationFa": "صفحه‌ها",
       "translationEn": "pages",
-      "faReading": "pages",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "pاِیجاَz",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Turning pages, burning out now",
         "translationFa": "Turning pages , burning بیرون حالا",
         "translationEn": "Turning pages, burning out now"
-      }
+      },
+      "ipa": "/peɪdʒʌz/"
     },
     {
       "lexemeId": "en:pause",
       "lemma": "pause",
       "normalizedKey": "pause",
-      "translationFa": "pause",
+      "translationFa": "مکث",
       "translationEn": "pause",
-      "faReading": "pause",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "pآz",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "To take a breath and take a pause",
         "translationFa": "به گرفتن یک breath و گرفتن یک pause",
         "translationEn": "To take a breath and take a pause"
-      }
+      },
+      "ipa": "/pɔːz/"
     },
     {
       "lexemeId": "en:roses",
       "lemma": "roses",
       "normalizedKey": "roses",
-      "translationFa": "roses",
+      "translationFa": "رزها",
       "translationEn": "roses",
-      "faReading": "roses",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "راُوzاِz",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "The smell of roses, broken glass",
         "translationFa": "smell از roses , broken glass",
         "translationEn": "The smell of roses, broken glass"
-      }
+      },
+      "ipa": "/ɹoʊzɪz/"
     },
     {
       "lexemeId": "en:scars",
@@ -4666,31 +4711,33 @@
       "normalizedKey": "scars",
       "translationFa": "زخم‌ها",
       "translationEn": "scars",
-      "faReading": "scars",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "skآرz",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "All the tears and all the scars",
         "translationFa": "همه اشک‌ها و همه زخم‌ها",
         "translationEn": "All the tears and all the scars"
-      }
+      },
+      "ipa": "/skɑːɹz/"
     },
     {
       "lexemeId": "en:second",
       "lemma": "second",
       "normalizedKey": "second",
-      "translationFa": "second",
+      "translationFa": "ثانیه؛ دوم",
       "translationEn": "second",
-      "faReading": "second",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "sاِkاَnd",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Give ourselves a second now",
         "translationFa": "Give ourselves یک second حالا",
         "translationEn": "Give ourselves a second now"
-      }
+      },
+      "ipa": "/sɛkʌnd/"
     },
     {
       "lexemeId": "en:see",
@@ -4698,63 +4745,67 @@
       "normalizedKey": "see",
       "translationFa": "دیدن",
       "translationEn": "see",
-      "faReading": "see",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "sای",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "Can you see the wreckage now",
         "translationFa": "می‌توانم تو دیدن wreckage حالا",
         "translationEn": "Can you see the wreckage now"
-      }
+      },
+      "ipa": "/siː/"
     },
     {
       "lexemeId": "en:smell",
       "lemma": "smell",
       "normalizedKey": "smell",
-      "translationFa": "smell",
+      "translationFa": "بو؛ بوکردن",
       "translationEn": "smell",
-      "faReading": "smell",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "smاِl",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "The smell of roses, broken glass",
         "translationFa": "smell از roses , broken glass",
         "translationEn": "The smell of roses, broken glass"
-      }
+      },
+      "ipa": "/smɛl/"
     },
     {
       "lexemeId": "en:stop",
       "lemma": "stop",
       "normalizedKey": "stop",
-      "translationFa": "stop",
+      "translationFa": "ایستادن؛ متوقف‌کردن",
       "translationEn": "stop",
-      "faReading": "stop",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "stآp",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "And I don't know how to make it stop",
         "translationFa": "و من don't دانستن چطور به make آن stop",
         "translationEn": "And I don't know how to make it stop"
-      }
+      },
+      "ipa": "/stɑːp/"
     },
     {
       "lexemeId": "en:storm",
       "lemma": "storm",
       "normalizedKey": "storm",
-      "translationFa": "storm",
+      "translationFa": "طوفان",
       "translationEn": "storm",
-      "faReading": "storm",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "stآرm",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "To turn this storm into a calm",
         "translationFa": "به turn این storm into یک calm",
         "translationEn": "To turn this storm into a calm"
-      }
+      },
+      "ipa": "/stɔːɹm/"
     },
     {
       "lexemeId": "en:tears",
@@ -4762,74 +4813,78 @@
       "normalizedKey": "tears",
       "translationFa": "اشک‌ها",
       "translationEn": "tears",
-      "faReading": "tears",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "tاِرz",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "All the tears and all the scars",
         "translationFa": "همه اشک‌ها و همه زخم‌ها",
         "translationEn": "All the tears and all the scars"
-      }
+      },
+      "ipa": "/tɛɹz/"
     },
     {
       "lexemeId": "en:turn",
       "lemma": "turn",
       "normalizedKey": "turn",
-      "translationFa": "turn",
+      "translationFa": "تبدیل‌شدن",
       "translationEn": "turn",
-      "faReading": "turn",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "tاِرn",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "To turn this storm into a calm",
         "translationFa": "به turn این storm into یک calm",
         "translationEn": "To turn this storm into a calm"
-      }
+      },
+      "ipa": "/tɝn/"
     },
     {
       "lexemeId": "en:turning",
       "lemma": "turning",
       "normalizedKey": "turning",
-      "translationFa": "turning",
+      "translationFa": "چرخاندن",
       "translationEn": "turning",
-      "faReading": "turning",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "tاِرnاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "Turning pages, burning out now",
         "translationFa": "Turning pages , burning بیرون حالا",
         "translationEn": "Turning pages, burning out now"
-      }
+      },
+      "ipa": "/tɝnɪŋ/"
     },
     {
       "lexemeId": "en:unfolding",
       "lemma": "unfolding",
       "normalizedKey": "unfolding",
-      "translationFa": "unfolding",
+      "translationFa": "آشکارشدن",
       "translationEn": "unfolding",
-      "faReading": "unfolding",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اَnfاُوldاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "We're unfolding, holding on now",
         "translationFa": "ما unfolding , نگه داشتن ادامه حالا",
         "translationEn": "We're unfolding, holding on now"
-      }
+      },
+      "ipa": "/ʌnfoʊldɪŋ/"
     }
   ],
   "grammar": [
     {
       "id": "g-lookdown",
       "conceptId": "en:main-theme",
-      "tagFa": "معنا و کاربرد",
+      "tagFa": "مضمون و معنا",
       "tagEn": "Meaning & use",
-      "titleFa": "Theme & metaphor",
+      "titleFa": "مضمون و استعاره",
       "titleEn": "Theme and metaphor",
-      "bodyFa": "The repeated warning encourages facing a painful ending without being overwhelmed.",
+      "bodyFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "bodyEn": "The repeated warning encourages facing a painful ending without being overwhelmed.",
       "example": {
         "text": "Can you see the wreckage now",
@@ -4846,23 +4901,23 @@
         "line-7",
         "line-8"
       ],
-      "takeawayFa": "Theme & metaphor",
+      "takeawayFa": "به مضمون و تصویرهای اصلی ترانه توجه کن.",
       "takeawayEn": "Theme and metaphor",
       "check": {
-        "promptFa": "Theme & metaphor چه نقشی دارد؟",
+        "promptFa": "مضمون اصلی این بخش چیست؟",
         "promptEn": "What role does Theme and metaphor play?",
-        "answerFa": "پایان رابطه و تلاش برای رها کردن گذشته",
+        "answerFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
         "answerEn": "breakup and letting go"
       }
     },
     {
       "id": "g-phrase",
       "conceptId": "en:key-phrase",
-      "tagFa": "معنا و کاربرد",
+      "tagFa": "عبارت و کاربرد",
       "tagEn": "Meaning & use",
-      "titleFa": "Key phrase",
+      "titleFa": "عبارتِ کلیدی در بافت",
       "titleEn": "Key phrase",
-      "bodyFa": "The phrase “It’s almost over, don’t look down” is central to this song and repeats its central idea.",
+      "bodyFa": "عبارت «Ah-ah» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود.",
       "bodyEn": "The song’s recurring phrase “It’s almost over, don’t look down” carries the central idea.",
       "example": {
         "text": "Ah-ah",
@@ -4879,23 +4934,23 @@
         "line-22",
         "line-23"
       ],
-      "takeawayFa": "Key phrase",
+      "takeawayFa": "عبارت را همراه با بافت و ترجیع‌بند یاد بگیر.",
       "takeawayEn": "Key phrase",
       "check": {
-        "promptFa": "Key phrase چه نقشی دارد؟",
+        "promptFa": "برای فهم این عبارت به چه چیزی توجه می‌کنیم؟",
         "promptEn": "What role does Key phrase play?",
-        "answerFa": "پایان رابطه و تلاش برای رها کردن گذشته",
+        "answerFa": "به بافت و مضمون ترانه",
         "answerEn": "breakup and letting go"
       }
     },
     {
       "id": "g-imagery",
       "conceptId": "en:imagery",
-      "tagFa": "معنا و کاربرد",
+      "tagFa": "تصویرسازی",
       "tagEn": "Meaning & use",
-      "titleFa": "Imagery and mood",
+      "titleFa": "تصویرسازی و حال‌وهوا",
       "titleEn": "Imagery and mood",
-      "bodyFa": "The song builds its mood through concrete images connected to breakup and letting go.",
+      "bodyFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند.",
       "bodyEn": "Notice how the imagery supports the theme of breakup and letting go.",
       "example": {
         "text": "Let it fade away",
@@ -4912,12 +4967,12 @@
         "line-49",
         "line-50"
       ],
-      "takeawayFa": "Imagery and mood",
+      "takeawayFa": "تصویرها را به احساس و مضمون پیوند بده.",
       "takeawayEn": "Imagery and mood",
       "check": {
-        "promptFa": "Imagery and mood چه نقشی دارد؟",
+        "promptFa": "تصویرهای ترانه چه چیزی می‌سازند؟",
         "promptEn": "What role does Imagery and mood play?",
-        "answerFa": "پایان رابطه و تلاش برای رها کردن گذشته",
+        "answerFa": "حال‌وهوا و مضمون ترانه",
         "answerEn": "breakup and letting go"
       }
     }
@@ -5171,12 +5226,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Can you see the wreckage now» یعنی چه؟",
       "promptEn": "What does “Can you see the wreckage now” mean?",
-      "explanationFa": "این سطر تصویری از پایان رابطه و تلاش برای رها کردن گذشته می‌سازد.",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of breakup and letting go.",
       "options": [
         {
           "id": "o-1",
-          "fa": "می‌توانم تو دیدن wreckage حالا",
+          "fa": "حالا می‌توانی ویرانه‌ها را ببینی؟",
           "en": "Can you see the wreckage now"
         },
         {
@@ -5206,12 +5261,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Will it get better? There's nothing left» یعنی چه؟",
       "promptEn": "What does “Will it get better? There's nothing left” mean?",
-      "explanationFa": "این سطر تصویری از پایان رابطه و تلاش برای رها کردن گذشته می‌سازد.",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of breakup and letting go.",
       "options": [
         {
           "id": "o-1",
-          "fa": "خواهد آن get better ? There's هیچ‌چیز ترک کرد",
+          "fa": "آیا بهتر می‌شود؟ چیزی باقی نمانده",
           "en": "Will it get better? There's nothing left"
         },
         {
@@ -5241,12 +5296,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Ah-ah» یعنی چه؟",
       "promptEn": "What does “Ah-ah” mean?",
-      "explanationFa": "این سطر تصویری از پایان رابطه و تلاش برای رها کردن گذشته می‌سازد.",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of breakup and letting go.",
       "options": [
         {
           "id": "o-1",
-          "fa": "Ah - ah",
+          "fa": "آه-آه",
           "en": "Ah-ah"
         },
         {
@@ -5271,12 +5326,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«To turn this storm into a calm» یعنی چه؟",
       "promptEn": "What does “To turn this storm into a calm” mean?",
-      "explanationFa": "این سطر تصویری از پایان رابطه و تلاش برای رها کردن گذشته می‌سازد.",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of breakup and letting go.",
       "options": [
         {
           "id": "o-1",
-          "fa": "به turn این storm into یک calm",
+          "fa": "تا این طوفان را به آرامش بدل کنیم",
           "en": "To turn this storm into a calm"
         },
         {
@@ -5306,12 +5361,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Ah-ah» یعنی چه؟",
       "promptEn": "What does “Ah-ah” mean?",
-      "explanationFa": "این سطر تصویری از پایان رابطه و تلاش برای رها کردن گذشته می‌سازد.",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of breakup and letting go.",
       "options": [
         {
           "id": "o-1",
-          "fa": "Ah - ah",
+          "fa": "آه-آه",
           "en": "Ah-ah"
         },
         {
@@ -5336,12 +5391,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Let it fade away» یعنی چه؟",
       "promptEn": "What does “Let it fade away” mean?",
-      "explanationFa": "این سطر تصویری از پایان رابطه و تلاش برای رها کردن گذشته می‌سازد.",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of breakup and letting go.",
       "options": [
         {
           "id": "o-1",
-          "fa": "اجازه دادن آن محو شدن دور",
+          "fa": "بگذار محو شود",
           "en": "Let it fade away"
         },
         {
@@ -5370,12 +5425,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«It's almost over, don't look down» یعنی چه؟",
       "promptEn": "What does “It's almost over, don't look down” mean?",
-      "explanationFa": "این سطر تصویری از پایان رابطه و تلاش برای رها کردن گذشته می‌سازد.",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of breakup and letting go.",
       "options": [
         {
           "id": "o-1",
-          "fa": "آن almost تمام‌شده/روی , don't به‌نظر رسیدن پایین",
+          "fa": "تقریباً تمام شده؛ پایین را نگاه نکن",
           "en": "It's almost over, don't look down"
         },
         {
@@ -5405,7 +5460,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Can you see + the wreckage now",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Can you see + the wreckage now",
       "lineId": "line-1",
       "chunks": [
@@ -5431,7 +5486,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Of all the love + and what it cost?",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Of all the love + and what it cost?",
       "lineId": "line-6",
       "chunks": [
@@ -5457,7 +5512,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Now we're speeding + to the ground",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Now we're speeding + to the ground",
       "lineId": "line-11",
       "chunks": [
@@ -5483,7 +5538,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: To take a breath + and take a pause",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: To take a breath + and take a pause",
       "lineId": "line-21",
       "chunks": [
@@ -5509,7 +5564,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Turning pages, + burning out now",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Turning pages, + burning out now",
       "lineId": "line-26",
       "chunks": [
@@ -5535,7 +5590,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: It's almost over, + don't look down",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: It's almost over, + don't look down",
       "lineId": "line-36",
       "chunks": [
@@ -5561,7 +5616,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Let it + fade away",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Let it + fade away",
       "lineId": "line-41",
       "chunks": [
@@ -5587,7 +5642,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «We're» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “We're”.",
       "lineId": "line-7",
       "relatedLexemeIds": [
@@ -5605,7 +5660,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «There's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “There's”.",
       "lineId": "line-8",
       "relatedLexemeIds": [
@@ -5623,7 +5678,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «we're» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “we're”.",
       "lineId": "line-11",
       "relatedLexemeIds": [
@@ -5641,7 +5696,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «It's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “It's”.",
       "lineId": "line-13",
       "relatedLexemeIds": [
@@ -5659,7 +5714,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «It's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “It's”.",
       "lineId": "line-15",
       "relatedLexemeIds": [
@@ -5677,7 +5732,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «It's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “It's”.",
       "lineId": "line-17",
       "relatedLexemeIds": [
@@ -5695,7 +5750,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «It's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “It's”.",
       "lineId": "line-19",
       "relatedLexemeIds": [
@@ -5713,7 +5768,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «We're» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “We're”.",
       "lineId": "line-22",
       "relatedLexemeIds": [
@@ -5731,7 +5786,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «There's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “There's”.",
       "lineId": "line-27",
       "relatedLexemeIds": [
@@ -5749,7 +5804,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «we're» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “we're”.",
       "lineId": "line-30",
       "relatedLexemeIds": [
@@ -5767,7 +5822,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «It's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “It's”.",
       "lineId": "line-32",
       "relatedLexemeIds": [
@@ -5785,7 +5840,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «It's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “It's”.",
       "lineId": "line-34",
       "relatedLexemeIds": [
@@ -5803,7 +5858,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «It's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “It's”.",
       "lineId": "line-36",
       "relatedLexemeIds": [
@@ -5821,7 +5876,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «It's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “It's”.",
       "lineId": "line-38",
       "relatedLexemeIds": [
@@ -5839,7 +5894,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «It's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “It's”.",
       "lineId": "line-48",
       "relatedLexemeIds": [
@@ -5857,7 +5912,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «It's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “It's”.",
       "lineId": "line-50",
       "relatedLexemeIds": [
@@ -6015,210 +6070,6 @@
                 "translationEn": ""
               }
             ]
-          },
-          {
-            "id": "p1l2",
-            "text": "راوی به ویرانه‌های رابطه و چیزهایی که از دست رفته‌اند نگاه می‌کند.",
-            "translationFa": "The narrator looks at the wreckage of a relationship and what has been lost.",
-            "translationEn": "The narrator looks at the wreckage of a relationship and what has been lost.",
-            "tokens": [
-              {
-                "surface": "راوی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "به",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "ویرانه‌های",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "رابطه",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "چیزهایی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "که",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "دست",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "رفته‌اند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نگاه",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p1l3",
-            "text": "راوی به ویرانه‌های رابطه و چیزهایی که از دست رفته‌اند نگاه می‌کند.",
-            "translationFa": "The narrator looks at the wreckage of a relationship and what has been lost.",
-            "translationEn": "The narrator looks at the wreckage of a relationship and what has been lost.",
-            "tokens": [
-              {
-                "surface": "راوی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "به",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "ویرانه‌های",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "رابطه",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "چیزهایی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "که",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "دست",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "رفته‌اند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نگاه",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p1l4",
-            "text": "راوی به ویرانه‌های رابطه و چیزهایی که از دست رفته‌اند نگاه می‌کند.",
-            "translationFa": "The narrator looks at the wreckage of a relationship and what has been lost.",
-            "translationEn": "The narrator looks at the wreckage of a relationship and what has been lost.",
-            "tokens": [
-              {
-                "surface": "راوی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "به",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "ویرانه‌های",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "رابطه",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "چیزهایی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "که",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "دست",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "رفته‌اند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نگاه",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌کند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
           }
         ]
       },
@@ -6282,180 +6133,6 @@
                 "translationEn": ""
               }
             ]
-          },
-          {
-            "id": "p2l2",
-            "text": "هر دو می‌پرسند آیا چیزی بهتر خواهد شد یا نه.",
-            "translationFa": "They wonder whether anything will get better.",
-            "translationEn": "They wonder whether anything will get better.",
-            "tokens": [
-              {
-                "surface": "هر",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "دو",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌پرسند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "آیا",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "چیزی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بهتر",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "خواهد",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شد",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "یا",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نه.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p2l3",
-            "text": "هر دو می‌پرسند آیا چیزی بهتر خواهد شد یا نه.",
-            "translationFa": "They wonder whether anything will get better.",
-            "translationEn": "They wonder whether anything will get better.",
-            "tokens": [
-              {
-                "surface": "هر",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "دو",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌پرسند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "آیا",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "چیزی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بهتر",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "خواهد",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شد",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "یا",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نه.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p2l4",
-            "text": "هر دو می‌پرسند آیا چیزی بهتر خواهد شد یا نه.",
-            "translationFa": "They wonder whether anything will get better.",
-            "translationEn": "They wonder whether anything will get better.",
-            "tokens": [
-              {
-                "surface": "هر",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "دو",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌پرسند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "آیا",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "چیزی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بهتر",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "خواهد",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شد",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "یا",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نه.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
           }
         ]
       },
@@ -6464,165 +6141,6 @@
         "lines": [
           {
             "id": "p3l1",
-            "text": "پایان نزدیک است، اما هنوز نمی‌دانند قدم بعدی چیست.",
-            "translationFa": "The ending feels near, but the next step is uncertain.",
-            "translationEn": "The ending feels near, but the next step is uncertain.",
-            "tokens": [
-              {
-                "surface": "پایان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نزدیک",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "است،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "اما",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "هنوز",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نمی‌دانند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "قدم",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بعدی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "چیست.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p3l2",
-            "text": "پایان نزدیک است، اما هنوز نمی‌دانند قدم بعدی چیست.",
-            "translationFa": "The ending feels near, but the next step is uncertain.",
-            "translationEn": "The ending feels near, but the next step is uncertain.",
-            "tokens": [
-              {
-                "surface": "پایان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نزدیک",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "است،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "اما",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "هنوز",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نمی‌دانند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "قدم",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بعدی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "چیست.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p3l3",
-            "text": "پایان نزدیک است، اما هنوز نمی‌دانند قدم بعدی چیست.",
-            "translationFa": "The ending feels near, but the next step is uncertain.",
-            "translationEn": "The ending feels near, but the next step is uncertain.",
-            "tokens": [
-              {
-                "surface": "پایان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نزدیک",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "است،",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "اما",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "هنوز",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نمی‌دانند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "قدم",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بعدی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "چیست.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p3l4",
             "text": "پایان نزدیک است، اما هنوز نمی‌دانند قدم بعدی چیست.",
             "translationFa": "The ending feels near, but the next step is uncertain.",
             "translationEn": "The ending feels near, but the next step is uncertain.",
@@ -6746,210 +6264,6 @@
                 "translationEn": ""
               }
             ]
-          },
-          {
-            "id": "p4l2",
-            "text": "آن‌ها فرصتی می‌خواهند تا نفس بکشند و پایان دیگری را تصور کنند.",
-            "translationFa": "They ask for a moment to breathe and imagine a different ending.",
-            "translationEn": "They ask for a moment to breathe and imagine a different ending.",
-            "tokens": [
-              {
-                "surface": "آن‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "فرصتی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌خواهند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تا",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نفس",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بکشند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "پایان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "دیگری",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تصور",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کنند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p4l3",
-            "text": "آن‌ها فرصتی می‌خواهند تا نفس بکشند و پایان دیگری را تصور کنند.",
-            "translationFa": "They ask for a moment to breathe and imagine a different ending.",
-            "translationEn": "They ask for a moment to breathe and imagine a different ending.",
-            "tokens": [
-              {
-                "surface": "آن‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "فرصتی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌خواهند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تا",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نفس",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بکشند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "پایان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "دیگری",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تصور",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کنند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p4l4",
-            "text": "آن‌ها فرصتی می‌خواهند تا نفس بکشند و پایان دیگری را تصور کنند.",
-            "translationFa": "They ask for a moment to breathe and imagine a different ending.",
-            "translationEn": "They ask for a moment to breathe and imagine a different ending.",
-            "tokens": [
-              {
-                "surface": "آن‌ها",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "فرصتی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "می‌خواهند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تا",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "نفس",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "بکشند",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "و",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "پایان",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "دیگری",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "را",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "تصور",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "کنند.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
           }
         ]
       },
@@ -6958,150 +6272,6 @@
         "lines": [
           {
             "id": "p5l1",
-            "text": "دست‌کشیدن از گذشته شاید راهی برای آرامش باشد.",
-            "translationFa": "Letting the past fade may be a path toward calm.",
-            "translationEn": "Letting the past fade may be a path toward calm.",
-            "tokens": [
-              {
-                "surface": "دست‌کشیدن",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "گذشته",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شاید",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "راهی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "برای",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "آرامش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "باشد.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p5l2",
-            "text": "دست‌کشیدن از گذشته شاید راهی برای آرامش باشد.",
-            "translationFa": "Letting the past fade may be a path toward calm.",
-            "translationEn": "Letting the past fade may be a path toward calm.",
-            "tokens": [
-              {
-                "surface": "دست‌کشیدن",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "گذشته",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شاید",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "راهی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "برای",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "آرامش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "باشد.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p5l3",
-            "text": "دست‌کشیدن از گذشته شاید راهی برای آرامش باشد.",
-            "translationFa": "Letting the past fade may be a path toward calm.",
-            "translationEn": "Letting the past fade may be a path toward calm.",
-            "tokens": [
-              {
-                "surface": "دست‌کشیدن",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "از",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "گذشته",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "شاید",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "راهی",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "برای",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "آرامش",
-                "translationFa": "",
-                "translationEn": ""
-              },
-              {
-                "surface": "باشد.",
-                "translationFa": "",
-                "translationEn": ""
-              }
-            ]
-          },
-          {
-            "id": "p5l4",
             "text": "دست‌کشیدن از گذشته شاید راهی برای آرامش باشد.",
             "translationFa": "Letting the past fade may be a path toward calm.",
             "translationEn": "Letting the past fade may be a path toward calm.",
@@ -7173,7 +6343,7 @@
           "line-7",
           "line-8"
         ],
-        "noteFa": "The repeated warning encourages facing a painful ending without being overwhelmed.",
+        "noteFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
         "examples": [
           {
             "text": "Can you see the wreckage now",
@@ -7224,7 +6394,7 @@
             "answer": true
           }
         ],
-        "scriptFa": "The repeated warning encourages facing a painful ending without being overwhelmed."
+        "scriptFa": "پایان رابطه و تلاش برای رها کردن گذشته؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد."
       },
       {
         "id": "v2",
@@ -7240,7 +6410,7 @@
           "line-22",
           "line-23"
         ],
-        "noteFa": "The phrase “It’s almost over, don’t look down” is central to this song and repeats its central idea.",
+        "noteFa": "عبارت «Ah-ah» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود.",
         "examples": [
           {
             "text": "Ah-ah",
@@ -7291,7 +6461,7 @@
             "answer": true
           }
         ],
-        "scriptFa": "The phrase “It’s almost over, don’t look down” is central to this song and repeats its central idea."
+        "scriptFa": "عبارت «Ah-ah» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود."
       },
       {
         "id": "v3",
@@ -7307,7 +6477,7 @@
           "line-49",
           "line-50"
         ],
-        "noteFa": "The song builds its mood through concrete images connected to breakup and letting go.",
+        "noteFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند.",
         "examples": [
           {
             "text": "Let it fade away",
@@ -7358,7 +6528,7 @@
             "answer": true
           }
         ],
-        "scriptFa": "The song builds its mood through concrete images connected to breakup and letting go."
+        "scriptFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند."
       }
     ]
   },

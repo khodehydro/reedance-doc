@@ -3070,15 +3070,16 @@
       "normalizedKey": "some",
       "translationFa": "چند",
       "translationEn": "some",
-      "faReading": "some",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "سام",
+      "partFa": "صفت / ضمیر",
+      "partEn": "determiner / pronoun",
+      "tone": "apricot",
       "example": {
         "text": "Some visions don't ever fade",
         "translationFa": "چند تصویرها don't ever محو شدن",
         "translationEn": "Some visions don't ever fade"
-      }
+      },
+      "ipa": "/sʌm/"
     },
     {
       "lexemeId": "en:one",
@@ -3392,15 +3393,16 @@
       "normalizedKey": "heart",
       "translationFa": "قلب",
       "translationEn": "heart",
-      "faReading": "heart",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "هارت",
+      "partFa": "اسم",
+      "partEn": "noun",
+      "tone": "amber",
       "example": {
         "text": "The way my heart is beating, babe",
         "translationFa": "way ـم قلب است beating , babe",
         "translationEn": "The way my heart is beating, babe"
-      }
+      },
+      "ipa": "/hɑːrt/"
     },
     {
       "lexemeId": "en:eyes",
@@ -3408,15 +3410,16 @@
       "normalizedKey": "eyes",
       "translationFa": "چشم‌ها",
       "translationEn": "eyes",
-      "faReading": "eyes",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "آیز",
+      "partFa": "اسم (جمع)",
+      "partEn": "noun (plural)",
+      "tone": "amber",
       "example": {
         "text": "I don't need a camera when you're in my eyes",
         "translationFa": "من don't نیاز داشتن یک دوربین وقتی تو در ـم چشم‌ها",
         "translationEn": "I don't need a camera when you're in my eyes"
-      }
+      },
+      "ipa": "/aɪz/"
     },
     {
       "lexemeId": "en:home",
@@ -3473,23 +3476,24 @@
       "lexemeId": "en:way",
       "lemma": "way",
       "normalizedKey": "way",
-      "translationFa": "way",
+      "translationFa": "راه، طریق",
       "translationEn": "way",
-      "faReading": "way",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "وِی",
+      "partFa": "اسم",
+      "partEn": "noun",
+      "tone": "amber",
       "example": {
         "text": "You should see the way the stars",
         "translationFa": "تو should دیدن way ستاره‌ها",
         "translationEn": "You should see the way the stars"
-      }
+      },
+      "ipa": "/weɪ/"
     },
     {
       "lexemeId": "en:ways",
       "lemma": "ways",
       "normalizedKey": "ways",
-      "translationFa": "راه‌ها (جمع way)",
+      "translationFa": "راه‌ها",
       "translationEn": "ways",
       "ipa": "/weɪz/",
       "faReading": "وِیز",
@@ -3540,7 +3544,7 @@
       "lexemeId": "en:years",
       "lemma": "years",
       "normalizedKey": "years",
-      "translationFa": "سال‌ها (جمع year)",
+      "translationFa": "سال‌ها",
       "translationEn": "years",
       "ipa": "/jɪərz/",
       "faReading": "ییرز",
@@ -3559,15 +3563,16 @@
       "normalizedKey": "life",
       "translationFa": "زندگی",
       "translationEn": "life",
-      "faReading": "life",
-      "partFa": "واژه",
-      "partEn": "word",
-      "tone": "blue",
+      "faReading": "لایف",
+      "partFa": "اسم",
+      "partEn": "noun",
+      "tone": "amber",
       "example": {
         "text": "I'll remember how you look tonight for all my life",
         "translationFa": "من به یاد آوردن چطور تو به‌نظر رسیدن امشب برای همه ـم زندگی",
         "translationEn": "I'll remember how you look tonight for all my life"
-      }
+      },
+      "ipa": "/laɪf/"
     },
     {
       "lexemeId": "en:live",
@@ -3624,7 +3629,7 @@
       "lexemeId": "en:friends",
       "lemma": "friends",
       "normalizedKey": "friends",
-      "translationFa": "دوستان (جمع friend)",
+      "translationFa": "دوستان",
       "translationEn": "friends",
       "ipa": "/frɛndz/",
       "faReading": "فرِندز",
@@ -3692,7 +3697,7 @@
       "lexemeId": "en:hands",
       "lemma": "hands",
       "normalizedKey": "hands",
-      "translationFa": "دست‌ها (جمع hand)",
+      "translationFa": "دست‌ها",
       "translationEn": "hands",
       "ipa": "/hændz/",
       "faReading": "هَندز",
@@ -3762,21 +3767,22 @@
       "normalizedKey": "take",
       "translationFa": "گرفتن",
       "translationEn": "take",
-      "faReading": "take",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "تِیک",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "I had to count to ten and take a breath",
         "translationFa": "من داشت به شمردن به ten و گرفتن یک breath",
         "translationEn": "I had to count to ten and take a breath"
-      }
+      },
+      "ipa": "/teɪk/"
     },
     {
       "lexemeId": "en:arms",
       "lemma": "arms",
       "normalizedKey": "arms",
-      "translationFa": "بازوها (جمع arm)",
+      "translationFa": "بازوها",
       "translationEn": "arms",
       "ipa": "/ɑːrmz/",
       "faReading": "آرمز",
@@ -4050,15 +4056,16 @@
       "normalizedKey": "think",
       "translationFa": "فکر کردن",
       "translationEn": "think",
-      "faReading": "think",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "ثینک",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "You think that you don't have",
         "translationFa": "تو فکر کردن آن تو don't داشتن",
         "translationEn": "You think that you don't have"
-      }
+      },
+      "ipa": "/θɪŋk/"
     },
     {
       "lexemeId": "en:right",
@@ -4151,31 +4158,33 @@
       "normalizedKey": "camera",
       "translationFa": "دوربین",
       "translationEn": "camera",
-      "faReading": "camera",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kاَmاِراَ",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "I don't need a camera to capture this moment",
         "translationFa": "من don't نیاز داشتن یک دوربین به ثبت کردن این لحظه",
         "translationEn": "I don't need a camera to capture this moment"
-      }
+      },
+      "ipa": "/kæmɝʌ/"
     },
     {
       "lexemeId": "en:don-t",
       "lemma": "don't",
       "normalizedKey": "don't",
-      "translationFa": "don't",
+      "translationFa": "نکن؛ نمی‌ (بسته به بافت)",
       "translationEn": "don't",
       "faReading": "don't",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "فعل کمکی / منفی‌ساز",
+      "partEn": "auxiliary verb / negation",
       "tone": "blue",
       "example": {
         "text": "You think that you don't have",
         "translationFa": "تو فکر کردن آن تو don't داشتن",
         "translationEn": "You think that you don't have"
-      }
+      },
+      "ipa": "/doʊnt/"
     },
     {
       "lexemeId": "en:need",
@@ -4183,63 +4192,67 @@
       "normalizedKey": "need",
       "translationFa": "نیاز داشتن",
       "translationEn": "need",
-      "faReading": "need",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "nایd",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "I don't need a camera to capture this moment",
         "translationFa": "من don't نیاز داشتن یک دوربین به ثبت کردن این لحظه",
         "translationEn": "I don't need a camera to capture this moment"
-      }
+      },
+      "ipa": "/niːd/"
     },
     {
       "lexemeId": "en:you-re",
       "lemma": "you're",
       "normalizedKey": "you're",
-      "translationFa": "you're",
+      "translationFa": "تو هستی / تو داری (بسته به بافت)",
       "translationEn": "you're",
       "faReading": "you're",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "ترکیب ضمیر و فعل",
+      "partEn": "pronoun + verb contraction",
       "tone": "blue",
       "example": {
         "text": "You're glowing in the dark",
         "translationFa": "تو glowing در تاریکی",
         "translationEn": "You're glowing in the dark"
-      }
+      },
+      "ipa": "/jʊr/"
     },
     {
       "lexemeId": "en:i-ll",
       "lemma": "i'll",
       "normalizedKey": "i'll",
-      "translationFa": "i'll",
+      "translationFa": "من خواهم",
       "translationEn": "i'll",
-      "faReading": "i'll",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِl",
+      "partFa": "ترکیب ضمیر و فعل وجهی",
+      "partEn": "pronoun + modal contraction",
       "tone": "blue",
       "example": {
         "text": "I'll remember how you look tonight for all my life",
         "translationFa": "من به یاد آوردن چطور تو به‌نظر رسیدن امشب برای همه ـم زندگی",
         "translationEn": "I'll remember how you look tonight for all my life"
-      }
+      },
+      "ipa": "/ɪl/"
     },
     {
       "lexemeId": "en:black",
       "lemma": "black",
       "normalizedKey": "black",
-      "translationFa": "black",
+      "translationFa": "سیاه",
       "translationEn": "black",
-      "faReading": "black",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "blاَk",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "When everything is black and white, your colour's exploding",
         "translationFa": "وقتی everything است black و white , ـت رنگ منفجرشونده",
         "translationEn": "When everything is black and white, your colour's exploding"
-      }
+      },
+      "ipa": "/blæk/"
     },
     {
       "lexemeId": "en:capture",
@@ -4247,47 +4260,50 @@
       "normalizedKey": "capture",
       "translationFa": "ثبت کردن",
       "translationEn": "capture",
-      "faReading": "capture",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kاَpچاِر",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "I don't need a camera to capture this moment",
         "translationFa": "من don't نیاز داشتن یک دوربین به ثبت کردن این لحظه",
         "translationEn": "I don't need a camera to capture this moment"
-      }
+      },
+      "ipa": "/kæptʃɝ/"
     },
     {
       "lexemeId": "en:colour-s",
       "lemma": "colour's",
       "normalizedKey": "colour's",
-      "translationFa": "colour's",
+      "translationFa": "رنگ‌کردنها",
       "translationEn": "colour's",
-      "faReading": "colour's",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kاَlاِرz",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "When everything is black and white, your colour's exploding",
         "translationFa": "وقتی everything است black و white , ـت رنگ منفجرشونده",
         "translationEn": "When everything is black and white, your colour's exploding"
-      }
+      },
+      "ipa": "/kʌlɝz/"
     },
     {
       "lexemeId": "en:everything",
       "lemma": "everything",
       "normalizedKey": "everything",
-      "translationFa": "everything",
+      "translationFa": "همه‌چیز",
       "translationEn": "everything",
-      "faReading": "everything",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِvرایثاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "When everything is black and white, your colour's exploding",
         "translationFa": "وقتی everything است black و white , ـت رنگ منفجرشونده",
         "translationEn": "When everything is black and white, your colour's exploding"
-      }
+      },
+      "ipa": "/ɛvɹiːθɪŋ/"
     },
     {
       "lexemeId": "en:exploding",
@@ -4295,15 +4311,16 @@
       "normalizedKey": "exploding",
       "translationFa": "منفجرشونده",
       "translationEn": "exploding",
-      "faReading": "exploding",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِksplاُوdاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "When everything is black and white, your colour's exploding",
         "translationFa": "وقتی everything است black و white , ـت رنگ منفجرشونده",
         "translationEn": "When everything is black and white, your colour's exploding"
-      }
+      },
+      "ipa": "/ɪksploʊdɪŋ/"
     },
     {
       "lexemeId": "en:look",
@@ -4311,15 +4328,16 @@
       "normalizedKey": "look",
       "translationFa": "به‌نظر رسیدن",
       "translationEn": "look",
-      "faReading": "look",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "lاُk",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "I'll remember how you look tonight for all my life",
         "translationFa": "من به یاد آوردن چطور تو به‌نظر رسیدن امشب برای همه ـم زندگی",
         "translationEn": "I'll remember how you look tonight for all my life"
-      }
+      },
+      "ipa": "/lʊk/"
     },
     {
       "lexemeId": "en:moment",
@@ -4327,15 +4345,16 @@
       "normalizedKey": "moment",
       "translationFa": "لحظه",
       "translationEn": "moment",
-      "faReading": "moment",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "mاُوmاَnt",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "I don't need a camera to capture this moment",
         "translationFa": "من don't نیاز داشتن یک دوربین به ثبت کردن این لحظه",
         "translationEn": "I don't need a camera to capture this moment"
-      }
+      },
+      "ipa": "/moʊmʌnt/"
     },
     {
       "lexemeId": "en:remember",
@@ -4343,15 +4362,16 @@
       "normalizedKey": "remember",
       "translationFa": "به یاد آوردن",
       "translationEn": "remember",
-      "faReading": "remember",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "راِmاِmbاِر",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "I'll remember how you look tonight for all my life",
         "translationFa": "من به یاد آوردن چطور تو به‌نظر رسیدن امشب برای همه ـم زندگی",
         "translationEn": "I'll remember how you look tonight for all my life"
-      }
+      },
+      "ipa": "/ɹɪmɛmbɝ/"
     },
     {
       "lexemeId": "en:shine",
@@ -4359,47 +4379,50 @@
       "normalizedKey": "shine",
       "translationFa": "درخشیدن",
       "translationEn": "shine",
-      "faReading": "shine",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "شآیn",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "There's somethin' in the way you shine",
         "translationFa": "There's somethin ' در way تو درخشیدن",
         "translationEn": "There's somethin' in the way you shine"
-      }
+      },
+      "ipa": "/ʃaɪn/"
     },
     {
       "lexemeId": "en:somethin",
       "lemma": "somethin",
       "normalizedKey": "somethin",
-      "translationFa": "somethin",
+      "translationFa": "چیزی (صورت محاوره‌ایِ something)",
       "translationEn": "somethin",
       "faReading": "somethin",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "فعل؛ مصدر -ing / صفت مفعولی",
+      "partEn": "verb (gerund/participle)",
       "tone": "blue",
       "example": {
         "text": "There's somethin' in the way you shine",
         "translationFa": "There's somethin ' در way تو درخشیدن",
         "translationEn": "There's somethin' in the way you shine"
-      }
+      },
+      "ipa": "/ˈsʌmθɪn/"
     },
     {
       "lexemeId": "en:there-s",
       "lemma": "there's",
       "normalizedKey": "there's",
-      "translationFa": "there's",
+      "translationFa": "وجود دارد",
       "translationEn": "there's",
       "faReading": "there's",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "ترکیب ضمیر و فعل",
+      "partEn": "pronoun + verb contraction",
       "tone": "blue",
       "example": {
         "text": "There's somethin' in the way you shine",
         "translationFa": "There's somethin ' در way تو درخشیدن",
         "translationEn": "There's somethin' in the way you shine"
-      }
+      },
+      "ipa": "/ðɛrz/"
     },
     {
       "lexemeId": "en:tonight",
@@ -4407,47 +4430,50 @@
       "normalizedKey": "tonight",
       "translationFa": "امشب",
       "translationEn": "tonight",
-      "faReading": "tonight",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "tاَnآیt",
+      "partFa": "قید",
+      "partEn": "adverb",
       "tone": "blue",
       "example": {
         "text": "I'll remember how you look tonight for all my life",
         "translationFa": "من به یاد آوردن چطور تو به‌نظر رسیدن امشب برای همه ـم زندگی",
         "translationEn": "I'll remember how you look tonight for all my life"
-      }
+      },
+      "ipa": "/tʌnaɪt/"
     },
     {
       "lexemeId": "en:white",
       "lemma": "white",
       "normalizedKey": "white",
-      "translationFa": "white",
+      "translationFa": "سفید",
       "translationEn": "white",
-      "faReading": "white",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "wآیt",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "When everything is black and white, your colour's exploding",
         "translationFa": "وقتی everything است black و white , ـت رنگ منفجرشونده",
         "translationEn": "When everything is black and white, your colour's exploding"
-      }
+      },
+      "ipa": "/waɪt/"
     },
     {
       "lexemeId": "en:ever",
       "lemma": "ever",
       "normalizedKey": "ever",
-      "translationFa": "ever",
+      "translationFa": "تا به حال",
       "translationEn": "ever",
-      "faReading": "ever",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِvاِر",
+      "partFa": "چندکارکردی",
+      "partEn": "noun/verb (agent/comparative)",
       "tone": "blue",
       "example": {
         "text": "Some visions don't ever fade",
         "translationFa": "چند تصویرها don't ever محو شدن",
         "translationEn": "Some visions don't ever fade"
-      }
+      },
+      "ipa": "/ɛvɝ/"
     },
     {
       "lexemeId": "en:every",
@@ -4455,15 +4481,16 @@
       "normalizedKey": "every",
       "translationFa": "هر",
       "translationEn": "every",
-      "faReading": "every",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِvاِرای",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Is like every dream I had came true",
         "translationFa": "است like هر رویا من داشت came true",
         "translationEn": "Is like every dream I had came true"
-      }
+      },
+      "ipa": "/ɛvɝiː/"
     },
     {
       "lexemeId": "en:fade",
@@ -4471,15 +4498,16 @@
       "normalizedKey": "fade",
       "translationFa": "محو شدن",
       "translationEn": "fade",
-      "faReading": "fade",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fاِیd",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Some visions don't ever fade",
         "translationFa": "چند تصویرها don't ever محو شدن",
         "translationEn": "Some visions don't ever fade"
-      }
+      },
+      "ipa": "/feɪd/"
     },
     {
       "lexemeId": "en:night",
@@ -4487,15 +4515,16 @@
       "normalizedKey": "night",
       "translationFa": "شب",
       "translationEn": "night",
-      "faReading": "night",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "nآیt",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "You should see the way this night",
         "translationFa": "تو should دیدن way این شب",
         "translationEn": "You should see the way this night"
-      }
+      },
+      "ipa": "/naɪt/"
     },
     {
       "lexemeId": "en:see",
@@ -4503,47 +4532,50 @@
       "normalizedKey": "see",
       "translationFa": "دیدن",
       "translationEn": "see",
-      "faReading": "see",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "sای",
+      "partFa": "فعل",
+      "partEn": "verb",
       "tone": "blue",
       "example": {
         "text": "You should see the way the stars",
         "translationFa": "تو should دیدن way ستاره‌ها",
         "translationEn": "You should see the way the stars"
-      }
+      },
+      "ipa": "/siː/"
     },
     {
       "lexemeId": "en:should",
       "lemma": "should",
       "normalizedKey": "should",
-      "translationFa": "should",
+      "translationFa": "باید",
       "translationEn": "should",
-      "faReading": "should",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "شاُd",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "You should see the way the stars",
         "translationFa": "تو should دیدن way ستاره‌ها",
         "translationEn": "You should see the way the stars"
-      }
+      },
+      "ipa": "/ʃʊd/"
     },
     {
       "lexemeId": "en:truth",
       "lemma": "truth",
       "normalizedKey": "truth",
-      "translationFa": "truth",
+      "translationFa": "حقیقت",
       "translationEn": "truth",
-      "faReading": "truth",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "tراوث",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "And that's the truth (Truth)",
         "translationFa": "و آن truth ( Truth )",
         "translationEn": "And that's the truth (Truth)"
-      }
+      },
+      "ipa": "/tɹuːθ/"
     },
     {
       "lexemeId": "en:visions",
@@ -4551,63 +4583,67 @@
       "normalizedKey": "visions",
       "translationFa": "تصویرها",
       "translationEn": "visions",
-      "faReading": "visions",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "vاِژاَnz",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Some visions don't ever fade",
         "translationFa": "چند تصویرها don't ever محو شدن",
         "translationEn": "Some visions don't ever fade"
-      }
+      },
+      "ipa": "/vɪʒʌnz/"
     },
     {
       "lexemeId": "en:abundance",
       "lemma": "abundance",
       "normalizedKey": "abundance",
-      "translationFa": "abundance",
+      "translationFa": "فراوانی",
       "translationEn": "abundance",
-      "faReading": "abundance",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اَbاَndاَns",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "Beauty and abundance but you do",
         "translationFa": "زیبایی و abundance اما تو انجام دادن",
         "translationEn": "Beauty and abundance but you do"
-      }
+      },
+      "ipa": "/ʌbʌndʌns/"
     },
     {
       "lexemeId": "en:babe",
       "lemma": "babe",
       "normalizedKey": "babe",
-      "translationFa": "babe",
+      "translationFa": "عزیزم",
       "translationEn": "babe",
-      "faReading": "babe",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bاِیb",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "The way my heart is beating, babe",
         "translationFa": "way ـم قلب است beating , babe",
         "translationEn": "The way my heart is beating, babe"
-      }
+      },
+      "ipa": "/beɪb/"
     },
     {
       "lexemeId": "en:beating",
       "lemma": "beating",
       "normalizedKey": "beating",
-      "translationFa": "beating",
+      "translationFa": "تپیدن؛ کتک‌زدن",
       "translationEn": "beating",
-      "faReading": "beating",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bایtاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "The way my heart is beating, babe",
         "translationFa": "way ـم قلب است beating , babe",
         "translationEn": "The way my heart is beating, babe"
-      }
+      },
+      "ipa": "/biːtɪŋ/"
     },
     {
       "lexemeId": "en:beautifully",
@@ -4615,15 +4651,16 @@
       "normalizedKey": "beautifully",
       "translationFa": "زیبا",
       "translationEn": "beautifully",
-      "faReading": "beautifully",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bیاوtاَflای",
+      "partFa": "قید",
+      "partEn": "adverb",
       "tone": "blue",
       "example": {
         "text": "Is unfolding beautifully for us",
         "translationFa": "است unfolding زیبا برای us",
         "translationEn": "Is unfolding beautifully for us"
-      }
+      },
+      "ipa": "/bjuːtʌfliː/"
     },
     {
       "lexemeId": "en:beauty",
@@ -4631,79 +4668,84 @@
       "normalizedKey": "beauty",
       "translationFa": "زیبایی",
       "translationEn": "beauty",
-      "faReading": "beauty",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bیاوtای",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Beauty and abundance but you do",
         "translationFa": "زیبایی و abundance اما تو انجام دادن",
         "translationEn": "Beauty and abundance but you do"
-      }
+      },
+      "ipa": "/bjuːtiː/"
     },
     {
       "lexemeId": "en:breath",
       "lemma": "breath",
       "normalizedKey": "breath",
-      "translationFa": "breath",
+      "translationFa": "نفس",
       "translationEn": "breath",
-      "faReading": "breath",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "bراِث",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "I had to count to ten and take a breath",
         "translationFa": "من داشت به شمردن به ten و گرفتن یک breath",
         "translationEn": "I had to count to ten and take a breath"
-      }
+      },
+      "ipa": "/bɹɛθ/"
     },
     {
       "lexemeId": "en:cam",
       "lemma": "cam",
       "normalizedKey": "cam",
-      "translationFa": "cam",
+      "translationFa": "دوربین",
       "translationEn": "cam",
-      "faReading": "cam",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kاَm",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "You should see the way the stars",
         "translationFa": "تو should دیدن way ستاره‌ها",
         "translationEn": "You should see the way the stars"
-      }
+      },
+      "ipa": "/kæm/"
     },
     {
       "lexemeId": "en:came",
       "lemma": "came",
       "normalizedKey": "came",
-      "translationFa": "came",
+      "translationFa": "آمد",
       "translationEn": "came",
-      "faReading": "came",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kاِیm",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Is like every dream I had came true",
         "translationFa": "است like هر رویا من داشت came true",
         "translationEn": "Is like every dream I had came true"
-      }
+      },
+      "ipa": "/keɪm/"
     },
     {
       "lexemeId": "en:comes",
       "lemma": "comes",
       "normalizedKey": "comes",
-      "translationFa": "comes",
+      "translationFa": "آمدنها",
       "translationEn": "comes",
-      "faReading": "comes",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kاَmz",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "We'll take this in until the sun comes up",
         "translationFa": "ما گرفتن این در until خورشید آمدن بالا",
         "translationEn": "We'll take this in until the sun comes up"
-      }
+      },
+      "ipa": "/kʌmz/"
     },
     {
       "lexemeId": "en:count",
@@ -4711,15 +4753,16 @@
       "normalizedKey": "count",
       "translationFa": "شمردن",
       "translationEn": "count",
-      "faReading": "count",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "kاَوnt",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "I had to count to ten and take a breath",
         "translationFa": "من داشت به شمردن به ten و گرفتن یک breath",
         "translationEn": "I had to count to ten and take a breath"
-      }
+      },
+      "ipa": "/kaʊnt/"
     },
     {
       "lexemeId": "en:dark",
@@ -4727,31 +4770,33 @@
       "normalizedKey": "dark",
       "translationFa": "تاریکی",
       "translationEn": "dark",
-      "faReading": "dark",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "dآرk",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "You're glowing in the dark",
         "translationFa": "تو glowing در تاریکی",
         "translationEn": "You're glowing in the dark"
-      }
+      },
+      "ipa": "/dɑːɹk/"
     },
     {
       "lexemeId": "en:detail",
       "lemma": "detail",
       "normalizedKey": "detail",
-      "translationFa": "detail",
+      "translationFa": "جزئیات",
       "translationEn": "detail",
-      "faReading": "detail",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "dاِtاِیl",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "To every little detail in the fabric of the night",
         "translationFa": "به هر little detail در fabric از شب",
         "translationEn": "To every little detail in the fabric of the night"
-      }
+      },
+      "ipa": "/dɪteɪl/"
     },
     {
       "lexemeId": "en:dream",
@@ -4759,47 +4804,50 @@
       "normalizedKey": "dream",
       "translationFa": "رویا",
       "translationEn": "dream",
-      "faReading": "dream",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "dرایm",
+      "partFa": "اسم",
+      "partEn": "noun",
       "tone": "blue",
       "example": {
         "text": "Is like every dream I had came true",
         "translationFa": "است like هر رویا من داشت came true",
         "translationEn": "Is like every dream I had came true"
-      }
+      },
+      "ipa": "/dɹiːm/"
     },
     {
       "lexemeId": "en:fabric",
       "lemma": "fabric",
       "normalizedKey": "fabric",
-      "translationFa": "fabric",
+      "translationFa": "بافت؛ پارچه",
       "translationEn": "fabric",
-      "faReading": "fabric",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fاَbراِk",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "To every little detail in the fabric of the night",
         "translationFa": "به هر little detail در fabric از شب",
         "translationEn": "To every little detail in the fabric of the night"
-      }
+      },
+      "ipa": "/fæbɹɪk/"
     },
     {
       "lexemeId": "en:flash",
       "lemma": "flash",
       "normalizedKey": "flash",
-      "translationFa": "flash",
+      "translationFa": "فلاش؛ برق‌زدن",
       "translationEn": "flash",
-      "faReading": "flash",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "flاَش",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "And then the flash is gone",
         "translationFa": "و then flash است gone",
         "translationEn": "And then the flash is gone"
-      }
+      },
+      "ipa": "/flæʃ/"
     },
     {
       "lexemeId": "en:frame",
@@ -4807,122 +4855,129 @@
       "normalizedKey": "frame",
       "translationFa": "قاب",
       "translationEn": "frame",
-      "faReading": "frame",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fراِیm",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "A perfect picture in the frame",
         "translationFa": "یک perfect تصویر در قاب",
         "translationEn": "A perfect picture in the frame"
-      }
+      },
+      "ipa": "/fɹeɪm/"
     },
     {
       "lexemeId": "en:frozen",
       "lemma": "frozen",
       "normalizedKey": "frozen",
-      "translationFa": "frozen",
+      "translationFa": "منجمد",
       "translationEn": "frozen",
-      "faReading": "frozen",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "fراُوzاَn",
+      "partFa": "صفت",
+      "partEn": "adjective",
       "tone": "blue",
       "example": {
         "text": "You're frozen in motion",
         "translationFa": "تو frozen در motion",
         "translationEn": "You're frozen in motion"
-      }
+      },
+      "ipa": "/fɹoʊzʌn/"
     },
     {
       "lexemeId": "en:getting",
       "lemma": "getting",
       "normalizedKey": "getting",
-      "translationFa": "getting",
+      "translationFa": "شدن؛ گرفتن",
       "translationEn": "getting",
-      "faReading": "getting",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "ɡاِtاِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "It's getting late, but I don't mind",
         "translationFa": "آن getting late , اما من don't ذهن",
         "translationEn": "It's getting late, but I don't mind"
-      }
+      },
+      "ipa": "/ɡɛtɪŋ/"
     },
     {
       "lexemeId": "en:glowing",
       "lemma": "glowing",
       "normalizedKey": "glowing",
-      "translationFa": "glowing",
+      "translationFa": "درخشان",
       "translationEn": "glowing",
-      "faReading": "glowing",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "ɡlاُواِنگ",
+      "partFa": "چندکارکردی",
+      "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
         "text": "You're glowing in the dark",
         "translationFa": "تو glowing در تاریکی",
         "translationEn": "You're glowing in the dark"
-      }
+      },
+      "ipa": "/ɡloʊɪŋ/"
     },
     {
       "lexemeId": "en:gone",
       "lemma": "gone",
       "normalizedKey": "gone",
-      "translationFa": "gone",
+      "translationFa": "رفته",
       "translationEn": "gone",
-      "faReading": "gone",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "ɡآn",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "And then the flash is gone",
         "translationFa": "و then flash است gone",
         "translationEn": "And then the flash is gone"
-      }
+      },
+      "ipa": "/ɡɔːn/"
     },
     {
       "lexemeId": "en:holdin",
       "lemma": "holdin",
       "normalizedKey": "holdin",
-      "translationFa": "holdin",
+      "translationFa": "نگه‌داشتن",
       "translationEn": "holdin",
       "faReading": "holdin",
-      "partFa": "واژه",
-      "partEn": "word",
+      "partFa": "فعل؛ مصدر -ing / صفت مفعولی",
+      "partEn": "verb (gerund/participle)",
       "tone": "blue",
       "example": {
         "text": "But I'll keep holdin' on",
         "translationFa": "اما من نگه داشتن holdin ' ادامه",
         "translationEn": "But I'll keep holdin' on"
-      }
+      },
+      "ipa": "/ˈhoʊldɪn/"
     },
     {
       "lexemeId": "en:illuminate",
       "lemma": "illuminate",
       "normalizedKey": "illuminate",
-      "translationFa": "illuminate",
+      "translationFa": "روشن‌کردن",
       "translationEn": "illuminate",
-      "faReading": "illuminate",
-      "partFa": "واژه",
-      "partEn": "word",
+      "faReading": "اِlاوmاِnاِt",
+      "partFa": "اسم / فعل؛ وابسته به بافت",
+      "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
         "text": "Illuminate your stunning silhouette",
         "translationFa": "Illuminate ـت خیره‌کننده silhouette",
         "translationEn": "Illuminate your stunning silhouette"
-      }
+      },
+      "ipa": "/ɪluːmɪnɪt/"
     }
   ],
   "grammar": [
     {
       "id": "g-camera",
       "conceptId": "en:main-theme",
-      "tagFa": "معنا و کاربرد",
+      "tagFa": "مضمون و معنا",
       "tagEn": "Meaning & use",
-      "titleFa": "Theme & metaphor",
+      "titleFa": "مضمون و استعاره",
       "titleEn": "Theme and metaphor",
-      "bodyFa": "The speaker values lived memory over a photograph; “in my eyes” also means held in the gaze and memory.",
+      "bodyFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "bodyEn": "The speaker values lived memory over a photograph; “in my eyes” also means held in the gaze and memory.",
       "example": {
         "text": "You should see the way the stars",
@@ -4939,23 +4994,23 @@
         "line-7",
         "line-8"
       ],
-      "takeawayFa": "Theme & metaphor",
+      "takeawayFa": "به مضمون و تصویرهای اصلی ترانه توجه کن.",
       "takeawayEn": "Theme and metaphor",
       "check": {
-        "promptFa": "Theme & metaphor چه نقشی دارد؟",
+        "promptFa": "مضمون اصلی این بخش چیست؟",
         "promptEn": "What role does Theme and metaphor play?",
-        "answerFa": "The narrator says a camera is unnecessary because the beloved’s appearance and the moment will remain in memory. Light, colour, and photography create the central imagery.",
+        "answerFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
         "answerEn": "memory and attention"
       }
     },
     {
       "id": "g-phrase",
       "conceptId": "en:key-phrase",
-      "tagFa": "معنا و کاربرد",
+      "tagFa": "عبارت و کاربرد",
       "tagEn": "Meaning & use",
-      "titleFa": "Key phrase",
+      "titleFa": "عبارتِ کلیدی در بافت",
       "titleEn": "Key phrase",
-      "bodyFa": "The phrase “I don’t need a camera” is central to this song and repeats its central idea.",
+      "bodyFa": "عبارت «When everything is black and white, your colour's exploding» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود.",
       "bodyEn": "The song’s recurring phrase “I don’t need a camera” carries the central idea.",
       "example": {
         "text": "When everything is black and white, your colour's exploding",
@@ -4972,23 +5027,23 @@
         "line-19",
         "line-20"
       ],
-      "takeawayFa": "Key phrase",
+      "takeawayFa": "عبارت را همراه با بافت و ترجیع‌بند یاد بگیر.",
       "takeawayEn": "Key phrase",
       "check": {
-        "promptFa": "Key phrase چه نقشی دارد؟",
+        "promptFa": "برای فهم این عبارت به چه چیزی توجه می‌کنیم؟",
         "promptEn": "What role does Key phrase play?",
-        "answerFa": "The narrator says a camera is unnecessary because the beloved’s appearance and the moment will remain in memory. Light, colour, and photography create the central imagery.",
+        "answerFa": "به بافت و مضمون ترانه",
         "answerEn": "memory and attention"
       }
     },
     {
       "id": "g-imagery",
       "conceptId": "en:imagery",
-      "tagFa": "معنا و کاربرد",
+      "tagFa": "تصویرسازی",
       "tagEn": "Meaning & use",
-      "titleFa": "Imagery and mood",
+      "titleFa": "تصویرسازی و حال‌وهوا",
       "titleEn": "Imagery and mood",
-      "bodyFa": "The song builds its mood through concrete images connected to memory and attention.",
+      "bodyFa": "شب با نور و رنگ، خاطره‌ای زنده می‌شود. حتی وقتی فلاش خاموش می‌شود، جزئیات را رها نمی‌کند.",
       "bodyEn": "Notice how the imagery supports the theme of memory and attention.",
       "example": {
         "text": "Never letting go of that inside",
@@ -5005,12 +5060,12 @@
         "line-40",
         "line-41"
       ],
-      "takeawayFa": "Imagery and mood",
+      "takeawayFa": "تصویرها را به احساس و مضمون پیوند بده.",
       "takeawayEn": "Imagery and mood",
       "check": {
-        "promptFa": "Imagery and mood چه نقشی دارد؟",
+        "promptFa": "تصویرهای ترانه چه چیزی می‌سازند؟",
         "promptEn": "What role does Imagery and mood play?",
-        "answerFa": "The narrator says a camera is unnecessary because the beloved’s appearance and the moment will remain in memory. Light, colour, and photography create the central imagery.",
+        "answerFa": "حال‌وهوا و مضمون ترانه",
         "answerEn": "memory and attention"
       }
     }
@@ -5255,12 +5310,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«You should see the way the stars» یعنی چه؟",
       "promptEn": "What does “You should see the way the stars” mean?",
-      "explanationFa": "این سطر تصویری از The narrator says a camera is unnecessary because the beloved’s appearan",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "This line contributes to the song’s theme of memory and attention.",
       "options": [
         {
           "id": "o-1",
-          "fa": "تو should دیدن way ستاره‌ها",
+          "fa": "باید ببینی ستاره‌ها چطور",
           "en": "You should see the way the stars"
         },
         {
@@ -5290,12 +5345,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Beauty and abundance but you do» یعنی چه؟",
       "promptEn": "What does “Beauty and abundance but you do” mean?",
-      "explanationFa": "این سطر تصویری از The narrator says a camera is unnecessary because the beloved’s appearan",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "This line contributes to the song’s theme of memory and attention.",
       "options": [
         {
           "id": "o-1",
-          "fa": "زیبایی و abundance اما تو انجام دادن",
+          "fa": "زیبایی و فراوانی، اما داری",
           "en": "Beauty and abundance but you do"
         },
         {
@@ -5325,12 +5380,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«When everything is black and white, your colour's exploding» یعنی چه؟",
       "promptEn": "What does “When everything is black and white, your colour's exploding” mean?",
-      "explanationFa": "این سطر تصویری از The narrator says a camera is unnecessary because the beloved’s appearan",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "This line contributes to the song’s theme of memory and attention.",
       "options": [
         {
           "id": "o-1",
-          "fa": "وقتی everything است black و white , ـت رنگ منفجرشونده",
+          "fa": "وقتی همه‌چیز سیاه‌وسفید است، رنگِ تو فوران می‌کند",
           "en": "When everything is black and white, your colour's exploding"
         },
         {
@@ -5360,12 +5415,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«And I think that what we have» یعنی چه؟",
       "promptEn": "What does “And I think that what we have” mean?",
-      "explanationFa": "این سطر تصویری از The narrator says a camera is unnecessary because the beloved’s appearan",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "This line contributes to the song’s theme of memory and attention.",
       "options": [
         {
           "id": "o-1",
-          "fa": "و من فکر کردن آن چه ما داشتن",
+          "fa": "و فکر می‌کنم چیزی که داریم",
           "en": "And I think that what we have"
         },
         {
@@ -5395,12 +5450,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«I'll remember how you look tonight for all my life» یعنی چه؟",
       "promptEn": "What does “I'll remember how you look tonight for all my life” mean?",
-      "explanationFa": "این سطر تصویری از The narrator says a camera is unnecessary because the beloved’s appearan",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "This line contributes to the song’s theme of memory and attention.",
       "options": [
         {
           "id": "o-1",
-          "fa": "من به یاد آوردن چطور تو به‌نظر رسیدن امشب برای همه ـم زندگی",
+          "fa": "تمام عمرم به یاد می‌سپارم امشب چه‌طور به نظر می‌رسی",
           "en": "I'll remember how you look tonight for all my life"
         },
         {
@@ -5430,12 +5485,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Never letting go of that inside» یعنی چه؟",
       "promptEn": "What does “Never letting go of that inside” mean?",
-      "explanationFa": "این سطر تصویری از The narrator says a camera is unnecessary because the beloved’s appearan",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "This line contributes to the song’s theme of memory and attention.",
       "options": [
         {
           "id": "o-1",
-          "fa": "هرگز letting رفتن از آن درون",
+          "fa": "و آنچه درونم است را رها نمی‌کنم",
           "en": "Never letting go of that inside"
         },
         {
@@ -5463,12 +5518,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«When you're in my eyes» یعنی چه؟",
       "promptEn": "What does “When you're in my eyes” mean?",
-      "explanationFa": "این سطر تصویری از The narrator says a camera is unnecessary because the beloved’s appearan",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "This line contributes to the song’s theme of memory and attention.",
       "options": [
         {
           "id": "o-1",
-          "fa": "وقتی تو در ـم چشم‌ها",
+          "fa": "وقتی تصویرت در چشم‌هایم است",
           "en": "When you're in my eyes"
         },
         {
@@ -5498,7 +5553,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: You should see the + way the stars",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "Correct order: You should see the + way the stars",
       "lineId": "line-1",
       "chunks": [
@@ -5524,7 +5579,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: You think that + you don't have",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "Correct order: You think that + you don't have",
       "lineId": "line-5",
       "chunks": [
@@ -5550,7 +5605,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: A perfect picture + in the frame",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "Correct order: A perfect picture + in the frame",
       "lineId": "line-9",
       "chunks": [
@@ -5576,7 +5631,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: When everything is + black and white, + your colour's exploding",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "Correct order: When everything is + black and white, + your colour's exploding",
       "lineId": "line-13",
       "chunks": [
@@ -5607,7 +5662,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Is unfolding + beautifully for us",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "Correct order: Is unfolding + beautifully for us",
       "lineId": "line-17",
       "chunks": [
@@ -5633,7 +5688,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Is like every dream + I had came true",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "Correct order: Is like every dream + I had came true",
       "lineId": "line-21",
       "chunks": [
@@ -5659,7 +5714,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: Some visions + don't ever fade",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "Correct order: Some visions + don't ever fade",
       "lineId": "line-25",
       "chunks": [
@@ -5685,7 +5740,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: There's somethin' in the + way you shine",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "Correct order: There's somethin' in the + way you shine",
       "lineId": "line-29",
       "chunks": [
@@ -5711,7 +5766,7 @@
       "skillEn": "Sentence order",
       "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "ترتیب درست: To every little + detail in the fabric + of the night",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "Correct order: To every little + detail in the fabric + of the night",
       "lineId": "line-33",
       "chunks": [
@@ -5742,7 +5797,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «You're» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "The sung text uses the spoken form “You're”.",
       "lineId": "line-3",
       "relatedLexemeIds": [
@@ -5760,7 +5815,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «that's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "The sung text uses the spoken form “that's”.",
       "lineId": "line-7",
       "relatedLexemeIds": [
@@ -5778,7 +5833,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «You're» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "The sung text uses the spoken form “You're”.",
       "lineId": "line-8",
       "relatedLexemeIds": [
@@ -5796,7 +5851,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «I'll» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "The sung text uses the spoken form “I'll”.",
       "lineId": "line-12",
       "relatedLexemeIds": [
@@ -5814,7 +5869,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «colour's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "The sung text uses the spoken form “colour's”.",
       "lineId": "line-13",
       "relatedLexemeIds": [
@@ -5832,7 +5887,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «There's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "The sung text uses the spoken form “There's”.",
       "lineId": "line-14",
       "relatedLexemeIds": [
@@ -5850,7 +5905,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «don't» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "The sung text uses the spoken form “don't”.",
       "lineId": "line-15",
       "relatedLexemeIds": [
@@ -5868,7 +5923,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «It's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "The sung text uses the spoken form “It's”.",
       "lineId": "line-18",
       "relatedLexemeIds": [
@@ -5886,7 +5941,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «We'll» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "The sung text uses the spoken form “We'll”.",
       "lineId": "line-19",
       "relatedLexemeIds": [
@@ -5904,7 +5959,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «I'll» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "The sung text uses the spoken form “I'll”.",
       "lineId": "line-27",
       "relatedLexemeIds": [
@@ -5922,7 +5977,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «colour's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "The sung text uses the spoken form “colour's”.",
       "lineId": "line-28",
       "relatedLexemeIds": [
@@ -5940,7 +5995,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «There's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "The sung text uses the spoken form “There's”.",
       "lineId": "line-29",
       "relatedLexemeIds": [
@@ -5958,7 +6013,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «don't» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "The sung text uses the spoken form “don't”.",
       "lineId": "line-30",
       "relatedLexemeIds": [
@@ -5976,7 +6031,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «I'll» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "The sung text uses the spoken form “I'll”.",
       "lineId": "line-32",
       "relatedLexemeIds": [
@@ -5994,7 +6049,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «I'll» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "The sung text uses the spoken form “I'll”.",
       "lineId": "line-37",
       "relatedLexemeIds": [
@@ -6012,7 +6067,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «colour's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "The sung text uses the spoken form “colour's”.",
       "lineId": "line-38",
       "relatedLexemeIds": [
@@ -6030,7 +6085,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «There's» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "The sung text uses the spoken form “There's”.",
       "lineId": "line-39",
       "relatedLexemeIds": [
@@ -6048,7 +6103,7 @@
       "skillEn": "Complete the word form",
       "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "در متن اجرا «you're» شکل محاوره‌ای/تصریفی است.",
+      "explanationFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
       "explanationEn": "The sung text uses the spoken form “you're”.",
       "lineId": "line-41",
       "relatedLexemeIds": [
@@ -6219,7 +6274,7 @@
           "line-7",
           "line-8"
         ],
-        "noteFa": "The speaker values lived memory over a photograph; “in my eyes” also means held in the gaze and memory.",
+        "noteFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است.",
         "examples": [
           {
             "text": "You should see the way the stars",
@@ -6270,7 +6325,7 @@
             "answer": true
           }
         ],
-        "scriptFa": "The speaker values lived memory over a photograph; “in my eyes” also means held in the gaze and memory."
+        "scriptFa": "زیر نور ستاره‌ها، چهرهٔ محبوبش می‌درخشد. راوی می‌خواهد این لحظه را بی‌واسطه در خاطر نگه دارد. دوربین لازم نیست؛ تصویرِ او در چشم‌ها و ذهنش مانده است."
       },
       {
         "id": "v2",
@@ -6286,7 +6341,7 @@
           "line-19",
           "line-20"
         ],
-        "noteFa": "The phrase “I don’t need a camera” is central to this song and repeats its central idea.",
+        "noteFa": "عبارت «When everything is black and white, your colour's exploding» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود.",
         "examples": [
           {
             "text": "When everything is black and white, your colour's exploding",
@@ -6337,7 +6392,7 @@
             "answer": true
           }
         ],
-        "scriptFa": "The phrase “I don’t need a camera” is central to this song and repeats its central idea."
+        "scriptFa": "عبارت «When everything is black and white, your colour's exploding» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود."
       },
       {
         "id": "v3",
@@ -6353,7 +6408,7 @@
           "line-40",
           "line-41"
         ],
-        "noteFa": "The song builds its mood through concrete images connected to memory and attention.",
+        "noteFa": "شب با نور و رنگ، خاطره‌ای زنده می‌شود. حتی وقتی فلاش خاموش می‌شود، جزئیات را رها نمی‌کند.",
         "examples": [
           {
             "text": "Never letting go of that inside",
@@ -6404,7 +6459,7 @@
             "answer": true
           }
         ],
-        "scriptFa": "The song builds its mood through concrete images connected to memory and attention."
+        "scriptFa": "شب با نور و رنگ، خاطره‌ای زنده می‌شود. حتی وقتی فلاش خاموش می‌شود، جزئیات را رها نمی‌کند."
       }
     ]
   },
