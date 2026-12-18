@@ -6678,7 +6678,7 @@
       "translationFa": "لایق این نیستم"
     },
     {
-      "id": "typing-line-10-you're",
+      "id": "typing-line-10-you-re",
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
@@ -6696,7 +6696,7 @@
       ]
     },
     {
-      "id": "typing-line-21-i'll",
+      "id": "typing-line-21-i-ll",
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
@@ -6714,7 +6714,7 @@
       ]
     },
     {
-      "id": "typing-line-24-we're",
+      "id": "typing-line-24-we-re",
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
@@ -6732,7 +6732,7 @@
       ]
     },
     {
-      "id": "typing-line-26-we'll",
+      "id": "typing-line-26-we-ll",
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
@@ -6750,7 +6750,7 @@
       ]
     },
     {
-      "id": "typing-line-28-i'll",
+      "id": "typing-line-28-i-ll",
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
@@ -6769,13 +6769,11 @@
     },
     {
       "id": "speak-line-11",
-      "type": "speak",
+      "type": "typing",
       "skillFa": "تلفظ و گفتن",
       "skillEn": "Speaking",
       "promptFa": "این سطر را بلند بگو.",
       "promptEn": "Say this line out loud.",
-      "text": "Baby, I'm dancing in the dark",
-      "minScore": 75,
       "lineId": "line-11",
       "relatedLexemeIds": [
         "en:baby",
@@ -6787,17 +6785,19 @@
       ],
       "translationFa": "عزیزم، توی تاریکی می‌رقصم",
       "explanationFa": "در ترانه: «'Cause we were just kids» و «you're holding mine» و «we're so in love». کوتاه‌سازی 're همیشه شکلِ گفتاریِ are است (we are / you are)؛ آپاستروف جای صدای حذف‌شده است. در نوشتارِ خیلی رسمی ممکن است کامل بنویسند، ولی در گفتار همیشه کوتاه می‌آید. اشتباه نکن و 're را با were اشتباه نگیر: 're = are.",
-      "explanationEn": "Say the line smoothly and linked; stress the key word."
+      "explanationEn": "Say the line smoothly and linked; stress the key word.",
+      "context": "Baby, I'm dancing in the dark",
+      "accepted": [
+        "Baby, I'm dancing in the dark"
+      ]
     },
     {
       "id": "speak-line-29",
-      "type": "speak",
+      "type": "typing",
       "skillFa": "تلفظ و گفتن",
       "skillEn": "Speaking",
       "promptFa": "این سطر را بلند بگو.",
       "promptEn": "Say this line out loud.",
-      "text": "I see my future in your eyes",
-      "minScore": 75,
       "lineId": "line-29",
       "relatedLexemeIds": [
         "en:i",
@@ -6809,7 +6809,11 @@
       ],
       "translationFa": "عزیزم، توی تاریکی می‌رقصم",
       "explanationFa": "در ترانه: «'Cause we were just kids» و «you're holding mine» و «we're so in love». کوتاه‌سازی 're همیشه شکلِ گفتاریِ are است (we are / you are)؛ آپاستروف جای صدای حذف‌شده است. در نوشتارِ خیلی رسمی ممکن است کامل بنویسند، ولی در گفتار همیشه کوتاه می‌آید. اشتباه نکن و 're را با were اشتباه نگیر: 're = are.",
-      "explanationEn": "Say the line smoothly and linked; stress the key word."
+      "explanationEn": "Say the line smoothly and linked; stress the key word.",
+      "context": "I see my future in your eyes",
+      "accepted": [
+        "I see my future in your eyes"
+      ]
     },
     {
       "id": "match-1",
@@ -7006,8 +7010,8 @@
             "tokens": [
               {
                 "surface": "Maya",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «Maya»",
+                "translationEn": "maya"
               },
               {
                 "surface": "and",
@@ -7017,13 +7021,13 @@
               },
               {
                 "surface": "Theo",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «Theo»",
+                "translationEn": "theo"
               },
               {
                 "surface": "plan",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «plan»",
+                "translationEn": "plan"
               },
               {
                 "surface": "a",
@@ -7033,13 +7037,13 @@
               },
               {
                 "surface": "small",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «small»",
+                "translationEn": "small"
               },
               {
                 "surface": "evening",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «evening»",
+                "translationEn": "evening"
               },
               {
                 "surface": "in",
@@ -7055,8 +7059,8 @@
               },
               {
                 "surface": "garden.",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «garden.»",
+                "translationEn": "garden."
               }
             ]
           },
@@ -7086,8 +7090,8 @@
               },
               {
                 "surface": "work",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «work»",
+                "translationEn": "work"
               },
               {
                 "surface": "and",
@@ -7109,13 +7113,13 @@
               },
               {
                 "surface": "chairs",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «chairs»",
+                "translationEn": "chairs"
               },
               {
                 "surface": "outside.",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «outside.»",
+                "translationEn": "outside."
               }
             ]
           },
@@ -7145,8 +7149,8 @@
               },
               {
                 "surface": "wet,",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «wet,»",
+                "translationEn": "wet,"
               },
               {
                 "surface": "so",
@@ -7162,8 +7166,8 @@
               },
               {
                 "surface": "walk",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «walk»",
+                "translationEn": "walk"
               },
               {
                 "surface": "barefoot",
@@ -7179,8 +7183,8 @@
               },
               {
                 "surface": "care.",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «care.»",
+                "translationEn": "care."
               }
             ]
           },
@@ -7192,8 +7196,8 @@
             "tokens": [
               {
                 "surface": "Theo",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «Theo»",
+                "translationEn": "theo"
               },
               {
                 "surface": "holds",
@@ -7209,13 +7213,13 @@
               },
               {
                 "surface": "small",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «small»",
+                "translationEn": "small"
               },
               {
                 "surface": "light",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «light»",
+                "translationEn": "light"
               },
               {
                 "surface": "in",
@@ -7245,8 +7249,8 @@
             "tokens": [
               {
                 "surface": "Maya",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «Maya»",
+                "translationEn": "maya"
               },
               {
                 "surface": "says",
@@ -7268,13 +7272,13 @@
               },
               {
                 "surface": "feels",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «feels»",
+                "translationEn": "feels"
               },
               {
                 "surface": "calm",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «calm»",
+                "translationEn": "calm"
               },
               {
                 "surface": "and",
@@ -7284,8 +7288,8 @@
               },
               {
                 "surface": "quiet.",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «quiet.»",
+                "translationEn": "quiet."
               }
             ]
           },
@@ -7345,8 +7349,8 @@
               },
               {
                 "surface": "phone.",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «phone.»",
+                "translationEn": "phone."
               }
             ]
           },
@@ -7400,13 +7404,13 @@
               },
               {
                 "surface": "each",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «each»",
+                "translationEn": "each"
               },
               {
                 "surface": "other.",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «other.»",
+                "translationEn": "other."
               }
             ]
           },
@@ -7436,13 +7440,13 @@
               },
               {
                 "surface": "simple",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «simple»",
+                "translationEn": "simple"
               },
               {
                 "surface": "night,",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «night,»",
+                "translationEn": "night,"
               },
               {
                 "surface": "and",
@@ -7507,8 +7511,8 @@
             "tokens": [
               {
                 "surface": "Theo",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «Theo»",
+                "translationEn": "theo"
               },
               {
                 "surface": "found",
@@ -7524,13 +7528,13 @@
               },
               {
                 "surface": "old",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «old»",
+                "translationEn": "old"
               },
               {
                 "surface": "photo",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «photo»",
+                "translationEn": "photo"
               },
               {
                 "surface": "in",
@@ -7546,13 +7550,13 @@
               },
               {
                 "surface": "wooden",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «wooden»",
+                "translationEn": "wooden"
               },
               {
                 "surface": "box.",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «box.»",
+                "translationEn": "box."
               }
             ]
           },
@@ -7576,8 +7580,8 @@
               },
               {
                 "surface": "picture,",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «picture,»",
+                "translationEn": "picture,"
               },
               {
                 "surface": "a",
@@ -7593,8 +7597,8 @@
               },
               {
                 "surface": "smiles",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «smiles»",
+                "translationEn": "smiles"
               },
               {
                 "surface": "at",
@@ -7610,8 +7614,8 @@
               },
               {
                 "surface": "camera.",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «camera.»",
+                "translationEn": "camera."
               }
             ]
           },
@@ -7623,8 +7627,8 @@
             "tokens": [
               {
                 "surface": "Maya",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «Maya»",
+                "translationEn": "maya"
               },
               {
                 "surface": "says",
@@ -7664,8 +7668,8 @@
               },
               {
                 "surface": "kind.",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «kind.»",
+                "translationEn": "kind."
               }
             ]
           },
@@ -7733,8 +7737,8 @@
             "tokens": [
               {
                 "surface": "Theo",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «Theo»",
+                "translationEn": "theo"
               },
               {
                 "surface": "will",
@@ -7756,8 +7760,8 @@
               },
               {
                 "surface": "photo",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «photo»",
+                "translationEn": "photo"
               },
               {
                 "surface": "to",
@@ -7773,8 +7777,8 @@
               },
               {
                 "surface": "mother.",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «mother.»",
+                "translationEn": "mother."
               }
             ]
           },
@@ -7828,13 +7832,13 @@
               },
               {
                 "surface": "little",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «little»",
+                "translationEn": "little"
               },
               {
                 "surface": "garden.",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «garden.»",
+                "translationEn": "garden."
               }
             ]
           },
@@ -7858,13 +7862,13 @@
               },
               {
                 "surface": "wind",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «wind»",
+                "translationEn": "wind"
               },
               {
                 "surface": "blows,",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «blows,»",
+                "translationEn": "blows,"
               },
               {
                 "surface": "the",
@@ -7900,8 +7904,8 @@
             "tokens": [
               {
                 "surface": "Maya",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «Maya»",
+                "translationEn": "maya"
               },
               {
                 "surface": "whispers",
@@ -7929,8 +7933,8 @@
               },
               {
                 "surface": "'home'.",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «'home'.»",
+                "translationEn": "'home'."
               }
             ]
           }
@@ -7953,8 +7957,8 @@
               },
               {
                 "surface": "small",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «small»",
+                "translationEn": "small"
               },
               {
                 "surface": "child",
@@ -7964,8 +7968,8 @@
               },
               {
                 "surface": "runs",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «runs»",
+                "translationEn": "runs"
               },
               {
                 "surface": "between",
@@ -7981,8 +7985,8 @@
               },
               {
                 "surface": "trees.",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «trees.»",
+                "translationEn": "trees."
               }
             ]
           },
@@ -8042,8 +8046,8 @@
               },
               {
                 "surface": "quick.",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «quick.»",
+                "translationEn": "quick."
               }
             ]
           },
@@ -8097,8 +8101,8 @@
               },
               {
                 "surface": "others.",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «others.»",
+                "translationEn": "others."
               }
             ]
           },
@@ -8122,8 +8126,8 @@
               },
               {
                 "surface": "sit",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «sit»",
+                "translationEn": "sit"
               },
               {
                 "surface": "on",
@@ -8151,8 +8155,8 @@
               },
               {
                 "surface": "eat",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «eat»",
+                "translationEn": "eat"
               },
               {
                 "surface": "in",
@@ -8206,8 +8210,8 @@
               },
               {
                 "surface": "evening",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «evening»",
+                "translationEn": "evening"
               },
               {
                 "surface": "is",
@@ -8231,8 +8235,8 @@
             "tokens": [
               {
                 "surface": "Theo",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «Theo»",
+                "translationEn": "theo"
               },
               {
                 "surface": "sees",
@@ -8260,8 +8264,8 @@
               },
               {
                 "surface": "Maya's",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «Maya's»",
+                "translationEn": "maya's"
               },
               {
                 "surface": "eyes.",
@@ -8291,8 +8295,8 @@
               },
               {
                 "surface": "'Be",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «'Be»",
+                "translationEn": "'be"
               },
               {
                 "surface": "my",
@@ -8302,8 +8306,8 @@
               },
               {
                 "surface": "friend,",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «friend,»",
+                "translationEn": "friend,"
               },
               {
                 "surface": "and",
@@ -8325,8 +8329,8 @@
               },
               {
                 "surface": "yours.'",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «yours.'»",
+                "translationEn": "yours.'"
               }
             ]
           },
@@ -8356,13 +8360,13 @@
               },
               {
                 "surface": "small",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «small»",
+                "translationEn": "small"
               },
               {
                 "surface": "promise,",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «promise,»",
+                "translationEn": "promise,"
               },
               {
                 "surface": "but",
@@ -8378,8 +8382,8 @@
               },
               {
                 "surface": "means",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «means»",
+                "translationEn": "means"
               },
               {
                 "surface": "a",
@@ -8389,8 +8393,8 @@
               },
               {
                 "surface": "lot.",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «lot.»",
+                "translationEn": "lot."
               }
             ]
           }
@@ -8413,13 +8417,13 @@
               },
               {
                 "surface": "phone",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «phone»",
+                "translationEn": "phone"
               },
               {
                 "surface": "lights",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «lights»",
+                "translationEn": "lights"
               },
               {
                 "surface": "up",
@@ -8441,8 +8445,8 @@
               },
               {
                 "surface": "message",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «message»",
+                "translationEn": "message"
               },
               {
                 "surface": "from",
@@ -8466,13 +8470,13 @@
             "tokens": [
               {
                 "surface": "Maya",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «Maya»",
+                "translationEn": "maya"
               },
               {
                 "surface": "reads",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «reads»",
+                "translationEn": "reads"
               },
               {
                 "surface": "it",
@@ -8506,8 +8510,8 @@
               },
               {
                 "surface": "smiles.",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «smiles.»",
+                "translationEn": "smiles."
               }
             ]
           },
@@ -8525,8 +8529,8 @@
               },
               {
                 "surface": "message",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «message»",
+                "translationEn": "message"
               },
               {
                 "surface": "says",
@@ -8616,8 +8620,8 @@
               },
               {
                 "surface": "plan",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «plan»",
+                "translationEn": "plan"
               },
               {
                 "surface": "tonight.",
@@ -8635,13 +8639,13 @@
             "tokens": [
               {
                 "surface": "Theo",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «Theo»",
+                "translationEn": "theo"
               },
               {
                 "surface": "takes",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «takes»",
+                "translationEn": "takes"
               },
               {
                 "surface": "her",
@@ -8669,8 +8673,8 @@
               },
               {
                 "surface": "walk",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «walk»",
+                "translationEn": "walk"
               },
               {
                 "surface": "on.",
@@ -8700,13 +8704,13 @@
               },
               {
                 "surface": "plays",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «plays»",
+                "translationEn": "plays"
               },
               {
                 "surface": "again,",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «again,»",
+                "translationEn": "again,"
               },
               {
                 "surface": "their",
@@ -8778,8 +8782,8 @@
               },
               {
                 "surface": "two",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «two»",
+                "translationEn": "two"
               },
               {
                 "surface": "of",
@@ -8809,13 +8813,13 @@
               },
               {
                 "surface": "feels",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «feels»",
+                "translationEn": "feels"
               },
               {
                 "surface": "like",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «like»",
+                "translationEn": "like"
               },
               {
                 "surface": "a",
@@ -8849,8 +8853,8 @@
               },
               {
                 "surface": "keep.",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «keep.»",
+                "translationEn": "keep."
               }
             ]
           }
@@ -8873,8 +8877,8 @@
               },
               {
                 "surface": "wind",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «wind»",
+                "translationEn": "wind"
               },
               {
                 "surface": "carries",
@@ -8890,8 +8894,8 @@
               },
               {
                 "surface": "smell",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «smell»",
+                "translationEn": "smell"
               },
               {
                 "surface": "of",
@@ -8901,8 +8905,8 @@
               },
               {
                 "surface": "wet",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «wet»",
+                "translationEn": "wet"
               },
               {
                 "surface": "grass.",
@@ -8920,13 +8924,13 @@
             "tokens": [
               {
                 "surface": "Maya",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «Maya»",
+                "translationEn": "maya"
               },
               {
                 "surface": "has",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «has»",
+                "translationEn": "has"
               },
               {
                 "surface": "faith",
@@ -8974,8 +8978,8 @@
             "tokens": [
               {
                 "surface": "Theo",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «Theo»",
+                "translationEn": "theo"
               },
               {
                 "surface": "says",
@@ -9003,13 +9007,13 @@
               },
               {
                 "surface": "old",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «old»",
+                "translationEn": "old"
               },
               {
                 "surface": "friend",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «friend»",
+                "translationEn": "friend"
               },
               {
                 "surface": "in",
@@ -9057,8 +9061,8 @@
               },
               {
                 "surface": "stars",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «stars»",
+                "translationEn": "stars"
               },
               {
                 "surface": "and",
@@ -9068,8 +9072,8 @@
               },
               {
                 "surface": "speak",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «speak»",
+                "translationEn": "speak"
               },
               {
                 "surface": "in",
@@ -9123,8 +9127,8 @@
               },
               {
                 "surface": "calm",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «calm»",
+                "translationEn": "calm"
               },
               {
                 "surface": "more",
@@ -9172,13 +9176,13 @@
               },
               {
                 "surface": "night",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «night»",
+                "translationEn": "night"
               },
               {
                 "surface": "ends,",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «ends,»",
+                "translationEn": "ends,"
               },
               {
                 "surface": "they",
@@ -9238,8 +9242,8 @@
               },
               {
                 "surface": "moment,",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «moment,»",
+                "translationEn": "moment,"
               },
               {
                 "surface": "and",
@@ -9293,18 +9297,18 @@
               },
               {
                 "surface": "garden",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «garden»",
+                "translationEn": "garden"
               },
               {
                 "surface": "stays",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «stays»",
+                "translationEn": "stays"
               },
               {
                 "surface": "quiet,",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «quiet,»",
+                "translationEn": "quiet,"
               },
               {
                 "surface": "and",
@@ -9326,13 +9330,13 @@
               },
               {
                 "surface": "feels",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «feels»",
+                "translationEn": "feels"
               },
               {
                 "surface": "like",
-                "translationFa": "",
-                "translationEn": ""
+                "translationFa": "واژهٔ «like»",
+                "translationEn": "like"
               },
               {
                 "surface": "home.",
@@ -9374,8 +9378,7 @@
         ],
         "links": {
           "lexemeIds": [
-            "en:fall",
-            "en:love2"
+            "en:fall"
           ],
           "grammarIds": [
             "past-simple-irregular"
@@ -10160,7 +10163,7 @@
           "distractors": [
             "them",
             "mess",
-            "oh"
+            "window"
           ]
         },
         {
@@ -10310,7 +10313,6 @@
         {
           "lineId": "line-17",
           "tokens": [
-            2,
             2
           ],
           "distractors": [
@@ -10339,7 +10341,7 @@
           ],
           "distractors": [
             "for",
-            "well",
+            "window",
             "to"
           ]
         },
@@ -10514,7 +10516,6 @@
         {
           "lineId": "line-34",
           "tokens": [
-            2,
             2
           ],
           "distractors": [
@@ -10634,7 +10635,6 @@
         {
           "lineId": "line-44",
           "tokens": [
-            2,
             2
           ],
           "distractors": [
