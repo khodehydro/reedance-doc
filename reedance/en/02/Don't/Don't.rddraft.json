@@ -61,7 +61,8 @@
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "met",
@@ -71,7 +72,8 @@
         {
           "surface": "this",
           "translationFa": "این",
-          "translationEn": "this"
+          "translationEn": "this",
+          "lexemeId": "en:this"
         },
         {
           "surface": "girl",
@@ -81,7 +83,8 @@
         {
           "surface": "late",
           "translationFa": "late",
-          "translationEn": "late"
+          "translationEn": "late",
+          "lexemeId": "en:late"
         },
         {
           "surface": "last",
@@ -91,35 +94,40 @@
         {
           "surface": "year",
           "translationFa": "سال",
-          "translationEn": "year"
+          "translationEn": "year",
+          "lexemeId": "en:year"
         }
       ]
     },
     {
       "id": "line-4",
       "text": "She said, \"Don't you worry, if I disappear\"",
-      "translationFa": "گفت: «اگر ناپدید شدم، نگران نباش»",
+      "translationFa": "گفت: «اگه ناپدید شدم، نگران نباش»",
       "translationEn": "She said, \"Don't you worry, if I disappear\"",
       "tokens": [
         {
           "surface": "She",
           "translationFa": "او (زن)",
-          "translationEn": "she"
+          "translationEn": "she",
+          "lexemeId": "en:she"
         },
         {
           "surface": "said,",
           "translationFa": "said",
-          "translationEn": "said"
+          "translationEn": "said",
+          "lexemeId": "en:said"
         },
         {
           "surface": "\"Don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "worry,",
@@ -128,13 +136,15 @@
         },
         {
           "surface": "if",
-          "translationFa": "اگر",
-          "translationEn": "if"
+          "translationFa": "اگه",
+          "translationEn": "if",
+          "lexemeId": "en:if"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "disappear\"",
@@ -152,27 +162,32 @@
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "told",
           "translationFa": "told",
-          "translationEn": "told"
+          "translationEn": "told",
+          "lexemeId": "en:told"
         },
         {
           "surface": "her",
-          "translationFa": "او را / ـِ او (زن)",
-          "translationEn": "her"
+          "translationFa": "او رو / ـِ او (زن)",
+          "translationEn": "her",
+          "lexemeId": "en:her"
         },
         {
           "surface": "I'm",
           "translationFa": "i'm",
-          "translationEn": "i'm"
+          "translationEn": "i'm",
+          "lexemeId": "en:i-m"
         },
         {
           "surface": "not",
           "translationFa": "نه، نمی‌/ناـ",
-          "translationEn": "not"
+          "translationEn": "not",
+          "lexemeId": "en:not"
         },
         {
           "surface": "really",
@@ -182,17 +197,20 @@
         {
           "surface": "looking",
           "translationFa": "looking",
-          "translationEn": "looking"
+          "translationEn": "looking",
+          "lexemeId": "en:looking"
         },
         {
           "surface": "for",
           "translationFa": "برای، به‌خاطر",
-          "translationEn": "for"
+          "translationEn": "for",
+          "lexemeId": "en:for"
         },
         {
           "surface": "another",
           "translationFa": "دیگر",
-          "translationEn": "another"
+          "translationEn": "another",
+          "lexemeId": "en:another"
         },
         {
           "surface": "mistake",
@@ -204,13 +222,14 @@
     {
       "id": "line-6",
       "text": "I called an old friend thinking that the trouble could wait",
-      "translationFa": "به دوستی قدیمی زنگ زدم و فکر کردم دردسر می‌تواند صبر کند",
+      "translationFa": "به دوستی قدیمی زنگ زدم و فکر کردم دردسر می‌تونه صبر کند",
       "translationEn": "I called an old friend thinking that the trouble could wait",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "called",
@@ -220,32 +239,38 @@
         {
           "surface": "an",
           "translationFa": "یک (پیش از حروف صدادار)",
-          "translationEn": "an (indefinite article)"
+          "translationEn": "an (indefinite article)",
+          "lexemeId": "en:an"
         },
         {
           "surface": "old",
           "translationFa": "پیر، قدیمی",
-          "translationEn": "old"
+          "translationEn": "old",
+          "lexemeId": "en:old"
         },
         {
           "surface": "friend",
           "translationFa": "دوست",
-          "translationEn": "friend"
+          "translationEn": "friend",
+          "lexemeId": "en:friend"
         },
         {
           "surface": "thinking",
           "translationFa": "فکر کردن",
-          "translationEn": "to think"
+          "translationEn": "to think",
+          "lexemeId": "en:think"
         },
         {
           "surface": "that",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "trouble",
@@ -254,7 +279,7 @@
         },
         {
           "surface": "could",
-          "translationFa": "می‌توانست",
+          "translationFa": "می‌تونست",
           "translationEn": "could"
         },
         {
@@ -273,17 +298,20 @@
         {
           "surface": "But",
           "translationFa": "ولی، اما",
-          "translationEn": "but"
+          "translationEn": "but",
+          "lexemeId": "en:but"
         },
         {
           "surface": "then",
           "translationFa": "آن‌وقت، بعد",
-          "translationEn": "then"
+          "translationEn": "then",
+          "lexemeId": "en:then"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "jumped",
@@ -293,17 +321,20 @@
         {
           "surface": "right",
           "translationFa": "right",
-          "translationEn": "right"
+          "translationEn": "right",
+          "lexemeId": "en:right"
         },
         {
           "surface": "in,",
           "translationFa": "در، داخل",
-          "translationEn": "in"
+          "translationEn": "in",
+          "lexemeId": "en:in"
         },
         {
           "surface": "a",
           "translationFa": "یک، حرف تعریف نکره",
-          "translationEn": "a (indefinite article)"
+          "translationEn": "a (indefinite article)",
+          "lexemeId": "en:a"
         },
         {
           "surface": "week",
@@ -331,7 +362,8 @@
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "reckon",
@@ -341,7 +373,8 @@
         {
           "surface": "she",
           "translationFa": "او (زن)",
-          "translationEn": "she"
+          "translationEn": "she",
+          "lexemeId": "en:she"
         },
         {
           "surface": "was",
@@ -351,22 +384,26 @@
         {
           "surface": "only",
           "translationFa": "only",
-          "translationEn": "only"
+          "translationEn": "only",
+          "lexemeId": "en:only"
         },
         {
           "surface": "looking",
           "translationFa": "looking",
-          "translationEn": "looking"
+          "translationEn": "looking",
+          "lexemeId": "en:looking"
         },
         {
           "surface": "for",
           "translationFa": "برای، به‌خاطر",
-          "translationEn": "for"
+          "translationEn": "for",
+          "lexemeId": "en:for"
         },
         {
           "surface": "a",
           "translationFa": "یک، حرف تعریف نکره",
-          "translationEn": "a (indefinite article)"
+          "translationEn": "a (indefinite article)",
+          "lexemeId": "en:a"
         },
         {
           "surface": "lover",
@@ -376,7 +413,8 @@
         {
           "surface": "to",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "burn",
@@ -388,18 +426,20 @@
     {
       "id": "line-9",
       "text": "But I gave her my time for two or three nights",
-      "translationFa": "اما دو سه شب وقتم را برای او گذاشتم",
+      "translationFa": "اما دو سه شب وقتم رو برای او گذاشتم",
       "translationEn": "But I gave her my time for two or three nights",
       "tokens": [
         {
           "surface": "But",
           "translationFa": "ولی، اما",
-          "translationEn": "but"
+          "translationEn": "but",
+          "lexemeId": "en:but"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "gave",
@@ -408,23 +448,27 @@
         },
         {
           "surface": "her",
-          "translationFa": "او را / ـِ او (زن)",
-          "translationEn": "her"
+          "translationFa": "او رو / ـِ او (زن)",
+          "translationEn": "her",
+          "lexemeId": "en:her"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "time",
           "translationFa": "زمان",
-          "translationEn": "time"
+          "translationEn": "time",
+          "lexemeId": "en:time"
         },
         {
           "surface": "for",
           "translationFa": "برای، به‌خاطر",
-          "translationEn": "for"
+          "translationEn": "for",
+          "lexemeId": "en:for"
         },
         {
           "surface": "two",
@@ -434,7 +478,8 @@
         {
           "surface": "or",
           "translationFa": "یا",
-          "translationEn": "or"
+          "translationEn": "or",
+          "lexemeId": "en:or"
         },
         {
           "surface": "three",
@@ -451,33 +496,38 @@
     {
       "id": "line-10",
       "text": "Then I put it on pause until the moment was right",
-      "translationFa": "بعد رابطه را متوقف کردم تا وقتش برسد",
+      "translationFa": "بعد رابطه رو متوقف کردم تا وقتش برسد",
       "translationEn": "Then I put it on pause until the moment was right",
       "tokens": [
         {
           "surface": "Then",
           "translationFa": "آن‌وقت، بعد",
-          "translationEn": "then"
+          "translationEn": "then",
+          "lexemeId": "en:then"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "put",
           "translationFa": "put",
-          "translationEn": "put"
+          "translationEn": "put",
+          "lexemeId": "en:put"
         },
         {
           "surface": "it",
           "translationFa": "آن، این موضوع",
-          "translationEn": "it"
+          "translationEn": "it",
+          "lexemeId": "en:it"
         },
         {
           "surface": "on",
           "translationFa": "روی، بر",
-          "translationEn": "on"
+          "translationEn": "on",
+          "lexemeId": "en:on"
         },
         {
           "surface": "pause",
@@ -487,12 +537,14 @@
         {
           "surface": "until",
           "translationFa": "until",
-          "translationEn": "until"
+          "translationEn": "until",
+          "lexemeId": "en:until"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "moment",
@@ -507,7 +559,8 @@
         {
           "surface": "right",
           "translationFa": "right",
-          "translationEn": "right"
+          "translationEn": "right",
+          "lexemeId": "en:right"
         }
       ]
     },
@@ -520,7 +573,8 @@
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "went",
@@ -530,12 +584,14 @@
         {
           "surface": "away",
           "translationFa": "دور",
-          "translationEn": "away"
+          "translationEn": "away",
+          "lexemeId": "en:away"
         },
         {
           "surface": "for",
           "translationFa": "برای، به‌خاطر",
-          "translationEn": "for"
+          "translationEn": "for",
+          "lexemeId": "en:for"
         },
         {
           "surface": "months",
@@ -545,12 +601,14 @@
         {
           "surface": "until",
           "translationFa": "until",
-          "translationEn": "until"
+          "translationEn": "until",
+          "lexemeId": "en:until"
         },
         {
           "surface": "our",
           "translationFa": "مال ما، ـِ ما",
-          "translationEn": "our"
+          "translationEn": "our",
+          "lexemeId": "en:our"
         },
         {
           "surface": "paths",
@@ -565,7 +623,8 @@
         {
           "surface": "again",
           "translationFa": "دوباره",
-          "translationEn": "again"
+          "translationEn": "again",
+          "lexemeId": "en:again"
         }
       ]
     },
@@ -578,22 +637,26 @@
         {
           "surface": "She",
           "translationFa": "او (زن)",
-          "translationEn": "she"
+          "translationEn": "she",
+          "lexemeId": "en:she"
         },
         {
           "surface": "told",
           "translationFa": "told",
-          "translationEn": "told"
+          "translationEn": "told",
+          "lexemeId": "en:told"
         },
         {
           "surface": "me",
           "translationFa": "مرا، به من",
-          "translationEn": "me"
+          "translationEn": "me",
+          "lexemeId": "en:me"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "was",
@@ -603,27 +666,32 @@
         {
           "surface": "never",
           "translationFa": "هرگز",
-          "translationEn": "never"
+          "translationEn": "never",
+          "lexemeId": "en:never"
         },
         {
           "surface": "looking",
           "translationFa": "looking",
-          "translationEn": "looking"
+          "translationEn": "looking",
+          "lexemeId": "en:looking"
         },
         {
           "surface": "for",
           "translationFa": "برای، به‌خاطر",
-          "translationEn": "for"
+          "translationEn": "for",
+          "lexemeId": "en:for"
         },
         {
           "surface": "a",
           "translationFa": "یک، حرف تعریف نکره",
-          "translationEn": "a (indefinite article)"
+          "translationEn": "a (indefinite article)",
+          "lexemeId": "en:a"
         },
         {
           "surface": "friend",
           "translationFa": "دوست",
-          "translationEn": "friend"
+          "translationEn": "friend",
+          "lexemeId": "en:friend"
         }
       ]
     },
@@ -636,16 +704,18 @@
         {
           "surface": "Maybe",
           "translationFa": "شاید",
-          "translationEn": "maybe"
+          "translationEn": "maybe",
+          "lexemeId": "en:maybe"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "could",
-          "translationFa": "می‌توانست",
+          "translationFa": "می‌تونست",
           "translationEn": "could"
         },
         {
@@ -656,12 +726,14 @@
         {
           "surface": "by",
           "translationFa": "توسط، کنار",
-          "translationEn": "by"
+          "translationEn": "by",
+          "lexemeId": "en:by"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "room",
@@ -671,7 +743,8 @@
         {
           "surface": "around",
           "translationFa": "اطراف",
-          "translationEn": "around"
+          "translationEn": "around",
+          "lexemeId": "en:around"
         },
         {
           "surface": "ten",
@@ -689,7 +762,8 @@
         {
           "surface": "Baby,",
           "translationFa": "baby",
-          "translationEn": "baby"
+          "translationEn": "baby",
+          "lexemeId": "en:baby"
         },
         {
           "surface": "bring",
@@ -699,7 +773,8 @@
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "lemon",
@@ -709,12 +784,14 @@
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "a",
           "translationFa": "یک، حرف تعریف نکره",
-          "translationEn": "a (indefinite article)"
+          "translationEn": "a (indefinite article)",
+          "lexemeId": "en:a"
         },
         {
           "surface": "bottle",
@@ -724,7 +801,8 @@
         {
           "surface": "of",
           "translationFa": "از، ـِ",
-          "translationEn": "of"
+          "translationEn": "of",
+          "lexemeId": "en:of"
         },
         {
           "surface": "gin",
@@ -747,22 +825,26 @@
         {
           "surface": "be",
           "translationFa": "بودن، شدن",
-          "translationEn": "to be"
+          "translationEn": "to be",
+          "lexemeId": "en:be"
         },
         {
           "surface": "in",
           "translationFa": "در، داخل",
-          "translationEn": "in"
+          "translationEn": "in",
+          "lexemeId": "en:in"
         },
         {
           "surface": "between",
           "translationFa": "between",
-          "translationEn": "between"
+          "translationEn": "between",
+          "lexemeId": "en:between"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "sheets",
@@ -777,12 +859,14 @@
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "late",
           "translationFa": "late",
-          "translationEn": "late"
+          "translationEn": "late",
+          "lexemeId": "en:late"
         },
         {
           "surface": "a.m.",
@@ -794,23 +878,26 @@
     {
       "id": "line-16",
       "text": "Baby, if you wanted me, then you should have just said",
-      "translationFa": "عزیزم، اگر مرا می‌خواستی، کافی بود بگویی",
+      "translationFa": "عزیزم، اگه مرا می‌خواستی، کافی بود بگویی",
       "translationEn": "Baby, if you wanted me, then you should have just said",
       "tokens": [
         {
           "surface": "Baby,",
           "translationFa": "baby",
-          "translationEn": "baby"
+          "translationEn": "baby",
+          "lexemeId": "en:baby"
         },
         {
           "surface": "if",
-          "translationFa": "اگر",
-          "translationEn": "if"
+          "translationFa": "اگه",
+          "translationEn": "if",
+          "lexemeId": "en:if"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "wanted",
@@ -820,37 +907,44 @@
         {
           "surface": "me,",
           "translationFa": "مرا، به من",
-          "translationEn": "me"
+          "translationEn": "me",
+          "lexemeId": "en:me"
         },
         {
           "surface": "then",
           "translationFa": "آن‌وقت، بعد",
-          "translationEn": "then"
+          "translationEn": "then",
+          "lexemeId": "en:then"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "should",
           "translationFa": "should",
-          "translationEn": "should"
+          "translationEn": "should",
+          "lexemeId": "en:should"
         },
         {
           "surface": "have",
           "translationFa": "داشتن",
-          "translationEn": "to have"
+          "translationEn": "to have",
+          "lexemeId": "en:have"
         },
         {
           "surface": "just",
           "translationFa": "just",
-          "translationEn": "just"
+          "translationEn": "just",
+          "lexemeId": "en:just"
         },
         {
           "surface": "said",
           "translationFa": "said",
-          "translationEn": "said"
+          "translationEn": "said",
+          "lexemeId": "en:said"
         }
       ]
     },
@@ -868,7 +962,8 @@
         {
           "surface": "singing",
           "translationFa": "singing",
-          "translationEn": "singing"
+          "translationEn": "singing",
+          "lexemeId": "en:singing"
         }
       ]
     },
@@ -894,7 +989,8 @@
         {
           "surface": "Don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "-",
@@ -904,17 +1000,20 @@
         {
           "surface": "with",
           "translationFa": "با، به‌همراه",
-          "translationEn": "with"
+          "translationEn": "with",
+          "lexemeId": "en:with"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "love",
           "translationFa": "دوست داشتن",
-          "translationEn": "love"
+          "translationEn": "love",
+          "lexemeId": "en:love"
         }
       ]
     },
@@ -927,12 +1026,14 @@
         {
           "surface": "That",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "heart",
           "translationFa": "قلب",
-          "translationEn": "heart"
+          "translationEn": "heart",
+          "lexemeId": "en:heart"
         },
         {
           "surface": "is",
@@ -942,12 +1043,14 @@
         {
           "surface": "so",
           "translationFa": "این‌قدر، پس",
-          "translationEn": "so"
+          "translationEn": "so",
+          "lexemeId": "en:so"
         },
         {
           "surface": "cold",
           "translationFa": "سرد",
-          "translationEn": "cold"
+          "translationEn": "cold",
+          "lexemeId": "en:cold"
         }
       ]
     },
@@ -960,60 +1063,70 @@
         {
           "surface": "All",
           "translationFa": "همه، تمام",
-          "translationEn": "all"
+          "translationEn": "all",
+          "lexemeId": "en:all"
         },
         {
           "surface": "over",
           "translationFa": "روی، تمام‌شده",
-          "translationEn": "over"
+          "translationEn": "over",
+          "lexemeId": "en:over"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "own",
           "translationFa": "own",
-          "translationEn": "own"
+          "translationEn": "own",
+          "lexemeId": "en:own"
         }
       ]
     },
     {
       "id": "line-22",
       "text": "I don't wanna know that, babe",
-      "translationFa": "نمی‌خواهم این را بدانم، عزیزم",
+      "translationFa": "نمی‌خوام این رو بدانم، عزیزم",
       "translationEn": "I don't wanna know that, babe",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "wanna",
           "translationFa": "wanna",
-          "translationEn": "wanna"
+          "translationEn": "wanna",
+          "lexemeId": "en:wanna"
         },
         {
           "surface": "know",
           "translationFa": "دانستن",
-          "translationEn": "know"
+          "translationEn": "know",
+          "lexemeId": "en:know"
         },
         {
           "surface": "that,",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "babe",
           "translationFa": "babe",
-          "translationEn": "babe"
+          "translationEn": "babe",
+          "lexemeId": "en:babe"
         }
       ]
     },
@@ -1039,7 +1152,8 @@
         {
           "surface": "Don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "-",
@@ -1049,45 +1163,52 @@
         {
           "surface": "with",
           "translationFa": "با، به‌همراه",
-          "translationEn": "with"
+          "translationEn": "with",
+          "lexemeId": "en:with"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "love",
           "translationFa": "دوست داشتن",
-          "translationEn": "love"
+          "translationEn": "love",
+          "lexemeId": "en:love"
         }
       ]
     },
     {
       "id": "line-25",
       "text": "I told her, she knows",
-      "translationFa": "به او گفتم؛ خودش می‌داند",
+      "translationFa": "به او گفتم؛ خودش می‌دونه",
       "translationEn": "I told her, she knows",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "told",
           "translationFa": "told",
-          "translationEn": "told"
+          "translationEn": "told",
+          "lexemeId": "en:told"
         },
         {
           "surface": "her,",
-          "translationFa": "او را / ـِ او (زن)",
-          "translationEn": "her"
+          "translationFa": "او رو / ـِ او (زن)",
+          "translationEn": "her",
+          "lexemeId": "en:her"
         },
         {
           "surface": "she",
           "translationFa": "او (زن)",
-          "translationEn": "she"
+          "translationEn": "she",
+          "lexemeId": "en:she"
         },
         {
           "surface": "knows",
@@ -1105,60 +1226,70 @@
         {
           "surface": "Take",
           "translationFa": "گرفتن",
-          "translationEn": "take"
+          "translationEn": "take",
+          "lexemeId": "en:take"
         },
         {
           "surface": "aim",
           "translationFa": "aim",
-          "translationEn": "aim"
+          "translationEn": "aim",
+          "lexemeId": "en:aim"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "reload",
           "translationFa": "reload",
-          "translationEn": "reload"
+          "translationEn": "reload",
+          "lexemeId": "en:reload"
         }
       ]
     },
     {
       "id": "line-27",
       "text": "I don't wanna know that, babe",
-      "translationFa": "نمی‌خواهم این را بدانم، عزیزم",
+      "translationFa": "نمی‌خوام این رو بدانم، عزیزم",
       "translationEn": "I don't wanna know that, babe",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "wanna",
           "translationFa": "wanna",
-          "translationEn": "wanna"
+          "translationEn": "wanna",
+          "lexemeId": "en:wanna"
         },
         {
           "surface": "know",
           "translationFa": "دانستن",
-          "translationEn": "know"
+          "translationEn": "know",
+          "lexemeId": "en:know"
         },
         {
           "surface": "that,",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "babe",
           "translationFa": "babe",
-          "translationEn": "babe"
+          "translationEn": "babe",
+          "lexemeId": "en:babe"
         }
       ]
     },
@@ -1178,23 +1309,26 @@
     {
       "id": "line-29",
       "text": "And for a couple of weeks, I only want to see her",
-      "translationFa": "چند هفته‌ای فقط می‌خواستم او را ببینم",
+      "translationFa": "چند هفته‌ای فقط می‌خواستم او رو ببینم",
       "translationEn": "And for a couple of weeks, I only want to see her",
       "tokens": [
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "for",
           "translationFa": "برای، به‌خاطر",
-          "translationEn": "for"
+          "translationEn": "for",
+          "lexemeId": "en:for"
         },
         {
           "surface": "a",
           "translationFa": "یک، حرف تعریف نکره",
-          "translationEn": "a (indefinite article)"
+          "translationEn": "a (indefinite article)",
+          "lexemeId": "en:a"
         },
         {
           "surface": "couple",
@@ -1204,7 +1338,8 @@
         {
           "surface": "of",
           "translationFa": "از، ـِ",
-          "translationEn": "of"
+          "translationEn": "of",
+          "lexemeId": "en:of"
         },
         {
           "surface": "weeks,",
@@ -1214,22 +1349,26 @@
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "only",
           "translationFa": "only",
-          "translationEn": "only"
+          "translationEn": "only",
+          "lexemeId": "en:only"
         },
         {
           "surface": "want",
           "translationFa": "want",
-          "translationEn": "want"
+          "translationEn": "want",
+          "lexemeId": "en:want"
         },
         {
           "surface": "to",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "see",
@@ -1238,21 +1377,23 @@
         },
         {
           "surface": "her",
-          "translationFa": "او را / ـِ او (زن)",
-          "translationEn": "her"
+          "translationFa": "او رو / ـِ او (زن)",
+          "translationEn": "her",
+          "lexemeId": "en:her"
         }
       ]
     },
     {
       "id": "line-30",
       "text": "We drink away the days with a take away pizza",
-      "translationFa": "روزها را با نوشیدنی و پیتزای بیرون‌بر می‌گذراندیم",
+      "translationFa": "روزها رو با نوشیدنی و پیتزای بیرون‌بر می‌گذراندیم",
       "translationEn": "We drink away the days with a take away pizza",
       "tokens": [
         {
           "surface": "We",
           "translationFa": "ما",
-          "translationEn": "we"
+          "translationEn": "we",
+          "lexemeId": "en:we"
         },
         {
           "surface": "drink",
@@ -1262,37 +1403,44 @@
         {
           "surface": "away",
           "translationFa": "دور",
-          "translationEn": "away"
+          "translationEn": "away",
+          "lexemeId": "en:away"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "days",
           "translationFa": "روز",
-          "translationEn": "day"
+          "translationEn": "day",
+          "lexemeId": "en:day"
         },
         {
           "surface": "with",
           "translationFa": "با، به‌همراه",
-          "translationEn": "with"
+          "translationEn": "with",
+          "lexemeId": "en:with"
         },
         {
           "surface": "a",
           "translationFa": "یک، حرف تعریف نکره",
-          "translationEn": "a (indefinite article)"
+          "translationEn": "a (indefinite article)",
+          "lexemeId": "en:a"
         },
         {
           "surface": "take",
           "translationFa": "گرفتن",
-          "translationEn": "take"
+          "translationEn": "take",
+          "lexemeId": "en:take"
         },
         {
           "surface": "away",
           "translationFa": "دور",
-          "translationEn": "away"
+          "translationEn": "away",
+          "lexemeId": "en:away"
         },
         {
           "surface": "pizza",
@@ -1310,12 +1458,14 @@
         {
           "surface": "Before",
           "translationFa": "پیش از",
-          "translationEn": "before"
+          "translationEn": "before",
+          "lexemeId": "en:before"
         },
         {
           "surface": "a",
           "translationFa": "یک، حرف تعریف نکره",
-          "translationEn": "a (indefinite article)"
+          "translationEn": "a (indefinite article)",
+          "lexemeId": "en:a"
         },
         {
           "surface": "text",
@@ -1335,22 +1485,26 @@
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "only",
           "translationFa": "only",
-          "translationEn": "only"
+          "translationEn": "only",
+          "lexemeId": "en:only"
         },
         {
           "surface": "way",
           "translationFa": "way",
-          "translationEn": "way"
+          "translationEn": "way",
+          "lexemeId": "en:way"
         },
         {
           "surface": "to",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "reach",
@@ -1359,8 +1513,9 @@
         },
         {
           "surface": "her",
-          "translationFa": "او را / ـِ او (زن)",
-          "translationEn": "her"
+          "translationFa": "او رو / ـِ او (زن)",
+          "translationEn": "her",
+          "lexemeId": "en:her"
         }
       ]
     },
@@ -1373,7 +1528,8 @@
         {
           "surface": "Now",
           "translationFa": "حالا، اکنون",
-          "translationEn": "now"
+          "translationEn": "now",
+          "lexemeId": "en:now"
         },
         {
           "surface": "she's",
@@ -1383,47 +1539,56 @@
         {
           "surface": "staying",
           "translationFa": "staying",
-          "translationEn": "staying"
+          "translationEn": "staying",
+          "lexemeId": "en:staying"
         },
         {
           "surface": "at",
           "translationFa": "در (نقطه/زمان)",
-          "translationEn": "at"
+          "translationEn": "at",
+          "lexemeId": "en:at"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "place,",
           "translationFa": "گذاشتن / جا",
-          "translationEn": "to place; place"
+          "translationEn": "to place; place",
+          "lexemeId": "en:place"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "loves",
           "translationFa": "دوست داشتن",
-          "translationEn": "love"
+          "translationEn": "love",
+          "lexemeId": "en:love"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "way",
           "translationFa": "way",
-          "translationEn": "way"
+          "translationEn": "way",
+          "lexemeId": "en:way"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "treat",
@@ -1432,46 +1597,53 @@
         },
         {
           "surface": "her",
-          "translationFa": "او را / ـِ او (زن)",
-          "translationEn": "her"
+          "translationFa": "او رو / ـِ او (زن)",
+          "translationEn": "her",
+          "lexemeId": "en:her"
         }
       ]
     },
     {
       "id": "line-33",
       "text": "Singing out Aretha, all over the track like a feature",
-      "translationFa": "آهنگ‌های آرتا را در سراسر قطعه می‌خواند، انگار مهمانِ آن است",
+      "translationFa": "آهنگ‌های آرتا رو در سراسر قطعه می‌خواند، انگار مهمانِ آن است",
       "translationEn": "Singing out Aretha, all over the track like a feature",
       "tokens": [
         {
           "surface": "Singing",
           "translationFa": "singing",
-          "translationEn": "singing"
+          "translationEn": "singing",
+          "lexemeId": "en:singing"
         },
         {
           "surface": "out",
           "translationFa": "بیرون",
-          "translationEn": "out"
+          "translationEn": "out",
+          "lexemeId": "en:out"
         },
         {
           "surface": "Aretha,",
           "translationFa": "aretha",
-          "translationEn": "aretha"
+          "translationEn": "aretha",
+          "lexemeId": "en:aretha"
         },
         {
           "surface": "all",
           "translationFa": "همه، تمام",
-          "translationEn": "all"
+          "translationEn": "all",
+          "lexemeId": "en:all"
         },
         {
           "surface": "over",
           "translationFa": "روی، تمام‌شده",
-          "translationEn": "over"
+          "translationEn": "over",
+          "lexemeId": "en:over"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "track",
@@ -1481,12 +1653,14 @@
         {
           "surface": "like",
           "translationFa": "like",
-          "translationEn": "like"
+          "translationEn": "like",
+          "lexemeId": "en:like"
         },
         {
           "surface": "a",
           "translationFa": "یک، حرف تعریف نکره",
-          "translationEn": "a (indefinite article)"
+          "translationEn": "a (indefinite article)",
+          "lexemeId": "en:a"
         },
         {
           "surface": "feature",
@@ -1498,28 +1672,32 @@
     {
       "id": "line-34",
       "text": "And never wants to sleep, I guess that I don't want to either",
-      "translationFa": "او هیچ‌وقت نمی‌خواهد بخوابد؛ فکر کنم من هم نمی‌خواهم",
+      "translationFa": "او هیچ‌وقت نمی‌خواد بخوابد؛ فکر کنم من هم نمی‌خوام",
       "translationEn": "And never wants to sleep, I guess that I don't want to either",
       "tokens": [
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "never",
           "translationFa": "هرگز",
-          "translationEn": "never"
+          "translationEn": "never",
+          "lexemeId": "en:never"
         },
         {
           "surface": "wants",
           "translationFa": "want",
-          "translationEn": "want"
+          "translationEn": "want",
+          "lexemeId": "en:want"
         },
         {
           "surface": "to",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "sleep,",
@@ -1529,7 +1707,8 @@
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "guess",
@@ -1539,27 +1718,32 @@
         {
           "surface": "that",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "want",
           "translationFa": "want",
-          "translationEn": "want"
+          "translationEn": "want",
+          "lexemeId": "en:want"
         },
         {
           "surface": "to",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "either",
@@ -1577,32 +1761,38 @@
         {
           "surface": "But",
           "translationFa": "ولی، اما",
-          "translationEn": "but"
+          "translationEn": "but",
+          "lexemeId": "en:but"
         },
         {
           "surface": "me",
           "translationFa": "مرا، به من",
-          "translationEn": "me"
+          "translationEn": "me",
+          "lexemeId": "en:me"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "her,",
-          "translationFa": "او را / ـِ او (زن)",
-          "translationEn": "her"
+          "translationFa": "او رو / ـِ او (زن)",
+          "translationEn": "her",
+          "lexemeId": "en:her"
         },
         {
           "surface": "we",
           "translationFa": "ما",
-          "translationEn": "we"
+          "translationEn": "we",
+          "lexemeId": "en:we"
         },
         {
           "surface": "make",
           "translationFa": "ساختن، کردن",
-          "translationEn": "to make"
+          "translationEn": "to make",
+          "lexemeId": "en:make"
         },
         {
           "surface": "money",
@@ -1612,17 +1802,20 @@
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "same",
           "translationFa": "same",
-          "translationEn": "same"
+          "translationEn": "same",
+          "lexemeId": "en:same"
         },
         {
           "surface": "way",
           "translationFa": "way",
-          "translationEn": "way"
+          "translationEn": "way",
+          "lexemeId": "en:way"
         }
       ]
     },
@@ -1655,17 +1848,20 @@
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "same",
           "translationFa": "same",
-          "translationEn": "same"
+          "translationEn": "same",
+          "lexemeId": "en:same"
         },
         {
           "surface": "day",
           "translationFa": "روز",
-          "translationEn": "day"
+          "translationEn": "day",
+          "lexemeId": "en:day"
         }
       ]
     },
@@ -1678,12 +1874,14 @@
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "those",
-          "translationFa": "آن‌ها",
-          "translationEn": "those"
+          "translationFa": "اونا",
+          "translationEn": "those",
+          "lexemeId": "en:those"
         },
         {
           "surface": "shows",
@@ -1693,12 +1891,14 @@
         {
           "surface": "have",
           "translationFa": "داشتن",
-          "translationEn": "to have"
+          "translationEn": "to have",
+          "lexemeId": "en:have"
         },
         {
           "surface": "never",
           "translationFa": "هرگز",
-          "translationEn": "never"
+          "translationEn": "never",
+          "lexemeId": "en:never"
         },
         {
           "surface": "been",
@@ -1708,7 +1908,8 @@
         {
           "surface": "what",
           "translationFa": "چه، چی",
-          "translationEn": "what"
+          "translationEn": "what",
+          "lexemeId": "en:what"
         },
         {
           "surface": "it's",
@@ -1718,20 +1919,22 @@
         {
           "surface": "about",
           "translationFa": "about",
-          "translationEn": "about"
+          "translationEn": "about",
+          "lexemeId": "en:about"
         }
       ]
     },
     {
       "id": "line-38",
       "text": "Maybe we'll go together, and just figure it out",
-      "translationFa": "شاید با هم برویم و ببینیم چه می‌شود",
+      "translationFa": "شاید با هم برویم و ببینیم چه می‌شه",
       "translationEn": "Maybe we'll go together, and just figure it out",
       "tokens": [
         {
           "surface": "Maybe",
           "translationFa": "شاید",
-          "translationEn": "maybe"
+          "translationEn": "maybe",
+          "lexemeId": "en:maybe"
         },
         {
           "surface": "we'll",
@@ -1751,27 +1954,32 @@
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "just",
           "translationFa": "just",
-          "translationEn": "just"
+          "translationEn": "just",
+          "lexemeId": "en:just"
         },
         {
           "surface": "figure",
           "translationFa": "figure",
-          "translationEn": "figure"
+          "translationEn": "figure",
+          "lexemeId": "en:figure"
         },
         {
           "surface": "it",
           "translationFa": "آن، این موضوع",
-          "translationEn": "it"
+          "translationEn": "it",
+          "lexemeId": "en:it"
         },
         {
           "surface": "out",
           "translationFa": "بیرون",
-          "translationEn": "out"
+          "translationEn": "out",
+          "lexemeId": "en:out"
         }
       ]
     },
@@ -1784,7 +1992,8 @@
         {
           "surface": "I'd",
           "translationFa": "i'd",
-          "translationEn": "i'd"
+          "translationEn": "i'd",
+          "lexemeId": "en:i-d"
         },
         {
           "surface": "rather",
@@ -1794,17 +2003,20 @@
         {
           "surface": "put",
           "translationFa": "put",
-          "translationEn": "put"
+          "translationEn": "put",
+          "lexemeId": "en:put"
         },
         {
           "surface": "on",
           "translationFa": "روی، بر",
-          "translationEn": "on"
+          "translationEn": "on",
+          "lexemeId": "en:on"
         },
         {
           "surface": "a",
           "translationFa": "یک، حرف تعریف نکره",
-          "translationEn": "a (indefinite article)"
+          "translationEn": "a (indefinite article)",
+          "lexemeId": "en:a"
         },
         {
           "surface": "film",
@@ -1814,17 +2026,20 @@
         {
           "surface": "with",
           "translationFa": "با، به‌همراه",
-          "translationEn": "with"
+          "translationEn": "with",
+          "lexemeId": "en:with"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "sit",
@@ -1834,12 +2049,14 @@
         {
           "surface": "on",
           "translationFa": "روی، بر",
-          "translationEn": "on"
+          "translationEn": "on",
+          "lexemeId": "en:on"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "couch",
@@ -1857,32 +2074,38 @@
         {
           "surface": "But",
           "translationFa": "ولی، اما",
-          "translationEn": "but"
+          "translationEn": "but",
+          "lexemeId": "en:but"
         },
         {
           "surface": "we",
           "translationFa": "ما",
-          "translationEn": "we"
+          "translationEn": "we",
+          "lexemeId": "en:we"
         },
         {
           "surface": "should",
           "translationFa": "should",
-          "translationEn": "should"
+          "translationEn": "should",
+          "lexemeId": "en:should"
         },
         {
           "surface": "get",
           "translationFa": "get",
-          "translationEn": "get"
+          "translationEn": "get",
+          "lexemeId": "en:get"
         },
         {
           "surface": "on",
           "translationFa": "روی، بر",
-          "translationEn": "on"
+          "translationEn": "on",
+          "lexemeId": "en:on"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "plane",
@@ -1892,7 +2115,8 @@
         {
           "surface": "or",
           "translationFa": "یا",
-          "translationEn": "or"
+          "translationEn": "or",
+          "lexemeId": "en:or"
         },
         {
           "surface": "we'll",
@@ -1902,7 +2126,8 @@
         {
           "surface": "be",
           "translationFa": "بودن، شدن",
-          "translationEn": "to be"
+          "translationEn": "to be",
+          "lexemeId": "en:be"
         },
         {
           "surface": "missing",
@@ -1912,12 +2137,14 @@
         {
           "surface": "it",
           "translationFa": "آن، این موضوع",
-          "translationEn": "it"
+          "translationEn": "it",
+          "lexemeId": "en:it"
         },
         {
           "surface": "now",
           "translationFa": "حالا، اکنون",
-          "translationEn": "now"
+          "translationEn": "now",
+          "lexemeId": "en:now"
         }
       ]
     },
@@ -1935,12 +2162,14 @@
         {
           "surface": "I'd",
           "translationFa": "i'd",
-          "translationEn": "i'd"
+          "translationEn": "i'd",
+          "lexemeId": "en:i-d"
         },
         {
           "surface": "have",
           "translationFa": "داشتن",
-          "translationEn": "to have"
+          "translationEn": "to have",
+          "lexemeId": "en:have"
         },
         {
           "surface": "written",
@@ -1950,27 +2179,32 @@
         {
           "surface": "it",
           "translationFa": "آن، این موضوع",
-          "translationEn": "it"
+          "translationEn": "it",
+          "lexemeId": "en:it"
         },
         {
           "surface": "down,",
           "translationFa": "پایین",
-          "translationEn": "down"
+          "translationEn": "down",
+          "lexemeId": "en:down"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "way",
           "translationFa": "way",
-          "translationEn": "way"
+          "translationEn": "way",
+          "lexemeId": "en:way"
         },
         {
           "surface": "that",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "things",
@@ -1980,30 +2214,34 @@
         {
           "surface": "played",
           "translationFa": "بازی‌کردن؛ نواختنکرد",
-          "translationEn": "play (past/participle)"
+          "translationEn": "play (past/participle)",
+          "lexemeId": "en:play"
         },
         {
           "surface": "out",
           "translationFa": "بیرون",
-          "translationEn": "out"
+          "translationEn": "out",
+          "lexemeId": "en:out"
         }
       ]
     },
     {
       "id": "line-42",
       "text": "When she was kissing him, how I was confused about",
-      "translationFa": "وقتی او را می‌بوسید، من گیج و سردرگم بودم",
+      "translationFa": "وقتی او رو می‌بوسید، من گیج و سردرگم بودم",
       "translationEn": "When she was kissing him, how I was confused about",
       "tokens": [
         {
           "surface": "When",
           "translationFa": "وقتی که",
-          "translationEn": "when"
+          "translationEn": "when",
+          "lexemeId": "en:when"
         },
         {
           "surface": "she",
           "translationFa": "او (زن)",
-          "translationEn": "she"
+          "translationEn": "she",
+          "lexemeId": "en:she"
         },
         {
           "surface": "was",
@@ -2013,22 +2251,26 @@
         {
           "surface": "kissing",
           "translationFa": "واژهٔ «kissing»",
-          "translationEn": "kissing"
+          "translationEn": "kissing",
+          "lexemeId": "en:kiss"
         },
         {
           "surface": "him,",
           "translationFa": "him",
-          "translationEn": "him"
+          "translationEn": "him",
+          "lexemeId": "en:him"
         },
         {
           "surface": "how",
           "translationFa": "چطور، چقدر",
-          "translationEn": "how"
+          "translationEn": "how",
+          "lexemeId": "en:how"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "was",
@@ -2043,40 +2285,46 @@
         {
           "surface": "about",
           "translationFa": "about",
-          "translationEn": "about"
+          "translationEn": "about",
+          "lexemeId": "en:about"
         }
       ]
     },
     {
       "id": "line-43",
       "text": "She should figure it out, while I'm sat here singing",
-      "translationFa": "او باید تکلیفش را روشن کند، درحالی‌که من اینجا نشسته‌ام و می‌خوانم",
+      "translationFa": "او باید تکلیفش رو روشن کند، درحالی‌که من اینجا نشسته‌ام و می‌خوانم",
       "translationEn": "She should figure it out, while I'm sat here singing",
       "tokens": [
         {
           "surface": "She",
           "translationFa": "او (زن)",
-          "translationEn": "she"
+          "translationEn": "she",
+          "lexemeId": "en:she"
         },
         {
           "surface": "should",
           "translationFa": "should",
-          "translationEn": "should"
+          "translationEn": "should",
+          "lexemeId": "en:should"
         },
         {
           "surface": "figure",
           "translationFa": "figure",
-          "translationEn": "figure"
+          "translationEn": "figure",
+          "lexemeId": "en:figure"
         },
         {
           "surface": "it",
           "translationFa": "آن، این موضوع",
-          "translationEn": "it"
+          "translationEn": "it",
+          "lexemeId": "en:it"
         },
         {
           "surface": "out,",
           "translationFa": "بیرون",
-          "translationEn": "out"
+          "translationEn": "out",
+          "lexemeId": "en:out"
         },
         {
           "surface": "while",
@@ -2086,7 +2334,8 @@
         {
           "surface": "I'm",
           "translationFa": "i'm",
-          "translationEn": "i'm"
+          "translationEn": "i'm",
+          "lexemeId": "en:i-m"
         },
         {
           "surface": "sat",
@@ -2096,12 +2345,14 @@
         {
           "surface": "here",
           "translationFa": "اینجا",
-          "translationEn": "here"
+          "translationEn": "here",
+          "lexemeId": "en:here"
         },
         {
           "surface": "singing",
           "translationFa": "singing",
-          "translationEn": "singing"
+          "translationEn": "singing",
+          "lexemeId": "en:singing"
         }
       ]
     },
@@ -2127,7 +2378,8 @@
         {
           "surface": "Don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "-",
@@ -2137,17 +2389,20 @@
         {
           "surface": "with",
           "translationFa": "با، به‌همراه",
-          "translationEn": "with"
+          "translationEn": "with",
+          "lexemeId": "en:with"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "love",
           "translationFa": "دوست داشتن",
-          "translationEn": "love"
+          "translationEn": "love",
+          "lexemeId": "en:love"
         }
       ]
     },
@@ -2160,12 +2415,14 @@
         {
           "surface": "That",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "heart",
           "translationFa": "قلب",
-          "translationEn": "heart"
+          "translationEn": "heart",
+          "lexemeId": "en:heart"
         },
         {
           "surface": "is",
@@ -2175,12 +2432,14 @@
         {
           "surface": "so",
           "translationFa": "این‌قدر، پس",
-          "translationEn": "so"
+          "translationEn": "so",
+          "lexemeId": "en:so"
         },
         {
           "surface": "cold",
           "translationFa": "سرد",
-          "translationEn": "cold"
+          "translationEn": "cold",
+          "lexemeId": "en:cold"
         }
       ]
     },
@@ -2193,60 +2452,70 @@
         {
           "surface": "All",
           "translationFa": "همه، تمام",
-          "translationEn": "all"
+          "translationEn": "all",
+          "lexemeId": "en:all"
         },
         {
           "surface": "over",
           "translationFa": "روی، تمام‌شده",
-          "translationEn": "over"
+          "translationEn": "over",
+          "lexemeId": "en:over"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "own",
           "translationFa": "own",
-          "translationEn": "own"
+          "translationEn": "own",
+          "lexemeId": "en:own"
         }
       ]
     },
     {
       "id": "line-48",
       "text": "I don't wanna know that, babe",
-      "translationFa": "نمی‌خواهم این را بدانم، عزیزم",
+      "translationFa": "نمی‌خوام این رو بدانم، عزیزم",
       "translationEn": "I don't wanna know that, babe",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "wanna",
           "translationFa": "wanna",
-          "translationEn": "wanna"
+          "translationEn": "wanna",
+          "lexemeId": "en:wanna"
         },
         {
           "surface": "know",
           "translationFa": "دانستن",
-          "translationEn": "know"
+          "translationEn": "know",
+          "lexemeId": "en:know"
         },
         {
           "surface": "that,",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "babe",
           "translationFa": "babe",
-          "translationEn": "babe"
+          "translationEn": "babe",
+          "lexemeId": "en:babe"
         }
       ]
     },
@@ -2272,7 +2541,8 @@
         {
           "surface": "Don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "-",
@@ -2282,45 +2552,52 @@
         {
           "surface": "with",
           "translationFa": "با، به‌همراه",
-          "translationEn": "with"
+          "translationEn": "with",
+          "lexemeId": "en:with"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "love",
           "translationFa": "دوست داشتن",
-          "translationEn": "love"
+          "translationEn": "love",
+          "lexemeId": "en:love"
         }
       ]
     },
     {
       "id": "line-51",
       "text": "I told her, she knows",
-      "translationFa": "به او گفتم؛ خودش می‌داند",
+      "translationFa": "به او گفتم؛ خودش می‌دونه",
       "translationEn": "I told her, she knows",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "told",
           "translationFa": "told",
-          "translationEn": "told"
+          "translationEn": "told",
+          "lexemeId": "en:told"
         },
         {
           "surface": "her,",
-          "translationFa": "او را / ـِ او (زن)",
-          "translationEn": "her"
+          "translationFa": "او رو / ـِ او (زن)",
+          "translationEn": "her",
+          "lexemeId": "en:her"
         },
         {
           "surface": "she",
           "translationFa": "او (زن)",
-          "translationEn": "she"
+          "translationEn": "she",
+          "lexemeId": "en:she"
         },
         {
           "surface": "knows",
@@ -2338,60 +2615,70 @@
         {
           "surface": "Take",
           "translationFa": "گرفتن",
-          "translationEn": "take"
+          "translationEn": "take",
+          "lexemeId": "en:take"
         },
         {
           "surface": "aim",
           "translationFa": "aim",
-          "translationEn": "aim"
+          "translationEn": "aim",
+          "lexemeId": "en:aim"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "reload",
           "translationFa": "reload",
-          "translationEn": "reload"
+          "translationEn": "reload",
+          "lexemeId": "en:reload"
         }
       ]
     },
     {
       "id": "line-53",
       "text": "I don't wanna know that, babe",
-      "translationFa": "نمی‌خواهم این را بدانم، عزیزم",
+      "translationFa": "نمی‌خوام این رو بدانم، عزیزم",
       "translationEn": "I don't wanna know that, babe",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "wanna",
           "translationFa": "wanna",
-          "translationEn": "wanna"
+          "translationEn": "wanna",
+          "lexemeId": "en:wanna"
         },
         {
           "surface": "know",
           "translationFa": "دانستن",
-          "translationEn": "know"
+          "translationEn": "know",
+          "lexemeId": "en:know"
         },
         {
           "surface": "that,",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "babe",
           "translationFa": "babe",
-          "translationEn": "babe"
+          "translationEn": "babe",
+          "lexemeId": "en:babe"
         }
       ]
     },
@@ -2417,17 +2704,20 @@
         {
           "surface": "On",
           "translationFa": "روی، بر",
-          "translationEn": "on"
+          "translationEn": "on",
+          "lexemeId": "en:on"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "hotel",
           "translationFa": "hotel",
-          "translationEn": "hotel"
+          "translationEn": "hotel",
+          "lexemeId": "en:hotel"
         },
         {
           "surface": "door",
@@ -2439,18 +2729,20 @@
     {
       "id": "line-56",
       "text": "I don't even know if she knows what for",
-      "translationFa": "حتی نمی‌دانم خودش می‌داند برای چه گریه می‌کند یا نه",
+      "translationFa": "حتی نمی‌دانم خودش می‌دونه برای چه گریه می‌کند یا نه",
       "translationEn": "I don't even know if she knows what for",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "even",
@@ -2460,17 +2752,20 @@
         {
           "surface": "know",
           "translationFa": "دانستن",
-          "translationEn": "know"
+          "translationEn": "know",
+          "lexemeId": "en:know"
         },
         {
           "surface": "if",
-          "translationFa": "اگر",
-          "translationEn": "if"
+          "translationFa": "اگه",
+          "translationEn": "if",
+          "lexemeId": "en:if"
         },
         {
           "surface": "she",
           "translationFa": "او (زن)",
-          "translationEn": "she"
+          "translationEn": "she",
+          "lexemeId": "en:she"
         },
         {
           "surface": "knows",
@@ -2480,12 +2775,14 @@
         {
           "surface": "what",
           "translationFa": "چه، چی",
-          "translationEn": "what"
+          "translationEn": "what",
+          "lexemeId": "en:what"
         },
         {
           "surface": "for",
           "translationFa": "برای، به‌خاطر",
-          "translationEn": "for"
+          "translationEn": "for",
+          "lexemeId": "en:for"
         }
       ]
     },
@@ -2498,7 +2795,8 @@
         {
           "surface": "She",
           "translationFa": "او (زن)",
-          "translationEn": "she"
+          "translationEn": "she",
+          "lexemeId": "en:she"
         },
         {
           "surface": "was",
@@ -2513,12 +2811,14 @@
         {
           "surface": "on",
           "translationFa": "روی، بر",
-          "translationEn": "on"
+          "translationEn": "on",
+          "lexemeId": "en:on"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "shoulder,",
@@ -2528,29 +2828,33 @@
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "already",
           "translationFa": "already",
-          "translationEn": "already"
+          "translationEn": "already",
+          "lexemeId": "en:already"
         },
         {
           "surface": "told",
           "translationFa": "told",
-          "translationEn": "told"
+          "translationEn": "told",
+          "lexemeId": "en:told"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         }
       ]
     },
     {
       "id": "line-58",
       "text": "Trust and respect is what we do this for",
-      "translationFa": "ما این کار را برای اعتماد و احترام می‌کنیم",
+      "translationFa": "ما این کار رو برای اعتماد و احترام می‌کنیم",
       "translationEn": "Trust and respect is what we do this for",
       "tokens": [
         {
@@ -2561,7 +2865,8 @@
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "respect",
@@ -2576,27 +2881,32 @@
         {
           "surface": "what",
           "translationFa": "چه، چی",
-          "translationEn": "what"
+          "translationEn": "what",
+          "lexemeId": "en:what"
         },
         {
           "surface": "we",
           "translationFa": "ما",
-          "translationEn": "we"
+          "translationEn": "we",
+          "lexemeId": "en:we"
         },
         {
           "surface": "do",
           "translationFa": "انجام دادن / نفی‌ساز",
-          "translationEn": "to do"
+          "translationEn": "to do",
+          "lexemeId": "en:do"
         },
         {
           "surface": "this",
           "translationFa": "این",
-          "translationEn": "this"
+          "translationEn": "this",
+          "lexemeId": "en:this"
         },
         {
           "surface": "for",
           "translationFa": "برای، به‌خاطر",
-          "translationEn": "for"
+          "translationEn": "for",
+          "lexemeId": "en:for"
         }
       ]
     },
@@ -2609,12 +2919,14 @@
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "never",
           "translationFa": "هرگز",
-          "translationEn": "never"
+          "translationEn": "never",
+          "lexemeId": "en:never"
         },
         {
           "surface": "intended",
@@ -2624,12 +2936,14 @@
         {
           "surface": "to",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "be",
           "translationFa": "بودن، شدن",
-          "translationEn": "to be"
+          "translationEn": "to be",
+          "lexemeId": "en:be"
         },
         {
           "surface": "next",
@@ -2639,30 +2953,34 @@
         {
           "surface": "(get",
           "translationFa": "get",
-          "translationEn": "get"
+          "translationEn": "get",
+          "lexemeId": "en:get"
         },
         {
           "surface": "lost)",
           "translationFa": "گم‌شده",
-          "translationEn": "lost"
+          "translationEn": "lost",
+          "lexemeId": "en:lost"
         }
       ]
     },
     {
       "id": "line-60",
       "text": "But you didn't need to take him to bed, that's all",
-      "translationFa": "اما لازم نبود او را به تخت ببری، همین",
+      "translationFa": "اما لازم نبود او رو به تخت ببری، همین",
       "translationEn": "But you didn't need to take him to bed, that's all",
       "tokens": [
         {
           "surface": "But",
           "translationFa": "ولی، اما",
-          "translationEn": "but"
+          "translationEn": "but",
+          "lexemeId": "en:but"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "didn't",
@@ -2677,60 +2995,70 @@
         {
           "surface": "to",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "take",
           "translationFa": "گرفتن",
-          "translationEn": "take"
+          "translationEn": "take",
+          "lexemeId": "en:take"
         },
         {
           "surface": "him",
           "translationFa": "him",
-          "translationEn": "him"
+          "translationEn": "him",
+          "lexemeId": "en:him"
         },
         {
           "surface": "to",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "bed,",
           "translationFa": "bed",
-          "translationEn": "bed"
+          "translationEn": "bed",
+          "lexemeId": "en:bed"
         },
         {
           "surface": "that's",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "all",
           "translationFa": "همه، تمام",
-          "translationEn": "all"
+          "translationEn": "all",
+          "lexemeId": "en:all"
         }
       ]
     },
     {
       "id": "line-61",
       "text": "And I never saw him as a threat (get lost)",
-      "translationFa": "و هیچ‌وقت او را تهدید نمی‌دیدم (برو گمشو)",
+      "translationFa": "و هیچ‌وقت او رو تهدید نمی‌دیدم (برو گمشو)",
       "translationEn": "And I never saw him as a threat (get lost)",
       "tokens": [
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "never",
           "translationFa": "هرگز",
-          "translationEn": "never"
+          "translationEn": "never",
+          "lexemeId": "en:never"
         },
         {
           "surface": "saw",
@@ -2740,17 +3068,20 @@
         {
           "surface": "him",
           "translationFa": "him",
-          "translationEn": "him"
+          "translationEn": "him",
+          "lexemeId": "en:him"
         },
         {
           "surface": "as",
           "translationFa": "مثل، وقتی که",
-          "translationEn": "as"
+          "translationEn": "as",
+          "lexemeId": "en:as"
         },
         {
           "surface": "a",
           "translationFa": "یک، حرف تعریف نکره",
-          "translationEn": "a (indefinite article)"
+          "translationEn": "a (indefinite article)",
+          "lexemeId": "en:a"
         },
         {
           "surface": "threat",
@@ -2760,12 +3091,14 @@
         {
           "surface": "(get",
           "translationFa": "get",
-          "translationEn": "get"
+          "translationEn": "get",
+          "lexemeId": "en:get"
         },
         {
           "surface": "lost)",
           "translationFa": "گم‌شده",
-          "translationEn": "lost"
+          "translationEn": "lost",
+          "lexemeId": "en:lost"
         }
       ]
     },
@@ -2778,12 +3111,14 @@
         {
           "surface": "Until",
           "translationFa": "until",
-          "translationEn": "until"
+          "translationEn": "until",
+          "lexemeId": "en:until"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "disappeared",
@@ -2793,22 +3128,26 @@
         {
           "surface": "with",
           "translationFa": "با، به‌همراه",
-          "translationEn": "with"
+          "translationEn": "with",
+          "lexemeId": "en:with"
         },
         {
           "surface": "him",
           "translationFa": "him",
-          "translationEn": "him"
+          "translationEn": "him",
+          "lexemeId": "en:him"
         },
         {
           "surface": "to",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "have",
           "translationFa": "داشتن",
-          "translationEn": "to have"
+          "translationEn": "to have",
+          "lexemeId": "en:have"
         },
         {
           "surface": "sex,",
@@ -2818,7 +3157,8 @@
         {
           "surface": "of",
           "translationFa": "از، ـِ",
-          "translationEn": "of"
+          "translationEn": "of",
+          "lexemeId": "en:of"
         },
         {
           "surface": "course",
@@ -2841,17 +3181,20 @@
         {
           "surface": "not",
           "translationFa": "نه، نمی‌/ناـ",
-          "translationEn": "not"
+          "translationEn": "not",
+          "lexemeId": "en:not"
         },
         {
           "surface": "like",
           "translationFa": "like",
-          "translationEn": "like"
+          "translationEn": "like",
+          "lexemeId": "en:like"
         },
         {
           "surface": "we",
           "translationFa": "ما",
-          "translationEn": "we"
+          "translationEn": "we",
+          "lexemeId": "en:we"
         },
         {
           "surface": "were",
@@ -2866,7 +3209,8 @@
         {
           "surface": "on",
           "translationFa": "روی، بر",
-          "translationEn": "on"
+          "translationEn": "on",
+          "lexemeId": "en:on"
         },
         {
           "surface": "tour",
@@ -2884,7 +3228,8 @@
         {
           "surface": "We",
           "translationFa": "ما",
-          "translationEn": "we"
+          "translationEn": "we",
+          "lexemeId": "en:we"
         },
         {
           "surface": "were",
@@ -2894,22 +3239,26 @@
         {
           "surface": "staying",
           "translationFa": "staying",
-          "translationEn": "staying"
+          "translationEn": "staying",
+          "lexemeId": "en:staying"
         },
         {
           "surface": "on",
           "translationFa": "روی، بر",
-          "translationEn": "on"
+          "translationEn": "on",
+          "lexemeId": "en:on"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "same",
           "translationFa": "same",
-          "translationEn": "same"
+          "translationEn": "same",
+          "lexemeId": "en:same"
         },
         {
           "surface": "f-",
@@ -2919,7 +3268,8 @@
         {
           "surface": "hotel",
           "translationFa": "hotel",
-          "translationEn": "hotel"
+          "translationEn": "hotel",
+          "lexemeId": "en:hotel"
         },
         {
           "surface": "floor",
@@ -2937,12 +3287,14 @@
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "wasn't",
@@ -2952,17 +3304,20 @@
         {
           "surface": "looking",
           "translationFa": "looking",
-          "translationEn": "looking"
+          "translationEn": "looking",
+          "lexemeId": "en:looking"
         },
         {
           "surface": "for",
           "translationFa": "برای، به‌خاطر",
-          "translationEn": "for"
+          "translationEn": "for",
+          "lexemeId": "en:for"
         },
         {
           "surface": "a",
           "translationFa": "یک، حرف تعریف نکره",
-          "translationEn": "a (indefinite article)"
+          "translationEn": "a (indefinite article)",
+          "lexemeId": "en:a"
         },
         {
           "surface": "promise",
@@ -2972,7 +3327,8 @@
         {
           "surface": "or",
           "translationFa": "یا",
-          "translationEn": "or"
+          "translationEn": "or",
+          "lexemeId": "en:or"
         },
         {
           "surface": "commitment",
@@ -2990,12 +3346,14 @@
         {
           "surface": "But",
           "translationFa": "ولی، اما",
-          "translationEn": "but"
+          "translationEn": "but",
+          "lexemeId": "en:but"
         },
         {
           "surface": "it",
           "translationFa": "آن، این موضوع",
-          "translationEn": "it"
+          "translationEn": "it",
+          "lexemeId": "en:it"
         },
         {
           "surface": "was",
@@ -3005,12 +3363,14 @@
         {
           "surface": "never",
           "translationFa": "هرگز",
-          "translationEn": "never"
+          "translationEn": "never",
+          "lexemeId": "en:never"
         },
         {
           "surface": "just",
           "translationFa": "just",
-          "translationEn": "just"
+          "translationEn": "just",
+          "lexemeId": "en:just"
         },
         {
           "surface": "fun,",
@@ -3020,12 +3380,14 @@
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "thought",
@@ -3035,7 +3397,8 @@
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "were",
@@ -3058,7 +3421,8 @@
         {
           "surface": "This",
           "translationFa": "این",
-          "translationEn": "this"
+          "translationEn": "this",
+          "lexemeId": "en:this"
         },
         {
           "surface": "is",
@@ -3068,22 +3432,26 @@
         {
           "surface": "not",
           "translationFa": "نه، نمی‌/ناـ",
-          "translationEn": "not"
+          "translationEn": "not",
+          "lexemeId": "en:not"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "way",
           "translationFa": "way",
-          "translationEn": "way"
+          "translationEn": "way",
+          "lexemeId": "en:way"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "realise",
@@ -3093,12 +3461,14 @@
         {
           "surface": "what",
           "translationFa": "چه، چی",
-          "translationEn": "what"
+          "translationEn": "what",
+          "lexemeId": "en:what"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "wanted",
@@ -3110,7 +3480,7 @@
     {
       "id": "line-68",
       "text": "It's a bit too much, too late if I'm honest",
-      "translationFa": "اگر صادق باشم، کمی زیادی دیر شده",
+      "translationFa": "اگه صادق باشم، کمی زیادی دیر شده",
       "translationEn": "It's a bit too much, too late if I'm honest",
       "tokens": [
         {
@@ -3121,7 +3491,8 @@
         {
           "surface": "a",
           "translationFa": "یک، حرف تعریف نکره",
-          "translationEn": "a (indefinite article)"
+          "translationEn": "a (indefinite article)",
+          "lexemeId": "en:a"
         },
         {
           "surface": "bit",
@@ -3131,7 +3502,8 @@
         {
           "surface": "too",
           "translationFa": "همچنین، بیش‌ازحد",
-          "translationEn": "too"
+          "translationEn": "too",
+          "lexemeId": "en:too"
         },
         {
           "surface": "much,",
@@ -3141,22 +3513,26 @@
         {
           "surface": "too",
           "translationFa": "همچنین، بیش‌ازحد",
-          "translationEn": "too"
+          "translationEn": "too",
+          "lexemeId": "en:too"
         },
         {
           "surface": "late",
           "translationFa": "late",
-          "translationEn": "late"
+          "translationEn": "late",
+          "lexemeId": "en:late"
         },
         {
           "surface": "if",
-          "translationFa": "اگر",
-          "translationEn": "if"
+          "translationFa": "اگه",
+          "translationEn": "if",
+          "lexemeId": "en:if"
         },
         {
           "surface": "I'm",
           "translationFa": "i'm",
-          "translationEn": "i'm"
+          "translationEn": "i'm",
+          "lexemeId": "en:i-m"
         },
         {
           "surface": "honest",
@@ -3168,28 +3544,32 @@
     {
       "id": "line-69",
       "text": "And all this time God knows I'm singing",
-      "translationFa": "و تمام این مدت، خدا می‌داند که دارم می‌خوانم",
+      "translationFa": "و تمام این مدت، خدا می‌دونه که دارم می‌خوانم",
       "translationEn": "And all this time God knows I'm singing",
       "tokens": [
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "all",
           "translationFa": "همه، تمام",
-          "translationEn": "all"
+          "translationEn": "all",
+          "lexemeId": "en:all"
         },
         {
           "surface": "this",
           "translationFa": "این",
-          "translationEn": "this"
+          "translationEn": "this",
+          "lexemeId": "en:this"
         },
         {
           "surface": "time",
           "translationFa": "زمان",
-          "translationEn": "time"
+          "translationEn": "time",
+          "lexemeId": "en:time"
         },
         {
           "surface": "God",
@@ -3204,12 +3584,14 @@
         {
           "surface": "I'm",
           "translationFa": "i'm",
-          "translationEn": "i'm"
+          "translationEn": "i'm",
+          "lexemeId": "en:i-m"
         },
         {
           "surface": "singing",
           "translationFa": "singing",
-          "translationEn": "singing"
+          "translationEn": "singing",
+          "lexemeId": "en:singing"
         }
       ]
     },
@@ -3235,7 +3617,8 @@
         {
           "surface": "Don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "-",
@@ -3245,17 +3628,20 @@
         {
           "surface": "with",
           "translationFa": "با، به‌همراه",
-          "translationEn": "with"
+          "translationEn": "with",
+          "lexemeId": "en:with"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "love",
           "translationFa": "دوست داشتن",
-          "translationEn": "love"
+          "translationEn": "love",
+          "lexemeId": "en:love"
         }
       ]
     },
@@ -3268,12 +3654,14 @@
         {
           "surface": "That",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "heart",
           "translationFa": "قلب",
-          "translationEn": "heart"
+          "translationEn": "heart",
+          "lexemeId": "en:heart"
         },
         {
           "surface": "is",
@@ -3283,12 +3671,14 @@
         {
           "surface": "so",
           "translationFa": "این‌قدر، پس",
-          "translationEn": "so"
+          "translationEn": "so",
+          "lexemeId": "en:so"
         },
         {
           "surface": "cold",
           "translationFa": "سرد",
-          "translationEn": "cold"
+          "translationEn": "cold",
+          "lexemeId": "en:cold"
         }
       ]
     },
@@ -3301,60 +3691,70 @@
         {
           "surface": "All",
           "translationFa": "همه، تمام",
-          "translationEn": "all"
+          "translationEn": "all",
+          "lexemeId": "en:all"
         },
         {
           "surface": "over",
           "translationFa": "روی، تمام‌شده",
-          "translationEn": "over"
+          "translationEn": "over",
+          "lexemeId": "en:over"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "own",
           "translationFa": "own",
-          "translationEn": "own"
+          "translationEn": "own",
+          "lexemeId": "en:own"
         }
       ]
     },
     {
       "id": "line-74",
       "text": "I don't wanna know that, babe",
-      "translationFa": "نمی‌خواهم این را بدانم، عزیزم",
+      "translationFa": "نمی‌خوام این رو بدانم، عزیزم",
       "translationEn": "I don't wanna know that, babe",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "wanna",
           "translationFa": "wanna",
-          "translationEn": "wanna"
+          "translationEn": "wanna",
+          "lexemeId": "en:wanna"
         },
         {
           "surface": "know",
           "translationFa": "دانستن",
-          "translationEn": "know"
+          "translationEn": "know",
+          "lexemeId": "en:know"
         },
         {
           "surface": "that,",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "babe",
           "translationFa": "babe",
-          "translationEn": "babe"
+          "translationEn": "babe",
+          "lexemeId": "en:babe"
         }
       ]
     },
@@ -3380,7 +3780,8 @@
         {
           "surface": "Don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "-",
@@ -3390,45 +3791,52 @@
         {
           "surface": "with",
           "translationFa": "با، به‌همراه",
-          "translationEn": "with"
+          "translationEn": "with",
+          "lexemeId": "en:with"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "love",
           "translationFa": "دوست داشتن",
-          "translationEn": "love"
+          "translationEn": "love",
+          "lexemeId": "en:love"
         }
       ]
     },
     {
       "id": "line-77",
       "text": "I told her, she knows",
-      "translationFa": "به او گفتم؛ خودش می‌داند",
+      "translationFa": "به او گفتم؛ خودش می‌دونه",
       "translationEn": "I told her, she knows",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "told",
           "translationFa": "told",
-          "translationEn": "told"
+          "translationEn": "told",
+          "lexemeId": "en:told"
         },
         {
           "surface": "her,",
-          "translationFa": "او را / ـِ او (زن)",
-          "translationEn": "her"
+          "translationFa": "او رو / ـِ او (زن)",
+          "translationEn": "her",
+          "lexemeId": "en:her"
         },
         {
           "surface": "she",
           "translationFa": "او (زن)",
-          "translationEn": "she"
+          "translationEn": "she",
+          "lexemeId": "en:she"
         },
         {
           "surface": "knows",
@@ -3446,60 +3854,70 @@
         {
           "surface": "Take",
           "translationFa": "گرفتن",
-          "translationEn": "take"
+          "translationEn": "take",
+          "lexemeId": "en:take"
         },
         {
           "surface": "aim",
           "translationFa": "aim",
-          "translationEn": "aim"
+          "translationEn": "aim",
+          "lexemeId": "en:aim"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "reload",
           "translationFa": "reload",
-          "translationEn": "reload"
+          "translationEn": "reload",
+          "lexemeId": "en:reload"
         }
       ]
     },
     {
       "id": "line-79",
       "text": "I don't wanna know that, babe",
-      "translationFa": "نمی‌خواهم این را بدانم، عزیزم",
+      "translationFa": "نمی‌خوام این رو بدانم، عزیزم",
       "translationEn": "I don't wanna know that, babe",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "wanna",
           "translationFa": "wanna",
-          "translationEn": "wanna"
+          "translationEn": "wanna",
+          "lexemeId": "en:wanna"
         },
         {
           "surface": "know",
           "translationFa": "دانستن",
-          "translationEn": "know"
+          "translationEn": "know",
+          "lexemeId": "en:know"
         },
         {
           "surface": "that,",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "babe",
           "translationFa": "babe",
-          "translationEn": "babe"
+          "translationEn": "babe",
+          "lexemeId": "en:babe"
         }
       ]
     },
@@ -3525,7 +3943,8 @@
         {
           "surface": "Don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "-",
@@ -3535,17 +3954,20 @@
         {
           "surface": "with",
           "translationFa": "با، به‌همراه",
-          "translationEn": "with"
+          "translationEn": "with",
+          "lexemeId": "en:with"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "love",
           "translationFa": "دوست داشتن",
-          "translationEn": "love"
+          "translationEn": "love",
+          "lexemeId": "en:love"
         }
       ]
     },
@@ -3558,12 +3980,14 @@
         {
           "surface": "That",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "heart",
           "translationFa": "قلب",
-          "translationEn": "heart"
+          "translationEn": "heart",
+          "lexemeId": "en:heart"
         },
         {
           "surface": "is",
@@ -3573,12 +3997,14 @@
         {
           "surface": "so",
           "translationFa": "این‌قدر، پس",
-          "translationEn": "so"
+          "translationEn": "so",
+          "lexemeId": "en:so"
         },
         {
           "surface": "cold",
           "translationFa": "سرد",
-          "translationEn": "cold"
+          "translationEn": "cold",
+          "lexemeId": "en:cold"
         }
       ]
     },
@@ -3591,60 +4017,70 @@
         {
           "surface": "All",
           "translationFa": "همه، تمام",
-          "translationEn": "all"
+          "translationEn": "all",
+          "lexemeId": "en:all"
         },
         {
           "surface": "over",
           "translationFa": "روی، تمام‌شده",
-          "translationEn": "over"
+          "translationEn": "over",
+          "lexemeId": "en:over"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "own",
           "translationFa": "own",
-          "translationEn": "own"
+          "translationEn": "own",
+          "lexemeId": "en:own"
         }
       ]
     },
     {
       "id": "line-84",
       "text": "I don't wanna know that, babe",
-      "translationFa": "نمی‌خواهم این را بدانم، عزیزم",
+      "translationFa": "نمی‌خوام این رو بدانم، عزیزم",
       "translationEn": "I don't wanna know that, babe",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "wanna",
           "translationFa": "wanna",
-          "translationEn": "wanna"
+          "translationEn": "wanna",
+          "lexemeId": "en:wanna"
         },
         {
           "surface": "know",
           "translationFa": "دانستن",
-          "translationEn": "know"
+          "translationEn": "know",
+          "lexemeId": "en:know"
         },
         {
           "surface": "that,",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "babe",
           "translationFa": "babe",
-          "translationEn": "babe"
+          "translationEn": "babe",
+          "lexemeId": "en:babe"
         }
       ]
     },
@@ -3670,7 +4106,8 @@
         {
           "surface": "Don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "-",
@@ -3680,45 +4117,52 @@
         {
           "surface": "with",
           "translationFa": "با، به‌همراه",
-          "translationEn": "with"
+          "translationEn": "with",
+          "lexemeId": "en:with"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "love",
           "translationFa": "دوست داشتن",
-          "translationEn": "love"
+          "translationEn": "love",
+          "lexemeId": "en:love"
         }
       ]
     },
     {
       "id": "line-87",
       "text": "I told her, she knows",
-      "translationFa": "به او گفتم؛ خودش می‌داند",
+      "translationFa": "به او گفتم؛ خودش می‌دونه",
       "translationEn": "I told her, she knows",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "told",
           "translationFa": "told",
-          "translationEn": "told"
+          "translationEn": "told",
+          "lexemeId": "en:told"
         },
         {
           "surface": "her,",
-          "translationFa": "او را / ـِ او (زن)",
-          "translationEn": "her"
+          "translationFa": "او رو / ـِ او (زن)",
+          "translationEn": "her",
+          "lexemeId": "en:her"
         },
         {
           "surface": "she",
           "translationFa": "او (زن)",
-          "translationEn": "she"
+          "translationEn": "she",
+          "lexemeId": "en:she"
         },
         {
           "surface": "knows",
@@ -3736,60 +4180,70 @@
         {
           "surface": "Take",
           "translationFa": "گرفتن",
-          "translationEn": "take"
+          "translationEn": "take",
+          "lexemeId": "en:take"
         },
         {
           "surface": "aim",
           "translationFa": "aim",
-          "translationEn": "aim"
+          "translationEn": "aim",
+          "lexemeId": "en:aim"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "reload",
           "translationFa": "reload",
-          "translationEn": "reload"
+          "translationEn": "reload",
+          "lexemeId": "en:reload"
         }
       ]
     },
     {
       "id": "line-89",
       "text": "I don't wanna know that, babe",
-      "translationFa": "نمی‌خواهم این را بدانم، عزیزم",
+      "translationFa": "نمی‌خوام این رو بدانم، عزیزم",
       "translationEn": "I don't wanna know that, babe",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "wanna",
           "translationFa": "wanna",
-          "translationEn": "wanna"
+          "translationEn": "wanna",
+          "lexemeId": "en:wanna"
         },
         {
           "surface": "know",
           "translationFa": "دانستن",
-          "translationEn": "know"
+          "translationEn": "know",
+          "lexemeId": "en:know"
         },
         {
           "surface": "that,",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "babe",
           "translationFa": "babe",
-          "translationEn": "babe"
+          "translationEn": "babe",
+          "lexemeId": "en:babe"
         }
       ]
     },
@@ -4118,7 +4572,7 @@
       "lexemeId": "en:these",
       "lemma": "these",
       "normalizedKey": "these",
-      "translationFa": "این‌ها",
+      "translationFa": "اینا",
       "translationEn": "these",
       "ipa": "/ðiːz/",
       "faReading": "ذیز",
@@ -4135,7 +4589,7 @@
       "lexemeId": "en:those",
       "lemma": "those",
       "normalizedKey": "those",
-      "translationFa": "آن‌ها",
+      "translationFa": "اونا",
       "translationEn": "those",
       "ipa": "/ðoʊz/",
       "faReading": "ذوز",
@@ -4254,7 +4708,7 @@
       "lexemeId": "en:they",
       "lemma": "they",
       "normalizedKey": "they",
-      "translationFa": "آن‌ها",
+      "translationFa": "اونا",
       "translationEn": "they",
       "ipa": "/ðeɪ/",
       "faReading": "ذِی",
@@ -4288,7 +4742,7 @@
       "lexemeId": "en:him",
       "lemma": "him",
       "normalizedKey": "him",
-      "translationFa": "او را (مرد)",
+      "translationFa": "او رو (مرد)",
       "translationEn": "him",
       "faReading": "هیم",
       "partFa": "ضمیر مفعول",
@@ -4305,7 +4759,7 @@
       "lexemeId": "en:her",
       "lemma": "her",
       "normalizedKey": "her",
-      "translationFa": "او را / ـِ او (زن)",
+      "translationFa": "او رو / ـِ او (زن)",
       "translationEn": "her",
       "ipa": "/hɜːr/",
       "faReading": "هِر",
@@ -4322,7 +4776,7 @@
       "lexemeId": "en:us",
       "lemma": "us",
       "normalizedKey": "us",
-      "translationFa": "ما را",
+      "translationFa": "ما رو",
       "translationEn": "us",
       "ipa": "/ʌs/",
       "faReading": "آس",
@@ -4339,7 +4793,7 @@
       "lexemeId": "en:them",
       "lemma": "them",
       "normalizedKey": "them",
-      "translationFa": "آن‌ها را",
+      "translationFa": "اونا رو",
       "translationEn": "them",
       "ipa": "/ðɛm/",
       "faReading": "ذِم",
@@ -4441,7 +4895,7 @@
       "lexemeId": "en:their",
       "lemma": "their",
       "normalizedKey": "their",
-      "translationFa": "مال آن‌ها، ـِ آن‌ها",
+      "translationFa": "مال اونا، ـِ اونا",
       "translationEn": "their",
       "ipa": "/ðer/",
       "faReading": "ذِر",
@@ -4543,7 +4997,7 @@
       "lexemeId": "en:can",
       "lemma": "can",
       "normalizedKey": "can",
-      "translationFa": "می‌تواند، توانستن",
+      "translationFa": "می‌تونه، توانستن",
       "translationEn": "can",
       "ipa": "/kæn/",
       "faReading": "کَن",
@@ -4764,7 +5218,7 @@
       "lexemeId": "en:if",
       "lemma": "if",
       "normalizedKey": "if",
-      "translationFa": "اگر",
+      "translationFa": "اگه",
       "translationEn": "if",
       "ipa": "/ɪf/",
       "faReading": "ایف",
@@ -4781,7 +5235,7 @@
       "lexemeId": "en:because",
       "lemma": "because",
       "normalizedKey": "because",
-      "translationFa": "چون، زیرا",
+      "translationFa": "چون، چون",
       "translationEn": "because",
       "ipa": "/bɪˈkɒz/",
       "faReading": "کاز",
@@ -5401,7 +5855,7 @@
       "tone": "amber",
       "example": {
         "text": "I called an old friend thinking that the trouble could wait",
-        "translationFa": "من تماس یک old دوست فکر کردن آن trouble می‌توانستم wait",
+        "translationFa": "من تماس یک old دوست فکر کردن آن trouble می‌تونستم wait",
         "translationEn": "I called an old friend thinking that the trouble could wait"
       },
       "ipa": "/frɛnd/"
@@ -6005,7 +6459,7 @@
       "lexemeId": "en:wanna",
       "lemma": "wanna",
       "normalizedKey": "wanna",
-      "translationFa": "می‌خواهم",
+      "translationFa": "می‌خوام",
       "translationEn": "wanna",
       "faReading": "wآnاَ",
       "partFa": "اسم / فعل؛ وابسته به بافت",
@@ -6404,7 +6858,7 @@
       "tone": "blue",
       "example": {
         "text": "Maybe you could swing by my room around ten",
-        "translationFa": "شاید تو می‌توانستم swing by ـم room اطراف ten",
+        "translationFa": "شاید تو می‌تونستم swing by ـم room اطراف ten",
         "translationEn": "Maybe you could swing by my room around ten"
       },
       "ipa": "/meɪbiː/"
@@ -6591,7 +7045,7 @@
       "tone": "blue",
       "example": {
         "text": "Maybe you could swing by my room around ten",
-        "translationFa": "شاید تو می‌توانستم swing by ـم room اطراف ten",
+        "translationFa": "شاید تو می‌تونستم swing by ـم room اطراف ten",
         "translationEn": "Maybe you could swing by my room around ten"
       },
       "ipa": "/ɝaʊnd/"
@@ -6639,7 +7093,7 @@
       "tagEn": "Meaning & use",
       "titleFa": "مضمون و استعاره",
       "titleEn": "Theme and metaphor",
-      "bodyFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "bodyFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "bodyEn": "The repeated warning asks for honesty and respect in a complicated relationship.",
       "example": {
         "text": "Ah-lah-m-lah-lah",
@@ -6661,7 +7115,7 @@
       "check": {
         "promptFa": "مضمون اصلی این بخش چیست؟",
         "promptEn": "What role does Theme and metaphor play?",
-        "answerFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+        "answerFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
         "answerEn": "relationship conflict"
       }
     },
@@ -6672,11 +7126,11 @@
       "tagEn": "Meaning & use",
       "titleFa": "عبارتِ کلیدی در بافت",
       "titleEn": "Key phrase",
-      "bodyFa": "عبارت «We drink away the days with a take away pizza» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود.",
+      "bodyFa": "عبارت «We drink away the days with a take away pizza» رو در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شه.",
       "bodyEn": "The song’s recurring phrase “Don't mess with my love” carries the central idea.",
       "example": {
         "text": "We drink away the days with a take away pizza",
-        "translationFa": "روزها را با نوشیدنی و پیتزای بیرون‌بر می‌گذراندیم",
+        "translationFa": "روزها رو با نوشیدنی و پیتزای بیرون‌بر می‌گذراندیم",
         "translationEn": "We drink away the days with a take away pizza"
       },
       "lineIds": [
@@ -6689,7 +7143,7 @@
         "line-36",
         "line-37"
       ],
-      "takeawayFa": "عبارت را همراه با بافت و ترجیع‌بند یاد بگیر.",
+      "takeawayFa": "عبارت رو همراه با بافت و ترجیع‌بند یاد بگیر.",
       "takeawayEn": "Key phrase",
       "check": {
         "promptFa": "برای فهم این عبارت به چه چیزی توجه می‌کنیم؟",
@@ -6705,7 +7159,7 @@
       "tagEn": "Meaning & use",
       "titleFa": "تصویرسازی و حال‌وهوا",
       "titleEn": "Imagery and mood",
-      "bodyFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند.",
+      "bodyFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ اونا احساس و فضای ترانه رو می‌سازند.",
       "bodyEn": "Notice how the imagery supports the theme of relationship conflict.",
       "example": {
         "text": "All over my own",
@@ -6722,7 +7176,7 @@
         "line-89",
         "line-90"
       ],
-      "takeawayFa": "تصویرها را به احساس و مضمون پیوند بده.",
+      "takeawayFa": "تصویرها رو به احساس و مضمون پیوند بده.",
       "takeawayEn": "Imagery and mood",
       "check": {
         "promptFa": "تصویرهای ترانه چه چیزی می‌سازند؟",
@@ -6757,7 +7211,7 @@
       "id": "s3",
       "kind": "sentence",
       "text": "We drink away the days with a take away pizza",
-      "translationFa": "روزها را با نوشیدنی و پیتزای بیرون‌بر می‌گذراندیم",
+      "translationFa": "روزها رو با نوشیدنی و پیتزای بیرون‌بر می‌گذراندیم",
       "translationEn": "We drink away the days with a take away pizza",
       "contextFa": "این سطر تصویری از رابطه، حسادت و اعتماد می‌سازد.",
       "contextEn": "This line contributes to the song’s theme of relationship conflict.",
@@ -6777,7 +7231,7 @@
       "id": "s5",
       "kind": "sentence",
       "text": "But you didn't need to take him to bed, that's all",
-      "translationFa": "اما لازم نبود او را به تخت ببری، همین",
+      "translationFa": "اما لازم نبود او رو به تخت ببری، همین",
       "translationEn": "But you didn't need to take him to bed, that's all",
       "contextFa": "این سطر تصویری از رابطه، حسادت و اعتماد می‌سازد.",
       "contextEn": "This line contributes to the song’s theme of relationship conflict.",
@@ -6810,7 +7264,7 @@
       "kind": "usage",
       "titleFa": "تم و روایت",
       "titleEn": "Theme and narrative",
-      "bodyFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "bodyFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "bodyEn": "relationship conflict",
       "lineIds": [
         "line-1",
@@ -6870,7 +7324,7 @@
       "kind": "usage",
       "titleFa": "تصویرهای ترانه",
       "titleEn": "Song imagery",
-      "bodyFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند.",
+      "bodyFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ اونا احساس و فضای ترانه رو می‌سازند.",
       "bodyEn": "Notice recurring images and key words; they build the song’s emotional atmosphere.",
       "lineIds": [
         "line-30",
@@ -6888,7 +7342,7 @@
       "kind": "pronunciation",
       "titleFa": "شنیدن و تلفظ",
       "titleEn": "Listening and pronunciation",
-      "bodyFa": "در اجرای آوازی ممکن است بعضی هجاها کوتاه یا پیوسته شنیده شوند. متن را یک‌بار آهسته و بار دیگر با ریتم گوش کن.",
+      "bodyFa": "در اجرای آوازی ممکن است بعضی هجاها کوتاه یا پیوسته شنیده شوند. متن رو یک‌بار آهسته و بار دیگر با ریتم گوش کن.",
       "bodyEn": "Sung syllables may be reduced or linked. Listen once slowly and once with the song’s rhythm.",
       "lineIds": [
         "line-83",
@@ -6960,7 +7414,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Ah-lah-m-lah-lah» یعنی چه؟",
       "promptEn": "What does “Ah-lah-m-lah-lah” mean?",
-      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of relationship conflict.",
       "options": [
         {
@@ -6990,7 +7444,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«We'll be in between the sheets 'til the late a.m.» یعنی چه؟",
       "promptEn": "What does “We'll be in between the sheets 'til the late a.m.” mean?",
-      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of relationship conflict.",
       "options": [
         {
@@ -7025,12 +7479,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«We drink away the days with a take away pizza» یعنی چه؟",
       "promptEn": "What does “We drink away the days with a take away pizza” mean?",
-      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of relationship conflict.",
       "options": [
         {
           "id": "o-1",
-          "fa": "روزها را با نوشیدنی و پیتزای بیرون‌بر می‌گذراندیم",
+          "fa": "روزها رو با نوشیدنی و پیتزای بیرون‌بر می‌گذراندیم",
           "en": "We drink away the days with a take away pizza"
         },
         {
@@ -7060,7 +7514,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Don't - with my love» یعنی چه؟",
       "promptEn": "What does “Don't - with my love” mean?",
-      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of relationship conflict.",
       "options": [
         {
@@ -7095,12 +7549,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«But you didn't need to take him to bed, that's all» یعنی چه؟",
       "promptEn": "What does “But you didn't need to take him to bed, that's all” mean?",
-      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of relationship conflict.",
       "options": [
         {
           "id": "o-1",
-          "fa": "اما لازم نبود او را به تخت ببری، همین",
+          "fa": "اما لازم نبود او رو به تخت ببری، همین",
           "en": "But you didn't need to take him to bed, that's all"
         },
         {
@@ -7130,7 +7584,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Ah-lah-m-lah-lah» یعنی چه؟",
       "promptEn": "What does “Ah-lah-m-lah-lah” mean?",
-      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of relationship conflict.",
       "options": [
         {
@@ -7160,7 +7614,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Ah-lah-m-lah-lah» یعنی چه؟",
       "promptEn": "What does “Ah-lah-m-lah-lah” mean?",
-      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of relationship conflict.",
       "options": [
         {
@@ -7188,9 +7642,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: I went away + for months until our + paths crossed again",
       "lineId": "line-11",
       "chunks": [
@@ -7219,9 +7673,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: All over + my own",
       "lineId": "line-21",
       "chunks": [
@@ -7245,9 +7699,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Before a text message + was the only + way to reach her",
       "lineId": "line-31",
       "chunks": [
@@ -7276,9 +7730,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Wish I'd have + written it down, + the way that + things played out",
       "lineId": "line-41",
       "chunks": [
@@ -7312,9 +7766,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: I told + her, she knows",
       "lineId": "line-51",
       "chunks": [
@@ -7338,9 +7792,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: And I never + saw him as a + threat (get lost)",
       "lineId": "line-61",
       "chunks": [
@@ -7369,9 +7823,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Don't - + with my love",
       "lineId": "line-71",
       "chunks": [
@@ -7395,9 +7849,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Don't - + with my love",
       "lineId": "line-81",
       "chunks": [
@@ -7421,9 +7875,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “We'll”.",
       "lineId": "line-15",
       "relatedLexemeIds": [
@@ -7439,9 +7893,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “She's”.",
       "lineId": "line-17",
       "relatedLexemeIds": [
@@ -7457,9 +7911,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “she's”.",
       "lineId": "line-32",
       "relatedLexemeIds": [
@@ -7475,9 +7929,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “it's”.",
       "lineId": "line-37",
       "relatedLexemeIds": [
@@ -7493,9 +7947,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “we'll”.",
       "lineId": "line-38",
       "relatedLexemeIds": [
@@ -7511,9 +7965,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “we'll”.",
       "lineId": "line-40",
       "relatedLexemeIds": [
@@ -7529,9 +7983,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “didn't”.",
       "lineId": "line-60",
       "relatedLexemeIds": [
@@ -7547,9 +8001,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “It's”.",
       "lineId": "line-63",
       "relatedLexemeIds": [
@@ -7565,9 +8019,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “It's”.",
       "lineId": "line-68",
       "relatedLexemeIds": [
@@ -7663,7 +8117,7 @@
       "chunksLanguage": "fa",
       "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
       "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
-      "explanationFa": "«Baby, if you wanted me, then you should have just said» یعنی «عزیزم، اگر مرا می‌خواستی، کافی بود بگویی»",
+      "explanationFa": "«Baby, if you wanted me, then you should have just said» یعنی «عزیزم، اگه مرا می‌خواستی، کافی بود بگویی»",
       "explanationEn": "\"Baby, if you wanted me, then you should have just said\" means \"Baby, if you wanted me, then you should have just said\"",
       "chunks": [
         {
@@ -7672,7 +8126,7 @@
         },
         {
           "id": "part-2",
-          "text": "اگر"
+          "text": "اگه"
         },
         {
           "id": "part-3",
@@ -7720,10 +8174,10 @@
       "relatedLexemeIds": [],
       "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
       "promptEn": "Listen and write the missing word.",
-      "explanationFa": "I don't wanna know that, babe — نمی‌خواهم این را بدانم، عزیزم",
+      "explanationFa": "I don't wanna know that, babe — نمی‌خوام این رو بدانم، عزیزم",
       "explanationEn": "I don't wanna know that, babe — I don't wanna know that, babe",
       "context": "I ____ wanna know that, babe",
-      "translationFa": "نمی‌خواهم این را بدانم، عزیزم",
+      "translationFa": "نمی‌خوام این رو بدانم، عزیزم",
       "accepted": [
         "don't"
       ]
@@ -7797,12 +8251,12 @@
       "chunksLanguage": "fa",
       "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
       "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
-      "explanationFa": "«I don't wanna know that, babe» یعنی «نمی‌خواهم این را بدانم، عزیزم»",
+      "explanationFa": "«I don't wanna know that, babe» یعنی «نمی‌خوام این رو بدانم، عزیزم»",
       "explanationEn": "\"I don't wanna know that, babe\" means \"I don't wanna know that, babe\"",
       "chunks": [
         {
           "id": "part-1",
-          "text": "نمی‌خواهم"
+          "text": "نمی‌خوام"
         },
         {
           "id": "part-2",
@@ -7810,7 +8264,7 @@
         },
         {
           "id": "part-3",
-          "text": "را"
+          "text": "رو"
         },
         {
           "id": "part-4",
@@ -7915,12 +8369,12 @@
       "chunksLanguage": "fa",
       "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
       "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
-      "explanationFa": "«I don't wanna know that, babe» یعنی «نمی‌خواهم این را بدانم، عزیزم»",
+      "explanationFa": "«I don't wanna know that, babe» یعنی «نمی‌خوام این رو بدانم، عزیزم»",
       "explanationEn": "\"I don't wanna know that, babe\" means \"I don't wanna know that, babe\"",
       "chunks": [
         {
           "id": "part-1",
-          "text": "نمی‌خواهم"
+          "text": "نمی‌خوام"
         },
         {
           "id": "part-2",
@@ -7928,7 +8382,7 @@
         },
         {
           "id": "part-3",
-          "text": "را"
+          "text": "رو"
         },
         {
           "id": "part-4",
@@ -8206,7 +8660,7 @@
         "lines": [
           {
             "id": "p4l1",
-            "text": "وقتی پای فرد دیگری به میان می‌آید، دلخوری و حسادت آشکار می‌شود.",
+            "text": "وقتی پای فرد دیگری به میان می‌آید، دلخوری و حسادت آشکار می‌شه.",
             "translationFa": "When another person enters the picture, hurt and jealousy surface.",
             "translationEn": "When another person enters the picture, hurt and jealousy surface.",
             "tokens": [
@@ -8267,7 +8721,7 @@
               },
               {
                 "surface": "می‌شود.",
-                "translationFa": "واژهٔ «می‌شود.»",
+                "translationFa": "واژهٔ «می‌شه.»",
                 "translationEn": "می‌شود."
               }
             ]
@@ -8346,7 +8800,7 @@
           "line-3",
           "line-4"
         ],
-        "noteFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+        "noteFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
         "examples": [
           {
             "text": "Ah-lah-m-lah-lah",
@@ -8386,17 +8840,17 @@
               }
             ],
             "correctId": "o-1",
-            "explainFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد."
+            "explainFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد."
           },
           {
             "type": "truefalse",
             "questionFa": "آیا این تصویر به تم ترانه کمک می‌کند؟",
             "statement": "The image supports the song theme.",
             "answer": true,
-            "explainFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد."
+            "explainFa": "رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد."
           }
         ],
-        "scriptFa": "به تصویرِ این سطر گوش کن: «Ah-lah-m-lah-lah / I met this girl late last year». ترجمهٔ نزدیکش این است: «آه-لا-م-لا-لا / اواخر سال گذشته با این دختر آشنا شدم». نکتهٔ این بخش «تم و استعاره» است. رابطه، حسادت و اعتماد؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد. برای خواندن تصویر ادبی، اول معنای ظاهری واژه‌ها را بفهم؛ بعد از خودت بپرس این تصویر در همین بافت چه حسی می‌سازد و چرا خواننده آن را انتخاب کرده. این برداشت را به همان سطر و فضای ترانه محدود کن؛ استعاره همیشه یک معنیِ ثابت و یکسان در همهٔ آهنگ‌ها ندارد. وقتی چنین عبارتی را می‌شنوی، آن را فقط به فهرستِ معنیِ لغت‌ها تبدیل نکن. تصویرِ کامل و رابطه‌اش با جملهٔ قبل و بعد را نگه دار. اینجا دقت به بافت مهم‌تر از پیدا کردن یک معادلِ تک‌واژه‌ای است. برای دیدن کاربرد در جملهٔ مستقل، این مثال را هم بشنو: «Ah-lah-m-lah-lah» یعنی «آوای همخوانی». حالا یک بار سطر را دوباره بخوان و دو چیز را جدا کن: چه چیزی واقعاً در تصویر دیده یا گفته می‌شود، و چه احساسی از آن می‌گیری؟ همین فرقِ «تصویر» و «برداشت» کمک می‌کند معنی را دقیق توضیح بدهی، بی‌آنکه چیزی را بیش از متن قطعی فرض کنی. در پایان، سطر را با همان حس و تکیهٔ طبیعی تکرار کن.یک تمرینِ دقیق‌تر: عبارت را یک بار در بافتِ همین ترانه معنی کن و بارِ دوم در یک موقعیتِ روزمره. ببین آیا معنی ثابت می‌ماند یا بافت آن را تغییر می‌دهد؛ اگر مطمئن نیستی، ادعای کلی نکن و فقط همین کاربرد را توضیح بده. این روش کمک می‌کند معنیِ ترانه را بفهمی، نه اینکه برای همهٔ موقعیت‌ها یک قاعدهٔ بی‌استثنا بسازی. "
+        "scriptFa": "به تصویرِ این سطر گوش کن: «Ah-lah-m-lah-lah / I met this girl late last year». ترجمهٔ نزدیکش این است: «آه-لا-م-لا-لا / اواخر سال گذشته با این دختر آشنا شدم». نکتهٔ این بخش «تم و استعاره» است. رابطه، حسادت و اعتماد؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد. برای خواندن تصویر ادبی، اول معنای ظاهری واژه‌ها رو بفهم؛ بعد از خودت بپرس این تصویر در همین بافت چه حسی می‌سازد و چرا خواننده آن رو انتخاب کرده. این برداشت رو به همان سطر و فضای ترانه محدود کن؛ استعاره همیشه یک معنیِ ثابت و یکسان در همهٔ آهنگ‌ها ندارد. وقتی چنین عبارتی رو می‌شنوی، آن رو فقط به فهرستِ معنیِ لغت‌ها تبدیل نکن. تصویرِ کامل و رابطه‌اش با جملهٔ قبل و بعد رو نگه دار. اینجا دقت به بافت مهم‌تر از پیدا کردن یک معادلِ تک‌واژه‌ای است. برای دیدن کاربرد در جملهٔ مستقل، این مثال رو هم بشنو: «Ah-lah-m-lah-lah» یعنی «آوای همخوانی». حالا یک بار سطر رو دوباره بخوان و دو چیز رو جدا کن: چه چیزی واقعاً در تصویر دیده یا گفته می‌شه، و چه احساسی از آن می‌گیری؟ همین فرقِ «تصویر» و «برداشت» کمک می‌کند معنی رو دقیق توضیح بدهی، بی‌آنکه چیزی رو بیش از متن قطعی فرض کنی. در پایان، سطر رو با همان حس و تکیهٔ طبیعی تکرار کن.یک تمرینِ دقیق‌تر: عبارت رو یک بار در بافتِ همین ترانه معنی کن و بارِ دوم در یک موقعیتِ روزمره. ببین آیا معنی ثابت می‌ماند یا بافت آن رو تغییر می‌دهد؛ اگه مطمئن نیستی، ادعای کلی نکن و فقط همین کاربرد رو توضیح بده. این روش کمک می‌کند معنیِ ترانه رو بفهمی، نه اینکه برای همهٔ موقعیت‌ها یک قاعدهٔ بی‌استثنا بسازی. "
       },
       {
         "id": "v-2",
@@ -8408,7 +8862,7 @@
           "line-32",
           "line-33"
         ],
-        "noteFa": "عبارت «We drink away the days with a take away pizza» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود.",
+        "noteFa": "عبارت «We drink away the days with a take away pizza» رو در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شه.",
         "examples": [
           {
             "text": "We drink away the days with a take away pizza",
@@ -8448,17 +8902,17 @@
               }
             ],
             "correctId": "o-1",
-            "explainFa": "عبارت «We drink away the days with a take away pizza» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود."
+            "explainFa": "عبارت «We drink away the days with a take away pizza» رو در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شه."
           },
           {
             "type": "truefalse",
             "questionFa": "آیا این تصویر به تم ترانه کمک می‌کند؟",
             "statement": "The image supports the song theme.",
             "answer": true,
-            "explainFa": "عبارت «We drink away the days with a take away pizza» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود."
+            "explainFa": "عبارت «We drink away the days with a take away pizza» رو در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شه."
           }
         ],
-        "scriptFa": "بیا این ساخت را در ترانه باز کنیم: «We drink away the days with a take away pizza / Before a text message was the only way to reach her». معنیِ سطر در اینجا: «روزها را با نوشیدنی و پیتزای بیرون‌بر می‌گذراندیم / قبلاً پیامک تنها راهِ تماس با او بود». عنوانِ نکته «عبارت کلیدی» است. عبارت «We drink away the days with a take away pizza» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود. به جای ترجمهٔ جزءبه‌جزء، اول کل عبارت را یک‌جا معنی کن؛ بعد ببین اجزایش چه نقشی دارند. اگر فعل عبارتی یا ترکیبِ ثابت باشد، معنیِ کل از کنار هم گذاشتنِ معنیِ تک‌تک واژه‌ها به دست نمی‌آید. اگر نکته دربارهٔ دستور باشد، ترتیبِ واژه‌ها را حفظ کن و به شکلِ فعل، جای مفعول و واژه‌های کمکی دقت کن؛ همین‌ها الگو را می‌سازند. برای دیدن کاربرد در جملهٔ مستقل، این مثال را هم بشنو: «We drink away the days with a take away pizza» یعنی «ما drink دور روزها با یک گرفتن دور pizza». یک اشتباه رایج این است که معنی یا ترتیبِ فارسی را مستقیم به انگلیسی منتقل کنیم. برای جلوگیری از آن، الگو را با صدای بلند در همین جمله تمرین کن و بعد فقط یک جزء را عوض کن؛ مثلاً فاعل یا زمان را تغییر بده، نه همه‌چیز را با هم. اگر با تغییر، ساختار دیگر درست به گوش نمی‌رسد، به قاعدهٔ بالا برگرد. تمرین پایانی: یک جملهٔ کوتاه از زندگی روزمره بساز که همین ساخت را داشته باشد. حالا دوباره به خطِ ترانه برگرد و آن را با معنیِ درست بخوان. جمع‌بندی: عبارت را در بافت بفهم، الگویش را دقیق نگه دار و در یک جملهٔ تازه به کار ببر.یک تمرینِ دقیق‌تر: عبارت را یک بار در بافتِ همین ترانه معنی کن و بارِ دوم در یک موقعیتِ روزمره. ببین آیا معنی ثابت می‌ماند یا بافت آن را تغییر می‌دهد؛ اگر مطمئن نیستی، ادعای کلی نکن و فقط همین کاربرد را توضیح بده. این روش کمک می‌کند معنیِ ترانه را بفهمی، نه اینکه برای همهٔ موقعیت‌ها یک قاعدهٔ بی‌استثنا بسازی. "
+        "scriptFa": "بیا این ساخت رو در ترانه باز کنیم: «We drink away the days with a take away pizza / Before a text message was the only way to reach her». معنیِ سطر در اینجا: «روزها رو با نوشیدنی و پیتزای بیرون‌بر می‌گذراندیم / قبلاً پیامک تنها راهِ تماس با او بود». عنوانِ نکته «عبارت کلیدی» است. عبارت «We drink away the days with a take away pizza» رو در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شه. به جای ترجمهٔ جزءبه‌جزء، اول کل عبارت رو یک‌جا معنی کن؛ بعد ببین اجزایش چه نقشی دارند. اگه فعل عبارتی یا ترکیبِ ثابت باشه، معنیِ کل از کنار هم گذاشتنِ معنیِ تک‌تک واژه‌ها به دست نمی‌آید. اگه نکته دربارهٔ دستور باشه، ترتیبِ واژه‌ها رو حفظ کن و به شکلِ فعل، جای مفعول و واژه‌های کمکی دقت کن؛ همین‌ها الگو رو می‌سازند. برای دیدن کاربرد در جملهٔ مستقل، این مثال رو هم بشنو: «We drink away the days with a take away pizza» یعنی «ما drink دور روزها با یک گرفتن دور pizza». یک اشتباه رایج این است که معنی یا ترتیبِ فارسی رو مستقیم به انگلیسی منتقل کنیم. برای جلوگیری از آن، الگو رو با صدای بلند در همین جمله تمرین کن و بعد فقط یک جزء رو عوض کن؛ مثلاً فاعل یا زمان رو تغییر بده، نه همه‌چیز رو با هم. اگه با تغییر، ساختار دیگر درست به گوش نمی‌رسد، به قاعدهٔ بالا برگرد. تمرین پایانی: یک جملهٔ کوتاه از زندگی روزمره بساز که همین ساخت رو داشته باشه. حالا دوباره به خطِ ترانه برگرد و آن رو با معنیِ درست بخوان. جمع‌بندی: عبارت رو در بافت بفهم، الگویش رو دقیق نگه دار و در یک جملهٔ تازه به کار ببر.یک تمرینِ دقیق‌تر: عبارت رو یک بار در بافتِ همین ترانه معنی کن و بارِ دوم در یک موقعیتِ روزمره. ببین آیا معنی ثابت می‌ماند یا بافت آن رو تغییر می‌دهد؛ اگه مطمئن نیستی، ادعای کلی نکن و فقط همین کاربرد رو توضیح بده. این روش کمک می‌کند معنیِ ترانه رو بفهمی، نه اینکه برای همهٔ موقعیت‌ها یک قاعدهٔ بی‌استثنا بسازی. "
       },
       {
         "id": "v-3",
@@ -8470,7 +8924,7 @@
           "line-85",
           "line-86"
         ],
-        "noteFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند.",
+        "noteFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ اونا احساس و فضای ترانه رو می‌سازند.",
         "examples": [
           {
             "text": "All over my own",
@@ -8510,17 +8964,17 @@
               }
             ],
             "correctId": "o-1",
-            "explainFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند."
+            "explainFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ اونا احساس و فضای ترانه رو می‌سازند."
           },
           {
             "type": "truefalse",
             "questionFa": "آیا این تصویر به تم ترانه کمک می‌کند؟",
             "statement": "The image supports the song theme.",
             "answer": true,
-            "explainFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند."
+            "explainFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ اونا احساس و فضای ترانه رو می‌سازند."
           }
         ],
-        "scriptFa": "به تصویرِ این سطر گوش کن: «All over my own / I don't wanna know that, babe». ترجمهٔ نزدیکش این است: «همه‌اش روی قلبِ خودم / نمی‌خواهم این را بدانم، عزیزم». نکتهٔ این بخش «تصویرسازی و حال‌وهوا» است. به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند. برای خواندن تصویر ادبی، اول معنای ظاهری واژه‌ها را بفهم؛ بعد از خودت بپرس این تصویر در همین بافت چه حسی می‌سازد و چرا خواننده آن را انتخاب کرده. این برداشت را به همان سطر و فضای ترانه محدود کن؛ استعاره همیشه یک معنیِ ثابت و یکسان در همهٔ آهنگ‌ها ندارد. وقتی چنین عبارتی را می‌شنوی، آن را فقط به فهرستِ معنیِ لغت‌ها تبدیل نکن. تصویرِ کامل و رابطه‌اش با جملهٔ قبل و بعد را نگه دار. اینجا دقت به بافت مهم‌تر از پیدا کردن یک معادلِ تک‌واژه‌ای است. برای دیدن کاربرد در جملهٔ مستقل، این مثال را هم بشنو: «All over my own» یعنی «همه تمام‌شده/روی ـم own». حالا یک بار سطر را دوباره بخوان و دو چیز را جدا کن: چه چیزی واقعاً در تصویر دیده یا گفته می‌شود، و چه احساسی از آن می‌گیری؟ همین فرقِ «تصویر» و «برداشت» کمک می‌کند معنی را دقیق توضیح بدهی، بی‌آنکه چیزی را بیش از متن قطعی فرض کنی. در پایان، سطر را با همان حس و تکیهٔ طبیعی تکرار کن.یک تمرینِ دقیق‌تر: عبارت را یک بار در بافتِ همین ترانه معنی کن و بارِ دوم در یک موقعیتِ روزمره. ببین آیا معنی ثابت می‌ماند یا بافت آن را تغییر می‌دهد؛ اگر مطمئن نیستی، ادعای کلی نکن و فقط همین کاربرد را توضیح بده. این روش کمک می‌کند معنیِ ترانه را بفهمی، نه اینکه برای همهٔ موقعیت‌ها یک قاعدهٔ بی‌استثنا بسازی. "
+        "scriptFa": "به تصویرِ این سطر گوش کن: «All over my own / I don't wanna know that, babe». ترجمهٔ نزدیکش این است: «همه‌اش روی قلبِ خودم / نمی‌خوام این رو بدانم، عزیزم». نکتهٔ این بخش «تصویرسازی و حال‌وهوا» است. به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ اونا احساس و فضای ترانه رو می‌سازند. برای خواندن تصویر ادبی، اول معنای ظاهری واژه‌ها رو بفهم؛ بعد از خودت بپرس این تصویر در همین بافت چه حسی می‌سازد و چرا خواننده آن رو انتخاب کرده. این برداشت رو به همان سطر و فضای ترانه محدود کن؛ استعاره همیشه یک معنیِ ثابت و یکسان در همهٔ آهنگ‌ها ندارد. وقتی چنین عبارتی رو می‌شنوی، آن رو فقط به فهرستِ معنیِ لغت‌ها تبدیل نکن. تصویرِ کامل و رابطه‌اش با جملهٔ قبل و بعد رو نگه دار. اینجا دقت به بافت مهم‌تر از پیدا کردن یک معادلِ تک‌واژه‌ای است. برای دیدن کاربرد در جملهٔ مستقل، این مثال رو هم بشنو: «All over my own» یعنی «همه تمام‌شده/روی ـم own». حالا یک بار سطر رو دوباره بخوان و دو چیز رو جدا کن: چه چیزی واقعاً در تصویر دیده یا گفته می‌شه، و چه احساسی از آن می‌گیری؟ همین فرقِ «تصویر» و «برداشت» کمک می‌کند معنی رو دقیق توضیح بدهی، بی‌آنکه چیزی رو بیش از متن قطعی فرض کنی. در پایان، سطر رو با همان حس و تکیهٔ طبیعی تکرار کن.یک تمرینِ دقیق‌تر: عبارت رو یک بار در بافتِ همین ترانه معنی کن و بارِ دوم در یک موقعیتِ روزمره. ببین آیا معنی ثابت می‌ماند یا بافت آن رو تغییر می‌دهد؛ اگه مطمئن نیستی، ادعای کلی نکن و فقط همین کاربرد رو توضیح بده. این روش کمک می‌کند معنیِ ترانه رو بفهمی، نه اینکه برای همهٔ موقعیت‌ها یک قاعدهٔ بی‌استثنا بسازی. "
       }
     ]
   },

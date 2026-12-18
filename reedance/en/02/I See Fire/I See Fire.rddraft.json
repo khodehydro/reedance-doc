@@ -35,7 +35,8 @@
         {
           "surface": "Oh,",
           "translationFa": "اوه",
-          "translationEn": "oh"
+          "translationEn": "oh",
+          "lexemeId": "en:oh"
         },
         {
           "surface": "misty",
@@ -45,27 +46,32 @@
         {
           "surface": "eye",
           "translationFa": "چشم",
-          "translationEn": "eye"
+          "translationEn": "eye",
+          "lexemeId": "en:eye"
         },
         {
           "surface": "of",
           "translationFa": "از، ـِ",
-          "translationEn": "of"
+          "translationEn": "of",
+          "lexemeId": "en:of"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "mountain",
           "translationFa": "کوه",
-          "translationEn": "mountain"
+          "translationEn": "mountain",
+          "lexemeId": "en:mountain"
         },
         {
           "surface": "below",
           "translationFa": "below",
-          "translationEn": "below"
+          "translationEn": "below",
+          "lexemeId": "en:below"
         }
       ]
     },
@@ -78,90 +84,106 @@
         {
           "surface": "Keep",
           "translationFa": "نگه داشتن",
-          "translationEn": "keep"
+          "translationEn": "keep",
+          "lexemeId": "en:keep"
         },
         {
           "surface": "careful",
           "translationFa": "careful",
-          "translationEn": "careful"
+          "translationEn": "careful",
+          "lexemeId": "en:careful"
         },
         {
           "surface": "watch",
           "translationFa": "watch",
-          "translationEn": "watch"
+          "translationEn": "watch",
+          "lexemeId": "en:watch"
         },
         {
           "surface": "of",
           "translationFa": "از، ـِ",
-          "translationEn": "of"
+          "translationEn": "of",
+          "lexemeId": "en:of"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "brothers'",
           "translationFa": "واژهٔ «brothers'»",
-          "translationEn": "brothers'"
+          "translationEn": "brothers'",
+          "lexemeId": "en:brothers"
         },
         {
           "surface": "souls",
           "translationFa": "souls",
-          "translationEn": "souls"
+          "translationEn": "souls",
+          "lexemeId": "en:souls"
         }
       ]
     },
     {
       "id": "line-3",
       "text": "And should the sky be filled with fire and smoke",
-      "translationFa": "و اگر آسمان از آتش و دود پُر شد",
+      "translationFa": "و اگه آسمان از آتش و دود پُر شد",
       "translationEn": "And should the sky be filled with fire and smoke",
       "tokens": [
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "should",
           "translationFa": "should",
-          "translationEn": "should"
+          "translationEn": "should",
+          "lexemeId": "en:should"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "sky",
           "translationFa": "sky",
-          "translationEn": "sky"
+          "translationEn": "sky",
+          "lexemeId": "en:sky"
         },
         {
           "surface": "be",
           "translationFa": "بودن، شدن",
-          "translationEn": "to be"
+          "translationEn": "to be",
+          "lexemeId": "en:be"
         },
         {
           "surface": "filled",
           "translationFa": "filled",
-          "translationEn": "filled"
+          "translationEn": "filled",
+          "lexemeId": "en:filled"
         },
         {
           "surface": "with",
           "translationFa": "با، به‌همراه",
-          "translationEn": "with"
+          "translationEn": "with",
+          "lexemeId": "en:with"
         },
         {
           "surface": "fire",
           "translationFa": "fire",
-          "translationEn": "fire"
+          "translationEn": "fire",
+          "lexemeId": "en:fire"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "smoke",
@@ -179,22 +201,26 @@
         {
           "surface": "Keep",
           "translationFa": "نگه داشتن",
-          "translationEn": "keep"
+          "translationEn": "keep",
+          "lexemeId": "en:keep"
         },
         {
           "surface": "watching",
           "translationFa": "watch",
-          "translationEn": "watch"
+          "translationEn": "watch",
+          "lexemeId": "en:watch"
         },
         {
           "surface": "over",
           "translationFa": "روی، تمام‌شده",
-          "translationEn": "over"
+          "translationEn": "over",
+          "lexemeId": "en:over"
         },
         {
           "surface": "Durin's",
           "translationFa": "durin's",
-          "translationEn": "durin's"
+          "translationEn": "durin's",
+          "lexemeId": "en:durin-s"
         },
         {
           "surface": "sons",
@@ -206,18 +232,20 @@
     {
       "id": "line-5",
       "text": "If this is to end in fire",
-      "translationFa": "اگر قرار است این پایان در آتش باشد",
+      "translationFa": "اگه قرار است این پایان در آتش باشه",
       "translationEn": "If this is to end in fire",
       "tokens": [
         {
           "surface": "If",
-          "translationFa": "اگر",
-          "translationEn": "if"
+          "translationFa": "اگه",
+          "translationEn": "if",
+          "lexemeId": "en:if"
         },
         {
           "surface": "this",
           "translationFa": "این",
-          "translationEn": "this"
+          "translationEn": "this",
+          "lexemeId": "en:this"
         },
         {
           "surface": "is",
@@ -227,22 +255,26 @@
         {
           "surface": "to",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "end",
           "translationFa": "end",
-          "translationEn": "end"
+          "translationEn": "end",
+          "lexemeId": "en:end"
         },
         {
           "surface": "in",
           "translationFa": "در، داخل",
-          "translationEn": "in"
+          "translationEn": "in",
+          "lexemeId": "en:in"
         },
         {
           "surface": "fire",
           "translationFa": "fire",
-          "translationEn": "fire"
+          "translationEn": "fire",
+          "lexemeId": "en:fire"
         }
       ]
     },
@@ -255,32 +287,38 @@
         {
           "surface": "Then",
           "translationFa": "آن‌وقت، بعد",
-          "translationEn": "then"
+          "translationEn": "then",
+          "lexemeId": "en:then"
         },
         {
           "surface": "we",
           "translationFa": "ما",
-          "translationEn": "we"
+          "translationEn": "we",
+          "lexemeId": "en:we"
         },
         {
           "surface": "should",
           "translationFa": "should",
-          "translationEn": "should"
+          "translationEn": "should",
+          "lexemeId": "en:should"
         },
         {
           "surface": "all",
           "translationFa": "همه، تمام",
-          "translationEn": "all"
+          "translationEn": "all",
+          "lexemeId": "en:all"
         },
         {
           "surface": "burn",
           "translationFa": "burn",
-          "translationEn": "burn"
+          "translationEn": "burn",
+          "lexemeId": "en:burn"
         },
         {
           "surface": "together",
           "translationFa": "together",
-          "translationEn": "together"
+          "translationEn": "together",
+          "lexemeId": "en:together"
         }
       ]
     },
@@ -293,12 +331,14 @@
         {
           "surface": "Watch",
           "translationFa": "watch",
-          "translationEn": "watch"
+          "translationEn": "watch",
+          "lexemeId": "en:watch"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "flames",
@@ -308,55 +348,64 @@
         {
           "surface": "climb",
           "translationFa": "climb",
-          "translationEn": "climb"
+          "translationEn": "climb",
+          "lexemeId": "en:climb"
         },
         {
           "surface": "high",
           "translationFa": "high",
-          "translationEn": "high"
+          "translationEn": "high",
+          "lexemeId": "en:high"
         },
         {
           "surface": "into",
           "translationFa": "به داخل",
-          "translationEn": "into"
+          "translationEn": "into",
+          "lexemeId": "en:into"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "night",
           "translationFa": "شب",
-          "translationEn": "night"
+          "translationEn": "night",
+          "lexemeId": "en:night"
         }
       ]
     },
     {
       "id": "line-8",
       "text": "Calling out father oh",
-      "translationFa": "پدر را صدا می‌زنیم",
+      "translationFa": "پدر رو صدا می‌زنیم",
       "translationEn": "Calling out father oh",
       "tokens": [
         {
           "surface": "Calling",
           "translationFa": "calling",
-          "translationEn": "calling"
+          "translationEn": "calling",
+          "lexemeId": "en:calling"
         },
         {
           "surface": "out",
           "translationFa": "بیرون",
-          "translationEn": "out"
+          "translationEn": "out",
+          "lexemeId": "en:out"
         },
         {
           "surface": "father",
           "translationFa": "father",
-          "translationEn": "father"
+          "translationEn": "father",
+          "lexemeId": "en:father"
         },
         {
           "surface": "oh",
           "translationFa": "اوه",
-          "translationEn": "oh"
+          "translationEn": "oh",
+          "lexemeId": "en:oh"
         }
       ]
     },
@@ -374,40 +423,46 @@
         {
           "surface": "by",
           "translationFa": "توسط، کنار",
-          "translationEn": "by"
+          "translationEn": "by",
+          "lexemeId": "en:by"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "we",
           "translationFa": "ما",
-          "translationEn": "we"
+          "translationEn": "we",
+          "lexemeId": "en:we"
         },
         {
           "surface": "will",
           "translationFa": "خواهد (آینده)",
-          "translationEn": "will"
+          "translationEn": "will",
+          "lexemeId": "en:will"
         }
       ]
     },
     {
       "id": "line-10",
       "text": "Watch the flames burn auburn on",
-      "translationFa": "سوختنِ سرخ‌فامِ شعله‌ها را ببینیم بر",
+      "translationFa": "سوختنِ سرخ‌فامِ شعله‌ها رو ببینیم بر",
       "translationEn": "Watch the flames burn auburn on",
       "tokens": [
         {
           "surface": "Watch",
           "translationFa": "watch",
-          "translationEn": "watch"
+          "translationEn": "watch",
+          "lexemeId": "en:watch"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "flames",
@@ -417,17 +472,20 @@
         {
           "surface": "burn",
           "translationFa": "burn",
-          "translationEn": "burn"
+          "translationEn": "burn",
+          "lexemeId": "en:burn"
         },
         {
           "surface": "auburn",
           "translationFa": "auburn",
-          "translationEn": "auburn"
+          "translationEn": "auburn",
+          "lexemeId": "en:auburn"
         },
         {
           "surface": "on",
           "translationFa": "روی، بر",
-          "translationEn": "on"
+          "translationEn": "on",
+          "lexemeId": "en:on"
         }
       ]
     },
@@ -440,55 +498,64 @@
         {
           "surface": "The",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "mountain",
           "translationFa": "کوه",
-          "translationEn": "mountain"
+          "translationEn": "mountain",
+          "lexemeId": "en:mountain"
         },
         {
           "surface": "side",
           "translationFa": "side",
-          "translationEn": "side"
+          "translationEn": "side",
+          "lexemeId": "en:side"
         },
         {
           "surface": "(high)",
           "translationFa": "high",
-          "translationEn": "high"
+          "translationEn": "high",
+          "lexemeId": "en:high"
         }
       ]
     },
     {
       "id": "line-12",
       "text": "And if we should die tonight",
-      "translationFa": "و اگر امشب قرار است بمیریم",
+      "translationFa": "و اگه امشب قرار است بمیریم",
       "translationEn": "And if we should die tonight",
       "tokens": [
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "if",
-          "translationFa": "اگر",
-          "translationEn": "if"
+          "translationFa": "اگه",
+          "translationEn": "if",
+          "lexemeId": "en:if"
         },
         {
           "surface": "we",
           "translationFa": "ما",
-          "translationEn": "we"
+          "translationEn": "we",
+          "lexemeId": "en:we"
         },
         {
           "surface": "should",
           "translationFa": "should",
-          "translationEn": "should"
+          "translationEn": "should",
+          "lexemeId": "en:should"
         },
         {
           "surface": "die",
           "translationFa": "die",
-          "translationEn": "die"
+          "translationEn": "die",
+          "lexemeId": "en:die"
         },
         {
           "surface": "tonight",
@@ -506,32 +573,38 @@
         {
           "surface": "Then",
           "translationFa": "آن‌وقت، بعد",
-          "translationEn": "then"
+          "translationEn": "then",
+          "lexemeId": "en:then"
         },
         {
           "surface": "we",
           "translationFa": "ما",
-          "translationEn": "we"
+          "translationEn": "we",
+          "lexemeId": "en:we"
         },
         {
           "surface": "should",
           "translationFa": "should",
-          "translationEn": "should"
+          "translationEn": "should",
+          "lexemeId": "en:should"
         },
         {
           "surface": "all",
           "translationFa": "همه، تمام",
-          "translationEn": "all"
+          "translationEn": "all",
+          "lexemeId": "en:all"
         },
         {
           "surface": "die",
           "translationFa": "die",
-          "translationEn": "die"
+          "translationEn": "die",
+          "lexemeId": "en:die"
         },
         {
           "surface": "together",
           "translationFa": "together",
-          "translationEn": "together"
+          "translationEn": "together",
+          "lexemeId": "en:together"
         }
       ]
     },
@@ -549,17 +622,20 @@
         {
           "surface": "a",
           "translationFa": "یک، حرف تعریف نکره",
-          "translationEn": "a (indefinite article)"
+          "translationEn": "a (indefinite article)",
+          "lexemeId": "en:a"
         },
         {
           "surface": "glass",
           "translationFa": "glass",
-          "translationEn": "glass"
+          "translationEn": "glass",
+          "lexemeId": "en:glass"
         },
         {
           "surface": "of",
           "translationFa": "از، ـِ",
-          "translationEn": "of"
+          "translationEn": "of",
+          "lexemeId": "en:of"
         },
         {
           "surface": "wine",
@@ -569,12 +645,14 @@
         {
           "surface": "for",
           "translationFa": "برای، به‌خاطر",
-          "translationEn": "for"
+          "translationEn": "for",
+          "lexemeId": "en:for"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "last",
@@ -584,35 +662,40 @@
         {
           "surface": "time",
           "translationFa": "زمان، وقت",
-          "translationEn": "time"
+          "translationEn": "time",
+          "lexemeId": "en:time"
         }
       ]
     },
     {
       "id": "line-15",
       "text": "Calling out father oh",
-      "translationFa": "پدر را صدا می‌زنیم",
+      "translationFa": "پدر رو صدا می‌زنیم",
       "translationEn": "Calling out father oh",
       "tokens": [
         {
           "surface": "Calling",
           "translationFa": "calling",
-          "translationEn": "calling"
+          "translationEn": "calling",
+          "lexemeId": "en:calling"
         },
         {
           "surface": "out",
           "translationFa": "بیرون",
-          "translationEn": "out"
+          "translationEn": "out",
+          "lexemeId": "en:out"
         },
         {
           "surface": "father",
           "translationFa": "father",
-          "translationEn": "father"
+          "translationEn": "father",
+          "lexemeId": "en:father"
         },
         {
           "surface": "oh",
           "translationFa": "اوه",
-          "translationEn": "oh"
+          "translationEn": "oh",
+          "lexemeId": "en:oh"
         }
       ]
     },
@@ -630,35 +713,40 @@
         {
           "surface": "as",
           "translationFa": "مثل، وقتی که",
-          "translationEn": "as"
+          "translationEn": "as",
+          "lexemeId": "en:as"
         },
         {
           "surface": "we",
           "translationFa": "ما",
-          "translationEn": "we"
+          "translationEn": "we",
+          "lexemeId": "en:we"
         },
         {
           "surface": "will",
           "translationFa": "خواهد (آینده)",
-          "translationEn": "will"
+          "translationEn": "will",
+          "lexemeId": "en:will"
         }
       ]
     },
     {
       "id": "line-17",
       "text": "Watch the flames burn auburn on",
-      "translationFa": "سوختنِ سرخ‌فامِ شعله‌ها را ببینیم بر",
+      "translationFa": "سوختنِ سرخ‌فامِ شعله‌ها رو ببینیم بر",
       "translationEn": "Watch the flames burn auburn on",
       "tokens": [
         {
           "surface": "Watch",
           "translationFa": "watch",
-          "translationEn": "watch"
+          "translationEn": "watch",
+          "lexemeId": "en:watch"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "flames",
@@ -668,17 +756,20 @@
         {
           "surface": "burn",
           "translationFa": "burn",
-          "translationEn": "burn"
+          "translationEn": "burn",
+          "lexemeId": "en:burn"
         },
         {
           "surface": "auburn",
           "translationFa": "auburn",
-          "translationEn": "auburn"
+          "translationEn": "auburn",
+          "lexemeId": "en:auburn"
         },
         {
           "surface": "on",
           "translationFa": "روی، بر",
-          "translationEn": "on"
+          "translationEn": "on",
+          "lexemeId": "en:on"
         }
       ]
     },
@@ -691,17 +782,20 @@
         {
           "surface": "The",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "mountain",
           "translationFa": "کوه",
-          "translationEn": "mountain"
+          "translationEn": "mountain",
+          "lexemeId": "en:mountain"
         },
         {
           "surface": "side",
           "translationFa": "side",
-          "translationEn": "side"
+          "translationEn": "side",
+          "lexemeId": "en:side"
         }
       ]
     },
@@ -714,55 +808,64 @@
         {
           "surface": "Desolation",
           "translationFa": "desolation",
-          "translationEn": "desolation"
+          "translationEn": "desolation",
+          "lexemeId": "en:desolation"
         },
         {
           "surface": "comes",
           "translationFa": "comes",
-          "translationEn": "comes"
+          "translationEn": "comes",
+          "lexemeId": "en:comes"
         },
         {
           "surface": "upon",
           "translationFa": "upon",
-          "translationEn": "upon"
+          "translationEn": "upon",
+          "lexemeId": "en:upon"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "sky",
           "translationFa": "sky",
-          "translationEn": "sky"
+          "translationEn": "sky",
+          "lexemeId": "en:sky"
         }
       ]
     },
     {
       "id": "line-20",
       "text": "Now I see fire",
-      "translationFa": "حالا آتش را می‌بینم",
+      "translationFa": "حالا آتش رو می‌بینم",
       "translationEn": "Now I see fire",
       "tokens": [
         {
           "surface": "Now",
           "translationFa": "حالا، اکنون",
-          "translationEn": "now"
+          "translationEn": "now",
+          "lexemeId": "en:now"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "see",
           "translationFa": "دیدن",
-          "translationEn": "see"
+          "translationEn": "see",
+          "lexemeId": "en:see"
         },
         {
           "surface": "fire",
           "translationFa": "fire",
-          "translationEn": "fire"
+          "translationEn": "fire",
+          "lexemeId": "en:fire"
         }
       ]
     },
@@ -775,52 +878,59 @@
         {
           "surface": "Inside",
           "translationFa": "درون",
-          "translationEn": "inside"
+          "translationEn": "inside",
+          "lexemeId": "en:inside"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "mountain",
           "translationFa": "کوه",
-          "translationEn": "mountain"
+          "translationEn": "mountain",
+          "lexemeId": "en:mountain"
         }
       ]
     },
     {
       "id": "line-22",
       "text": "And I see fire",
-      "translationFa": "و آتش را می‌بینم",
+      "translationFa": "و آتش رو می‌بینم",
       "translationEn": "And I see fire",
       "tokens": [
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "see",
           "translationFa": "دیدن",
-          "translationEn": "see"
+          "translationEn": "see",
+          "lexemeId": "en:see"
         },
         {
           "surface": "fire",
           "translationFa": "fire",
-          "translationEn": "fire"
+          "translationEn": "fire",
+          "lexemeId": "en:fire"
         }
       ]
     },
     {
       "id": "line-23",
       "text": "Burning the trees",
-      "translationFa": "که درختان را می‌سوزاند",
+      "translationFa": "که درختان رو می‌سوزاند",
       "translationEn": "Burning the trees",
       "tokens": [
         {
@@ -831,86 +941,98 @@
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "trees",
           "translationFa": "درختان",
-          "translationEn": "trees"
+          "translationEn": "trees",
+          "lexemeId": "en:trees"
         }
       ]
     },
     {
       "id": "line-24",
       "text": "And I see fire",
-      "translationFa": "و آتش را می‌بینم",
+      "translationFa": "و آتش رو می‌بینم",
       "translationEn": "And I see fire",
       "tokens": [
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "see",
           "translationFa": "دیدن",
-          "translationEn": "see"
+          "translationEn": "see",
+          "lexemeId": "en:see"
         },
         {
           "surface": "fire",
           "translationFa": "fire",
-          "translationEn": "fire"
+          "translationEn": "fire",
+          "lexemeId": "en:fire"
         }
       ]
     },
     {
       "id": "line-25",
       "text": "Hollowing souls",
-      "translationFa": "جان‌ها را تهی می‌کند",
+      "translationFa": "جان‌ها رو تهی می‌کند",
       "translationEn": "Hollowing souls",
       "tokens": [
         {
           "surface": "Hollowing",
           "translationFa": "hollowing",
-          "translationEn": "hollowing"
+          "translationEn": "hollowing",
+          "lexemeId": "en:hollowing"
         },
         {
           "surface": "souls",
           "translationFa": "souls",
-          "translationEn": "souls"
+          "translationEn": "souls",
+          "lexemeId": "en:souls"
         }
       ]
     },
     {
       "id": "line-26",
       "text": "And I see fire",
-      "translationFa": "و آتش را می‌بینم",
+      "translationFa": "و آتش رو می‌بینم",
       "translationEn": "And I see fire",
       "tokens": [
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "see",
           "translationFa": "دیدن",
-          "translationEn": "see"
+          "translationEn": "see",
+          "lexemeId": "en:see"
         },
         {
           "surface": "fire",
           "translationFa": "fire",
-          "translationEn": "fire"
+          "translationEn": "fire",
+          "lexemeId": "en:fire"
         }
       ]
     },
@@ -923,22 +1045,26 @@
         {
           "surface": "Blood",
           "translationFa": "blood",
-          "translationEn": "blood"
+          "translationEn": "blood",
+          "lexemeId": "en:blood"
         },
         {
           "surface": "in",
           "translationFa": "در، داخل",
-          "translationEn": "in"
+          "translationEn": "in",
+          "lexemeId": "en:in"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "breeze",
           "translationFa": "نسیم",
-          "translationEn": "breeze"
+          "translationEn": "breeze",
+          "lexemeId": "en:breeze"
         }
       ]
     },
@@ -951,83 +1077,96 @@
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "hope",
           "translationFa": "امید داشتن",
-          "translationEn": "hope"
+          "translationEn": "hope",
+          "lexemeId": "en:hope"
         },
         {
           "surface": "that",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "remember",
           "translationFa": "به یاد آوردن",
-          "translationEn": "remember"
+          "translationEn": "remember",
+          "lexemeId": "en:remember"
         },
         {
           "surface": "me",
           "translationFa": "مرا، به من",
-          "translationEn": "me"
+          "translationEn": "me",
+          "lexemeId": "en:me"
         }
       ]
     },
     {
       "id": "line-29",
       "text": "Oh, should my people fall",
-      "translationFa": "اگر مردمِ من سقوط کنند",
+      "translationFa": "اگه مردمِ من سقوط کنند",
       "translationEn": "Oh, should my people fall",
       "tokens": [
         {
           "surface": "Oh,",
           "translationFa": "اوه",
-          "translationEn": "oh"
+          "translationEn": "oh",
+          "lexemeId": "en:oh"
         },
         {
           "surface": "should",
           "translationFa": "should",
-          "translationEn": "should"
+          "translationEn": "should",
+          "lexemeId": "en:should"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "people",
           "translationFa": "people",
-          "translationEn": "people"
+          "translationEn": "people",
+          "lexemeId": "en:people"
         },
         {
           "surface": "fall",
           "translationFa": "افتادن",
-          "translationEn": "fall"
+          "translationEn": "fall",
+          "lexemeId": "en:fall"
         }
       ]
     },
     {
       "id": "line-30",
       "text": "Then surely I'll do the same",
-      "translationFa": "من هم بی‌شک همان سرنوشت را خواهم داشت",
+      "translationFa": "من هم بی‌شک همان سرنوشت رو خواهم داشت",
       "translationEn": "Then surely I'll do the same",
       "tokens": [
         {
           "surface": "Then",
           "translationFa": "آن‌وقت، بعد",
-          "translationEn": "then"
+          "translationEn": "then",
+          "lexemeId": "en:then"
         },
         {
           "surface": "surely",
@@ -1042,17 +1181,20 @@
         {
           "surface": "do",
           "translationFa": "انجام دادن / نفی‌ساز",
-          "translationEn": "to do"
+          "translationEn": "to do",
+          "lexemeId": "en:do"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "same",
           "translationFa": "یکسان، همان",
-          "translationEn": "same"
+          "translationEn": "same",
+          "lexemeId": "en:same"
         }
       ]
     },
@@ -1065,22 +1207,26 @@
         {
           "surface": "Confined",
           "translationFa": "confined",
-          "translationEn": "confined"
+          "translationEn": "confined",
+          "lexemeId": "en:confined"
         },
         {
           "surface": "in",
           "translationFa": "در، داخل",
-          "translationEn": "in"
+          "translationEn": "in",
+          "lexemeId": "en:in"
         },
         {
           "surface": "mountain",
           "translationFa": "کوه",
-          "translationEn": "mountain"
+          "translationEn": "mountain",
+          "lexemeId": "en:mountain"
         },
         {
           "surface": "halls",
           "translationFa": "halls",
-          "translationEn": "halls"
+          "translationEn": "halls",
+          "lexemeId": "en:halls"
         }
       ]
     },
@@ -1093,65 +1239,76 @@
         {
           "surface": "We",
           "translationFa": "ما",
-          "translationEn": "we"
+          "translationEn": "we",
+          "lexemeId": "en:we"
         },
         {
           "surface": "got",
           "translationFa": "got",
-          "translationEn": "got"
+          "translationEn": "got",
+          "lexemeId": "en:got"
         },
         {
           "surface": "too",
           "translationFa": "همچنین، بیش‌ازحد",
-          "translationEn": "too"
+          "translationEn": "too",
+          "lexemeId": "en:too"
         },
         {
           "surface": "close",
           "translationFa": "بستن",
-          "translationEn": "close"
+          "translationEn": "close",
+          "lexemeId": "en:close"
         },
         {
           "surface": "to",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "flame",
           "translationFa": "flame",
-          "translationEn": "flame"
+          "translationEn": "flame",
+          "lexemeId": "en:flame"
         }
       ]
     },
     {
       "id": "line-33",
       "text": "Calling out father oh",
-      "translationFa": "پدر را صدا می‌زنیم",
+      "translationFa": "پدر رو صدا می‌زنیم",
       "translationEn": "Calling out father oh",
       "tokens": [
         {
           "surface": "Calling",
           "translationFa": "calling",
-          "translationEn": "calling"
+          "translationEn": "calling",
+          "lexemeId": "en:calling"
         },
         {
           "surface": "out",
           "translationFa": "بیرون",
-          "translationEn": "out"
+          "translationEn": "out",
+          "lexemeId": "en:out"
         },
         {
           "surface": "father",
           "translationFa": "father",
-          "translationEn": "father"
+          "translationEn": "father",
+          "lexemeId": "en:father"
         },
         {
           "surface": "oh",
           "translationFa": "اوه",
-          "translationEn": "oh"
+          "translationEn": "oh",
+          "lexemeId": "en:oh"
         }
       ]
     },
@@ -1169,40 +1326,46 @@
         {
           "surface": "fast",
           "translationFa": "fast",
-          "translationEn": "fast"
+          "translationEn": "fast",
+          "lexemeId": "en:fast"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "we",
           "translationFa": "ما",
-          "translationEn": "we"
+          "translationEn": "we",
+          "lexemeId": "en:we"
         },
         {
           "surface": "will",
           "translationFa": "خواهد (آینده)",
-          "translationEn": "will"
+          "translationEn": "will",
+          "lexemeId": "en:will"
         }
       ]
     },
     {
       "id": "line-35",
       "text": "Watch the flames burn auburn on",
-      "translationFa": "سوختنِ سرخ‌فامِ شعله‌ها را ببینیم بر",
+      "translationFa": "سوختنِ سرخ‌فامِ شعله‌ها رو ببینیم بر",
       "translationEn": "Watch the flames burn auburn on",
       "tokens": [
         {
           "surface": "Watch",
           "translationFa": "watch",
-          "translationEn": "watch"
+          "translationEn": "watch",
+          "lexemeId": "en:watch"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "flames",
@@ -1212,17 +1375,20 @@
         {
           "surface": "burn",
           "translationFa": "burn",
-          "translationEn": "burn"
+          "translationEn": "burn",
+          "lexemeId": "en:burn"
         },
         {
           "surface": "auburn",
           "translationFa": "auburn",
-          "translationEn": "auburn"
+          "translationEn": "auburn",
+          "lexemeId": "en:auburn"
         },
         {
           "surface": "on",
           "translationFa": "روی، بر",
-          "translationEn": "on"
+          "translationEn": "on",
+          "lexemeId": "en:on"
         }
       ]
     },
@@ -1235,17 +1401,20 @@
         {
           "surface": "The",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "mountain",
           "translationFa": "کوه",
-          "translationEn": "mountain"
+          "translationEn": "mountain",
+          "lexemeId": "en:mountain"
         },
         {
           "surface": "side",
           "translationFa": "side",
-          "translationEn": "side"
+          "translationEn": "side",
+          "lexemeId": "en:side"
         }
       ]
     },
@@ -1258,55 +1427,64 @@
         {
           "surface": "Desolation",
           "translationFa": "desolation",
-          "translationEn": "desolation"
+          "translationEn": "desolation",
+          "lexemeId": "en:desolation"
         },
         {
           "surface": "comes",
           "translationFa": "comes",
-          "translationEn": "comes"
+          "translationEn": "comes",
+          "lexemeId": "en:comes"
         },
         {
           "surface": "upon",
           "translationFa": "upon",
-          "translationEn": "upon"
+          "translationEn": "upon",
+          "lexemeId": "en:upon"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "sky",
           "translationFa": "sky",
-          "translationEn": "sky"
+          "translationEn": "sky",
+          "lexemeId": "en:sky"
         }
       ]
     },
     {
       "id": "line-38",
       "text": "Now I see fire",
-      "translationFa": "حالا آتش را می‌بینم",
+      "translationFa": "حالا آتش رو می‌بینم",
       "translationEn": "Now I see fire",
       "tokens": [
         {
           "surface": "Now",
           "translationFa": "حالا، اکنون",
-          "translationEn": "now"
+          "translationEn": "now",
+          "lexemeId": "en:now"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "see",
           "translationFa": "دیدن",
-          "translationEn": "see"
+          "translationEn": "see",
+          "lexemeId": "en:see"
         },
         {
           "surface": "fire",
           "translationFa": "fire",
-          "translationEn": "fire"
+          "translationEn": "fire",
+          "lexemeId": "en:fire"
         }
       ]
     },
@@ -1319,52 +1497,59 @@
         {
           "surface": "Inside",
           "translationFa": "درون",
-          "translationEn": "inside"
+          "translationEn": "inside",
+          "lexemeId": "en:inside"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "mountain",
           "translationFa": "کوه",
-          "translationEn": "mountain"
+          "translationEn": "mountain",
+          "lexemeId": "en:mountain"
         }
       ]
     },
     {
       "id": "line-40",
       "text": "And I see fire",
-      "translationFa": "و آتش را می‌بینم",
+      "translationFa": "و آتش رو می‌بینم",
       "translationEn": "And I see fire",
       "tokens": [
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "see",
           "translationFa": "دیدن",
-          "translationEn": "see"
+          "translationEn": "see",
+          "lexemeId": "en:see"
         },
         {
           "surface": "fire",
           "translationFa": "fire",
-          "translationEn": "fire"
+          "translationEn": "fire",
+          "lexemeId": "en:fire"
         }
       ]
     },
     {
       "id": "line-41",
       "text": "Burning the trees",
-      "translationFa": "که درختان را می‌سوزاند",
+      "translationFa": "که درختان رو می‌سوزاند",
       "translationEn": "Burning the trees",
       "tokens": [
         {
@@ -1375,86 +1560,98 @@
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "trees",
           "translationFa": "درختان",
-          "translationEn": "trees"
+          "translationEn": "trees",
+          "lexemeId": "en:trees"
         }
       ]
     },
     {
       "id": "line-42",
       "text": "And I see fire",
-      "translationFa": "و آتش را می‌بینم",
+      "translationFa": "و آتش رو می‌بینم",
       "translationEn": "And I see fire",
       "tokens": [
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "see",
           "translationFa": "دیدن",
-          "translationEn": "see"
+          "translationEn": "see",
+          "lexemeId": "en:see"
         },
         {
           "surface": "fire",
           "translationFa": "fire",
-          "translationEn": "fire"
+          "translationEn": "fire",
+          "lexemeId": "en:fire"
         }
       ]
     },
     {
       "id": "line-43",
       "text": "Hollowing souls",
-      "translationFa": "جان‌ها را تهی می‌کند",
+      "translationFa": "جان‌ها رو تهی می‌کند",
       "translationEn": "Hollowing souls",
       "tokens": [
         {
           "surface": "Hollowing",
           "translationFa": "hollowing",
-          "translationEn": "hollowing"
+          "translationEn": "hollowing",
+          "lexemeId": "en:hollowing"
         },
         {
           "surface": "souls",
           "translationFa": "souls",
-          "translationEn": "souls"
+          "translationEn": "souls",
+          "lexemeId": "en:souls"
         }
       ]
     },
     {
       "id": "line-44",
       "text": "And I see fire",
-      "translationFa": "و آتش را می‌بینم",
+      "translationFa": "و آتش رو می‌بینم",
       "translationEn": "And I see fire",
       "tokens": [
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "see",
           "translationFa": "دیدن",
-          "translationEn": "see"
+          "translationEn": "see",
+          "lexemeId": "en:see"
         },
         {
           "surface": "fire",
           "translationFa": "fire",
-          "translationEn": "fire"
+          "translationEn": "fire",
+          "lexemeId": "en:fire"
         }
       ]
     },
@@ -1467,22 +1664,26 @@
         {
           "surface": "Blood",
           "translationFa": "blood",
-          "translationEn": "blood"
+          "translationEn": "blood",
+          "lexemeId": "en:blood"
         },
         {
           "surface": "in",
           "translationFa": "در، داخل",
-          "translationEn": "in"
+          "translationEn": "in",
+          "lexemeId": "en:in"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "breeze",
           "translationFa": "نسیم",
-          "translationEn": "breeze"
+          "translationEn": "breeze",
+          "lexemeId": "en:breeze"
         }
       ]
     },
@@ -1495,65 +1696,76 @@
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "hope",
           "translationFa": "امید داشتن",
-          "translationEn": "hope"
+          "translationEn": "hope",
+          "lexemeId": "en:hope"
         },
         {
           "surface": "that",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "remember",
           "translationFa": "به یاد آوردن",
-          "translationEn": "remember"
+          "translationEn": "remember",
+          "lexemeId": "en:remember"
         },
         {
           "surface": "me",
           "translationFa": "مرا، به من",
-          "translationEn": "me"
+          "translationEn": "me",
+          "lexemeId": "en:me"
         }
       ]
     },
     {
       "id": "line-47",
       "text": "And if the night is burning",
-      "translationFa": "و اگر شب در آتش می‌سوزد",
+      "translationFa": "و اگه شب در آتش می‌سوزد",
       "translationEn": "And if the night is burning",
       "tokens": [
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "if",
-          "translationFa": "اگر",
-          "translationEn": "if"
+          "translationFa": "اگه",
+          "translationEn": "if",
+          "lexemeId": "en:if"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "night",
           "translationFa": "شب",
-          "translationEn": "night"
+          "translationEn": "night",
+          "lexemeId": "en:night"
         },
         {
           "surface": "is",
@@ -1570,28 +1782,32 @@
     {
       "id": "line-48",
       "text": "I will cover my eyes",
-      "translationFa": "چشم‌هایم را می‌پوشانم",
+      "translationFa": "چشم‌هایم رو می‌پوشانم",
       "translationEn": "I will cover my eyes",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "will",
           "translationFa": "خواهد (آینده)",
-          "translationEn": "will"
+          "translationEn": "will",
+          "lexemeId": "en:will"
         },
         {
           "surface": "cover",
           "translationFa": "cover",
-          "translationEn": "cover"
+          "translationEn": "cover",
+          "lexemeId": "en:cover"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "eyes",
@@ -1603,28 +1819,32 @@
     {
       "id": "line-49",
       "text": "For if the dark returns",
-      "translationFa": "چون اگر تاریکی بازگردد",
+      "translationFa": "چون اگه تاریکی بازگردد",
       "translationEn": "For if the dark returns",
       "tokens": [
         {
           "surface": "For",
           "translationFa": "برای، به‌خاطر",
-          "translationEn": "for"
+          "translationEn": "for",
+          "lexemeId": "en:for"
         },
         {
           "surface": "if",
-          "translationFa": "اگر",
-          "translationEn": "if"
+          "translationFa": "اگه",
+          "translationEn": "if",
+          "lexemeId": "en:if"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "dark",
           "translationFa": "تاریکی",
-          "translationEn": "dark"
+          "translationEn": "dark",
+          "lexemeId": "en:dark"
         },
         {
           "surface": "returns",
@@ -1642,27 +1862,32 @@
         {
           "surface": "Then",
           "translationFa": "آن‌وقت، بعد",
-          "translationEn": "then"
+          "translationEn": "then",
+          "lexemeId": "en:then"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "brothers",
           "translationFa": "brothers",
-          "translationEn": "brothers"
+          "translationEn": "brothers",
+          "lexemeId": "en:brothers"
         },
         {
           "surface": "will",
           "translationFa": "خواهد (آینده)",
-          "translationEn": "will"
+          "translationEn": "will",
+          "lexemeId": "en:will"
         },
         {
           "surface": "die",
           "translationFa": "die",
-          "translationEn": "die"
+          "translationEn": "die",
+          "lexemeId": "en:die"
         }
       ]
     },
@@ -1675,22 +1900,26 @@
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "as",
           "translationFa": "مثل، وقتی که",
-          "translationEn": "as"
+          "translationEn": "as",
+          "lexemeId": "en:as"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "sky",
           "translationFa": "sky",
-          "translationEn": "sky"
+          "translationEn": "sky",
+          "lexemeId": "en:sky"
         },
         {
           "surface": "is",
@@ -1705,7 +1934,8 @@
         {
           "surface": "down",
           "translationFa": "پایین",
-          "translationEn": "down"
+          "translationEn": "down",
+          "lexemeId": "en:down"
         }
       ]
     },
@@ -1718,22 +1948,26 @@
         {
           "surface": "It",
           "translationFa": "آن، این موضوع",
-          "translationEn": "it"
+          "translationEn": "it",
+          "lexemeId": "en:it"
         },
         {
           "surface": "crashed",
           "translationFa": "crashed",
-          "translationEn": "crashed"
+          "translationEn": "crashed",
+          "lexemeId": "en:crashed"
         },
         {
           "surface": "into",
           "translationFa": "به داخل",
-          "translationEn": "into"
+          "translationEn": "into",
+          "lexemeId": "en:into"
         },
         {
           "surface": "this",
           "translationFa": "این",
-          "translationEn": "this"
+          "translationEn": "this",
+          "lexemeId": "en:this"
         },
         {
           "surface": "lonely",
@@ -1756,17 +1990,20 @@
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "with",
           "translationFa": "با، به‌همراه",
-          "translationEn": "with"
+          "translationEn": "with",
+          "lexemeId": "en:with"
         },
         {
           "surface": "that",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "shadow",
@@ -1776,30 +2013,34 @@
         {
           "surface": "upon",
           "translationFa": "upon",
-          "translationEn": "upon"
+          "translationEn": "upon",
+          "lexemeId": "en:upon"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "ground",
           "translationFa": "ground",
-          "translationEn": "ground"
+          "translationEn": "ground",
+          "lexemeId": "en:ground"
         }
       ]
     },
     {
       "id": "line-54",
       "text": "I hear my people screaming out",
-      "translationFa": "صدای فریادِ مردمم را می‌شنوم",
+      "translationFa": "صدای فریادِ مردمم رو می‌شنوم",
       "translationEn": "I hear my people screaming out",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "hear",
@@ -1809,12 +2050,14 @@
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "people",
           "translationFa": "people",
-          "translationEn": "people"
+          "translationEn": "people",
+          "lexemeId": "en:people"
         },
         {
           "surface": "screaming",
@@ -1824,35 +2067,40 @@
         {
           "surface": "out",
           "translationFa": "بیرون",
-          "translationEn": "out"
+          "translationEn": "out",
+          "lexemeId": "en:out"
         }
       ]
     },
     {
       "id": "line-55",
       "text": "Now I see fire",
-      "translationFa": "حالا آتش را می‌بینم",
+      "translationFa": "حالا آتش رو می‌بینم",
       "translationEn": "Now I see fire",
       "tokens": [
         {
           "surface": "Now",
           "translationFa": "حالا، اکنون",
-          "translationEn": "now"
+          "translationEn": "now",
+          "lexemeId": "en:now"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "see",
           "translationFa": "دیدن",
-          "translationEn": "see"
+          "translationEn": "see",
+          "lexemeId": "en:see"
         },
         {
           "surface": "fire",
           "translationFa": "fire",
-          "translationEn": "fire"
+          "translationEn": "fire",
+          "lexemeId": "en:fire"
         }
       ]
     },
@@ -1865,47 +2113,53 @@
         {
           "surface": "Inside",
           "translationFa": "درون",
-          "translationEn": "inside"
+          "translationEn": "inside",
+          "lexemeId": "en:inside"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "mountains",
           "translationFa": "کوه",
-          "translationEn": "mountain"
+          "translationEn": "mountain",
+          "lexemeId": "en:mountain"
         }
       ]
     },
     {
       "id": "line-57",
       "text": "I see fire",
-      "translationFa": "آتش را می‌بینم",
+      "translationFa": "آتش رو می‌بینم",
       "translationEn": "I see fire",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "see",
           "translationFa": "دیدن",
-          "translationEn": "see"
+          "translationEn": "see",
+          "lexemeId": "en:see"
         },
         {
           "surface": "fire",
           "translationFa": "fire",
-          "translationEn": "fire"
+          "translationEn": "fire",
+          "lexemeId": "en:fire"
         }
       ]
     },
     {
       "id": "line-58",
       "text": "Burning the trees",
-      "translationFa": "که درختان را می‌سوزاند",
+      "translationFa": "که درختان رو می‌سوزاند",
       "translationEn": "Burning the trees",
       "tokens": [
         {
@@ -1916,76 +2170,86 @@
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "trees",
           "translationFa": "درختان",
-          "translationEn": "trees"
+          "translationEn": "trees",
+          "lexemeId": "en:trees"
         }
       ]
     },
     {
       "id": "line-59",
       "text": "I see fire",
-      "translationFa": "آتش را می‌بینم",
+      "translationFa": "آتش رو می‌بینم",
       "translationEn": "I see fire",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "see",
           "translationFa": "دیدن",
-          "translationEn": "see"
+          "translationEn": "see",
+          "lexemeId": "en:see"
         },
         {
           "surface": "fire",
           "translationFa": "fire",
-          "translationEn": "fire"
+          "translationEn": "fire",
+          "lexemeId": "en:fire"
         }
       ]
     },
     {
       "id": "line-60",
       "text": "Hollowing souls",
-      "translationFa": "جان‌ها را تهی می‌کند",
+      "translationFa": "جان‌ها رو تهی می‌کند",
       "translationEn": "Hollowing souls",
       "tokens": [
         {
           "surface": "Hollowing",
           "translationFa": "hollowing",
-          "translationEn": "hollowing"
+          "translationEn": "hollowing",
+          "lexemeId": "en:hollowing"
         },
         {
           "surface": "souls",
           "translationFa": "souls",
-          "translationEn": "souls"
+          "translationEn": "souls",
+          "lexemeId": "en:souls"
         }
       ]
     },
     {
       "id": "line-61",
       "text": "I see fire",
-      "translationFa": "آتش را می‌بینم",
+      "translationFa": "آتش رو می‌بینم",
       "translationEn": "I see fire",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "see",
           "translationFa": "دیدن",
-          "translationEn": "see"
+          "translationEn": "see",
+          "lexemeId": "en:see"
         },
         {
           "surface": "fire",
           "translationFa": "fire",
-          "translationEn": "fire"
+          "translationEn": "fire",
+          "lexemeId": "en:fire"
         }
       ]
     },
@@ -1998,63 +2262,72 @@
         {
           "surface": "Blood",
           "translationFa": "blood",
-          "translationEn": "blood"
+          "translationEn": "blood",
+          "lexemeId": "en:blood"
         },
         {
           "surface": "in",
           "translationFa": "در، داخل",
-          "translationEn": "in"
+          "translationEn": "in",
+          "lexemeId": "en:in"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "breeze",
           "translationFa": "نسیم",
-          "translationEn": "breeze"
+          "translationEn": "breeze",
+          "lexemeId": "en:breeze"
         }
       ]
     },
     {
       "id": "line-63",
       "text": "I see fire",
-      "translationFa": "آتش را می‌بینم",
+      "translationFa": "آتش رو می‌بینم",
       "translationEn": "I see fire",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "see",
           "translationFa": "دیدن",
-          "translationEn": "see"
+          "translationEn": "see",
+          "lexemeId": "en:see"
         },
         {
           "surface": "fire",
           "translationFa": "fire",
-          "translationEn": "fire"
+          "translationEn": "fire",
+          "lexemeId": "en:fire"
         }
       ]
     },
     {
       "id": "line-64",
       "text": "Oh you know I saw a city burning out (fire)",
-      "translationFa": "می‌دانی، شهری را دیدم که در آتش می‌سوخت",
+      "translationFa": "می‌دونی، شهری رو دیدم که در آتش می‌سوخت",
       "translationEn": "Oh you know I saw a city burning out (fire)",
       "tokens": [
         {
           "surface": "Oh",
           "translationFa": "اوه",
-          "translationEn": "oh"
+          "translationEn": "oh",
+          "lexemeId": "en:oh"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "know",
@@ -2064,7 +2337,8 @@
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "saw",
@@ -2074,12 +2348,14 @@
         {
           "surface": "a",
           "translationFa": "یک، حرف تعریف نکره",
-          "translationEn": "a (indefinite article)"
+          "translationEn": "a (indefinite article)",
+          "lexemeId": "en:a"
         },
         {
           "surface": "city",
           "translationFa": "city",
-          "translationEn": "city"
+          "translationEn": "city",
+          "lexemeId": "en:city"
         },
         {
           "surface": "burning",
@@ -2089,58 +2365,66 @@
         {
           "surface": "out",
           "translationFa": "بیرون",
-          "translationEn": "out"
+          "translationEn": "out",
+          "lexemeId": "en:out"
         },
         {
           "surface": "(fire)",
           "translationFa": "fire",
-          "translationEn": "fire"
+          "translationEn": "fire",
+          "lexemeId": "en:fire"
         }
       ]
     },
     {
       "id": "line-65",
       "text": "And I see fire",
-      "translationFa": "و آتش را می‌بینم",
+      "translationFa": "و آتش رو می‌بینم",
       "translationEn": "And I see fire",
       "tokens": [
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "see",
           "translationFa": "دیدن",
-          "translationEn": "see"
+          "translationEn": "see",
+          "lexemeId": "en:see"
         },
         {
           "surface": "fire",
           "translationFa": "fire",
-          "translationEn": "fire"
+          "translationEn": "fire",
+          "lexemeId": "en:fire"
         }
       ]
     },
     {
       "id": "line-66",
       "text": "Feel the heat upon my skin, yeah (fire)",
-      "translationFa": "گرما را روی پوستم حس می‌کنم",
+      "translationFa": "گرما رو روی پوستم حس می‌کنم",
       "translationEn": "Feel the heat upon my skin, yeah (fire)",
       "tokens": [
         {
           "surface": "Feel",
           "translationFa": "احساس کردن",
-          "translationEn": "feel"
+          "translationEn": "feel",
+          "lexemeId": "en:feel"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "heat",
@@ -2150,12 +2434,14 @@
         {
           "surface": "upon",
           "translationFa": "upon",
-          "translationEn": "upon"
+          "translationEn": "upon",
+          "lexemeId": "en:upon"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "skin,",
@@ -2170,40 +2456,46 @@
         {
           "surface": "(fire)",
           "translationFa": "fire",
-          "translationEn": "fire"
+          "translationEn": "fire",
+          "lexemeId": "en:fire"
         }
       ]
     },
     {
       "id": "line-67",
       "text": "And I see fire (fire)",
-      "translationFa": "و آتش را می‌بینم (آتش)",
+      "translationFa": "و آتش رو می‌بینم (آتش)",
       "translationEn": "And I see fire (fire)",
       "tokens": [
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "see",
           "translationFa": "دیدن",
-          "translationEn": "see"
+          "translationEn": "see",
+          "lexemeId": "en:see"
         },
         {
           "surface": "fire",
           "translationFa": "fire",
-          "translationEn": "fire"
+          "translationEn": "fire",
+          "lexemeId": "en:fire"
         },
         {
           "surface": "(fire)",
           "translationFa": "fire",
-          "translationEn": "fire"
+          "translationEn": "fire",
+          "lexemeId": "en:fire"
         }
       ]
     },
@@ -2216,57 +2508,68 @@
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "see",
           "translationFa": "دیدن",
-          "translationEn": "see"
+          "translationEn": "see",
+          "lexemeId": "en:see"
         },
         {
           "surface": "fire",
           "translationFa": "fire",
-          "translationEn": "fire"
+          "translationEn": "fire",
+          "lexemeId": "en:fire"
         },
         {
           "surface": "burn",
           "translationFa": "burn",
-          "translationEn": "burn"
+          "translationEn": "burn",
+          "lexemeId": "en:burn"
         },
         {
           "surface": "on",
           "translationFa": "روی، بر",
-          "translationEn": "on"
+          "translationEn": "on",
+          "lexemeId": "en:on"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "on",
           "translationFa": "روی، بر",
-          "translationEn": "on"
+          "translationEn": "on",
+          "lexemeId": "en:on"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "mountain",
           "translationFa": "کوه",
-          "translationEn": "mountain"
+          "translationEn": "mountain",
+          "lexemeId": "en:mountain"
         },
         {
           "surface": "side",
           "translationFa": "side",
-          "translationEn": "side"
+          "translationEn": "side",
+          "lexemeId": "en:side"
         }
       ]
     }
@@ -2582,7 +2885,7 @@
       "lexemeId": "en:these",
       "lemma": "these",
       "normalizedKey": "these",
-      "translationFa": "این‌ها",
+      "translationFa": "اینا",
       "translationEn": "these",
       "ipa": "/ðiːz/",
       "faReading": "ذیز",
@@ -2599,7 +2902,7 @@
       "lexemeId": "en:those",
       "lemma": "those",
       "normalizedKey": "those",
-      "translationFa": "آن‌ها",
+      "translationFa": "اونا",
       "translationEn": "those",
       "ipa": "/ðoʊz/",
       "faReading": "ذوز",
@@ -2718,7 +3021,7 @@
       "lexemeId": "en:they",
       "lemma": "they",
       "normalizedKey": "they",
-      "translationFa": "آن‌ها",
+      "translationFa": "اونا",
       "translationEn": "they",
       "ipa": "/ðeɪ/",
       "faReading": "ذِی",
@@ -2752,7 +3055,7 @@
       "lexemeId": "en:him",
       "lemma": "him",
       "normalizedKey": "him",
-      "translationFa": "او را (مرد)",
+      "translationFa": "او رو (مرد)",
       "translationEn": "him",
       "ipa": "/hɪm/",
       "faReading": "هیم",
@@ -2769,7 +3072,7 @@
       "lexemeId": "en:her",
       "lemma": "her",
       "normalizedKey": "her",
-      "translationFa": "او را / ـِ او (زن)",
+      "translationFa": "او رو / ـِ او (زن)",
       "translationEn": "her",
       "ipa": "/hɜːr/",
       "faReading": "هِر",
@@ -2786,7 +3089,7 @@
       "lexemeId": "en:us",
       "lemma": "us",
       "normalizedKey": "us",
-      "translationFa": "ما را",
+      "translationFa": "ما رو",
       "translationEn": "us",
       "ipa": "/ʌs/",
       "faReading": "آس",
@@ -2803,7 +3106,7 @@
       "lexemeId": "en:them",
       "lemma": "them",
       "normalizedKey": "them",
-      "translationFa": "آن‌ها را",
+      "translationFa": "اونا رو",
       "translationEn": "them",
       "ipa": "/ðɛm/",
       "faReading": "ذِم",
@@ -2905,7 +3208,7 @@
       "lexemeId": "en:their",
       "lemma": "their",
       "normalizedKey": "their",
-      "translationFa": "مال آن‌ها، ـِ آن‌ها",
+      "translationFa": "مال اونا، ـِ اونا",
       "translationEn": "their",
       "ipa": "/ðer/",
       "faReading": "ذِر",
@@ -3007,7 +3310,7 @@
       "lexemeId": "en:can",
       "lemma": "can",
       "normalizedKey": "can",
-      "translationFa": "می‌تواند، توانستن",
+      "translationFa": "می‌تونه، توانستن",
       "translationEn": "can",
       "ipa": "/kæn/",
       "faReading": "کَن",
@@ -3228,7 +3531,7 @@
       "lexemeId": "en:if",
       "lemma": "if",
       "normalizedKey": "if",
-      "translationFa": "اگر",
+      "translationFa": "اگه",
       "translationEn": "if",
       "ipa": "/ɪf/",
       "faReading": "ایف",
@@ -3245,7 +3548,7 @@
       "lexemeId": "en:because",
       "lemma": "because",
       "normalizedKey": "because",
-      "translationFa": "چون، زیرا",
+      "translationFa": "چون، چون",
       "translationEn": "because",
       "ipa": "/bɪˈkɒz/",
       "faReading": "کاز",
@@ -5273,7 +5576,7 @@
       "tagEn": "Meaning & use",
       "titleFa": "مضمون و استعاره",
       "titleEn": "Theme and metaphor",
-      "bodyFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "bodyFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "bodyEn": "Fire imagery signals destruction and danger, while the narrator hopes loved ones will remember him.",
       "example": {
         "text": "Oh, misty eye of the mountain below",
@@ -5295,7 +5598,7 @@
       "check": {
         "promptFa": "مضمون اصلی این بخش چیست؟",
         "promptEn": "What role does Theme and metaphor play?",
-        "answerFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+        "answerFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
         "answerEn": "loyalty and impending danger"
       }
     },
@@ -5306,11 +5609,11 @@
       "tagEn": "Meaning & use",
       "titleFa": "عبارتِ کلیدی در بافت",
       "titleEn": "Key phrase",
-      "bodyFa": "عبارت «And I see fire» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود.",
+      "bodyFa": "عبارت «And I see fire» رو در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شه.",
       "bodyEn": "The song’s recurring phrase “Now I see fire” carries the central idea.",
       "example": {
         "text": "And I see fire",
-        "translationFa": "و آتش را می‌بینم",
+        "translationFa": "و آتش رو می‌بینم",
         "translationEn": "And I see fire"
       },
       "lineIds": [
@@ -5323,7 +5626,7 @@
         "line-28",
         "line-29"
       ],
-      "takeawayFa": "عبارت را همراه با بافت و ترجیع‌بند یاد بگیر.",
+      "takeawayFa": "عبارت رو همراه با بافت و ترجیع‌بند یاد بگیر.",
       "takeawayEn": "Key phrase",
       "check": {
         "promptFa": "برای فهم این عبارت به چه چیزی توجه می‌کنیم؟",
@@ -5339,7 +5642,7 @@
       "tagEn": "Meaning & use",
       "titleFa": "تصویرسازی و حال‌وهوا",
       "titleEn": "Imagery and mood",
-      "bodyFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند.",
+      "bodyFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ اونا احساس و فضای ترانه رو می‌سازند.",
       "bodyEn": "Notice how the imagery supports the theme of loyalty and impending danger.",
       "example": {
         "text": "I see fire",
@@ -5356,7 +5659,7 @@
         "line-67",
         "line-68"
       ],
-      "takeawayFa": "تصویرها را به احساس و مضمون پیوند بده.",
+      "takeawayFa": "تصویرها رو به احساس و مضمون پیوند بده.",
       "takeawayEn": "Imagery and mood",
       "check": {
         "promptFa": "تصویرهای ترانه چه چیزی می‌سازند؟",
@@ -5391,7 +5694,7 @@
       "id": "s3",
       "kind": "sentence",
       "text": "And I see fire",
-      "translationFa": "و آتش را می‌بینم",
+      "translationFa": "و آتش رو می‌بینم",
       "translationEn": "And I see fire",
       "contextFa": "این سطر تصویری از وفاداری، خطر و سوگِ پیشِ رو می‌سازد.",
       "contextEn": "This line contributes to the song’s theme of loyalty and impending danger.",
@@ -5444,7 +5747,7 @@
       "kind": "usage",
       "titleFa": "تم و روایت",
       "titleEn": "Theme and narrative",
-      "bodyFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "bodyFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "bodyEn": "loyalty and impending danger",
       "lineIds": [
         "line-1",
@@ -5504,7 +5807,7 @@
       "kind": "usage",
       "titleFa": "تصویرهای ترانه",
       "titleEn": "Song imagery",
-      "bodyFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند.",
+      "bodyFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ اونا احساس و فضای ترانه رو می‌سازند.",
       "bodyEn": "Notice recurring images and key words; they build the song’s emotional atmosphere.",
       "lineIds": [
         "line-22",
@@ -5522,7 +5825,7 @@
       "kind": "pronunciation",
       "titleFa": "شنیدن و تلفظ",
       "titleEn": "Listening and pronunciation",
-      "bodyFa": "در اجرای آوازی ممکن است بعضی هجاها کوتاه یا پیوسته شنیده شوند. متن را یک‌بار آهسته و بار دیگر با ریتم گوش کن.",
+      "bodyFa": "در اجرای آوازی ممکن است بعضی هجاها کوتاه یا پیوسته شنیده شوند. متن رو یک‌بار آهسته و بار دیگر با ریتم گوش کن.",
       "bodyEn": "Sung syllables may be reduced or linked. Listen once slowly and once with the song’s rhythm.",
       "lineIds": [
         "line-61",
@@ -5594,7 +5897,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Oh, misty eye of the mountain below» یعنی چه؟",
       "promptEn": "What does “Oh, misty eye of the mountain below” mean?",
-      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of loyalty and impending danger.",
       "options": [
         {
@@ -5629,7 +5932,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«The mountain side (high)» یعنی چه؟",
       "promptEn": "What does “The mountain side (high)” mean?",
-      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of loyalty and impending danger.",
       "options": [
         {
@@ -5664,12 +5967,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«And I see fire» یعنی چه؟",
       "promptEn": "What does “And I see fire” mean?",
-      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of loyalty and impending danger.",
       "options": [
         {
           "id": "o-1",
-          "fa": "و آتش را می‌بینم",
+          "fa": "و آتش رو می‌بینم",
           "en": "And I see fire"
         },
         {
@@ -5699,7 +6002,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Hold fast and we will» یعنی چه؟",
       "promptEn": "What does “Hold fast and we will” mean?",
-      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of loyalty and impending danger.",
       "options": [
         {
@@ -5734,7 +6037,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Blood in the breeze» یعنی چه؟",
       "promptEn": "What does “Blood in the breeze” mean?",
-      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of loyalty and impending danger.",
       "options": [
         {
@@ -5769,7 +6072,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Inside the mountains» یعنی چه؟",
       "promptEn": "What does “Inside the mountains” mean?",
-      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of loyalty and impending danger.",
       "options": [
         {
@@ -5803,7 +6106,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«And I see fire burn on and on the mountain side» یعنی چه؟",
       "promptEn": "What does “And I see fire burn on and on the mountain side” mean?",
-      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of loyalty and impending danger.",
       "options": [
         {
@@ -5836,9 +6139,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Oh, misty eye of + the mountain below",
       "lineId": "line-1",
       "chunks": [
@@ -5862,9 +6165,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Calling out + father oh",
       "lineId": "line-8",
       "chunks": [
@@ -5888,9 +6191,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Calling out + father oh",
       "lineId": "line-15",
       "chunks": [
@@ -5914,9 +6217,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: And I + see fire",
       "lineId": "line-22",
       "chunks": [
@@ -5940,9 +6243,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Oh, should + my people fall",
       "lineId": "line-29",
       "chunks": [
@@ -5966,9 +6269,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Then my + brothers will die",
       "lineId": "line-50",
       "chunks": [
@@ -5992,9 +6295,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “Durin's”.",
       "lineId": "line-4",
       "relatedLexemeIds": [
@@ -6010,9 +6313,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “I'll”.",
       "lineId": "line-30",
       "relatedLexemeIds": [
@@ -6037,9 +6340,9 @@
       "relatedLexemeIds": [],
       "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
       "promptEn": "Listen to the song and build the sentence with the right pieces.",
-      "explanationFa": "اگر قرار است این پایان در آتش باشد",
+      "explanationFa": "اگه قرار است این پایان در آتش باشه",
       "explanationEn": "If this is to end in fire",
-      "translationFa": "اگر قرار است این پایان در آتش باشد",
+      "translationFa": "اگه قرار است این پایان در آتش باشه",
       "chunks": [
         {
           "id": "part-1",
@@ -6149,10 +6452,10 @@
       "relatedLexemeIds": [],
       "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
       "promptEn": "Listen and write the missing word.",
-      "explanationFa": "And I see fire — و آتش را می‌بینم",
+      "explanationFa": "And I see fire — و آتش رو می‌بینم",
       "explanationEn": "And I see fire — And I see fire",
       "context": "And I see ____",
-      "translationFa": "و آتش را می‌بینم",
+      "translationFa": "و آتش رو می‌بینم",
       "accepted": [
         "fire"
       ]
@@ -6171,9 +6474,9 @@
       "relatedLexemeIds": [],
       "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
       "promptEn": "Listen to the song and build the sentence with the right pieces.",
-      "explanationFa": "من هم بی‌شک همان سرنوشت را خواهم داشت",
+      "explanationFa": "من هم بی‌شک همان سرنوشت رو خواهم داشت",
       "explanationEn": "Then surely I'll do the same",
-      "translationFa": "من هم بی‌شک همان سرنوشت را خواهم داشت",
+      "translationFa": "من هم بی‌شک همان سرنوشت رو خواهم داشت",
       "chunks": [
         {
           "id": "part-1",
@@ -6267,10 +6570,10 @@
       "relatedLexemeIds": [],
       "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
       "promptEn": "Listen and write the missing word.",
-      "explanationFa": "And if the night is burning — و اگر شب در آتش می‌سوزد",
+      "explanationFa": "And if the night is burning — و اگه شب در آتش می‌سوزد",
       "explanationEn": "And if the night is burning — And if the night is burning",
       "context": "And if the night is ____",
-      "translationFa": "و اگر شب در آتش می‌سوزد",
+      "translationFa": "و اگه شب در آتش می‌سوزد",
       "accepted": [
         "burning"
       ]
@@ -6332,12 +6635,12 @@
       "chunksLanguage": "fa",
       "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
       "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
-      "explanationFa": "«Oh you know I saw a city burning out (fire)» یعنی «می‌دانی، شهری را دیدم که در آتش می‌سوخت»",
+      "explanationFa": "«Oh you know I saw a city burning out (fire)» یعنی «می‌دونی، شهری رو دیدم که در آتش می‌سوخت»",
       "explanationEn": "\"Oh you know I saw a city burning out (fire)\" means \"Oh you know I saw a city burning out (fire)\"",
       "chunks": [
         {
           "id": "part-1",
-          "text": "می‌دانی،"
+          "text": "می‌دونی،"
         },
         {
           "id": "part-2",
@@ -6345,7 +6648,7 @@
         },
         {
           "id": "part-3",
-          "text": "را"
+          "text": "رو"
         },
         {
           "id": "part-4",
@@ -6461,7 +6764,7 @@
         "lines": [
           {
             "id": "p1l1",
-            "text": "راوی از بالای کوه، آتشی را می‌بیند که نزدیک می‌شود.",
+            "text": "راوی از بالای کوه، آتشی رو می‌بیند که نزدیک می‌شه.",
             "translationFa": "The narrator sees fire approaching from the mountain.",
             "translationEn": "The narrator sees fire approaching from the mountain.",
             "tokens": [
@@ -6512,7 +6815,7 @@
               },
               {
                 "surface": "می‌شود.",
-                "translationFa": "واژهٔ «می‌شود.»",
+                "translationFa": "واژهٔ «می‌شه.»",
                 "translationEn": "می‌شود."
               }
             ]
@@ -6524,7 +6827,7 @@
         "lines": [
           {
             "id": "p2l1",
-            "text": "او نگران برادران و مردمش است و از پدر کمک می‌خواهد.",
+            "text": "او نگران برادران و مردمش است و از پدر کمک می‌خواد.",
             "translationFa": "He worries about his brothers and people and calls out to his father.",
             "translationEn": "He worries about his brothers and people and calls out to his father.",
             "tokens": [
@@ -6580,7 +6883,7 @@
               },
               {
                 "surface": "می‌خواهد.",
-                "translationFa": "واژهٔ «می‌خواهد.»",
+                "translationFa": "واژهٔ «می‌خواد.»",
                 "translationEn": "می‌خواهد."
               }
             ]
@@ -6592,13 +6895,13 @@
         "lines": [
           {
             "id": "p3l1",
-            "text": "اگر پایان در آتش باشد، می‌خواهد همه کنار هم بایستند.",
+            "text": "اگه پایان در آتش باشه، می‌خواد همه کنار هم بایستند.",
             "translationFa": "If the end comes in fire, he wants them to face it together.",
             "translationEn": "If the end comes in fire, he wants them to face it together.",
             "tokens": [
               {
                 "surface": "اگر",
-                "translationFa": "واژهٔ «اگر»",
+                "translationFa": "واژهٔ «اگه»",
                 "translationEn": "اگر"
               },
               {
@@ -6618,12 +6921,12 @@
               },
               {
                 "surface": "باشد،",
-                "translationFa": "واژهٔ «باشد،»",
+                "translationFa": "واژهٔ «باشه،»",
                 "translationEn": "باشد،"
               },
               {
                 "surface": "می‌خواهد",
-                "translationFa": "واژهٔ «می‌خواهد»",
+                "translationFa": "واژهٔ «می‌خواد»",
                 "translationEn": "می‌خواهد"
               },
               {
@@ -6655,7 +6958,7 @@
         "lines": [
           {
             "id": "p4l1",
-            "text": "شعله‌ها جنگل و شهر را تهدید می‌کنند و مردم فریاد می‌زنند.",
+            "text": "شعله‌ها جنگل و شهر رو تهدید می‌کنند و مردم فریاد می‌زنند.",
             "translationFa": "The flames threaten the forest and town as people cry out.",
             "translationEn": "The flames threaten the forest and town as people cry out.",
             "tokens": [
@@ -6723,7 +7026,7 @@
         "lines": [
           {
             "id": "p5l1",
-            "text": "در میان ویرانی، راوی امیدوار است عزیزانش او را به یاد آورند.",
+            "text": "در میان ویرانی، راوی امیدوار است عزیزانش او رو به یاد آورند.",
             "translationFa": "Amid destruction, the narrator hopes his loved ones will remember him.",
             "translationEn": "Amid destruction, the narrator hopes his loved ones will remember him.",
             "tokens": [
@@ -6810,7 +7113,7 @@
           "line-3",
           "line-4"
         ],
-        "noteFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+        "noteFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
         "examples": [
           {
             "text": "Oh, misty eye of the mountain below",
@@ -6850,17 +7153,17 @@
               }
             ],
             "correctId": "o-1",
-            "explainFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد."
+            "explainFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد."
           },
           {
             "type": "truefalse",
             "questionFa": "آیا این تصویر به تم ترانه کمک می‌کند؟",
             "statement": "The image supports the song theme.",
             "answer": true,
-            "explainFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد."
+            "explainFa": "وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد."
           }
         ],
-        "scriptFa": "به تصویرِ این سطر گوش کن: «Oh, misty eye of the mountain below / Keep careful watch of my brothers' souls». ترجمهٔ نزدیکش این است: «ای چشمِ مه‌آلودِ کوهستانِ پایین‌دست / مراقب جانِ برادرانم باش». نکتهٔ این بخش «تم و استعاره» است. وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد. برای خواندن تصویر ادبی، اول معنای ظاهری واژه‌ها را بفهم؛ بعد از خودت بپرس این تصویر در همین بافت چه حسی می‌سازد و چرا خواننده آن را انتخاب کرده. این برداشت را به همان سطر و فضای ترانه محدود کن؛ استعاره همیشه یک معنیِ ثابت و یکسان در همهٔ آهنگ‌ها ندارد. وقتی چنین عبارتی را می‌شنوی، آن را فقط به فهرستِ معنیِ لغت‌ها تبدیل نکن. تصویرِ کامل و رابطه‌اش با جملهٔ قبل و بعد را نگه دار. اینجا دقت به بافت مهم‌تر از پیدا کردن یک معادلِ تک‌واژه‌ای است. برای دیدن کاربرد در جملهٔ مستقل، این مثال را هم بشنو: «Oh, misty eye of the mountain below» یعنی «Oh , misty چشم از کوه below». حالا یک بار سطر را دوباره بخوان و دو چیز را جدا کن: چه چیزی واقعاً در تصویر دیده یا گفته می‌شود، و چه احساسی از آن می‌گیری؟ همین فرقِ «تصویر» و «برداشت» کمک می‌کند معنی را دقیق توضیح بدهی، بی‌آنکه چیزی را بیش از متن قطعی فرض کنی. در پایان، سطر را با همان حس و تکیهٔ طبیعی تکرار کن.یک تمرینِ دقیق‌تر: عبارت را یک بار در بافتِ همین ترانه معنی کن و بارِ دوم در یک موقعیتِ روزمره. ببین آیا معنی ثابت می‌ماند یا بافت آن را تغییر می‌دهد؛ اگر مطمئن نیستی، ادعای کلی نکن و فقط همین کاربرد را توضیح بده. این روش کمک می‌کند معنیِ ترانه را بفهمی، نه اینکه برای همهٔ موقعیت‌ها یک قاعدهٔ بی‌استثنا بسازی. "
+        "scriptFa": "به تصویرِ این سطر گوش کن: «Oh, misty eye of the mountain below / Keep careful watch of my brothers' souls». ترجمهٔ نزدیکش این است: «ای چشمِ مه‌آلودِ کوهستانِ پایین‌دست / مراقب جانِ برادرانم باش». نکتهٔ این بخش «تم و استعاره» است. وفاداری، خطر و سوگِ پیشِ رو؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد. برای خواندن تصویر ادبی، اول معنای ظاهری واژه‌ها رو بفهم؛ بعد از خودت بپرس این تصویر در همین بافت چه حسی می‌سازد و چرا خواننده آن رو انتخاب کرده. این برداشت رو به همان سطر و فضای ترانه محدود کن؛ استعاره همیشه یک معنیِ ثابت و یکسان در همهٔ آهنگ‌ها ندارد. وقتی چنین عبارتی رو می‌شنوی، آن رو فقط به فهرستِ معنیِ لغت‌ها تبدیل نکن. تصویرِ کامل و رابطه‌اش با جملهٔ قبل و بعد رو نگه دار. اینجا دقت به بافت مهم‌تر از پیدا کردن یک معادلِ تک‌واژه‌ای است. برای دیدن کاربرد در جملهٔ مستقل، این مثال رو هم بشنو: «Oh, misty eye of the mountain below» یعنی «Oh , misty چشم از کوه below». حالا یک بار سطر رو دوباره بخوان و دو چیز رو جدا کن: چه چیزی واقعاً در تصویر دیده یا گفته می‌شه، و چه احساسی از آن می‌گیری؟ همین فرقِ «تصویر» و «برداشت» کمک می‌کند معنی رو دقیق توضیح بدهی، بی‌آنکه چیزی رو بیش از متن قطعی فرض کنی. در پایان، سطر رو با همان حس و تکیهٔ طبیعی تکرار کن.یک تمرینِ دقیق‌تر: عبارت رو یک بار در بافتِ همین ترانه معنی کن و بارِ دوم در یک موقعیتِ روزمره. ببین آیا معنی ثابت می‌ماند یا بافت آن رو تغییر می‌دهد؛ اگه مطمئن نیستی، ادعای کلی نکن و فقط همین کاربرد رو توضیح بده. این روش کمک می‌کند معنیِ ترانه رو بفهمی، نه اینکه برای همهٔ موقعیت‌ها یک قاعدهٔ بی‌استثنا بسازی. "
       },
       {
         "id": "v-2",
@@ -6872,7 +7175,7 @@
           "line-24",
           "line-25"
         ],
-        "noteFa": "عبارت «And I see fire» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود.",
+        "noteFa": "عبارت «And I see fire» رو در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شه.",
         "examples": [
           {
             "text": "And I see fire",
@@ -6912,17 +7215,17 @@
               }
             ],
             "correctId": "o-1",
-            "explainFa": "عبارت «And I see fire» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود."
+            "explainFa": "عبارت «And I see fire» رو در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شه."
           },
           {
             "type": "truefalse",
             "questionFa": "آیا این تصویر به تم ترانه کمک می‌کند؟",
             "statement": "The image supports the song theme.",
             "answer": true,
-            "explainFa": "عبارت «And I see fire» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود."
+            "explainFa": "عبارت «And I see fire» رو در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شه."
           }
         ],
-        "scriptFa": "بیا این ساخت را در ترانه باز کنیم: «And I see fire / Burning the trees». معنیِ سطر در اینجا: «و آتش را می‌بینم / که درختان را می‌سوزاند». عنوانِ نکته «عبارت کلیدی» است. عبارت «And I see fire» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود. به جای ترجمهٔ جزءبه‌جزء، اول کل عبارت را یک‌جا معنی کن؛ بعد ببین اجزایش چه نقشی دارند. اگر فعل عبارتی یا ترکیبِ ثابت باشد، معنیِ کل از کنار هم گذاشتنِ معنیِ تک‌تک واژه‌ها به دست نمی‌آید. اگر نکته دربارهٔ دستور باشد، ترتیبِ واژه‌ها را حفظ کن و به شکلِ فعل، جای مفعول و واژه‌های کمکی دقت کن؛ همین‌ها الگو را می‌سازند. برای دیدن کاربرد در جملهٔ مستقل، این مثال را هم بشنو: «And I see fire» یعنی «و من دیدن fire». یک اشتباه رایج این است که معنی یا ترتیبِ فارسی را مستقیم به انگلیسی منتقل کنیم. برای جلوگیری از آن، الگو را با صدای بلند در همین جمله تمرین کن و بعد فقط یک جزء را عوض کن؛ مثلاً فاعل یا زمان را تغییر بده، نه همه‌چیز را با هم. اگر با تغییر، ساختار دیگر درست به گوش نمی‌رسد، به قاعدهٔ بالا برگرد. تمرین پایانی: یک جملهٔ کوتاه از زندگی روزمره بساز که همین ساخت را داشته باشد. حالا دوباره به خطِ ترانه برگرد و آن را با معنیِ درست بخوان. جمع‌بندی: عبارت را در بافت بفهم، الگویش را دقیق نگه دار و در یک جملهٔ تازه به کار ببر.یک تمرینِ دقیق‌تر: عبارت را یک بار در بافتِ همین ترانه معنی کن و بارِ دوم در یک موقعیتِ روزمره. ببین آیا معنی ثابت می‌ماند یا بافت آن را تغییر می‌دهد؛ اگر مطمئن نیستی، ادعای کلی نکن و فقط همین کاربرد را توضیح بده. این روش کمک می‌کند معنیِ ترانه را بفهمی، نه اینکه برای همهٔ موقعیت‌ها یک قاعدهٔ بی‌استثنا بسازی. "
+        "scriptFa": "بیا این ساخت رو در ترانه باز کنیم: «And I see fire / Burning the trees». معنیِ سطر در اینجا: «و آتش رو می‌بینم / که درختان رو می‌سوزاند». عنوانِ نکته «عبارت کلیدی» است. عبارت «And I see fire» رو در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شه. به جای ترجمهٔ جزءبه‌جزء، اول کل عبارت رو یک‌جا معنی کن؛ بعد ببین اجزایش چه نقشی دارند. اگه فعل عبارتی یا ترکیبِ ثابت باشه، معنیِ کل از کنار هم گذاشتنِ معنیِ تک‌تک واژه‌ها به دست نمی‌آید. اگه نکته دربارهٔ دستور باشه، ترتیبِ واژه‌ها رو حفظ کن و به شکلِ فعل، جای مفعول و واژه‌های کمکی دقت کن؛ همین‌ها الگو رو می‌سازند. برای دیدن کاربرد در جملهٔ مستقل، این مثال رو هم بشنو: «And I see fire» یعنی «و من دیدن fire». یک اشتباه رایج این است که معنی یا ترتیبِ فارسی رو مستقیم به انگلیسی منتقل کنیم. برای جلوگیری از آن، الگو رو با صدای بلند در همین جمله تمرین کن و بعد فقط یک جزء رو عوض کن؛ مثلاً فاعل یا زمان رو تغییر بده، نه همه‌چیز رو با هم. اگه با تغییر، ساختار دیگر درست به گوش نمی‌رسد، به قاعدهٔ بالا برگرد. تمرین پایانی: یک جملهٔ کوتاه از زندگی روزمره بساز که همین ساخت رو داشته باشه. حالا دوباره به خطِ ترانه برگرد و آن رو با معنیِ درست بخوان. جمع‌بندی: عبارت رو در بافت بفهم، الگویش رو دقیق نگه دار و در یک جملهٔ تازه به کار ببر.یک تمرینِ دقیق‌تر: عبارت رو یک بار در بافتِ همین ترانه معنی کن و بارِ دوم در یک موقعیتِ روزمره. ببین آیا معنی ثابت می‌ماند یا بافت آن رو تغییر می‌دهد؛ اگه مطمئن نیستی، ادعای کلی نکن و فقط همین کاربرد رو توضیح بده. این روش کمک می‌کند معنیِ ترانه رو بفهمی، نه اینکه برای همهٔ موقعیت‌ها یک قاعدهٔ بی‌استثنا بسازی. "
       },
       {
         "id": "v-3",
@@ -6934,7 +7237,7 @@
           "line-63",
           "line-64"
         ],
-        "noteFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند.",
+        "noteFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ اونا احساس و فضای ترانه رو می‌سازند.",
         "examples": [
           {
             "text": "I see fire",
@@ -6974,17 +7277,17 @@
               }
             ],
             "correctId": "o-1",
-            "explainFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند."
+            "explainFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ اونا احساس و فضای ترانه رو می‌سازند."
           },
           {
             "type": "truefalse",
             "questionFa": "آیا این تصویر به تم ترانه کمک می‌کند؟",
             "statement": "The image supports the song theme.",
             "answer": true,
-            "explainFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند."
+            "explainFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ اونا احساس و فضای ترانه رو می‌سازند."
           }
         ],
-        "scriptFa": "به تصویرِ این سطر گوش کن: «I see fire / Blood in the breeze». ترجمهٔ نزدیکش این است: «آتش را می‌بینم / خون در نسیم است». نکتهٔ این بخش «تصویرسازی و حال‌وهوا» است. به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند. برای خواندن تصویر ادبی، اول معنای ظاهری واژه‌ها را بفهم؛ بعد از خودت بپرس این تصویر در همین بافت چه حسی می‌سازد و چرا خواننده آن را انتخاب کرده. این برداشت را به همان سطر و فضای ترانه محدود کن؛ استعاره همیشه یک معنیِ ثابت و یکسان در همهٔ آهنگ‌ها ندارد. وقتی چنین عبارتی را می‌شنوی، آن را فقط به فهرستِ معنیِ لغت‌ها تبدیل نکن. تصویرِ کامل و رابطه‌اش با جملهٔ قبل و بعد را نگه دار. اینجا دقت به بافت مهم‌تر از پیدا کردن یک معادلِ تک‌واژه‌ای است. برای دیدن کاربرد در جملهٔ مستقل، این مثال را هم بشنو: «I see fire» یعنی «من دیدن fire». حالا یک بار سطر را دوباره بخوان و دو چیز را جدا کن: چه چیزی واقعاً در تصویر دیده یا گفته می‌شود، و چه احساسی از آن می‌گیری؟ همین فرقِ «تصویر» و «برداشت» کمک می‌کند معنی را دقیق توضیح بدهی، بی‌آنکه چیزی را بیش از متن قطعی فرض کنی. در پایان، سطر را با همان حس و تکیهٔ طبیعی تکرار کن.یک تمرینِ دقیق‌تر: عبارت را یک بار در بافتِ همین ترانه معنی کن و بارِ دوم در یک موقعیتِ روزمره. ببین آیا معنی ثابت می‌ماند یا بافت آن را تغییر می‌دهد؛ اگر مطمئن نیستی، ادعای کلی نکن و فقط همین کاربرد را توضیح بده. این روش کمک می‌کند معنیِ ترانه را بفهمی، نه اینکه برای همهٔ موقعیت‌ها یک قاعدهٔ بی‌استثنا بسازی. "
+        "scriptFa": "به تصویرِ این سطر گوش کن: «I see fire / Blood in the breeze». ترجمهٔ نزدیکش این است: «آتش رو می‌بینم / خون در نسیم است». نکتهٔ این بخش «تصویرسازی و حال‌وهوا» است. به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ اونا احساس و فضای ترانه رو می‌سازند. برای خواندن تصویر ادبی، اول معنای ظاهری واژه‌ها رو بفهم؛ بعد از خودت بپرس این تصویر در همین بافت چه حسی می‌سازد و چرا خواننده آن رو انتخاب کرده. این برداشت رو به همان سطر و فضای ترانه محدود کن؛ استعاره همیشه یک معنیِ ثابت و یکسان در همهٔ آهنگ‌ها ندارد. وقتی چنین عبارتی رو می‌شنوی، آن رو فقط به فهرستِ معنیِ لغت‌ها تبدیل نکن. تصویرِ کامل و رابطه‌اش با جملهٔ قبل و بعد رو نگه دار. اینجا دقت به بافت مهم‌تر از پیدا کردن یک معادلِ تک‌واژه‌ای است. برای دیدن کاربرد در جملهٔ مستقل، این مثال رو هم بشنو: «I see fire» یعنی «من دیدن fire». حالا یک بار سطر رو دوباره بخوان و دو چیز رو جدا کن: چه چیزی واقعاً در تصویر دیده یا گفته می‌شه، و چه احساسی از آن می‌گیری؟ همین فرقِ «تصویر» و «برداشت» کمک می‌کند معنی رو دقیق توضیح بدهی، بی‌آنکه چیزی رو بیش از متن قطعی فرض کنی. در پایان، سطر رو با همان حس و تکیهٔ طبیعی تکرار کن.یک تمرینِ دقیق‌تر: عبارت رو یک بار در بافتِ همین ترانه معنی کن و بارِ دوم در یک موقعیتِ روزمره. ببین آیا معنی ثابت می‌ماند یا بافت آن رو تغییر می‌دهد؛ اگه مطمئن نیستی، ادعای کلی نکن و فقط همین کاربرد رو توضیح بده. این روش کمک می‌کند معنیِ ترانه رو بفهمی، نه اینکه برای همهٔ موقعیت‌ها یک قاعدهٔ بی‌استثنا بسازی. "
       }
     ]
   },

@@ -35,12 +35,14 @@
         {
           "surface": "Wherever",
           "translationFa": "wherever",
-          "translationEn": "wherever"
+          "translationEn": "wherever",
+          "lexemeId": "en:wherever"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "go",
@@ -58,7 +60,8 @@
         {
           "surface": "I'm",
           "translationFa": "i'm",
-          "translationEn": "i'm"
+          "translationEn": "i'm",
+          "lexemeId": "en:i-m"
         },
         {
           "surface": "never",
@@ -68,7 +71,8 @@
         {
           "surface": "alone",
           "translationFa": "تنها",
-          "translationEn": "alone"
+          "translationEn": "alone",
+          "lexemeId": "en:alone"
         }
       ]
     },
@@ -81,17 +85,20 @@
         {
           "surface": "Even",
           "translationFa": "even",
-          "translationEn": "even"
+          "translationEn": "even",
+          "lexemeId": "en:even"
         },
         {
           "surface": "when",
           "translationFa": "وقتی که",
-          "translationEn": "when"
+          "translationEn": "when",
+          "lexemeId": "en:when"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "am",
@@ -101,22 +108,26 @@
         {
           "surface": "in",
           "translationFa": "در، داخل",
-          "translationEn": "in"
+          "translationEn": "in",
+          "lexemeId": "en:in"
         },
         {
           "surface": "all",
           "translationFa": "همه، تمام",
-          "translationEn": "all"
+          "translationEn": "all",
+          "lexemeId": "en:all"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "darkest",
           "translationFa": "darkest",
-          "translationEn": "darkest"
+          "translationEn": "darkest",
+          "lexemeId": "en:darkest"
         },
         {
           "surface": "moments",
@@ -134,17 +145,20 @@
         {
           "surface": "Whatever",
           "translationFa": "whatever",
-          "translationEn": "whatever"
+          "translationEn": "whatever",
+          "lexemeId": "en:whatever"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "do",
           "translationFa": "انجام دادن / نفی‌ساز",
-          "translationEn": "to do"
+          "translationEn": "to do",
+          "lexemeId": "en:do"
         }
       ]
     },
@@ -167,12 +181,14 @@
         {
           "surface": "of",
           "translationFa": "از، ـِ",
-          "translationEn": "of"
+          "translationEn": "of",
+          "lexemeId": "en:of"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         }
       ]
     },
@@ -190,32 +206,38 @@
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "cracks",
           "translationFa": "cracks",
-          "translationEn": "cracks"
+          "translationEn": "cracks",
+          "lexemeId": "en:cracks"
         },
         {
           "surface": "you're",
           "translationFa": "you're",
-          "translationEn": "you're"
+          "translationEn": "you're",
+          "lexemeId": "en:you-re"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "light",
           "translationFa": "نور / روشن",
-          "translationEn": "light"
+          "translationEn": "light",
+          "lexemeId": "en:light"
         },
         {
           "surface": "that",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "is",
@@ -225,72 +247,83 @@
         {
           "surface": "ever",
           "translationFa": "ever",
-          "translationEn": "ever"
+          "translationEn": "ever",
+          "lexemeId": "en:ever"
         },
         {
           "surface": "glowing",
           "translationFa": "glowing",
-          "translationEn": "glowing"
+          "translationEn": "glowing",
+          "lexemeId": "en:glowing"
         }
       ]
     },
     {
       "id": "line-7",
       "text": "If I think that we can't get any closer",
-      "translationFa": "اگر فکر کنم دیگر نمی‌توانیم نزدیک‌تر شویم",
+      "translationFa": "اگه فکر کنم دیگر نمی‌تونیم نزدیک‌تر شویم",
       "translationEn": "If I think that we can't get any closer",
       "tokens": [
         {
           "surface": "If",
-          "translationFa": "اگر",
-          "translationEn": "if"
+          "translationFa": "اگه",
+          "translationEn": "if",
+          "lexemeId": "en:if"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "think",
           "translationFa": "فکر کردن",
-          "translationEn": "to think"
+          "translationEn": "to think",
+          "lexemeId": "en:think"
         },
         {
           "surface": "that",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "we",
           "translationFa": "ما",
-          "translationEn": "we"
+          "translationEn": "we",
+          "lexemeId": "en:we"
         },
         {
           "surface": "can't",
           "translationFa": "can't",
-          "translationEn": "can't"
+          "translationEn": "can't",
+          "lexemeId": "en:can-t"
         },
         {
           "surface": "get",
           "translationFa": "get",
-          "translationEn": "get"
+          "translationEn": "get",
+          "lexemeId": "en:get"
         },
         {
           "surface": "any",
           "translationFa": "any",
-          "translationEn": "any"
+          "translationEn": "any",
+          "lexemeId": "en:any"
         },
         {
           "surface": "closer",
           "translationFa": "closer",
-          "translationEn": "closer"
+          "translationEn": "closer",
+          "lexemeId": "en:closer"
         }
       ]
     },
     {
       "id": "line-8",
       "text": "You'll say \"Yes, we can\"",
-      "translationFa": "تو می‌گویی: «چرا، می‌توانیم»",
+      "translationFa": "تو می‌گویی: «چرا، می‌تونیم»",
       "translationEn": "You'll say \"Yes, we can\"",
       "tokens": [
         {
@@ -306,17 +339,20 @@
         {
           "surface": "\"Yes,",
           "translationFa": "بله",
-          "translationEn": "yes"
+          "translationEn": "yes",
+          "lexemeId": "en:yes"
         },
         {
           "surface": "we",
           "translationFa": "ما",
-          "translationEn": "we"
+          "translationEn": "we",
+          "lexemeId": "en:we"
         },
         {
           "surface": "can\"",
-          "translationFa": "می‌تواند، توانستن",
-          "translationEn": "can"
+          "translationFa": "می‌تونه، توانستن",
+          "translationEn": "can",
+          "lexemeId": "en:can"
         }
       ]
     },
@@ -329,12 +365,14 @@
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "freedom",
           "translationFa": "freedom",
-          "translationEn": "freedom"
+          "translationEn": "freedom",
+          "lexemeId": "en:freedom"
         }
       ]
     },
@@ -352,7 +390,8 @@
         {
           "surface": "knowing",
           "translationFa": "knowing",
-          "translationEn": "knowing"
+          "translationEn": "knowing",
+          "lexemeId": "en:knowing"
         },
         {
           "surface": "there's",
@@ -362,78 +401,90 @@
         {
           "surface": "somebody",
           "translationFa": "somebody",
-          "translationEn": "somebody"
+          "translationEn": "somebody",
+          "lexemeId": "en:somebody"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "can",
-          "translationFa": "می‌تواند، توانستن",
-          "translationEn": "can"
+          "translationFa": "می‌تونه، توانستن",
+          "translationEn": "can",
+          "lexemeId": "en:can"
         },
         {
           "surface": "lean",
           "translationFa": "lean",
-          "translationEn": "lean"
+          "translationEn": "lean",
+          "lexemeId": "en:lean"
         },
         {
           "surface": "on",
           "translationFa": "روی، بر",
-          "translationEn": "on"
+          "translationEn": "on",
+          "lexemeId": "en:on"
         }
       ]
     },
     {
       "id": "line-11",
       "text": "Turning the confusion into meaning",
-      "translationFa": "آشفتگی را به معنا تبدیل کردن",
+      "translationFa": "آشفتگی رو به معنا تبدیل کردن",
       "translationEn": "Turning the confusion into meaning",
       "tokens": [
         {
           "surface": "Turning",
           "translationFa": "turning",
-          "translationEn": "turning"
+          "translationEn": "turning",
+          "lexemeId": "en:turning"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "confusion",
           "translationFa": "confusion",
-          "translationEn": "confusion"
+          "translationEn": "confusion",
+          "lexemeId": "en:confusion"
         },
         {
           "surface": "into",
           "translationFa": "به داخل",
-          "translationEn": "into"
+          "translationEn": "into",
+          "lexemeId": "en:into"
         },
         {
           "surface": "meaning",
           "translationFa": "meaning",
-          "translationEn": "meaning"
+          "translationEn": "meaning",
+          "lexemeId": "en:meaning"
         }
       ]
     },
     {
       "id": "line-12",
       "text": "Someone who loves your angels and your demons",
-      "translationFa": "کسی که هم فرشته‌هایت را دوست دارد و هم دیوهایت را",
+      "translationFa": "کسی که هم فرشته‌هایت رو دوست دارد و هم دیوهایت رو",
       "translationEn": "Someone who loves your angels and your demons",
       "tokens": [
         {
           "surface": "Someone",
           "translationFa": "someone",
-          "translationEn": "someone"
+          "translationEn": "someone",
+          "lexemeId": "en:someone"
         },
         {
           "surface": "who",
           "translationFa": "چه کسی، کی",
-          "translationEn": "who"
+          "translationEn": "who",
+          "lexemeId": "en:who"
         },
         {
           "surface": "loves",
@@ -443,27 +494,32 @@
         {
           "surface": "your",
           "translationFa": "مال تو، ـِ تو",
-          "translationEn": "your"
+          "translationEn": "your",
+          "lexemeId": "en:your"
         },
         {
           "surface": "angels",
           "translationFa": "angels",
-          "translationEn": "angels"
+          "translationEn": "angels",
+          "lexemeId": "en:angels"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "your",
           "translationFa": "مال تو، ـِ تو",
-          "translationEn": "your"
+          "translationEn": "your",
+          "lexemeId": "en:your"
         },
         {
           "surface": "demons",
           "translationFa": "demons",
-          "translationEn": "demons"
+          "translationEn": "demons",
+          "lexemeId": "en:demons"
         }
       ]
     },
@@ -481,7 +537,8 @@
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "is",
@@ -491,17 +548,20 @@
         {
           "surface": "freedom,",
           "translationFa": "freedom",
-          "translationEn": "freedom"
+          "translationEn": "freedom",
+          "lexemeId": "en:freedom"
         },
         {
           "surface": "freedom,",
           "translationFa": "freedom",
-          "translationEn": "freedom"
+          "translationEn": "freedom",
+          "lexemeId": "en:freedom"
         },
         {
           "surface": "freedom",
           "translationFa": "freedom",
-          "translationEn": "freedom"
+          "translationEn": "freedom",
+          "lexemeId": "en:freedom"
         }
       ]
     },
@@ -519,7 +579,8 @@
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "is",
@@ -537,12 +598,14 @@
         {
           "surface": "Wherever",
           "translationFa": "wherever",
-          "translationEn": "wherever"
+          "translationEn": "wherever",
+          "lexemeId": "en:wherever"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "go",
@@ -560,40 +623,46 @@
         {
           "surface": "I'll",
           "translationFa": "i'll",
-          "translationEn": "i'll"
+          "translationEn": "i'll",
+          "lexemeId": "en:i-ll"
         },
         {
           "surface": "always",
           "translationFa": "همیشه",
-          "translationEn": "always"
+          "translationEn": "always",
+          "lexemeId": "en:always"
         },
         {
           "surface": "be",
           "translationFa": "بودن، شدن",
-          "translationEn": "to be"
+          "translationEn": "to be",
+          "lexemeId": "en:be"
         },
         {
           "surface": "home",
           "translationFa": "home",
-          "translationEn": "home"
+          "translationEn": "home",
+          "lexemeId": "en:home"
         }
       ]
     },
     {
       "id": "line-17",
       "text": "Even when little things make it complicated",
-      "translationFa": "حتی وقتی چیزهای کوچک، همه‌چیز را پیچیده می‌کنند",
+      "translationFa": "حتی وقتی چیزهای کوچک، همه‌چیز رو پیچیده می‌کنند",
       "translationEn": "Even when little things make it complicated",
       "tokens": [
         {
           "surface": "Even",
           "translationFa": "even",
-          "translationEn": "even"
+          "translationEn": "even",
+          "lexemeId": "en:even"
         },
         {
           "surface": "when",
           "translationFa": "وقتی که",
-          "translationEn": "when"
+          "translationEn": "when",
+          "lexemeId": "en:when"
         },
         {
           "surface": "little",
@@ -608,17 +677,20 @@
         {
           "surface": "make",
           "translationFa": "make",
-          "translationEn": "make"
+          "translationEn": "make",
+          "lexemeId": "en:make"
         },
         {
           "surface": "it",
           "translationFa": "آن، این موضوع",
-          "translationEn": "it"
+          "translationEn": "it",
+          "lexemeId": "en:it"
         },
         {
           "surface": "complicated",
           "translationFa": "complicated",
-          "translationEn": "complicated"
+          "translationEn": "complicated",
+          "lexemeId": "en:complicated"
         }
       ]
     },
@@ -631,17 +703,20 @@
         {
           "surface": "Whatever",
           "translationFa": "whatever",
-          "translationEn": "whatever"
+          "translationEn": "whatever",
+          "lexemeId": "en:whatever"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "do",
           "translationFa": "انجام دادن / نفی‌ساز",
-          "translationEn": "to do"
+          "translationEn": "to do",
+          "lexemeId": "en:do"
         }
       ]
     },
@@ -654,50 +729,58 @@
         {
           "surface": "I'll",
           "translationFa": "i'll",
-          "translationEn": "i'll"
+          "translationEn": "i'll",
+          "lexemeId": "en:i-ll"
         },
         {
           "surface": "be",
           "translationFa": "بودن، شدن",
-          "translationEn": "to be"
+          "translationEn": "to be",
+          "lexemeId": "en:be"
         },
         {
           "surface": "there",
           "translationFa": "آنجا، آن‌جا",
-          "translationEn": "there"
+          "translationEn": "there",
+          "lexemeId": "en:there"
         },
         {
           "surface": "for",
           "translationFa": "برای، به‌خاطر",
-          "translationEn": "for"
+          "translationEn": "for",
+          "lexemeId": "en:for"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         }
       ]
     },
     {
       "id": "line-20",
       "text": "We don't want perfect love",
-      "translationFa": "ما عشقِ بی‌نقص نمی‌خواهیم",
+      "translationFa": "ما عشقِ بی‌نقص نمی‌خوایم",
       "translationEn": "We don't want perfect love",
       "tokens": [
         {
           "surface": "We",
           "translationFa": "ما",
-          "translationEn": "we"
+          "translationEn": "we",
+          "lexemeId": "en:we"
         },
         {
           "surface": "don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "want",
           "translationFa": "want",
-          "translationEn": "want"
+          "translationEn": "want",
+          "lexemeId": "en:want"
         },
         {
           "surface": "perfect",
@@ -707,7 +790,8 @@
         {
           "surface": "love",
           "translationFa": "عشق / دوست داشتن",
-          "translationEn": "love"
+          "translationEn": "love",
+          "lexemeId": "en:love"
         }
       ]
     },
@@ -719,13 +803,15 @@
       "tokens": [
         {
           "surface": "'Cause",
-          "translationFa": "چون، زیرا",
-          "translationEn": "because"
+          "translationFa": "چون، چون",
+          "translationEn": "because",
+          "lexemeId": "en:cause"
         },
         {
           "surface": "that's",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "overrated",
@@ -737,18 +823,20 @@
     {
       "id": "line-22",
       "text": "When I lose my direction on the journey",
-      "translationFa": "وقتی در سفر مسیرم را گم می‌کنم",
+      "translationFa": "وقتی در سفر مسیرم رو گم می‌کنم",
       "translationEn": "When I lose my direction on the journey",
       "tokens": [
         {
           "surface": "When",
           "translationFa": "وقتی که",
-          "translationEn": "when"
+          "translationEn": "when",
+          "lexemeId": "en:when"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "lose",
@@ -758,60 +846,70 @@
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "direction",
           "translationFa": "direction",
-          "translationEn": "direction"
+          "translationEn": "direction",
+          "lexemeId": "en:direction"
         },
         {
           "surface": "on",
           "translationFa": "روی، بر",
-          "translationEn": "on"
+          "translationEn": "on",
+          "lexemeId": "en:on"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "journey",
           "translationFa": "journey",
-          "translationEn": "journey"
+          "translationEn": "journey",
+          "lexemeId": "en:journey"
         }
       ]
     },
     {
       "id": "line-23",
       "text": "You will take my hand",
-      "translationFa": "تو دستم را می‌گیری",
+      "translationFa": "تو دستم رو می‌گیری",
       "translationEn": "You will take my hand",
       "tokens": [
         {
           "surface": "You",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "will",
           "translationFa": "خواهد (آینده)",
-          "translationEn": "will"
+          "translationEn": "will",
+          "lexemeId": "en:will"
         },
         {
           "surface": "take",
           "translationFa": "بردن، گرفتن",
-          "translationEn": "to take"
+          "translationEn": "to take",
+          "lexemeId": "en:take"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "hand",
           "translationFa": "hand",
-          "translationEn": "hand"
+          "translationEn": "hand",
+          "lexemeId": "en:hand"
         }
       ]
     },
@@ -824,12 +922,14 @@
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "freedom",
           "translationFa": "freedom",
-          "translationEn": "freedom"
+          "translationEn": "freedom",
+          "lexemeId": "en:freedom"
         }
       ]
     },
@@ -847,7 +947,8 @@
         {
           "surface": "knowing",
           "translationFa": "knowing",
-          "translationEn": "knowing"
+          "translationEn": "knowing",
+          "lexemeId": "en:knowing"
         },
         {
           "surface": "there's",
@@ -857,78 +958,90 @@
         {
           "surface": "somebody",
           "translationFa": "somebody",
-          "translationEn": "somebody"
+          "translationEn": "somebody",
+          "lexemeId": "en:somebody"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "can",
-          "translationFa": "می‌تواند، توانستن",
-          "translationEn": "can"
+          "translationFa": "می‌تونه، توانستن",
+          "translationEn": "can",
+          "lexemeId": "en:can"
         },
         {
           "surface": "lean",
           "translationFa": "lean",
-          "translationEn": "lean"
+          "translationEn": "lean",
+          "lexemeId": "en:lean"
         },
         {
           "surface": "on",
           "translationFa": "روی، بر",
-          "translationEn": "on"
+          "translationEn": "on",
+          "lexemeId": "en:on"
         }
       ]
     },
     {
       "id": "line-26",
       "text": "Turning the confusion into meaning",
-      "translationFa": "آشفتگی را به معنا تبدیل کردن",
+      "translationFa": "آشفتگی رو به معنا تبدیل کردن",
       "translationEn": "Turning the confusion into meaning",
       "tokens": [
         {
           "surface": "Turning",
           "translationFa": "turning",
-          "translationEn": "turning"
+          "translationEn": "turning",
+          "lexemeId": "en:turning"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "confusion",
           "translationFa": "confusion",
-          "translationEn": "confusion"
+          "translationEn": "confusion",
+          "lexemeId": "en:confusion"
         },
         {
           "surface": "into",
           "translationFa": "به داخل",
-          "translationEn": "into"
+          "translationEn": "into",
+          "lexemeId": "en:into"
         },
         {
           "surface": "meaning",
           "translationFa": "meaning",
-          "translationEn": "meaning"
+          "translationEn": "meaning",
+          "lexemeId": "en:meaning"
         }
       ]
     },
     {
       "id": "line-27",
       "text": "Someone who loves your angels and your demons",
-      "translationFa": "کسی که هم فرشته‌هایت را دوست دارد و هم دیوهایت را",
+      "translationFa": "کسی که هم فرشته‌هایت رو دوست دارد و هم دیوهایت رو",
       "translationEn": "Someone who loves your angels and your demons",
       "tokens": [
         {
           "surface": "Someone",
           "translationFa": "someone",
-          "translationEn": "someone"
+          "translationEn": "someone",
+          "lexemeId": "en:someone"
         },
         {
           "surface": "who",
           "translationFa": "چه کسی، کی",
-          "translationEn": "who"
+          "translationEn": "who",
+          "lexemeId": "en:who"
         },
         {
           "surface": "loves",
@@ -938,75 +1051,88 @@
         {
           "surface": "your",
           "translationFa": "مال تو، ـِ تو",
-          "translationEn": "your"
+          "translationEn": "your",
+          "lexemeId": "en:your"
         },
         {
           "surface": "angels",
           "translationFa": "angels",
-          "translationEn": "angels"
+          "translationEn": "angels",
+          "lexemeId": "en:angels"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "your",
           "translationFa": "مال تو، ـِ تو",
-          "translationEn": "your"
+          "translationEn": "your",
+          "lexemeId": "en:your"
         },
         {
           "surface": "demons",
           "translationFa": "demons",
-          "translationEn": "demons"
+          "translationEn": "demons",
+          "lexemeId": "en:demons"
         }
       ]
     },
     {
       "id": "line-28",
       "text": "When you want it but don't need it",
-      "translationFa": "وقتی آن را می‌خواهی اما به آن وابسته نیستی",
+      "translationFa": "وقتی آن رو می‌خوای اما به آن وابسته نیستی",
       "translationEn": "When you want it but don't need it",
       "tokens": [
         {
           "surface": "When",
           "translationFa": "وقتی که",
-          "translationEn": "when"
+          "translationEn": "when",
+          "lexemeId": "en:when"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "want",
           "translationFa": "want",
-          "translationEn": "want"
+          "translationEn": "want",
+          "lexemeId": "en:want"
         },
         {
           "surface": "it",
           "translationFa": "آن، این موضوع",
-          "translationEn": "it"
+          "translationEn": "it",
+          "lexemeId": "en:it"
         },
         {
           "surface": "but",
           "translationFa": "ولی، اما",
-          "translationEn": "but"
+          "translationEn": "but",
+          "lexemeId": "en:but"
         },
         {
           "surface": "don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "need",
           "translationFa": "نیاز داشتن",
-          "translationEn": "need"
+          "translationEn": "need",
+          "lexemeId": "en:need"
         },
         {
           "surface": "it",
           "translationFa": "آن، این موضوع",
-          "translationEn": "it"
+          "translationEn": "it",
+          "lexemeId": "en:it"
         }
       ]
     },
@@ -1019,7 +1145,8 @@
         {
           "surface": "That",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "is",
@@ -1029,7 +1156,8 @@
         {
           "surface": "freedom",
           "translationFa": "freedom",
-          "translationEn": "freedom"
+          "translationEn": "freedom",
+          "lexemeId": "en:freedom"
         }
       ]
     },
@@ -1042,32 +1170,38 @@
         {
           "surface": "Being",
           "translationFa": "being",
-          "translationEn": "being"
+          "translationEn": "being",
+          "lexemeId": "en:being"
         },
         {
           "surface": "safe",
           "translationFa": "safe",
-          "translationEn": "safe"
+          "translationEn": "safe",
+          "lexemeId": "en:safe"
         },
         {
           "surface": "to",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "feel",
           "translationFa": "احساس کردن",
-          "translationEn": "feel"
+          "translationEn": "feel",
+          "lexemeId": "en:feel"
         },
         {
           "surface": "whatever",
           "translationFa": "whatever",
-          "translationEn": "whatever"
+          "translationEn": "whatever",
+          "lexemeId": "en:whatever"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "are",
@@ -1090,17 +1224,20 @@
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "trusting",
           "translationFa": "trusting",
-          "translationEn": "trusting"
+          "translationEn": "trusting",
+          "lexemeId": "en:trusting"
         },
         {
           "surface": "that",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "it's",
@@ -1110,85 +1247,100 @@
         {
           "surface": "there",
           "translationFa": "آنجا، آن‌جا",
-          "translationEn": "there"
+          "translationEn": "there",
+          "lexemeId": "en:there"
         },
         {
           "surface": "when",
           "translationFa": "وقتی که",
-          "translationEn": "when"
+          "translationEn": "when",
+          "lexemeId": "en:when"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "see",
           "translationFa": "دیدن",
-          "translationEn": "see"
+          "translationEn": "see",
+          "lexemeId": "en:see"
         },
         {
           "surface": "it",
           "translationFa": "آن، این موضوع",
-          "translationEn": "it"
+          "translationEn": "it",
+          "lexemeId": "en:it"
         }
       ]
     },
     {
       "id": "line-32",
       "text": "To open up your eyes and still be dreaming",
-      "translationFa": "چشم‌هایت را باز کنی و همچنان رؤیا ببینی",
+      "translationFa": "چشم‌هایت رو باز کنی و همچنان رؤیا ببینی",
       "translationEn": "To open up your eyes and still be dreaming",
       "tokens": [
         {
           "surface": "To",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "open",
           "translationFa": "open",
-          "translationEn": "open"
+          "translationEn": "open",
+          "lexemeId": "en:open"
         },
         {
           "surface": "up",
           "translationFa": "بالا / در ترکیب‌ها",
-          "translationEn": "up"
+          "translationEn": "up",
+          "lexemeId": "en:up"
         },
         {
           "surface": "your",
           "translationFa": "مال تو، ـِ تو",
-          "translationEn": "your"
+          "translationEn": "your",
+          "lexemeId": "en:your"
         },
         {
           "surface": "eyes",
           "translationFa": "چشم‌ها",
-          "translationEn": "eyes"
+          "translationEn": "eyes",
+          "lexemeId": "en:eyes"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "still",
           "translationFa": "still",
-          "translationEn": "still"
+          "translationEn": "still",
+          "lexemeId": "en:still"
         },
         {
           "surface": "be",
           "translationFa": "بودن، شدن",
-          "translationEn": "to be"
+          "translationEn": "to be",
+          "lexemeId": "en:be"
         },
         {
           "surface": "dreaming",
           "translationFa": "dreaming",
-          "translationEn": "dreaming"
+          "translationEn": "dreaming",
+          "lexemeId": "en:dreaming"
         }
       ]
     },
@@ -1206,7 +1358,8 @@
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "is",
@@ -1216,17 +1369,20 @@
         {
           "surface": "freedom,",
           "translationFa": "freedom",
-          "translationEn": "freedom"
+          "translationEn": "freedom",
+          "lexemeId": "en:freedom"
         },
         {
           "surface": "freedom,",
           "translationFa": "freedom",
-          "translationEn": "freedom"
+          "translationEn": "freedom",
+          "lexemeId": "en:freedom"
         },
         {
           "surface": "freedom",
           "translationFa": "freedom",
-          "translationEn": "freedom"
+          "translationEn": "freedom",
+          "lexemeId": "en:freedom"
         }
       ]
     },
@@ -1244,7 +1400,8 @@
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "is",
@@ -1254,17 +1411,20 @@
         {
           "surface": "freedom,",
           "translationFa": "freedom",
-          "translationEn": "freedom"
+          "translationEn": "freedom",
+          "lexemeId": "en:freedom"
         },
         {
           "surface": "freedom,",
           "translationFa": "freedom",
-          "translationEn": "freedom"
+          "translationEn": "freedom",
+          "lexemeId": "en:freedom"
         },
         {
           "surface": "freedom",
           "translationFa": "freedom",
-          "translationEn": "freedom"
+          "translationEn": "freedom",
+          "lexemeId": "en:freedom"
         }
       ]
     },
@@ -1282,7 +1442,8 @@
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "is",
@@ -1292,7 +1453,8 @@
         {
           "surface": "freedom",
           "translationFa": "freedom",
-          "translationEn": "freedom"
+          "translationEn": "freedom",
+          "lexemeId": "en:freedom"
         }
       ]
     },
@@ -1310,7 +1472,8 @@
         {
           "surface": "knowing",
           "translationFa": "knowing",
-          "translationEn": "knowing"
+          "translationEn": "knowing",
+          "lexemeId": "en:knowing"
         },
         {
           "surface": "there's",
@@ -1320,78 +1483,90 @@
         {
           "surface": "somebody",
           "translationFa": "somebody",
-          "translationEn": "somebody"
+          "translationEn": "somebody",
+          "lexemeId": "en:somebody"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "can",
-          "translationFa": "می‌تواند، توانستن",
-          "translationEn": "can"
+          "translationFa": "می‌تونه، توانستن",
+          "translationEn": "can",
+          "lexemeId": "en:can"
         },
         {
           "surface": "lean",
           "translationFa": "lean",
-          "translationEn": "lean"
+          "translationEn": "lean",
+          "lexemeId": "en:lean"
         },
         {
           "surface": "on",
           "translationFa": "روی، بر",
-          "translationEn": "on"
+          "translationEn": "on",
+          "lexemeId": "en:on"
         }
       ]
     },
     {
       "id": "line-37",
       "text": "Turning the confusion into meaning",
-      "translationFa": "آشفتگی را به معنا تبدیل کردن",
+      "translationFa": "آشفتگی رو به معنا تبدیل کردن",
       "translationEn": "Turning the confusion into meaning",
       "tokens": [
         {
           "surface": "Turning",
           "translationFa": "turning",
-          "translationEn": "turning"
+          "translationEn": "turning",
+          "lexemeId": "en:turning"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "confusion",
           "translationFa": "confusion",
-          "translationEn": "confusion"
+          "translationEn": "confusion",
+          "lexemeId": "en:confusion"
         },
         {
           "surface": "into",
           "translationFa": "به داخل",
-          "translationEn": "into"
+          "translationEn": "into",
+          "lexemeId": "en:into"
         },
         {
           "surface": "meaning",
           "translationFa": "meaning",
-          "translationEn": "meaning"
+          "translationEn": "meaning",
+          "lexemeId": "en:meaning"
         }
       ]
     },
     {
       "id": "line-38",
       "text": "Someone who loves your angels and your demons",
-      "translationFa": "کسی که هم فرشته‌هایت را دوست دارد و هم دیوهایت را",
+      "translationFa": "کسی که هم فرشته‌هایت رو دوست دارد و هم دیوهایت رو",
       "translationEn": "Someone who loves your angels and your demons",
       "tokens": [
         {
           "surface": "Someone",
           "translationFa": "someone",
-          "translationEn": "someone"
+          "translationEn": "someone",
+          "lexemeId": "en:someone"
         },
         {
           "surface": "who",
           "translationFa": "چه کسی، کی",
-          "translationEn": "who"
+          "translationEn": "who",
+          "lexemeId": "en:who"
         },
         {
           "surface": "loves",
@@ -1401,75 +1576,88 @@
         {
           "surface": "your",
           "translationFa": "مال تو، ـِ تو",
-          "translationEn": "your"
+          "translationEn": "your",
+          "lexemeId": "en:your"
         },
         {
           "surface": "angels",
           "translationFa": "angels",
-          "translationEn": "angels"
+          "translationEn": "angels",
+          "lexemeId": "en:angels"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "your",
           "translationFa": "مال تو، ـِ تو",
-          "translationEn": "your"
+          "translationEn": "your",
+          "lexemeId": "en:your"
         },
         {
           "surface": "demons",
           "translationFa": "demons",
-          "translationEn": "demons"
+          "translationEn": "demons",
+          "lexemeId": "en:demons"
         }
       ]
     },
     {
       "id": "line-39",
       "text": "When you want it but don't need it",
-      "translationFa": "وقتی آن را می‌خواهی اما به آن وابسته نیستی",
+      "translationFa": "وقتی آن رو می‌خوای اما به آن وابسته نیستی",
       "translationEn": "When you want it but don't need it",
       "tokens": [
         {
           "surface": "When",
           "translationFa": "وقتی که",
-          "translationEn": "when"
+          "translationEn": "when",
+          "lexemeId": "en:when"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "want",
           "translationFa": "want",
-          "translationEn": "want"
+          "translationEn": "want",
+          "lexemeId": "en:want"
         },
         {
           "surface": "it",
           "translationFa": "آن، این موضوع",
-          "translationEn": "it"
+          "translationEn": "it",
+          "lexemeId": "en:it"
         },
         {
           "surface": "but",
           "translationFa": "ولی، اما",
-          "translationEn": "but"
+          "translationEn": "but",
+          "lexemeId": "en:but"
         },
         {
           "surface": "don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "need",
           "translationFa": "نیاز داشتن",
-          "translationEn": "need"
+          "translationEn": "need",
+          "lexemeId": "en:need"
         },
         {
           "surface": "it",
           "translationFa": "آن، این موضوع",
-          "translationEn": "it"
+          "translationEn": "it",
+          "lexemeId": "en:it"
         }
       ]
     },
@@ -1482,7 +1670,8 @@
         {
           "surface": "That",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "is",
@@ -1492,7 +1681,8 @@
         {
           "surface": "freedom",
           "translationFa": "freedom",
-          "translationEn": "freedom"
+          "translationEn": "freedom",
+          "lexemeId": "en:freedom"
         }
       ]
     },
@@ -1510,27 +1700,32 @@
         {
           "surface": "safe",
           "translationFa": "safe",
-          "translationEn": "safe"
+          "translationEn": "safe",
+          "lexemeId": "en:safe"
         },
         {
           "surface": "to",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "feel",
           "translationFa": "احساس کردن",
-          "translationEn": "feel"
+          "translationEn": "feel",
+          "lexemeId": "en:feel"
         },
         {
           "surface": "whatever",
           "translationFa": "whatever",
-          "translationEn": "whatever"
+          "translationEn": "whatever",
+          "lexemeId": "en:whatever"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "are",
@@ -1558,12 +1753,14 @@
         {
           "surface": "trusting",
           "translationFa": "trusting",
-          "translationEn": "trusting"
+          "translationEn": "trusting",
+          "lexemeId": "en:trusting"
         },
         {
           "surface": "that",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "it's",
@@ -1573,85 +1770,100 @@
         {
           "surface": "there",
           "translationFa": "آنجا، آن‌جا",
-          "translationEn": "there"
+          "translationEn": "there",
+          "lexemeId": "en:there"
         },
         {
           "surface": "when",
           "translationFa": "وقتی که",
-          "translationEn": "when"
+          "translationEn": "when",
+          "lexemeId": "en:when"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "see",
           "translationFa": "دیدن",
-          "translationEn": "see"
+          "translationEn": "see",
+          "lexemeId": "en:see"
         },
         {
           "surface": "it",
           "translationFa": "آن، این موضوع",
-          "translationEn": "it"
+          "translationEn": "it",
+          "lexemeId": "en:it"
         }
       ]
     },
     {
       "id": "line-43",
       "text": "To open up your eyes and still be dreaming",
-      "translationFa": "چشم‌هایت را باز کنی و همچنان رؤیا ببینی",
+      "translationFa": "چشم‌هایت رو باز کنی و همچنان رؤیا ببینی",
       "translationEn": "To open up your eyes and still be dreaming",
       "tokens": [
         {
           "surface": "To",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "open",
           "translationFa": "open",
-          "translationEn": "open"
+          "translationEn": "open",
+          "lexemeId": "en:open"
         },
         {
           "surface": "up",
           "translationFa": "بالا / در ترکیب‌ها",
-          "translationEn": "up"
+          "translationEn": "up",
+          "lexemeId": "en:up"
         },
         {
           "surface": "your",
           "translationFa": "مال تو، ـِ تو",
-          "translationEn": "your"
+          "translationEn": "your",
+          "lexemeId": "en:your"
         },
         {
           "surface": "eyes",
           "translationFa": "چشم‌ها",
-          "translationEn": "eyes"
+          "translationEn": "eyes",
+          "lexemeId": "en:eyes"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "still",
           "translationFa": "still",
-          "translationEn": "still"
+          "translationEn": "still",
+          "lexemeId": "en:still"
         },
         {
           "surface": "be",
           "translationFa": "بودن، شدن",
-          "translationEn": "to be"
+          "translationEn": "to be",
+          "lexemeId": "en:be"
         },
         {
           "surface": "dreaming",
           "translationFa": "dreaming",
-          "translationEn": "dreaming"
+          "translationEn": "dreaming",
+          "lexemeId": "en:dreaming"
         }
       ]
     },
@@ -1669,7 +1881,8 @@
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "is",
@@ -1679,17 +1892,20 @@
         {
           "surface": "freedom,",
           "translationFa": "freedom",
-          "translationEn": "freedom"
+          "translationEn": "freedom",
+          "lexemeId": "en:freedom"
         },
         {
           "surface": "freedom,",
           "translationFa": "freedom",
-          "translationEn": "freedom"
+          "translationEn": "freedom",
+          "lexemeId": "en:freedom"
         },
         {
           "surface": "freedom",
           "translationFa": "freedom",
-          "translationEn": "freedom"
+          "translationEn": "freedom",
+          "lexemeId": "en:freedom"
         }
       ]
     },
@@ -1707,7 +1923,8 @@
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "is",
@@ -1717,17 +1934,20 @@
         {
           "surface": "freedom,",
           "translationFa": "freedom",
-          "translationEn": "freedom"
+          "translationEn": "freedom",
+          "lexemeId": "en:freedom"
         },
         {
           "surface": "freedom,",
           "translationFa": "freedom",
-          "translationEn": "freedom"
+          "translationEn": "freedom",
+          "lexemeId": "en:freedom"
         },
         {
           "surface": "freedom",
           "translationFa": "freedom",
-          "translationEn": "freedom"
+          "translationEn": "freedom",
+          "lexemeId": "en:freedom"
         }
       ]
     },
@@ -1745,7 +1965,8 @@
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "is",
@@ -1755,7 +1976,8 @@
         {
           "surface": "freedom",
           "translationFa": "freedom",
-          "translationEn": "freedom"
+          "translationEn": "freedom",
+          "lexemeId": "en:freedom"
         }
       ]
     },
@@ -1773,12 +1995,14 @@
         {
           "surface": "knowing",
           "translationFa": "knowing",
-          "translationEn": "knowing"
+          "translationEn": "knowing",
+          "lexemeId": "en:knowing"
         },
         {
           "surface": "when",
           "translationFa": "وقتی که",
-          "translationEn": "when"
+          "translationEn": "when",
+          "lexemeId": "en:when"
         },
         {
           "surface": "there's",
@@ -1788,12 +2012,14 @@
         {
           "surface": "hurt",
           "translationFa": "آسیب زدن",
-          "translationEn": "hurt"
+          "translationEn": "hurt",
+          "lexemeId": "en:hurt"
         },
         {
           "surface": "there",
           "translationFa": "آنجا، آن‌جا",
-          "translationEn": "there"
+          "translationEn": "there",
+          "lexemeId": "en:there"
         },
         {
           "surface": "is",
@@ -1803,60 +2029,70 @@
         {
           "surface": "healing",
           "translationFa": "healing",
-          "translationEn": "healing"
+          "translationEn": "healing",
+          "lexemeId": "en:healing"
         }
       ]
     },
     {
       "id": "line-48",
       "text": "We can make it work when we believe it",
-      "translationFa": "اگر باورش کنیم، می‌توانیم رابطه را به‌ثمر برسانیم",
+      "translationFa": "اگه باورش کنیم، می‌تونیم رابطه رو به‌ثمر برسانیم",
       "translationEn": "We can make it work when we believe it",
       "tokens": [
         {
           "surface": "We",
           "translationFa": "ما",
-          "translationEn": "we"
+          "translationEn": "we",
+          "lexemeId": "en:we"
         },
         {
           "surface": "can",
-          "translationFa": "می‌تواند، توانستن",
-          "translationEn": "can"
+          "translationFa": "می‌تونه، توانستن",
+          "translationEn": "can",
+          "lexemeId": "en:can"
         },
         {
           "surface": "make",
           "translationFa": "make",
-          "translationEn": "make"
+          "translationEn": "make",
+          "lexemeId": "en:make"
         },
         {
           "surface": "it",
           "translationFa": "آن، این موضوع",
-          "translationEn": "it"
+          "translationEn": "it",
+          "lexemeId": "en:it"
         },
         {
           "surface": "work",
           "translationFa": "کار کردن / کار",
-          "translationEn": "to work; work"
+          "translationEn": "to work; work",
+          "lexemeId": "en:work"
         },
         {
           "surface": "when",
           "translationFa": "وقتی که",
-          "translationEn": "when"
+          "translationEn": "when",
+          "lexemeId": "en:when"
         },
         {
           "surface": "we",
           "translationFa": "ما",
-          "translationEn": "we"
+          "translationEn": "we",
+          "lexemeId": "en:we"
         },
         {
           "surface": "believe",
           "translationFa": "باور کردن",
-          "translationEn": "believe"
+          "translationEn": "believe",
+          "lexemeId": "en:believe"
         },
         {
           "surface": "it",
           "translationFa": "آن، این موضوع",
-          "translationEn": "it"
+          "translationEn": "it",
+          "lexemeId": "en:it"
         }
       ]
     },
@@ -1869,32 +2105,38 @@
         {
           "surface": "Baby,",
           "translationFa": "baby",
-          "translationEn": "baby"
+          "translationEn": "baby",
+          "lexemeId": "en:baby"
         },
         {
           "surface": "you're",
           "translationFa": "you're",
-          "translationEn": "you're"
+          "translationEn": "you're",
+          "lexemeId": "en:you-re"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "answer",
           "translationFa": "answer",
-          "translationEn": "answer"
+          "translationEn": "answer",
+          "lexemeId": "en:answer"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "reason",
@@ -1917,7 +2159,8 @@
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "is-",
@@ -2238,7 +2481,7 @@
       "lexemeId": "en:these",
       "lemma": "these",
       "normalizedKey": "these",
-      "translationFa": "این‌ها",
+      "translationFa": "اینا",
       "translationEn": "these",
       "ipa": "/ðiːz/",
       "faReading": "ذیز",
@@ -2255,7 +2498,7 @@
       "lexemeId": "en:those",
       "lemma": "those",
       "normalizedKey": "those",
-      "translationFa": "آن‌ها",
+      "translationFa": "اونا",
       "translationEn": "those",
       "ipa": "/ðoʊz/",
       "faReading": "ذوز",
@@ -2374,7 +2617,7 @@
       "lexemeId": "en:they",
       "lemma": "they",
       "normalizedKey": "they",
-      "translationFa": "آن‌ها",
+      "translationFa": "اونا",
       "translationEn": "they",
       "ipa": "/ðeɪ/",
       "faReading": "ذِی",
@@ -2408,7 +2651,7 @@
       "lexemeId": "en:him",
       "lemma": "him",
       "normalizedKey": "him",
-      "translationFa": "او را (مرد)",
+      "translationFa": "او رو (مرد)",
       "translationEn": "him",
       "ipa": "/hɪm/",
       "faReading": "هیم",
@@ -2425,7 +2668,7 @@
       "lexemeId": "en:her",
       "lemma": "her",
       "normalizedKey": "her",
-      "translationFa": "او را / ـِ او (زن)",
+      "translationFa": "او رو / ـِ او (زن)",
       "translationEn": "her",
       "ipa": "/hɜːr/",
       "faReading": "هِر",
@@ -2442,7 +2685,7 @@
       "lexemeId": "en:us",
       "lemma": "us",
       "normalizedKey": "us",
-      "translationFa": "ما را",
+      "translationFa": "ما رو",
       "translationEn": "us",
       "ipa": "/ʌs/",
       "faReading": "آس",
@@ -2459,7 +2702,7 @@
       "lexemeId": "en:them",
       "lemma": "them",
       "normalizedKey": "them",
-      "translationFa": "آن‌ها را",
+      "translationFa": "اونا رو",
       "translationEn": "them",
       "ipa": "/ðɛm/",
       "faReading": "ذِم",
@@ -2561,7 +2804,7 @@
       "lexemeId": "en:their",
       "lemma": "their",
       "normalizedKey": "their",
-      "translationFa": "مال آن‌ها، ـِ آن‌ها",
+      "translationFa": "مال اونا، ـِ اونا",
       "translationEn": "their",
       "ipa": "/ðer/",
       "faReading": "ذِر",
@@ -2663,7 +2906,7 @@
       "lexemeId": "en:can",
       "lemma": "can",
       "normalizedKey": "can",
-      "translationFa": "می‌تواند، توانستن",
+      "translationFa": "می‌تونه، توانستن",
       "translationEn": "can",
       "ipa": "/kæn/",
       "faReading": "کَن",
@@ -2884,7 +3127,7 @@
       "lexemeId": "en:if",
       "lemma": "if",
       "normalizedKey": "if",
-      "translationFa": "اگر",
+      "translationFa": "اگه",
       "translationEn": "if",
       "ipa": "/ɪf/",
       "faReading": "ایف",
@@ -2901,7 +3144,7 @@
       "lexemeId": "en:because",
       "lemma": "because",
       "normalizedKey": "because",
-      "translationFa": "چون، زیرا",
+      "translationFa": "چون، چون",
       "translationEn": "because",
       "ipa": "/bɪˈkɒz/",
       "faReading": "کاز",
@@ -4150,7 +4393,7 @@
       "tone": "blue",
       "example": {
         "text": "Is knowing there's somebody you can lean on",
-        "translationFa": "است دانستن there's somebody تو می‌توانم lean ادامه",
+        "translationFa": "است دانستن there's somebody تو می‌تونم lean ادامه",
         "translationEn": "Is knowing there's somebody you can lean on"
       },
       "ipa": "/noʊɪŋ/"
@@ -4235,7 +4478,7 @@
       "tone": "blue",
       "example": {
         "text": "Is knowing there's somebody you can lean on",
-        "translationFa": "است دانستن there's somebody تو می‌توانم lean ادامه",
+        "translationFa": "است دانستن there's somebody تو می‌تونم lean ادامه",
         "translationEn": "Is knowing there's somebody you can lean on"
       },
       "ipa": "/liːn/"
@@ -4286,7 +4529,7 @@
       "tone": "blue",
       "example": {
         "text": "Is knowing there's somebody you can lean on",
-        "translationFa": "است دانستن there's somebody تو می‌توانم lean ادامه",
+        "translationFa": "است دانستن there's somebody تو می‌تونم lean ادامه",
         "translationEn": "Is knowing there's somebody you can lean on"
       },
       "ipa": "/sʌmbɑːdiː/"
@@ -4626,7 +4869,7 @@
       "tone": "blue",
       "example": {
         "text": "We can make it work when we believe it",
-        "translationFa": "ما می‌توانم make آن work وقتی ما باور کردن آن",
+        "translationFa": "ما می‌تونم make آن work وقتی ما باور کردن آن",
         "translationEn": "We can make it work when we believe it"
       },
       "ipa": "/bɪliːv/"
@@ -4635,7 +4878,7 @@
       "lexemeId": "en:can-t",
       "lemma": "can't",
       "normalizedKey": "can't",
-      "translationFa": "نمی‌توانم",
+      "translationFa": "نمی‌تونم",
       "translationEn": "can't",
       "faReading": "kاَnt",
       "partFa": "فعل کمکی / منفی‌ساز",
@@ -4878,7 +5121,7 @@
       "tagEn": "Meaning & use",
       "titleFa": "مضمون و استعاره",
       "titleEn": "Theme and metaphor",
-      "bodyFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "bodyFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "bodyEn": "Freedom in this song means feeling safe, accepted, and supported in love.",
       "example": {
         "text": "Wherever I go",
@@ -4900,7 +5143,7 @@
       "check": {
         "promptFa": "مضمون اصلی این بخش چیست؟",
         "promptEn": "What role does Theme and metaphor play?",
-        "answerFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+        "answerFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
         "answerEn": "love as safety and trust"
       }
     },
@@ -4911,7 +5154,7 @@
       "tagEn": "Meaning & use",
       "titleFa": "عبارتِ کلیدی در بافت",
       "titleEn": "Key phrase",
-      "bodyFa": "عبارت «I'll always be home» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود.",
+      "bodyFa": "عبارت «I'll always be home» رو در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شه.",
       "bodyEn": "The song’s recurring phrase “Loving you is freedom” carries the central idea.",
       "example": {
         "text": "I'll always be home",
@@ -4928,7 +5171,7 @@
         "line-22",
         "line-23"
       ],
-      "takeawayFa": "عبارت را همراه با بافت و ترجیع‌بند یاد بگیر.",
+      "takeawayFa": "عبارت رو همراه با بافت و ترجیع‌بند یاد بگیر.",
       "takeawayEn": "Key phrase",
       "check": {
         "promptFa": "برای فهم این عبارت به چه چیزی توجه می‌کنیم؟",
@@ -4944,11 +5187,11 @@
       "tagEn": "Meaning & use",
       "titleFa": "تصویرسازی و حال‌وهوا",
       "titleEn": "Imagery and mood",
-      "bodyFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند.",
+      "bodyFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ اونا احساس و فضای ترانه رو می‌سازند.",
       "bodyEn": "Notice how the imagery supports the theme of love as safety and trust.",
       "example": {
         "text": "To open up your eyes and still be dreaming",
-        "translationFa": "چشم‌هایت را باز کنی و همچنان رؤیا ببینی",
+        "translationFa": "چشم‌هایت رو باز کنی و همچنان رؤیا ببینی",
         "translationEn": "To open up your eyes and still be dreaming"
       },
       "lineIds": [
@@ -4961,7 +5204,7 @@
         "line-49",
         "line-50"
       ],
-      "takeawayFa": "تصویرها را به احساس و مضمون پیوند بده.",
+      "takeawayFa": "تصویرها رو به احساس و مضمون پیوند بده.",
       "takeawayEn": "Imagery and mood",
       "check": {
         "promptFa": "تصویرهای ترانه چه چیزی می‌سازند؟",
@@ -4986,7 +5229,7 @@
       "id": "s2",
       "kind": "sentence",
       "text": "You'll say \"Yes, we can\"",
-      "translationFa": "تو می‌گویی: «چرا، می‌توانیم»",
+      "translationFa": "تو می‌گویی: «چرا، می‌تونیم»",
       "translationEn": "You'll say \"Yes, we can\"",
       "contextFa": "این سطر تصویری از عشق به‌مثابهٔ امنیت، اعتماد و آزادی می‌سازد.",
       "contextEn": "This line contributes to the song’s theme of love as safety and trust.",
@@ -5049,7 +5292,7 @@
       "kind": "usage",
       "titleFa": "تم و روایت",
       "titleEn": "Theme and narrative",
-      "bodyFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "bodyFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "bodyEn": "love as safety and trust",
       "lineIds": [
         "line-1",
@@ -5109,7 +5352,7 @@
       "kind": "usage",
       "titleFa": "تصویرهای ترانه",
       "titleEn": "Song imagery",
-      "bodyFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند.",
+      "bodyFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ اونا احساس و فضای ترانه رو می‌سازند.",
       "bodyEn": "Notice recurring images and key words; they build the song’s emotional atmosphere.",
       "lineIds": [
         "line-16",
@@ -5127,7 +5370,7 @@
       "kind": "pronunciation",
       "titleFa": "شنیدن و تلفظ",
       "titleEn": "Listening and pronunciation",
-      "bodyFa": "در اجرای آوازی ممکن است بعضی هجاها کوتاه یا پیوسته شنیده شوند. متن را یک‌بار آهسته و بار دیگر با ریتم گوش کن.",
+      "bodyFa": "در اجرای آوازی ممکن است بعضی هجاها کوتاه یا پیوسته شنیده شوند. متن رو یک‌بار آهسته و بار دیگر با ریتم گوش کن.",
       "bodyEn": "Sung syllables may be reduced or linked. Listen once slowly and once with the song’s rhythm.",
       "lineIds": [
         "line-43",
@@ -5199,7 +5442,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Wherever I go» یعنی چه؟",
       "promptEn": "What does “Wherever I go” mean?",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of love as safety and trust.",
       "options": [
         {
@@ -5232,12 +5475,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«You'll say \"Yes, we can\"» یعنی چه؟",
       "promptEn": "What does “You'll say \"Yes, we can\"” mean?",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of love as safety and trust.",
       "options": [
         {
           "id": "o-1",
-          "fa": "تو می‌گویی: «چرا، می‌توانیم»",
+          "fa": "تو می‌گویی: «چرا، می‌تونیم»",
           "en": "You'll say \"Yes, we can\""
         },
         {
@@ -5267,7 +5510,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«I'll always be home» یعنی چه؟",
       "promptEn": "What does “I'll always be home” mean?",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of love as safety and trust.",
       "options": [
         {
@@ -5302,7 +5545,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Is knowing there's somebody you can lean on» یعنی چه؟",
       "promptEn": "What does “Is knowing there's somebody you can lean on” mean?",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of love as safety and trust.",
       "options": [
         {
@@ -5337,7 +5580,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Loving you is freedom, freedom, freedom» یعنی چه؟",
       "promptEn": "What does “Loving you is freedom, freedom, freedom” mean?",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of love as safety and trust.",
       "options": [
         {
@@ -5371,7 +5614,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«It's safe to feel whatever you are feeling» یعنی چه؟",
       "promptEn": "What does “It's safe to feel whatever you are feeling” mean?",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of love as safety and trust.",
       "options": [
         {
@@ -5406,7 +5649,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Loving you is-» یعنی چه؟",
       "promptEn": "What does “Loving you is-” mean?",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of love as safety and trust.",
       "options": [
         {
@@ -5437,9 +5680,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Through the cracks + you're the light that + is ever glowing",
       "lineId": "line-6",
       "chunks": [
@@ -5468,9 +5711,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Turning the + confusion into meaning",
       "lineId": "line-11",
       "chunks": [
@@ -5494,9 +5737,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: I'll always + be home",
       "lineId": "line-16",
       "chunks": [
@@ -5520,9 +5763,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Turning the + confusion into meaning",
       "lineId": "line-26",
       "chunks": [
@@ -5546,9 +5789,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: And trusting that + it's there when you + don't see it",
       "lineId": "line-31",
       "chunks": [
@@ -5577,9 +5820,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Is knowing there's somebody + you can lean on",
       "lineId": "line-36",
       "chunks": [
@@ -5596,16 +5839,16 @@
         "c-2",
         "c-1"
       ],
-      "translationFa": "است دانستن there's somebody تو می‌توانم lean ادامه"
+      "translationFa": "است دانستن there's somebody تو می‌تونم lean ادامه"
     },
     {
       "id": "order-line-41",
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: It's safe to feel + whatever you are feeling",
       "lineId": "line-41",
       "chunks": [
@@ -5629,9 +5872,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “There's”.",
       "lineId": "line-5",
       "relatedLexemeIds": [
@@ -5647,9 +5890,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “you're”.",
       "lineId": "line-6",
       "relatedLexemeIds": [
@@ -5665,9 +5908,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “You'll”.",
       "lineId": "line-8",
       "relatedLexemeIds": [
@@ -5683,9 +5926,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “there's”.",
       "lineId": "line-10",
       "relatedLexemeIds": [
@@ -5701,9 +5944,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “I'll”.",
       "lineId": "line-16",
       "relatedLexemeIds": [
@@ -5719,9 +5962,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “I'll”.",
       "lineId": "line-19",
       "relatedLexemeIds": [
@@ -5737,9 +5980,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “'Cause”.",
       "lineId": "line-21",
       "relatedLexemeIds": [
@@ -5755,9 +5998,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “there's”.",
       "lineId": "line-25",
       "relatedLexemeIds": [
@@ -5773,9 +6016,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “it's”.",
       "lineId": "line-31",
       "relatedLexemeIds": [
@@ -5791,9 +6034,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “there's”.",
       "lineId": "line-36",
       "relatedLexemeIds": [
@@ -5809,9 +6052,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “It's”.",
       "lineId": "line-41",
       "relatedLexemeIds": [
@@ -5827,9 +6070,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “It's”.",
       "lineId": "line-42",
       "relatedLexemeIds": [
@@ -5845,9 +6088,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “It's”.",
       "lineId": "line-47",
       "relatedLexemeIds": [
@@ -5863,9 +6106,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “you're”.",
       "lineId": "line-49",
       "relatedLexemeIds": [
@@ -6020,9 +6263,9 @@
       "relatedLexemeIds": [],
       "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
       "promptEn": "Listen to the song and build the sentence with the right pieces.",
-      "explanationFa": "وقتی در سفر مسیرم را گم می‌کنم",
+      "explanationFa": "وقتی در سفر مسیرم رو گم می‌کنم",
       "explanationEn": "When I lose my direction on the journey",
-      "translationFa": "وقتی در سفر مسیرم را گم می‌کنم",
+      "translationFa": "وقتی در سفر مسیرم رو گم می‌کنم",
       "chunks": [
         {
           "id": "part-1",
@@ -6338,7 +6581,7 @@
         "lines": [
           {
             "id": "p1l1",
-            "text": "راوی می‌گوید حتی در تاریک‌ترین لحظه‌ها تنها نیست.",
+            "text": "راوی می‌گه حتی در تاریک‌ترین لحظه‌ها تنها نیست.",
             "translationFa": "The narrator says they are not alone, even in the darkest moments.",
             "translationEn": "The narrator says they are not alone, even in the darkest moments.",
             "tokens": [
@@ -6349,7 +6592,7 @@
               },
               {
                 "surface": "می‌گوید",
-                "translationFa": "واژهٔ «می‌گوید»",
+                "translationFa": "واژهٔ «می‌گه»",
                 "translationEn": "می‌گوید"
               },
               {
@@ -6391,7 +6634,7 @@
         "lines": [
           {
             "id": "p2l1",
-            "text": "محبوبش نور را از میان شکاف‌ها به زندگی می‌آورد.",
+            "text": "محبوبش نور رو از میان شکاف‌ها به زندگی می‌آورد.",
             "translationFa": "Their beloved brings light into life through its cracks.",
             "translationEn": "Their beloved brings light into life through its cracks.",
             "tokens": [
@@ -6449,7 +6692,7 @@
         "lines": [
           {
             "id": "p3l1",
-            "text": "برای او آزادی یعنی کسی باشد که بتوان به او تکیه کرد.",
+            "text": "برای او آزادی یعنی کسی باشه که بتوان به او تکیه کرد.",
             "translationFa": "To the narrator, freedom means having someone to lean on.",
             "translationEn": "To the narrator, freedom means having someone to lean on.",
             "tokens": [
@@ -6480,7 +6723,7 @@
               },
               {
                 "surface": "باشد",
-                "translationFa": "واژهٔ «باشد»",
+                "translationFa": "واژهٔ «باشه»",
                 "translationEn": "باشد"
               },
               {
@@ -6522,7 +6765,7 @@
         "lines": [
           {
             "id": "p4l1",
-            "text": "عشق، فرشته‌ها و دیوهای درون را با هم می‌پذیرد.",
+            "text": "عشق، فرشته‌ها و دیوهای درون رو با هم می‌پذیرد.",
             "translationFa": "Love accepts both the angels and demons within.",
             "translationEn": "Love accepts both the angels and demons within.",
             "tokens": [
@@ -6580,7 +6823,7 @@
         "lines": [
           {
             "id": "p5l1",
-            "text": "اعتماد و امنیت کمک می‌کنند آدم خودش باشد.",
+            "text": "اعتماد و امنیت کمک می‌کنند آدم خودش باشه.",
             "translationFa": "Trust and safety make it possible to be oneself.",
             "translationEn": "Trust and safety make it possible to be oneself.",
             "tokens": [
@@ -6621,7 +6864,7 @@
               },
               {
                 "surface": "باشد.",
-                "translationFa": "واژهٔ «باشد.»",
+                "translationFa": "واژهٔ «باشه.»",
                 "translationEn": "باشد."
               }
             ]
@@ -6647,7 +6890,7 @@
           "line-3",
           "line-4"
         ],
-        "noteFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+        "noteFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
         "examples": [
           {
             "text": "Wherever I go",
@@ -6687,17 +6930,17 @@
               }
             ],
             "correctId": "o-1",
-            "explainFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد."
+            "explainFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد."
           },
           {
             "type": "truefalse",
             "questionFa": "آیا این تصویر به تم ترانه کمک می‌کند؟",
             "statement": "The image supports the song theme.",
             "answer": true,
-            "explainFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد."
+            "explainFa": "عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد."
           }
         ],
-        "scriptFa": "به تصویرِ این سطر گوش کن: «Wherever I go / I'm never alone». ترجمهٔ نزدیکش این است: «هرجا که بروم / هرگز تنها نیستم». نکتهٔ این بخش «تم و استعاره» است. عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد. برای خواندن تصویر ادبی، اول معنای ظاهری واژه‌ها را بفهم؛ بعد از خودت بپرس این تصویر در همین بافت چه حسی می‌سازد و چرا خواننده آن را انتخاب کرده. این برداشت را به همان سطر و فضای ترانه محدود کن؛ استعاره همیشه یک معنیِ ثابت و یکسان در همهٔ آهنگ‌ها ندارد. وقتی چنین عبارتی را می‌شنوی، آن را فقط به فهرستِ معنیِ لغت‌ها تبدیل نکن. تصویرِ کامل و رابطه‌اش با جملهٔ قبل و بعد را نگه دار. اینجا دقت به بافت مهم‌تر از پیدا کردن یک معادلِ تک‌واژه‌ای است. برای دیدن کاربرد در جملهٔ مستقل، این مثال را هم بشنو: «Wherever I go» یعنی «Wherever من رفتن». حالا یک بار سطر را دوباره بخوان و دو چیز را جدا کن: چه چیزی واقعاً در تصویر دیده یا گفته می‌شود، و چه احساسی از آن می‌گیری؟ همین فرقِ «تصویر» و «برداشت» کمک می‌کند معنی را دقیق توضیح بدهی، بی‌آنکه چیزی را بیش از متن قطعی فرض کنی. در پایان، سطر را با همان حس و تکیهٔ طبیعی تکرار کن.یک تمرینِ دقیق‌تر: عبارت را یک بار در بافتِ همین ترانه معنی کن و بارِ دوم در یک موقعیتِ روزمره. ببین آیا معنی ثابت می‌ماند یا بافت آن را تغییر می‌دهد؛ اگر مطمئن نیستی، ادعای کلی نکن و فقط همین کاربرد را توضیح بده. این روش کمک می‌کند معنیِ ترانه را بفهمی، نه اینکه برای همهٔ موقعیت‌ها یک قاعدهٔ بی‌استثنا بسازی. "
+        "scriptFa": "به تصویرِ این سطر گوش کن: «Wherever I go / I'm never alone». ترجمهٔ نزدیکش این است: «هرجا که بروم / هرگز تنها نیستم». نکتهٔ این بخش «تم و استعاره» است. عشق به‌مثابهٔ امنیت، اعتماد و آزادی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد. برای خواندن تصویر ادبی، اول معنای ظاهری واژه‌ها رو بفهم؛ بعد از خودت بپرس این تصویر در همین بافت چه حسی می‌سازد و چرا خواننده آن رو انتخاب کرده. این برداشت رو به همان سطر و فضای ترانه محدود کن؛ استعاره همیشه یک معنیِ ثابت و یکسان در همهٔ آهنگ‌ها ندارد. وقتی چنین عبارتی رو می‌شنوی، آن رو فقط به فهرستِ معنیِ لغت‌ها تبدیل نکن. تصویرِ کامل و رابطه‌اش با جملهٔ قبل و بعد رو نگه دار. اینجا دقت به بافت مهم‌تر از پیدا کردن یک معادلِ تک‌واژه‌ای است. برای دیدن کاربرد در جملهٔ مستقل، این مثال رو هم بشنو: «Wherever I go» یعنی «Wherever من رفتن». حالا یک بار سطر رو دوباره بخوان و دو چیز رو جدا کن: چه چیزی واقعاً در تصویر دیده یا گفته می‌شه، و چه احساسی از آن می‌گیری؟ همین فرقِ «تصویر» و «برداشت» کمک می‌کند معنی رو دقیق توضیح بدهی، بی‌آنکه چیزی رو بیش از متن قطعی فرض کنی. در پایان، سطر رو با همان حس و تکیهٔ طبیعی تکرار کن.یک تمرینِ دقیق‌تر: عبارت رو یک بار در بافتِ همین ترانه معنی کن و بارِ دوم در یک موقعیتِ روزمره. ببین آیا معنی ثابت می‌ماند یا بافت آن رو تغییر می‌دهد؛ اگه مطمئن نیستی، ادعای کلی نکن و فقط همین کاربرد رو توضیح بده. این روش کمک می‌کند معنیِ ترانه رو بفهمی، نه اینکه برای همهٔ موقعیت‌ها یک قاعدهٔ بی‌استثنا بسازی. "
       },
       {
         "id": "v-2",
@@ -6709,7 +6952,7 @@
           "line-18",
           "line-19"
         ],
-        "noteFa": "عبارت «I'll always be home» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود.",
+        "noteFa": "عبارت «I'll always be home» رو در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شه.",
         "examples": [
           {
             "text": "I'll always be home",
@@ -6749,17 +6992,17 @@
               }
             ],
             "correctId": "o-1",
-            "explainFa": "عبارت «I'll always be home» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود."
+            "explainFa": "عبارت «I'll always be home» رو در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شه."
           },
           {
             "type": "truefalse",
             "questionFa": "آیا این تصویر به تم ترانه کمک می‌کند؟",
             "statement": "The image supports the song theme.",
             "answer": true,
-            "explainFa": "عبارت «I'll always be home» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود."
+            "explainFa": "عبارت «I'll always be home» رو در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شه."
           }
         ],
-        "scriptFa": "بیا این ساخت را در ترانه باز کنیم: «I'll always be home / Even when little things make it complicated». معنیِ سطر در اینجا: «من همیشه خانه‌ات خواهم بود / حتی وقتی چیزهای کوچک، همه‌چیز را پیچیده می‌کنند». عنوانِ نکته «عبارت کلیدی» است. عبارت «I'll always be home» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود. به جای ترجمهٔ جزءبه‌جزء، اول کل عبارت را یک‌جا معنی کن؛ بعد ببین اجزایش چه نقشی دارند. اگر فعل عبارتی یا ترکیبِ ثابت باشد، معنیِ کل از کنار هم گذاشتنِ معنیِ تک‌تک واژه‌ها به دست نمی‌آید. اگر نکته دربارهٔ دستور باشد، ترتیبِ واژه‌ها را حفظ کن و به شکلِ فعل، جای مفعول و واژه‌های کمکی دقت کن؛ همین‌ها الگو را می‌سازند. برای دیدن کاربرد در جملهٔ مستقل، این مثال را هم بشنو: «I'll always be home» یعنی «من همیشه بودن home». یک اشتباه رایج این است که معنی یا ترتیبِ فارسی را مستقیم به انگلیسی منتقل کنیم. برای جلوگیری از آن، الگو را با صدای بلند در همین جمله تمرین کن و بعد فقط یک جزء را عوض کن؛ مثلاً فاعل یا زمان را تغییر بده، نه همه‌چیز را با هم. اگر با تغییر، ساختار دیگر درست به گوش نمی‌رسد، به قاعدهٔ بالا برگرد. تمرین پایانی: یک جملهٔ کوتاه از زندگی روزمره بساز که همین ساخت را داشته باشد. حالا دوباره به خطِ ترانه برگرد و آن را با معنیِ درست بخوان. جمع‌بندی: عبارت را در بافت بفهم، الگویش را دقیق نگه دار و در یک جملهٔ تازه به کار ببر.یک تمرینِ دقیق‌تر: عبارت را یک بار در بافتِ همین ترانه معنی کن و بارِ دوم در یک موقعیتِ روزمره. ببین آیا معنی ثابت می‌ماند یا بافت آن را تغییر می‌دهد؛ اگر مطمئن نیستی، ادعای کلی نکن و فقط همین کاربرد را توضیح بده. این روش کمک می‌کند معنیِ ترانه را بفهمی، نه اینکه برای همهٔ موقعیت‌ها یک قاعدهٔ بی‌استثنا بسازی. "
+        "scriptFa": "بیا این ساخت رو در ترانه باز کنیم: «I'll always be home / Even when little things make it complicated». معنیِ سطر در اینجا: «من همیشه خانه‌ات خواهم بود / حتی وقتی چیزهای کوچک، همه‌چیز رو پیچیده می‌کنند». عنوانِ نکته «عبارت کلیدی» است. عبارت «I'll always be home» رو در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شه. به جای ترجمهٔ جزءبه‌جزء، اول کل عبارت رو یک‌جا معنی کن؛ بعد ببین اجزایش چه نقشی دارند. اگه فعل عبارتی یا ترکیبِ ثابت باشه، معنیِ کل از کنار هم گذاشتنِ معنیِ تک‌تک واژه‌ها به دست نمی‌آید. اگه نکته دربارهٔ دستور باشه، ترتیبِ واژه‌ها رو حفظ کن و به شکلِ فعل، جای مفعول و واژه‌های کمکی دقت کن؛ همین‌ها الگو رو می‌سازند. برای دیدن کاربرد در جملهٔ مستقل، این مثال رو هم بشنو: «I'll always be home» یعنی «من همیشه بودن home». یک اشتباه رایج این است که معنی یا ترتیبِ فارسی رو مستقیم به انگلیسی منتقل کنیم. برای جلوگیری از آن، الگو رو با صدای بلند در همین جمله تمرین کن و بعد فقط یک جزء رو عوض کن؛ مثلاً فاعل یا زمان رو تغییر بده، نه همه‌چیز رو با هم. اگه با تغییر، ساختار دیگر درست به گوش نمی‌رسد، به قاعدهٔ بالا برگرد. تمرین پایانی: یک جملهٔ کوتاه از زندگی روزمره بساز که همین ساخت رو داشته باشه. حالا دوباره به خطِ ترانه برگرد و آن رو با معنیِ درست بخوان. جمع‌بندی: عبارت رو در بافت بفهم، الگویش رو دقیق نگه دار و در یک جملهٔ تازه به کار ببر.یک تمرینِ دقیق‌تر: عبارت رو یک بار در بافتِ همین ترانه معنی کن و بارِ دوم در یک موقعیتِ روزمره. ببین آیا معنی ثابت می‌ماند یا بافت آن رو تغییر می‌دهد؛ اگه مطمئن نیستی، ادعای کلی نکن و فقط همین کاربرد رو توضیح بده. این روش کمک می‌کند معنیِ ترانه رو بفهمی، نه اینکه برای همهٔ موقعیت‌ها یک قاعدهٔ بی‌استثنا بسازی. "
       },
       {
         "id": "v-3",
@@ -6771,7 +7014,7 @@
           "line-45",
           "line-46"
         ],
-        "noteFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند.",
+        "noteFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ اونا احساس و فضای ترانه رو می‌سازند.",
         "examples": [
           {
             "text": "To open up your eyes and still be dreaming",
@@ -6811,17 +7054,17 @@
               }
             ],
             "correctId": "o-1",
-            "explainFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند."
+            "explainFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ اونا احساس و فضای ترانه رو می‌سازند."
           },
           {
             "type": "truefalse",
             "questionFa": "آیا این تصویر به تم ترانه کمک می‌کند؟",
             "statement": "The image supports the song theme.",
             "answer": true,
-            "explainFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند."
+            "explainFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ اونا احساس و فضای ترانه رو می‌سازند."
           }
         ],
-        "scriptFa": "به تصویرِ این سطر گوش کن: «To open up your eyes and still be dreaming / Loving you is freedom, freedom, freedom». ترجمهٔ نزدیکش این است: «چشم‌هایت را باز کنی و همچنان رؤیا ببینی / دوست‌داشتنت آزادی است، آزادی، آزادی». نکتهٔ این بخش «تصویرسازی و حال‌وهوا» است. به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند. برای خواندن تصویر ادبی، اول معنای ظاهری واژه‌ها را بفهم؛ بعد از خودت بپرس این تصویر در همین بافت چه حسی می‌سازد و چرا خواننده آن را انتخاب کرده. این برداشت را به همان سطر و فضای ترانه محدود کن؛ استعاره همیشه یک معنیِ ثابت و یکسان در همهٔ آهنگ‌ها ندارد. وقتی چنین عبارتی را می‌شنوی، آن را فقط به فهرستِ معنیِ لغت‌ها تبدیل نکن. تصویرِ کامل و رابطه‌اش با جملهٔ قبل و بعد را نگه دار. اینجا دقت به بافت مهم‌تر از پیدا کردن یک معادلِ تک‌واژه‌ای است. برای دیدن کاربرد در جملهٔ مستقل، این مثال را هم بشنو: «To open up your eyes and still be dreaming» یعنی «به open بالا ـت چشم‌ها و still بودن رویا». حالا یک بار سطر را دوباره بخوان و دو چیز را جدا کن: چه چیزی واقعاً در تصویر دیده یا گفته می‌شود، و چه احساسی از آن می‌گیری؟ همین فرقِ «تصویر» و «برداشت» کمک می‌کند معنی را دقیق توضیح بدهی، بی‌آنکه چیزی را بیش از متن قطعی فرض کنی. در پایان، سطر را با همان حس و تکیهٔ طبیعی تکرار کن.یک تمرینِ دقیق‌تر: عبارت را یک بار در بافتِ همین ترانه معنی کن و بارِ دوم در یک موقعیتِ روزمره. ببین آیا معنی ثابت می‌ماند یا بافت آن را تغییر می‌دهد؛ اگر مطمئن نیستی، ادعای کلی نکن و فقط همین کاربرد را توضیح بده. این روش کمک می‌کند معنیِ ترانه را بفهمی، نه اینکه برای همهٔ موقعیت‌ها یک قاعدهٔ بی‌استثنا بسازی. "
+        "scriptFa": "به تصویرِ این سطر گوش کن: «To open up your eyes and still be dreaming / Loving you is freedom, freedom, freedom». ترجمهٔ نزدیکش این است: «چشم‌هایت رو باز کنی و همچنان رؤیا ببینی / دوست‌داشتنت آزادی است، آزادی، آزادی». نکتهٔ این بخش «تصویرسازی و حال‌وهوا» است. به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ اونا احساس و فضای ترانه رو می‌سازند. برای خواندن تصویر ادبی، اول معنای ظاهری واژه‌ها رو بفهم؛ بعد از خودت بپرس این تصویر در همین بافت چه حسی می‌سازد و چرا خواننده آن رو انتخاب کرده. این برداشت رو به همان سطر و فضای ترانه محدود کن؛ استعاره همیشه یک معنیِ ثابت و یکسان در همهٔ آهنگ‌ها ندارد. وقتی چنین عبارتی رو می‌شنوی، آن رو فقط به فهرستِ معنیِ لغت‌ها تبدیل نکن. تصویرِ کامل و رابطه‌اش با جملهٔ قبل و بعد رو نگه دار. اینجا دقت به بافت مهم‌تر از پیدا کردن یک معادلِ تک‌واژه‌ای است. برای دیدن کاربرد در جملهٔ مستقل، این مثال رو هم بشنو: «To open up your eyes and still be dreaming» یعنی «به open بالا ـت چشم‌ها و still بودن رویا». حالا یک بار سطر رو دوباره بخوان و دو چیز رو جدا کن: چه چیزی واقعاً در تصویر دیده یا گفته می‌شه، و چه احساسی از آن می‌گیری؟ همین فرقِ «تصویر» و «برداشت» کمک می‌کند معنی رو دقیق توضیح بدهی، بی‌آنکه چیزی رو بیش از متن قطعی فرض کنی. در پایان، سطر رو با همان حس و تکیهٔ طبیعی تکرار کن.یک تمرینِ دقیق‌تر: عبارت رو یک بار در بافتِ همین ترانه معنی کن و بارِ دوم در یک موقعیتِ روزمره. ببین آیا معنی ثابت می‌ماند یا بافت آن رو تغییر می‌دهد؛ اگه مطمئن نیستی، ادعای کلی نکن و فقط همین کاربرد رو توضیح بده. این روش کمک می‌کند معنیِ ترانه رو بفهمی، نه اینکه برای همهٔ موقعیت‌ها یک قاعدهٔ بی‌استثنا بسازی. "
       }
     ]
   },

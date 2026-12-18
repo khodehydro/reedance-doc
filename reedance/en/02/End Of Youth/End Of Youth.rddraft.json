@@ -29,13 +29,14 @@
     {
       "id": "line-1",
       "text": "I've been depressed since you left, tried to fill the hole with wine",
-      "translationFa": "از وقتی رفتی افسرده‌ام و سعی کردم خلأ را با شراب پُر کنم",
+      "translationFa": "از وقتی رفتی افسرده‌ام و سعی کردم خلأ رو با شراب پُر کنم",
       "translationEn": "I've been depressed since you left, tried to fill the hole with wine",
       "tokens": [
         {
           "surface": "I've",
           "translationFa": "i've",
-          "translationEn": "i've"
+          "translationEn": "i've",
+          "lexemeId": "en:i-ve"
         },
         {
           "surface": "been",
@@ -50,12 +51,14 @@
         {
           "surface": "since",
           "translationFa": "since",
-          "translationEn": "since"
+          "translationEn": "since",
+          "lexemeId": "en:since"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "left,",
@@ -65,12 +68,14 @@
         {
           "surface": "tried",
           "translationFa": "تلاش کردم",
-          "translationEn": "tried"
+          "translationEn": "tried",
+          "lexemeId": "en:tried"
         },
         {
           "surface": "to",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "fill",
@@ -80,7 +85,8 @@
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "hole",
@@ -90,7 +96,8 @@
         {
           "surface": "with",
           "translationFa": "با، به‌همراه",
-          "translationEn": "with"
+          "translationEn": "with",
+          "lexemeId": "en:with"
         },
         {
           "surface": "wine",
@@ -102,7 +109,7 @@
     {
       "id": "line-2",
       "text": "Stopped the drugs when she came, cleaned my act up overnight",
-      "translationFa": "وقتی او آمد مواد را کنار گذاشتم و یک‌شبه سر و سامان گرفتم",
+      "translationFa": "وقتی او آمد مواد رو کنار گذاشتم و یک‌شبه سر و سامان گرفتم",
       "translationEn": "Stopped the drugs when she came, cleaned my act up overnight",
       "tokens": [
         {
@@ -113,7 +120,8 @@
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "drugs",
@@ -123,12 +131,14 @@
         {
           "surface": "when",
           "translationFa": "وقتی که",
-          "translationEn": "when"
+          "translationEn": "when",
+          "lexemeId": "en:when"
         },
         {
           "surface": "she",
           "translationFa": "او (زن)",
-          "translationEn": "she"
+          "translationEn": "she",
+          "lexemeId": "en:she"
         },
         {
           "surface": "came,",
@@ -143,17 +153,20 @@
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "act",
           "translationFa": "act",
-          "translationEn": "act"
+          "translationEn": "act",
+          "lexemeId": "en:act"
         },
         {
           "surface": "up",
           "translationFa": "بالا / در ترکیب‌ها",
-          "translationEn": "up"
+          "translationEn": "up",
+          "lexemeId": "en:up"
         },
         {
           "surface": "overnight",
@@ -165,18 +178,20 @@
     {
       "id": "line-3",
       "text": "If you reach with no reply, I'll see you when I see you, man",
-      "translationFa": "اگر دست دراز کنی و پاسخی نگیری، هر وقت دیدمت می‌بینمت رفیق",
+      "translationFa": "اگه دست دراز کنی و پاسخی نگیری، هر وقت دیدمت می‌بینمت رفیق",
       "translationEn": "If you reach with no reply, I'll see you when I see you, man",
       "tokens": [
         {
           "surface": "If",
-          "translationFa": "اگر",
-          "translationEn": "if"
+          "translationFa": "اگه",
+          "translationEn": "if",
+          "lexemeId": "en:if"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "reach",
@@ -186,12 +201,14 @@
         {
           "surface": "with",
           "translationFa": "با، به‌همراه",
-          "translationEn": "with"
+          "translationEn": "with",
+          "lexemeId": "en:with"
         },
         {
           "surface": "no",
           "translationFa": "نه، هیچ",
-          "translationEn": "no"
+          "translationEn": "no",
+          "lexemeId": "en:no"
         },
         {
           "surface": "reply,",
@@ -206,55 +223,64 @@
         {
           "surface": "see",
           "translationFa": "دیدن",
-          "translationEn": "see"
+          "translationEn": "see",
+          "lexemeId": "en:see"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "when",
           "translationFa": "وقتی که",
-          "translationEn": "when"
+          "translationEn": "when",
+          "lexemeId": "en:when"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "see",
           "translationFa": "دیدن",
-          "translationEn": "see"
+          "translationEn": "see",
+          "lexemeId": "en:see"
         },
         {
           "surface": "you,",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "man",
           "translationFa": "man",
-          "translationEn": "man"
+          "translationEn": "man",
+          "lexemeId": "en:man"
         }
       ]
     },
     {
       "id": "line-4",
       "text": "You can't talk me through the fall if we don't know if I can land",
-      "translationFa": "نمی‌توانی در سقوط راهنمایی‌ام کنی، وقتی نمی‌دانیم می‌توانم فرود بیایم یا نه",
+      "translationFa": "نمی‌تونی در سقوط راهنمایی‌ام کنی، وقتی نمی‌دانیم می‌تونم فرود بیایم یا نه",
       "translationEn": "You can't talk me through the fall if we don't know if I can land",
       "tokens": [
         {
           "surface": "You",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "can't",
           "translationFa": "can't",
-          "translationEn": "can't"
+          "translationEn": "can't",
+          "lexemeId": "en:can-t"
         },
         {
           "surface": "talk",
@@ -264,7 +290,8 @@
         {
           "surface": "me",
           "translationFa": "مرا، به من",
-          "translationEn": "me"
+          "translationEn": "me",
+          "lexemeId": "en:me"
         },
         {
           "surface": "through",
@@ -274,7 +301,8 @@
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "fall",
@@ -283,38 +311,45 @@
         },
         {
           "surface": "if",
-          "translationFa": "اگر",
-          "translationEn": "if"
+          "translationFa": "اگه",
+          "translationEn": "if",
+          "lexemeId": "en:if"
         },
         {
           "surface": "we",
           "translationFa": "ما",
-          "translationEn": "we"
+          "translationEn": "we",
+          "lexemeId": "en:we"
         },
         {
           "surface": "don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "know",
           "translationFa": "دانستن",
-          "translationEn": "know"
+          "translationEn": "know",
+          "lexemeId": "en:know"
         },
         {
           "surface": "if",
-          "translationFa": "اگر",
-          "translationEn": "if"
+          "translationFa": "اگه",
+          "translationEn": "if",
+          "lexemeId": "en:if"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "can",
-          "translationFa": "می‌تواند، توانستن",
-          "translationEn": "can"
+          "translationFa": "می‌تونه، توانستن",
+          "translationEn": "can",
+          "lexemeId": "en:can"
         },
         {
           "surface": "land",
@@ -332,12 +367,14 @@
         {
           "surface": "Tried",
           "translationFa": "تلاش کردم",
-          "translationEn": "tried"
+          "translationEn": "tried",
+          "lexemeId": "en:tried"
         },
         {
           "surface": "to",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "grow,",
@@ -347,12 +384,14 @@
         {
           "surface": "but",
           "translationFa": "ولی، اما",
-          "translationEn": "but"
+          "translationEn": "but",
+          "lexemeId": "en:but"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "past,",
@@ -362,27 +401,32 @@
         {
           "surface": "it",
           "translationFa": "آن، این موضوع",
-          "translationEn": "it"
+          "translationEn": "it",
+          "lexemeId": "en:it"
         },
         {
           "surface": "tears",
           "translationFa": "اشک‌ها",
-          "translationEn": "tears"
+          "translationEn": "tears",
+          "lexemeId": "en:tears"
         },
         {
           "surface": "me",
           "translationFa": "مرا، به من",
-          "translationEn": "me"
+          "translationEn": "me",
+          "lexemeId": "en:me"
         },
         {
           "surface": "down",
           "translationFa": "پایین",
-          "translationEn": "down"
+          "translationEn": "down",
+          "lexemeId": "en:down"
         },
         {
           "surface": "to",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "size",
@@ -394,33 +438,38 @@
     {
       "id": "line-6",
       "text": "Tell the world how to process, but don't take the same advice",
-      "translationFa": "به دنیا می‌گویم چطور کنار بیاید، اما خودم همان نصیحت را نمی‌پذیرم",
+      "translationFa": "به دنیا می‌گم چطور کنار بیاید، اما خودم همان نصیحت رو نمی‌پذیرم",
       "translationEn": "Tell the world how to process, but don't take the same advice",
       "tokens": [
         {
           "surface": "Tell",
           "translationFa": "گفتن، خبر دادن",
-          "translationEn": "to tell"
+          "translationEn": "to tell",
+          "lexemeId": "en:tell"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "world",
           "translationFa": "دنیا، جهان",
-          "translationEn": "world"
+          "translationEn": "world",
+          "lexemeId": "en:world"
         },
         {
           "surface": "how",
           "translationFa": "چطور، چقدر",
-          "translationEn": "how"
+          "translationEn": "how",
+          "lexemeId": "en:how"
         },
         {
           "surface": "to",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "process,",
@@ -430,39 +479,45 @@
         {
           "surface": "but",
           "translationFa": "ولی، اما",
-          "translationEn": "but"
+          "translationEn": "but",
+          "lexemeId": "en:but"
         },
         {
           "surface": "don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "take",
           "translationFa": "گرفتن",
-          "translationEn": "take"
+          "translationEn": "take",
+          "lexemeId": "en:take"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "same",
           "translationFa": "یکسان، همان",
-          "translationEn": "same"
+          "translationEn": "same",
+          "lexemeId": "en:same"
         },
         {
           "surface": "advice",
           "translationFa": "advice",
-          "translationEn": "advice"
+          "translationEn": "advice",
+          "lexemeId": "en:advice"
         }
       ]
     },
     {
       "id": "line-7",
       "text": "Half remember what I say, then the morning's filled with fear",
-      "translationFa": "نیمی از حرف‌هایم را یادم می‌ماند؛ بعد صبح از ترس پُر می‌شود",
+      "translationFa": "نیمی از حرف‌هایم رو یادم می‌ماند؛ بعد صبح از ترس پُر می‌شه",
       "translationEn": "Half remember what I say, then the morning's filled with fear",
       "tokens": [
         {
@@ -478,12 +533,14 @@
         {
           "surface": "what",
           "translationFa": "چه، چی",
-          "translationEn": "what"
+          "translationEn": "what",
+          "lexemeId": "en:what"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "say,",
@@ -493,12 +550,14 @@
         {
           "surface": "then",
           "translationFa": "آن‌وقت، بعد",
-          "translationEn": "then"
+          "translationEn": "then",
+          "lexemeId": "en:then"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "morning's",
@@ -513,7 +572,8 @@
         {
           "surface": "with",
           "translationFa": "با، به‌همراه",
-          "translationEn": "with"
+          "translationEn": "with",
+          "lexemeId": "en:with"
         },
         {
           "surface": "fear",
@@ -525,23 +585,26 @@
     {
       "id": "line-8",
       "text": "Can't get a handle of my grief when every memory turns to tears",
-      "translationFa": "نمی‌توانم با سوگم کنار بیایم وقتی هر خاطره‌ای به اشک بدل می‌شود",
+      "translationFa": "نمی‌تونم با سوگم کنار بیایم وقتی هر خاطره‌ای به اشک بدل می‌شه",
       "translationEn": "Can't get a handle of my grief when every memory turns to tears",
       "tokens": [
         {
           "surface": "Can't",
           "translationFa": "can't",
-          "translationEn": "can't"
+          "translationEn": "can't",
+          "lexemeId": "en:can-t"
         },
         {
           "surface": "get",
           "translationFa": "get",
-          "translationEn": "get"
+          "translationEn": "get",
+          "lexemeId": "en:get"
         },
         {
           "surface": "a",
           "translationFa": "یک، حرف تعریف نکره",
-          "translationEn": "a (indefinite article)"
+          "translationEn": "a (indefinite article)",
+          "lexemeId": "en:a"
         },
         {
           "surface": "handle",
@@ -551,12 +614,14 @@
         {
           "surface": "of",
           "translationFa": "از، ـِ",
-          "translationEn": "of"
+          "translationEn": "of",
+          "lexemeId": "en:of"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "grief",
@@ -566,7 +631,8 @@
         {
           "surface": "when",
           "translationFa": "وقتی که",
-          "translationEn": "when"
+          "translationEn": "when",
+          "lexemeId": "en:when"
         },
         {
           "surface": "every",
@@ -576,7 +642,8 @@
         {
           "surface": "memory",
           "translationFa": "حافظه، خاطره",
-          "translationEn": "memory"
+          "translationEn": "memory",
+          "lexemeId": "en:memory"
         },
         {
           "surface": "turns",
@@ -586,12 +653,14 @@
         {
           "surface": "to",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "tears",
           "translationFa": "اشک‌ها",
-          "translationEn": "tears"
+          "translationEn": "tears",
+          "lexemeId": "en:tears"
         }
       ]
     },
@@ -614,47 +683,56 @@
         {
           "surface": "a",
           "translationFa": "یک، حرف تعریف نکره",
-          "translationEn": "a (indefinite article)"
+          "translationEn": "a (indefinite article)",
+          "lexemeId": "en:a"
         },
         {
           "surface": "long",
           "translationFa": "بلند",
-          "translationEn": "long"
+          "translationEn": "long",
+          "lexemeId": "en:long"
         },
         {
           "surface": "year",
           "translationFa": "year",
-          "translationEn": "year"
+          "translationEn": "year",
+          "lexemeId": "en:year"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "we're",
           "translationFa": "we're",
-          "translationEn": "we're"
+          "translationEn": "we're",
+          "lexemeId": "en:we-re"
         },
         {
           "surface": "not",
           "translationFa": "نه، نمی‌/ناـ",
-          "translationEn": "not"
+          "translationEn": "not",
+          "lexemeId": "en:not"
         },
         {
           "surface": "even",
           "translationFa": "even",
-          "translationEn": "even"
+          "translationEn": "even",
+          "lexemeId": "en:even"
         },
         {
           "surface": "halfway",
           "translationFa": "halfway",
-          "translationEn": "halfway"
+          "translationEn": "halfway",
+          "lexemeId": "en:halfway"
         },
         {
           "surface": "there",
           "translationFa": "آنجا، آن‌جا",
-          "translationEn": "there"
+          "translationEn": "there",
+          "lexemeId": "en:there"
         }
       ]
     },
@@ -672,12 +750,14 @@
         {
           "surface": "this",
           "translationFa": "این",
-          "translationEn": "this"
+          "translationEn": "this",
+          "lexemeId": "en:this"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "ending",
@@ -687,32 +767,38 @@
         {
           "surface": "of",
           "translationFa": "از، ـِ",
-          "translationEn": "of"
+          "translationEn": "of",
+          "lexemeId": "en:of"
         },
         {
           "surface": "our",
           "translationFa": "مال ما، ـِ ما",
-          "translationEn": "our"
+          "translationEn": "our",
+          "lexemeId": "en:our"
         },
         {
           "surface": "youth",
           "translationFa": "youth",
-          "translationEn": "youth"
+          "translationEn": "youth",
+          "lexemeId": "en:youth"
         },
         {
           "surface": "when",
           "translationFa": "وقتی که",
-          "translationEn": "when"
+          "translationEn": "when",
+          "lexemeId": "en:when"
         },
         {
           "surface": "pain",
           "translationFa": "pain",
-          "translationEn": "pain"
+          "translationEn": "pain",
+          "lexemeId": "en:pain"
         },
         {
           "surface": "starts",
           "translationFa": "starts",
-          "translationEn": "starts"
+          "translationEn": "starts",
+          "lexemeId": "en:starts"
         },
         {
           "surface": "taking",
@@ -722,60 +808,70 @@
         {
           "surface": "over?",
           "translationFa": "روی، تمام‌شده",
-          "translationEn": "over"
+          "translationEn": "over",
+          "lexemeId": "en:over"
         }
       ]
     },
     {
       "id": "line-11",
       "text": "I just don't know if I can ever just let it go",
-      "translationFa": "فقط نمی‌دانم اصلاً می‌توانم رهایش کنم یا نه",
+      "translationFa": "فقط نمی‌دانم اصلاً می‌تونم رهایش کنم یا نه",
       "translationEn": "I just don't know if I can ever just let it go",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "just",
           "translationFa": "just",
-          "translationEn": "just"
+          "translationEn": "just",
+          "lexemeId": "en:just"
         },
         {
           "surface": "don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "know",
           "translationFa": "دانستن",
-          "translationEn": "know"
+          "translationEn": "know",
+          "lexemeId": "en:know"
         },
         {
           "surface": "if",
-          "translationFa": "اگر",
-          "translationEn": "if"
+          "translationFa": "اگه",
+          "translationEn": "if",
+          "lexemeId": "en:if"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "can",
-          "translationFa": "می‌تواند، توانستن",
-          "translationEn": "can"
+          "translationFa": "می‌تونه، توانستن",
+          "translationEn": "can",
+          "lexemeId": "en:can"
         },
         {
           "surface": "ever",
           "translationFa": "ever",
-          "translationEn": "ever"
+          "translationEn": "ever",
+          "lexemeId": "en:ever"
         },
         {
           "surface": "just",
           "translationFa": "just",
-          "translationEn": "just"
+          "translationEn": "just",
+          "lexemeId": "en:just"
         },
         {
           "surface": "let",
@@ -785,7 +881,8 @@
         {
           "surface": "it",
           "translationFa": "آن، این موضوع",
-          "translationEn": "it"
+          "translationEn": "it",
+          "lexemeId": "en:it"
         },
         {
           "surface": "go",
@@ -803,27 +900,32 @@
         {
           "surface": "Everything's",
           "translationFa": "everything's",
-          "translationEn": "everything's"
+          "translationEn": "everything's",
+          "lexemeId": "en:everything-s"
         },
         {
           "surface": "falling",
           "translationFa": "falling",
-          "translationEn": "falling"
+          "translationEn": "falling",
+          "lexemeId": "en:falling"
         },
         {
           "surface": "apart,",
           "translationFa": "apart",
-          "translationEn": "apart"
+          "translationEn": "apart",
+          "lexemeId": "en:apart"
         },
         {
           "surface": "when",
           "translationFa": "وقتی که",
-          "translationEn": "when"
+          "translationEn": "when",
+          "lexemeId": "en:when"
         },
         {
           "surface": "love",
           "translationFa": "دوست داشتن",
-          "translationEn": "love"
+          "translationEn": "love",
+          "lexemeId": "en:love"
         },
         {
           "surface": "is",
@@ -833,7 +935,8 @@
         {
           "surface": "real,",
           "translationFa": "واقعی",
-          "translationEn": "real"
+          "translationEn": "real",
+          "lexemeId": "en:real"
         },
         {
           "surface": "there's",
@@ -843,30 +946,34 @@
         {
           "surface": "never",
           "translationFa": "هرگز",
-          "translationEn": "never"
+          "translationEn": "never",
+          "lexemeId": "en:never"
         },
         {
           "surface": "closure",
           "translationFa": "closure",
-          "translationEn": "closure"
+          "translationEn": "closure",
+          "lexemeId": "en:closure"
         }
       ]
     },
     {
       "id": "line-13",
       "text": "I guess it's all part of life, but I can't help but feel low",
-      "translationFa": "فکر کنم همه‌اش بخشی از زندگی است، اما نمی‌توانم جلوی اندوهم را بگیرم",
+      "translationFa": "فکر کنم همه‌اش بخشی از زندگی است، اما نمی‌تونم جلوی اندوهم رو بگیرم",
       "translationEn": "I guess it's all part of life, but I can't help but feel low",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "guess",
           "translationFa": "حدس زدن",
-          "translationEn": "guess"
+          "translationEn": "guess",
+          "lexemeId": "en:guess"
         },
         {
           "surface": "it's",
@@ -876,100 +983,118 @@
         {
           "surface": "all",
           "translationFa": "همه، تمام",
-          "translationEn": "all"
+          "translationEn": "all",
+          "lexemeId": "en:all"
         },
         {
           "surface": "part",
           "translationFa": "part",
-          "translationEn": "part"
+          "translationEn": "part",
+          "lexemeId": "en:part"
         },
         {
           "surface": "of",
           "translationFa": "از، ـِ",
-          "translationEn": "of"
+          "translationEn": "of",
+          "lexemeId": "en:of"
         },
         {
           "surface": "life,",
           "translationFa": "زندگی",
-          "translationEn": "life"
+          "translationEn": "life",
+          "lexemeId": "en:life"
         },
         {
           "surface": "but",
           "translationFa": "ولی، اما",
-          "translationEn": "but"
+          "translationEn": "but",
+          "lexemeId": "en:but"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "can't",
           "translationFa": "can't",
-          "translationEn": "can't"
+          "translationEn": "can't",
+          "lexemeId": "en:can-t"
         },
         {
           "surface": "help",
           "translationFa": "کمک کردن",
-          "translationEn": "help"
+          "translationEn": "help",
+          "lexemeId": "en:help"
         },
         {
           "surface": "but",
           "translationFa": "ولی، اما",
-          "translationEn": "but"
+          "translationEn": "but",
+          "lexemeId": "en:but"
         },
         {
           "surface": "feel",
           "translationFa": "احساس کردن",
-          "translationEn": "feel"
+          "translationEn": "feel",
+          "lexemeId": "en:feel"
         },
         {
           "surface": "low",
           "translationFa": "low",
-          "translationEn": "low"
+          "translationEn": "low",
+          "lexemeId": "en:low"
         }
       ]
     },
     {
       "id": "line-14",
       "text": "We spend our youth with arms and hearts wide open",
-      "translationFa": "جوانی‌مان را با آغوش و قلبی گشوده می‌گذرانیم",
+      "translationFa": "جوانی‌مان رو با آغوش و قلبی گشوده می‌گذرانیم",
       "translationEn": "We spend our youth with arms and hearts wide open",
       "tokens": [
         {
           "surface": "We",
           "translationFa": "ما",
-          "translationEn": "we"
+          "translationEn": "we",
+          "lexemeId": "en:we"
         },
         {
           "surface": "spend",
           "translationFa": "spend",
-          "translationEn": "spend"
+          "translationEn": "spend",
+          "lexemeId": "en:spend"
         },
         {
           "surface": "our",
           "translationFa": "مال ما، ـِ ما",
-          "translationEn": "our"
+          "translationEn": "our",
+          "lexemeId": "en:our"
         },
         {
           "surface": "youth",
           "translationFa": "youth",
-          "translationEn": "youth"
+          "translationEn": "youth",
+          "lexemeId": "en:youth"
         },
         {
           "surface": "with",
           "translationFa": "با، به‌همراه",
-          "translationEn": "with"
+          "translationEn": "with",
+          "lexemeId": "en:with"
         },
         {
           "surface": "arms",
           "translationFa": "بازوها",
-          "translationEn": "arms"
+          "translationEn": "arms",
+          "lexemeId": "en:arms"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "hearts",
@@ -979,12 +1104,14 @@
         {
           "surface": "wide",
           "translationFa": "wide",
-          "translationEn": "wide"
+          "translationEn": "wide",
+          "lexemeId": "en:wide"
         },
         {
           "surface": "open",
           "translationFa": "open",
-          "translationEn": "open"
+          "translationEn": "open",
+          "lexemeId": "en:open"
         }
       ]
     },
@@ -997,22 +1124,26 @@
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "then",
           "translationFa": "آن‌وقت، بعد",
-          "translationEn": "then"
+          "translationEn": "then",
+          "lexemeId": "en:then"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "dark",
           "translationFa": "تاریکی",
-          "translationEn": "dark"
+          "translationEn": "dark",
+          "lexemeId": "en:dark"
         },
         {
           "surface": "gets",
@@ -1022,12 +1153,14 @@
         {
           "surface": "in",
           "translationFa": "در، داخل",
-          "translationEn": "in"
+          "translationEn": "in",
+          "lexemeId": "en:in"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "that's",
@@ -1037,22 +1170,26 @@
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "end",
           "translationFa": "end",
-          "translationEn": "end"
+          "translationEn": "end",
+          "lexemeId": "en:end"
         },
         {
           "surface": "of",
           "translationFa": "از، ـِ",
-          "translationEn": "of"
+          "translationEn": "of",
+          "lexemeId": "en:of"
         },
         {
           "surface": "youth",
           "translationFa": "youth",
-          "translationEn": "youth"
+          "translationEn": "youth",
+          "lexemeId": "en:youth"
         }
       ]
     },
@@ -1065,7 +1202,8 @@
         {
           "surface": "I've",
           "translationFa": "i've",
-          "translationEn": "i've"
+          "translationEn": "i've",
+          "lexemeId": "en:i-ve"
         },
         {
           "surface": "been",
@@ -1080,12 +1218,14 @@
         {
           "surface": "since",
           "translationFa": "since",
-          "translationEn": "since"
+          "translationEn": "since",
+          "lexemeId": "en:since"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "teens,",
@@ -1095,7 +1235,8 @@
         {
           "surface": "but",
           "translationFa": "ولی، اما",
-          "translationEn": "but"
+          "translationEn": "but",
+          "lexemeId": "en:but"
         },
         {
           "surface": "pretend",
@@ -1110,12 +1251,14 @@
         {
           "surface": "all",
           "translationFa": "همه، تمام",
-          "translationEn": "all"
+          "translationEn": "all",
+          "lexemeId": "en:all"
         },
         {
           "surface": "alright",
           "translationFa": "خوب",
-          "translationEn": "alright"
+          "translationEn": "alright",
+          "lexemeId": "en:alright"
         }
       ]
     },
@@ -1128,12 +1271,14 @@
         {
           "surface": "All",
           "translationFa": "همه، تمام",
-          "translationEn": "all"
+          "translationEn": "all",
+          "lexemeId": "en:all"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "ups",
@@ -1143,12 +1288,14 @@
         {
           "surface": "led",
           "translationFa": "led",
-          "translationEn": "led"
+          "translationEn": "led",
+          "lexemeId": "en:led"
         },
         {
           "surface": "to",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "falls",
@@ -1158,17 +1305,20 @@
         {
           "surface": "that",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "led",
           "translationFa": "led",
-          "translationEn": "led"
+          "translationEn": "led",
+          "lexemeId": "en:led"
         },
         {
           "surface": "to",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "trying",
@@ -1178,22 +1328,26 @@
         {
           "surface": "to",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "end",
           "translationFa": "end",
-          "translationEn": "end"
+          "translationEn": "end",
+          "lexemeId": "en:end"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "life",
           "translationFa": "زندگی",
-          "translationEn": "life"
+          "translationEn": "life",
+          "lexemeId": "en:life"
         }
       ]
     },
@@ -1206,12 +1360,14 @@
         {
           "surface": "Just",
           "translationFa": "just",
-          "translationEn": "just"
+          "translationEn": "just",
+          "lexemeId": "en:just"
         },
         {
           "surface": "a",
           "translationFa": "یک، حرف تعریف نکره",
-          "translationEn": "a (indefinite article)"
+          "translationEn": "a (indefinite article)",
+          "lexemeId": "en:a"
         },
         {
           "surface": "boy",
@@ -1221,12 +1377,14 @@
         {
           "surface": "at",
           "translationFa": "در (نقطه/زمان)",
-          "translationEn": "at"
+          "translationEn": "at",
+          "lexemeId": "en:at"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "start,",
@@ -1235,8 +1393,9 @@
         },
         {
           "surface": "they",
-          "translationFa": "آن‌ها",
-          "translationEn": "they"
+          "translationFa": "اونا",
+          "translationEn": "they",
+          "lexemeId": "en:they"
         },
         {
           "surface": "lent",
@@ -1246,7 +1405,8 @@
         {
           "surface": "on",
           "translationFa": "روی، بر",
-          "translationEn": "on"
+          "translationEn": "on",
+          "lexemeId": "en:on"
         },
         {
           "surface": "like",
@@ -1256,30 +1416,34 @@
         {
           "surface": "a",
           "translationFa": "یک، حرف تعریف نکره",
-          "translationEn": "a (indefinite article)"
+          "translationEn": "a (indefinite article)",
+          "lexemeId": "en:a"
         },
         {
           "surface": "man",
           "translationFa": "man",
-          "translationEn": "man"
+          "translationEn": "man",
+          "lexemeId": "en:man"
         }
       ]
     },
     {
       "id": "line-19",
       "text": "You were meant to be my friend and not to take all that you can",
-      "translationFa": "قرار بود دوستم باشی، نه اینکه هرچه می‌توانی از من بگیری",
+      "translationFa": "قرار بود دوستم باشی، نه اینکه هرچه می‌تونی از من بگیری",
       "translationEn": "You were meant to be my friend and not to take all that you can",
       "tokens": [
         {
           "surface": "You",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "were",
           "translationFa": "بودند؛ بودی",
-          "translationEn": "be (past)"
+          "translationEn": "be (past)",
+          "lexemeId": "en:we-re"
         },
         {
           "surface": "meant",
@@ -1289,69 +1453,81 @@
         {
           "surface": "to",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "be",
           "translationFa": "بودن، شدن",
-          "translationEn": "to be"
+          "translationEn": "to be",
+          "lexemeId": "en:be"
         },
         {
           "surface": "my",
           "translationFa": "مال من، ـِ من",
-          "translationEn": "my"
+          "translationEn": "my",
+          "lexemeId": "en:my"
         },
         {
           "surface": "friend",
           "translationFa": "دوست",
-          "translationEn": "friend"
+          "translationEn": "friend",
+          "lexemeId": "en:friend"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "not",
           "translationFa": "نه، نمی‌/ناـ",
-          "translationEn": "not"
+          "translationEn": "not",
+          "lexemeId": "en:not"
         },
         {
           "surface": "to",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "take",
           "translationFa": "گرفتن",
-          "translationEn": "take"
+          "translationEn": "take",
+          "lexemeId": "en:take"
         },
         {
           "surface": "all",
           "translationFa": "همه، تمام",
-          "translationEn": "all"
+          "translationEn": "all",
+          "lexemeId": "en:all"
         },
         {
           "surface": "that",
           "translationFa": "آن / که",
-          "translationEn": "that"
+          "translationEn": "that",
+          "lexemeId": "en:that"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "can",
-          "translationFa": "می‌تواند، توانستن",
-          "translationEn": "can"
+          "translationFa": "می‌تونه، توانستن",
+          "translationEn": "can",
+          "lexemeId": "en:can"
         }
       ]
     },
     {
       "id": "line-20",
       "text": "Disengage to create, try to reinvent the wheel",
-      "translationFa": "از همه‌چیز فاصله بگیر تا خلق کنی؛ سعی کن چرخ را از نو اختراع کنی",
+      "translationFa": "از همه‌چیز فاصله بگیر تا خلق کنی؛ سعی کن چرخ رو از نو اختراع کنی",
       "translationEn": "Disengage to create, try to reinvent the wheel",
       "tokens": [
         {
@@ -1362,7 +1538,8 @@
         {
           "surface": "to",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "create,",
@@ -1377,7 +1554,8 @@
         {
           "surface": "to",
           "translationFa": "به، برای (نشانهٔ مصدر)",
-          "translationEn": "to; infinitive marker"
+          "translationEn": "to; infinitive marker",
+          "lexemeId": "en:to"
         },
         {
           "surface": "reinvent",
@@ -1387,7 +1565,8 @@
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "wheel",
@@ -1399,33 +1578,38 @@
     {
       "id": "line-21",
       "text": "No one knows what they want, so I just give you what I feel",
-      "translationFa": "هیچ‌کس نمی‌داند چه می‌خواهد، پس فقط احساسم را به تو می‌دهم",
+      "translationFa": "هیچ‌کس نمی‌داند چه می‌خواد، پس فقط احساسم رو به تو می‌دهم",
       "translationEn": "No one knows what they want, so I just give you what I feel",
       "tokens": [
         {
           "surface": "No",
           "translationFa": "نه، هیچ",
-          "translationEn": "no"
+          "translationEn": "no",
+          "lexemeId": "en:no"
         },
         {
           "surface": "one",
           "translationFa": "یک (عدد)",
-          "translationEn": "one"
+          "translationEn": "one",
+          "lexemeId": "en:one"
         },
         {
           "surface": "knows",
           "translationFa": "دانستن",
-          "translationEn": "know"
+          "translationEn": "know",
+          "lexemeId": "en:know"
         },
         {
           "surface": "what",
           "translationFa": "چه، چی",
-          "translationEn": "what"
+          "translationEn": "what",
+          "lexemeId": "en:what"
         },
         {
           "surface": "they",
-          "translationFa": "آن‌ها",
-          "translationEn": "they"
+          "translationFa": "اونا",
+          "translationEn": "they",
+          "lexemeId": "en:they"
         },
         {
           "surface": "want,",
@@ -1435,17 +1619,20 @@
         {
           "surface": "so",
           "translationFa": "این‌قدر، پس",
-          "translationEn": "so"
+          "translationEn": "so",
+          "lexemeId": "en:so"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "just",
           "translationFa": "just",
-          "translationEn": "just"
+          "translationEn": "just",
+          "lexemeId": "en:just"
         },
         {
           "surface": "give",
@@ -1455,40 +1642,46 @@
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "what",
           "translationFa": "چه، چی",
-          "translationEn": "what"
+          "translationEn": "what",
+          "lexemeId": "en:what"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "feel",
           "translationFa": "احساس کردن",
-          "translationEn": "feel"
+          "translationEn": "feel",
+          "lexemeId": "en:feel"
         }
       ]
     },
     {
       "id": "line-22",
       "text": "If I slip and get high, I know the low is always near",
-      "translationFa": "اگر بلغزم و نشئه شوم، می‌دانم افتِ بعدش همیشه نزدیک است",
+      "translationFa": "اگه بلغزم و نشئه شوم، می‌دونم افتِ بعدش همیشه نزدیک است",
       "translationEn": "If I slip and get high, I know the low is always near",
       "tokens": [
         {
           "surface": "If",
-          "translationFa": "اگر",
-          "translationEn": "if"
+          "translationFa": "اگه",
+          "translationEn": "if",
+          "lexemeId": "en:if"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "slip",
@@ -1498,12 +1691,14 @@
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "get",
           "translationFa": "get",
-          "translationEn": "get"
+          "translationEn": "get",
+          "lexemeId": "en:get"
         },
         {
           "surface": "high,",
@@ -1513,22 +1708,26 @@
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "know",
           "translationFa": "دانستن",
-          "translationEn": "know"
+          "translationEn": "know",
+          "lexemeId": "en:know"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "low",
           "translationFa": "low",
-          "translationEn": "low"
+          "translationEn": "low",
+          "lexemeId": "en:low"
         },
         {
           "surface": "is",
@@ -1538,7 +1737,8 @@
         {
           "surface": "always",
           "translationFa": "همیشه",
-          "translationEn": "always"
+          "translationEn": "always",
+          "lexemeId": "en:always"
         },
         {
           "surface": "near",
@@ -1550,68 +1750,80 @@
     {
       "id": "line-23",
       "text": "When I'm down, I never see you, when I'm up, you all appear",
-      "translationFa": "وقتی حالم بد است نمی‌بینمتان؛ وقتی خوبم، همه پیدایتان می‌شود",
+      "translationFa": "وقتی حالم بد است نمی‌بینمتان؛ وقتی خوبم، همه پیدایتان می‌شه",
       "translationEn": "When I'm down, I never see you, when I'm up, you all appear",
       "tokens": [
         {
           "surface": "When",
           "translationFa": "وقتی که",
-          "translationEn": "when"
+          "translationEn": "when",
+          "lexemeId": "en:when"
         },
         {
           "surface": "I'm",
           "translationFa": "i'm",
-          "translationEn": "i'm"
+          "translationEn": "i'm",
+          "lexemeId": "en:i-m"
         },
         {
           "surface": "down,",
           "translationFa": "پایین",
-          "translationEn": "down"
+          "translationEn": "down",
+          "lexemeId": "en:down"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "never",
           "translationFa": "هرگز",
-          "translationEn": "never"
+          "translationEn": "never",
+          "lexemeId": "en:never"
         },
         {
           "surface": "see",
           "translationFa": "دیدن",
-          "translationEn": "see"
+          "translationEn": "see",
+          "lexemeId": "en:see"
         },
         {
           "surface": "you,",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "when",
           "translationFa": "وقتی که",
-          "translationEn": "when"
+          "translationEn": "when",
+          "lexemeId": "en:when"
         },
         {
           "surface": "I'm",
           "translationFa": "i'm",
-          "translationEn": "i'm"
+          "translationEn": "i'm",
+          "lexemeId": "en:i-m"
         },
         {
           "surface": "up,",
           "translationFa": "بالا / در ترکیب‌ها",
-          "translationEn": "up"
+          "translationEn": "up",
+          "lexemeId": "en:up"
         },
         {
           "surface": "you",
           "translationFa": "تو، شما",
-          "translationEn": "you"
+          "translationEn": "you",
+          "lexemeId": "en:you"
         },
         {
           "surface": "all",
           "translationFa": "همه، تمام",
-          "translationEn": "all"
+          "translationEn": "all",
+          "lexemeId": "en:all"
         },
         {
           "surface": "appear",
@@ -1639,47 +1851,56 @@
         {
           "surface": "a",
           "translationFa": "یک، حرف تعریف نکره",
-          "translationEn": "a (indefinite article)"
+          "translationEn": "a (indefinite article)",
+          "lexemeId": "en:a"
         },
         {
           "surface": "long",
           "translationFa": "بلند",
-          "translationEn": "long"
+          "translationEn": "long",
+          "lexemeId": "en:long"
         },
         {
           "surface": "year",
           "translationFa": "year",
-          "translationEn": "year"
+          "translationEn": "year",
+          "lexemeId": "en:year"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "we're",
           "translationFa": "we're",
-          "translationEn": "we're"
+          "translationEn": "we're",
+          "lexemeId": "en:we-re"
         },
         {
           "surface": "not",
           "translationFa": "نه، نمی‌/ناـ",
-          "translationEn": "not"
+          "translationEn": "not",
+          "lexemeId": "en:not"
         },
         {
           "surface": "even",
           "translationFa": "even",
-          "translationEn": "even"
+          "translationEn": "even",
+          "lexemeId": "en:even"
         },
         {
           "surface": "halfway",
           "translationFa": "halfway",
-          "translationEn": "halfway"
+          "translationEn": "halfway",
+          "lexemeId": "en:halfway"
         },
         {
           "surface": "there",
           "translationFa": "آنجا، آن‌جا",
-          "translationEn": "there"
+          "translationEn": "there",
+          "lexemeId": "en:there"
         }
       ]
     },
@@ -1697,12 +1918,14 @@
         {
           "surface": "this",
           "translationFa": "این",
-          "translationEn": "this"
+          "translationEn": "this",
+          "lexemeId": "en:this"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "ending",
@@ -1712,32 +1935,38 @@
         {
           "surface": "of",
           "translationFa": "از، ـِ",
-          "translationEn": "of"
+          "translationEn": "of",
+          "lexemeId": "en:of"
         },
         {
           "surface": "our",
           "translationFa": "مال ما، ـِ ما",
-          "translationEn": "our"
+          "translationEn": "our",
+          "lexemeId": "en:our"
         },
         {
           "surface": "youth",
           "translationFa": "youth",
-          "translationEn": "youth"
+          "translationEn": "youth",
+          "lexemeId": "en:youth"
         },
         {
           "surface": "when",
           "translationFa": "وقتی که",
-          "translationEn": "when"
+          "translationEn": "when",
+          "lexemeId": "en:when"
         },
         {
           "surface": "pain",
           "translationFa": "pain",
-          "translationEn": "pain"
+          "translationEn": "pain",
+          "lexemeId": "en:pain"
         },
         {
           "surface": "starts",
           "translationFa": "starts",
-          "translationEn": "starts"
+          "translationEn": "starts",
+          "lexemeId": "en:starts"
         },
         {
           "surface": "taking",
@@ -1747,60 +1976,70 @@
         {
           "surface": "over?",
           "translationFa": "روی، تمام‌شده",
-          "translationEn": "over"
+          "translationEn": "over",
+          "lexemeId": "en:over"
         }
       ]
     },
     {
       "id": "line-26",
       "text": "I just don't know if I can ever just let it go",
-      "translationFa": "فقط نمی‌دانم اصلاً می‌توانم رهایش کنم یا نه",
+      "translationFa": "فقط نمی‌دانم اصلاً می‌تونم رهایش کنم یا نه",
       "translationEn": "I just don't know if I can ever just let it go",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "just",
           "translationFa": "just",
-          "translationEn": "just"
+          "translationEn": "just",
+          "lexemeId": "en:just"
         },
         {
           "surface": "don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "know",
           "translationFa": "دانستن",
-          "translationEn": "know"
+          "translationEn": "know",
+          "lexemeId": "en:know"
         },
         {
           "surface": "if",
-          "translationFa": "اگر",
-          "translationEn": "if"
+          "translationFa": "اگه",
+          "translationEn": "if",
+          "lexemeId": "en:if"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "can",
-          "translationFa": "می‌تواند، توانستن",
-          "translationEn": "can"
+          "translationFa": "می‌تونه، توانستن",
+          "translationEn": "can",
+          "lexemeId": "en:can"
         },
         {
           "surface": "ever",
           "translationFa": "ever",
-          "translationEn": "ever"
+          "translationEn": "ever",
+          "lexemeId": "en:ever"
         },
         {
           "surface": "just",
           "translationFa": "just",
-          "translationEn": "just"
+          "translationEn": "just",
+          "lexemeId": "en:just"
         },
         {
           "surface": "let",
@@ -1810,7 +2049,8 @@
         {
           "surface": "it",
           "translationFa": "آن، این موضوع",
-          "translationEn": "it"
+          "translationEn": "it",
+          "lexemeId": "en:it"
         },
         {
           "surface": "go",
@@ -1828,27 +2068,32 @@
         {
           "surface": "Everything's",
           "translationFa": "everything's",
-          "translationEn": "everything's"
+          "translationEn": "everything's",
+          "lexemeId": "en:everything-s"
         },
         {
           "surface": "falling",
           "translationFa": "falling",
-          "translationEn": "falling"
+          "translationEn": "falling",
+          "lexemeId": "en:falling"
         },
         {
           "surface": "apart,",
           "translationFa": "apart",
-          "translationEn": "apart"
+          "translationEn": "apart",
+          "lexemeId": "en:apart"
         },
         {
           "surface": "when",
           "translationFa": "وقتی که",
-          "translationEn": "when"
+          "translationEn": "when",
+          "lexemeId": "en:when"
         },
         {
           "surface": "love",
           "translationFa": "دوست داشتن",
-          "translationEn": "love"
+          "translationEn": "love",
+          "lexemeId": "en:love"
         },
         {
           "surface": "is",
@@ -1858,7 +2103,8 @@
         {
           "surface": "real,",
           "translationFa": "واقعی",
-          "translationEn": "real"
+          "translationEn": "real",
+          "lexemeId": "en:real"
         },
         {
           "surface": "there's",
@@ -1868,30 +2114,34 @@
         {
           "surface": "never",
           "translationFa": "هرگز",
-          "translationEn": "never"
+          "translationEn": "never",
+          "lexemeId": "en:never"
         },
         {
           "surface": "closure",
           "translationFa": "closure",
-          "translationEn": "closure"
+          "translationEn": "closure",
+          "lexemeId": "en:closure"
         }
       ]
     },
     {
       "id": "line-28",
       "text": "I guess it's all part of life, but I can't help but feel low",
-      "translationFa": "فکر کنم همه‌اش بخشی از زندگی است، اما نمی‌توانم جلوی اندوهم را بگیرم",
+      "translationFa": "فکر کنم همه‌اش بخشی از زندگی است، اما نمی‌تونم جلوی اندوهم رو بگیرم",
       "translationEn": "I guess it's all part of life, but I can't help but feel low",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "guess",
           "translationFa": "حدس زدن",
-          "translationEn": "guess"
+          "translationEn": "guess",
+          "lexemeId": "en:guess"
         },
         {
           "surface": "it's",
@@ -1901,100 +2151,118 @@
         {
           "surface": "all",
           "translationFa": "همه، تمام",
-          "translationEn": "all"
+          "translationEn": "all",
+          "lexemeId": "en:all"
         },
         {
           "surface": "part",
           "translationFa": "part",
-          "translationEn": "part"
+          "translationEn": "part",
+          "lexemeId": "en:part"
         },
         {
           "surface": "of",
           "translationFa": "از، ـِ",
-          "translationEn": "of"
+          "translationEn": "of",
+          "lexemeId": "en:of"
         },
         {
           "surface": "life,",
           "translationFa": "زندگی",
-          "translationEn": "life"
+          "translationEn": "life",
+          "lexemeId": "en:life"
         },
         {
           "surface": "but",
           "translationFa": "ولی، اما",
-          "translationEn": "but"
+          "translationEn": "but",
+          "lexemeId": "en:but"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "can't",
           "translationFa": "can't",
-          "translationEn": "can't"
+          "translationEn": "can't",
+          "lexemeId": "en:can-t"
         },
         {
           "surface": "help",
           "translationFa": "کمک کردن",
-          "translationEn": "help"
+          "translationEn": "help",
+          "lexemeId": "en:help"
         },
         {
           "surface": "but",
           "translationFa": "ولی، اما",
-          "translationEn": "but"
+          "translationEn": "but",
+          "lexemeId": "en:but"
         },
         {
           "surface": "feel",
           "translationFa": "احساس کردن",
-          "translationEn": "feel"
+          "translationEn": "feel",
+          "lexemeId": "en:feel"
         },
         {
           "surface": "low",
           "translationFa": "low",
-          "translationEn": "low"
+          "translationEn": "low",
+          "lexemeId": "en:low"
         }
       ]
     },
     {
       "id": "line-29",
       "text": "We spend our youth with arms and hearts wide open",
-      "translationFa": "جوانی‌مان را با آغوش و قلبی گشوده می‌گذرانیم",
+      "translationFa": "جوانی‌مان رو با آغوش و قلبی گشوده می‌گذرانیم",
       "translationEn": "We spend our youth with arms and hearts wide open",
       "tokens": [
         {
           "surface": "We",
           "translationFa": "ما",
-          "translationEn": "we"
+          "translationEn": "we",
+          "lexemeId": "en:we"
         },
         {
           "surface": "spend",
           "translationFa": "spend",
-          "translationEn": "spend"
+          "translationEn": "spend",
+          "lexemeId": "en:spend"
         },
         {
           "surface": "our",
           "translationFa": "مال ما، ـِ ما",
-          "translationEn": "our"
+          "translationEn": "our",
+          "lexemeId": "en:our"
         },
         {
           "surface": "youth",
           "translationFa": "youth",
-          "translationEn": "youth"
+          "translationEn": "youth",
+          "lexemeId": "en:youth"
         },
         {
           "surface": "with",
           "translationFa": "با، به‌همراه",
-          "translationEn": "with"
+          "translationEn": "with",
+          "lexemeId": "en:with"
         },
         {
           "surface": "arms",
           "translationFa": "بازوها",
-          "translationEn": "arms"
+          "translationEn": "arms",
+          "lexemeId": "en:arms"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "hearts",
@@ -2004,12 +2272,14 @@
         {
           "surface": "wide",
           "translationFa": "wide",
-          "translationEn": "wide"
+          "translationEn": "wide",
+          "lexemeId": "en:wide"
         },
         {
           "surface": "open",
           "translationFa": "open",
-          "translationEn": "open"
+          "translationEn": "open",
+          "lexemeId": "en:open"
         }
       ]
     },
@@ -2022,22 +2292,26 @@
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "then",
           "translationFa": "آن‌وقت، بعد",
-          "translationEn": "then"
+          "translationEn": "then",
+          "lexemeId": "en:then"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "dark",
           "translationFa": "تاریکی",
-          "translationEn": "dark"
+          "translationEn": "dark",
+          "lexemeId": "en:dark"
         },
         {
           "surface": "gets",
@@ -2047,12 +2321,14 @@
         {
           "surface": "in",
           "translationFa": "در، داخل",
-          "translationEn": "in"
+          "translationEn": "in",
+          "lexemeId": "en:in"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "that's",
@@ -2062,22 +2338,26 @@
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "end",
           "translationFa": "end",
-          "translationEn": "end"
+          "translationEn": "end",
+          "lexemeId": "en:end"
         },
         {
           "surface": "of",
           "translationFa": "از، ـِ",
-          "translationEn": "of"
+          "translationEn": "of",
+          "lexemeId": "en:of"
         },
         {
           "surface": "youth",
           "translationFa": "youth",
-          "translationEn": "youth"
+          "translationEn": "youth",
+          "lexemeId": "en:youth"
         }
       ]
     },
@@ -2090,12 +2370,14 @@
         {
           "surface": "Ooh,",
           "translationFa": "ooh",
-          "translationEn": "ooh"
+          "translationEn": "ooh",
+          "lexemeId": "en:ooh"
         },
         {
           "surface": "ooh",
           "translationFa": "ooh",
-          "translationEn": "ooh"
+          "translationEn": "ooh",
+          "lexemeId": "en:ooh"
         }
       ]
     },
@@ -2108,12 +2390,14 @@
         {
           "surface": "Ooh,",
           "translationFa": "ooh",
-          "translationEn": "ooh"
+          "translationEn": "ooh",
+          "lexemeId": "en:ooh"
         },
         {
           "surface": "ooh",
           "translationFa": "ooh",
-          "translationEn": "ooh"
+          "translationEn": "ooh",
+          "lexemeId": "en:ooh"
         }
       ]
     },
@@ -2136,47 +2420,56 @@
         {
           "surface": "a",
           "translationFa": "یک، حرف تعریف نکره",
-          "translationEn": "a (indefinite article)"
+          "translationEn": "a (indefinite article)",
+          "lexemeId": "en:a"
         },
         {
           "surface": "long",
           "translationFa": "بلند",
-          "translationEn": "long"
+          "translationEn": "long",
+          "lexemeId": "en:long"
         },
         {
           "surface": "year",
           "translationFa": "year",
-          "translationEn": "year"
+          "translationEn": "year",
+          "lexemeId": "en:year"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "we're",
           "translationFa": "we're",
-          "translationEn": "we're"
+          "translationEn": "we're",
+          "lexemeId": "en:we-re"
         },
         {
           "surface": "not",
           "translationFa": "نه، نمی‌/ناـ",
-          "translationEn": "not"
+          "translationEn": "not",
+          "lexemeId": "en:not"
         },
         {
           "surface": "even",
           "translationFa": "even",
-          "translationEn": "even"
+          "translationEn": "even",
+          "lexemeId": "en:even"
         },
         {
           "surface": "halfway",
           "translationFa": "halfway",
-          "translationEn": "halfway"
+          "translationEn": "halfway",
+          "lexemeId": "en:halfway"
         },
         {
           "surface": "there",
           "translationFa": "آنجا، آن‌جا",
-          "translationEn": "there"
+          "translationEn": "there",
+          "lexemeId": "en:there"
         }
       ]
     },
@@ -2194,12 +2487,14 @@
         {
           "surface": "this",
           "translationFa": "این",
-          "translationEn": "this"
+          "translationEn": "this",
+          "lexemeId": "en:this"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "ending",
@@ -2209,32 +2504,38 @@
         {
           "surface": "of",
           "translationFa": "از، ـِ",
-          "translationEn": "of"
+          "translationEn": "of",
+          "lexemeId": "en:of"
         },
         {
           "surface": "our",
           "translationFa": "مال ما، ـِ ما",
-          "translationEn": "our"
+          "translationEn": "our",
+          "lexemeId": "en:our"
         },
         {
           "surface": "youth",
           "translationFa": "youth",
-          "translationEn": "youth"
+          "translationEn": "youth",
+          "lexemeId": "en:youth"
         },
         {
           "surface": "when",
           "translationFa": "وقتی که",
-          "translationEn": "when"
+          "translationEn": "when",
+          "lexemeId": "en:when"
         },
         {
           "surface": "pain",
           "translationFa": "pain",
-          "translationEn": "pain"
+          "translationEn": "pain",
+          "lexemeId": "en:pain"
         },
         {
           "surface": "starts",
           "translationFa": "starts",
-          "translationEn": "starts"
+          "translationEn": "starts",
+          "lexemeId": "en:starts"
         },
         {
           "surface": "taking",
@@ -2244,60 +2545,70 @@
         {
           "surface": "over?",
           "translationFa": "روی، تمام‌شده",
-          "translationEn": "over"
+          "translationEn": "over",
+          "lexemeId": "en:over"
         }
       ]
     },
     {
       "id": "line-35",
       "text": "I just don't know if I can ever just let it go",
-      "translationFa": "فقط نمی‌دانم اصلاً می‌توانم رهایش کنم یا نه",
+      "translationFa": "فقط نمی‌دانم اصلاً می‌تونم رهایش کنم یا نه",
       "translationEn": "I just don't know if I can ever just let it go",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "just",
           "translationFa": "just",
-          "translationEn": "just"
+          "translationEn": "just",
+          "lexemeId": "en:just"
         },
         {
           "surface": "don't",
           "translationFa": "don't",
-          "translationEn": "don't"
+          "translationEn": "don't",
+          "lexemeId": "en:don-t"
         },
         {
           "surface": "know",
           "translationFa": "دانستن",
-          "translationEn": "know"
+          "translationEn": "know",
+          "lexemeId": "en:know"
         },
         {
           "surface": "if",
-          "translationFa": "اگر",
-          "translationEn": "if"
+          "translationFa": "اگه",
+          "translationEn": "if",
+          "lexemeId": "en:if"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "can",
-          "translationFa": "می‌تواند، توانستن",
-          "translationEn": "can"
+          "translationFa": "می‌تونه، توانستن",
+          "translationEn": "can",
+          "lexemeId": "en:can"
         },
         {
           "surface": "ever",
           "translationFa": "ever",
-          "translationEn": "ever"
+          "translationEn": "ever",
+          "lexemeId": "en:ever"
         },
         {
           "surface": "just",
           "translationFa": "just",
-          "translationEn": "just"
+          "translationEn": "just",
+          "lexemeId": "en:just"
         },
         {
           "surface": "let",
@@ -2307,7 +2618,8 @@
         {
           "surface": "it",
           "translationFa": "آن، این موضوع",
-          "translationEn": "it"
+          "translationEn": "it",
+          "lexemeId": "en:it"
         },
         {
           "surface": "go",
@@ -2325,27 +2637,32 @@
         {
           "surface": "Everything's",
           "translationFa": "everything's",
-          "translationEn": "everything's"
+          "translationEn": "everything's",
+          "lexemeId": "en:everything-s"
         },
         {
           "surface": "falling",
           "translationFa": "falling",
-          "translationEn": "falling"
+          "translationEn": "falling",
+          "lexemeId": "en:falling"
         },
         {
           "surface": "apart,",
           "translationFa": "apart",
-          "translationEn": "apart"
+          "translationEn": "apart",
+          "lexemeId": "en:apart"
         },
         {
           "surface": "when",
           "translationFa": "وقتی که",
-          "translationEn": "when"
+          "translationEn": "when",
+          "lexemeId": "en:when"
         },
         {
           "surface": "love",
           "translationFa": "دوست داشتن",
-          "translationEn": "love"
+          "translationEn": "love",
+          "lexemeId": "en:love"
         },
         {
           "surface": "is",
@@ -2355,7 +2672,8 @@
         {
           "surface": "real,",
           "translationFa": "واقعی",
-          "translationEn": "real"
+          "translationEn": "real",
+          "lexemeId": "en:real"
         },
         {
           "surface": "there's",
@@ -2365,30 +2683,34 @@
         {
           "surface": "never",
           "translationFa": "هرگز",
-          "translationEn": "never"
+          "translationEn": "never",
+          "lexemeId": "en:never"
         },
         {
           "surface": "closure",
           "translationFa": "closure",
-          "translationEn": "closure"
+          "translationEn": "closure",
+          "lexemeId": "en:closure"
         }
       ]
     },
     {
       "id": "line-37",
       "text": "I guess it's all part of life, but I can't help but feel low",
-      "translationFa": "فکر کنم همه‌اش بخشی از زندگی است، اما نمی‌توانم جلوی اندوهم را بگیرم",
+      "translationFa": "فکر کنم همه‌اش بخشی از زندگی است، اما نمی‌تونم جلوی اندوهم رو بگیرم",
       "translationEn": "I guess it's all part of life, but I can't help but feel low",
       "tokens": [
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "guess",
           "translationFa": "حدس زدن",
-          "translationEn": "guess"
+          "translationEn": "guess",
+          "lexemeId": "en:guess"
         },
         {
           "surface": "it's",
@@ -2398,100 +2720,118 @@
         {
           "surface": "all",
           "translationFa": "همه، تمام",
-          "translationEn": "all"
+          "translationEn": "all",
+          "lexemeId": "en:all"
         },
         {
           "surface": "part",
           "translationFa": "part",
-          "translationEn": "part"
+          "translationEn": "part",
+          "lexemeId": "en:part"
         },
         {
           "surface": "of",
           "translationFa": "از، ـِ",
-          "translationEn": "of"
+          "translationEn": "of",
+          "lexemeId": "en:of"
         },
         {
           "surface": "life,",
           "translationFa": "زندگی",
-          "translationEn": "life"
+          "translationEn": "life",
+          "lexemeId": "en:life"
         },
         {
           "surface": "but",
           "translationFa": "ولی، اما",
-          "translationEn": "but"
+          "translationEn": "but",
+          "lexemeId": "en:but"
         },
         {
           "surface": "I",
           "translationFa": "من",
-          "translationEn": "I"
+          "translationEn": "I",
+          "lexemeId": "en:i"
         },
         {
           "surface": "can't",
           "translationFa": "can't",
-          "translationEn": "can't"
+          "translationEn": "can't",
+          "lexemeId": "en:can-t"
         },
         {
           "surface": "help",
           "translationFa": "کمک کردن",
-          "translationEn": "help"
+          "translationEn": "help",
+          "lexemeId": "en:help"
         },
         {
           "surface": "but",
           "translationFa": "ولی، اما",
-          "translationEn": "but"
+          "translationEn": "but",
+          "lexemeId": "en:but"
         },
         {
           "surface": "feel",
           "translationFa": "احساس کردن",
-          "translationEn": "feel"
+          "translationEn": "feel",
+          "lexemeId": "en:feel"
         },
         {
           "surface": "low",
           "translationFa": "low",
-          "translationEn": "low"
+          "translationEn": "low",
+          "lexemeId": "en:low"
         }
       ]
     },
     {
       "id": "line-38",
       "text": "We spend our youth with arms and hearts wide open",
-      "translationFa": "جوانی‌مان را با آغوش و قلبی گشوده می‌گذرانیم",
+      "translationFa": "جوانی‌مان رو با آغوش و قلبی گشوده می‌گذرانیم",
       "translationEn": "We spend our youth with arms and hearts wide open",
       "tokens": [
         {
           "surface": "We",
           "translationFa": "ما",
-          "translationEn": "we"
+          "translationEn": "we",
+          "lexemeId": "en:we"
         },
         {
           "surface": "spend",
           "translationFa": "spend",
-          "translationEn": "spend"
+          "translationEn": "spend",
+          "lexemeId": "en:spend"
         },
         {
           "surface": "our",
           "translationFa": "مال ما، ـِ ما",
-          "translationEn": "our"
+          "translationEn": "our",
+          "lexemeId": "en:our"
         },
         {
           "surface": "youth",
           "translationFa": "youth",
-          "translationEn": "youth"
+          "translationEn": "youth",
+          "lexemeId": "en:youth"
         },
         {
           "surface": "with",
           "translationFa": "با، به‌همراه",
-          "translationEn": "with"
+          "translationEn": "with",
+          "lexemeId": "en:with"
         },
         {
           "surface": "arms",
           "translationFa": "بازوها",
-          "translationEn": "arms"
+          "translationEn": "arms",
+          "lexemeId": "en:arms"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "hearts",
@@ -2501,12 +2841,14 @@
         {
           "surface": "wide",
           "translationFa": "wide",
-          "translationEn": "wide"
+          "translationEn": "wide",
+          "lexemeId": "en:wide"
         },
         {
           "surface": "open",
           "translationFa": "open",
-          "translationEn": "open"
+          "translationEn": "open",
+          "lexemeId": "en:open"
         }
       ]
     },
@@ -2519,22 +2861,26 @@
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "then",
           "translationFa": "آن‌وقت، بعد",
-          "translationEn": "then"
+          "translationEn": "then",
+          "lexemeId": "en:then"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "dark",
           "translationFa": "تاریکی",
-          "translationEn": "dark"
+          "translationEn": "dark",
+          "lexemeId": "en:dark"
         },
         {
           "surface": "gets",
@@ -2544,12 +2890,14 @@
         {
           "surface": "in",
           "translationFa": "در، داخل",
-          "translationEn": "in"
+          "translationEn": "in",
+          "lexemeId": "en:in"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "that's",
@@ -2559,65 +2907,76 @@
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "end",
           "translationFa": "end",
-          "translationEn": "end"
+          "translationEn": "end",
+          "lexemeId": "en:end"
         },
         {
           "surface": "of",
           "translationFa": "از، ـِ",
-          "translationEn": "of"
+          "translationEn": "of",
+          "lexemeId": "en:of"
         },
         {
           "surface": "youth",
           "translationFa": "youth",
-          "translationEn": "youth"
+          "translationEn": "youth",
+          "lexemeId": "en:youth"
         }
       ]
     },
     {
       "id": "line-40",
       "text": "We spend our youth with arms and hearts wide open",
-      "translationFa": "جوانی‌مان را با آغوش و قلبی گشوده می‌گذرانیم",
+      "translationFa": "جوانی‌مان رو با آغوش و قلبی گشوده می‌گذرانیم",
       "translationEn": "We spend our youth with arms and hearts wide open",
       "tokens": [
         {
           "surface": "We",
           "translationFa": "ما",
-          "translationEn": "we"
+          "translationEn": "we",
+          "lexemeId": "en:we"
         },
         {
           "surface": "spend",
           "translationFa": "spend",
-          "translationEn": "spend"
+          "translationEn": "spend",
+          "lexemeId": "en:spend"
         },
         {
           "surface": "our",
           "translationFa": "مال ما، ـِ ما",
-          "translationEn": "our"
+          "translationEn": "our",
+          "lexemeId": "en:our"
         },
         {
           "surface": "youth",
           "translationFa": "youth",
-          "translationEn": "youth"
+          "translationEn": "youth",
+          "lexemeId": "en:youth"
         },
         {
           "surface": "with",
           "translationFa": "با، به‌همراه",
-          "translationEn": "with"
+          "translationEn": "with",
+          "lexemeId": "en:with"
         },
         {
           "surface": "arms",
           "translationFa": "بازوها",
-          "translationEn": "arms"
+          "translationEn": "arms",
+          "lexemeId": "en:arms"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "hearts",
@@ -2627,12 +2986,14 @@
         {
           "surface": "wide",
           "translationFa": "wide",
-          "translationEn": "wide"
+          "translationEn": "wide",
+          "lexemeId": "en:wide"
         },
         {
           "surface": "open",
           "translationFa": "open",
-          "translationEn": "open"
+          "translationEn": "open",
+          "lexemeId": "en:open"
         }
       ]
     },
@@ -2645,22 +3006,26 @@
         {
           "surface": "And",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "then",
           "translationFa": "آن‌وقت، بعد",
-          "translationEn": "then"
+          "translationEn": "then",
+          "lexemeId": "en:then"
         },
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "dark",
           "translationFa": "تاریکی",
-          "translationEn": "dark"
+          "translationEn": "dark",
+          "lexemeId": "en:dark"
         },
         {
           "surface": "gets",
@@ -2670,12 +3035,14 @@
         {
           "surface": "in",
           "translationFa": "در، داخل",
-          "translationEn": "in"
+          "translationEn": "in",
+          "lexemeId": "en:in"
         },
         {
           "surface": "and",
           "translationFa": "و",
-          "translationEn": "and"
+          "translationEn": "and",
+          "lexemeId": "en:and"
         },
         {
           "surface": "that's",
@@ -2685,22 +3052,26 @@
         {
           "surface": "the",
           "translationFa": "حرف تعریف معین، آنِ مشخص",
-          "translationEn": "the (definite article)"
+          "translationEn": "the (definite article)",
+          "lexemeId": "en:the"
         },
         {
           "surface": "end",
           "translationFa": "end",
-          "translationEn": "end"
+          "translationEn": "end",
+          "lexemeId": "en:end"
         },
         {
           "surface": "of",
           "translationFa": "از، ـِ",
-          "translationEn": "of"
+          "translationEn": "of",
+          "lexemeId": "en:of"
         },
         {
           "surface": "youth",
           "translationFa": "youth",
-          "translationEn": "youth"
+          "translationEn": "youth",
+          "lexemeId": "en:youth"
         }
       ]
     }
@@ -3016,7 +3387,7 @@
       "lexemeId": "en:these",
       "lemma": "these",
       "normalizedKey": "these",
-      "translationFa": "این‌ها",
+      "translationFa": "اینا",
       "translationEn": "these",
       "ipa": "/ðiːz/",
       "faReading": "ذیز",
@@ -3033,7 +3404,7 @@
       "lexemeId": "en:those",
       "lemma": "those",
       "normalizedKey": "those",
-      "translationFa": "آن‌ها",
+      "translationFa": "اونا",
       "translationEn": "those",
       "ipa": "/ðoʊz/",
       "faReading": "ذوز",
@@ -3152,7 +3523,7 @@
       "lexemeId": "en:they",
       "lemma": "they",
       "normalizedKey": "they",
-      "translationFa": "آن‌ها",
+      "translationFa": "اونا",
       "translationEn": "they",
       "ipa": "/ðeɪ/",
       "faReading": "ذِی",
@@ -3186,7 +3557,7 @@
       "lexemeId": "en:him",
       "lemma": "him",
       "normalizedKey": "him",
-      "translationFa": "او را (مرد)",
+      "translationFa": "او رو (مرد)",
       "translationEn": "him",
       "ipa": "/hɪm/",
       "faReading": "هیم",
@@ -3203,7 +3574,7 @@
       "lexemeId": "en:her",
       "lemma": "her",
       "normalizedKey": "her",
-      "translationFa": "او را / ـِ او (زن)",
+      "translationFa": "او رو / ـِ او (زن)",
       "translationEn": "her",
       "ipa": "/hɜːr/",
       "faReading": "هِر",
@@ -3220,7 +3591,7 @@
       "lexemeId": "en:us",
       "lemma": "us",
       "normalizedKey": "us",
-      "translationFa": "ما را",
+      "translationFa": "ما رو",
       "translationEn": "us",
       "ipa": "/ʌs/",
       "faReading": "آس",
@@ -3237,7 +3608,7 @@
       "lexemeId": "en:them",
       "lemma": "them",
       "normalizedKey": "them",
-      "translationFa": "آن‌ها را",
+      "translationFa": "اونا رو",
       "translationEn": "them",
       "ipa": "/ðɛm/",
       "faReading": "ذِم",
@@ -3339,7 +3710,7 @@
       "lexemeId": "en:their",
       "lemma": "their",
       "normalizedKey": "their",
-      "translationFa": "مال آن‌ها، ـِ آن‌ها",
+      "translationFa": "مال اونا، ـِ اونا",
       "translationEn": "their",
       "ipa": "/ðer/",
       "faReading": "ذِر",
@@ -3441,7 +3812,7 @@
       "lexemeId": "en:can",
       "lemma": "can",
       "normalizedKey": "can",
-      "translationFa": "می‌تواند، توانستن",
+      "translationFa": "می‌تونه، توانستن",
       "translationEn": "can",
       "ipa": "/kæn/",
       "faReading": "کَن",
@@ -3568,7 +3939,7 @@
       "tone": "blue",
       "example": {
         "text": "I just don't know if I can ever just let it go",
-        "translationFa": "من just don't دانستن if من می‌توانم ever just اجازه دادن آن رفتن",
+        "translationFa": "من just don't دانستن if من می‌تونم ever just اجازه دادن آن رفتن",
         "translationEn": "I just don't know if I can ever just let it go"
       },
       "ipa": "/dʒʌst/"
@@ -3662,7 +4033,7 @@
       "lexemeId": "en:if",
       "lemma": "if",
       "normalizedKey": "if",
-      "translationFa": "اگر",
+      "translationFa": "اگه",
       "translationEn": "if",
       "ipa": "/ɪf/",
       "faReading": "ایف",
@@ -3679,7 +4050,7 @@
       "lexemeId": "en:because",
       "lemma": "because",
       "normalizedKey": "because",
-      "translationFa": "چون، زیرا",
+      "translationFa": "چون، چون",
       "translationEn": "because",
       "ipa": "/bɪˈkɒz/",
       "faReading": "کاز",
@@ -4869,7 +5240,7 @@
       "lexemeId": "en:can-t",
       "lemma": "can't",
       "normalizedKey": "can't",
-      "translationFa": "نمی‌توانم",
+      "translationFa": "نمی‌تونم",
       "translationEn": "can't",
       "faReading": "kاَnt",
       "partFa": "فعل کمکی / منفی‌ساز",
@@ -4877,7 +5248,7 @@
       "tone": "blue",
       "example": {
         "text": "You can't talk me through the fall if we don't know if I can land",
-        "translationFa": "تو can't حرف زدن me through افتادن if ما don't دانستن if من می‌توانم land",
+        "translationFa": "تو can't حرف زدن me through افتادن if ما don't دانستن if من می‌تونم land",
         "translationEn": "You can't talk me through the fall if we don't know if I can land"
       },
       "ipa": "/kænt/"
@@ -4894,7 +5265,7 @@
       "tone": "blue",
       "example": {
         "text": "You can't talk me through the fall if we don't know if I can land",
-        "translationFa": "تو can't حرف زدن me through افتادن if ما don't دانستن if من می‌توانم land",
+        "translationFa": "تو can't حرف زدن me through افتادن if ما don't دانستن if من می‌تونم land",
         "translationEn": "You can't talk me through the fall if we don't know if I can land"
       },
       "ipa": "/doʊnt/"
@@ -4928,7 +5299,7 @@
       "tone": "blue",
       "example": {
         "text": "You can't talk me through the fall if we don't know if I can land",
-        "translationFa": "تو can't حرف زدن me through افتادن if ما don't دانستن if من می‌توانم land",
+        "translationFa": "تو can't حرف زدن me through افتادن if ما don't دانستن if من می‌تونم land",
         "translationEn": "You can't talk me through the fall if we don't know if I can land"
       },
       "ipa": "/noʊ/"
@@ -4971,7 +5342,7 @@
       "lexemeId": "en:gets",
       "lemma": "gets",
       "normalizedKey": "gets",
-      "translationFa": "می‌شود / به‌دست می‌آورد",
+      "translationFa": "می‌شه / به‌دست می‌آورد",
       "translationEn": "gets",
       "faReading": "ɡاِts",
       "partFa": "اسم / فعل؛ وابسته به بافت",
@@ -5200,7 +5571,7 @@
       "tone": "blue",
       "example": {
         "text": "I just don't know if I can ever just let it go",
-        "translationFa": "من just don't دانستن if من می‌توانم ever just اجازه دادن آن رفتن",
+        "translationFa": "من just don't دانستن if من می‌تونم ever just اجازه دادن آن رفتن",
         "translationEn": "I just don't know if I can ever just let it go"
       },
       "ipa": "/ɛvɝ/"
@@ -5362,7 +5733,7 @@
       "lexemeId": "en:starts",
       "lemma": "starts",
       "normalizedKey": "starts",
-      "translationFa": "شروع می‌شود",
+      "translationFa": "شروع می‌شه",
       "translationEn": "starts",
       "faReading": "stآرts",
       "partFa": "اسم / فعل؛ وابسته به بافت",
@@ -5622,11 +5993,11 @@
       "tagEn": "Meaning & use",
       "titleFa": "مضمون و استعاره",
       "titleEn": "Theme and metaphor",
-      "bodyFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "bodyFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "bodyEn": "The song describes grief and depression changing the speaker’s sense of youth.",
       "example": {
         "text": "I've been depressed since you left, tried to fill the hole with wine",
-        "translationFa": "از وقتی رفتی افسرده‌ام و سعی کردم خلأ را با شراب پُر کنم",
+        "translationFa": "از وقتی رفتی افسرده‌ام و سعی کردم خلأ رو با شراب پُر کنم",
         "translationEn": "I've been depressed since you left, tried to fill the hole with wine"
       },
       "lineIds": [
@@ -5644,7 +6015,7 @@
       "check": {
         "promptFa": "مضمون اصلی این بخش چیست؟",
         "promptEn": "What role does Theme and metaphor play?",
-        "answerFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+        "answerFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
         "answerEn": "grief and mental health"
       }
     },
@@ -5655,11 +6026,11 @@
       "tagEn": "Meaning & use",
       "titleFa": "عبارتِ کلیدی در بافت",
       "titleEn": "Key phrase",
-      "bodyFa": "عبارت «I guess it's all part of life, but I can't help but feel low» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود.",
+      "bodyFa": "عبارت «I guess it's all part of life, but I can't help but feel low» رو در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شه.",
       "bodyEn": "The song’s recurring phrase “that’s the end of youth” carries the central idea.",
       "example": {
         "text": "I guess it's all part of life, but I can't help but feel low",
-        "translationFa": "فکر کنم همه‌اش بخشی از زندگی است، اما نمی‌توانم جلوی اندوهم را بگیرم",
+        "translationFa": "فکر کنم همه‌اش بخشی از زندگی است، اما نمی‌تونم جلوی اندوهم رو بگیرم",
         "translationEn": "I guess it's all part of life, but I can't help but feel low"
       },
       "lineIds": [
@@ -5672,7 +6043,7 @@
         "line-19",
         "line-20"
       ],
-      "takeawayFa": "عبارت را همراه با بافت و ترجیع‌بند یاد بگیر.",
+      "takeawayFa": "عبارت رو همراه با بافت و ترجیع‌بند یاد بگیر.",
       "takeawayEn": "Key phrase",
       "check": {
         "promptFa": "برای فهم این عبارت به چه چیزی توجه می‌کنیم؟",
@@ -5688,7 +6059,7 @@
       "tagEn": "Meaning & use",
       "titleFa": "تصویرسازی و حال‌وهوا",
       "titleEn": "Imagery and mood",
-      "bodyFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند.",
+      "bodyFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ اونا احساس و فضای ترانه رو می‌سازند.",
       "bodyEn": "Notice how the imagery supports the theme of grief and mental health.",
       "example": {
         "text": "Is this the ending of our youth when pain starts taking over?",
@@ -5705,7 +6076,7 @@
         "line-40",
         "line-41"
       ],
-      "takeawayFa": "تصویرها را به احساس و مضمون پیوند بده.",
+      "takeawayFa": "تصویرها رو به احساس و مضمون پیوند بده.",
       "takeawayEn": "Imagery and mood",
       "check": {
         "promptFa": "تصویرهای ترانه چه چیزی می‌سازند؟",
@@ -5720,7 +6091,7 @@
       "id": "s1",
       "kind": "sentence",
       "text": "I've been depressed since you left, tried to fill the hole with wine",
-      "translationFa": "از وقتی رفتی افسرده‌ام و سعی کردم خلأ را با شراب پُر کنم",
+      "translationFa": "از وقتی رفتی افسرده‌ام و سعی کردم خلأ رو با شراب پُر کنم",
       "translationEn": "I've been depressed since you left, tried to fill the hole with wine",
       "contextFa": "این سطر تصویری از سوگ، اندوه و پایان جوانی می‌سازد.",
       "contextEn": "This line contributes to the song’s theme of grief and mental health.",
@@ -5730,7 +6101,7 @@
       "id": "s2",
       "kind": "sentence",
       "text": "Tell the world how to process, but don't take the same advice",
-      "translationFa": "به دنیا می‌گویم چطور کنار بیاید، اما خودم همان نصیحت را نمی‌پذیرم",
+      "translationFa": "به دنیا می‌گم چطور کنار بیاید، اما خودم همان نصیحت رو نمی‌پذیرم",
       "translationEn": "Tell the world how to process, but don't take the same advice",
       "contextFa": "این سطر تصویری از سوگ، اندوه و پایان جوانی می‌سازد.",
       "contextEn": "This line contributes to the song’s theme of grief and mental health.",
@@ -5740,7 +6111,7 @@
       "id": "s3",
       "kind": "sentence",
       "text": "I guess it's all part of life, but I can't help but feel low",
-      "translationFa": "فکر کنم همه‌اش بخشی از زندگی است، اما نمی‌توانم جلوی اندوهم را بگیرم",
+      "translationFa": "فکر کنم همه‌اش بخشی از زندگی است، اما نمی‌تونم جلوی اندوهم رو بگیرم",
       "translationEn": "I guess it's all part of life, but I can't help but feel low",
       "contextFa": "این سطر تصویری از سوگ، اندوه و پایان جوانی می‌سازد.",
       "contextEn": "This line contributes to the song’s theme of grief and mental health.",
@@ -5750,7 +6121,7 @@
       "id": "s4",
       "kind": "sentence",
       "text": "Disengage to create, try to reinvent the wheel",
-      "translationFa": "از همه‌چیز فاصله بگیر تا خلق کنی؛ سعی کن چرخ را از نو اختراع کنی",
+      "translationFa": "از همه‌چیز فاصله بگیر تا خلق کنی؛ سعی کن چرخ رو از نو اختراع کنی",
       "translationEn": "Disengage to create, try to reinvent the wheel",
       "contextFa": "این سطر تصویری از سوگ، اندوه و پایان جوانی می‌سازد.",
       "contextEn": "This line contributes to the song’s theme of grief and mental health.",
@@ -5793,7 +6164,7 @@
       "kind": "usage",
       "titleFa": "تم و روایت",
       "titleEn": "Theme and narrative",
-      "bodyFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "bodyFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "bodyEn": "grief and mental health",
       "lineIds": [
         "line-1",
@@ -5844,7 +6215,7 @@
       "kind": "usage",
       "titleFa": "تصویرهای ترانه",
       "titleEn": "Song imagery",
-      "bodyFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند.",
+      "bodyFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ اونا احساس و فضای ترانه رو می‌سازند.",
       "bodyEn": "Notice recurring images and key words; they build the song’s emotional atmosphere.",
       "lineIds": [
         "line-13",
@@ -5862,7 +6233,7 @@
       "kind": "pronunciation",
       "titleFa": "شنیدن و تلفظ",
       "titleEn": "Listening and pronunciation",
-      "bodyFa": "در اجرای آوازی ممکن است بعضی هجاها کوتاه یا پیوسته شنیده شوند. متن را یک‌بار آهسته و بار دیگر با ریتم گوش کن.",
+      "bodyFa": "در اجرای آوازی ممکن است بعضی هجاها کوتاه یا پیوسته شنیده شوند. متن رو یک‌بار آهسته و بار دیگر با ریتم گوش کن.",
       "bodyEn": "Sung syllables may be reduced or linked. Listen once slowly and once with the song’s rhythm.",
       "lineIds": [
         "line-34",
@@ -5934,12 +6305,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«I've been depressed since you left, tried to fill the hole with wine» یعنی چه؟",
       "promptEn": "What does “I've been depressed since you left, tried to fill the hole with wine” mean?",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of grief and mental health.",
       "options": [
         {
           "id": "o-1",
-          "fa": "از وقتی رفتی افسرده‌ام و سعی کردم خلأ را با شراب پُر کنم",
+          "fa": "از وقتی رفتی افسرده‌ام و سعی کردم خلأ رو با شراب پُر کنم",
           "en": "I've been depressed since you left, tried to fill the hole with wine"
         },
         {
@@ -5969,12 +6340,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Tell the world how to process, but don't take the same advice» یعنی چه؟",
       "promptEn": "What does “Tell the world how to process, but don't take the same advice” mean?",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of grief and mental health.",
       "options": [
         {
           "id": "o-1",
-          "fa": "به دنیا می‌گویم چطور کنار بیاید، اما خودم همان نصیحت را نمی‌پذیرم",
+          "fa": "به دنیا می‌گم چطور کنار بیاید، اما خودم همان نصیحت رو نمی‌پذیرم",
           "en": "Tell the world how to process, but don't take the same advice"
         },
         {
@@ -6004,12 +6375,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«I guess it's all part of life, but I can't help but feel low» یعنی چه؟",
       "promptEn": "What does “I guess it's all part of life, but I can't help but feel low” mean?",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of grief and mental health.",
       "options": [
         {
           "id": "o-1",
-          "fa": "فکر کنم همه‌اش بخشی از زندگی است، اما نمی‌توانم جلوی اندوهم را بگیرم",
+          "fa": "فکر کنم همه‌اش بخشی از زندگی است، اما نمی‌تونم جلوی اندوهم رو بگیرم",
           "en": "I guess it's all part of life, but I can't help but feel low"
         },
         {
@@ -6039,12 +6410,12 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Disengage to create, try to reinvent the wheel» یعنی چه؟",
       "promptEn": "What does “Disengage to create, try to reinvent the wheel” mean?",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of grief and mental health.",
       "options": [
         {
           "id": "o-1",
-          "fa": "از همه‌چیز فاصله بگیر تا خلق کنی؛ سعی کن چرخ را از نو اختراع کنی",
+          "fa": "از همه‌چیز فاصله بگیر تا خلق کنی؛ سعی کن چرخ رو از نو اختراع کنی",
           "en": "Disengage to create, try to reinvent the wheel"
         },
         {
@@ -6072,7 +6443,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Everything's falling apart, when love is real, there's never closure» یعنی چه؟",
       "promptEn": "What does “Everything's falling apart, when love is real, there's never closure” mean?",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of grief and mental health.",
       "options": [
         {
@@ -6107,7 +6478,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«Is this the ending of our youth when pain starts taking over?» یعنی چه؟",
       "promptEn": "What does “Is this the ending of our youth when pain starts taking over?” mean?",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of grief and mental health.",
       "options": [
         {
@@ -6142,7 +6513,7 @@
       "skillEn": "Phrase meaning",
       "promptFa": "«And then the dark gets in and that's the end of youth» یعنی چه؟",
       "promptEn": "What does “And then the dark gets in and that's the end of youth” mean?",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "This line contributes to the song’s theme of grief and mental health.",
       "options": [
         {
@@ -6175,9 +6546,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: I've been depressed + since you left, + tried to fill the + hole with wine",
       "lineId": "line-1",
       "chunks": [
@@ -6211,9 +6582,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Tried to grow, + but the past, + it tears me + down to size",
       "lineId": "line-5",
       "chunks": [
@@ -6247,9 +6618,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: It's been a long + year and we're + not even halfway there",
       "lineId": "line-9",
       "chunks": [
@@ -6278,9 +6649,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: I guess it's all + part of life, + but I can't + help but feel low",
       "lineId": "line-13",
       "chunks": [
@@ -6314,9 +6685,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: All my ups led + to falls that + led to trying + to end my life",
       "lineId": "line-17",
       "chunks": [
@@ -6350,9 +6721,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: No one knows what + they want, so + I just give + you what I feel",
       "lineId": "line-21",
       "chunks": [
@@ -6379,16 +6750,16 @@
         "c-2",
         "c-1"
       ],
-      "translationFa": "نه یک دانستن چه آن‌ها want , so من just give تو چه من احساس کردن"
+      "translationFa": "نه یک دانستن چه اونا want , so من just give تو چه من احساس کردن"
     },
     {
       "id": "order-line-25",
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: Is this the + ending of our + youth when pain + starts taking over?",
       "lineId": "line-25",
       "chunks": [
@@ -6422,9 +6793,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: We spend our + youth with arms and + hearts wide open",
       "lineId": "line-29",
       "chunks": [
@@ -6453,9 +6824,9 @@
       "type": "order",
       "skillFa": "ترتیب جمله",
       "skillEn": "Sentence order",
-      "promptFa": "تکه‌ها را به ترتیب سطر آهنگ بچین.",
+      "promptFa": "تکه‌ها رو به ترتیب سطر آهنگ بچین.",
       "promptEn": "Arrange the chunks to reconstruct the lyric line.",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "Correct order: It's been a long + year and we're + not even halfway there",
       "lineId": "line-33",
       "chunks": [
@@ -6484,9 +6855,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “I've”.",
       "lineId": "line-1",
       "relatedLexemeIds": [
@@ -6502,9 +6873,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “I'll”.",
       "lineId": "line-3",
       "relatedLexemeIds": [
@@ -6520,9 +6891,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “It's”.",
       "lineId": "line-9",
       "relatedLexemeIds": [
@@ -6538,9 +6909,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “Everything's”.",
       "lineId": "line-12",
       "relatedLexemeIds": [
@@ -6556,9 +6927,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “it's”.",
       "lineId": "line-13",
       "relatedLexemeIds": [
@@ -6574,9 +6945,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “that's”.",
       "lineId": "line-15",
       "relatedLexemeIds": [
@@ -6592,9 +6963,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “I've”.",
       "lineId": "line-16",
       "relatedLexemeIds": [
@@ -6610,9 +6981,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “It's”.",
       "lineId": "line-24",
       "relatedLexemeIds": [
@@ -6628,9 +6999,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “Everything's”.",
       "lineId": "line-27",
       "relatedLexemeIds": [
@@ -6646,9 +7017,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “it's”.",
       "lineId": "line-28",
       "relatedLexemeIds": [
@@ -6664,9 +7035,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “that's”.",
       "lineId": "line-30",
       "relatedLexemeIds": [
@@ -6682,9 +7053,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “It's”.",
       "lineId": "line-33",
       "relatedLexemeIds": [
@@ -6700,9 +7071,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “Everything's”.",
       "lineId": "line-36",
       "relatedLexemeIds": [
@@ -6718,9 +7089,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “it's”.",
       "lineId": "line-37",
       "relatedLexemeIds": [
@@ -6736,9 +7107,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “that's”.",
       "lineId": "line-39",
       "relatedLexemeIds": [
@@ -6754,9 +7125,9 @@
       "type": "typing",
       "skillFa": "تکمیل شکل واژه",
       "skillEn": "Complete the word form",
-      "promptFa": "جای خالی را مطابق آهنگ کامل کن.",
+      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
       "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+      "explanationFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
       "explanationEn": "The sung text uses the spoken form “that's”.",
       "lineId": "line-41",
       "relatedLexemeIds": [
@@ -6905,10 +7276,10 @@
       "relatedLexemeIds": [],
       "promptFa": "گوش کن و واژهٔ جاافتاده رو بنویس.",
       "promptEn": "Listen and write the missing word.",
-      "explanationFa": "We spend our youth with arms and hearts wide open — جوانی‌مان را با آغوش و قلبی گشوده می‌گذرانیم",
+      "explanationFa": "We spend our youth with arms and hearts wide open — جوانی‌مان رو با آغوش و قلبی گشوده می‌گذرانیم",
       "explanationEn": "We spend our youth with arms and hearts wide open — We spend our youth with arms and hearts wide open",
       "context": "We spend our youth with arms and ____ wide open",
-      "translationFa": "جوانی‌مان را با آغوش و قلبی گشوده می‌گذرانیم",
+      "translationFa": "جوانی‌مان رو با آغوش و قلبی گشوده می‌گذرانیم",
       "accepted": [
         "hearts"
       ]
@@ -6982,7 +7353,7 @@
       "chunksLanguage": "fa",
       "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
       "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
-      "explanationFa": "«I just don't know if I can ever just let it go» یعنی «فقط نمی‌دانم اصلاً می‌توانم رهایش کنم یا نه»",
+      "explanationFa": "«I just don't know if I can ever just let it go» یعنی «فقط نمی‌دانم اصلاً می‌تونم رهایش کنم یا نه»",
       "explanationEn": "\"I just don't know if I can ever just let it go\" means \"I just don't know if I can ever just let it go\"",
       "chunks": [
         {
@@ -6999,7 +7370,7 @@
         },
         {
           "id": "part-4",
-          "text": "می‌توانم"
+          "text": "می‌تونم"
         },
         {
           "id": "part-5",
@@ -7065,9 +7436,9 @@
       "relatedLexemeIds": [],
       "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
       "promptEn": "Listen to the song and build the sentence with the right pieces.",
-      "explanationFa": "فقط نمی‌دانم اصلاً می‌توانم رهایش کنم یا نه",
+      "explanationFa": "فقط نمی‌دانم اصلاً می‌تونم رهایش کنم یا نه",
       "explanationEn": "I just don't know if I can ever just let it go",
-      "translationFa": "فقط نمی‌دانم اصلاً می‌توانم رهایش کنم یا نه",
+      "translationFa": "فقط نمی‌دانم اصلاً می‌تونم رهایش کنم یا نه",
       "chunks": [
         {
           "id": "part-1",
@@ -7120,7 +7491,7 @@
       "chunksLanguage": "fa",
       "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
       "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
-      "explanationFa": "«We spend our youth with arms and hearts wide open» یعنی «جوانی‌مان را با آغوش و قلبی گشوده می‌گذرانیم»",
+      "explanationFa": "«We spend our youth with arms and hearts wide open» یعنی «جوانی‌مان رو با آغوش و قلبی گشوده می‌گذرانیم»",
       "explanationEn": "\"We spend our youth with arms and hearts wide open\" means \"We spend our youth with arms and hearts wide open\"",
       "chunks": [
         {
@@ -7129,7 +7500,7 @@
         },
         {
           "id": "part-2",
-          "text": "را"
+          "text": "رو"
         },
         {
           "id": "part-3",
@@ -7322,7 +7693,7 @@
         "lines": [
           {
             "id": "p2l1",
-            "text": "خاطره‌ها و اندوه، کنار آمدن با زندگی روزمره را دشوار می‌کنند.",
+            "text": "خاطره‌ها و اندوه، کنار آمدن با زندگی روزمره رو دشوار می‌کنند.",
             "translationFa": "Memories and grief make daily life difficult to manage.",
             "translationEn": "Memories and grief make daily life difficult to manage.",
             "tokens": [
@@ -7390,7 +7761,7 @@
         "lines": [
           {
             "id": "p3l1",
-            "text": "او می‌پرسد آیا درد، پایانِ جوانی‌اش را رقم می‌زند.",
+            "text": "او می‌پرسد آیا درد، پایانِ جوانی‌اش رو رقم می‌زند.",
             "translationFa": "He wonders whether pain marks the end of his youth.",
             "translationEn": "He wonders whether pain marks the end of his youth.",
             "tokens": [
@@ -7448,7 +7819,7 @@
         "lines": [
           {
             "id": "p4l1",
-            "text": "با وجود لحظه‌های تاریک، می‌کوشد تجربه‌اش را صادقانه بیان کند.",
+            "text": "با وجود لحظه‌های تاریک، می‌کوشد تجربه‌اش رو صادقانه بیان کند.",
             "translationFa": "Despite the dark moments, he tries to express his experience honestly.",
             "translationEn": "Despite the dark moments, he tries to express his experience honestly.",
             "tokens": [
@@ -7511,7 +7882,7 @@
         "lines": [
           {
             "id": "p5l1",
-            "text": "ترانه سوگ را بخشی از زندگی می‌بیند، نه چیزی با پایان ساده.",
+            "text": "ترانه سوگ رو بخشی از زندگی می‌بیند، نه چیزی با پایان ساده.",
             "translationFa": "The song treats grief as part of life, not something with an easy closure.",
             "translationEn": "The song treats grief as part of life, not something with an easy closure.",
             "tokens": [
@@ -7598,7 +7969,7 @@
           "line-3",
           "line-4"
         ],
-        "noteFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد.",
+        "noteFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد.",
         "examples": [
           {
             "text": "I've been depressed since you left, tried to fill the hole with wine",
@@ -7638,17 +8009,17 @@
               }
             ],
             "correctId": "o-1",
-            "explainFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد."
+            "explainFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد."
           },
           {
             "type": "truefalse",
             "questionFa": "آیا این تصویر به تم ترانه کمک می‌کند؟",
             "statement": "The image supports the song theme.",
             "answer": true,
-            "explainFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد."
+            "explainFa": "سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد."
           }
         ],
-        "scriptFa": "به تصویرِ این سطر گوش کن: «I've been depressed since you left, tried to fill the hole with wine / Stopped the drugs when she came, cleaned my act up overnight». ترجمهٔ نزدیکش این است: «از وقتی رفتی افسرده‌ام و سعی کردم خلأ را با شراب پُر کنم / وقتی او آمد مواد را کنار گذاشتم و یک‌شبه سر و سامان گرفتم». نکتهٔ این بخش «تم و استعاره» است. سوگ، اندوه و پایان جوانی؛ ترانه این ایده را در طول روایت و ترجیع‌بند گسترش می‌دهد. برای خواندن تصویر ادبی، اول معنای ظاهری واژه‌ها را بفهم؛ بعد از خودت بپرس این تصویر در همین بافت چه حسی می‌سازد و چرا خواننده آن را انتخاب کرده. این برداشت را به همان سطر و فضای ترانه محدود کن؛ استعاره همیشه یک معنیِ ثابت و یکسان در همهٔ آهنگ‌ها ندارد. وقتی چنین عبارتی را می‌شنوی، آن را فقط به فهرستِ معنیِ لغت‌ها تبدیل نکن. تصویرِ کامل و رابطه‌اش با جملهٔ قبل و بعد را نگه دار. اینجا دقت به بافت مهم‌تر از پیدا کردن یک معادلِ تک‌واژه‌ای است. برای دیدن کاربرد در جملهٔ مستقل، این مثال را هم بشنو: «I've been depressed since you left, tried to fill the hole with wine» یعنی «من بوده depressed since تو ترک کرد , تلاش کردم به fill سوراخ با wine». حالا یک بار سطر را دوباره بخوان و دو چیز را جدا کن: چه چیزی واقعاً در تصویر دیده یا گفته می‌شود، و چه احساسی از آن می‌گیری؟ همین فرقِ «تصویر» و «برداشت» کمک می‌کند معنی را دقیق توضیح بدهی، بی‌آنکه چیزی را بیش از متن قطعی فرض کنی. در پایان، سطر را با همان حس و تکیهٔ طبیعی تکرار کن.یک تمرینِ دقیق‌تر: عبارت را یک بار در بافتِ همین ترانه معنی کن و بارِ دوم در یک موقعیتِ روزمره. ببین آیا معنی ثابت می‌ماند یا بافت آن را تغییر می‌دهد؛ اگر مطمئن نیستی، ادعای کلی نکن و فقط همین کاربرد را توضیح بده. این روش کمک می‌کند معنیِ ترانه را بفهمی، نه اینکه برای همهٔ موقعیت‌ها یک قاعدهٔ بی‌استثنا بسازی. "
+        "scriptFa": "به تصویرِ این سطر گوش کن: «I've been depressed since you left, tried to fill the hole with wine / Stopped the drugs when she came, cleaned my act up overnight». ترجمهٔ نزدیکش این است: «از وقتی رفتی افسرده‌ام و سعی کردم خلأ رو با شراب پُر کنم / وقتی او آمد مواد رو کنار گذاشتم و یک‌شبه سر و سامان گرفتم». نکتهٔ این بخش «تم و استعاره» است. سوگ، اندوه و پایان جوانی؛ ترانه این ایده رو در طول روایت و ترجیع‌بند گسترش می‌دهد. برای خواندن تصویر ادبی، اول معنای ظاهری واژه‌ها رو بفهم؛ بعد از خودت بپرس این تصویر در همین بافت چه حسی می‌سازد و چرا خواننده آن رو انتخاب کرده. این برداشت رو به همان سطر و فضای ترانه محدود کن؛ استعاره همیشه یک معنیِ ثابت و یکسان در همهٔ آهنگ‌ها ندارد. وقتی چنین عبارتی رو می‌شنوی، آن رو فقط به فهرستِ معنیِ لغت‌ها تبدیل نکن. تصویرِ کامل و رابطه‌اش با جملهٔ قبل و بعد رو نگه دار. اینجا دقت به بافت مهم‌تر از پیدا کردن یک معادلِ تک‌واژه‌ای است. برای دیدن کاربرد در جملهٔ مستقل، این مثال رو هم بشنو: «I've been depressed since you left, tried to fill the hole with wine» یعنی «من بوده depressed since تو ترک کرد , تلاش کردم به fill سوراخ با wine». حالا یک بار سطر رو دوباره بخوان و دو چیز رو جدا کن: چه چیزی واقعاً در تصویر دیده یا گفته می‌شه، و چه احساسی از آن می‌گیری؟ همین فرقِ «تصویر» و «برداشت» کمک می‌کند معنی رو دقیق توضیح بدهی، بی‌آنکه چیزی رو بیش از متن قطعی فرض کنی. در پایان، سطر رو با همان حس و تکیهٔ طبیعی تکرار کن.یک تمرینِ دقیق‌تر: عبارت رو یک بار در بافتِ همین ترانه معنی کن و بارِ دوم در یک موقعیتِ روزمره. ببین آیا معنی ثابت می‌ماند یا بافت آن رو تغییر می‌دهد؛ اگه مطمئن نیستی، ادعای کلی نکن و فقط همین کاربرد رو توضیح بده. این روش کمک می‌کند معنیِ ترانه رو بفهمی، نه اینکه برای همهٔ موقعیت‌ها یک قاعدهٔ بی‌استثنا بسازی. "
       },
       {
         "id": "v-2",
@@ -7660,7 +8031,7 @@
           "line-15",
           "line-16"
         ],
-        "noteFa": "عبارت «I guess it's all part of life, but I can't help but feel low» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود.",
+        "noteFa": "عبارت «I guess it's all part of life, but I can't help but feel low» رو در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شه.",
         "examples": [
           {
             "text": "I guess it's all part of life, but I can't help but feel low",
@@ -7700,17 +8071,17 @@
               }
             ],
             "correctId": "o-1",
-            "explainFa": "عبارت «I guess it's all part of life, but I can't help but feel low» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود."
+            "explainFa": "عبارت «I guess it's all part of life, but I can't help but feel low» رو در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شه."
           },
           {
             "type": "truefalse",
             "questionFa": "آیا این تصویر به تم ترانه کمک می‌کند؟",
             "statement": "The image supports the song theme.",
             "answer": true,
-            "explainFa": "عبارت «I guess it's all part of life, but I can't help but feel low» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود."
+            "explainFa": "عبارت «I guess it's all part of life, but I can't help but feel low» رو در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شه."
           }
         ],
-        "scriptFa": "بیا این ساخت را در ترانه باز کنیم: «I guess it's all part of life, but I can't help but feel low / We spend our youth with arms and hearts wide open». معنیِ سطر در اینجا: «فکر کنم همه‌اش بخشی از زندگی است، اما نمی‌توانم جلوی اندوهم را بگیرم / جوانی‌مان را با آغوش و قلبی گشوده می‌گذرانیم». عنوانِ نکته «عبارت کلیدی» است. عبارت «I guess it's all part of life, but I can't help but feel low» را در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شود. به جای ترجمهٔ جزءبه‌جزء، اول کل عبارت را یک‌جا معنی کن؛ بعد ببین اجزایش چه نقشی دارند. اگر فعل عبارتی یا ترکیبِ ثابت باشد، معنیِ کل از کنار هم گذاشتنِ معنیِ تک‌تک واژه‌ها به دست نمی‌آید. اگر نکته دربارهٔ دستور باشد، ترتیبِ واژه‌ها را حفظ کن و به شکلِ فعل، جای مفعول و واژه‌های کمکی دقت کن؛ همین‌ها الگو را می‌سازند. برای دیدن کاربرد در جملهٔ مستقل، این مثال را هم بشنو: «I guess it's all part of life, but I can't help but feel low» یعنی «من حدس زدن آن همه part از زندگی , اما من can't کمک کردن اما احساس کردن low». یک اشتباه رایج این است که معنی یا ترتیبِ فارسی را مستقیم به انگلیسی منتقل کنیم. برای جلوگیری از آن، الگو را با صدای بلند در همین جمله تمرین کن و بعد فقط یک جزء را عوض کن؛ مثلاً فاعل یا زمان را تغییر بده، نه همه‌چیز را با هم. اگر با تغییر، ساختار دیگر درست به گوش نمی‌رسد، به قاعدهٔ بالا برگرد. تمرین پایانی: یک جملهٔ کوتاه از زندگی روزمره بساز که همین ساخت را داشته باشد. حالا دوباره به خطِ ترانه برگرد و آن را با معنیِ درست بخوان. جمع‌بندی: عبارت را در بافت بفهم، الگویش را دقیق نگه دار و در یک جملهٔ تازه به کار ببر.یک تمرینِ دقیق‌تر: عبارت را یک بار در بافتِ همین ترانه معنی کن و بارِ دوم در یک موقعیتِ روزمره. ببین آیا معنی ثابت می‌ماند یا بافت آن را تغییر می‌دهد؛ اگر مطمئن نیستی، ادعای کلی نکن و فقط همین کاربرد را توضیح بده. این روش کمک می‌کند معنیِ ترانه را بفهمی، نه اینکه برای همهٔ موقعیت‌ها یک قاعدهٔ بی‌استثنا بسازی. "
+        "scriptFa": "بیا این ساخت رو در ترانه باز کنیم: «I guess it's all part of life, but I can't help but feel low / We spend our youth with arms and hearts wide open». معنیِ سطر در اینجا: «فکر کنم همه‌اش بخشی از زندگی است، اما نمی‌تونم جلوی اندوهم رو بگیرم / جوانی‌مان رو با آغوش و قلبی گشوده می‌گذرانیم». عنوانِ نکته «عبارت کلیدی» است. عبارت «I guess it's all part of life, but I can't help but feel low» رو در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شه. به جای ترجمهٔ جزءبه‌جزء، اول کل عبارت رو یک‌جا معنی کن؛ بعد ببین اجزایش چه نقشی دارند. اگه فعل عبارتی یا ترکیبِ ثابت باشه، معنیِ کل از کنار هم گذاشتنِ معنیِ تک‌تک واژه‌ها به دست نمی‌آید. اگه نکته دربارهٔ دستور باشه، ترتیبِ واژه‌ها رو حفظ کن و به شکلِ فعل، جای مفعول و واژه‌های کمکی دقت کن؛ همین‌ها الگو رو می‌سازند. برای دیدن کاربرد در جملهٔ مستقل، این مثال رو هم بشنو: «I guess it's all part of life, but I can't help but feel low» یعنی «من حدس زدن آن همه part از زندگی , اما من can't کمک کردن اما احساس کردن low». یک اشتباه رایج این است که معنی یا ترتیبِ فارسی رو مستقیم به انگلیسی منتقل کنیم. برای جلوگیری از آن، الگو رو با صدای بلند در همین جمله تمرین کن و بعد فقط یک جزء رو عوض کن؛ مثلاً فاعل یا زمان رو تغییر بده، نه همه‌چیز رو با هم. اگه با تغییر، ساختار دیگر درست به گوش نمی‌رسد، به قاعدهٔ بالا برگرد. تمرین پایانی: یک جملهٔ کوتاه از زندگی روزمره بساز که همین ساخت رو داشته باشه. حالا دوباره به خطِ ترانه برگرد و آن رو با معنیِ درست بخوان. جمع‌بندی: عبارت رو در بافت بفهم، الگویش رو دقیق نگه دار و در یک جملهٔ تازه به کار ببر.یک تمرینِ دقیق‌تر: عبارت رو یک بار در بافتِ همین ترانه معنی کن و بارِ دوم در یک موقعیتِ روزمره. ببین آیا معنی ثابت می‌ماند یا بافت آن رو تغییر می‌دهد؛ اگه مطمئن نیستی، ادعای کلی نکن و فقط همین کاربرد رو توضیح بده. این روش کمک می‌کند معنیِ ترانه رو بفهمی، نه اینکه برای همهٔ موقعیت‌ها یک قاعدهٔ بی‌استثنا بسازی. "
       },
       {
         "id": "v-3",
@@ -7722,7 +8093,7 @@
           "line-36",
           "line-37"
         ],
-        "noteFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند.",
+        "noteFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ اونا احساس و فضای ترانه رو می‌سازند.",
         "examples": [
           {
             "text": "Is this the ending of our youth when pain starts taking over?",
@@ -7762,17 +8133,17 @@
               }
             ],
             "correctId": "o-1",
-            "explainFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند."
+            "explainFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ اونا احساس و فضای ترانه رو می‌سازند."
           },
           {
             "type": "truefalse",
             "questionFa": "آیا این تصویر به تم ترانه کمک می‌کند؟",
             "statement": "The image supports the song theme.",
             "answer": true,
-            "explainFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند."
+            "explainFa": "به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ اونا احساس و فضای ترانه رو می‌سازند."
           }
         ],
-        "scriptFa": "به تصویرِ این سطر گوش کن: «Is this the ending of our youth when pain starts taking over? / I just don't know if I can ever just let it go». ترجمهٔ نزدیکش این است: «آیا وقتی درد غلبه می‌کند، جوانیِ ما به پایان می‌رسد؟ / فقط نمی‌دانم اصلاً می‌توانم رهایش کنم یا نه». نکتهٔ این بخش «تصویرسازی و حال‌وهوا» است. به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ آن‌ها احساس و فضای ترانه را می‌سازند. برای خواندن تصویر ادبی، اول معنای ظاهری واژه‌ها را بفهم؛ بعد از خودت بپرس این تصویر در همین بافت چه حسی می‌سازد و چرا خواننده آن را انتخاب کرده. این برداشت را به همان سطر و فضای ترانه محدود کن؛ استعاره همیشه یک معنیِ ثابت و یکسان در همهٔ آهنگ‌ها ندارد. وقتی چنین عبارتی را می‌شنوی، آن را فقط به فهرستِ معنیِ لغت‌ها تبدیل نکن. تصویرِ کامل و رابطه‌اش با جملهٔ قبل و بعد را نگه دار. اینجا دقت به بافت مهم‌تر از پیدا کردن یک معادلِ تک‌واژه‌ای است. برای دیدن کاربرد در جملهٔ مستقل، این مثال را هم بشنو: «Is this the ending of our youth when pain starts taking over?» یعنی «است این ending از our youth وقتی pain starts taking تمام‌شده/روی ?». حالا یک بار سطر را دوباره بخوان و دو چیز را جدا کن: چه چیزی واقعاً در تصویر دیده یا گفته می‌شود، و چه احساسی از آن می‌گیری؟ همین فرقِ «تصویر» و «برداشت» کمک می‌کند معنی را دقیق توضیح بدهی، بی‌آنکه چیزی را بیش از متن قطعی فرض کنی. در پایان، سطر را با همان حس و تکیهٔ طبیعی تکرار کن.یک تمرینِ دقیق‌تر: عبارت را یک بار در بافتِ همین ترانه معنی کن و بارِ دوم در یک موقعیتِ روزمره. ببین آیا معنی ثابت می‌ماند یا بافت آن را تغییر می‌دهد؛ اگر مطمئن نیستی، ادعای کلی نکن و فقط همین کاربرد را توضیح بده. این روش کمک می‌کند معنیِ ترانه را بفهمی، نه اینکه برای همهٔ موقعیت‌ها یک قاعدهٔ بی‌استثنا بسازی. "
+        "scriptFa": "به تصویرِ این سطر گوش کن: «Is this the ending of our youth when pain starts taking over? / I just don't know if I can ever just let it go». ترجمهٔ نزدیکش این است: «آیا وقتی درد غلبه می‌کند، جوانیِ ما به پایان می‌رسد؟ / فقط نمی‌دانم اصلاً می‌تونم رهایش کنم یا نه». نکتهٔ این بخش «تصویرسازی و حال‌وهوا» است. به تصویرهای تکرارشونده و واژه‌های کلیدی توجه کن؛ اونا احساس و فضای ترانه رو می‌سازند. برای خواندن تصویر ادبی، اول معنای ظاهری واژه‌ها رو بفهم؛ بعد از خودت بپرس این تصویر در همین بافت چه حسی می‌سازد و چرا خواننده آن رو انتخاب کرده. این برداشت رو به همان سطر و فضای ترانه محدود کن؛ استعاره همیشه یک معنیِ ثابت و یکسان در همهٔ آهنگ‌ها ندارد. وقتی چنین عبارتی رو می‌شنوی، آن رو فقط به فهرستِ معنیِ لغت‌ها تبدیل نکن. تصویرِ کامل و رابطه‌اش با جملهٔ قبل و بعد رو نگه دار. اینجا دقت به بافت مهم‌تر از پیدا کردن یک معادلِ تک‌واژه‌ای است. برای دیدن کاربرد در جملهٔ مستقل، این مثال رو هم بشنو: «Is this the ending of our youth when pain starts taking over?» یعنی «است این ending از our youth وقتی pain starts taking تمام‌شده/روی ?». حالا یک بار سطر رو دوباره بخوان و دو چیز رو جدا کن: چه چیزی واقعاً در تصویر دیده یا گفته می‌شه، و چه احساسی از آن می‌گیری؟ همین فرقِ «تصویر» و «برداشت» کمک می‌کند معنی رو دقیق توضیح بدهی، بی‌آنکه چیزی رو بیش از متن قطعی فرض کنی. در پایان، سطر رو با همان حس و تکیهٔ طبیعی تکرار کن.یک تمرینِ دقیق‌تر: عبارت رو یک بار در بافتِ همین ترانه معنی کن و بارِ دوم در یک موقعیتِ روزمره. ببین آیا معنی ثابت می‌ماند یا بافت آن رو تغییر می‌دهد؛ اگه مطمئن نیستی، ادعای کلی نکن و فقط همین کاربرد رو توضیح بده. این روش کمک می‌کند معنیِ ترانه رو بفهمی، نه اینکه برای همهٔ موقعیت‌ها یک قاعدهٔ بی‌استثنا بسازی. "
       }
     ]
   },
