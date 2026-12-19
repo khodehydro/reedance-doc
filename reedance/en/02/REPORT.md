@@ -21,7 +21,7 @@
 | Bloodstream | FAIL | `lines=72 foreignLines=0 vocabulary=175 grammar=14 sentences=14 notes=4 questions=36 practice=8L/0S/3lv/10e lexemeCoverage=80% relatedWords=0 lineSheets=100% highlights=5w/5g/6s voices=4 box(es) ~7:49 voiceChecks=8 baseline=Bloodstream.rddraft.json changedLines=0` | lyrics: 1, vocabulary: 69, highlights: 3, questions: 6, echo: 1 warning, highlights: 1 warning |
 | Blue | FAIL | `lines=29 foreignLines=0 vocabulary=171 grammar=3 sentences=7 notes=3 questions=35 practice=8L/3S/3lv/10e lexemeCoverage=94% relatedWords=68 lineSheets=100% highlights=5w/2g/5s voices=3 box(es) ~6:04 voiceChecks=6 baseline=Blue.rddraft.json changedLines=0` | vocabulary: 41 |
 | Boat | PASS | `lines=34 foreignLines=0 vocabulary=171 grammar=3 sentences=7 notes=3 questions=33 practice=8L/3S/3lv/10e lexemeCoverage=94% relatedWords=70 lineSheets=88% highlights=5w/2g/5s voices=3 box(es) ~5:46 voiceChecks=6 baseline=Boat.rddraft.json changedLines=0` | — |
-| Camera | FAIL | `lines=41 foreignLines=0 vocabulary=173 grammar=3 sentences=7 notes=3 questions=42 practice=8L/0S/3lv/10e lexemeCoverage=87% relatedWords=0 lineSheets=100% highlights=5w/3g/5s voices=3 box(es) ~6:01 voiceChecks=6 baseline=Camera.rddraft.json changedLines=0` | lyrics: 1, vocabulary: 78, questions: 10, highlights: 1 warning |
+| Camera | PASS | `lines=41 foreignLines=0 vocabulary=173 grammar=3 sentences=7 notes=3 questions=45 practice=8L/3S/3lv/10e lexemeCoverage=87% relatedWords=71 lineSheets=100% highlights=5w/2g/5s voices=3 box(es) ~6:01 voiceChecks=6 baseline=Camera.rddraft.json changedLines=1` | lyrics: 1 warning |
 | Castle on the Hill | FAIL | `lines=45 foreignLines=0 vocabulary=187 grammar=14 sentences=14 notes=4 questions=40 practice=8L/0S/3lv/10e lexemeCoverage=85% relatedWords=0 lineSheets=100% highlights=10w/5g/6s voices=4 box(es) ~8:33 voiceChecks=7 baseline=Castle on the Hill.rddraft.json changedLines=0` | vocabulary: 40, notes: 4, highlights: 2, questions: 7 |
 | Celestial | FAIL | `lines=47 foreignLines=0 vocabulary=173 grammar=3 sentences=7 notes=3 questions=36 practice=8L/0S/3lv/10e lexemeCoverage=88% relatedWords=0 lineSheets=100% highlights=5w/3g/5s voices=3 box(es) ~6:09 voiceChecks=6 baseline=Celestial.rddraft.json changedLines=0` | lyrics: 1, vocabulary: 84, questions: 8, echo: 1 warning, highlights: 1 warning |
 | Curtains | FAIL | `lines=60 foreignLines=0 vocabulary=174 grammar=3 sentences=7 notes=3 questions=37 practice=8L/0S/3lv/10e lexemeCoverage=81% relatedWords=0 lineSheets=98% highlights=5w/3g/5s voices=3 box(es) ~6:18 voiceChecks=6 baseline=Curtains.rddraft.json changedLines=0` | lyrics: 1, vocabulary: 72, questions: 9, highlights: 1 warning |
@@ -70,6 +70,14 @@
 سه کارت گرامر قالبی به توضیح واقعیِ گذشتهٔ ساده، `used to` و تضاد با `but` تبدیل شدند؛ سه نکتهٔ عمومی با نکته‌های اختصاصی دربارهٔ `blue` به‌معنی اندوه، اصطلاح `read the signs` و کاربرد محاوره‌ای `ain't` جایگزین شدند. توضیح بافتِ جمله‌ها و مثال‌های کپی‌شده اصلاح شد، پوشش سطرهای آموزشی تکمیل شد، سؤال‌های تکراری حذف شدند و سؤال‌های تطبیق، گفتاری، صرف و مترادف افزوده شدند. کارت‌های واژگانی حذف نشدند: validator هشدار داد که حذف `lexemeId`های موجود، پیشرفت یادگیری و bookmarkها را می‌شکند.
 
 Blue اکنون **۴۱ QUALITY** دارد (پیش از این دسته ۸۸). جدول‌های صرف و چند ایراد دیگر باقی‌اند؛ این درس نیز strict-pass نیست.
+
+### Boat — بازنویسی و strict-pass
+
+سه کارت گرامر قالبی، سه نکته و بافت جمله‌ها با توضیح‌های اختصاصی عوض شدند. مثال‌های واژگانیِ کپی‌شده جایگزین شدند، صورت‌های صرف برای افعال، مترادف/متضادهای متناسب و سؤال‌های match/speak/conjugation/synonyms اضافه شدند؛ تکرارهای گرامری و تمرین‌های تکراری هم اصلاح شدند. نتیجهٔ validator: **strict PASS، ۰ QUALITY**، `changedLines=0`.
+
+### Camera — بازنویسی و strict-pass
+
+سه کارت گرامر و سه نکتهٔ قالبی به آموزش واقعیِ `should`, `need + to-infinitive`, حال استمراری، `the way`, `black and white` و `hold on` تبدیل شدند. مثال‌های کپی‌شده و سؤال‌های تکراری اصلاح شدند؛ بانک سؤال کامل شد، جدول‌های صرف و مترادف‌ها اضافه شدند و پوشش line-sheet به ۱۰۰٪ رسید. پرانتزهای برچسب آوایی `(Ooh)` حذف شد و خود آوا و شناسهٔ line حفظ شد. نتیجه: **strict PASS، ۰ QUALITY**؛ validator یک `changedLines=1` برای همین تغییر نشانه‌گذاری ثبت می‌کند.
 
 این پیشرفت جزئی، رفع اولویت‌های P0/P1 راهنما برای کل سطح نیست. محتوای قالبی، بانک سؤال‌های ناقص/تکراری، جدول‌های صرف، مثال‌های کپی‌شده و دیگر ایرادهای محتوایی در آهنگ‌های دیگر هنوز حل‌نشده‌اند؛ سطح ۰۲ تأیید strict ندارد.
 
