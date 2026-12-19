@@ -1941,7 +1941,14 @@
         "text": "I have time.",
         "translationFa": "وقت دارم.",
         "translationEn": "I have time."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "possess",
+          "translationFa": "داشتن",
+          "translationEn": "to own or hold something"
+        }
+      ]
     },
     {
       "lexemeId": "en:will",
@@ -2077,7 +2084,14 @@
         "text": "Well, let us go.",
         "translationFa": "خب، بیا بریم.",
         "translationEn": "Well, let us go."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "properly",
+          "translationFa": "به‌خوبی",
+          "translationEn": "in a good or satisfactory way"
+        }
+      ]
     },
     {
       "lexemeId": "en:so",
@@ -2094,7 +2108,14 @@
         "text": "So kind.",
         "translationFa": "این‌قدر مهربون.",
         "translationEn": "So kind."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "therefore",
+          "translationFa": "بنابراین",
+          "translationEn": "for that reason"
+        }
+      ]
     },
     {
       "lexemeId": "en:just",
@@ -2111,7 +2132,14 @@
         "text": "Just a moment.",
         "translationFa": "فقط یه لحظه.",
         "translationEn": "Just a moment."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "simply",
+          "translationFa": "فقط؛ به‌سادگی",
+          "translationEn": "only or simply"
+        }
+      ]
     },
     {
       "lexemeId": "en:now",
@@ -2128,7 +2156,14 @@
         "text": "Now we go.",
         "translationFa": "حالا می‌ریم.",
         "translationEn": "Now we go."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "currently",
+          "translationFa": "در حال حاضر",
+          "translationEn": "at the present time"
+        }
+      ]
     },
     {
       "lexemeId": "en:when",
@@ -2332,7 +2367,14 @@
         "text": "More time.",
         "translationFa": "وقتِ بیشتر.",
         "translationEn": "More time."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "additional",
+          "translationFa": "بیشتر؛ اضافی",
+          "translationEn": "a greater or extra amount"
+        }
+      ]
     },
     {
       "lexemeId": "en:very",
@@ -2349,7 +2391,14 @@
         "text": "Very good.",
         "translationFa": "خیلی خوب.",
         "translationEn": "Very good."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "extremely",
+          "translationFa": "بسیار؛ به‌شدت",
+          "translationEn": "to a high degree"
+        }
+      ]
     },
     {
       "lexemeId": "en:too",
@@ -2366,7 +2415,14 @@
         "text": "Me too.",
         "translationFa": "منم همین‌طور.",
         "translationEn": "Me too."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "excessively",
+          "translationFa": "بیش از اندازه",
+          "translationEn": "more than is appropriate"
+        }
+      ]
     },
     {
       "lexemeId": "en:also",
@@ -2383,7 +2439,14 @@
         "text": "I also like it.",
         "translationFa": "منم دوستش دارم.",
         "translationEn": "I also like it."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "as well",
+          "translationFa": "همچنین",
+          "translationEn": "in addition"
+        }
+      ]
     },
     {
       "lexemeId": "en:only",
@@ -2400,7 +2463,14 @@
         "translationFa": "فقط تو.",
         "translationEn": "Only you."
       },
-      "ipa": "/ˈoʊnli/"
+      "ipa": "/ˈoʊnli/",
+      "synonyms": [
+        {
+          "text": "solely",
+          "translationFa": "فقط؛ تنها",
+          "translationEn": "with no one or nothing else included"
+        }
+      ]
     },
     {
       "lexemeId": "en:still",
@@ -2417,7 +2487,14 @@
         "text": "Still here.",
         "translationFa": "هنوز اینجا.",
         "translationEn": "Still here."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "yet",
+          "translationFa": "هنوز",
+          "translationEn": "up to the present time"
+        }
+      ]
     },
     {
       "lexemeId": "en:up",
@@ -2434,7 +2511,14 @@
         "text": "Pick up the pen.",
         "translationFa": "خودکار رو بردار.",
         "translationEn": "Pick up the pen."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "upward",
+          "translationFa": "رو به بالا",
+          "translationEn": "toward a higher place"
+        }
+      ]
     },
     {
       "lexemeId": "en:down",
@@ -2451,7 +2535,14 @@
         "text": "Sit down.",
         "translationFa": "بشین.",
         "translationEn": "Sit down."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "downward",
+          "translationFa": "رو به پایین",
+          "translationEn": "toward a lower place"
+        }
+      ]
     },
     {
       "lexemeId": "en:out",
@@ -2468,7 +2559,14 @@
         "text": "Go out.",
         "translationFa": "بیرون برو.",
         "translationEn": "Go out."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "outside",
+          "translationFa": "بیرون",
+          "translationEn": "away from the inside"
+        }
+      ]
     },
     {
       "lexemeId": "en:about",
@@ -2519,7 +2617,15 @@
         "text": "Over the hill.",
         "translationFa": "رویِ تپه.",
         "translationEn": "Over the hill."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "above",
+          "translationFa": "بالای",
+          "translationEn": "at a higher position",
+          "lexemeId": "en:above"
+        }
+      ]
     },
     {
       "lexemeId": "en:under",
@@ -2553,7 +2659,14 @@
         "text": "Eat, then sleep.",
         "translationFa": "بخور، بعد بخواب.",
         "translationEn": "Eat, then sleep."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "afterwards",
+          "translationFa": "بعد از آن",
+          "translationEn": "after that time"
+        }
+      ]
     },
     {
       "lexemeId": "en:there",
@@ -2570,7 +2683,14 @@
         "text": "There it is.",
         "translationFa": "اونجاست.",
         "translationEn": "There it is."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "in that place",
+          "translationFa": "آنجا",
+          "translationEn": "at that location"
+        }
+      ]
     },
     {
       "lexemeId": "en:here",
@@ -2587,7 +2707,14 @@
         "text": "Come here.",
         "translationFa": "بیا اینجا.",
         "translationEn": "Come here."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "in this place",
+          "translationFa": "اینجا",
+          "translationEn": "at this location"
+        }
+      ]
     },
     {
       "lexemeId": "en:love",
@@ -2604,7 +2731,14 @@
         "text": "I love my family.",
         "translationFa": "خانواده‌ام رو دوست دارم.",
         "translationEn": "I love my family."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "adore",
+          "translationFa": "عاشق بودن؛ دوست داشتن",
+          "translationEn": "to love deeply"
+        }
+      ]
     },
     {
       "lexemeId": "en:heart",
@@ -2655,7 +2789,14 @@
         "text": "I am going home.",
         "translationFa": "دارم می‌رم خونه.",
         "translationEn": "I am going home."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "house",
+          "translationFa": "خانه",
+          "translationEn": "the place where someone lives"
+        }
+      ]
     },
     {
       "lexemeId": "en:light",
@@ -2672,7 +2813,14 @@
         "text": "The light is soft.",
         "translationFa": "نور ملایمه.",
         "translationEn": "The light is soft."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "bright",
+          "translationFa": "روشن",
+          "translationEn": "giving or reflecting much light"
+        }
+      ]
     },
     {
       "lexemeId": "en:day",
@@ -2808,7 +2956,14 @@
         "text": "We live in a city.",
         "translationFa": "تو شهر زندگی می‌کنیم.",
         "translationEn": "We live in a city."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "reside",
+          "translationFa": "ساکن بودن",
+          "translationEn": "to have one’s home in a place"
+        }
+      ]
     },
     {
       "lexemeId": "en:world",
@@ -2876,7 +3031,14 @@
         "text": "An old book.",
         "translationFa": "یه کتابِ قدیمی.",
         "translationEn": "An old book."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "aged",
+          "translationFa": "پیر؛ قدیمی",
+          "translationEn": "having existed for a long time"
+        }
+      ]
     },
     {
       "lexemeId": "en:man",
@@ -2944,7 +3106,14 @@
         "text": "He plays guitar.",
         "translationFa": "گیتار می‌زنه.",
         "translationEn": "He plays guitar."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "perform",
+          "translationFa": "اجرا کردن",
+          "translationEn": "to perform music or a role"
+        }
+      ]
     },
     {
       "lexemeId": "en:find",
@@ -2961,7 +3130,14 @@
         "text": "I find my keys.",
         "translationFa": "کلیدم رو پیدا می‌کنم.",
         "translationEn": "I find my keys."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "discover",
+          "translationFa": "پیدا کردن؛ کشف کردن",
+          "translationEn": "to come upon something"
+        }
+      ]
     },
     {
       "lexemeId": "en:name",
@@ -2995,7 +3171,14 @@
         "translationFa": "کیفت رو بردار.",
         "translationEn": "Take your bag."
       },
-      "ipa": "/teɪk/"
+      "ipa": "/teɪk/",
+      "synonyms": [
+        {
+          "text": "grab",
+          "translationFa": "گرفتن",
+          "translationEn": "to seize or pick up"
+        }
+      ]
     },
     {
       "lexemeId": "en:arms",
@@ -3029,7 +3212,14 @@
         "text": "Kiss your mom.",
         "translationFa": "مامانت رو ببوس.",
         "translationEn": "Kiss your mom."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "peck",
+          "translationFa": "بوسه زدن",
+          "translationEn": "to give a brief kiss"
+        }
+      ]
     },
     {
       "lexemeId": "en:head",
@@ -3097,7 +3287,14 @@
         "translationFa": "زود برگرد.",
         "translationEn": "Come back soon."
       },
-      "ipa": "/bæk/"
+      "ipa": "/bæk/",
+      "synonyms": [
+        {
+          "text": "return",
+          "translationFa": "برگشتن",
+          "translationEn": "to go or come back"
+        }
+      ]
     },
     {
       "lexemeId": "en:work",
@@ -3114,7 +3311,14 @@
         "text": "I work at a school.",
         "translationFa": "تو مدرسه کار می‌کنم.",
         "translationEn": "I work at a school."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "labor",
+          "translationFa": "کار کردن",
+          "translationEn": "to do physical or mental effort"
+        }
+      ]
     },
     {
       "lexemeId": "en:before",
@@ -3131,7 +3335,14 @@
         "text": "Wash before you eat.",
         "translationFa": "قبل از خوردن دستت رو بشور.",
         "translationEn": "Wash before you eat."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "earlier",
+          "translationFa": "پیش‌تر",
+          "translationEn": "at an earlier time"
+        }
+      ]
     },
     {
       "lexemeId": "en:off",
@@ -3148,7 +3359,14 @@
         "text": "Get off the bus.",
         "translationFa": "از اتوبوس پیاده شو.",
         "translationEn": "Get off the bus."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "away",
+          "translationFa": "دور؛ جدا",
+          "translationEn": "away from a place or surface"
+        }
+      ]
     },
     {
       "lexemeId": "en:place",
@@ -3165,7 +3383,14 @@
         "text": "Place it on the table.",
         "translationFa": "بذارش روی میز.",
         "translationEn": "Place it on the table."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "put",
+          "translationFa": "گذاشتن",
+          "translationEn": "to set something somewhere"
+        }
+      ]
     },
     {
       "lexemeId": "en:tell",
@@ -3182,7 +3407,14 @@
         "text": "Tell me a story.",
         "translationFa": "یه داستان برام بگو.",
         "translationEn": "Tell me a story."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "inform",
+          "translationFa": "خبر دادن",
+          "translationEn": "to give someone information"
+        }
+      ]
     },
     {
       "lexemeId": "en:same",
@@ -3199,7 +3431,14 @@
         "text": "We are the same age.",
         "translationFa": "ما هم‌سنیم.",
         "translationEn": "We are the same age."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "identical",
+          "translationFa": "یکسان",
+          "translationEn": "exactly alike"
+        }
+      ]
     },
     {
       "lexemeId": "en:part",
@@ -3233,7 +3472,14 @@
         "text": "Keep the change.",
         "translationFa": "بقیهٔ پول رو نگه دار.",
         "translationEn": "Keep the change."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "retain",
+          "translationFa": "نگه‌داشتن",
+          "translationEn": "to continue to have something"
+        }
+      ]
     },
     {
       "lexemeId": "en:make",
@@ -3250,7 +3496,14 @@
         "text": "She makes music.",
         "translationFa": "موزیک می‌سازه.",
         "translationEn": "She makes music."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "create",
+          "translationFa": "ساختن",
+          "translationEn": "to bring something into existence"
+        }
+      ]
     },
     {
       "lexemeId": "en:hope",
@@ -3267,7 +3520,14 @@
         "translationFa": "امیدوارم حالت خوب باشه.",
         "translationEn": "I hope you are well."
       },
-      "ipa": "/hoʊp/"
+      "ipa": "/hoʊp/",
+      "synonyms": [
+        {
+          "text": "wish",
+          "translationFa": "امیدوار بودن",
+          "translationEn": "to want something to happen"
+        }
+      ]
     },
     {
       "lexemeId": "en:think",
@@ -3284,7 +3544,14 @@
         "text": "I think about you.",
         "translationFa": "بهت فکر می‌کنم.",
         "translationEn": "I think about you."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "believe",
+          "translationFa": "باور داشتن",
+          "translationEn": "to consider something true"
+        }
+      ]
     },
     {
       "lexemeId": "en:right",
@@ -3301,7 +3568,14 @@
         "text": "The right answer.",
         "translationFa": "جوابِ درست.",
         "translationEn": "The right answer."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "correct",
+          "translationFa": "درست",
+          "translationEn": "free from error"
+        }
+      ]
     },
     {
       "lexemeId": "en:hard",
@@ -3318,7 +3592,14 @@
         "text": "A hard question.",
         "translationFa": "سوالِ سخت.",
         "translationEn": "A hard question."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "difficult",
+          "translationFa": "سخت",
+          "translationEn": "not easy to do"
+        }
+      ]
     },
     {
       "lexemeId": "en:loud",
@@ -3335,7 +3616,14 @@
         "text": "Speak loud and clear.",
         "translationFa": "بلند و واضح حرف بزن.",
         "translationEn": "Speak loud and clear."
-      }
+      },
+      "synonyms": [
+        {
+          "text": "noisy",
+          "translationFa": "پرسروصدا",
+          "translationEn": "making a lot of sound"
+        }
+      ]
     },
     {
       "lexemeId": "en:baby",
@@ -3382,9 +3670,9 @@
       "partEn": "noun",
       "tone": "blue",
       "example": {
-        "text": "Silence ain't golden, you know that it's only blue",
-        "translationFa": "سکوت ain't طلایی , تو دانستن آن آن only آبی",
-        "translationEn": "Silence ain't golden, you know that it's only blue"
+        "text": "The blue folder is on the desk.",
+        "translationFa": "پوشهٔ آبی روی میزه.",
+        "translationEn": "The blue folder is on the desk."
       },
       "ipa": "/bluː/"
     },
@@ -3399,9 +3687,9 @@
       "partEn": "pronoun + verb contraction",
       "tone": "blue",
       "example": {
-        "text": "Silence ain't golden, you know that it's only blue",
-        "translationFa": "سکوت ain't طلایی , تو دانستن آن آن only آبی",
-        "translationEn": "Silence ain't golden, you know that it's only blue"
+        "text": "It's already noon.",
+        "translationFa": "الان دیگه ظهر شده.",
+        "translationEn": "It's already noon."
       },
       "ipa": "/ɪts/"
     },
@@ -3416,11 +3704,18 @@
       "partEn": "adjective",
       "tone": "blue",
       "example": {
-        "text": "Silence is never golden",
-        "translationFa": "سکوت است هرگز طلایی",
-        "translationEn": "Silence is never golden"
+        "text": "The sunset turned the clouds golden.",
+        "translationFa": "غروب ابرها رو طلایی کرد.",
+        "translationEn": "The sunset turned the clouds golden."
       },
-      "ipa": "/ɡoʊldʌn/"
+      "ipa": "/ɡoʊldʌn/",
+      "synonyms": [
+        {
+          "text": "gold-coloured",
+          "translationFa": "طلایی‌رنگ",
+          "translationEn": "having the yellow colour of gold"
+        }
+      ]
     },
     {
       "lexemeId": "en:know",
@@ -3437,7 +3732,14 @@
         "translationFa": "اسمش رو می‌دونی؟",
         "translationEn": "Do you know her name?"
       },
-      "ipa": "/noʊ/"
+      "ipa": "/noʊ/",
+      "synonyms": [
+        {
+          "text": "understand",
+          "translationFa": "دانستن؛ فهمیدن",
+          "translationEn": "to have knowledge of something"
+        }
+      ]
     },
     {
       "lexemeId": "en:silence",
@@ -3450,9 +3752,9 @@
       "partEn": "noun",
       "tone": "blue",
       "example": {
-        "text": "Silence is never golden",
-        "translationFa": "سکوت است هرگز طلایی",
-        "translationEn": "Silence is never golden"
+        "text": "A moment of silence followed the announcement.",
+        "translationFa": "بعد از اعلام خبر، لحظه‌ای سکوت شد.",
+        "translationEn": "A moment of silence followed the announcement."
       },
       "ipa": "/saɪlʌns/"
     },
@@ -3467,9 +3769,9 @@
       "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
-        "text": "Over and all of above, I hope for",
-        "translationFa": "تمام‌شده/روی و همه از above , من امید داشتن برای",
-        "translationEn": "Over and all of above, I hope for"
+        "text": "The apartment above ours is empty.",
+        "translationFa": "آپارتمانِ بالای خانهٔ ما خالیه.",
+        "translationEn": "The apartment above ours is empty."
       },
       "ipa": "/ʌbʌv/"
     },
@@ -3484,9 +3786,9 @@
       "partEn": "auxiliary verb / negation",
       "tone": "blue",
       "example": {
-        "text": "Silence ain't golden, you know that it's only blue",
-        "translationFa": "سکوت ain't طلایی , تو دانستن آن آن only آبی",
-        "translationEn": "Silence ain't golden, you know that it's only blue"
+        "text": "This ain't the right address.",
+        "translationFa": "این نشانی درست نیست.",
+        "translationEn": "This ain't the right address."
       },
       "ipa": "/eɪnt/"
     },
@@ -3501,9 +3803,9 @@
       "partEn": "auxiliary verb / negation",
       "tone": "blue",
       "example": {
-        "text": "I can't help but holding on, on",
-        "translationFa": "من can't کمک کردن اما نگه داشتن ادامه , ادامه",
-        "translationEn": "I can't help but holding on, on"
+        "text": "I can't stay after six.",
+        "translationFa": "نمی‌تونم بعد از ساعت شش بمونم.",
+        "translationEn": "I can't stay after six."
       },
       "ipa": "/kænt/"
     },
@@ -3522,7 +3824,14 @@
         "translationFa": "تا ابد دوستت دارم.",
         "translationEn": "I love you forever."
       },
-      "ipa": "/fɝɛvɝ/"
+      "ipa": "/fɝɛvɝ/",
+      "synonyms": [
+        {
+          "text": "always",
+          "translationFa": "برای همیشه",
+          "translationEn": "for all time"
+        }
+      ]
     },
     {
       "lexemeId": "en:happiness",
@@ -3535,9 +3844,9 @@
       "partEn": "noun",
       "tone": "blue",
       "example": {
-        "text": "Happiness is all you know, but",
-        "translationFa": "خوشبختی است همه تو دانستن , اما",
-        "translationEn": "Happiness is all you know, but"
+        "text": "Happiness often comes from small things.",
+        "translationFa": "خوشحالی خیلی وقت‌ها از چیزهای کوچیک میاد.",
+        "translationEn": "Happiness often comes from small things."
       },
       "ipa": "/hæpiːnʌs/"
     },
@@ -3556,7 +3865,14 @@
         "translationFa": "راهنما می‌تونه کمک کند ایستگاه رو پیدا کنی.",
         "translationEn": "The guide can help you find the station."
       },
-      "ipa": "/hɛlp/"
+      "ipa": "/hɛlp/",
+      "synonyms": [
+        {
+          "text": "assist",
+          "translationFa": "کمک کردن",
+          "translationEn": "to make a task easier for someone"
+        }
+      ]
     },
     {
       "lexemeId": "en:holding",
@@ -3569,11 +3885,18 @@
       "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
-        "text": "I can't help but holding on, on",
-        "translationFa": "من can't کمک کردن اما نگه داشتن ادامه , ادامه",
-        "translationEn": "I can't help but holding on, on"
+        "text": "She is holding a paper cup.",
+        "translationFa": "او یک لیوان کاغذی دستشه.",
+        "translationEn": "She is holding a paper cup."
       },
-      "ipa": "/hoʊldɪŋ/"
+      "ipa": "/hoʊldɪŋ/",
+      "synonyms": [
+        {
+          "text": "gripping",
+          "translationFa": "محکم گرفتن",
+          "translationEn": "keeping something in one’s hand"
+        }
+      ]
     },
     {
       "lexemeId": "en:i-ll",
@@ -3586,9 +3909,9 @@
       "partEn": "pronoun + modal contraction",
       "tone": "blue",
       "example": {
-        "text": "I'll be forever lonely",
-        "translationFa": "من بودن همیشه تنها",
-        "translationEn": "I'll be forever lonely"
+        "text": "I'll bring the notes tomorrow.",
+        "translationFa": "فردا یادداشت‌ها رو میارم.",
+        "translationEn": "I'll bring the notes tomorrow."
       },
       "ipa": "/ɪl/"
     },
@@ -3603,9 +3926,9 @@
       "partEn": "pronoun + verb contraction",
       "tone": "blue",
       "example": {
-        "text": "Quietly stuck in the moment, I'm not over you",
-        "translationFa": "Quietly گیر در لحظه , من نه تمام‌شده/روی تو",
-        "translationEn": "Quietly stuck in the moment, I'm not over you"
+        "text": "I'm ready for the next question.",
+        "translationFa": "برای سؤال بعدی آماده‌ام.",
+        "translationEn": "I'm ready for the next question."
       },
       "ipa": "/ɪm/"
     },
@@ -3620,11 +3943,18 @@
       "partEn": "adjective",
       "tone": "blue",
       "example": {
-        "text": "I'll be forever lonely",
-        "translationFa": "من بودن همیشه تنها",
-        "translationEn": "I'll be forever lonely"
+        "text": "He felt lonely in the new city.",
+        "translationFa": "او در شهر جدید احساس تنهایی می‌کرد.",
+        "translationEn": "He felt lonely in the new city."
       },
-      "ipa": "/loʊnliː/"
+      "ipa": "/loʊnliː/",
+      "synonyms": [
+        {
+          "text": "alone",
+          "translationFa": "تنها",
+          "translationEn": "without other people nearby"
+        }
+      ]
     },
     {
       "lexemeId": "en:moment",
@@ -3658,7 +3988,14 @@
         "translationFa": "هیچ‌وقت قبل خواب نمی‌خورم.",
         "translationEn": "I never eat before bed."
       },
-      "ipa": "/nɛvɝ/"
+      "ipa": "/nɛvɝ/",
+      "synonyms": [
+        {
+          "text": "not ever",
+          "translationFa": "هرگز",
+          "translationEn": "at no time"
+        }
+      ]
     },
     {
       "lexemeId": "en:quietly",
@@ -3671,11 +4008,18 @@
       "partEn": "adverb",
       "tone": "blue",
       "example": {
-        "text": "Quietly stuck in the moment, I'm not over you",
-        "translationFa": "Quietly گیر در لحظه , من نه تمام‌شده/روی تو",
-        "translationEn": "Quietly stuck in the moment, I'm not over you"
+        "text": "They quietly closed the door.",
+        "translationFa": "آن‌ها بی‌سروصدا در را بستند.",
+        "translationEn": "They quietly closed the door."
       },
-      "ipa": "/kwaɪʌtliː/"
+      "ipa": "/kwaɪʌtliː/",
+      "synonyms": [
+        {
+          "text": "silently",
+          "translationFa": "بی‌صدا",
+          "translationEn": "without making noise"
+        }
+      ]
     },
     {
       "lexemeId": "en:stuck",
@@ -3688,11 +4032,18 @@
       "partEn": "adjective",
       "tone": "blue",
       "example": {
-        "text": "Quietly stuck in the moment, I'm not over you",
-        "translationFa": "Quietly گیر در لحظه , من نه تمام‌شده/روی تو",
-        "translationEn": "Quietly stuck in the moment, I'm not over you"
+        "text": "The zipper is stuck.",
+        "translationFa": "زیپ گیر کرده.",
+        "translationEn": "The zipper is stuck."
       },
-      "ipa": "/stʌk/"
+      "ipa": "/stʌk/",
+      "synonyms": [
+        {
+          "text": "trapped",
+          "translationFa": "گیر افتاده",
+          "translationEn": "unable to move or get free"
+        }
+      ]
     },
     {
       "lexemeId": "en:used",
@@ -3705,11 +4056,18 @@
       "partEn": "verb (past)/adjective",
       "tone": "blue",
       "example": {
-        "text": "But she used to be a friend of mine",
-        "translationFa": "اما she عادت داشت به بودن یک دوست از mine",
-        "translationEn": "But she used to be a friend of mine"
+        "text": "I used the key to open the cabinet.",
+        "translationFa": "از کلید برای بازکردن کمد استفاده کردم.",
+        "translationEn": "I used the key to open the cabinet."
       },
-      "ipa": "/juːzd/"
+      "ipa": "/juːzd/",
+      "synonyms": [
+        {
+          "text": "accustomed",
+          "translationFa": "عادت‌کرده",
+          "translationEn": "familiar with something through experience"
+        }
+      ]
     },
     {
       "lexemeId": "en:alive",
@@ -3722,11 +4080,18 @@
       "partEn": "adjective",
       "tone": "blue",
       "example": {
-        "text": "Yeah, we used to set the dream alive",
-        "translationFa": "Yeah , ما عادت داشت به set رویا زنده",
-        "translationEn": "Yeah, we used to set the dream alive"
+        "text": "The plant stayed alive through winter.",
+        "translationFa": "گیاه در طول زمستان زنده موند.",
+        "translationEn": "The plant stayed alive through winter."
       },
-      "ipa": "/ʌlaɪv/"
+      "ipa": "/ʌlaɪv/",
+      "synonyms": [
+        {
+          "text": "living",
+          "translationFa": "زنده",
+          "translationEn": "not dead"
+        }
+      ]
     },
     {
       "lexemeId": "en:behind",
@@ -3760,7 +4125,14 @@
         "translationFa": "می‌تونیم رنگ تابلو رو عوض کنیم.",
         "translationEn": "We can change the color of the sign."
       },
-      "ipa": "/tʃeɪndʒ/"
+      "ipa": "/tʃeɪndʒ/",
+      "synonyms": [
+        {
+          "text": "alter",
+          "translationFa": "تغییر دادن",
+          "translationEn": "to make something different"
+        }
+      ]
     },
     {
       "lexemeId": "en:died",
@@ -3773,11 +4145,18 @@
       "partEn": "verb (past)/adjective",
       "tone": "blue",
       "example": {
-        "text": "'Til the day it sunk and slowly died",
-        "translationFa": "' Til روز آن غرق شد و آهسته مرد",
-        "translationEn": "'Til the day it sunk and slowly died"
+        "text": "The battery died before the trip ended.",
+        "translationFa": "باتری پیش از پایان سفر از کار افتاد.",
+        "translationEn": "The battery died before the trip ended."
       },
-      "ipa": "/daɪd/"
+      "ipa": "/daɪd/",
+      "synonyms": [
+        {
+          "text": "passed away",
+          "translationFa": "درگذشت",
+          "translationEn": "to stop living"
+        }
+      ]
     },
     {
       "lexemeId": "en:dream",
@@ -3807,11 +4186,18 @@
       "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
-        "text": "Leading forward, but fell behind",
-        "translationFa": "Leading جلو , اما افتاد عقب",
-        "translationEn": "Leading forward, but fell behind"
+        "text": "The temperature fell overnight.",
+        "translationFa": "دما در طول شب پایین اومد.",
+        "translationEn": "The temperature fell overnight."
       },
-      "ipa": "/fɛl/"
+      "ipa": "/fɛl/",
+      "synonyms": [
+        {
+          "text": "dropped",
+          "translationFa": "افتاد",
+          "translationEn": "moved downward, often suddenly"
+        }
+      ]
     },
     {
       "lexemeId": "en:forward",
@@ -3824,11 +4210,18 @@
       "partEn": "adverb",
       "tone": "blue",
       "example": {
-        "text": "Leading forward, but fell behind",
-        "translationFa": "Leading جلو , اما افتاد عقب",
-        "translationEn": "Leading forward, but fell behind"
+        "text": "She stepped forward to ask a question.",
+        "translationFa": "او برای پرسیدن یک سؤال جلو رفت.",
+        "translationEn": "She stepped forward to ask a question."
       },
-      "ipa": "/fɔːɹwɝd/"
+      "ipa": "/fɔːɹwɝd/",
+      "synonyms": [
+        {
+          "text": "ahead",
+          "translationFa": "به جلو",
+          "translationEn": "toward the front"
+        }
+      ]
     },
     {
       "lexemeId": "en:hundred",
@@ -3841,9 +4234,9 @@
       "partEn": "verb (past)/adjective",
       "tone": "blue",
       "example": {
-        "text": "Oh, I missed the mark a hundred times",
-        "translationFa": "Oh , من از دست دادم هدف یک صد بار",
-        "translationEn": "Oh, I missed the mark a hundred times"
+        "text": "A hundred people joined the workshop.",
+        "translationFa": "صد نفر در کارگاه شرکت کردند.",
+        "translationEn": "A hundred people joined the workshop."
       },
       "ipa": "/hʌndɹʌd/"
     },
@@ -3858,11 +4251,18 @@
       "partEn": "verb/noun (gerund)",
       "tone": "blue",
       "example": {
-        "text": "Leading forward, but fell behind",
-        "translationFa": "Leading جلو , اما افتاد عقب",
-        "translationEn": "Leading forward, but fell behind"
+        "text": "Who is leading the meeting today?",
+        "translationFa": "امروز چه کسی جلسه رو هدایت می‌کنه؟",
+        "translationEn": "Who is leading the meeting today?"
       },
-      "ipa": "/liːdɪŋ/"
+      "ipa": "/liːdɪŋ/",
+      "synonyms": [
+        {
+          "text": "guiding",
+          "translationFa": "هدایت کردن",
+          "translationEn": "showing others where to go"
+        }
+      ]
     },
     {
       "lexemeId": "en:loneliness",
@@ -3875,9 +4275,9 @@
       "partEn": "noun",
       "tone": "blue",
       "example": {
-        "text": "Loneliness redefined",
-        "translationFa": "Loneliness redefined",
-        "translationEn": "Loneliness redefined"
+        "text": "Loneliness can affect a person’s sleep.",
+        "translationFa": "تنهایی می‌تونه روی خواب آدم اثر بذاره.",
+        "translationEn": "Loneliness can affect a person’s sleep."
       },
       "ipa": "/loʊnliːnʌs/"
     },
@@ -3892,11 +4292,18 @@
       "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
-        "text": "Oh, I missed the mark a hundred times",
-        "translationFa": "Oh , من از دست دادم هدف یک صد بار",
-        "translationEn": "Oh, I missed the mark a hundred times"
+        "text": "Put a mark beside the correct answer.",
+        "translationFa": "کنار پاسخ درست یک علامت بگذار.",
+        "translationEn": "Put a mark beside the correct answer."
       },
-      "ipa": "/mɑːɹk/"
+      "ipa": "/mɑːɹk/",
+      "synonyms": [
+        {
+          "text": "sign",
+          "translationFa": "علامت",
+          "translationEn": "a visible indication"
+        }
+      ]
     },
     {
       "lexemeId": "en:mine",
@@ -3926,11 +4333,18 @@
       "partEn": "verb (past)/adjective",
       "tone": "blue",
       "example": {
-        "text": "Oh, I missed the mark a hundred times",
-        "translationFa": "Oh , من از دست دادم هدف یک صد بار",
-        "translationEn": "Oh, I missed the mark a hundred times"
+        "text": "We missed the last train.",
+        "translationFa": "از قطار آخر جا موندیم.",
+        "translationEn": "We missed the last train."
       },
-      "ipa": "/mɪst/"
+      "ipa": "/mɪst/",
+      "synonyms": [
+        {
+          "text": "failed to catch",
+          "translationFa": "از دست داد",
+          "translationEn": "did not catch or reach in time"
+        }
+      ]
     },
     {
       "lexemeId": "en:night",
@@ -3960,11 +4374,18 @@
       "partEn": "verb",
       "tone": "blue",
       "example": {
-        "text": "Oh, it took a while to read the signs",
-        "translationFa": "Oh , آن گرفت یک مدتی به خواندن نشانه‌ها",
-        "translationEn": "Oh, it took a while to read the signs"
+        "text": "I read the instructions twice.",
+        "translationFa": "دستورالعمل رو دو بار خوندم.",
+        "translationEn": "I read the instructions twice."
       },
-      "ipa": "/ɹɛd/"
+      "ipa": "/ɹɛd/",
+      "synonyms": [
+        {
+          "text": "interpret",
+          "translationFa": "تفسیر کردن",
+          "translationEn": "to make sense of written or visual signs"
+        }
+      ]
     },
     {
       "lexemeId": "en:redefined",
@@ -3977,11 +4398,18 @@
       "partEn": "verb (past)/adjective",
       "tone": "blue",
       "example": {
-        "text": "Loneliness redefined",
-        "translationFa": "Loneliness redefined",
-        "translationEn": "Loneliness redefined"
+        "text": "The new design redefined the brand.",
+        "translationFa": "طرح تازه هویت برند رو از نو تعریف کرد.",
+        "translationEn": "The new design redefined the brand."
       },
-      "ipa": "/ɹiːdɪfaɪnd/"
+      "ipa": "/ɹiːdɪfaɪnd/",
+      "synonyms": [
+        {
+          "text": "reshaped",
+          "translationFa": "از نو تعریف کرد",
+          "translationEn": "changed the meaning or nature of something"
+        }
+      ]
     },
     {
       "lexemeId": "en:set",
@@ -3998,7 +4426,14 @@
         "translationFa": "شاخه‌های خشک می‌تونستن حصار رو آتش بزنند.",
         "translationEn": "The dry branches could set fire to the fence."
       },
-      "ipa": "/sɛt/"
+      "ipa": "/sɛt/",
+      "synonyms": [
+        {
+          "text": "put",
+          "translationFa": "گذاشتن",
+          "translationEn": "to place something in a position"
+        }
+      ]
     },
     {
       "lexemeId": "en:signs",
@@ -4011,11 +4446,18 @@
       "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
-        "text": "Oh, it took a while to read the signs",
-        "translationFa": "Oh , آن گرفت یک مدتی به خواندن نشانه‌ها",
-        "translationEn": "Oh, it took a while to read the signs"
+        "text": "The signs point to the station.",
+        "translationFa": "تابلوها مسیر ایستگاه رو نشون می‌دن.",
+        "translationEn": "The signs point to the station."
       },
-      "ipa": "/saɪnz/"
+      "ipa": "/saɪnz/",
+      "synonyms": [
+        {
+          "text": "clues",
+          "translationFa": "نشانه‌ها",
+          "translationEn": "facts that help explain a situation"
+        }
+      ]
     },
     {
       "lexemeId": "en:slowly",
@@ -4028,11 +4470,18 @@
       "partEn": "adverb",
       "tone": "blue",
       "example": {
-        "text": "'Til the day it sunk and slowly died",
-        "translationFa": "' Til روز آن غرق شد و آهسته مرد",
-        "translationEn": "'Til the day it sunk and slowly died"
+        "text": "Please speak slowly during the recording.",
+        "translationFa": "لطفاً هنگام ضبط آهسته صحبت کن.",
+        "translationEn": "Please speak slowly during the recording."
       },
-      "ipa": "/sloʊliː/"
+      "ipa": "/sloʊliː/",
+      "synonyms": [
+        {
+          "text": "gradually",
+          "translationFa": "به‌آرامی؛ تدریجی",
+          "translationEn": "at a low speed or in small stages"
+        }
+      ]
     },
     {
       "lexemeId": "en:sunk",
@@ -4045,11 +4494,18 @@
       "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
-        "text": "'Til the day it sunk and slowly died",
-        "translationFa": "' Til روز آن غرق شد و آهسته مرد",
-        "translationEn": "'Til the day it sunk and slowly died"
+        "text": "The stone sank to the bottom of the pool.",
+        "translationFa": "سنگ به ته استخر فرو رفت.",
+        "translationEn": "The stone sank to the bottom of the pool."
       },
-      "ipa": "/sʌŋk/"
+      "ipa": "/sʌŋk/",
+      "synonyms": [
+        {
+          "text": "submerged",
+          "translationFa": "زیر آب رفت",
+          "translationEn": "gone below the surface of water"
+        }
+      ]
     },
     {
       "lexemeId": "en:til",
@@ -4079,11 +4535,18 @@
       "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
-        "text": "Oh, I missed the mark a hundred times",
-        "translationFa": "Oh , من از دست دادم هدف یک صد بار",
-        "translationEn": "Oh, I missed the mark a hundred times"
+        "text": "I checked the schedule three times.",
+        "translationFa": "برنامه رو سه بار بررسی کردم.",
+        "translationEn": "I checked the schedule three times."
       },
-      "ipa": "/taɪmz/"
+      "ipa": "/taɪmz/",
+      "synonyms": [
+        {
+          "text": "occasions",
+          "translationFa": "دفعات",
+          "translationEn": "instances when something happens"
+        }
+      ]
     },
     {
       "lexemeId": "en:took",
@@ -4096,11 +4559,18 @@
       "partEn": "noun / verb (context-dependent)",
       "tone": "blue",
       "example": {
-        "text": "Oh, it took a while to read the signs",
-        "translationFa": "Oh , آن گرفت یک مدتی به خواندن نشانه‌ها",
-        "translationEn": "Oh, it took a while to read the signs"
+        "text": "It took ten minutes to reach the station.",
+        "translationFa": "رسیدن به ایستگاه ده دقیقه طول کشید.",
+        "translationEn": "It took ten minutes to reach the station."
       },
-      "ipa": "/tʊk/"
+      "ipa": "/tʊk/",
+      "synonyms": [
+        {
+          "text": "required",
+          "translationFa": "زمان برد",
+          "translationEn": "needed a particular amount of time"
+        }
+      ]
     },
     {
       "lexemeId": "en:tried",
@@ -4113,11 +4583,18 @@
       "partEn": "verb (past)/adjective",
       "tone": "blue",
       "example": {
-        "text": "Tried to take it back and change the night",
-        "translationFa": "تلاش کردم به گرفتن آن بازگشت و تغییر دادن شب",
-        "translationEn": "Tried to take it back and change the night"
+        "text": "They tried a new recipe on Sunday.",
+        "translationFa": "یکشنبه دستور پخت تازه‌ای رو امتحان کردند.",
+        "translationEn": "They tried a new recipe on Sunday."
       },
-      "ipa": "/tɹaɪd/"
+      "ipa": "/tɹaɪd/",
+      "synonyms": [
+        {
+          "text": "attempted",
+          "translationFa": "تلاش کرد",
+          "translationEn": "made an effort to do something"
+        }
+      ]
     },
     {
       "lexemeId": "en:while",
@@ -4158,116 +4635,87 @@
     {
       "id": "g-blue",
       "conceptId": "en:main-theme",
-      "tagFa": "مضمون و معنا",
-      "tagEn": "Meaning & use",
-      "titleFa": "مضمون و استعاره",
-      "titleEn": "Theme and metaphor",
-      "bodyFa": "پس از جدایی، راوی بالاخره نشانه‌ها رو می‌فهمد. کسی که زمانی دوستش بود، حالا دور شده است. او جلو می‌رود، اما تنهایی معنای تازه‌ای پیدا می‌کند.",
-      "bodyEn": "The colour blue stands for sadness; “not over you” means the speaker has not emotionally moved on.",
+      "tagFa": "دستور زبان",
+      "tagEn": "Grammar",
+      "titleFa": "گذشتهٔ ساده برای اتفاقِ تمام‌شده",
+      "titleEn": "Past simple: a completed change",
+      "bodyFa": "در line-1 ساختار it took a while یک رویدادِ تمام‌شده در گذشته را می‌گوید؛ فعل take به took تغییر کرده. در line-15 هم missed و در line-16 tried و take it back روایت را در گذشته نگه می‌دارند. گذشتهٔ ساده برای عادتِ تکراری نیست؛ برای آن از used to استفاده می‌کنیم.",
+      "bodyEn": "The simple past presents completed events: took in line 1, missed in line 15, and tried in line 16. It differs from a past habit, which is expressed with used to.",
       "example": {
-        "text": "Oh, it took a while to read the signs",
-        "translationFa": "اوه، مدتی طول کشید تا نشانه‌ها رو بفهمم",
-        "translationEn": "Oh, it took a while to read the signs"
+        "text": "She took the wrong bus yesterday.",
+        "translationFa": "او دیروز سوار اتوبوس اشتباهی شد.",
+        "translationEn": "She took the wrong bus yesterday."
       },
       "lineIds": [
         "line-1",
-        "line-2",
-        "line-3",
-        "line-4",
-        "line-5",
-        "line-6",
-        "line-7",
-        "line-8",
-        "line-19",
-        "line-20",
-        "line-21",
-        "line-22"
+        "line-15",
+        "line-16"
       ],
-      "takeawayFa": "به مضمون و تصویرهای اصلی ترانه توجه کن.",
-      "takeawayEn": "Theme and metaphor",
+      "takeawayFa": "برای رویداد تمام‌شده، فعل را در گذشتهٔ ساده می‌آوریم.",
+      "takeawayEn": "Use the simple past for completed past events.",
       "check": {
-        "promptFa": "مضمون اصلی این بخش چیست؟",
-        "promptEn": "What role does Theme and metaphor play?",
-        "answerFa": "پس از جدایی، راوی بالاخره نشانه‌ها رو می‌فهمد. کسی که زمانی دوستش بود، حالا دور شده است. او جلو می‌رود، اما تنهایی معنای تازه‌ای پیدا می‌کند.",
-        "answerEn": "loss and silence"
+        "promptFa": "Which is a completed past event: “She takes the bus” or “She took the bus yesterday”?",
+        "promptEn": "Past simple: a completed change",
+        "answerFa": "She took the bus yesterday.",
+        "answerEn": "She took the bus yesterday."
       }
     },
     {
       "id": "g-phrase",
       "conceptId": "en:key-phrase",
-      "tagFa": "عبارت و کاربرد",
-      "tagEn": "Meaning & use",
-      "titleFa": "عبارتِ کلیدی در بافت",
-      "titleEn": "Key phrase",
-      "bodyFa": "عبارت «Quietly stuck in the moment, I'm not over you» رو در بافتِ ترانه بخوان؛ معنی آن از واژه‌های اطراف و مضمون کلی روشن می‌شه.",
-      "bodyEn": "The song’s recurring phrase “quietly stuck in the moment” carries the central idea.",
+      "tagFa": "دستور زبان",
+      "tagEn": "Grammar",
+      "titleFa": "used to + فعل ساده برای عادت گذشته",
+      "titleEn": "Used to + base verb: a former habit",
+      "bodyFa": "در line-2 می‌گوید she used to be a friend؛ used to اینجا عادت یا وضعیتی را نشان می‌دهد که قبلاً برقرار بوده و حالا دیگر نیست. بعد از used to فعل ساده می‌آید: used to be، نه used to was. در line-17 نیز همین الگو تکرار می‌شود.",
+      "bodyEn": "Used to + base verb describes a past habit or state that no longer holds. The song uses used to be in lines 2 and 17. Keep the verb after used to in its base form.",
       "example": {
-        "text": "Quietly stuck in the moment, I'm not over you",
-        "translationFa": "بی‌صدا در آن لحظه گیر کرده‌ام؛ هنوز از تو نگذشته‌ام",
-        "translationEn": "Quietly stuck in the moment, I'm not over you"
+        "text": "We used to live near the river.",
+        "translationFa": "قبلاً نزدیک رودخونه زندگی می‌کردیم.",
+        "translationEn": "We used to live near the river."
       },
       "lineIds": [
-        "line-9",
-        "line-10",
-        "line-11",
-        "line-12",
-        "line-13",
-        "line-14",
-        "line-15",
-        "line-16",
-        "line-23",
-        "line-25",
-        "line-26",
-        "line-28",
-        "line-27",
-        "line-29"
+        "line-2",
+        "line-17"
       ],
-      "takeawayFa": "عبارت رو همراه با بافت و ترجیع‌بند یاد بگیر.",
-      "takeawayEn": "Key phrase",
+      "takeawayFa": "بعد از used to، شکل سادهٔ فعل می‌آید.",
+      "takeawayEn": "Use the base form after used to.",
       "check": {
-        "promptFa": "برای فهم این عبارت به چه چیزی توجه می‌کنیم؟",
-        "promptEn": "What role does Key phrase play?",
-        "answerFa": "به بافت و مضمون ترانه",
-        "answerEn": "loss and silence"
+        "promptFa": "Complete: They used to ___ here. (work / worked)",
+        "promptEn": "Used to + base verb: a former habit",
+        "answerFa": "work",
+        "answerEn": "work"
       }
     },
     {
       "id": "g-imagery",
       "conceptId": "en:imagery",
-      "tagFa": "تصویرسازی",
-      "tagEn": "Meaning & use",
-      "titleFa": "تصویرسازی و حال‌وهوا",
-      "titleEn": "Imagery and mood",
-      "bodyFa": "در سکوتِ یک لحظه گیر کرده و هنوز نتوانسته از آن رابطه بگذرد. بارها اشتباه کرده و آرزو می‌کند بتواند آن شب رو تغییر دهد.",
-      "bodyEn": "Notice how the imagery supports the theme of loss and silence.",
+      "tagFa": "دستور زبان",
+      "tagEn": "Grammar",
+      "titleFa": "but برای نشان‌دادن تضاد",
+      "titleEn": "But for contrast",
+      "bodyFa": "در line-5 تا line-7، but می‌آید تا انتظارِ شنونده را عوض کند: یک جمله از خواسته یا دانسته می‌گوید و جملهٔ بعد محدودیت یا تضاد را اضافه می‌کند. but معمولاً دو عبارت یا دو جملهٔ هم‌پایه را به هم وصل می‌کند؛ خودش معنی «چون» یا «پس» نمی‌دهد.",
+      "bodyEn": "But introduces a contrast. In lines 5–7 it turns from what is hoped for or known to a contrasting limitation. It joins contrasting ideas rather than giving a reason or result.",
       "example": {
-        "text": "Silence is never golden",
-        "translationFa": "سکوت همیشه هم طلا نیست",
-        "translationEn": "Silence is never golden"
+        "text": "I wanted to call, but my phone was dead.",
+        "translationFa": "می‌خواستم زنگ بزنم، ولی گوشیم خاموش شده بود.",
+        "translationEn": "I wanted to call, but my phone was dead."
       },
       "lineIds": [
-        "line-22",
-        "line-23",
-        "line-24",
-        "line-25",
-        "line-26",
-        "line-27",
-        "line-28",
-        "line-29",
-        "line-8",
-        "line-9",
-        "line-11",
-        "line-12",
-        "line-14",
-        "line-13"
+        "line-5",
+        "line-6",
+        "line-7",
+        "line-19",
+        "line-20",
+        "line-21"
       ],
-      "takeawayFa": "تصویرها رو به احساس و مضمون پیوند بده.",
-      "takeawayEn": "Imagery and mood",
+      "takeawayFa": "از but برای وصل‌کردن دو فکرِ متضاد استفاده کن.",
+      "takeawayEn": "Use but to connect contrasting ideas.",
       "check": {
-        "promptFa": "تصویرهای ترانه چه چیزی می‌سازند؟",
-        "promptEn": "What role does Imagery and mood play?",
-        "answerFa": "حال‌وهوا و مضمون ترانه",
-        "answerEn": "loss and silence"
+        "promptFa": "In “I was tired, but I kept walking,” what does but signal?",
+        "promptEn": "But for contrast",
+        "answerFa": "contrast",
+        "answerEn": "contrast"
       }
     }
   ],
@@ -4278,8 +4726,8 @@
       "text": "Oh, it took a while to read the signs",
       "translationFa": "اوه، مدتی طول کشید تا نشانه‌ها رو بفهمم",
       "translationEn": "Oh, it took a while to read the signs",
-      "contextFa": "این سطر تصویری از The song uses blue as a colour for sadness after a relationship: silence is not golden, and the narrator remains stuck in the moment. می‌سازد.",
-      "contextEn": "This line contributes to the song’s theme of loss and silence.",
+      "contextFa": "read the signs یعنی از روی نشانه‌ها موقعیت را فهمیدن، نه خواندنِ تابلوها.",
+      "contextEn": "Read the signs means interpret clues, not read written signs.",
       "lineId": "line-1"
     },
     {
@@ -4288,8 +4736,8 @@
       "text": "Loneliness redefined",
       "translationFa": "تنهایی معنای تازه‌ای پیدا کرد",
       "translationEn": "Loneliness redefined",
-      "contextFa": "این سطر تصویری از The song uses blue as a colour for sadness after a relationship: silence is not golden, and the narrator remains stuck in the moment. می‌سازد.",
-      "contextEn": "This line contributes to the song’s theme of loss and silence.",
+      "contextFa": "به نقش دستوری واژه‌ها و رابطهٔ آن‌ها در همین عبارت توجه کن؛ معنی از بافت جمله روشن می‌شود.",
+      "contextEn": "Notice the grammatical roles and how the words relate; context helps fix the meaning.",
       "lineId": "line-4"
     },
     {
@@ -4298,8 +4746,8 @@
       "text": "Quietly stuck in the moment, I'm not over you",
       "translationFa": "بی‌صدا در آن لحظه گیر کرده‌ام؛ هنوز از تو نگذشته‌ام",
       "translationEn": "Quietly stuck in the moment, I'm not over you",
-      "contextFa": "این سطر تصویری از The song uses blue as a colour for sadness after a relationship: silence is not golden, and the narrator remains stuck in the moment. می‌سازد.",
-      "contextEn": "This line contributes to the song’s theme of loss and silence.",
+      "contextFa": "be over someone یعنی از نظر عاطفی از رابطه عبور کرده‌بودن؛ not over you یعنی هنوز نه.",
+      "contextEn": "To be over someone means to have recovered emotionally; not over you means not yet.",
       "lineId": "line-9"
     },
     {
@@ -4308,8 +4756,8 @@
       "text": "Blue",
       "translationFa": "آبی؛ اندوه",
       "translationEn": "Blue",
-      "contextFa": "این سطر تصویری از The song uses blue as a colour for sadness after a relationship: silence is not golden, and the narrator remains stuck in the moment. می‌سازد.",
-      "contextEn": "This line contributes to the song’s theme of loss and silence.",
+      "contextFa": "blue می‌تواند صفتِ رنگ یا صفتِ حالِ غمگین باشد؛ اینجا معنی دوم را دارد.",
+      "contextEn": "Blue can name a colour or a sad mood; here it has the mood sense.",
       "lineId": "line-14"
     },
     {
@@ -4318,8 +4766,8 @@
       "text": "Over and all of above, I hope for",
       "translationFa": "با همهٔ اینا، امیدوارم به",
       "translationEn": "Over and all of above, I hope for",
-      "contextFa": "این سطر تصویری از The song uses blue as a colour for sadness after a relationship: silence is not golden, and the narrator remains stuck in the moment. می‌سازد.",
-      "contextEn": "This line contributes to the song’s theme of loss and silence.",
+      "contextFa": "به نقش دستوری واژه‌ها و رابطهٔ آن‌ها در همین عبارت توجه کن؛ معنی از بافت جمله روشن می‌شود.",
+      "contextEn": "Notice the grammatical roles and how the words relate; context helps fix the meaning.",
       "lineId": "line-19"
     },
     {
@@ -4328,8 +4776,8 @@
       "text": "And I'll be forever lonely",
       "translationFa": "و من بودن همیشه تنها",
       "translationEn": "And I'll be forever lonely",
-      "contextFa": "این سطر تصویری از The song uses blue as a colour for sadness after a relationship: silence is not golden, and the narrator remains stuck in the moment. می‌سازد.",
-      "contextEn": "This line contributes to the song’s theme of loss and silence.",
+      "contextFa": "به نقش دستوری واژه‌ها و رابطهٔ آن‌ها در همین عبارت توجه کن؛ معنی از بافت جمله روشن می‌شود.",
+      "contextEn": "Notice the grammatical roles and how the words relate; context helps fix the meaning.",
       "lineId": "line-24"
     },
     {
@@ -4338,8 +4786,8 @@
       "text": "It's only blue",
       "translationFa": "فقط اندوه است",
       "translationEn": "It's only blue",
-      "contextFa": "این سطر تصویری از The song uses blue as a colour for sadness after a relationship: silence is not golden, and the narrator remains stuck in the moment. می‌سازد.",
-      "contextEn": "This line contributes to the song’s theme of loss and silence.",
+      "contextFa": "blue می‌تواند صفتِ رنگ یا صفتِ حالِ غمگین باشد؛ اینجا معنی دوم را دارد.",
+      "contextEn": "Blue can name a colour or a sad mood; here it has the mood sense.",
       "lineId": "line-29"
     }
   ],
@@ -4347,76 +4795,56 @@
     {
       "id": "n-theme",
       "kind": "usage",
-      "titleFa": "تم و روایت",
-      "titleEn": "Theme and narrative",
-      "bodyFa": "پس از جدایی، راوی بالاخره نشانه‌ها رو می‌فهمد. کسی که زمانی دوستش بود، حالا دور شده است. او جلو می‌رود، اما تنهایی معنای تازه‌ای پیدا می‌کند.",
-      "bodyEn": "loss and silence",
+      "titleFa": "Blue به معنی غمگین",
+      "titleEn": "Blue as an adjective",
+      "bodyFa": "در گفتار روزمره blue فقط رنگ نیست؛ برای حالِ غمگین هم به‌کار می‌رود: I feel blue یعنی «دلم گرفته». این کاربرد را با blue به‌عنوان رنگ از بافت جمله تشخیص بده.",
+      "bodyEn": "Blue can describe a sad mood as well as a colour. “I feel blue” means “I feel sad”; context tells you which meaning is intended.",
       "lineIds": [
-        "line-1",
-        "line-2",
-        "line-3",
-        "line-4",
-        "line-5",
-        "line-6",
-        "line-7",
-        "line-8",
-        "line-9",
-        "line-10",
         "line-11",
         "line-12",
         "line-13",
         "line-14",
-        "line-15",
-        "line-16",
-        "line-17",
-        "line-18",
-        "line-19",
+        "line-10",
         "line-20",
         "line-21",
         "line-22",
         "line-23",
-        "line-24",
-        "line-25",
         "line-26",
         "line-27",
-        "line-28",
-        "line-29"
+        "line-28"
       ]
     },
     {
       "id": "n-imagery",
       "kind": "usage",
-      "titleFa": "تصویرهای ترانه",
-      "titleEn": "Song imagery",
-      "bodyFa": "در سکوتِ یک لحظه گیر کرده و هنوز نتوانسته از آن رابطه بگذرد. بارها اشتباه کرده و آرزو می‌کند بتواند آن شب رو تغییر دهد.",
-      "bodyEn": "Notice recurring images and key words; they build the song’s emotional atmosphere.",
+      "titleFa": "اصطلاح read the signs",
+      "titleEn": "The expression read the signs",
+      "bodyFa": "read the signs یعنی نشانه‌ها را فهمیدن یا از روی قرائن نتیجه‌گرفتن؛ منظور خواندن نوشته‌ها نیست. برای حرف‌زدن از فهمیدن یک موقعیت هم می‌شود گفت read the signs.",
+      "bodyEn": "Read the signs means notice and interpret clues; it is not literal reading. The expression can describe understanding what a situation is telling you.",
       "lineIds": [
-        "line-9",
-        "line-10",
-        "line-11",
-        "line-12",
-        "line-13",
-        "line-14",
-        "line-15",
-        "line-16"
+        "line-1",
+        "line-3",
+        "line-8",
+        "line-18"
       ]
     },
     {
       "id": "n-listen",
-      "kind": "pronunciation",
-      "titleFa": "شنیدن و تلفظ",
-      "titleEn": "Listening and pronunciation",
-      "bodyFa": "در اجرای آوازی ممکن است بعضی هجاها کوتاه یا پیوسته شنیده شوند. متن رو یک‌بار آهسته و بار دیگر با ریتم گوش کن.",
-      "bodyEn": "Sung syllables may be reduced or linked. Listen once slowly and once with the song’s rhythm.",
+      "kind": "colloquial",
+      "titleFa": "ساختار ain’t",
+      "titleEn": "The informal form ain’t",
+      "bodyFa": "ain’t شکل غیررسمیِ be not است و در این سطر جای isn’t را گرفته. در نوشتار رسمی از ain’t استفاده نکن؛ در مکالمه و ترانه‌ها آن را زیاد می‌شنوی.",
+      "bodyEn": "Ain’t is an informal negative form of be, replacing isn’t here. Avoid it in formal writing, but recognize it in conversation and songs.",
       "lineIds": [
+        "line-11",
+        "line-25",
+        "line-20",
+        "line-21",
         "line-22",
         "line-23",
-        "line-24",
-        "line-25",
         "line-26",
         "line-27",
-        "line-28",
-        "line-29"
+        "line-28"
       ]
     }
   ],
@@ -4503,7 +4931,8 @@
         "en:oh",
         "en:it",
         "en:took",
-        "en:a"
+        "en:a",
+        "en:read"
       ]
     },
     {
@@ -4603,7 +5032,11 @@
       "correctId": "o-1",
       "lineId": "line-14",
       "relatedLexemeIds": [
-        "en:blue"
+        "en:blue",
+        "en:it-s",
+        "en:only",
+        "en:golden",
+        "en:know"
       ]
     },
     {
@@ -4707,7 +5140,9 @@
       "relatedLexemeIds": [
         "en:it-s",
         "en:only",
-        "en:blue"
+        "en:blue",
+        "en:golden",
+        "en:know"
       ]
     },
     {
@@ -4739,7 +5174,10 @@
         "c-1",
         "c-2"
       ],
-      "translationFa": "Oh , آن گرفت یک مدتی به خواندن نشانه‌ها"
+      "translationFa": "Oh , آن گرفت یک مدتی به خواندن نشانه‌ها",
+      "relatedLexemeIds": [
+        "en:read"
+      ]
     },
     {
       "id": "order-line-7",
@@ -4936,7 +5374,12 @@
       "explanationEn": "The sung text uses the spoken form “ain't”.",
       "lineId": "line-11",
       "relatedLexemeIds": [
-        "en:ain-t"
+        "en:ain-t",
+        "en:blue",
+        "en:it-s",
+        "en:only",
+        "en:golden",
+        "en:know"
       ],
       "context": "Silence ____ golden, you know that it's only blue",
       "accepted": [
@@ -4954,7 +5397,11 @@
       "explanationEn": "The sung text uses the spoken form “It's”.",
       "lineId": "line-13",
       "relatedLexemeIds": [
-        "en:it-s"
+        "en:it-s",
+        "en:blue",
+        "en:only",
+        "en:golden",
+        "en:know"
       ],
       "context": "____ only blue",
       "accepted": [
@@ -4977,60 +5424,6 @@
       "context": "And ____ be forever lonely",
       "accepted": [
         "I'll"
-      ]
-    },
-    {
-      "id": "typing-line-25-ain-t",
-      "type": "typing",
-      "skillFa": "تکمیل شکل واژه",
-      "skillEn": "Complete the word form",
-      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
-      "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "پس از جدایی، راوی بالاخره نشانه‌ها رو می‌فهمد. کسی که زمانی دوستش بود، حالا دور شده است. او جلو می‌رود، اما تنهایی معنای تازه‌ای پیدا می‌کند.",
-      "explanationEn": "The sung text uses the spoken form “ain't”.",
-      "lineId": "line-25",
-      "relatedLexemeIds": [
-        "en:ain-t"
-      ],
-      "context": "Silence ____ golden, you know that it's only blue",
-      "accepted": [
-        "ain't"
-      ]
-    },
-    {
-      "id": "typing-line-27-it-s",
-      "type": "typing",
-      "skillFa": "تکمیل شکل واژه",
-      "skillEn": "Complete the word form",
-      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
-      "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "پس از جدایی، راوی بالاخره نشانه‌ها رو می‌فهمد. کسی که زمانی دوستش بود، حالا دور شده است. او جلو می‌رود، اما تنهایی معنای تازه‌ای پیدا می‌کند.",
-      "explanationEn": "The sung text uses the spoken form “It's”.",
-      "lineId": "line-27",
-      "relatedLexemeIds": [
-        "en:it-s"
-      ],
-      "context": "____ only blue",
-      "accepted": [
-        "It's"
-      ]
-    },
-    {
-      "id": "typing-line-29-it-s",
-      "type": "typing",
-      "skillFa": "تکمیل شکل واژه",
-      "skillEn": "Complete the word form",
-      "promptFa": "جای خالی رو مطابق آهنگ کامل کن.",
-      "promptEn": "Complete the gap as in the song.",
-      "explanationFa": "پس از جدایی، راوی بالاخره نشانه‌ها رو می‌فهمد. کسی که زمانی دوستش بود، حالا دور شده است. او جلو می‌رود، اما تنهایی معنای تازه‌ای پیدا می‌کند.",
-      "explanationEn": "The sung text uses the spoken form “It's”.",
-      "lineId": "line-29",
-      "relatedLexemeIds": [
-        "en:it-s"
-      ],
-      "context": "____ only blue",
-      "accepted": [
-        "It's"
       ]
     },
     {
@@ -5182,7 +5575,13 @@
           "line-11"
         ]
       },
-      "relatedLexemeIds": [],
+      "relatedLexemeIds": [
+        "en:blue",
+        "en:it-s",
+        "en:only",
+        "en:golden",
+        "en:know"
+      ],
       "promptFa": "به آهنگ گوش کن و جمله رو با قطعه‌های درست بساز.",
       "promptEn": "Listen to the song and build the sentence with the right pieces.",
       "explanationFa": "سکوت طلا نیست؛ می‌دونی که فقط رنگِ اندوه دارد",
@@ -5390,7 +5789,13 @@
           "line-27"
         ]
       },
-      "relatedLexemeIds": [],
+      "relatedLexemeIds": [
+        "en:blue",
+        "en:it-s",
+        "en:only",
+        "en:golden",
+        "en:know"
+      ],
       "chunksLanguage": "fa",
       "promptFa": "به آهنگ گوش کن و معنی فارسی جمله رو با قطعه‌های درست بساز.",
       "promptEn": "Listen to the song and build the Persian meaning with the right pieces.",
@@ -5420,6 +5825,289 @@
           "text": "کرده‌ام"
         }
       ]
+    },
+    {
+      "id": "match-blue-senses",
+      "type": "match",
+      "skillFa": "تطبیق معنی واژه",
+      "skillEn": "Word matching",
+      "promptFa": "هر عبارت را به معنی درستش وصل کن.",
+      "promptEn": "Match each expression to its meaning.",
+      "explanationFa": "Blue می‌تواند رنگ یا حالِ غمگین باشد؛ read the signs هم اصطلاحی است.",
+      "explanationEn": "Blue has colour and mood senses; read the signs is idiomatic.",
+      "lineId": "line-11",
+      "pairs": [
+        {
+          "id": "blue-mood",
+          "text": "feel blue",
+          "fa": "احساس غمگینی کردن",
+          "en": "feel sad",
+          "lexemeId": "en:blue"
+        },
+        {
+          "id": "read-clues",
+          "text": "read the signs",
+          "fa": "از روی نشانه‌ها فهمیدن",
+          "en": "interpret clues",
+          "lexemeId": "en:read"
+        },
+        {
+          "id": "past-habit",
+          "text": "used to be",
+          "fa": "قبلاً بودن",
+          "en": "was formerly",
+          "lexemeId": "en:used"
+        }
+      ],
+      "meaningOrder": [
+        "past-habit",
+        "blue-mood",
+        "read-clues"
+      ],
+      "relatedLexemeIds": [
+        "en:blue",
+        "en:read",
+        "en:used",
+        "en:it-s",
+        "en:only",
+        "en:golden",
+        "en:know"
+      ]
+    },
+    {
+      "id": "conjugation-take",
+      "type": "choice",
+      "skillFa": "صرف فعل",
+      "skillEn": "Verb conjugation",
+      "promptFa": "گذشتهٔ سادهٔ take کدام است؟",
+      "promptEn": "What is the simple past of take?",
+      "explanationFa": "take فعل بی‌قاعده است و گذشتهٔ ساده‌اش took است.",
+      "explanationEn": "Take is irregular; its simple past is took.",
+      "lineId": "line-1",
+      "options": [
+        {
+          "id": "o1",
+          "fa": "took",
+          "en": "took"
+        },
+        {
+          "id": "o2",
+          "fa": "taked",
+          "en": "taked"
+        },
+        {
+          "id": "o3",
+          "fa": "taken",
+          "en": "taken"
+        }
+      ],
+      "correctId": "o1",
+      "relatedLexemeIds": [
+        "en:take",
+        "en:read"
+      ]
+    },
+    {
+      "id": "conjugation-miss",
+      "type": "choice",
+      "skillFa": "صرف فعل",
+      "skillEn": "Verb conjugation",
+      "promptFa": "گذشتهٔ سادهٔ miss برای I کدام است؟",
+      "promptEn": "Choose the simple past form of miss with I.",
+      "explanationFa": "miss فعل باقاعده است؛ برای گذشتهٔ ساده -ed می‌گیرد: missed.",
+      "explanationEn": "Miss is regular: add -ed for the simple past, missed.",
+      "lineId": "line-15",
+      "options": [
+        {
+          "id": "o1",
+          "fa": "missed",
+          "en": "missed"
+        },
+        {
+          "id": "o2",
+          "fa": "miss",
+          "en": "miss"
+        },
+        {
+          "id": "o3",
+          "fa": "misses",
+          "en": "misses"
+        }
+      ],
+      "correctId": "o1",
+      "relatedLexemeIds": [
+        "en:missed"
+      ]
+    },
+    {
+      "id": "conjugation-take-present",
+      "type": "choice",
+      "skillFa": "صرف فعل",
+      "skillEn": "Verb conjugation",
+      "promptFa": "برای he، شکل حال سادهٔ take چیست؟",
+      "promptEn": "What is the present simple form of take with he?",
+      "explanationFa": "در حال ساده برای he فعل take به takes تغییر می‌کند.",
+      "explanationEn": "In the present simple, take becomes takes with he.",
+      "lineId": "line-1",
+      "options": [
+        {
+          "id": "o1",
+          "fa": "takes",
+          "en": "takes"
+        },
+        {
+          "id": "o2",
+          "fa": "take",
+          "en": "take"
+        },
+        {
+          "id": "o3",
+          "fa": "took",
+          "en": "took"
+        }
+      ],
+      "correctId": "o1",
+      "relatedLexemeIds": [
+        "en:take",
+        "en:read"
+      ]
+    },
+    {
+      "id": "synonyms-blue",
+      "type": "choice",
+      "skillFa": "مترادف و متضاد",
+      "skillEn": "Synonyms & antonyms",
+      "promptFa": "برای معنیِ «غمگین» در کاربرد blue، کدام واژه نزدیک‌تر است؟",
+      "promptEn": "Which word is closest to blue meaning sad?",
+      "explanationFa": "sad نزدیک‌ترین واژه به blue در معنیِ حالِ غمگین است.",
+      "explanationEn": "Sad is a close synonym for blue in the mood sense.",
+      "lineId": "line-11",
+      "options": [
+        {
+          "id": "o1",
+          "fa": "sad",
+          "en": "sad"
+        },
+        {
+          "id": "o2",
+          "fa": "cheerful",
+          "en": "cheerful"
+        },
+        {
+          "id": "o3",
+          "fa": "wooden",
+          "en": "wooden"
+        }
+      ],
+      "correctId": "o1",
+      "relatedLexemeIds": [
+        "en:blue",
+        "en:it-s",
+        "en:only",
+        "en:golden",
+        "en:know"
+      ]
+    },
+    {
+      "id": "synonyms-quietly",
+      "type": "choice",
+      "skillFa": "مترادف و متضاد",
+      "skillEn": "Synonyms & antonyms",
+      "promptFa": "کدام واژه به quietly نزدیک‌تر است؟",
+      "promptEn": "Which word is closest in meaning to quietly?",
+      "explanationFa": "silently یعنی بی‌صدا و از نظر معنی به quietly نزدیک است.",
+      "explanationEn": "Silently is close in meaning to quietly.",
+      "lineId": "line-9",
+      "options": [
+        {
+          "id": "o1",
+          "fa": "silently",
+          "en": "silently"
+        },
+        {
+          "id": "o2",
+          "fa": "loudly",
+          "en": "loudly"
+        },
+        {
+          "id": "o3",
+          "fa": "quickly",
+          "en": "quickly"
+        }
+      ],
+      "correctId": "o1",
+      "relatedLexemeIds": [
+        "en:quietly"
+      ]
+    },
+    {
+      "id": "speak-blue-1",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر رو بلند و روان بگو.",
+      "promptEn": "Say the line aloud, smoothly.",
+      "text": "Silence ain’t golden, you know that it’s only blue",
+      "minScore": 70,
+      "lineId": "line-11",
+      "relatedLexemeIds": [
+        "en:silence",
+        "en:ain-t",
+        "en:golden",
+        "en:you",
+        "en:know",
+        "en:only",
+        "en:blue",
+        "en:it-s"
+      ],
+      "translationFa": "سکوت همیشه هم طلا نیست؛ می‌دونی که فقط غمه.",
+      "explanationFa": "ain’t و it’s به واژهٔ بعد وصل می‌شن؛ تکیهٔ جمله روی golden و blue است.",
+      "explanationEn": "Link ain’t and it’s to the following words; stress golden and blue."
+    },
+    {
+      "id": "speak-blue-2",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "این سطر رو با اتصال واژه‌ها بگو.",
+      "promptEn": "Say the line with linked words.",
+      "text": "I can’t help but holding on",
+      "minScore": 70,
+      "lineId": "line-7",
+      "relatedLexemeIds": [
+        "en:i",
+        "en:can-t",
+        "en:help",
+        "en:but",
+        "en:holding",
+        "en:on"
+      ],
+      "translationFa": "نمی‌تونم جلوی چسبیدن و رها نکردن رو بگیرم.",
+      "explanationFa": "can’t help but را یک‌جا و پیوسته بگو؛ تکیهٔ اصلی روی help و holding است.",
+      "explanationEn": "Say can’t help but as a connected phrase; stress help and holding."
+    },
+    {
+      "id": "speak-blue-3",
+      "type": "speak",
+      "skillFa": "تلفظ و گفتن",
+      "skillEn": "Speaking",
+      "promptFa": "عبارت را با آهنگ طبیعی بگو.",
+      "promptEn": "Say the phrase with natural rhythm.",
+      "text": "We used to set the dream alive",
+      "minScore": 70,
+      "lineId": "line-17",
+      "relatedLexemeIds": [
+        "en:we",
+        "en:used",
+        "en:to",
+        "en:set",
+        "en:the",
+        "en:dream",
+        "en:alive"
+      ],
+      "translationFa": "قبلاً رؤیا را زنده نگه می‌داشتیم.",
+      "explanationFa": "used to را پیوسته بخوان و روی used و alive تکیه بگذار.",
+      "explanationEn": "Link used to and place stress on used and alive."
     }
   ],
   "highlights": {
@@ -5430,9 +6118,9 @@
         "reasonEn": "key word"
       },
       {
-        "lexemeId": "en:it-s",
-        "reasonFa": "واژهٔ محوری",
-        "reasonEn": "key word"
+        "lexemeId": "en:read",
+        "reasonFa": "عبارت read the signs",
+        "reasonEn": "read the signs expression"
       },
       {
         "lexemeId": "en:only",
@@ -5453,18 +6141,13 @@
     "grammar": [
       {
         "grammarId": "g-blue",
-        "reasonFa": "Theme & metaphor",
-        "reasonEn": "Theme and metaphor"
+        "reasonFa": "گذشتهٔ ساده در روایت رویداد",
+        "reasonEn": "Simple past for completed events"
       },
       {
         "grammarId": "g-phrase",
-        "reasonFa": "Key phrase",
-        "reasonEn": "Key phrase"
-      },
-      {
-        "grammarId": "g-imagery",
-        "reasonFa": "Imagery and mood",
-        "reasonEn": "Imagery and mood"
+        "reasonFa": "عادت یا وضعیت گذشته با used to",
+        "reasonEn": "Past habits and states with used to"
       }
     ],
     "sentences": [
