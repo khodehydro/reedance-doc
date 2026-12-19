@@ -6,11 +6,19 @@
 - `voices` در draft همان باکس‌های متنی (`scriptFa`, examples, checks, links) را نگه می‌دارد؛ `audio`/زمان روی کلید `voices` یا باکس‌ها اضافه نشده. مطابق قرارداد Studio 1.0.76، یک take برای همهٔ باکس‌ها هنگام ساخت lesson/pack تولید می‌شود.
 - متن لیریک و شناسهٔ سطرها دست‌نخورده مانده‌اند.
 
+## آهنگ‌های بدون درس
+
+این گزارش فقط ۱۶ درس موجود را پوشش می‌دهد، نه تمام فایل‌های منبع سطح ۰۱. **۱۷ آهنگ دیگر عمداً درس ندارند**؛ وضعیت و دلیل هرکدام در [گزارش فیلتر محتوایی](../../../other/drafts/en/01/REPORT.md#آهنگ‌های-کنارگذاشته‌شده) ثبت شده‌اند: Bad Liar، Bluest Flame، Feel me، good for you، How Does It Feel To Be Forgotten، Ice Cream، Love On، Love You Like A Love Song، Me & My Girls، Me & The Rhythm، Perfect، Same Old Love، Scared Of Loving You، Sunset Blvd، Talk، The Heart Wants What It Wants و Wolves.
+
+## آهنگ‌های بدون درس
+
+این گزارش فقط ۱۶ درس موجود را پوشش می‌دهد، نه تمام فایل‌های منبع سطح ۰۱. **۱۷ آهنگ دیگر عمداً درس ندارند**؛ وضعیت و معیار فیلتر هرکدام در [گزارش فیلتر محتوایی](../../../other/drafts/en/01/REPORT.md#آهنگ‌های-کنارگذاشته‌شده) ثبت شده‌اند: Bad Liar، Bluest Flame، Feel me، good for you، How Does It Feel To Be Forgotten، Ice Cream، Love On، Love You Like A Love Song، Me & My Girls، Me & The Rhythm، Perfect، Same Old Love، Scared Of Loving You، Sunset Blvd، Talk، The Heart Wants What It Wants و Wolves.
+
 ## اعتبارسنجی
 
-`npm run validate:draft -- reedance/en/01 --strict --require-voices` (Studio 1.0.76).
+`npm run validate:draft -- reedance/en/01 --strict --require-voices --baseline /tmp/current-baseline-01` (Studio 1.0.76).
 
-نتیجه: **16/16 در strict پاس شدند.**
+نتیجه: **16/16 در strict پاس شدند؛ baseline نیز با changedLines=0 حفظ شد.**
 
 | آهنگ | نتیجه | آمار validator | QUALITY / هشدارهای مهم |
 |---|---|---|---|
