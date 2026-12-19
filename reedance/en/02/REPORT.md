@@ -58,6 +58,12 @@
 | Visiting Hours | FAIL | `lines=28 foreignLines=0 vocabulary=171 grammar=3 sentences=7 notes=3 questions=35 practice=8L/0S/3lv/10e lexemeCoverage=84% relatedWords=0 lineSheets=100% highlights=5w/3g/5s voices=3 box(es) ~6:06 voiceChecks=6` | vocabulary: 75, questions: 8, grammar: 3, lyrics: 1 |
 | You Need Me, I Don't Need You | FAIL | `lines=88 foreignLines=0 vocabulary=171 grammar=3 sentences=7 notes=3 questions=35 practice=8L/0S/3lv/10e lexemeCoverage=76% relatedWords=0 lineSheets=68% highlights=5w/3g/5s voices=3 box(es) ~6:19 voiceChecks=6` | vocabulary: 69, questions: 5, lyrics: 2, grammar: 1 |
 
+## کار تکمیلی بر اساس راهنمای CONTENT_01_02_FIX_GUIDE_FA.md
+
+در این مرحله، پرانتزهای دور متنِ خوانده‌شدهٔ چند سطرِ کاملاً پرانتزی حذف شدند، واژه‌های سطر حفظ شدند. فایل‌های تغییریافته: `I Don't Care (with Justin Bieber)`, `Magical`, `Perfect`, `Sapphire`, `Skeletons`, `Symmetry`. این اصلاح کوچک، رفع ایرادهای محتواییِ اولویت P0/P1 راهنما نیست.
+
+اعتبارسنجی دوباره با Studio 1.0.76 و `--strict --require-voices` اجرا شد: **۰/۴۳ پاس**. بنابراین هیچ ادعای تکمیل یا تأیید strict برای سطح ۰۲ وجود ندارد؛ موارد اصلیِ راهنما (محتوای قالبی، بانک سؤال، واژگان/صرف و گرامر) هنوز نیازمند بازنویسی درس‌به‌درس‌اند.
+
 ## نکتهٔ قرارداد صوتی
 
 در پیش‌نویس صوت یا مسیر فایل صوتی ذخیره نمی‌شود. باکس‌ها جداگانه از نظر متن آموزشی می‌مانند، اما Studio صدای واحد `voice.<ext>` را برای کل تب تولید/ضبط می‌کند.
